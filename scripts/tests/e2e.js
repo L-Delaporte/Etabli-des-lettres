@@ -81,7 +81,8 @@ const nextQ = `document.querySelector('.ex-actions .btn').click(), true`;
 
 (async () => {
   const server = await serve();
-  const BASE = `http://127.0.0.1:${server.address().port}${PREFIX}/`;
+  // E2E_URL=https://… : même parcours sur le site en ligne
+  const BASE = process.env.E2E_URL || `http://127.0.0.1:${server.address().port}${PREFIX}/`;
   let target;
   for (let i = 0; i < 60 && !target; i++) {
     await sleep(400);
