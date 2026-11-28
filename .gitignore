@@ -2,3 +2,4 @@ node_modules/
 .claude/
 *.log
 scripts/tests/e2e_shots/
+A-VALIDER.md
