@@ -42,7 +42,7 @@ const images = [];
   for (const e of fs.readdirSync(path.join(ROOT, dir), { withFileTypes: true })) {
     const rel = `${dir}/${e.name}`;
     if (e.isDirectory()) walk(rel);
-    else if (/-mini\.webp$|^logo\.svg$/.test(e.name)) images.push(rel); // les grandes images se chargent à la demande
+    else if (/-mini\.webp$|^logo\.svg$|^icone-192\.png$/.test(e.name)) images.push(rel); // les grandes images se chargent à la demande
   }
 })('img');
 

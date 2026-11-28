@@ -1,5 +1,8 @@
 # Images à générer avec Nano Banana — L'Établi des Lettres
 
+> **État au 28/11/2026 : lot 1 reçu, 42 images.** Elles sont intégrées au site : terres, couvertures, gardiens, objets, icône et image de partage. Les portraits de Jules Verne sont mis de côté pour la bibliothèque.
+> Les noms de fichiers étaient mélangés dans l'archive. Je les ai réattribués d'après le contenu, dans `images-sources/lot-1-renomme/`.
+
 **Mode d'emploi**
 1. Un prompt = une image. Colle **le style commun** de la section, puis le prompt de l'image.
 2. Enregistre l'image sous **le nom de fichier indiqué** (en PNG ou JPG, peu importe), dans le dossier `images-sources/` à la racine du projet. Ce dossier n'est pas publié.

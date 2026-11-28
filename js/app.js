@@ -206,14 +206,15 @@
       const playable = r.terres.some(t => t.bank);
       const st = routeStars(r);
       const inner = [
+        r.cover ? h('img', { class: 'cover', src: `${r.cover}-mini.webp`, alt: '', width: '420', height: '560', loading: 'lazy' }) : null,
         h('div', {}, h('div', { class: 'rs', text: `Rayon ${i + 1}` }), h('div', { class: 'rn', text: r.name })),
         h('div', {},
           playable ? bar('prog', st.total ? (100 * st.got) / st.total : 0) : null,
           h('div', { class: 'foot' }, h('span', { text: playable ? `${st.got} / ${st.total} étoiles` : (r.late ? 'Plus loin sur la route' : 'En préparation') })))
       ];
       return playable
-        ? h('a', { class: `rayon ${r.color}`, href: `#/rayon/${r.id}` }, inner)
-        : h('div', { class: `rayon ${r.color} soon` }, inner);
+        ? h('a', { class: `rayon ${r.color}${r.cover ? ' has-cover' : ''}`, href: `#/rayon/${r.id}` }, inner)
+        : h('div', { class: `rayon ${r.color} soon${r.cover ? ' has-cover' : ''}` }, inner);
     }));
 
     setScreen('accueil', hero,
@@ -225,6 +226,18 @@
   // ---------------------------------------------------------------------------------------------
   // Route d'un rayon
   // ---------------------------------------------------------------------------------------------
+  /** Petite pastille ronde : visage du gardien, ou objet du jeu (coffre, trophée…). */
+  function face(g) {
+    return g && g.img ? h('img', { class: 'face', src: `${g.img}-mini.webp`, alt: '', width: '28', height: '28', loading: 'lazy' }) : '🛡️ ';
+  }
+  function objet(name, cls) {
+    return h('img', { class: cls || 'face', src: `img/objets/${name}-mini.webp`, alt: '', width: cls ? '160' : '28', height: cls ? '160' : '28' });
+  }
+  /** Grande illustration des fenêtres de fin de série (gardien, coffre, trophée). */
+  function bigPicture(src, alt) {
+    return h('div', { class: 'chest' }, h('img', { class: 'chest-img', src, alt: alt || '', width: '160', height: '160' }));
+  }
+
   function renderRoute(rayonId) {
     const r = window.LETTRES_RAYONS.find(x => x.id === rayonId) || window.LETTRES_RAYONS[0];
     const d = S.load();
@@ -246,8 +259,8 @@
       let chip = null;
       if (!t.bank) chip = h('span', { class: 'reward', text: (t.gate || 0) > have ? `🔒 ${fmt(t.gate)} 🏆 · en préparation` : 'En préparation' });
       else if (!open) chip = h('span', { class: 'reward', text: `🔒 ${fmt(t.gate)} 🏆` });
-      else if (n >= 4 && !p.chestOpened) chip = h('span', { class: 'reward', text: '🛡️ Le gardien t\'attend' });
-      else if (done) chip = h('span', { class: 'reward', text: '🎁 coffre ouvert' });
+      else if (n >= 4 && !p.chestOpened) chip = h('span', { class: 'reward' }, face(t.gardien), `${t.gardien ? t.gardien.name : 'Le gardien'} t'attend`);
+      else if (done) chip = h('span', { class: 'reward' }, objet('coffre-ouvert'), 'coffre ouvert');
       const right = h('div', { class: 'right' }, t.bank ? stars(n) : null, chip ? h('div', {}, chip) : null);
       const card = h('div', { class: 'card' }, emb,
         h('div', {}, h('div', { class: 'nm', text: t.name }), h('div', { class: 'sub', text: t.sub }),
@@ -303,9 +316,13 @@
   function banner() {
     const s = E.state;
     if (s.queue) {
-      const title = s.mode === 'quest' ? window.LETTRES_TAXONOMY[s.tag].label : E.findTerre(s.terreId).terre.name;
+      const tf = s.mode === 'quest' ? null : E.findTerre(s.terreId).terre;
+      const title = s.mode === 'quest' ? window.LETTRES_TAXONOMY[s.tag].label : tf.name;
+      // Pendant le défi, c'est le gardien qui s'affiche ; pendant le test express, la terre
+      const pic = s.mode === 'gardien' && tf.gardien ? tf.gardien.img : (tf && tf.img) || null;
       return h('div', { class: 'terre-banner' },
-        h('div', {}, h('div', { class: 'eyebrow', text: SERIES[s.mode].eyebrow }),
+        pic ? h('img', { src: `${pic}-mini.webp`, alt: '', width: '64', height: '64' }) : null,
+        h('div', {}, h('div', { class: 'eyebrow', text: s.mode === 'gardien' && tf.gardien ? `${SERIES[s.mode].eyebrow} · ${tf.gardien.name}` : SERIES[s.mode].eyebrow }),
           h('h2', { text: title }),
           h('span', { class: 'muted small', text: `Question ${Math.min(s.results.length + 1, s.queue.length)} sur ${s.queue.length} · ${SERIES[s.mode].rule()}` })));
     }
@@ -430,10 +447,12 @@
 
   function showGardienReady() {
     const id = E.state.terreId;
+    const t = E.findTerre(id).terre;
+    const g = t.gardien;
     const close = modal(h('div', { class: 'center' },
-      h('div', { class: 'chest', 'aria-hidden': 'true', text: '🛡️' }),
+      g ? bigPicture(`${g.img}.webp`, g.name) : h('div', { class: 'chest', 'aria-hidden': 'true', text: '🛡️' }),
       h('h2', { text: '4 étoiles !' }),
-      h('p', { text: `Le gardien de ${E.findTerre(id).terre.name} t'attend : ${E.GARDIEN.SIZE} phrases de toute la terre, ${E.GARDIEN.PASS} justes pour ouvrir le coffre.` }),
+      h('p', { text: `${g ? g.name : 'Le gardien'}, gardien de ${t.name}, t'attend : ${E.GARDIEN.SIZE} phrases de toute la terre, ${E.GARDIEN.PASS} justes pour ouvrir le coffre.` }),
       h('div', { class: 'row' },
         h('a', { class: 'btn primary', href: `#/gardien/${id}`, text: 'Défier le gardien', onclick: () => close() }),
         h('button', { class: 'btn', type: 'button', text: 'Plus tard', onclick: () => close() }))));
@@ -441,16 +460,19 @@
 
   function showSeriesEnd(q) {
     const s = E.state;
-    let icon, title, text, back, backLabel;
+    let icon, pic = null, title, text, back, backLabel;
     if (q.kind === 'quest') {
       icon = q.passed ? '🏅' : '💪';
+      if (q.passed) pic = bigPicture('img/objets/trophee-mini.webp');
       title = q.passed ? 'Lacune effacée !' : 'Encore un petit effort';
       text = q.passed ? `${q.good} bonnes réponses sur ${q.total} : ce point disparaît de ton carnet. +${q.trophies} 🏆`
         : `${q.good} bonnes réponses sur ${q.total}. Relis la carte astuce et retente la quête quand tu veux.`;
       back = '#/carnet'; backLabel = 'Retour au carnet';
     } else if (q.kind === 'gardien') {
       icon = q.passed ? '🎁' : '🛡️';
-      title = q.passed ? 'Gardien vaincu, coffre ouvert !' : 'Le gardien résiste';
+      const g = E.findTerre(s.terreId).terre.gardien;
+      pic = q.passed ? bigPicture('img/objets/coffre-ouvert-mini.webp') : (g ? bigPicture(`${g.img}.webp`, g.name) : null);
+      title = q.passed ? 'Gardien vaincu, coffre ouvert !' : `${g ? g.name : 'Le gardien'} résiste`;
       text = q.passed ? `${q.good} sur ${q.total} ! +${q.trophies} 🏆${q.astuces.length ? ' et de nouvelles cartes astuces' : ''}. La terre est conquise.`
         : `${q.good} sur ${q.total} : il en faut ${q.need}. Entraîne-toi encore un peu dans la terre et reviens le défier.`;
       back = `#/rayon/${E.findTerre(s.terreId).rayon.id}`; backLabel = 'Retour à la route';
@@ -467,7 +489,7 @@
       if (q.kind === 'placement') { E.startTerre(s.terreId); renderExercise(); location.hash = back; } else location.hash = back;
     };
     const close = modal(h('div', { class: 'center' },
-      h('div', { class: 'chest', 'aria-hidden': 'true', text: icon }),
+      pic || h('div', { class: 'chest', 'aria-hidden': 'true', text: icon }),
       h('h2', { text: title }), h('p', { text }),
       h('button', { class: 'btn primary', type: 'button', text: backLabel, onclick: go })), { noClose: true });
   }
@@ -487,7 +509,7 @@
         const a = window.LETTRES_ASTUCES[id];
         if (!d.astuces[id]) {
           return h('div', { class: 'astuce-card locked' }, h('div', { class: 'tip' },
-            h('div', { class: 'tip-head' }, h('span', { class: 'badge', text: '🔒' }),
+            h('div', { class: 'tip-head' }, h('img', { class: 'card-back', src: 'img/objets/carte-astuce-dos-mini.webp', alt: '', width: '44', height: '54' }),
               h('div', {}, h('div', { class: 'k', text: `Carte astuce · ${a.title}` }), h('div', { class: 'h', text: 'À débloquer' }))),
             h('p', { class: 'small muted', text: 'Continue ta route : elle arrive.' })));
         }
