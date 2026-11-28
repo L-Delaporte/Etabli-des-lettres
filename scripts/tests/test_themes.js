@@ -32,6 +32,8 @@ for (const th of themes) {
   const served = [];
   const take = () => { if (E.state.item) served.push(E.state.item); };
   for (const t of terres) {
+    // Terre encore sans phrases pour ce thème : signalée par test_bank, on ne la joue pas ici
+    if (!E.bankOf(t.id).some(it => it.theme === th)) continue;
     // Test express (raté dès la 2e phrase, pour continuer à jouer ensuite)
     E.startPlacement(t.id); take(); right(E); E.next(); take(); wrong(E); E.next();
     // Jeu libre jusqu'aux 4 étoiles, avec quelques erreurs, puis un peu d'entraînement libre

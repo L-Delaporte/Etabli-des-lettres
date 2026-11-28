@@ -193,6 +193,14 @@ const nextQ = `document.querySelector('.ex-actions .btn').click(), true`;
     if (exp !== 'etabli-des-lettres') throw new Error('export');
   });
 
+  await step('Chargement à la demande : seuls les fichiers des thèmes choisis', async () => {
+    const r = await ev(`(() => { const th = LettresStorage.load().user.interests; const got = Object.keys(LettresBank._loaded);
+      const bad = got.filter(src => !th.includes((LETTRES_FILES.find(f => f.src === src) || {}).theme));
+      return { n: got.length, total: LETTRES_FILES.length, bad }; })()`);
+    if (!r.n || r.bad.length || r.n >= r.total) throw new Error(JSON.stringify(r));
+    return `${r.n} fichier(s) sur ${r.total}`;
+  });
+
   await step('Dictée : liste des thèmes, audio, copie corrigée, trophées et carnet', async () => {
     await ev(`location.hash = '#/dictees'`);
     await waitFor('document.querySelectorAll(".dictee-card").length > 0');

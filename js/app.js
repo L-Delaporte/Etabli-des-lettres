@@ -93,7 +93,7 @@
     const lvl = E.astuceLevel(a);
     const on = { bronze: 1, argent: 2, or: 3 }[lvl] || 0;
     const done = a ? a.days.length : 0;
-    const what = window.LETTRES_ASTUCES[id] && window.LETTRES_ASTUCES[id].kind === 'form' ? 'cette règle' : 'ce sosie';
+    const what = window.LETTRES_ASTUCES[id] && window.LETTRES_ASTUCES[id].kind ? 'cette règle' : 'ce sosie';
     const next = lvl === 'bronze' ? `Réussis ${what} sur 2 autres jours pour l'argent (${done}/2).`
       : lvl === 'argent' ? `Encore des réussites sur ${4 - done} autre${4 - done > 1 ? 's' : ''} jour${4 - done > 1 ? 's' : ''} pour l'or.`
         : lvl === 'or' ? 'Carte dorée : astuce maîtrisée !' : 'Pas encore débloquée.';
@@ -145,7 +145,7 @@
         h('div', {}, h('div', { class: 'k', text: `Carte astuce · ${a.title}` }), h('div', { class: 'h', text: a.test }))),
       demo,
       h('p', { class: 'why' }, h('b', { text: 'Pourquoi ? ' }), a.why),
-      a.others ? h('p', { class: 'why' }, h('b', { text: a.kind === 'form' ? 'Et les autres cas ? ' : 'Et les autres sosies ? ' }), a.others) : null,
+      a.others ? h('p', { class: 'why' }, h('b', { text: a.kind ? 'Et les autres cas ? ' : 'Et les autres sosies ? ' }), a.others) : null,
       h('div', { class: 'trap' }, '⚠️ ', h('b', { text: 'Piège : ' }), a.trap),
       levelRow(id));
   }
@@ -200,7 +200,7 @@
       h('div', { class: 'panel-dark' },
         h('div', {}, h('div', { class: 'eyebrow', text: 'Astuce du jour' }),
           h('p', { class: 'big', text: window.LETTRES_ASTUCES[tip].test }),
-          h('p', { class: 'small', text: window.LETTRES_ASTUCES[tip].kind === 'form'
+          h('p', { class: 'small', text: window.LETTRES_ASTUCES[tip].kind
             ? `${window.LETTRES_ASTUCES[tip].title} : pour bien accorder.` : `Pour ne plus confondre ${window.LETTRES_ASTUCES[tip].title}.` })),
         h('div', {}, h('a', { class: 'btn sm', href: '#/astuces', text: 'Toutes mes astuces' }))));
 
@@ -382,7 +382,11 @@
     const p = sentenceParts(item);
     // Accords : le mot de départ s'affiche dans le trou, « (cheval) », et l'élève l'écrit accordé
     const blank = h('span', { class: 'blank' + (item.base ? ' base' : ''), text: item.base ? `(${item.base})` : ' ? ' });
-    const sentence = h('p', { class: 'sentence' }, p.before, blank, p.after);
+    // QCM libre (grammaire, vocabulaire, lecture) : une question, avec un mot entre crochets mis en évidence
+    const sentence = item.prompt
+      ? h('p', { class: 'sentence prompt' }, item.prompt.split(/\[([^\]]+)\]/).map((part, i) => (i % 2 ? h('mark', { text: part }) : part)))
+      : h('p', { class: 'sentence' }, p.before, blank, p.after);
+    const passage = item.passage ? h('div', { class: 'passage' }, item.passage.split(/\n+/).map(par => h('p', { text: par }))) : null;
     const zone = h('div', { class: 'ex-result' });
     let controls;
 
@@ -461,7 +465,7 @@
       h('div', { class: 'ex' }, banner(),
         h('div', { class: 'card' },
           h('p', { class: 'muted center small' }, item.isReview ? '🔁 Petit rappel · ' : '', th ? `Thème · ${th.label} ${th.emoji}` : ''),
-          sentence, controls, zone),
+          passage, sentence, controls, zone),
         s.mode === 'terre' ? h('p', { class: 'center' }, h('a', { class: 'small', href: routeHref(s.terreId), text: '← Retour à la route' })) : null));
   }
 
@@ -535,7 +539,7 @@
     const c = DX.CAUSES[tag] || DX.CAUSES['dict.usage'];
     return { label: c.label, family: c.family, astuce: c.astuce || null, tip: c.tip };
   }
-  const famClass = f => ({ homophone: 'homo', accord: 'acc', conjugaison: 'conj', usage: 'usage', accent: 'accent', ponct: 'ponct', mot: 'mot' }[f] || 'usage');
+  const famClass = f => ({ homophone: 'homo', accord: 'acc', conjugaison: 'conj', usage: 'usage', accent: 'accent', ponct: 'ponct', mot: 'mot', vocabulaire: 'voc', grammaire: 'gram', lecture: 'lire' }[f] || 'usage');
 
   let dicteeLevel = 0;
   function renderDictees() {
@@ -893,6 +897,16 @@
     const parts = (location.hash.replace(/^#\/?/, '') || '').split('/');
     const [name, arg] = parts;
     const st = E.state;
+    // Les phrases d'une terre (ou d'une route, pour une quête) se chargent à la demande
+    const need = ['terre', 'test', 'gardien'].includes(name) ? E.missingFor([arg])
+      : name === 'quete' ? E.missingForTag(decodeURIComponent(arg || '')) : [];
+    if (need.length) {
+      setScreen(name === 'quete' ? 'carnet' : 'route', h('div', { class: 'card empty', role: 'status', text: 'Chargement des phrases…' }));
+      const hash = location.hash;
+      window.LettresBank.loadFiles(need).then(() => { if (location.hash === hash) route(); },
+        () => setScreen('route', h('div', { class: 'card empty' }, 'Impossible de charger cette terre. Vérifie ta connexion, puis ', h('a', { href: hash, text: 'réessaie', onclick: ev => { ev.preventDefault(); route(); } }), '.')));
+      return;
+    }
     // Reprise d'une série en cours (on peut quitter l'écran et revenir) : la question suivante est jouable
     const resume = (mode, key, val) => {
       if (!st || st.mode !== mode || st[key] !== val || st.done) return false;

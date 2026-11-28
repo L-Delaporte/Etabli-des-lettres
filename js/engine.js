@@ -130,6 +130,21 @@ window.LettresEngine = {
     }
     return null;
   },
+  /** Thèmes dont il faut charger les phrases : ceux de l'élève, ou tous s'il n'en a choisi aucun. */
+  wantedThemes() {
+    const it = window.LettresStorage.load().user.interests;
+    return it.length ? it : (window.LETTRES_INTERESTS || []).map(x => x.id);
+  },
+  /** Fichiers de phrases pas encore chargés dont une terre (ou toute une route, pour une quête) a besoin. */
+  missingFor(terreIds) {
+    const th = this.wantedThemes();
+    return window.LettresBank.missing(f => th.includes(f.theme) && f.terres.some(t => terreIds.includes(t)));
+  },
+  missingForTag(tag) {
+    const T = (window.LETTRES_TAXONOMY || {})[tag];
+    const r = T && (window.LETTRES_RAYONS || []).find(x => x.id === T.rayon);
+    return r ? this.missingFor(r.terres.map(t => t.id)) : [];
+  },
   bankOf(terreId) {
     const f = this.findTerre(terreId);
     return (f && f.terre.bank && (window.LETTRES_BANK || {})[f.terre.bank]) || [];

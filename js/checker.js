@@ -26,6 +26,8 @@ window.LettresChecker = {
   rectif1990(word) {
     const w = String(word || '');
     if (/^(mûr|sûr|jeûn|dû$)/i.test(w)) return null;
+    // Passé simple et subjonctif imparfait gardent leur accent : nous fîmes, vous fûtes, qu'il vînt, qu'il fût
+    if (/(îmes|îtes|ûmes|ûtes|înt|înmes|întes)$/i.test(w) || /[^aeiouo]ût$/i.test(w) || /[^aeiou]ît$/i.test(w)) return null;
     let r = w.replace(/î/g, 'i').replace(/û/g, 'u').replace(/Î/g, 'I').replace(/Û/g, 'U');
     r = r.replace(/^([Oo])ignon/, '$1gnon');
     return r !== w ? r : null;
@@ -36,7 +38,13 @@ window.LettresChecker = {
     'conj.present': ['issent', 'issons', 'issez', 'ent', 'ons', 'ez', 'es', 'is', 'it', 'e', 's', 't', 'x'],
     'conj.imparfait': ['aient', 'ions', 'iez', 'ais', 'ait'],
     'conj.futur': ['ront', 'rons', 'rez', 'rai', 'ras', 'ra'],
-    'conj.e-er': ['aient', 'ées', 'ais', 'ait', 'ée', 'és', 'er', 'ez', 'é']
+    'conj.e-er': ['aient', 'ées', 'ais', 'ait', 'ée', 'és', 'er', 'ez', 'é'],
+    'conj.conditionnel': ['raient', 'rions', 'riez', 'rais', 'rait'],
+    'conj.imperatif': ['issons', 'issez', 'ons', 'ez', 'is', 'e', 's'],
+    'conj.passe-simple': ['èrent', 'irent', 'urent', 'inrent', 'âmes', 'âtes', 'îmes', 'ûmes', 'ins', 'int', 'ai', 'as', 'it', 'ut', 'is', 'us', 'a'],
+    'conj.plus-que-parfait': ['aient', 'ions', 'iez', 'ais', 'ait'],
+    'conj.subjonctif': ['issions', 'issiez', 'issent', 'isse', 'isses', 'ions', 'iez', 'ent', 'es', 'e'],
+    'conj.participes': ['antes', 'ants', 'ante', 'ant']
   },
 
   /**

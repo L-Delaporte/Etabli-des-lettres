@@ -28,6 +28,12 @@ function loadSite() {
   for (const rel of scriptsOfIndex()) {
     vm.runInContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel });
   }
+  // Fichiers de phrases chargés à la demande sur le site : les tests les chargent tous
+  for (const f of ctx.LETTRES_FILES || []) {
+    const rel = f.src.replace(/\?.*$/, '');
+    vm.runInContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel });
+    ctx.LettresBank._loaded[f.src] = Promise.resolve();
+  }
   return ctx;
 }
 

@@ -19,7 +19,40 @@ const hash = rel => crypto.createHash('sha1').update(fs.readFileSync(path.join(R
 const outdated = [];
 
 const indexPath = path.join(ROOT, 'index.html');
-const src = fs.readFileSync(indexPath, 'utf8');
+const srcRaw = fs.readFileSync(indexPath, 'utf8');
+
+// 0. Phrases chargées à la demande : js/data/<route>/<thème>[-lot].js. Elles ne sont ni dans index.html ni
+//    dans le pré-cache ; js/data/manifest.js les liste avec leur thème et les terres qu'elles remplissent.
+const LAZY_DIRS = ['homophones', 'accords', 'conjugaison', 'usage', 'vocabulaire', 'grammaire', 'lire'];
+const LAZY_TAG = new RegExp(`  <script src="js/data/(?:${LAZY_DIRS.join('|')})/[^"]+"></script>\\n`, 'g');
+const src = srcRaw.replace(LAZY_TAG, '');
+const lazyFiles = LAZY_DIRS.flatMap(d => {
+  const dir = path.join(ROOT, 'js', 'data', d);
+  return fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => f.endsWith('.js')).sort().map(f => `js/data/${d}/${f}`) : [];
+});
+{
+  const vm = require('vm');
+  const store = new Map();
+  const ctx = { console, localStorage: { getItem: k => store.get(k) || null, setItem: (k, v) => store.set(k, v), removeItem: k => store.delete(k) } };
+  ctx.window = ctx;
+  vm.createContext(ctx);
+  const eager = [...src.matchAll(/<script src="([^"?]+)/g)].map(m => m[1]).filter(f => !/app\.js$|theme\.js$|manifest\.js$/.test(f));
+  eager.forEach(rel => vm.runInContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel }));
+  const entries = lazyFiles.map(rel => {
+    const before = Object.fromEntries(Object.entries(ctx.LETTRES_BANK || {}).map(([k, v]) => [k, v.length]));
+    vm.runInContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel });
+    const terres = Object.keys(ctx.LETTRES_BANK || {}).filter(k => ctx.LETTRES_BANK[k].length > (before[k] || 0));
+    const theme = path.basename(rel, '.js').replace(/-\d+$/, '');
+    return { src: `${rel}?v=${hash(rel)}`, theme, terres };
+  });
+  const manifest = '/** Généré par scripts/build_versions.js : ne pas éditer. Fichiers de phrases chargés à la demande. */\n' +
+    'window.LETTRES_FILES = [\n' + entries.map(e => `  ${JSON.stringify(e)}`).join(',\n') + '\n];\n';
+  const mPath = path.join(ROOT, 'js', 'data', 'manifest.js');
+  if (!fs.existsSync(mPath) || fs.readFileSync(mPath, 'utf8') !== manifest) {
+    outdated.push('js/data/manifest.js');
+    if (!CHECK_ONLY) fs.writeFileSync(mPath, manifest);
+  }
+}
 const assets = [];
 const out = src.replace(ASSET_RE, (m, pre, rel, post) => {
   if (!fs.existsSync(path.join(ROOT, rel))) {
@@ -31,7 +64,7 @@ const out = src.replace(ASSET_RE, (m, pre, rel, post) => {
   assets.push(url);
   return `${pre}${url}${post}`;
 });
-if (out !== src) {
+if (out !== srcRaw) {
   outdated.push('index.html');
   if (!CHECK_ONLY) fs.writeFileSync(indexPath, out);
 }

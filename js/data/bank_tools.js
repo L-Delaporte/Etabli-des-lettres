@@ -49,13 +49,42 @@ window.LettresBank = {
     const t = this.terre(terreId);
     const inputFrom = (t && t.inputFrom) || 2;
     const tag = this.tagOf(astuce);
-    return (id, tier, theme, before, base, answer, after, note, wrong) => {
+    // 9e argument : les 3 mauvaises formes (QCM), ou un objet { wrong, variants } quand une autre graphie
+    // est admise (orthographe de 1990 : deux-cents, des après-midis…)
+    return (id, tier, theme, before, base, answer, after, note, extra) => {
+      const o = Array.isArray(extra) ? { wrong: extra } : (extra || {});
       if (tier >= inputFrom) {
         const v = window.LettresChecker && window.LettresChecker.rectif1990(answer);
-        return { id, tier, theme, kind: 'input', before, after, base, answer, astuce, tag, note, variants: v ? [v] : undefined };
+        // Nombres : depuis 1990, des traits d'union partout (trois-cents, deux-mille-vingt)
+        const hy = window.LETTRES_ASTUCES[astuce] && window.LETTRES_ASTUCES[astuce].hyphen1990 && / /.test(answer) ? answer.replace(/ /g, '-') : null;
+        const variants = [...new Set([].concat(o.variants || [], v ? [v] : [], hy ? [hy] : []))];
+        return { id, tier, theme, kind: 'input', before, after, base, answer, astuce, tag, note, variants: variants.length ? variants : undefined };
       }
-      const opts = [{ t: answer, ok: true }].concat((wrong || []).map(w => ({ t: w, tag })));
+      const opts = [{ t: answer, ok: true }].concat((o.wrong || []).map(w => ({ t: w, tag })));
       return { id, tier, theme, kind: 'mcq', before, after, base, astuce, note, options: opts };
+    };
+  },
+  /**
+   * QCM libre (grammaire, vocabulaire, compréhension) : une question et ses choix propres.
+   *   const C = LettresBank.choice('gram-1', 'nature-mot');
+   *   C(id, tier, theme, question, réponse, [mauvaises], note, { passage, input, variants })
+   * question : peut marquer un mot entre crochets, « Quelle est la nature du mot [chat] ? » (mis en évidence).
+   * passage  : court texte affiché au-dessus de la question (lire et comprendre).
+   * input    : à partir du palier inputFrom, saisie libre au lieu du QCM (vocabulaire : écrire le mot).
+   */
+  choice(terreId, astuce) {
+    const t = this.terre(terreId);
+    const inputFrom = (t && t.inputFrom) || 9;
+    const tag = this.tagOf(astuce);
+    return (id, tier, theme, prompt, answer, wrong, note, opts) => {
+      const o = opts || {};
+      const base = { id, tier, theme, prompt, before: '', after: '', astuce, tag, note, passage: o.passage };
+      if (o.input && tier >= inputFrom) {
+        const v = window.LettresChecker && window.LettresChecker.rectif1990(answer);
+        const variants = [...new Set([].concat(o.variants || [], v ? [v] : []))];
+        return Object.assign(base, { kind: 'input', answer, variants: variants.length ? variants : undefined });
+      }
+      return Object.assign(base, { kind: 'mcq', options: [{ t: answer, ok: true }].concat((wrong || []).map(w => ({ t: w, tag }))) });
     };
   },
   /**
@@ -64,6 +93,27 @@ window.LettresBank = {
    */
   dictees(list) {
     (window.LETTRES_DICTEES = window.LETTRES_DICTEES || []).push(...list);
+  },
+  /**
+   * Chargement à la demande. js/data/manifest.js (généré par scripts/build_versions.js) liste les fichiers
+   * de phrases : { src, theme, terres }. Le site ne charge que ceux dont il a besoin, au moment d'entrer
+   * dans une terre ou une quête, et seulement pour les thèmes voulus.
+   */
+  _loaded: {},
+  files(filter) {
+    return (window.LETTRES_FILES || []).filter(filter);
+  },
+  missing(filter) {
+    return this.files(filter).filter(f => !this._loaded[f.src]);
+  },
+  loadFiles(files) {
+    return Promise.all(files.map(f => this._loaded[f.src] || (this._loaded[f.src] = new Promise((resolve, reject) => {
+      const s = document.createElement('script');
+      s.src = f.src;
+      s.onload = () => resolve();
+      s.onerror = () => { delete this._loaded[f.src]; s.remove(); reject(new Error(f.src)); };
+      document.head.appendChild(s);
+    }))));
   },
   add(terreId, items) {
     (window.LETTRES_BANK[terreId] = window.LETTRES_BANK[terreId] || []).push(...items);
