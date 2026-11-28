@@ -151,8 +151,10 @@ const nextQ = `document.querySelector('.ex-actions .btn').click(), true`;
   });
 
   await step('Quête de remédiation : ouverture et réussite', async () => {
+    await ev(`location.hash = '#/quete/homo.a-a'`); await sleep(200);
+    if ((await ev('location.hash')) !== '#/carnet') throw new Error('une quête non ouverte ne doit pas démarrer par son adresse');
     await ev(`LettresStorage.update(d => { d.gaps['homo.et-est'] = { n: 5, days: ['2026-11-28'], last: 0 }; return d; }), true`);
-    await ev(`location.hash = '#/carnet'`);
+    await ev(`LettresApp.route(), true`); // l'ancre est déjà #/carnet : on redessine le carnet
     await waitFor('!!document.querySelector("a[href=\\"#/quete/homo.et-est\\"]")');
     await shot('05-carnet');
     await ev(`document.querySelector('a[href="#/quete/homo.et-est"]').click(), true`);
@@ -160,6 +162,13 @@ const nextQ = `document.querySelector('.ex-actions .btn').click(), true`;
     for (let i = 0; i < 6; i++) {
       await ev(answer(true));
       await waitFor('!!document.querySelector(".ex-actions .btn")');
+      if (i === 0) {
+        // Quitter la quête au milieu puis y revenir : la question suivante doit être jouable
+        await ev(`location.hash = '#/carnet'`); await sleep(150);
+        await ev(`location.hash = '#/quete/homo.et-est'`);
+        await waitFor('LettresEngine.state.results.length === 1 && !LettresEngine.state.answered && !!document.querySelector(".choice:not([disabled]), .answer-input input:not([disabled])")');
+        continue;
+      }
       await ev(nextQ);
       await sleep(80);
     }

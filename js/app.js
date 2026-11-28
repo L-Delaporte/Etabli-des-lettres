@@ -92,8 +92,9 @@
     const a = S.load().astuces[id];
     const lvl = E.astuceLevel(a);
     const on = { bronze: 1, argent: 2, or: 3 }[lvl] || 0;
-    const next = lvl === 'bronze' ? 'Réussis ce sosie un autre jour pour l\'argent.'
-      : lvl === 'argent' ? 'Encore deux jours de réussites pour l\'or.'
+    const done = a ? a.days.length : 0;
+    const next = lvl === 'bronze' ? `Réussis ce sosie sur 2 autres jours pour l'argent (${done}/2).`
+      : lvl === 'argent' ? `Encore des réussites sur ${4 - done} autre${4 - done > 1 ? 's' : ''} jour${4 - done > 1 ? 's' : ''} pour l'or.`
         : lvl === 'or' ? 'Carte dorée : astuce maîtrisée !' : 'Pas encore débloquée.';
     return h('div', { class: 'levels' },
       h('span', { class: 'lv b' + (on >= 1 ? ' on' : ''), text: 'B', title: 'Bronze' }),
@@ -326,7 +327,7 @@
         }
       })));
     } else {
-      const input = h('input', { type: 'text', autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false', 'aria-label': 'Ta réponse', placeholder: 'Écris le mot manquant' });
+      const input = h('input', { type: 'text', autocomplete: 'off', autocapitalize: 'off', autocorrect: 'off', spellcheck: 'false', 'aria-label': 'Ta réponse', placeholder: 'Écris le mot manquant' });
       const valid = h('button', { class: 'btn primary', type: 'submit', text: 'Valider' });
       controls = h('form', { class: 'answer-input', onsubmit: ev => {
         ev.preventDefault();
@@ -504,8 +505,13 @@
       renderExercise();
     } else if (name === 'quete') {
       const tag = decodeURIComponent(arg || '');
-      if (!window.LETTRES_TAXONOMY[tag] || !E.questItems(tag).length) { renderCarnet(); return; }
-      if (!E.state || E.state.mode !== 'quest' || E.state.tag !== tag || E.state.questDone) E.startQuest(tag);
+      const sameQuest = E.state && E.state.mode === 'quest' && E.state.tag === tag && !E.state.questDone;
+      if (!sameQuest && (!window.LETTRES_TAXONOMY[tag] || !E.questItems(tag).length || !E.questAvailable(S.load().gaps[tag]))) {
+        location.hash = '#/carnet';
+        return;
+      }
+      if (!sameQuest) E.startQuest(tag);
+      else if (E.state.answered) E.next();
       renderExercise();
     } else if (name === 'astuces') renderAstuces();
     else if (name === 'carnet') renderCarnet();
