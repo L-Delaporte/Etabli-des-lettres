@@ -52,4 +52,17 @@ n++; assert.ok(d.some(s => s.op === 'add' && s.s.includes('p')), 'le p manquant 
   n++; assert.ok(D.correct('Les îles sont belles.', 'Les iles sont belles.').entries.every(e => e.ok), 'dictée : « iles » accepté');
 }
 
+// Conjugaison : radical ou terminaison ?
+{
+  const H = (g, e, t) => C.conjHint(g, e, t);
+  const is = (r, part, radical, ending, msg) => { n++; assert.ok(r && r.part === part && r.radical === radical && r.ending === ending, msg + ' : ' + JSON.stringify(r)); };
+  is(H('chantai', 'chantait', 'conj.imparfait'), 'terminaison', 'chant', 'ait', 'chantai / chantait');
+  is(H('chanteré', 'chanterai', 'conj.futur'), 'terminaison', 'chante', 'rai', 'chanteré / chanterai');
+  is(H('allerai', 'irai', 'conj.futur'), 'radical', 'i', 'rai', 'allerai / irai');
+  is(H('commencons', 'commençons', 'conj.present'), 'radical', 'commenç', 'ons', 'commencons / commençons');
+  is(H('chanter', 'chanté', 'conj.e-er'), 'terminaison', 'chant', 'é', 'chanter / chanté');
+  n++; assert.strictEqual(H('chantait', 'chantait', 'conj.imparfait'), null, "réponse juste : pas d'indice");
+  n++; assert.strictEqual(H('mange', 'mangeons', 'acc.chaine'), null, "hors conjugaison : pas d'indice");
+}
+
 console.log(`✔ Correcteur strict : ${n} vérifications.`);

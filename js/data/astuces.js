@@ -158,5 +158,42 @@ window.LETTRES_ASTUCES = {
     why: 'Dans « Les petites souris grises courent », le nom « souris » commande : le déterminant, les adjectifs et le verbe portent tous sa marque du pluriel.',
     others: 'Fais le trajet à voix haute : « les… petites… souris… grises… courent ». À chaque mot, demande : à qui je m\'accorde ?',
     trap: 'Le sujet peut être loin du verbe, ou placé après lui : « Sur la branche chantent deux oiseaux ». Qui est-ce qui chante ? Deux oiseaux.'
+  },
+
+  // -------------------------------------------------------------------------------------------
+  // Route des Saisons (conjugaison). Un verbe conjugué = un radical (le sens) + une terminaison
+  // (le temps et la personne). L'élève écrit la forme à partir de l'infinitif.
+  // -------------------------------------------------------------------------------------------
+  'conj-present': {
+    kind: 'form',
+    title: 'Le présent',
+    test: 'Coupe le verbe en deux : le radical (chant-) et la terminaison. Verbes en -er : -e, -es, -e, -ons, -ez, -ent.',
+    why: 'Le radical porte le sens du verbe, la terminaison dit qui fait l\'action. Avec « finir » et ses cousins : -is, -is, -it, -issons, -issez, -issent.',
+    others: 'Les verbes en -cer et -ger gardent le son doux : nous commençons, nous mangeons. Appeler et jeter doublent la consonne : j\'appelle, il jette.',
+    trap: 'Beaucoup de verbes en -ir, -re et -oir font -s, -s, -t : je prends, tu prends, il prend ; je peux, tu peux, il peut.'
+  },
+  'conj-imparfait': {
+    kind: 'form',
+    title: 'L\'imparfait',
+    test: 'Pars de « nous » au présent (nous chant-ons), garde le radical et ajoute : -ais, -ais, -ait, -ions, -iez, -aient.',
+    why: 'L\'imparfait raconte ce qui durait ou se répétait dans le passé. Ses terminaisons sont les mêmes pour tous les verbes, sans exception.',
+    others: 'Seul « être » change de radical : j\'étais, nous étions. Avec -cer et -ger : il commençait, il mangeait (mais nous commencions, nous mangions).',
+    trap: 'Les verbes en -ier et -yer ont deux i ou un y et un i avec nous et vous : nous criions, vous essayiez. On ne l\'entend presque pas !'
+  },
+  'conj-futur': {
+    kind: 'form',
+    title: 'Le futur',
+    test: 'Prends l\'infinitif en entier et ajoute les terminaisons du verbe avoir : -ai, -as, -a, -ons, -ez, -ont. Je chanter-ai.',
+    why: 'C\'est pour cela qu\'on entend toujours un r avant la terminaison : je chanterai, tu finiras, ils prendront (le e final de « prendre » tombe).',
+    others: 'Les verbes en -ier, -ouer, -uer gardent leur e muet : il criera, je jouerai, tu continueras.',
+    trap: 'Des verbes très courants changent de radical : être → je serai, avoir → j\'aurai, aller → j\'irai, faire → je ferai, venir → je viendrai, voir → je verrai, pouvoir → je pourrai.'
+  },
+  'e-er': {
+    kind: 'form',
+    title: 'é, er, ez ou ait ?',
+    test: 'Remplace le verbe par « vendre », « vendu » ou « vendait » : vendre → -er, vendu → -é, vendait → -ait.',
+    why: 'On entend le même son, mais ce sont trois formes différentes : l\'infinitif (-er), le participe passé (-é) et l\'imparfait (-ait).',
+    others: 'Après une préposition (à, de, pour, sans) ou un autre verbe (il va, il faut, il doit), c\'est l\'infinitif : il va chanter. Après avoir ou être : il a chanté.',
+    trap: 'Avec « vous », c\'est souvent -ez : vous chantez. Remplace par « vous prenez » pour vérifier.'
   }
 };

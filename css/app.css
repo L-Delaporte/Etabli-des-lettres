@@ -19,7 +19,7 @@
   --quote-line: rgba(250, 246, 240, .35);
   --shadow: 0 1px 2px rgba(31,26,21,.05), 0 8px 24px rgba(31,26,21,.07);
   --cover-shadow: 0 2px 4px rgba(0,0,0,.12), 0 12px 24px rgba(31,26,21,.16);
-  --e-homo: #d0472b; --e-acc: #2f6db5; --e-usage: #8a52c4; --e-accent: #b8860b; --e-ponct: #1f8a7a; --e-mot: #6b6f76;
+  --e-homo: #d0472b; --e-acc: #2f6db5; --e-usage: #8a52c4; --e-accent: #b8860b; --e-ponct: #1f8a7a; --e-mot: #6b6f76; --e-conj: #c2410c;
   --e-homo-soft: #fbe6e1;
   --radius: 16px;
   --serif: Fraunces, Georgia, "Times New Roman", serif;
@@ -33,7 +33,7 @@
     --header-bg: rgba(20, 18, 15, .94); --quote-line: rgba(20, 18, 15, .35);
     --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.35);
     --cover-shadow: 0 2px 4px rgba(0,0,0,.4), 0 12px 24px rgba(0,0,0,.45);
-    --e-homo: #f08a70; --e-acc: #86b4f0; --e-usage: #c6a2f0; --e-accent: #e8c15a; --e-ponct: #5fd0bd; --e-mot: #a9adb4; --e-homo-soft: #3a211b;
+    --e-homo: #f08a70; --e-acc: #86b4f0; --e-usage: #c6a2f0; --e-accent: #e8c15a; --e-ponct: #5fd0bd; --e-mot: #a9adb4; --e-conj: #fb9a5b; --e-homo-soft: #3a211b;
   }
 }
 :root[data-theme="dark"] {
@@ -43,7 +43,7 @@
   --header-bg: rgba(20, 18, 15, .94); --quote-line: rgba(20, 18, 15, .35);
   --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.35);
   --cover-shadow: 0 2px 4px rgba(0,0,0,.4), 0 12px 24px rgba(0,0,0,.45);
-  --e-homo: #f08a70; --e-acc: #86b4f0; --e-usage: #c6a2f0; --e-accent: #e8c15a; --e-ponct: #5fd0bd; --e-mot: #a9adb4; --e-homo-soft: #3a211b;
+  --e-homo: #f08a70; --e-acc: #86b4f0; --e-usage: #c6a2f0; --e-accent: #e8c15a; --e-ponct: #5fd0bd; --e-mot: #a9adb4; --e-conj: #fb9a5b; --e-homo-soft: #3a211b;
 }
 
 /* Police adaptée à la dyslexie (réglage de l'élève) : une seule police, plus d'espace entre lettres et lignes */
@@ -142,7 +142,7 @@ a.rayon:hover { transform: translateY(-3px); }
 .gap { display: flex; gap: 12px; align-items: flex-start; }
 .gap .bar { width: 4px; align-self: stretch; border-radius: 4px; flex: none; }
 .gap b { display: block; }
-.fam-homo { background: var(--e-homo); } .fam-acc { background: var(--e-acc); } .fam-usage { background: var(--e-usage); } .fam-accent { background: var(--e-accent); } .fam-ponct { background: var(--e-ponct); } .fam-mot { background: var(--e-mot); }
+.fam-homo { background: var(--e-homo); } .fam-acc { background: var(--e-acc); } .fam-usage { background: var(--e-usage); } .fam-accent { background: var(--e-accent); } .fam-ponct { background: var(--e-ponct); } .fam-mot { background: var(--e-mot); } .fam-conj { background: var(--e-conj); }
 .empty { text-align: center; padding: 28px; color: var(--muted); }
 
 /* Route */
@@ -306,12 +306,12 @@ footer.foot a:hover, footer.foot a:focus-visible { text-decoration: underline; }
 .dw.extra s { opacity: 1; }
 .dw.err:focus-visible { outline: 2px solid var(--gold); }
 .fam-text-homo { color: var(--e-homo); } .fam-text-acc { color: var(--e-acc); } .fam-text-usage { color: var(--e-usage); }
-.fam-text-accent { color: var(--e-accent); } .fam-text-ponct { color: var(--e-ponct); } .fam-text-mot { color: var(--e-mot); }
+.fam-text-accent { color: var(--e-accent); } .fam-text-ponct { color: var(--e-ponct); } .fam-text-mot { color: var(--e-mot); } .fam-text-conj { color: var(--e-conj); }
 .dx-detail { margin-top: 14px; display: grid; gap: 12px; }
 .dx-fault { border-left: 5px solid var(--line); padding: 8px 14px; background: var(--bg-2); border-radius: 8px; }
 .dx-fault p { margin: 4px 0 0; }
 .fam-line-homo { border-left-color: var(--e-homo); } .fam-line-acc { border-left-color: var(--e-acc); } .fam-line-usage { border-left-color: var(--e-usage); }
-.fam-line-accent { border-left-color: var(--e-accent); } .fam-line-ponct { border-left-color: var(--e-ponct); } .fam-line-mot { border-left-color: var(--e-mot); }
+.fam-line-accent { border-left-color: var(--e-accent); } .fam-line-ponct { border-left-color: var(--e-ponct); } .fam-line-mot { border-left-color: var(--e-mot); } .fam-line-conj { border-left-color: var(--e-conj); }
 .dx-causes { list-style: none; padding: 0; margin: 8px 0 12px; display: grid; gap: 6px; }
 .dx-causes li { display: grid; grid-template-columns: 6px 1fr auto; gap: 10px; align-items: center; }
 .dx-causes .bar { height: 18px; border-radius: 3px; }
@@ -325,3 +325,4 @@ details.card summary { cursor: pointer; font-weight: 600; }
   .dx-copy { min-height: 150px; }
   .big-score { font-size: 2.4rem; }
 }
+.conj-hint { background: var(--bg-2); border-left: 4px solid var(--e-conj); border-radius: 8px; padding: 8px 12px; margin: 8px 0; }

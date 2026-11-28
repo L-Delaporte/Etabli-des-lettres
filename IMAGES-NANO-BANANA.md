@@ -107,6 +107,38 @@ Même format que les terres des Sosies : **carré 1:1**, sans personnage, sujet 
 
 ---
 
+## 1 ter. La route des Saisons (conjugaison) : les terres et les gardiens
+
+> **Ajout du 28/11/2026.** Les terres 1 à 4 sont jouables : elles passent en priorité, avec leurs 4 gardiens.
+
+Même format : **carré 1:1**, sans personnage, sujet lisible en tout petit (64 px). Le fil rouge de la route : **le temps qui passe**, avec les saisons, la lumière du jour et des sabliers ou des cadrans **sans chiffres**.
+
+| # | Fichier | Terre | Prompt |
+|---|---|---|---|
+| 1 | `terre-conj-01-verger-present.png` | Le Verger du Présent | Verger au printemps, pommiers en fleurs, un panier rempli de pommes fraîchement cueillies au pied d'un arbre. Soleil du matin, rosée. |
+| 2 | `terre-conj-02-riviere-imparfait.png` | La Rivière de l'Imparfait | Rivière paisible qui serpente dans une vallée d'été, un vieux moulin à eau dont la roue tourne lentement. Lumière dorée de fin d'après-midi, comme un souvenir. |
+| 3 | `terre-conj-03-colline-futur.png` | La Colline du Futur | Colline verte en automne au sommet de laquelle un sentier mène vers un horizon lumineux. Une longue-vue en laiton posée sur un trépied, tournée vers le lointain. |
+| 4 | `terre-conj-04-carrefour-e-er.png` | Le Carrefour é, er, ait | Croisement de quatre chemins de campagne autour d'un vieux poteau indicateur en bois à quatre flèches vierges, sans inscription. Saison d'hiver douce, neige légère. |
+| 5 | `terre-conj-05-pont-passe-compose.png` | Le Pont du Passé composé | Pont de pierre à deux arches, l'une plus ancienne que l'autre, au-dessus d'un ruisseau. Feuilles d'automne sur les pavés. |
+| 6 | `terre-conj-06-lac-conditionnel.png` | Le Lac du Conditionnel | Lac calme à l'aube, une barque attachée à un ponton, la brume qui se lève. Ambiance rêveuse. |
+| 7 | `terre-conj-07-phare-ordres.png` | Le Phare des Ordres | Phare rayé sur un rocher, son faisceau de lumière qui balaie une mer tranquille au crépuscule. |
+| 8 | `terre-conj-08-grotte-passe-simple.png` | La Grotte du Passé simple | Entrée d'une grotte chaleureuse éclairée par des bougies, avec des fresques préhistoriques abstraites (animaux stylisés) sur la paroi. |
+| 9 | `terre-conj-09-grenier-plus-que-parfait.png` | Le Grenier du Plus-que-parfait | Grenier rempli de souvenirs : une malle ouverte, des photos sans visage reconnaissable, une vieille horloge sans chiffres. Rayon de soleil. |
+| 10 | `terre-conj-10-foret-subjonctif.png` | La Forêt du Subjonctif | Forêt de grands pins où plusieurs sentiers bifurquent, des lucioles flottent entre les troncs. Soir d'été. |
+| 11 | `terre-conj-11-jardin-participes.png` | Le Jardin des Participes | Jardin de tournesols en été, un arrosoir et un chapeau de paille posés sur un banc. |
+| 12 | `terre-conj-12-cime-saisons.png` | La Cime des Saisons | Montagne dont chaque versant montre une saison différente (fleurs, soleil, feuilles rousses, neige), avec un sommet lumineux. La plus majestueuse des terres, mais accueillante. |
+
+**Les gardiens des terres 1 à 4** (même style que les autres gardiens : animal original, bienveillant, en buste, fond crème uni, carré 1:1) :
+
+| Fichier | Terre | Gardien |
+|---|---|---|
+| `gardien-conj-01-taupe-jardiniere.png` | Verger du Présent | Taupe jardinière aux petites lunettes rondes, tablier vert, tenant une pomme. |
+| `gardien-conj-02-loutre-conteuse.png` | Rivière de l'Imparfait | Loutre conteuse assise, un vieux livre ouvert sur les genoux, l'air rêveur et souriant. |
+| `gardien-conj-03-bouquetin-eclaireur.png` | Colline du Futur | Bouquetin éclaireur aux grandes cornes recourbées, sac à dos et petite longue-vue autour du cou. |
+| `gardien-conj-04-corbeau-aiguilleur.png` | Carrefour é, er, ait | Corbeau aiguilleur malicieux, casquette de chef de gare, une petite lanterne à la patte. |
+
+---
+
 ## 2. Les couvertures des rayons (page d'accueil)
 
 Format **portrait 3:4**. Elles remplaceront les aplats de couleur des 8 couvertures. Le nom du rayon est écrit par le site par-dessus le **tiers bas**, donc **garde le tiers bas calme et simple** (sol, ciel, fond uni). Pas de texte dans l'image.
@@ -205,9 +237,10 @@ Ces cartes serviront aux fiches d'œuvres, quand la bibliothèque sera lancée. 
 |---|---|---|
 | Terres de la route des Sosies | 11 | 1 (terres 2 à 4 d'abord) |
 | Terres et gardiens de la route des Chaînes | 12 + 4 | 1 (terres et gardiens 1 à 4 d'abord) |
+| Terres et gardiens de la route des Saisons | 12 + 4 | 1 (terres et gardiens 1 à 4 d'abord) |
 | Couvertures des rayons | 8 | 2 |
 | Gardiens | 12 | 3 |
 | Objets du jeu | 4 | 4 |
 | Partage et icône | 2 | 4 |
 | Personnages Jules Verne | 4 | plus tard |
-| **Total** | **57** (41 + 16) | |
+| **Total** | **73** (41 + 32) | |

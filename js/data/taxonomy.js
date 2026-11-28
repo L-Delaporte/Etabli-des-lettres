@@ -8,7 +8,8 @@
  */
 window.LETTRES_FAMILIES = {
   homophone: { label: 'Homophones', color: 'homo' },
-  accord: { label: 'Accords et terminaisons', color: 'acc' },
+  accord: { label: 'Accords', color: 'acc' },
+  conjugaison: { label: 'Conjugaison', color: 'conj' },
   usage: { label: "Orthographe d'usage", color: 'usage' },
   accent: { label: 'Accents', color: 'accent' }
 };
@@ -25,5 +26,9 @@ window.LETTRES_TAXONOMY = {
   'acc.pluriel-nom': { label: 'Le pluriel des noms', family: 'accord', astuce: 'pluriel-nom', rayon: 'accords' },
   'acc.adjectif': { label: "L'accord de l'adjectif", family: 'accord', astuce: 'accord-adj', rayon: 'accords' },
   'acc.sujet-verbe': { label: 'Le verbe et son sujet', family: 'accord', astuce: 'sujet-verbe', rayon: 'accords' },
-  'acc.chaine': { label: "La chaîne d'accords", family: 'accord', astuce: 'chaine', rayon: 'accords' }
+  'acc.chaine': { label: "La chaîne d'accords", family: 'accord', astuce: 'chaine', rayon: 'accords' },
+  'conj.present': { label: 'Le présent', family: 'conjugaison', astuce: 'conj-present', rayon: 'conjugaison' },
+  'conj.imparfait': { label: "L'imparfait", family: 'conjugaison', astuce: 'conj-imparfait', rayon: 'conjugaison' },
+  'conj.futur': { label: 'Le futur', family: 'conjugaison', astuce: 'conj-futur', rayon: 'conjugaison' },
+  'conj.e-er': { label: 'é, er, ez ou ait', family: 'conjugaison', astuce: 'e-er', rayon: 'conjugaison' }
 };

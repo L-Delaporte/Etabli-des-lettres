@@ -131,7 +131,7 @@
       if (annotated) return annotated;
       const endings = /(aient|ais|ait|ées|és|ée|é|er|ez)$/;
       const sr = r.replace(endings, ''), sg = g.replace(endings, '');
-      if (sr === sg && sr.length >= 2 && endings.test(r) && endings.test(g)) return 'dict.e-er';
+      if (sr === sg && sr.length >= 2 && endings.test(r) && endings.test(g)) return 'conj.e-er';
       const agree = /(ent|es|nt|s|x|e)$/;
       if (r.replace(agree, '') === g.replace(agree, '') && r.replace(agree, '').length >= 2) return 'dict.accord';
       const single = s => s.replace(/(.)\1+/g, '$1');
@@ -189,7 +189,8 @@
         if (o.op === 'sub') {
           const ref = R[o.i], given = G[o.j], punct = isPunct(ref);
           const ok = same(ref, given);
-          const tag = ok ? null : (punct ? 'dict.ponct' : this.cause(ref, given, tags.get(wordIndex[o.i])));
+          let tag = ok ? null : (punct ? 'dict.ponct' : this.cause(ref, given, tags.get(wordIndex[o.i])));
+          if (tag === 'dict.e-er') tag = 'conj.e-er'; // même règle que la terre é, er, ait : le carnet les cumule
           if (tag) add(tag);
           entries.push({ ref, given, ok, tag, punct });
         } else if (o.op === 'del') {

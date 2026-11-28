@@ -42,7 +42,7 @@ check(tagsOf(SRC, 'Le chevalier a rejoint la forêt. Les enfants chantent et la 
 check(tagsOf(SRC, 'Le chevalier a rejoint la forêt. Les enfants chantent et la fée sourit parce que tout va bien.')[0] === 'dict.ponct', 'virgule oubliée : ponctuation');
 check(tagsOf(SRC, 'le chevalier a rejoint la forêt. Les enfants chantent et la fée sourit, parce que tout va bien.')[0] === 'dict.majuscule', 'majuscule oubliée');
 check(tagsOf(SRC, 'Le chevalier a rejoint la forêt. Les enfants chantent et la fée, parce que tout va bien.').includes('dict.oubli'), 'mot oublié');
-check(tagsOf('Ils vont chanter demain.', 'Ils vont chanté demain.')[0] === 'dict.e-er', 'chanter / chanté : é ou er');
+check(tagsOf('Ils vont chanter demain.', 'Ils vont chanté demain.')[0] === 'conj.e-er', 'chanter / chanté : é ou er');
 check(tagsOf('Les grandes maisons.', 'Les grande maisons.')[0] === 'dict.accord', 'grande : accord deviné');
 check(tagsOf('Une jolie colline.', 'Une jolie coline.')[0] === 'dict.double', 'coline : lettre double');
 check(tagsOf('Il regarde le paysage.', 'Il regarde le péizage.')[0] === 'dict.usage', 'péizage : orthographe du mot');

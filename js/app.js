@@ -400,6 +400,13 @@
         zone.appendChild(h('p', { class: 'feedback ko', text: res.accentOnly
           ? `Presque : c'est juste à un accent près. Il fallait écrire « ${res.expected} ».`
           : `Pas tout à fait : il fallait écrire « ${res.expected} ».` }));
+        // Conjugaison : dire si c'est le radical ou la terminaison qui est faux
+        const hint = !res.accentOnly && window.LettresChecker.conjHint(given, res.expected, item.tag || (window.LETTRES_TAXONOMY && Object.keys(window.LETTRES_TAXONOMY).find(k => window.LETTRES_TAXONOMY[k].astuce === item.astuce)));
+        if (hint) {
+          zone.appendChild(h('p', { class: 'conj-hint' }, hint.part === 'terminaison'
+            ? ['Le radical ', h('b', { text: `« ${hint.radical} »` }), ' est juste : c\'est la terminaison qui ne va pas. Ici, il fallait ', h('b', { text: `-${hint.ending}` }), '.']
+            : ['La terminaison ', h('b', { text: `-${hint.ending}` }), ' est juste, mais le radical change : ', h('b', { text: `« ${hint.radical} »` }), '.']));
+        }
         if (res.diff) {
           zone.appendChild(h('p', { class: 'diff', 'aria-label': `Ta réponse : ${given}` },
             res.diff.map(seg => h('span', { class: seg.op === 'same' ? '' : seg.op, text: seg.s }))));
@@ -528,7 +535,7 @@
     const c = DX.CAUSES[tag] || DX.CAUSES['dict.usage'];
     return { label: c.label, family: c.family, astuce: c.astuce || null, tip: c.tip };
   }
-  const famClass = f => ({ homophone: 'homo', accord: 'acc', usage: 'usage', accent: 'accent', ponct: 'ponct', mot: 'mot' }[f] || 'usage');
+  const famClass = f => ({ homophone: 'homo', accord: 'acc', conjugaison: 'conj', usage: 'usage', accent: 'accent', ponct: 'ponct', mot: 'mot' }[f] || 'usage');
 
   let dicteeLevel = 0;
   function renderDictees() {

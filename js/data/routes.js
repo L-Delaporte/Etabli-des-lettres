@@ -57,7 +57,24 @@ window.LETTRES_RAYONS = [
       { id: 'acc-12', gate: 10000, name: 'La Citadelle des Chaînes', emoji: '🏰', sub: 'tous les accords mélangés' }
     ]
   },
-  { id: 'conjugaison', cover: 'img/rayons/rayon-4', name: 'Conjugaison', route: 'La route des Saisons', color: 'r4', terres: [] },
+  {
+    id: 'conjugaison', cover: 'img/rayons/rayon-4', name: 'Conjugaison', route: 'La route des Saisons', color: 'r4',
+    intro: 'Un verbe conjugué, c\'est un radical qui porte le sens et une terminaison qui dit qui agit et quand. Traverse les saisons, un temps après l\'autre.',
+    terres: [
+      { id: 'conj-1', gate: 0, name: 'Le Verger du Présent', emoji: '🍎', sub: 'je finis, nous commençons, il prend', bank: 'conj-1', inputFrom: 2, gardien: { name: 'La taupe jardinière' } },
+      { id: 'conj-2', gate: 400, name: "La Rivière de l'Imparfait", emoji: '🏞️', sub: 'il jouait, nous criions, ils étaient', bank: 'conj-2', inputFrom: 2, gardien: { name: 'La loutre conteuse' } },
+      { id: 'conj-3', gate: 900, name: 'La Colline du Futur', emoji: '⛰️', sub: 'je chanterai, tu iras, ils viendront', bank: 'conj-3', inputFrom: 2, gardien: { name: 'Le bouquetin éclaireur' } },
+      { id: 'conj-4', gate: 1500, name: 'Le Carrefour é, er, ait', emoji: '🪧', sub: 'il va chanter, il a chanté, il chantait', bank: 'conj-4', inputFrom: 2, gardien: { name: 'Le corbeau aiguilleur' } },
+      { id: 'conj-5', gate: 2200, name: 'Le Pont du Passé composé', emoji: '🌉', sub: 'j\'ai fini, il a pris, nous avons mis' },
+      { id: 'conj-6', gate: 3000, name: 'Le Lac du Conditionnel', emoji: '🛶', sub: 'je chanterai ou je chanterais ?' },
+      { id: 'conj-7', gate: 3900, name: 'Le Phare des Ordres', emoji: '🗼', sub: 'chante, finis, allons-y : l\'impératif' },
+      { id: 'conj-8', gate: 4900, name: 'La Grotte du Passé simple', emoji: '🕯️', sub: 'il marcha, ils prirent, elle vint' },
+      { id: 'conj-9', gate: 6000, name: 'Le Grenier du Plus-que-parfait', emoji: '🧳', sub: 'j\'avais fini, elle était partie' },
+      { id: 'conj-10', gate: 7200, name: 'La Forêt du Subjonctif', emoji: '🌲', sub: 'il faut que je sois, que tu ailles' },
+      { id: 'conj-11', gate: 8500, name: 'Le Jardin des Participes', emoji: '🌻', sub: 'en chantant, une histoire passionnante' },
+      { id: 'conj-12', gate: 10000, name: 'La Cime des Saisons', emoji: '🏔️', sub: 'tous les temps mélangés' }
+    ]
+  },
   { id: 'dictees', cover: 'img/rayons/rayon-5', name: 'Dictées', route: 'La salle d\'écoute', color: 'r7', terres: [] },
   { id: 'vocabulaire', cover: 'img/rayons/rayon-6', name: 'Vocabulaire', route: 'La route des Racines', color: 'r6', terres: [] },
   { id: 'lire', cover: 'img/rayons/rayon-7', name: 'Lire & comprendre', route: 'La route des Indices', color: 'r5', terres: [] },

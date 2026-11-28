@@ -31,6 +31,30 @@ window.LettresChecker = {
     return r !== w ? r : null;
   },
 
+  /** Terminaisons de chaque temps de la route des Saisons, des plus longues aux plus courtes. */
+  ENDINGS: {
+    'conj.present': ['issent', 'issons', 'issez', 'ent', 'ons', 'ez', 'es', 'is', 'it', 'e', 's', 't', 'x'],
+    'conj.imparfait': ['aient', 'ions', 'iez', 'ais', 'ait'],
+    'conj.futur': ['ront', 'rons', 'rez', 'rai', 'ras', 'ra'],
+    'conj.e-er': ['aient', 'ées', 'ais', 'ait', 'ée', 'és', 'er', 'ez', 'é']
+  },
+
+  /**
+   * Où est l'erreur dans un verbe conjugué ? Coupe la réponse en radical + terminaison et compare.
+   * Renvoie { part: 'terminaison' | 'radical', radical, ending } ou null (erreur ailleurs, ou réponse juste).
+   */
+  conjHint(given, expected, tag) {
+    const list = this.ENDINGS[tag];
+    const g = this.normalize(given), e = this.normalize(expected);
+    if (!list || !g || g === e || e.includes(' ')) return null;
+    const ending = list.find(x => e.endsWith(x) && e.length > x.length);
+    if (!ending) return null;
+    const radical = e.slice(0, -ending.length);
+    if (g.startsWith(radical) && g !== e) return { part: 'terminaison', radical, ending };
+    if (g.endsWith(ending) && !g.startsWith(radical)) return { part: 'radical', radical, ending };
+    return null;
+  },
+
   stripAccents(s) {
     return s.normalize('NFD').replace(/[̀-ͯ]/g, '').normalize('NFC');
   },
