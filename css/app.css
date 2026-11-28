@@ -194,6 +194,9 @@ a.rayon:hover { transform: translateY(-3px); }
 .tip-head .h { font: 600 1.3rem var(--serif); }
 .demo { background: var(--surface); border-radius: 12px; padding: 12px 14px; font-size: 1rem; margin: 10px 0; }
 .ok-t { color: var(--green); font-weight: 600; } .ko-t { color: var(--e-homo); font-weight: 600; }
+.ex-result > .recall { text-align: left; max-width: 560px; margin: 10px auto 4px; line-height: 1.55; }
+.recall .q { font-style: italic; }
+.rule-t { color: var(--muted); font-weight: 600; }
 .why { font-size: .95rem; }
 .trap { font-size: .9rem; background: var(--surface); border-radius: 12px; padding: 10px 14px; margin-top: 10px; }
 .levels { display: flex; align-items: center; gap: 8px; margin-top: 14px; font-size: .85rem; color: var(--muted); flex-wrap: wrap; }

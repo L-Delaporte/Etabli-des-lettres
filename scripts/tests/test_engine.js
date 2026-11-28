@@ -100,6 +100,10 @@ const wrong = E => {
   for (let k = 0; k < 20; k++) orders.add(E.prepare(it).options.map(o => o.t).join());
   check(orders.size > 1, 'les choix sont mélangés à l\'affichage');
   check(Math.abs(E.answerCredit(it, false, 0, 0) + 1 / 3) < 1e-9, 'QCM à 4 choix : −1/3 en cas d\'erreur');
+  const b2 = W.LETTRES_BANK['homo-2'];
+  check(b2.filter(i => i.tier === 1).every(i => i.kind === 'mcq' && i.options.length === 4), 'terre 2, palier 1 : QCM mélangé à 4 choix');
+  check(b2.filter(i => i.tier >= 2).every(i => i.kind === 'input'), 'terre 2 : saisie libre dès le palier 2');
+  check(b2.find(i => i.id === 'h2-104').options.every(o => /^[A-Z]/.test(o.t)), 'début de phrase : tous les choix en majuscule');
 }
 
 // 3 quater. Test de positionnement : une série de 3 sans faute = une étoile, arrêt à la première série ratée

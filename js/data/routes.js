@@ -1,6 +1,7 @@
 /**
  * Les rayons (catégories) et leur route des trophées.
  * Chaque terre contient en interne 4 paliers (une étoile chacun). Une terre sans `bank` est en préparation.
+ * inputFrom : premier palier en saisie libre (avant : QCM à 4 choix).
  * gate : trophées de la route nécessaires pour ouvrir la terre (route des trophées).
  * L'ordre des rayons met l'écrit concret d'abord ; la grammaire technique vient en dernier.
  */
@@ -22,8 +23,8 @@ window.LETTRES_RAYONS = [
     id: 'homophones', name: 'Homophones', route: 'La route des Sosies', color: 'r1',
     intro: 'Des mots qui se prononcent pareil mais ne s\'écrivent pas pareil. Démasquez-les, terre après terre.',
     terres: [
-      { id: 'homo-1', gate: 0, name: 'La Clairière des Sosies', emoji: '🌿', sub: 'a / à · et / est', bank: 'homo-1', img: 'img/terres/clairiere-sosies' },
-      { id: 'homo-2', gate: 400, name: 'Le Pont des Jumeaux', emoji: '🌉', sub: 'son / sont · on / ont' },
+      { id: 'homo-1', gate: 0, name: 'La Clairière des Sosies', emoji: '🌿', sub: 'a / à · et / est', bank: 'homo-1', inputFrom: 3, img: 'img/terres/clairiere-sosies' },
+      { id: 'homo-2', gate: 400, name: 'Le Pont des Jumeaux', emoji: '🌉', sub: 'son / sont · on / ont', bank: 'homo-2', inputFrom: 2 },
       { id: 'homo-3', gate: 900, name: 'La Ruelle des Lanternes', emoji: '🏮', sub: 'ou / où · ce / se' },
       { id: 'homo-4', gate: 1500, name: 'Le Cabinet des Clés', emoji: '🗝️', sub: 'la / l\'a / là · leur / leurs' },
       { id: 'homo-5', gate: 2200, name: 'Le Marais des Faux-Amis', emoji: '🌫️', sub: 'ces / ses / c\'est / s\'est / sait' },

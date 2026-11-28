@@ -128,6 +128,9 @@ const nextQ = `document.querySelector('.ex-actions .btn').click(), true`;
     const tr = await ev('LettresStorage.load().user.trophies');
     if (st.stars !== 1) throw new Error('étoiles : ' + st.stars);
     if (!/🏆 93/.test(await ev('document.getElementById("hdrTrophies").textContent'))) throw new Error('en-tête non mis à jour');
+    // Même après une bonne réponse, le rappel de la règle explique pourquoi
+    const recall = await ev('(document.querySelector(".ex-result .recall") || {}).textContent || ""');
+    if (!/^C'est bien « /.test(recall)) throw new Error('rappel de la règle absent après une bonne réponse');
     return `${tr} trophées`;
   });
 

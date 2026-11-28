@@ -76,12 +76,12 @@
     if (f) f.focus();
     return close;
   }
-  /** Phrase avec un trou : [avant] [mot] [après], sans espace après une apostrophe ni avant une virgule ou un point. */
+  /** Phrase avec un trou : [avant] [mot] [après], sans espace après une apostrophe ni avant une virgule, un point ou un trait d'union (« sont-ils »). */
   function sentenceParts(item) {
     const before = item.before || '';
     const after = item.after || '';
     const sep1 = before && !/'$/.test(before) ? ' ' : '';
-    const sep2 = after && !/^[,.]/.test(after) ? ' ' : '';
+    const sep2 = after && !/^[,.\-]/.test(after) ? ' ' : '';
     return { before: before + sep1, after: sep2 + after };
   }
 
@@ -102,22 +102,33 @@
       h('span', { class: 'lv g' + (on >= 3 ? ' on' : ''), text: 'O', title: 'Or' }),
       h('span', { text: next }));
   }
+  /**
+   * Rappel de la règle appliqué à la phrase, après chaque réponse (juste ou fausse) :
+   * « C'est bien a, car on peut dire : La fusée avait quitté la Terre ce matin. »
+   */
+  function ruleRecall(item) {
+    const a = window.LETTRES_ASTUCES[item.astuce];
+    if (!a) return null;
+    const expected = E.correctText(item);
+    const capital = expected.charAt(0) !== expected.charAt(0).toLocaleLowerCase('fr');
+    const like = w => (capital ? w.charAt(0).toLocaleUpperCase('fr') + w.slice(1) : w);
+    const p = sentenceParts(item);
+    const quote = w => h('span', { class: 'q' }, '« ', p.before, h('b', { text: like(w) }), p.after, ' »');
+    const head = h('b', { text: `C'est bien « ${expected} »` });
+    let body;
+    if (expected.toLocaleLowerCase('fr') === a.works) {
+      body = [head, ', car on peut dire : ', quote(a.sub), h('br'), h('span', { class: 'ok-t', text: `✓ « ${a.sub} » marche, donc on écrit « ${expected} ».` })];
+    } else if (a.alt) {
+      body = [head, ', car on peut dire : ', quote(a.alt), h('br'), h('span', { class: 'rule-t', text: `« ${a.sub} » ne marche pas ici, donc on écrit « ${expected} ».` })];
+    } else {
+      body = [head, ', car « ', a.sub, ' » ne marche pas : ', quote(a.sub), h('br'), h('span', { class: 'rule-t', text: `✗ ça ne veut rien dire, donc on écrit « ${expected} ».` })];
+    }
+    return h('div', { class: 'demo recall' }, ...body);
+  }
   /** Carte astuce, appliquée à la phrase de l'élève quand une question est fournie. */
   function astuceCard(id, item) {
     const a = window.LETTRES_ASTUCES[id];
-    let demo = null;
-    if (item) {
-      const expected = E.correctText(item);
-      const works = expected.toLocaleLowerCase('fr') === a.works;
-      const sub = expected === expected.toLocaleUpperCase('fr') && expected !== expected.toLocaleLowerCase('fr')
-        ? a.sub.charAt(0).toLocaleUpperCase('fr') + a.sub.slice(1) : a.sub;
-      demo = h('div', { class: 'demo' },
-        h('span', {}, sentenceParts(item).before, h('b', { text: sub }), sentenceParts(item).after),
-        h('br'),
-        works
-          ? h('span', { class: 'ok-t', text: `✓ ça marche → on écrit « ${expected} »` })
-          : h('span', { class: 'ko-t', text: `✗ impossible → on écrit « ${expected} »` }));
-    }
+    const demo = item ? ruleRecall(item) : null;
     return h('div', { class: 'tip' },
       h('div', { class: 'tip-head' }, h('span', { class: 'badge', 'aria-hidden': 'true', text: '💡' }),
         h('div', {}, h('div', { class: 'k', text: `Carte astuce · ${a.title}` }), h('div', { class: 'h', text: a.test }))),
@@ -343,6 +354,8 @@
       zone.replaceChildren();
       if (res.ok) {
         zone.appendChild(h('p', { class: 'feedback ok' }, 'Bravo !', res.trophies ? h('span', { class: 'gain', text: `+${res.trophies} 🏆` }) : null));
+        const recall = ruleRecall(item);
+        if (recall) zone.appendChild(recall);
       } else {
         zone.appendChild(h('p', { class: 'feedback ko', text: res.accentOnly
           ? `Presque : c'est juste à un accent près. Il fallait écrire « ${res.expected} ».`

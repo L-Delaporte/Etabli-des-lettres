@@ -20,9 +20,11 @@ Object.values(tags).forEach((t, i) => {
 });
 
 const banksUsed = new Set();
+const inputFrom = {};
 W.LETTRES_RAYONS.forEach(r => r.terres.forEach(t => {
   if (!t.bank) return;
   banksUsed.add(t.bank);
+  inputFrom[t.bank] = t.inputFrom || 3;
   if (!W.LETTRES_BANK[t.bank]) errors.push(`terre ${t.id} : banque ${t.bank} introuvable`);
 }));
 
@@ -53,9 +55,12 @@ for (const [bankId, items] of Object.entries(W.LETTRES_BANK)) {
       if (texts.length !== 4) err(it.id, `${texts.length} choix au lieu de 4`);
       if (texts.map(t => t.toLocaleLowerCase('fr')).sort().join('|') !== a.options.slice().sort().join('|')) err(it.id, `options ${texts.join('/')} ≠ sosies de l'astuce ${a.options.join('/')}`);
       if (good.length === 1 && !a.pair.includes(good[0].t.toLocaleLowerCase('fr'))) err(it.id, `la bonne réponse « ${good[0].t} » n'est pas départagée par le test de l'astuce`);
-      if (it.tier >= 3) err(it.id, 'QCM au palier 3 ou 4 : ces paliers se font en saisie libre');
+      if (it.tier >= inputFrom[bankId]) err(it.id, `QCM au palier ${it.tier} : cette terre passe en saisie libre au palier ${inputFrom[bankId]}`);
+      // Une majuscule sur la seule bonne réponse la trahirait
+      if (good.length === 1) { const up = t => t.charAt(0) !== t.charAt(0).toLocaleLowerCase('fr'); if (texts.some(t => up(t) !== up(good[0].t))) err(it.id, 'majuscules différentes entre les choix'); }
     } else if (it.kind === 'input') {
       expected = it.answer;
+      if (it.tier < inputFrom[bankId]) err(it.id, `saisie libre au palier ${it.tier} : cette terre commence en QCM jusqu'au palier ${inputFrom[bankId] - 1}`);
       if (!tags[it.tag]) err(it.id, `étiquette inconnue ${it.tag}`);
       if (!a.pair.includes(String(it.answer).toLocaleLowerCase('fr'))) err(it.id, `réponse « ${it.answer} » hors de l'astuce ${a.pair.join('/')}`);
     } else err(it.id, `type inconnu ${it.kind}`);

@@ -7,6 +7,7 @@
  * sub     : le mot qui remplace la forme verbale quand le test « marche ».
  * works   : la graphie à écrire quand le remplacement marche (l'autre sinon).
  * others  : comment écarter les deux autres sosies.
+ * alt     : (facultatif) le mot qui remplace l'autre graphie (« mon » pour son), pour le rappel après chaque réponse.
  */
 window.LETTRES_ASTUCES = {
   'a-a': {
@@ -27,8 +28,35 @@ window.LETTRES_ASTUCES = {
     pair: ['est', 'et'],
     sub: 'était',
     works: 'est',
+    alt: 'et puis',
     why: '« est » est le verbe être : on peut le mettre à l\'imparfait. « et » relie deux mots ou deux idées : on peut le remplacer par « et puis ».',
     others: '« es » ne va qu\'avec tu (tu es) ; « ai » ne va qu\'avec je (j\'ai).',
     trap: '« C\'est » s\'écrit avec est : « C\'était à toi » marche bien.'
+  },
+  // Terre 2 : son / sont et on / ont n'ont pas 4 vrais sosies. Le QCM du palier 1 mélange les deux paires,
+  // puis l'élève écrit le mot lui-même dès le palier 2.
+  'son-sont': {
+    title: 'son / sont',
+    test: 'Remplace par « étaient ».',
+    options: ['son', 'sont', 'on', 'ont'],
+    pair: ['sont', 'son'],
+    sub: 'étaient',
+    works: 'sont',
+    alt: 'mon',
+    why: '« sont » est le verbe être (ils sont) : on peut le mettre à l\'imparfait. « son » veut dire « le sien » : on peut le remplacer par « mon ».',
+    others: '« on » et « ont » n\'ont pas le son « s » du début : ils ne vont pas dans cette phrase.',
+    trap: '« son ombre », « son amie » : devant un mot féminin qui commence par une voyelle, on écrit aussi « son ». Le test « mon » marche : « mon ombre ».'
+  },
+  'on-ont': {
+    title: 'on / ont',
+    test: 'Remplace par « avaient ».',
+    options: ['son', 'sont', 'on', 'ont'],
+    pair: ['ont', 'on'],
+    sub: 'avaient',
+    works: 'ont',
+    alt: 'il',
+    why: '« ont » est le verbe avoir (ils ont) : on peut le mettre à l\'imparfait. « on » désigne quelqu\'un : on peut le remplacer par « il ».',
+    others: '« son » et « sont » commencent par le son « s » : ils ne vont pas dans cette phrase.',
+    trap: '« Mes amis et moi, on adore… » : même si « on » parle de plusieurs personnes, il s\'écrit sans t. Et « on a » ne prend jamais de t non plus.'
   }
 };

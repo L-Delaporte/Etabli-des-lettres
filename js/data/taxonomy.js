@@ -15,5 +15,7 @@ window.LETTRES_FAMILIES = {
 
 window.LETTRES_TAXONOMY = {
   'homo.a-a': { label: 'a / à', family: 'homophone', astuce: 'a-a', rayon: 'homophones' },
-  'homo.et-est': { label: 'et / est', family: 'homophone', astuce: 'et-est', rayon: 'homophones' }
+  'homo.et-est': { label: 'et / est', family: 'homophone', astuce: 'et-est', rayon: 'homophones' },
+  'homo.son-sont': { label: 'son / sont', family: 'homophone', astuce: 'son-sont', rayon: 'homophones' },
+  'homo.on-ont': { label: 'on / ont', family: 'homophone', astuce: 'on-ont', rayon: 'homophones' }
 };

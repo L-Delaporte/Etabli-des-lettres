@@ -35,6 +35,9 @@ Homme d'une cinquantaine d'années, port noble et mystérieux, barbe sombre tail
 ### `terre-clairiere-sosies.png` — La Clairière des Sosies
 Clairière enchantée vue de loin, deux arbres jumeaux presque identiques qui se font face, des lettres-feuilles qui virevoltent (formes de lettres abstraites, illisibles). Ambiance matin doré. Format carré 1:1, sans personnage.
 
+### `terre-pont-jumeaux.png` — Le Pont des Jumeaux
+Vieux pont de pierre à deux arches identiques au-dessus d'une rivière calme, deux lanternes jumelles à chaque extrémité, des lettres-feuilles qui flottent au fil de l'eau (formes abstraites, illisibles). Ambiance fin d'après-midi, lumière chaude. Format carré 1:1, sans personnage.
+
 ### `terre-marais-faux-amis.png` — Le Marais des Faux-Amis
 Marais brumeux et poétique, passerelles en bois, reflets trompeurs dans l'eau qui ne correspondent pas exactement aux objets (une lanterne et son reflet légèrement différent). Ambiance mystérieuse mais douce. Format carré 1:1, sans personnage.
 

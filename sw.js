@@ -7,7 +7,7 @@
  *
  * NE PAS éditer à la main la liste ci-dessous ni CACHE_NAME : lancer `node scripts/build_versions.js`.
  */
-const CACHE_NAME = 'etabli-lettres-d22a8007d2';
+const CACHE_NAME = 'etabli-lettres-7befb91ad0';
 const RUNTIME_CACHE = 'etabli-lettres-ressources';
 
 // @precache-start
@@ -17,15 +17,16 @@ const PRECACHE_URLS = [
   './manifest.json',
   './js/theme.js?v=0fde5eecf4',
   './css/fonts.css?v=02a9e537e6',
-  './css/app.css?v=d90a4e6607',
-  './js/data/taxonomy.js?v=f34713dd58',
-  './js/data/astuces.js?v=ff6f60aaa6',
-  './js/data/routes.js?v=effb8accb9',
+  './css/app.css?v=c59fe4874e',
+  './js/data/taxonomy.js?v=6e71fbfb37',
+  './js/data/astuces.js?v=86d0680bc9',
+  './js/data/routes.js?v=a3f487a4bb',
   './js/data/bank_homo1.js?v=28d4379951',
+  './js/data/bank_homo2.js?v=a48a0c44d3',
   './js/checker.js?v=c574ad4e62',
   './js/storage.js?v=4e0b8f0e42',
   './js/engine.js?v=d328bdeaab',
-  './js/app.js?v=16639b4835',
+  './js/app.js?v=6fd8066ae2',
   './img/logo.svg',
   './img/terres/clairiere-sosies-mini.webp',
   './fonts/fraunces-italic-latin.woff2',
