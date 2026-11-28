@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L'Établi des Lettres — maquette moderne</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #faf6f0;
+  --bg-2: #f3ece1;
+  --surface: #ffffff;
+  --ink: #1f1a15;
+  --muted: #6e6458;
+  --line: #ebe2d4;
+  --accent: #c4532d;
+  --accent-ink: #ffffff;
+  --accent-soft: #f8e4da;
+  --green: #2f6b4f;
+  --green-soft: #e1efe7;
+  --gold: #c89b3c;
+  --gold-soft: #f6ecd2;
+  --shadow: 0 1px 2px rgba(31,26,21,.05), 0 8px 24px rgba(31,26,21,.07);
+  --cover-shadow: 0 2px 4px rgba(0,0,0,.12), 0 12px 24px rgba(31,26,21,.16);
+  --e-homo: #d0472b; --e-acc: #2f6db5; --e-usage: #8a52c4; --e-accent: #b8860b;
+  --radius: 16px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #14120f; --bg-2: #1c1915; --surface: #211d18; --ink: #f4eee5; --muted: #a99e90; --line: #332d25;
+    --accent: #ec8a64; --accent-ink: #1b120d; --accent-soft: #3a2419; --green: #7cc7a0; --green-soft: #1d3127;
+    --gold: #e2bc62; --gold-soft: #3a301a;
+    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.35);
+    --cover-shadow: 0 2px 4px rgba(0,0,0,.4), 0 12px 24px rgba(0,0,0,.45);
+    --e-homo: #f08a70; --e-acc: #86b4f0; --e-usage: #c6a2f0; --e-accent: #e8c15a;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #14120f; --bg-2: #1c1915; --surface: #211d18; --ink: #f4eee5; --muted: #a99e90; --line: #332d25;
+  --accent: #ec8a64; --accent-ink: #1b120d; --accent-soft: #3a2419; --green: #7cc7a0; --green-soft: #1d3127;
+  --gold: #e2bc62; --gold-soft: #3a301a;
+  --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.35);
+  --cover-shadow: 0 2px 4px rgba(0,0,0,.4), 0 12px 24px rgba(0,0,0,.45);
+  --e-homo: #f08a70; --e-acc: #86b4f0; --e-usage: #c6a2f0; --e-accent: #e8c15a;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 Inter, system-ui, sans-serif; }
+h1, h2, h3, .serif { font-family: Fraunces, Georgia, serif; font-weight: 600; letter-spacing: -.01em; line-height: 1.15; margin: 0 0 .4em; }
+h1 { font-size: clamp(2rem, 4.2vw, 3.1rem); }
+h2 { font-size: 1.8rem; }
+h3 { font-size: 1.2rem; }
+p { margin: 0 0 .8em; }
+.muted { color: var(--muted); }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+.eyebrow { font-size: .78rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; }
+
+/* Header */
+header { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 86%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+header .wrap { display: flex; align-items: center; gap: 18px; height: 64px; }
+.logo { display: flex; align-items: center; gap: 10px; font-family: Fraunces, serif; font-weight: 700; font-size: 1.2rem; white-space: nowrap; }
+.logo .mark { width: 32px; height: 32px; border-radius: 9px; background: var(--accent); color: var(--accent-ink); display: grid; place-items: center; font-size: 1.05rem; font-style: italic; }
+nav.tabs { display: flex; gap: 4px; margin-left: 8px; overflow-x: auto; scrollbar-width: none; }
+nav.tabs button { font: 500 .92rem Inter, sans-serif; color: var(--muted); background: none; border: 0; padding: 8px 12px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
+nav.tabs button .ic { display: none; }
+nav.tabs button[aria-selected="true"] { background: var(--ink); color: var(--bg); }
+.hdr-right { margin-left: auto; display: flex; gap: 8px; align-items: center; }
+.chip-stat { display: inline-flex; align-items: center; gap: 6px; background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; font-weight: 600; font-size: .9rem; white-space: nowrap; }
+.icon-btn { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; font-size: 1rem; }
+
+main { padding: 32px 0 110px; }
+.screen { display: none; } .screen.on { display: block; }
+
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 22px; }
+.btn { font: 600 .95rem Inter, sans-serif; border-radius: 999px; padding: 10px 18px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; }
+.btn:hover { border-color: var(--ink); }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.btn.dark { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+.btn.sm { padding: 6px 12px; font-size: .85rem; }
+.tag { display: inline-block; font-size: .78rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; background: var(--bg-2); color: var(--muted); }
+.note { font-size: .88rem; color: var(--muted); border: 1px dashed var(--line); border-radius: 12px; padding: 10px 14px; margin-top: 18px; }
+.section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 40px 0 14px; }
+.section-head a { font-size: .9rem; font-weight: 600; color: var(--accent); text-decoration: none; }
+
+/* Hero */
+.hero { display: grid; grid-template-columns: 1.25fr 1fr; gap: 28px; align-items: stretch; }
+.hero .lead { font-size: 1.1rem; color: var(--muted); max-width: 52ch; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.quote { background: var(--ink); color: var(--bg); border-radius: var(--radius); padding: 26px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: var(--shadow); }
+.quote .eyebrow { color: var(--gold); }
+.quote blockquote { margin: 0 0 16px; font: italic 500 1.5rem/1.3 Fraunces, serif; }
+.quote .opts { display: flex; flex-wrap: wrap; gap: 8px; }
+.quote .opts button { background: transparent; color: inherit; border: 1px solid color-mix(in srgb, var(--bg) 35%, transparent); border-radius: 999px; padding: 7px 14px; font: 500 .9rem Inter, sans-serif; cursor: pointer; }
+
+/* Catégories : couvertures */
+.rayons { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.rayon { position: relative; border-radius: 14px; padding: 18px 16px 16px; min-height: 170px; color: #fff; display: flex; flex-direction: column; justify-content: space-between; box-shadow: var(--cover-shadow); overflow: hidden; cursor: pointer; transition: transform .15s; }
+.rayon:hover { transform: translateY(-3px); }
+.rayon::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 10px; background: rgba(0,0,0,.18); }
+.rayon .rn { font: 600 1.3rem/1.15 Fraunces, serif; }
+.rayon .rs { font-size: .82rem; opacity: .85; }
+.rayon .prog { height: 6px; border-radius: 999px; background: rgba(255,255,255,.25); overflow: hidden; margin-top: 10px; }
+.rayon .prog i { display: block; height: 100%; background: #fff; }
+.rayon .foot { display: flex; justify-content: space-between; font-size: .8rem; font-weight: 600; margin-top: 6px; }
+.r1 { background: #b8462a; } .r2 { background: #2f5f8a; } .r3 { background: #2f6b4f; } .r4 { background: #8a6a2a; }
+.r5 { background: #5b3f7a; } .r6 { background: #24646b; } .r7 { background: #9a3d55; } .r8 { background: #4a4540; }
+.rayon.locked { filter: saturate(.3); opacity: .75; }
+
+/* Lacunes */
+.gaps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.gap { display: flex; gap: 12px; align-items: flex-start; }
+.gap .bar { width: 4px; align-self: stretch; border-radius: 4px; }
+.gap b { display: block; }
+
+/* Vitrine : couvertures de face */
+.covers { display: flex; gap: 18px; overflow-x: auto; padding: 4px 2px 18px; scrollbar-width: thin; }
+.cv { flex: none; width: 132px; }
+.cv .c { aspect-ratio: 2/3; border-radius: 4px 10px 10px 4px; box-shadow: var(--cover-shadow); padding: 12px; color: #fff; display: flex; flex-direction: column; justify-content: space-between; position: relative; overflow: hidden; }
+.cv .c::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 6px; background: rgba(0,0,0,.2); }
+.cv .c .ct { font: 600 1rem/1.15 Fraunces, serif; }
+.cv .c .ca { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; opacity: .85; }
+.cv .t { font-weight: 600; font-size: .9rem; margin-top: 10px; line-height: 1.3; }
+.cv .a { font-size: .82rem; color: var(--muted); }
+
+/* Route */
+.route-top { display: grid; grid-template-columns: 1fr 320px; gap: 24px; align-items: end; margin-bottom: 26px; }
+.meter { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; }
+.meter .row { display: flex; justify-content: space-between; font-size: .9rem; margin-bottom: 8px; }
+.meter .track { height: 10px; border-radius: 999px; background: var(--bg-2); overflow: hidden; }
+.meter .track i { display: block; height: 100%; width: 69%; background: linear-gradient(90deg, var(--gold), var(--accent)); border-radius: 999px; }
+.road { position: relative; padding-left: 38px; }
+.road::before { content: ""; position: absolute; left: 17px; top: 10px; bottom: 10px; width: 3px; background: var(--line); border-radius: 3px; }
+.road::after { content: ""; position: absolute; left: 17px; top: 10px; height: 52%; width: 3px; background: var(--green); border-radius: 3px; }
+.stop { position: relative; margin-bottom: 14px; }
+.stop .node { position: absolute; left: -38px; top: 18px; width: 37px; height: 37px; border-radius: 50%; display: grid; place-items: center; background: var(--surface); border: 3px solid var(--line); font-size: .95rem; z-index: 1; }
+.stop.done .node { background: var(--green); border-color: var(--green); color: #fff; }
+.stop.current .node { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); box-shadow: 0 0 0 6px var(--accent-soft); }
+.stop .card { display: flex; gap: 16px; align-items: center; padding: 14px 18px; }
+.stop .emb { flex: none; width: 52px; height: 52px; border-radius: 14px; display: grid; place-items: center; font-size: 1.5rem; background: var(--bg-2); }
+.stop.current .card { border-color: var(--accent); }
+.stop.locked { opacity: .55; }
+.stop .nm { font: 600 1.15rem Fraunces, serif; }
+.stop .sub { font-size: .88rem; color: var(--muted); }
+.stop .stars { font-size: .85rem; letter-spacing: 2px; color: var(--gold); }
+.stop .right { margin-left: auto; text-align: right; flex: none; }
+.reward { display: inline-flex; align-items: center; gap: 6px; font-size: .8rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; background: var(--gold-soft); color: color-mix(in srgb, var(--gold) 70%, var(--ink)); }
+
+/* Exercice */
+.ex { max-width: 760px; margin: 0 auto; }
+.ex-top { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+.ex-top .track { flex: 1; height: 8px; border-radius: 999px; background: var(--bg-2); overflow: hidden; }
+.ex-top .track i { display: block; height: 100%; width: 62%; background: var(--green); }
+.sentence { font: 500 1.6rem/1.45 Fraunces, serif; text-align: center; margin: 14px 0 22px; }
+.blank { display: inline-block; min-width: 48px; border-bottom: 3px solid var(--accent); color: var(--accent); }
+.choice-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; max-width: 360px; margin: 0 auto 18px; }
+.choice { font: 600 1.4rem Fraunces, serif; padding: 14px; border-radius: 14px; border: 2px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; }
+.choice.wrong { border-color: var(--e-homo); background: color-mix(in srgb, var(--e-homo) 10%, var(--surface)); }
+.choice.right { border-color: var(--green); background: var(--green-soft); }
+.tip { border-radius: var(--radius); background: var(--gold-soft); border: 1px solid color-mix(in srgb, var(--gold) 45%, transparent); padding: 20px; }
+.tip-head { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.tip-head .badge { width: 38px; height: 38px; border-radius: 12px; background: var(--gold); color: #1f1a15; display: grid; place-items: center; font-size: 1.1rem; }
+.tip-head .k { font-size: .76rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: color-mix(in srgb, var(--gold) 60%, var(--ink)); }
+.tip-head .h { font: 600 1.3rem Fraunces, serif; }
+.demo { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 12px 0; }
+.demo div { background: var(--surface); border-radius: 12px; padding: 12px 14px; font-size: .95rem; }
+.ok { color: var(--green); font-weight: 600; } .ko { color: var(--e-homo); font-weight: 600; }
+.why { font-size: .95rem; }
+.trap { font-size: .9rem; background: var(--surface); border-radius: 12px; padding: 10px 14px; margin-top: 10px; }
+.levels { display: flex; align-items: center; gap: 8px; margin-top: 14px; font-size: .85rem; color: var(--muted); }
+.lv { width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; font-size: .7rem; font-weight: 700; color: #fff; }
+.lv.b { background: #b07a4a; } .lv.s { background: #aab0b6; opacity: .35; } .lv.g { background: #d6aa3c; opacity: .35; }
+
+/* Dictée */
+.dict { display: grid; grid-template-columns: 1.45fr 1fr; gap: 20px; }
+.player { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-bottom: 16px; }
+.play { width: 52px; height: 52px; border-radius: 50%; border: 0; background: var(--accent); color: var(--accent-ink); font-size: 1.2rem; cursor: pointer; box-shadow: var(--shadow); }
+.seg { display: inline-flex; background: var(--bg-2); border-radius: 999px; padding: 4px; gap: 2px; flex-wrap: wrap; }
+.seg button { border: 0; background: transparent; color: var(--muted); font: 500 .88rem Inter, sans-serif; padding: 6px 12px; border-radius: 999px; cursor: pointer; }
+.seg button[aria-pressed="true"] { background: var(--surface); color: var(--ink); box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+.copy { font: 400 1.18rem/2.1 Fraunces, serif; }
+.f { position: relative; text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 5px; cursor: pointer; }
+.f .fix { position: absolute; left: 0; top: -1.05em; font: 600 .74rem Inter, sans-serif; white-space: nowrap; padding: 0 6px; border-radius: 999px; line-height: 1.6; }
+.f.homo { text-decoration-color: var(--e-homo); } .f.homo .fix { background: var(--e-homo); color: #fff; }
+.f.acc { text-decoration-color: var(--e-acc); } .f.acc .fix { background: var(--e-acc); color: #fff; }
+.f.accent { text-decoration-color: var(--e-accent); } .f.accent .fix { background: var(--e-accent); color: #1f1a15; }
+.legend { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 14px; font-size: .82rem; color: var(--muted); }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.score { display: flex; align-items: center; gap: 16px; margin-bottom: 14px; }
+.ring { width: 78px; height: 78px; border-radius: 50%; background: conic-gradient(var(--green) 0 92%, var(--bg-2) 0); display: grid; place-items: center; flex: none; }
+.ring span { width: 60px; height: 60px; border-radius: 50%; background: var(--surface); display: grid; place-items: center; font: 700 1.1rem Fraunces, serif; }
+.cause { display: flex; align-items: center; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: .92rem; }
+.cause .dot { width: 10px; height: 10px; border-radius: 3px; }
+.cause b { margin-left: auto; }
+.focus { background: var(--bg-2); border-radius: 12px; padding: 14px; margin-top: 14px; font-size: .92rem; }
+
+/* Œuvre */
+.work { display: grid; grid-template-columns: 220px 1fr; gap: 32px; align-items: start; }
+.big-cover { aspect-ratio: 2/3; border-radius: 6px 14px 14px 6px; background: linear-gradient(160deg, #2f5f8a, #173450); color: #fff; padding: 20px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: var(--cover-shadow); position: relative; overflow: hidden; }
+.big-cover::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 10px; background: rgba(0,0,0,.2); }
+.big-cover .ct { font: 600 1.45rem/1.15 Fraunces, serif; }
+.big-cover svg { opacity: .8; }
+.facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 16px 0; }
+.fact { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
+.fact small { display: block; color: var(--muted); font-size: .75rem; }
+.fact b { font-size: .95rem; }
+.steps { display: flex; gap: 6px; margin: 26px 0 16px; overflow-x: auto; scrollbar-width: none; }
+.steps button { border: 1px solid var(--line); background: var(--surface); color: var(--muted); font: 600 .9rem Inter, sans-serif; padding: 9px 16px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
+.steps button[aria-selected="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.pane { display: none; } .pane.on { display: block; }
+.people { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 12px; }
+.person { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.person .pic { height: 130px; display: grid; place-items: end center; background: linear-gradient(180deg, var(--bg-2), color-mix(in srgb, var(--accent) 18%, var(--bg-2))); }
+.person .bd { padding: 12px 14px; font-size: .9rem; }
+.person .nm { font: 600 1.1rem Fraunces, serif; }
+.person .al { font-size: .82rem; color: var(--accent); font-weight: 600; margin-bottom: 4px; }
+.recos { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.reco-col h3 { display: flex; align-items: center; gap: 8px; }
+.reco { display: flex; gap: 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px; margin-bottom: 10px; }
+.reco .mini { flex: none; width: 46px; aspect-ratio: 2/3; border-radius: 2px 6px 6px 2px; box-shadow: var(--cover-shadow); }
+.reco b { display: block; font-family: Fraunces, serif; font-weight: 600; }
+.reco span { font-size: .88rem; color: var(--muted); }
+
+/* Bibliothèque */
+.lib-top { display: flex; justify-content: space-between; align-items: end; flex-wrap: wrap; gap: 14px; margin-bottom: 20px; }
+.kpis { display: flex; gap: 10px; flex-wrap: wrap; }
+.kpi { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 10px 16px; min-width: 96px; }
+.kpi b { display: block; font: 700 1.5rem Fraunces, serif; }
+.kpi small { color: var(--muted); }
+.shelf { background: var(--bg-2); border-radius: var(--radius); padding: 22px 20px 0; margin-bottom: 26px; }
+.shelf .covers { padding-bottom: 0; }
+.shelf::after { content: ""; display: block; height: 12px; margin: 0 -20px; border-radius: 0 0 var(--radius) var(--radius); background: color-mix(in srgb, var(--ink) 12%, var(--bg-2)); }
+.shelf .cv { width: 104px; padding-bottom: 14px; }
+.shelf .cv .stars { color: var(--gold); font-size: .78rem; letter-spacing: 1px; margin-top: 6px; }
+.review { display: grid; grid-template-columns: 64px 1fr; gap: 16px; }
+.exl { width: 64px; height: 64px; border-radius: 50%; border: 2px solid var(--accent); color: var(--accent); display: grid; place-items: center; text-align: center; font: 600 .62rem/1.2 Inter, sans-serif; letter-spacing: .08em; }
+.timeline { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+.cent { border-radius: 12px; padding: 12px; background: var(--surface); border: 1px solid var(--line); font-size: .85rem; }
+.cent b { display: block; font: 600 1.05rem Fraunces, serif; }
+.cent.has { background: var(--green-soft); border-color: transparent; }
+.badges { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+.bdg { display: flex; align-items: center; gap: 8px; background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px 6px 6px; font-size: .88rem; font-weight: 600; }
+.bdg i { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font-style: normal; background: var(--gold-soft); }
+.bdg.off { opacity: .5; }
+
+footer { color: var(--muted); font-size: .85rem; padding: 0 0 30px; }
+
+/* Mobile : barre d'onglets en bas */
+@media (max-width: 820px) {
+  .hero, .dict, .recos, .work, .route-top { grid-template-columns: 1fr; }
+  .rayons { grid-template-columns: repeat(2, 1fr); }
+  .gaps { grid-template-columns: 1fr; }
+  .people { grid-template-columns: repeat(2, 1fr); }
+  .facts { grid-template-columns: repeat(2, 1fr); }
+  .timeline { grid-template-columns: repeat(3, 1fr); }
+  .work .big-cover { width: 170px; }
+  .logo span.txt { font-size: 1.05rem; }
+  .chip-stat.x { display: none; }
+  header { backdrop-filter: none; background: var(--bg); }
+  nav.tabs {
+    position: fixed; left: 0; right: 0; bottom: 0; margin: 0; z-index: 20; justify-content: space-around;
+    background: var(--surface); border-top: 1px solid var(--line); padding: 6px 4px calc(6px + env(safe-area-inset-bottom));
+  }
+  nav.tabs button { display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: .68rem; padding: 6px 4px; border-radius: 10px; flex: 1; min-width: 0; }
+  nav.tabs button .ic { display: block; font-size: 1.15rem; }
+  nav.tabs button[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); }
+  .sentence { font-size: 1.3rem; }
+  .demo { grid-template-columns: 1fr; }
+  .stop .right { display: none; }
+}
+@media (max-width: 400px) {
+  .rayon { min-height: 150px; padding: 14px 12px 12px; }
+  .rayon .rn { font-size: 1.1rem; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="logo"><span class="mark">L</span><span class="txt">L'Établi des Lettres</span></div>
+    <nav class="tabs" role="tablist" aria-label="Écrans de la maquette">
+      <button role="tab" aria-selected="true" data-screen="accueil"><span class="ic">⌂</span>Librairie</button>
+      <button role="tab" aria-selected="false" data-screen="route"><span class="ic">🏆</span>Ma route</button>
+      <button role="tab" aria-selected="false" data-screen="exercice"><span class="ic">✎</span>Exercice</button>
+      <button role="tab" aria-selected="false" data-screen="dictee"><span class="ic">🎧</span>Dictée</button>
+      <button role="tab" aria-selected="false" data-screen="oeuvre"><span class="ic">📖</span>Œuvre</button>
+      <button role="tab" aria-selected="false" data-screen="biblio"><span class="ic">📚</span>Étagère</button>
+    </nav>
+    <div class="hdr-right">
+      <span class="chip-stat">🏆 1 240</span>
+      <span class="chip-stat x">🔥 6 j</span>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Changer de thème">◐</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<!-- ACCUEIL -->
+<section class="screen on" id="accueil">
+  <div class="hero">
+    <div>
+      <div class="eyebrow">Votre librairie d'écriture</div>
+      <h1>Écrire sans fautes,<br>lire avec plaisir.</h1>
+      <p class="lead">Des routes à parcourir pour ne plus confondre <em>a</em> et <em>à</em>, des astuces à collectionner, et des centaines de livres choisis pour donner envie de lire.</p>
+      <div class="hero-actions">
+        <button class="btn primary" type="button" data-go="route">Reprendre ma route</button>
+        <button class="btn" type="button" data-go="oeuvre">Explorer les rayons</button>
+      </div>
+    </div>
+    <div class="quote">
+      <div>
+        <div class="eyebrow">Citation du jour</div>
+        <blockquote>« Ceux qui vivent, ce sont ceux qui luttent. »</blockquote>
+      </div>
+      <div>
+        <p style="font-size:.9rem;opacity:.8;margin-bottom:10px">Qui l'a écrite ?</p>
+        <div class="opts"><button type="button">Victor Hugo</button><button type="button">Molière</button><button type="button">Jules Verne</button></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-head"><h2>Les rayons</h2><a href="#">Tout voir →</a></div>
+  <div class="rayons">
+    <div class="rayon r1" data-go="route"><div><div class="rs">Rayon 1</div><div class="rn">Homophones</div></div><div><div class="prog"><i style="width:62%"></i></div><div class="foot"><span>Terre 5 / 12</span><span>🏆 412</span></div></div></div>
+    <div class="rayon r2"><div><div class="rs">Rayon 2</div><div class="rn">Orthographe d'usage</div></div><div><div class="prog"><i style="width:30%"></i></div><div class="foot"><span>Terre 3 / 14</span><span>🏆 220</span></div></div></div>
+    <div class="rayon r3"><div><div class="rs">Rayon 3</div><div class="rn">Accords</div></div><div><div class="prog"><i style="width:14%"></i></div><div class="foot"><span>Terre 2 / 13</span><span>🏆 130</span></div></div></div>
+    <div class="rayon r4"><div><div class="rs">Rayon 4</div><div class="rn">Conjugaison</div></div><div><div class="prog"><i style="width:40%"></i></div><div class="foot"><span>Terre 4 / 12</span><span>🏆 268</span></div></div></div>
+    <div class="rayon r7"><div><div class="rs">Rayon 5</div><div class="rn">Dictées</div></div><div><div class="prog"><i style="width:25%"></i></div><div class="foot"><span>12 réalisées</span><span>🏆 150</span></div></div></div>
+    <div class="rayon r6"><div><div class="rs">Rayon 6</div><div class="rn">Vocabulaire</div></div><div><div class="prog"><i style="width:6%"></i></div><div class="foot"><span>Terre 1 / 12</span><span>🏆 40</span></div></div></div>
+    <div class="rayon r5"><div><div class="rs">Rayon 7</div><div class="rn">Lire &amp; comprendre</div></div><div><div class="prog"><i style="width:4%"></i></div><div class="foot"><span>Terre 1 / 10</span><span>🏆 20</span></div></div></div>
+    <div class="rayon r8 locked"><div><div class="rs">Rayon 8 · 🔒</div><div class="rn">Grammaire</div></div><div><div class="foot"><span>Se débloque plus loin</span></div></div></div>
+  </div>
+
+  <div class="section-head"><h2>Mes points à travailler</h2><span class="muted" style="font-size:.88rem">repérés dans toutes vos activités</span></div>
+  <div class="gaps">
+    <div class="card gap"><span class="bar" style="background:var(--e-acc)"></span><div><b>Verbe loin de son sujet</b><span class="muted" style="font-size:.88rem">4 fautes, dont 2 en dictée</span><div style="margin-top:10px"><button class="btn sm dark" type="button">Quête · 8 phrases</button></div></div></div>
+    <div class="card gap"><span class="bar" style="background:var(--e-homo)"></span><div><b>ces / ses</b><span class="muted" style="font-size:.88rem">3 fautes, rayon Vocabulaire</span><div style="margin-top:10px"><button class="btn sm dark" type="button">Quête · 6 phrases</button></div></div></div>
+    <div class="card gap"><span class="bar" style="background:var(--e-usage)"></span><div><b>Doubles consonnes</b><span class="muted" style="font-size:.88rem">à surveiller · 2 fautes</span></div></div>
+  </div>
+
+  <div class="section-head"><h2>Coups de cœur du libraire</h2><a href="#">Toute la sélection →</a></div>
+  <div class="covers">
+    <div class="cv" data-go="oeuvre"><div class="c" style="background:linear-gradient(160deg,#2f5f8a,#173450)"><span class="ca">Jules Verne</span><span class="ct">Vingt mille lieues sous les mers</span></div><div class="t">Vingt mille lieues sous les mers</div><div class="a">Aventure · dès 12 ans</div></div>
+    <div class="cv"><div class="c" style="background:linear-gradient(160deg,#b8462a,#6e2414)"><span class="ca">R. L. Stevenson</span><span class="ct">L'Île au trésor</span></div><div class="t">L'Île au trésor</div><div class="a">Pirates · dès 11 ans</div></div>
+    <div class="cv"><div class="c" style="background:linear-gradient(160deg,#2f6b4f,#163626)"><span class="ca">J. R. R. Tolkien</span><span class="ct">Le Hobbit</span></div><div class="t">Le Hobbit</div><div class="a">Imaginaire · dès 11 ans</div></div>
+    <div class="cv"><div class="c" style="background:linear-gradient(160deg,#8a6a2a,#4a3712)"><span class="ca">Jack London</span><span class="ct">Croc-Blanc</span></div><div class="t">Croc-Blanc</div><div class="a">Nature · dès 12 ans</div></div>
+    <div class="cv"><div class="c" style="background:linear-gradient(160deg,#9a3d55,#561f2f)"><span class="ca">Alexandre Dumas</span><span class="ct">Les Trois Mousquetaires</span></div><div class="t">Les Trois Mousquetaires</div><div class="a">Cape et épée · dès 13 ans</div></div>
+    <div class="cv"><div class="c" style="background:linear-gradient(160deg,#5b3f7a,#2f1f42)"><span class="ca">Michael Ende</span><span class="ct">Momo</span></div><div class="t">Momo</div><div class="a">Conte · dès 10 ans</div></div>
+    <div class="cv"><div class="c" style="background:linear-gradient(160deg,#4a4540,#24211e)"><span class="ca">Léon Tolstoï</span><span class="ct">Guerre et Paix</span></div><div class="t">Guerre et Paix</div><div class="a">Grand roman · 16 ans +</div></div>
+  </div>
+</section>
+
+<!-- ROUTE -->
+<section class="screen" id="route">
+  <div class="route-top">
+    <div>
+      <div class="eyebrow">Rayon des homophones</div>
+      <h2>La route des Sosies</h2>
+      <p class="muted" style="margin:0">Des mots qui se prononcent pareil mais ne s'écrivent pas pareil. Démasquez-les, terre après terre.</p>
+    </div>
+    <div class="meter">
+      <div class="row"><b>🏆 412 trophées</b><span class="muted">Terre 6 à 600</span></div>
+      <div class="track"><i></i></div>
+    </div>
+  </div>
+
+  <div class="road">
+    <div class="stop done"><div class="node">✓</div><div class="card"><div class="emb">🌿</div><div><div class="nm">La Clairière des Sosies</div><div class="sub">a / à · et / est</div></div><div class="right"><div class="stars">★★★★★★</div><span class="reward">3 astuces</span></div></div></div>
+    <div class="stop done"><div class="node">✓</div><div class="card"><div class="emb">🌉</div><div><div class="nm">Le Pont des Jumeaux</div><div class="sub">son / sont · on / ont</div></div><div class="right"><div class="stars">★★★★★★</div></div></div></div>
+    <div class="stop done"><div class="node">✓</div><div class="card"><div class="emb">🏮</div><div><div class="nm">La Ruelle des Lanternes</div><div class="sub">ou / où · ce / se</div></div><div class="right"><div class="stars">★★★★★★</div><span class="reward">🎁 coffre ouvert</span></div></div></div>
+    <div class="stop done"><div class="node">✓</div><div class="card"><div class="emb">🗝️</div><div><div class="nm">Le Cabinet des Clés</div><div class="sub">la / l'a / là · leur / leurs</div></div><div class="right"><div class="stars">★★★★★★</div></div></div></div>
+    <div class="stop current"><div class="node">5</div><div class="card"><div class="emb">🌫️</div><div><div class="nm">Le Marais des Faux-Amis</div><div class="sub">ces / ses / c'est / s'est / sait</div><button class="btn sm primary" type="button" data-go="exercice" style="margin-top:8px">Continuer</button></div><div class="right"><div class="stars">★★★★<span style="opacity:.3">★★</span></div><span class="reward">🎁 coffre au bout</span></div></div></div>
+    <div class="stop locked"><div class="node">6</div><div class="card"><div class="emb">🕰️</div><div><div class="nm">L'Horloge du Plus-Tôt</div><div class="sub">plus tôt / plutôt · quand / quant</div></div><div class="right"><span class="reward">🛡️ gardien</span></div></div></div>
+    <div class="stop locked"><div class="node">7</div><div class="card"><div class="emb">🎭</div><div><div class="nm">Le Théâtre des Masques</div><div class="sub">tout / tous · quel / qu'elle</div></div></div></div>
+    <div class="stop locked"><div class="node">8</div><div class="card"><div class="emb">🏰</div><div><div class="nm">La Tour du Grand Piège</div><div class="sub">tous les sosies mélangés · mode pièges</div></div><div class="right"><span class="reward">🏅 astuce dorée</span></div></div></div>
+  </div>
+  <p class="note">Noms des terres proposés. Chaque terre contient en interne les 4 paliers du moteur actuel ; l'élève ne voit que les étoiles. On ne perd jamais de trophées.</p>
+</section>
+
+<!-- EXERCICE -->
+<section class="screen" id="exercice">
+  <div class="ex">
+    <div class="ex-top"><span class="tag">Le Marais des Faux-Amis</span><div class="track"><i></i></div><span class="muted" style="font-size:.85rem">5 / 8</span></div>
+    <div class="card">
+      <p class="muted" style="text-align:center;margin:0;font-size:.88rem">Thème choisi · l'espace 🚀</p>
+      <p class="sentence">La fusée a quitté la Terre et file <span class="blank">&nbsp;à&nbsp;</span> toute vitesse vers la Lune.</p>
+      <div class="choice-row"><button class="choice wrong" type="button">a</button><button class="choice right" type="button">à</button></div>
+
+      <div class="tip">
+        <div class="tip-head"><span class="badge">💡</span><div><div class="k">Carte astuce · a / à</div><div class="h">Remplace par « avait ».</div></div></div>
+        <div class="demo">
+          <div>La fusée <b>avait</b> quitté la Terre…<br><span class="ok">✓ ça marche → a</span></div>
+          <div>…file <b>avait</b> toute vitesse…<br><span class="ko">✗ impossible → à</span></div>
+        </div>
+        <p class="why"><b>Pourquoi ?</b> « a » est le verbe <i>avoir</i>, on peut le mettre à l'imparfait. « à » est un petit mot invariable qui introduit un lieu, un moyen, une manière.</p>
+        <div class="trap">⚠️ <b>Piège :</b> « Il <b>a à</b> faire » — les deux à la suite ! Teste chaque mot séparément.</div>
+        <div class="levels"><span class="lv b">B</span><span class="lv s">A</span><span class="lv g">O</span>Bronze — réussis-la encore 2 fois, dans 2 jours, pour l'argent</div>
+      </div>
+      <p style="text-align:center;margin:18px 0 0"><button class="btn primary" type="button">Phrase suivante →</button></p>
+    </div>
+  </div>
+</section>
+
+<!-- DICTÉE -->
+<section class="screen" id="dictee">
+  <div class="eyebrow">Dictée · les océans · texte original</div>
+  <h2>Le phare des tempêtes</h2>
+  <div class="player">
+    <button class="play" type="button" aria-label="Écouter">▶</button>
+    <div class="seg" role="group" aria-label="Lecteur">
+      <button type="button" aria-pressed="true">Claire</button><button type="button" aria-pressed="false">Louis</button><button type="button" aria-pressed="false">Amina</button><button type="button" aria-pressed="false">Paul</button>
+    </div>
+    <div class="seg" role="group" aria-label="Vitesse">
+      <button type="button" aria-pressed="false">Lent</button><button type="button" aria-pressed="true">Normal</button><button type="button" aria-pressed="false">Rapide</button>
+    </div>
+  </div>
+  <div class="dict">
+    <div class="card">
+      <div class="muted" style="font-size:.85rem;margin-bottom:8px">Votre copie, corrigée</div>
+      <div class="copy">Chaque soir, le gardien du phare montait les cent marches de la tour. Les vagues qui frappaient les rochers <span class="f acc">faisait<span class="fix">faisaient</span></span> trembler les vitres, mais il aimait <span class="f homo">ces<span class="fix">ses</span></span> nuits de tempête. Il allumait la grande lampe, puis il regardait les bateaux rentrer au port, guidés par la lumière qu'il avait <span class="f acc">allumer<span class="fix">allumée</span></span> pour eux, au milieu de la <span class="f accent">foret<span class="fix">forêt</span></span> de mâts.</div>
+      <div class="legend"><span><i style="background:var(--e-homo)"></i>homophone</span><span><i style="background:var(--e-acc)"></i>accord / terminaison</span><span><i style="background:var(--e-usage)"></i>orthographe d'usage</span><span><i style="background:var(--e-accent)"></i>accent</span></div>
+    </div>
+    <div class="card">
+      <div class="score"><div class="ring"><span>92 %</span></div><div><h3 style="margin:0">4 fautes sur 52 mots</h3><span class="muted" style="font-size:.88rem">Mieux que la dernière fois (6)</span></div></div>
+      <div class="cause"><span class="dot" style="background:var(--e-acc)"></span>Accords et terminaisons<b>2</b></div>
+      <div class="cause"><span class="dot" style="background:var(--e-homo)"></span>Homophones<b>1</b></div>
+      <div class="cause"><span class="dot" style="background:var(--e-accent)"></span>Accents<b>1</b></div>
+      <div class="cause"><span class="dot" style="background:var(--e-usage)"></span>Orthographe d'usage<b class="ok">0 ✓</b></div>
+      <div class="focus"><b>À retenir : le verbe loin de son sujet.</b><br>« Les vagues <i>qui frappaient les rochers</i> <u>faisaient</u> » : le sujet, c'est <b>les vagues</b>. Astuce : « <b>C'est… qui</b> » → <i>ce sont les vagues qui faisaient trembler</i>.</div>
+      <button class="btn primary" type="button" style="margin-top:14px;width:100%">Quête de remédiation · 8 phrases</button>
+    </div>
+  </div>
+</section>
+
+<!-- ŒUVRE -->
+<section class="screen" id="oeuvre">
+  <div class="work">
+    <div class="big-cover">
+      <span style="font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;opacity:.85">Jules Verne</span>
+      <svg viewBox="0 0 120 50" width="100%" aria-hidden="true"><path d="M0 30 Q15 18 30 30 T60 30 T90 30 T120 30" fill="none" stroke="#fff" stroke-width="2"/><path d="M0 40 Q15 28 30 40 T60 40 T90 40 T120 40" fill="none" stroke="#fff" stroke-width="1" opacity=".6"/><ellipse cx="62" cy="18" rx="22" ry="5" fill="#fff" opacity=".9"/></svg>
+      <span class="ct">Vingt mille lieues sous les mers</span>
+    </div>
+    <div>
+      <div class="eyebrow">Aventures &amp; voyages</div>
+      <h2 style="font-size:2.1rem">Vingt mille lieues sous les mers</h2>
+      <p style="font-size:1.05rem">Plonger dans un sous-marin des décennies avant qu'il en existe de vrais, traverser des forêts sous-marines et des épaves, et tenter de percer le mystère d'un capitaine que personne ne connaît.</p>
+      <div class="facts">
+        <div class="fact"><small>Âge</small><b>dès 12 ans</b></div>
+        <div class="fact"><small>Difficulté</small><b>Intermédiaire</b></div>
+        <div class="fact"><small>Lecture</small><b>≈ 10 h</b></div>
+        <div class="fact"><small>Parution</small><b>1869 – 1870</b></div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="tag">océans</span><span class="tag">science</span><span class="tag">mystère</span><span class="tag">voyage</span></div>
+      <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn primary" type="button">＋ Ajouter à mon étagère</button><button class="btn" type="button">Je le lis en ce moment</button></div>
+    </div>
+  </div>
+
+  <div class="steps" role="tablist">
+    <button aria-selected="true" data-pane="p-auteur">L'auteur &amp; le livre</button>
+    <button aria-selected="false" data-pane="p-avant">Avant de lire</button>
+    <button aria-selected="false" data-pane="p-pendant">Pendant</button>
+    <button aria-selected="false" data-pane="p-apres">Après</button>
+  </div>
+
+  <div class="pane on card" id="p-auteur">
+    <p>Jules Verne a une quarantaine d'années quand il écrit ce roman. Il vit alors au bord de la mer, navigue sur son propre bateau et dévore les revues scientifiques de son temps. Son éditeur, Pierre-Jules Hetzel, publie le récit en feuilleton dans un magazine pour la jeunesse : chaque épisode doit donner envie de lire le suivant.</p>
+    <p style="margin:0">Verne avait imaginé un passé précis pour son capitaine, lié aux luttes politiques de l'époque. Son éditeur l'a poussé à rester plus discret… ce qui fait du capitaine l'une des grandes énigmes de la littérature.</p>
+    <p class="note">Contenu de démonstration : chaque fiche réelle sera sourcée et relue.</p>
+  </div>
+  <div class="pane card" id="p-avant">
+    <p><b>Sans rien dévoiler :</b> 1866. Un « monstre marin » attaque des navires. Un savant français part à sa recherche. Ce qu'il va découvrir dépasse tout ce qu'il imaginait.</p>
+    <p><b>Pour bien démarrer :</b> les premiers chapitres sont pleins de noms de poissons et de chiffres. Tu peux les survoler : l'aventure accélère vite. Choisis une édition illustrée, les gravures d'origine sont superbes.</p>
+    <h3 style="margin-top:10px">Les personnages du début</h3>
+    <div class="people">
+      <div class="person"><div class="pic"><svg width="80" height="110" viewBox="0 0 80 110" aria-hidden="true"><circle cx="40" cy="38" r="20" fill="#c99a76"/><path d="M6 110 Q40 52 74 110Z" fill="#2f5f8a"/></svg></div><div class="bd"><div class="nm">Pierre Aronnax</div><div class="al">« le professeur » · le narrateur</div>Savant de la mer, curieux de tout.</div></div>
+      <div class="person"><div class="pic"><svg width="80" height="110" viewBox="0 0 80 110" aria-hidden="true"><circle cx="40" cy="38" r="19" fill="#b88a66"/><path d="M8 110 Q40 54 72 110Z" fill="#2f6b4f"/></svg></div><div class="bd"><div class="nm">Conseil</div><div class="al">le fidèle domestique</div>Calme, dévoué, passionné de classification.</div></div>
+      <div class="person"><div class="pic"><svg width="80" height="110" viewBox="0 0 80 110" aria-hidden="true"><circle cx="40" cy="38" r="21" fill="#c08a62"/><path d="M2 110 Q40 50 78 110Z" fill="#b8462a"/></svg></div><div class="bd"><div class="nm">Ned Land</div><div class="al">le harponneur canadien</div>Costaud, impatient, rêve de grand air.</div></div>
+      <div class="person"><div class="pic"><svg width="80" height="110" viewBox="0 0 80 110" aria-hidden="true"><circle cx="40" cy="38" r="20" fill="#5a5048"/><path d="M6 110 Q40 52 74 110Z" fill="#24211e"/><text x="40" y="45" text-anchor="middle" font-size="20" fill="#fff" font-family="Fraunces, serif">?</text></svg></div><div class="bd"><div class="nm">Capitaine Nemo</div><div class="al">« Nemo » = « personne » en latin</div>Le maître du navire. Qui est-il ? À toi de le découvrir.</div></div>
+    </div>
+    <p class="note">Portraits originaux à venir (éventuellement générés par IA puis relus), jamais d'images tirées d'éditions protégées.</p>
+  </div>
+  <div class="pane card" id="p-pendant">
+    <p><b>Repères · partie 1 (chapitres 1 à 12) :</b> la chasse au monstre, puis la découverte de ses secrets. La carte du voyage se complète au fil de ta lecture.</p>
+    <p class="muted">L'aide-mémoire des personnages ne montre que ce que tu as déjà lu.</p>
+    <button class="btn" type="button">J'en suis au chapitre 12</button>
+  </div>
+  <div class="pane card" id="p-apres">
+    <p><b>Pour réfléchir :</b> le capitaine a-t-il raison de fuir le monde ? Qu'aurais-tu fait à la place d'Aronnax ?</p>
+    <div class="recos">
+      <div class="reco-col"><h3>❤️ Je l'ai aimé</h3>
+        <div class="reco"><span class="mini" style="background:#2f6b4f"></span><div><b>L'Île mystérieuse · Jules Verne</b><span>Même goût de l'invention, et un vieux mystère enfin résolu.</span></div></div>
+        <div class="reco"><span class="mini" style="background:#b8462a"></span><div><b>L'Île au trésor · R. L. Stevenson</b><span>Si c'est la mer et l'aventure qui t'ont plu : pirates, carte et trésor.</span></div></div>
+      </div>
+      <div class="reco-col"><h3>🙅 Pas pour moi</h3>
+        <div class="reco"><span class="mini" style="background:#8a6a2a"></span><div><b>Le Tour du monde en 80 jours · Jules Verne</b><span>Trop de descriptions ? Ici, une course contre la montre de bout en bout.</span></div></div>
+        <div class="reco"><span class="mini" style="background:#5b3f7a"></span><div><b>Le Hobbit · J. R. R. Tolkien</b><span>Envie d'imaginaire ? Un voyage avec un dragon et beaucoup d'humour.</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BIBLIOTHÈQUE -->
+<section class="screen" id="biblio">
+  <div class="lib-top">
+    <div><div class="eyebrow">Ma bibliothèque</div><h2 style="margin:0">Mon étagère</h2></div>
+    <div class="kpis"><div class="kpi"><b>7</b><small>lus</small></div><div class="kpi"><b>1</b><small>en cours</small></div><div class="kpi"><b>4</b><small>à lire</small></div></div>
+  </div>
+  <div class="shelf">
+    <div class="covers">
+      <div class="cv"><div class="c" style="background:linear-gradient(160deg,#2f5f8a,#173450)"><span class="ca">Verne</span><span class="ct">Vingt mille lieues…</span></div><div class="stars">★★★★★</div></div>
+      <div class="cv"><div class="c" style="background:linear-gradient(160deg,#b8462a,#6e2414)"><span class="ca">Stevenson</span><span class="ct">L'Île au trésor</span></div><div class="stars">★★★★☆</div></div>
+      <div class="cv"><div class="c" style="background:linear-gradient(160deg,#2f6b4f,#163626)"><span class="ca">Tolkien</span><span class="ct">Le Hobbit</span></div><div class="stars">★★★★★</div></div>
+      <div class="cv"><div class="c" style="background:linear-gradient(160deg,#8a6a2a,#4a3712)"><span class="ca">London</span><span class="ct">Croc-Blanc</span></div><div class="stars">★★★☆☆</div></div>
+      <div class="cv"><div class="c" style="background:linear-gradient(160deg,#9a3d55,#561f2f)"><span class="ca">Goscinny</span><span class="ct">Le Petit Nicolas</span></div><div class="stars">★★★★☆</div></div>
+      <div class="cv"><div class="c" style="background:linear-gradient(160deg,#24646b,#103438)"><span class="ca">La Fontaine</span><span class="ct">Fables</span></div><div class="stars">★★★☆☆</div></div>
+    </div>
+  </div>
+
+  <div class="card review" style="margin-bottom:26px">
+    <div class="exl">EX<br>LIBRIS<br>LÉA</div>
+    <div>
+      <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><b class="serif" style="font-size:1.2rem">Vingt mille lieues sous les mers</b><span style="color:var(--gold)">★★★★★</span></div>
+      <p style="font:italic 500 1.08rem Fraunces, serif;margin:6px 0">« J'ai adoré le passage du cimetière de corail. Nemo est le personnage le plus mystérieux que j'ai rencontré. »</p>
+      <span class="muted" style="font-size:.85rem">Lu en octobre 2026 · citation préférée enregistrée · carte d'auteur débloquée</span>
+    </div>
+  </div>
+
+  <h3>Ma frise des siècles</h3>
+  <div class="timeline">
+    <div class="cent has"><b>XVIIe</b>La Fontaine</div>
+    <div class="cent"><b>XVIIIe</b>à découvrir</div>
+    <div class="cent has"><b>XIXe</b>Verne, Stevenson</div>
+    <div class="cent has"><b>XXe</b>Tolkien, London, Goscinny</div>
+    <div class="cent"><b>XXIe</b>à découvrir</div>
+  </div>
+  <div class="badges">
+    <span class="bdg"><i>🌍</i>Tour du monde · 3/5 pays</span>
+    <span class="bdg"><i>⏳</i>Voyageur du temps</span>
+    <span class="bdg off"><i>🧱</i>Premier pavé</span>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap">Maquette moderne — L'Établi des Lettres (nom provisoire). Contenus d'exemple à valider.</div></footer>
+
+<script>
+(function () {
+  var tabs = document.querySelectorAll('nav.tabs button');
+  function show(id) {
+    tabs.forEach(function (b) { b.setAttribute('aria-selected', b.dataset.screen === id ? 'true' : 'false'); });
+    document.querySelectorAll('.screen').forEach(function (s) { s.classList.toggle('on', s.id === id); });
+    window.scrollTo(0, 0);
+  }
+  tabs.forEach(function (b) { b.addEventListener('click', function () { show(b.dataset.screen); }); });
+  document.querySelectorAll('[data-go]').forEach(function (el) { el.addEventListener('click', function () { show(el.dataset.go); }); });
+  var steps = document.querySelectorAll('.steps button');
+  steps.forEach(function (b) { b.addEventListener('click', function () {
+    steps.forEach(function (x) { x.setAttribute('aria-selected', x === b ? 'true' : 'false'); });
+    document.querySelectorAll('.pane').forEach(function (p) { p.classList.toggle('on', p.id === b.dataset.pane); });
+  }); });
+  document.querySelectorAll('.seg').forEach(function (g) {
+    g.querySelectorAll('button').forEach(function (b) { b.addEventListener('click', function () {
+      g.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+    }); });
+  });
+  var root = document.documentElement;
+  document.getElementById('themeBtn').addEventListener('click', function () {
+    var dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+    root.dataset.theme = dark ? 'light' : 'dark';
+  });
+})();
+</script>
+</body>
+</html>

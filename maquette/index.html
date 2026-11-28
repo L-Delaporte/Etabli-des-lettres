@@ -1,0 +1,636 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L'Établi des Lettres — maquette</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --paper: #f5ecd7;
+  --paper-2: #efe2c4;
+  --card: #fbf5e6;
+  --ink: #2b1d12;
+  --ink-soft: #5b4636;
+  --wood: #5a3a22;
+  --wood-dark: #3b2414;
+  --wood-light: #8a5a34;
+  --gold: #b0852f;
+  --gold-soft: #d9b866;
+  --burgundy: #7a2331;
+  --green: #2f5a3c;
+  --navy: #22375a;
+  --line: #d4c19a;
+  --shadow: 0 1px 0 rgba(255,255,255,.6) inset, 0 6px 18px rgba(59,36,20,.18);
+  --ok: #2f6b3f;
+  --err-homo: #b5452f;
+  --err-acc: #2d5f9a;
+  --err-usage: #7a4ea0;
+  --err-accent: #b07a12;
+  --halo: rgba(255,255,255,.35);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #1f1812; --paper-2: #261d16; --card: #2c221a;
+    --ink: #f1e6cf; --ink-soft: #c9b796;
+    --wood: #3a2616; --wood-dark: #1a110a; --wood-light: #6b4528;
+    --gold: #d9b866; --gold-soft: #8f7130;
+    --burgundy: #c46070; --green: #79b38a; --navy: #8fb0e0;
+    --line: #4a3a2a;
+    --shadow: 0 6px 18px rgba(0,0,0,.45);
+    --ok: #7ec48f; --err-homo: #ec8a73; --err-acc: #8ab6f0; --err-usage: #c6a1ec; --err-accent: #e6b955;
+    --halo: rgba(217,184,102,.06);
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #1f1812; --paper-2: #261d16; --card: #2c221a;
+  --ink: #f1e6cf; --ink-soft: #c9b796;
+  --wood: #3a2616; --wood-dark: #1a110a; --wood-light: #6b4528;
+  --gold: #d9b866; --gold-soft: #8f7130;
+  --burgundy: #c46070; --green: #79b38a; --navy: #8fb0e0;
+  --line: #4a3a2a;
+  --shadow: 0 6px 18px rgba(0,0,0,.45);
+  --ok: #7ec48f; --err-homo: #ec8a73; --err-acc: #8ab6f0; --err-usage: #c6a1ec; --err-accent: #e6b955;
+    --halo: rgba(217,184,102,.06);
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background:
+    radial-gradient(ellipse at top, var(--halo), transparent 60%),
+    repeating-linear-gradient(0deg, rgba(120,90,50,.035) 0 2px, transparent 2px 5px),
+    var(--paper);
+  color: var(--ink);
+  font: 18px/1.55 "EB Garamond", Georgia, serif;
+}
+h1, h2, h3 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 700; line-height: 1.15; margin: 0 0 .4em; }
+h2 { font-size: 1.9rem; }
+h3 { font-size: 1.35rem; }
+p { margin: 0 0 .8em; }
+.hand { font-family: "Caveat", cursive; }
+.muted { color: var(--ink-soft); }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
+
+/* En-tête : enseigne de librairie */
+header.shop {
+  background: linear-gradient(180deg, var(--wood-light), var(--wood) 40%, var(--wood-dark));
+  color: #f6e7c4;
+  border-bottom: 4px solid var(--gold);
+  box-shadow: 0 4px 14px rgba(0,0,0,.25);
+}
+.shop .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 14px; padding-bottom: 14px; }
+.sign { display: flex; align-items: center; gap: 12px; }
+.sign svg { flex: none; }
+.sign .name { font-family: "Cormorant Garamond", serif; font-size: 1.7rem; font-weight: 700; letter-spacing: .02em; }
+.sign .tag { font-style: italic; font-size: .95rem; opacity: .85; }
+.trophies { display: flex; gap: 10px; align-items: center; font-weight: 600; }
+.pill { background: rgba(0,0,0,.25); border: 1px solid rgba(217,184,102,.6); border-radius: 999px; padding: 4px 12px; white-space: nowrap; font-size: .95rem; }
+.theme-btn { background: transparent; border: 1px solid rgba(217,184,102,.6); color: inherit; border-radius: 999px; padding: 4px 10px; font: inherit; cursor: pointer; }
+
+/* Onglets de la maquette */
+nav.tabs { background: var(--paper-2); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 5; }
+nav.tabs .wrap { display: flex; gap: 4px; overflow-x: auto; padding-top: 8px; padding-bottom: 0; scrollbar-width: none; }
+nav.tabs button {
+  font: 600 1rem "Cormorant Garamond", serif; color: var(--ink-soft);
+  background: transparent; border: 1px solid transparent; border-bottom: none;
+  border-radius: 8px 8px 0 0; padding: 8px 14px; cursor: pointer; white-space: nowrap;
+}
+nav.tabs button[aria-selected="true"] { background: var(--paper); color: var(--ink); border-color: var(--line); margin-bottom: -1px; }
+
+main { padding: 28px 0 60px; }
+section.screen { display: none; }
+section.screen.on { display: block; }
+
+.ornament { display: flex; align-items: center; gap: 12px; color: var(--gold); margin: 6px 0 22px; }
+.ornament::before, .ornament::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, var(--gold), transparent); }
+
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: 6px;
+  box-shadow: var(--shadow); padding: 20px;
+}
+.dropcap::first-letter {
+  float: left; font: 700 3.4rem/0.85 "Cormorant Garamond", serif; color: var(--burgundy);
+  padding: 6px 8px 0 0;
+}
+.note { border-left: 3px solid var(--gold); padding: 6px 12px; background: rgba(176,133,47,.08); font-style: italic; margin: 18px 0; }
+
+/* ============ ACCUEIL : étagères ============ */
+.hero { display: grid; grid-template-columns: 1.3fr 1fr; gap: 24px; align-items: center; margin-bottom: 30px; }
+.hero h1 { font-size: 2.6rem; }
+.quote-day { position: relative; }
+.quote-day .q { font-style: italic; font-size: 1.15rem; }
+.quote-day .choices { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.btn {
+  font: 600 1rem "EB Garamond", serif; color: var(--ink); cursor: pointer;
+  background: var(--paper); border: 1px solid var(--line); border-radius: 4px; padding: 6px 14px;
+  box-shadow: 0 2px 0 var(--line);
+}
+.btn:hover { border-color: var(--gold); }
+.btn.primary { background: var(--burgundy); color: #fbefd8; border-color: var(--burgundy); box-shadow: 0 2px 0 #4c1520; }
+.btn.good { background: var(--ok); color: #fff; border-color: var(--ok); }
+
+.shelf-title { font-family: "Caveat", cursive; font-size: 1.5rem; color: var(--ink-soft); margin: 0 0 4px 8px; }
+.shelf { position: relative; padding: 18px 14px 0; margin-bottom: 34px;
+  background: linear-gradient(180deg, rgba(59,36,20,.10), rgba(59,36,20,.02)); border-radius: 6px 6px 0 0; }
+.shelf::after { content: ""; display: block; height: 16px; margin: 0 -14px;
+  background: linear-gradient(180deg, var(--wood-light), var(--wood) 50%, var(--wood-dark)); border-radius: 2px; box-shadow: 0 6px 10px rgba(0,0,0,.25); }
+.books { display: flex; align-items: flex-end; gap: 6px; overflow-x: auto; padding-bottom: 0; scrollbar-width: thin; }
+.book {
+  flex: none; width: 64px; height: 200px; border-radius: 3px 3px 0 0; position: relative; cursor: pointer;
+  color: #f8ecd0; display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 12px 0 10px;
+  box-shadow: inset 4px 0 6px rgba(255,255,255,.15), inset -6px 0 8px rgba(0,0,0,.3);
+  transition: transform .15s ease;
+}
+.book:hover { transform: translateY(-8px); }
+.book .t { writing-mode: vertical-rl; transform: rotate(180deg); font: 700 1.05rem "Cormorant Garamond", serif; letter-spacing: .03em; }
+.book .band { width: 100%; height: 6px; border-top: 1px solid var(--gold-soft); border-bottom: 1px solid var(--gold-soft); }
+.book .lvl { font-size: .75rem; font-weight: 600; }
+.book.b1 { background: #7a2331; height: 210px; } .book.b2 { background: #22375a; height: 196px; }
+.book.b3 { background: #2f5a3c; height: 214px; } .book.b4 { background: #6a4a1e; height: 190px; }
+.book.b5 { background: #4b2f57; height: 205px; } .book.b6 { background: #1f4d55; height: 200px; }
+.book.b7 { background: #8a3b1f; height: 212px; } .book.b8 { background: #3d3d3d; height: 194px; }
+.book.locked { filter: grayscale(.7) brightness(.8); }
+.book.locked::after { content: "🔒"; position: absolute; top: 22px; font-size: .9rem; }
+.book.locked .t { margin-top: 18px; }
+.shelf-legend { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; margin: -18px 0 30px; }
+.shelf-legend .item { font-size: .95rem; }
+.shelf-legend b { font-family: "Cormorant Garamond", serif; font-size: 1.1rem; }
+
+.gaps { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+.gap { display: flex; gap: 10px; align-items: flex-start; }
+.gap .dot { flex: none; width: 12px; height: 12px; border-radius: 50%; margin-top: 7px; }
+
+/* ============ ROUTE DES TROPHÉES ============ */
+.route-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; margin-bottom: 18px; }
+.trophy-bar { flex: 1; min-width: 240px; }
+.bar { height: 14px; border-radius: 999px; background: var(--paper-2); border: 1px solid var(--line); overflow: hidden; }
+.bar > i { display: block; height: 100%; width: 38%; background: linear-gradient(90deg, var(--gold), var(--gold-soft)); }
+.route { position: relative; padding: 10px 0; }
+.route svg.path { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.land {
+  position: relative; width: min(100%, 460px); display: flex; gap: 14px; align-items: center;
+  background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; margin: 0 0 22px;
+  box-shadow: var(--shadow);
+}
+.land:nth-child(odd) { margin-left: auto; }
+.land .medal { flex: none; width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center; font-size: 1.6rem;
+  background: radial-gradient(circle at 35% 30%, #fff6dc, var(--gold-soft) 45%, var(--gold)); border: 2px solid var(--wood); }
+.land.done .medal::after { content: "✓"; position: absolute; left: 52px; top: 8px; background: var(--ok); color: #fff; width: 20px; height: 20px; border-radius: 50%; font-size: .8rem; display: grid; place-items: center; }
+.land.current { outline: 3px solid var(--burgundy); outline-offset: 3px; }
+.land.locked { opacity: .55; }
+.land.locked .medal { background: var(--paper-2); filter: grayscale(1); }
+.land .name { font: 700 1.25rem "Cormorant Garamond", serif; }
+.land .meta { font-size: .9rem; color: var(--ink-soft); }
+.land .gate { font-size: .85rem; margin-top: 2px; }
+.chest { display: inline-flex; gap: 6px; align-items: center; font-size: .9rem; color: var(--burgundy); font-weight: 600; }
+
+/* ============ EXERCICE + ASTUCE ============ */
+.ex { max-width: 720px; margin: 0 auto; }
+.ex .sentence { font-size: 1.45rem; text-align: center; margin: 18px 0; }
+.blank { display: inline-block; min-width: 46px; border-bottom: 2px solid var(--burgundy); color: var(--burgundy); font-weight: 600; }
+.choices-row { display: flex; justify-content: center; gap: 12px; margin-bottom: 18px; }
+.choices-row .btn { font-size: 1.3rem; min-width: 80px; }
+.feedback { color: var(--err-homo); font-weight: 600; text-align: center; margin-bottom: 14px; }
+.astuce {
+  position: relative; background: var(--card); border: 1px solid var(--gold); border-radius: 10px; padding: 18px 20px 16px;
+  box-shadow: 0 0 0 4px rgba(176,133,47,.12), var(--shadow);
+}
+.astuce .rib { position: absolute; top: -12px; left: 18px; background: var(--gold); color: #2b1d12; font: 700 .85rem "EB Garamond", serif; padding: 2px 10px; border-radius: 3px; letter-spacing: .05em; }
+.astuce .test { font: 700 1.3rem "Cormorant Garamond", serif; margin: 6px 0 10px; }
+.astuce .demo { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 8px 0 12px; }
+.astuce .demo div { border: 1px dashed var(--line); border-radius: 6px; padding: 8px 10px; }
+.astuce .why { font-size: .98rem; }
+.astuce .trap { font-size: .95rem; color: var(--ink-soft); border-top: 1px dotted var(--line); padding-top: 8px; margin-top: 8px; }
+.tiers { display: flex; gap: 6px; align-items: center; font-size: .9rem; margin-top: 10px; }
+.tier { width: 18px; height: 18px; border-radius: 50%; border: 1px solid var(--line); }
+.tier.bz { background: #b07a4a; } .tier.ag { background: #c7c7c7; opacity: .35; } .tier.or { background: #e0b84a; opacity: .35; }
+
+/* ============ DICTÉE ============ */
+.dict-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 20px; }
+.player { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 14px; }
+.voice { display: flex; gap: 6px; flex-wrap: wrap; }
+.voice label { border: 1px solid var(--line); border-radius: 999px; padding: 2px 10px; font-size: .9rem; cursor: pointer; }
+.voice input { accent-color: var(--burgundy); }
+.speed { display: flex; align-items: center; gap: 8px; font-size: .9rem; }
+.copy { font-size: 1.2rem; line-height: 2.05; background:
+  repeating-linear-gradient(180deg, transparent 0 calc(2.05em - 1px), rgba(34,55,90,.22) calc(2.05em - 1px) 2.05em);
+  padding: 4px 14px 10px 54px; border-left: 2px solid rgba(122,35,49,.45); background-color: var(--card); border-radius: 4px; }
+.f { border-bottom: 3px solid; cursor: pointer; padding: 0 1px; position: relative; }
+.f .fix { font: 600 .95rem "Caveat", cursive; position: absolute; left: 0; top: -1.15em; white-space: nowrap; }
+.f.homo { border-color: var(--err-homo); } .f.homo .fix { color: var(--err-homo); }
+.f.acc { border-color: var(--err-acc); } .f.acc .fix { color: var(--err-acc); }
+.f.usage { border-color: var(--err-usage); } .f.usage .fix { color: var(--err-usage); }
+.f.accent { border-color: var(--err-accent); } .f.accent .fix { color: var(--err-accent); }
+.legend { display: flex; flex-wrap: wrap; gap: 12px; font-size: .9rem; margin: 10px 0 0; }
+.legend span::before { content: ""; display: inline-block; width: 14px; height: 4px; margin-right: 6px; vertical-align: middle; background: currentColor; }
+.l-homo { color: var(--err-homo); } .l-acc { color: var(--err-acc); } .l-usage { color: var(--err-usage); } .l-accent { color: var(--err-accent); }
+.verdict h3 { margin-bottom: 6px; }
+.stat { display: flex; justify-content: space-between; border-bottom: 1px dotted var(--line); padding: 4px 0; font-size: .98rem; }
+.explain { margin-top: 14px; }
+
+/* ============ FICHE D'ŒUVRE ============ */
+.work-head { display: grid; grid-template-columns: 180px 1fr; gap: 24px; align-items: start; margin-bottom: 20px; }
+.cover {
+  aspect-ratio: 2 / 3; border-radius: 3px 8px 8px 3px; background: linear-gradient(90deg, #142a46 0 8%, #22375a 8% 100%);
+  color: #f2e3bf; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 14px;
+  box-shadow: inset 6px 0 10px rgba(0,0,0,.35), var(--shadow); border: 1px solid #0f1f35;
+}
+.cover .ct { font: 700 1.25rem "Cormorant Garamond", serif; border-top: 1px solid var(--gold-soft); border-bottom: 1px solid var(--gold-soft); padding: 8px 0; margin: 10px 0; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 12px; }
+.chip { border: 1px solid var(--line); border-radius: 999px; padding: 1px 10px; font-size: .88rem; background: var(--paper-2); }
+.steps { display: flex; gap: 4px; margin: 18px 0 14px; flex-wrap: wrap; }
+.steps button { font: 600 1rem "Cormorant Garamond", serif; color: var(--ink); background: var(--paper-2); border: 1px solid var(--line); padding: 6px 14px; border-radius: 4px; cursor: pointer; }
+.steps button[aria-selected="true"] { background: var(--burgundy); color: #fbefd8; border-color: var(--burgundy); }
+.pane { display: none; } .pane.on { display: block; }
+.chars { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px; }
+.char { background: var(--card); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; box-shadow: var(--shadow); }
+.char .pic { height: 120px; display: grid; place-items: center; background: linear-gradient(160deg, var(--paper-2), var(--line)); }
+.char .body { padding: 10px 12px; font-size: .95rem; }
+.char .nm { font: 700 1.2rem "Cormorant Garamond", serif; }
+.char .alias { font-style: italic; color: var(--ink-soft); font-size: .9rem; }
+.recos { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.reco { border-left: 3px solid var(--line); padding: 4px 0 4px 12px; margin-bottom: 10px; }
+.reco b { font-family: "Cormorant Garamond", serif; font-size: 1.12rem; }
+
+/* ============ MA BIBLIOTHÈQUE ============ */
+.lib-head { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 14px; }
+.lib-stats { display: flex; gap: 10px; flex-wrap: wrap; }
+.lib-stats .pill { background: var(--card); color: var(--ink); border-color: var(--line); }
+.mybook { width: 54px; }
+.mybook .t { font-size: .95rem; }
+.review { display: grid; grid-template-columns: 70px 1fr; gap: 14px; align-items: start; }
+.ex-libris { width: 70px; height: 90px; border: 2px solid var(--burgundy); border-radius: 4px; display: grid; place-items: center; text-align: center; font: 600 .75rem "Cormorant Garamond", serif; color: var(--burgundy); padding: 4px; background: var(--card); }
+.stars { color: var(--gold); letter-spacing: 2px; }
+.timeline { display: flex; gap: 0; overflow-x: auto; margin-top: 10px; padding-bottom: 6px; }
+.century { flex: 1 0 96px; border-top: 3px solid var(--wood-light); padding: 6px 6px 0; text-align: center; font-size: .85rem; position: relative; }
+.century::before { content: ""; position: absolute; top: -8px; left: 50%; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; background: var(--paper); border: 2px solid var(--wood-light); }
+.century.has::before { background: var(--gold); border-color: var(--wood); }
+.century b { display: block; font-family: "Cormorant Garamond", serif; font-size: 1.05rem; }
+
+footer { border-top: 1px solid var(--line); padding: 18px 0 30px; font-size: .9rem; color: var(--ink-soft); }
+
+@media (max-width: 760px) {
+  body { font-size: 17px; }
+  .hero, .dict-grid, .recos, .work-head { grid-template-columns: 1fr; }
+  .work-head .cover { width: 150px; }
+  .hero h1 { font-size: 2.05rem; }
+  .sign .name { font-size: 1.3rem; }
+  .sign .tag { display: none; }
+  .trophies .pill.x { display: none; }
+  .land, .land:nth-child(odd) { margin-left: 0; width: 100%; }
+  .astuce .demo { grid-template-columns: 1fr; }
+  .ex .sentence { font-size: 1.2rem; }
+  .copy { padding-left: 18px; font-size: 1.08rem; }
+}
+</style>
+</head>
+<body>
+
+<header class="shop">
+  <div class="wrap">
+    <div class="sign">
+      <svg width="42" height="42" viewBox="0 0 42 42" aria-hidden="true">
+        <rect x="6" y="8" width="13" height="26" rx="1.5" fill="#7a2331" stroke="#d9b866"/>
+        <rect x="20" y="5" width="9" height="29" rx="1.5" fill="#22375a" stroke="#d9b866"/>
+        <rect x="30" y="11" width="7" height="23" rx="1.5" fill="#2f5a3c" stroke="#d9b866" transform="rotate(8 33 22)"/>
+        <rect x="3" y="34" width="36" height="4" rx="1" fill="#d9b866"/>
+      </svg>
+      <div>
+        <div class="name">L'Établi des Lettres</div>
+        <div class="tag">Librairie d'apprentissage · fondée en 2026</div>
+      </div>
+    </div>
+    <div class="trophies">
+      <span class="pill" title="Trophées">🏆 1 240</span>
+      <span class="pill x" title="Série de jours">🕯️ 6 jours</span>
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="Changer de thème">☾</button>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="Écrans de la maquette">
+  <div class="wrap" role="tablist">
+    <button role="tab" aria-selected="true" data-screen="accueil">La librairie</button>
+    <button role="tab" aria-selected="false" data-screen="route">Route des trophées</button>
+    <button role="tab" aria-selected="false" data-screen="exercice">Exercice &amp; astuce</button>
+    <button role="tab" aria-selected="false" data-screen="dictee">Dictée corrigée</button>
+    <button role="tab" aria-selected="false" data-screen="oeuvre">Fiche d'une œuvre</button>
+    <button role="tab" aria-selected="false" data-screen="biblio">Ma bibliothèque</button>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<!-- ======================= ACCUEIL ======================= -->
+<section class="screen on" id="accueil">
+  <div class="hero">
+    <div>
+      <h1>Entrez, prenez un livre,<br>repartez en écrivant mieux.</h1>
+      <p class="dropcap">Chaque rayon de la librairie est une route à parcourir : on y gagne des trophées, on y ouvre des coffres, on y collectionne des astuces pour ne plus jamais confondre <em>a</em> et <em>à</em>. Et dans l'arrière-boutique, des centaines de livres attendent d'être découverts.</p>
+      <button class="btn primary" type="button" data-go="route">Reprendre ma route</button>
+      <button class="btn" type="button" data-go="oeuvre">Flâner dans les rayons</button>
+    </div>
+    <div class="card quote-day">
+      <div class="hand" style="font-size:1.4rem;color:var(--burgundy)">La citation du jour</div>
+      <p class="q">« Ceux qui vivent, ce sont ceux qui luttent. »</p>
+      <p class="muted" style="font-size:.95rem;margin-bottom:4px">Qui l'a écrite ?</p>
+      <div class="choices">
+        <button class="btn" type="button">Victor Hugo</button>
+        <button class="btn" type="button">Molière</button>
+        <button class="btn" type="button">Jules Verne</button>
+        <button class="btn" type="button">Je ne sais pas</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="ornament">❦</div>
+
+  <div class="shelf-title">Les rayons de la langue</div>
+  <div class="shelf">
+    <div class="books">
+      <div class="book b1" data-go="route"><span class="band"></span><span class="t">Homophones</span><span class="lvl">Terre 5</span></div>
+      <div class="book b2"><span class="band"></span><span class="t">Orthographe d'usage</span><span class="lvl">Terre 3</span></div>
+      <div class="book b3"><span class="band"></span><span class="t">Accords</span><span class="lvl">Terre 2</span></div>
+      <div class="book b4"><span class="band"></span><span class="t">Conjugaison</span><span class="lvl">Terre 4</span></div>
+      <div class="book b6"><span class="band"></span><span class="t">Vocabulaire</span><span class="lvl">Terre 1</span></div>
+      <div class="book b7"><span class="band"></span><span class="t">Dictées</span><span class="lvl">12 faites</span></div>
+      <div class="book b5"><span class="band"></span><span class="t">Lire &amp; comprendre</span><span class="lvl">Terre 1</span></div>
+      <div class="book b8 locked"><span class="band"></span><span class="t">Grammaire</span><span class="lvl">bientôt</span></div>
+    </div>
+  </div>
+
+  <div class="shelf-title">Votre carnet de lacunes</div>
+  <div class="card" style="margin-bottom:30px">
+    <p class="muted" style="margin-bottom:12px">Repérées dans toutes vos activités, même en dehors de leur rayon. Chaque quête réussie efface la ligne.</p>
+    <div class="gaps">
+      <div class="gap"><span class="dot" style="background:var(--err-acc)"></span><div><b>Accord sujet–verbe éloigné</b><br><span class="muted" style="font-size:.92rem">4 fautes · dont 2 en dictée</span><br><button class="btn" type="button" style="margin-top:6px;font-size:.9rem">Quête : 8 exercices</button></div></div>
+      <div class="gap"><span class="dot" style="background:var(--err-homo)"></span><div><b>ces / ses</b><br><span class="muted" style="font-size:.92rem">3 fautes · rayon Vocabulaire</span><br><button class="btn" type="button" style="margin-top:6px;font-size:.9rem">Quête : 6 exercices</button></div></div>
+      <div class="gap"><span class="dot" style="background:var(--err-usage)"></span><div><b>Doubles consonnes</b><br><span class="muted" style="font-size:.92rem">à surveiller · 2 fautes</span></div></div>
+    </div>
+  </div>
+
+  <div class="shelf-title">Nouveautés en vitrine</div>
+  <div class="shelf">
+    <div class="books">
+      <div class="book b2 mybook" data-go="oeuvre"><span class="band"></span><span class="t">Vingt mille lieues…</span><span class="lvl">Verne</span></div>
+      <div class="book b7 mybook"><span class="band"></span><span class="t">L'Île au trésor</span><span class="lvl">Stevenson</span></div>
+      <div class="book b3 mybook"><span class="band"></span><span class="t">Le Hobbit</span><span class="lvl">Tolkien</span></div>
+      <div class="book b5 mybook"><span class="band"></span><span class="t">Croc-Blanc</span><span class="lvl">London</span></div>
+      <div class="book b1 mybook"><span class="band"></span><span class="t">Les Trois Mousquetaires</span><span class="lvl">Dumas</span></div>
+      <div class="book b4 mybook"><span class="band"></span><span class="t">Momo</span><span class="lvl">Ende</span></div>
+      <div class="book b6 mybook"><span class="band"></span><span class="t">Le Tour du monde…</span><span class="lvl">Verne</span></div>
+      <div class="book b8 mybook"><span class="band"></span><span class="t">Guerre et Paix</span><span class="lvl">Tolstoï</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= ROUTE ======================= -->
+<section class="screen" id="route">
+  <div class="route-head">
+    <div>
+      <div class="hand" style="font-size:1.3rem;color:var(--burgundy)">Rayon des Homophones</div>
+      <h2>La route des Sosies</h2>
+      <p class="muted" style="margin:0">Des mots qui se prononcent pareil mais ne s'écrivent pas pareil. Démasquez-les !</p>
+    </div>
+    <div class="trophy-bar">
+      <div style="display:flex;justify-content:space-between;font-size:.95rem"><span>🏆 412 trophées</span><span class="muted">prochaine terre à 600</span></div>
+      <div class="bar"><i></i></div>
+    </div>
+  </div>
+
+  <div class="route">
+    <div class="land done"><div class="medal">🌿</div><div><div class="name">1 · La Clairière des Sosies</div><div class="meta">a / à — et / est</div><div class="gate">Porte franchie · 3 astuces gagnées</div></div></div>
+    <div class="land done"><div class="medal">🌉</div><div><div class="name">2 · Le Pont des Jumeaux</div><div class="meta">son / sont — on / ont</div><div class="gate">Porte franchie</div></div></div>
+    <div class="land done"><div class="medal">🏮</div><div><div class="name">3 · La Ruelle des Lanternes</div><div class="meta">ou / où — ce / se</div><div class="gate">Porte franchie · <span class="chest">🎁 coffre ouvert</span></div></div></div>
+    <div class="land done"><div class="medal">🗝️</div><div><div class="name">4 · Le Cabinet des Clés</div><div class="meta">la / l'a / là — leur / leurs</div><div class="gate">Porte franchie</div></div></div>
+    <div class="land current"><div class="medal">🌫️</div><div><div class="name">5 · Le Marais des Faux-Amis</div><div class="meta">ces / ses / c'est / s'est / sait</div><div class="gate">En cours · 4 étoiles sur 6 · <span class="chest">🎁 coffre au bout</span></div><button class="btn primary" type="button" data-go="exercice" style="margin-top:8px">Continuer</button></div></div>
+    <div class="land locked"><div class="medal">🕰️</div><div><div class="name">6 · L'Horloge du Plus-Tôt</div><div class="meta">plus tôt / plutôt — quand / quant</div><div class="gate">Gardien : défi en 10 phrases</div></div></div>
+    <div class="land locked"><div class="medal">🎭</div><div><div class="name">7 · Le Théâtre des Masques</div><div class="meta">tout / tous — quel / qu'elle</div></div></div>
+    <div class="land locked"><div class="medal">🏰</div><div><div class="name">8 · La Tour du Grand Piège</div><div class="meta">tous les sosies mélangés · mode pièges</div><div class="gate"><span class="chest">🏅 carte astuce dorée</span></div></div></div>
+  </div>
+  <p class="note">Les noms de terres sont des propositions. Chaque terre contient en interne les 4 paliers du moteur actuel ; l'élève ne voit que les étoiles. On ne perd jamais de trophées.</p>
+</section>
+
+<!-- ======================= EXERCICE ======================= -->
+<section class="screen" id="exercice">
+  <div class="ex">
+    <div class="hand" style="font-size:1.3rem;color:var(--burgundy);text-align:center">Le Marais des Faux-Amis · étoile 5</div>
+    <div class="card">
+      <p class="muted" style="text-align:center;margin:0">Thème choisi : <b>l'espace</b></p>
+      <p class="sentence">La fusée <span class="blank">a</span> quitté la Terre et file <span class="blank">&nbsp;?&nbsp;</span> toute vitesse vers la Lune.</p>
+      <div class="choices-row">
+        <button class="btn" type="button">a</button>
+        <button class="btn" type="button">à</button>
+      </div>
+      <p class="feedback">Pas tout à fait : ici, il fallait écrire « à ».</p>
+
+      <div class="astuce">
+        <span class="rib">CARTE ASTUCE · a / à</span>
+        <div class="test">Remplace par « avait ».</div>
+        <div class="demo">
+          <div>La fusée <b>avait</b> quitté la Terre…<br><span style="color:var(--ok)">✓ ça marche → <b>a</b></span></div>
+          <div>…file <b>avait</b> toute vitesse…<br><span style="color:var(--err-homo)">✗ impossible → <b>à</b></span></div>
+        </div>
+        <p class="why"><b>Pourquoi ?</b> « a » est le verbe <i>avoir</i> : on peut donc le mettre à l'imparfait. « à » est un petit mot invariable qui introduit un lieu, un moyen, une manière.</p>
+        <p class="trap">⚠ <b>Piège :</b> « Il <b>a à</b> faire » — les deux à la suite ! Teste chaque mot séparément.</p>
+        <div class="tiers"><span class="tier bz"></span><span class="tier ag"></span><span class="tier or"></span><span class="muted">Bronze · réussis-la encore 2 fois, dans 2 jours, pour l'argent</span></div>
+      </div>
+      <p style="text-align:center;margin:16px 0 0"><button class="btn primary" type="button">Phrase suivante</button></p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= DICTÉE ======================= -->
+<section class="screen" id="dictee">
+  <div class="hand" style="font-size:1.3rem;color:var(--burgundy)">Dictée · thème « les océans » · texte original</div>
+  <h2>Le phare des tempêtes</h2>
+  <div class="player">
+    <button class="btn primary" type="button">▶ Écouter</button>
+    <div class="voice" role="radiogroup" aria-label="Lecteur">
+      <label><input type="radio" name="v" checked> Claire</label>
+      <label><input type="radio" name="v"> Louis</label>
+      <label><input type="radio" name="v"> Amina</label>
+      <label><input type="radio" name="v"> Paul</label>
+    </div>
+    <div class="speed"><span>Vitesse</span><input type="range" min="0.8" max="1.2" step="0.1" value="1" aria-label="Vitesse"><span>normale</span></div>
+  </div>
+
+  <div class="dict-grid">
+    <div>
+      <div class="card" style="padding:14px">
+        <div class="hand" style="font-size:1.15rem;color:var(--ink-soft);margin-bottom:6px">Votre copie, corrigée</div>
+        <div class="copy">
+          Chaque soir, le gardien du phare montait les cent marches de la tour. Les vagues qui frappaient les rochers
+          <span class="f acc" title="Accord sujet–verbe">faisait<span class="fix">faisaient</span></span>
+          trembler les vitres, mais il aimait <span class="f homo" title="ces / ses">ces<span class="fix">ses</span></span>
+          nuits de tempête. Il allumait la grande lampe, puis il regardait
+          les bateaux rentrer au port, guidés par la lumière qu'il avait <span class="f acc" title="é / er">allumer<span class="fix">allumée</span></span>
+          pour eux, au milieu de la <span class="f accent" title="Accent oublié">foret<span class="fix">forêt</span></span> de mâts.
+        </div>
+        <div class="legend"><span class="l-homo">homophone</span><span class="l-acc">accord / terminaison</span><span class="l-usage">orthographe d'usage</span><span class="l-accent">accent</span></div>
+      </div>
+    </div>
+    <div class="card verdict">
+      <h3>Bilan : 4 fautes</h3>
+      <div class="stat"><span>Accords et terminaisons</span><b style="color:var(--err-acc)">2</b></div>
+      <div class="stat"><span>Homophones</span><b style="color:var(--err-homo)">1</b></div>
+      <div class="stat"><span>Accents</span><b style="color:var(--err-accent)">1</b></div>
+      <div class="stat"><span>Orthographe d'usage</span><b style="color:var(--ok)">0 ✓</b></div>
+      <div class="explain">
+        <p><b>Ta faute principale : l'accord du verbe quand le sujet est loin.</b></p>
+        <p style="font-size:.98rem">« Les vagues <i>qui frappaient les rochers</i> <u>faisaient</u> » : le sujet de <i>faisaient</i>, c'est <b>les vagues</b>, pas <i>les rochers</i>. Astuce : <b>« C'est… qui »</b> → <i>ce sont les vagues qui faisaient trembler</i>.</p>
+        <p style="font-size:.98rem">« la lumière qu'il avait <u>allumée</u> » : remplace par <i>vendu</i> → « qu'il avait vendu » ✓ donc participe passé en <b>-é</b>, accordé avec <i>la lumière</i>, placée avant.</p>
+        <button class="btn primary" type="button">Quête de remédiation (8 phrases)</button>
+      </div>
+    </div>
+  </div>
+  <p class="note">Un clic sur une faute ouvre son explication et l'astuce associée. Les quatre voix sont des exemples : elles seront enregistrées à l'avance pour sonner naturel sur tous les appareils.</p>
+</section>
+
+<!-- ======================= ŒUVRE ======================= -->
+<section class="screen" id="oeuvre">
+  <div class="work-head">
+    <div class="cover">
+      <div style="font-size:.85rem;letter-spacing:.1em">JULES VERNE</div>
+      <div class="ct">Vingt mille lieues sous les mers</div>
+      <svg width="70" height="40" viewBox="0 0 70 40" aria-hidden="true"><path d="M5 22 Q20 8 35 22 T65 22" fill="none" stroke="#d9b866" stroke-width="2"/><ellipse cx="35" cy="28" rx="20" ry="5" fill="none" stroke="#d9b866"/></svg>
+      <div style="font-size:.8rem;margin-top:8px">1869 – 1870</div>
+    </div>
+    <div>
+      <div class="hand" style="font-size:1.3rem;color:var(--burgundy)">Rayon Aventures &amp; voyages</div>
+      <h2>Vingt mille lieues sous les mers</h2>
+      <div class="chips"><span class="chip">dès 12 ans</span><span class="chip">intermédiaire</span><span class="chip">océans</span><span class="chip">science</span><span class="chip">mystère</span><span class="chip">≈ 10 h de lecture</span></div>
+      <p><b>Pourquoi le lire ?</b> Pour plonger dans un sous-marin des décennies avant qu'il en existe de vrais, croiser des forêts sous-marines, des épaves et des créatures géantes, et tenter de percer le mystère d'un capitaine que personne ne connaît.</p>
+      <button class="btn good" type="button">＋ Ranger dans ma bibliothèque</button>
+    </div>
+  </div>
+
+  <div class="steps" role="tablist">
+    <button aria-selected="true" data-pane="p-auteur">L'auteur &amp; le livre</button>
+    <button aria-selected="false" data-pane="p-avant">Avant de lire</button>
+    <button aria-selected="false" data-pane="p-pendant">Pendant</button>
+    <button aria-selected="false" data-pane="p-apres">Après</button>
+  </div>
+
+  <div class="pane on card" id="p-auteur">
+    <p class="dropcap">Jules Verne a une quarantaine d'années quand il écrit ce roman. Il habite près de la mer, navigue sur son propre bateau et dévore les revues scientifiques de son temps. Son éditeur, Pierre-Jules Hetzel, publie le récit en feuilleton dans un magazine pour la jeunesse : chaque épisode doit donner envie de lire le suivant.</p>
+    <p>Verne avait imaginé un passé précis pour son mystérieux capitaine, lié aux luttes politiques de l'époque. Son éditeur l'a poussé à rester plus discret… ce qui fait du capitaine l'une des grandes énigmes de la littérature.</p>
+    <p class="note">Contenu de démonstration : chaque fiche réelle sera sourcée (dates, correspondance avec l'éditeur) et relue.</p>
+  </div>
+
+  <div class="pane card" id="p-avant">
+    <p><b>Sans rien dévoiler :</b> 1866. Un « monstre marin » attaque des navires. Un savant français part à sa recherche. Ce qu'il va découvrir dépasse tout ce qu'il imaginait.</p>
+    <p><b>Pour bien démarrer :</b> les premiers chapitres sont pleins de noms de poissons et de chiffres. Pas de panique, tu peux les survoler : l'aventure accélère vite. Choisis une édition illustrée, les gravures d'origine sont superbes et libres de droits.</p>
+    <h3 style="margin-top:14px">Les personnages du début</h3>
+    <div class="chars">
+      <div class="char"><div class="pic"><svg width="70" height="80" viewBox="0 0 70 80" aria-hidden="true"><circle cx="35" cy="26" r="16" fill="var(--wood-light)"/><path d="M8 80 Q35 40 62 80Z" fill="var(--navy)"/><rect x="24" y="22" width="22" height="5" rx="2" fill="none" stroke="var(--ink)" /></svg></div><div class="body"><div class="nm">Pierre Aronnax</div><div class="alias">« le professeur » — c'est lui qui raconte</div>Savant spécialiste de la mer, curieux de tout.</div></div>
+      <div class="char"><div class="pic"><svg width="70" height="80" viewBox="0 0 70 80" aria-hidden="true"><circle cx="35" cy="26" r="15" fill="var(--wood-light)"/><path d="M10 80 Q35 42 60 80Z" fill="var(--green)"/></svg></div><div class="body"><div class="nm">Conseil</div><div class="alias">le fidèle domestique</div>Calme, dévoué, passionné de classification des espèces.</div></div>
+      <div class="char"><div class="pic"><svg width="70" height="80" viewBox="0 0 70 80" aria-hidden="true"><circle cx="35" cy="26" r="17" fill="var(--wood-light)"/><path d="M5 80 Q35 38 65 80Z" fill="var(--burgundy)"/><path d="M18 18 Q35 4 52 18" fill="none" stroke="var(--ink)" stroke-width="4"/></svg></div><div class="body"><div class="nm">Ned Land</div><div class="alias">le harponneur canadien</div>Costaud, impatient, rêve de grand air.</div></div>
+      <div class="char"><div class="pic"><svg width="70" height="80" viewBox="0 0 70 80" aria-hidden="true"><circle cx="35" cy="26" r="16" fill="var(--ink-soft)"/><path d="M8 80 Q35 40 62 80Z" fill="var(--wood-dark)"/><text x="35" y="32" text-anchor="middle" font-size="16" fill="var(--paper)">?</text></svg></div><div class="body"><div class="nm">Le capitaine Nemo</div><div class="alias">« Nemo » veut dire « personne » en latin</div>Le maître du mystérieux navire. Qui est-il ? À toi de le découvrir.</div></div>
+    </div>
+    <p class="note">Les illustrations seront des portraits originaux (éventuellement générés par IA puis relus), jamais des images tirées d'éditions protégées.</p>
+  </div>
+
+  <div class="pane card" id="p-pendant">
+    <p><b>Repères — partie 1 (chapitres 1 à 12) :</b> la chasse au monstre, puis la découverte de ses secrets. Repère les lieux sur la carte du voyage, elle se complète au fil de ta lecture.</p>
+    <p class="muted">L'aide-mémoire des personnages ne montre que ce que tu as déjà lu : indique où tu en es pour débloquer la suite.</p>
+    <button class="btn" type="button">J'en suis au chapitre 12</button>
+  </div>
+
+  <div class="pane card" id="p-apres">
+    <p><b>Pour réfléchir :</b> le capitaine a-t-il raison de fuir le monde ? Qu'aurais-tu fait à la place d'Aronnax ?</p>
+    <div class="recos">
+      <div>
+        <h3>❤ Je l'ai aimé</h3>
+        <div class="reco"><b>L'Île mystérieuse — Jules Verne</b><br>Même auteur, même goût de l'invention, et… un vieux mystère enfin résolu.</div>
+        <div class="reco"><b>L'Île au trésor — R. L. Stevenson</b><br>Si c'est la mer et l'aventure qui t'ont plu : pirates, carte et trésor.</div>
+      </div>
+      <div>
+        <h3>✗ Pas pour moi</h3>
+        <div class="reco"><b>Le Tour du monde en 80 jours — Jules Verne</b><br>Trop de descriptions ? Celui-ci est une course contre la montre, rythmé de bout en bout.</div>
+        <div class="reco"><b>Le Hobbit — J. R. R. Tolkien</b><br>Envie d'une aventure plus imaginaire ? Un voyage avec des dragons et beaucoup d'humour.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= BIBLIOTHÈQUE ======================= -->
+<section class="screen" id="biblio">
+  <div class="lib-head">
+    <div><h2>Ma bibliothèque</h2><p class="muted" style="margin:0">Tous vos livres, rangés sur vos étagères.</p></div>
+    <div class="lib-stats"><span class="pill">📚 7 lus</span><span class="pill">📖 1 en cours</span><span class="pill">🔖 4 à lire</span></div>
+  </div>
+
+  <div class="shelf-title">Lus</div>
+  <div class="shelf">
+    <div class="books">
+      <div class="book b2 mybook"><span class="band"></span><span class="t">Vingt mille lieues…</span><span class="lvl">★★★★★</span></div>
+      <div class="book b7 mybook"><span class="band"></span><span class="t">L'Île au trésor</span><span class="lvl">★★★★</span></div>
+      <div class="book b3 mybook"><span class="band"></span><span class="t">Le Hobbit</span><span class="lvl">★★★★★</span></div>
+      <div class="book b5 mybook"><span class="band"></span><span class="t">Croc-Blanc</span><span class="lvl">★★★</span></div>
+      <div class="book b1 mybook"><span class="band"></span><span class="t">Le Petit Nicolas</span><span class="lvl">★★★★</span></div>
+      <div class="book b4 mybook"><span class="band"></span><span class="t">Fables</span><span class="lvl">★★★</span></div>
+      <div class="book b6 mybook"><span class="band"></span><span class="t">Le Lion</span><span class="lvl">★★★★</span></div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom:28px">
+    <div class="review">
+      <div class="ex-libris">EX-LIBRIS<br>❦<br>Léa</div>
+      <div>
+        <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px"><b style="font-family:'Cormorant Garamond',serif;font-size:1.25rem">Vingt mille lieues sous les mers</b><span class="stars">★★★★★</span></div>
+        <p class="hand" style="font-size:1.3rem;margin:4px 0">« J'ai adoré le passage du cimetière de corail. Nemo est le personnage le plus mystérieux que j'ai rencontré. »</p>
+        <p class="muted" style="font-size:.92rem;margin:0">Lu en octobre 2026 · citation préférée enregistrée · carte d'auteur débloquée 🃏</p>
+      </div>
+    </div>
+  </div>
+
+  <h3>Ma frise des siècles</h3>
+  <div class="timeline">
+    <div class="century has"><b>XVIIe</b>La Fontaine</div>
+    <div class="century"><b>XVIIIe</b>—</div>
+    <div class="century has"><b>XIXe</b>Verne, Stevenson</div>
+    <div class="century has"><b>XXe</b>Tolkien, London, Goscinny, Kessel</div>
+    <div class="century"><b>XXIe</b>—</div>
+  </div>
+  <p class="muted" style="font-size:.95rem">Mission : lis un livre du XVIIIe siècle pour gagner le badge « Voyageur du temps ».</p>
+  <p class="note">Les badges de lecteur : « Tour du monde » (un livre de 5 pays), « Premier pavé » (plus de 500 pages), « Un livre par siècle »… Tout reste sur l'appareil, avec export pour ne rien perdre.</p>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">Maquette de travail — L'Établi des Lettres (nom provisoire). Contenus d'exemple à valider. Site sœur de L'Établi des Maths.</div>
+</footer>
+
+<script>
+(function () {
+  var tabs = document.querySelectorAll('nav.tabs button');
+  function show(id) {
+    tabs.forEach(function (b) { b.setAttribute('aria-selected', b.dataset.screen === id ? 'true' : 'false'); });
+    document.querySelectorAll('section.screen').forEach(function (s) { s.classList.toggle('on', s.id === id); });
+    window.scrollTo(0, 0);
+  }
+  tabs.forEach(function (b) { b.addEventListener('click', function () { show(b.dataset.screen); }); });
+  document.querySelectorAll('[data-go]').forEach(function (el) { el.addEventListener('click', function () { show(el.dataset.go); }); });
+  var steps = document.querySelectorAll('.steps button');
+  steps.forEach(function (b) {
+    b.addEventListener('click', function () {
+      steps.forEach(function (x) { x.setAttribute('aria-selected', x === b ? 'true' : 'false'); });
+      document.querySelectorAll('.pane').forEach(function (p) { p.classList.toggle('on', p.id === b.dataset.pane); });
+    });
+  });
+  var root = document.documentElement, btn = document.getElementById('themeBtn');
+  btn.addEventListener('click', function () {
+    var dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+    root.dataset.theme = dark ? 'light' : 'dark';
+    btn.textContent = dark ? '☾' : '☀';
+  });
+})();
+</script>
+</body>
+</html>
