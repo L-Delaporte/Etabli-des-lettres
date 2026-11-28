@@ -122,7 +122,8 @@
       body = [head, '. ', h('span', { class: 'ok-t', text: item.note })];
     } else if (form) {
       // Un autre sosie est la bonne réponse (« tu as », « ah ! », « j'ai ») : sa propre règle
-      body = form.sub
+      // « là-bas » → « ici-bas » ne veut pas dire la même chose : pas de remplacement devant un trait d'union
+      body = form.sub && !(form.noHyphen && /^-/.test(item.after || ''))
         ? [head, ', car on peut dire : ', quote(form.sub), h('br'), h('span', { class: 'ok-t', text: form.note })]
         : [head, '. ', h('span', { class: 'ok-t', text: form.note })];
     } else if (expected.toLocaleLowerCase('fr') === a.works) {

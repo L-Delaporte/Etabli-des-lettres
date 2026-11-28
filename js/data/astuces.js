@@ -101,7 +101,7 @@ window.LETTRES_ASTUCES = {
     sub: 'l\'avait',
     works: 'l\'a',
     forms: {
-      'là': { sub: 'ici', note: '« là » indique un lieu : on peut le remplacer par « ici ».' },
+      'là': { sub: 'ici', noHyphen: true, note: '« là » indique un lieu : on peut le remplacer par « ici » (là-bas et là-haut gardent aussi l\'accent).' },
       las: { note: '« las » veut dire « fatigué » : il est las, elle est lasse.' }
     },
     why: '« l\'a » est le verbe avoir avec « l\' » devant (il l\'a vu = il l\'avait vu). « la » accompagne un nom (la mer) ou le remplace (je la vois). « là » indique un lieu.',
