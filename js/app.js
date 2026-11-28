@@ -93,7 +93,8 @@
     const lvl = E.astuceLevel(a);
     const on = { bronze: 1, argent: 2, or: 3 }[lvl] || 0;
     const done = a ? a.days.length : 0;
-    const next = lvl === 'bronze' ? `Réussis ce sosie sur 2 autres jours pour l'argent (${done}/2).`
+    const what = window.LETTRES_ASTUCES[id] && window.LETTRES_ASTUCES[id].kind === 'form' ? 'cette règle' : 'ce sosie';
+    const next = lvl === 'bronze' ? `Réussis ${what} sur 2 autres jours pour l'argent (${done}/2).`
       : lvl === 'argent' ? `Encore des réussites sur ${4 - done} autre${4 - done > 1 ? 's' : ''} jour${4 - done > 1 ? 's' : ''} pour l'or.`
         : lvl === 'or' ? 'Carte dorée : astuce maîtrisée !' : 'Pas encore débloquée.';
     return h('div', { class: 'levels' },
@@ -144,7 +145,7 @@
         h('div', {}, h('div', { class: 'k', text: `Carte astuce · ${a.title}` }), h('div', { class: 'h', text: a.test }))),
       demo,
       h('p', { class: 'why' }, h('b', { text: 'Pourquoi ? ' }), a.why),
-      a.others ? h('p', { class: 'why' }, h('b', { text: 'Et les autres sosies ? ' }), a.others) : null,
+      a.others ? h('p', { class: 'why' }, h('b', { text: a.kind === 'form' ? 'Et les autres cas ? ' : 'Et les autres sosies ? ' }), a.others) : null,
       h('div', { class: 'trap' }, '⚠️ ', h('b', { text: 'Piège : ' }), a.trap),
       levelRow(id));
   }
@@ -199,21 +200,26 @@
       h('div', { class: 'panel-dark' },
         h('div', {}, h('div', { class: 'eyebrow', text: 'Astuce du jour' }),
           h('p', { class: 'big', text: window.LETTRES_ASTUCES[tip].test }),
-          h('p', { class: 'small', text: `Pour ne plus confondre ${window.LETTRES_ASTUCES[tip].title}.` })),
+          h('p', { class: 'small', text: window.LETTRES_ASTUCES[tip].kind === 'form'
+            ? `${window.LETTRES_ASTUCES[tip].title} : pour bien accorder.` : `Pour ne plus confondre ${window.LETTRES_ASTUCES[tip].title}.` })),
         h('div', {}, h('a', { class: 'btn sm', href: '#/astuces', text: 'Toutes mes astuces' }))));
 
+    const nDictees = (window.LETTRES_DICTEES || []).length;
     const rayons = h('div', { class: 'rayons' }, window.LETTRES_RAYONS.map((r, i) => {
-      const playable = r.terres.some(t => t.bank);
-      const st = routeStars(r);
+      const isDictees = r.id === 'dictees' && nDictees > 0;
+      const playable = isDictees || r.terres.some(t => t.bank);
+      const st = isDictees
+        ? { got: E.dictees(0).filter(x => d.dictees[x.id]).length, total: E.dictees(0).length }
+        : routeStars(r);
       const inner = [
         r.cover ? h('img', { class: 'cover', src: `${r.cover}-mini.webp`, alt: '', width: '420', height: '560', loading: 'lazy' }) : null,
         h('div', {}, h('div', { class: 'rs', text: `Rayon ${i + 1}` }), h('div', { class: 'rn', text: r.name })),
         h('div', {},
           playable ? bar('prog', st.total ? (100 * st.got) / st.total : 0) : null,
-          h('div', { class: 'foot' }, h('span', { text: playable ? `${st.got} / ${st.total} étoiles` : (r.late ? 'Plus loin sur la route' : 'En préparation') })))
+          h('div', { class: 'foot' }, h('span', { text: playable ? (isDictees ? `${st.got} / ${st.total} dictées` : `${st.got} / ${st.total} étoiles`) : (r.late ? 'Plus loin sur la route' : 'En préparation') })))
       ];
       return playable
-        ? h('a', { class: `rayon ${r.color}${r.cover ? ' has-cover' : ''}`, href: `#/rayon/${r.id}` }, inner)
+        ? h('a', { class: `rayon ${r.color}${r.cover ? ' has-cover' : ''}`, href: isDictees ? '#/dictees' : `#/rayon/${r.id}` }, inner)
         : h('div', { class: `rayon ${r.color} soon${r.cover ? ' has-cover' : ''}` }, inner);
     }));
 
@@ -236,6 +242,12 @@
   /** Grande illustration des fenêtres de fin de série (gardien, coffre, trophée). */
   function bigPicture(src, alt) {
     return h('div', { class: 'chest' }, h('img', { class: 'chest-img', src, alt: alt || '', width: '160', height: '160' }));
+  }
+
+  /** Lien vers la route de la terre (route des Sosies par défaut). */
+  function routeHref(terreId) {
+    const f = terreId && E.findTerre(terreId);
+    return `#/rayon/${f ? f.rayon.id : 'homophones'}`;
   }
 
   function renderRoute(rayonId) {
@@ -294,7 +306,7 @@
         f.terre.img ? h('img', { src: `${f.terre.img}-mini.webp`, alt: '', width: '64', height: '64' }) : null,
         h('div', {}, h('div', { class: 'eyebrow', text: 'Nouvelle terre' }), h('h2', { text: f.terre.name }), h('span', { class: 'muted', text: f.terre.sub }))),
       h('div', { class: 'card' },
-        h('h3', { text: 'Tu connais déjà ces sosies ?' }),
+        h('h3', { text: f.rayon.id === 'homophones' ? 'Tu connais déjà ces sosies ?' : 'Tu connais déjà cette règle ?' }),
         h('p', { class: 'muted', text: `Fais le test express : ${E.PLACEMENT.PER_TIER} phrases par étoile. Chaque série réussie sans faute te donne l'étoile directement. Le test ne se fait qu'une fois.` }),
         h('div', { class: 'row' },
           h('a', { class: 'btn primary', href: `#/test/${terreId}`, text: 'Faire le test express' }),
@@ -363,12 +375,13 @@
     const item = s.item;
     if (!item) {
       if (s.done) { showSeriesEnd(s.done); return; }
-      setScreen('route', h('div', { class: 'card empty' }, 'Cette terre est encore en préparation. ', h('a', { href: '#/rayon/homophones', text: 'Retour à la route' })));
+      setScreen('route', h('div', { class: 'card empty' }, 'Cette terre est encore en préparation. ', h('a', { href: routeHref(s.terreId), text: 'Retour à la route' })));
       return;
     }
     const th = interestOf(item.theme);
     const p = sentenceParts(item);
-    const blank = h('span', { class: 'blank', text: ' ? ' });
+    // Accords : le mot de départ s'affiche dans le trou, « (cheval) », et l'élève l'écrit accordé
+    const blank = h('span', { class: 'blank' + (item.base ? ' base' : ''), text: item.base ? `(${item.base})` : ' ? ' });
     const sentence = h('p', { class: 'sentence' }, p.before, blank, p.after);
     const zone = h('div', { class: 'ex-result' });
     let controls;
@@ -442,7 +455,7 @@
         h('div', { class: 'card' },
           h('p', { class: 'muted center small' }, item.isReview ? '🔁 Petit rappel · ' : '', th ? `Thème · ${th.label} ${th.emoji}` : ''),
           sentence, controls, zone),
-        s.mode === 'terre' ? h('p', { class: 'center' }, h('a', { class: 'small', href: '#/rayon/homophones', text: '← Retour à la route' })) : null));
+        s.mode === 'terre' ? h('p', { class: 'center' }, h('a', { class: 'small', href: routeHref(s.terreId), text: '← Retour à la route' })) : null));
   }
 
   function showGardienReady() {
@@ -450,7 +463,7 @@
     const t = E.findTerre(id).terre;
     const g = t.gardien;
     const close = modal(h('div', { class: 'center' },
-      g ? bigPicture(`${g.img}.webp`, g.name) : h('div', { class: 'chest', 'aria-hidden': 'true', text: '🛡️' }),
+      g && g.img ? bigPicture(`${g.img}.webp`, g.name) : h('div', { class: 'chest', 'aria-hidden': 'true', text: '🛡️' }),
       h('h2', { text: '4 étoiles !' }),
       h('p', { text: `${g ? g.name : 'Le gardien'}, gardien de ${t.name}, t'attend : ${E.GARDIEN.SIZE} phrases de toute la terre, ${E.GARDIEN.PASS} justes pour ouvrir le coffre.` }),
       h('div', { class: 'row' },
@@ -471,7 +484,7 @@
     } else if (q.kind === 'gardien') {
       icon = q.passed ? '🎁' : '🛡️';
       const g = E.findTerre(s.terreId).terre.gardien;
-      pic = q.passed ? bigPicture('img/objets/coffre-ouvert-mini.webp') : (g ? bigPicture(`${g.img}.webp`, g.name) : null);
+      pic = q.passed ? bigPicture('img/objets/coffre-ouvert-mini.webp') : (g && g.img ? bigPicture(`${g.img}.webp`, g.name) : null);
       title = q.passed ? 'Gardien vaincu, coffre ouvert !' : `${g ? g.name : 'Le gardien'} résiste`;
       text = q.passed ? `${q.good} sur ${q.total} ! +${q.trophies} 🏆${q.astuces.length ? ' et de nouvelles cartes astuces' : ''}. La terre est conquise.`
         : `${q.good} sur ${q.total} : il en faut ${q.need}. Entraîne-toi encore un peu dans la terre et reviens le défier.`;
@@ -479,7 +492,7 @@
     } else {
       icon = q.tiers ? '⭐' : '🌱';
       title = q.tiers ? `${plural(q.tiers, 'étoile')} d'office !` : 'On commence au début';
-      text = q.tiers ? `Tu connais déjà bien ces sosies : ${plural(q.tiers, 'étoile')} validée${q.tiers > 1 ? 's' : ''}, +${q.trophies} 🏆. La suite t'attend.`
+      text = q.tiers ? `Tu connais déjà bien ${E.findTerre(s.terreId).rayon.id === 'homophones' ? 'ces sosies' : 'cette règle'} : ${plural(q.tiers, 'étoile')} validée${q.tiers > 1 ? 's' : ''}, +${q.trophies} 🏆. La suite t'attend.`
         : 'Pas de souci : la terre commence par les bases, et chaque bonne réponse rapporte des trophées.';
       back = `#/terre/${s.terreId}`; backLabel = 'Continuer la terre';
     }
@@ -495,6 +508,242 @@
   }
 
   // ---------------------------------------------------------------------------------------------
+  // Dictées : liste, écoute, copie, correction
+  // ---------------------------------------------------------------------------------------------
+  const DX = window.LettresDictee;
+  const VOICES = [
+    { id: 'jessica', label: 'Jessica' },
+    { id: 'pierre', label: 'Pierre' }
+  ];
+  const LEVELS = { 1: 'Courte', 2: 'Moyenne', 3: 'Longue' };
+  const pref = (k, def) => { try { return localStorage.getItem(k) || def; } catch (e) { return def; } };
+  const setPref = (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* aucun */ } };
+  const voicePref = () => { const v = pref('lettres_dictee_voix', 'jessica'); return VOICES.some(x => x.id === v) ? v : 'jessica'; };
+  const speedPref = () => { const v = Number(pref('lettres_dictee_vitesse', '1')); return v >= 0.7 && v <= 1.3 ? v : 1; };
+  const wordCount = d => DX.tokenize(DX.parse(d.text).plain).filter(t => !/^[.,;:!?…]$/.test(t)).length;
+  /** Famille d'une cause de faute (couleur) : taxonomie des exercices, sinon causes propres aux dictées. */
+  function causeInfo(tag) {
+    const T = window.LETTRES_TAXONOMY[tag];
+    if (T) return { label: T.label, family: T.family, astuce: T.astuce, tip: null };
+    const c = DX.CAUSES[tag] || DX.CAUSES['dict.usage'];
+    return { label: c.label, family: c.family, astuce: c.astuce || null, tip: c.tip };
+  }
+  const famClass = f => ({ homophone: 'homo', accord: 'acc', usage: 'usage', accent: 'accent', ponct: 'ponct', mot: 'mot' }[f] || 'usage');
+
+  let dicteeLevel = 0;
+  function renderDictees() {
+    const d = S.load();
+    const r = window.LETTRES_RAYONS.find(x => x.id === 'dictees');
+    const list = E.dictees(dicteeLevel);
+    const levelChips = h('div', { class: 'chips' }, [[0, 'Toutes'], [1, 'Courtes'], [2, 'Moyennes'], [3, 'Longues']].map(([v, l]) =>
+      h('button', { class: 'chip-toggle', type: 'button', 'aria-pressed': dicteeLevel === v ? 'true' : 'false', text: l, onclick: () => { dicteeLevel = v; renderDictees(); } })));
+    const cards = list.length ? list.map(x => {
+      const th = interestOf(x.theme);
+      const res = d.dictees[x.id];
+      return h('a', { class: 'card dictee-card', href: `#/dictee/${x.id}` },
+        h('div', { class: 'dc-top' },
+          h('span', { class: 'muted small', text: `${th ? th.emoji + ' ' + th.label : ''} · ${LEVELS[x.level]} · ${wordCount(x)} mots` }),
+          res ? h('span', { class: 'score-pill' + (res.best >= 90 ? ' gold' : ''), text: `${res.best} %` }) : null),
+        h('div', { class: 'nm', text: x.title }),
+        h('span', { class: 'small', text: res ? `Meilleur score · ${plural(res.attempts, 'essai')}` : 'Pas encore faite' }));
+    }) : [h('div', { class: 'card empty' }, 'Aucune dictée dans tes thèmes pour ce niveau. ', h('a', { href: '#/reglages', text: 'Choisir d\'autres thèmes' }))];
+    setScreen('route',
+      h('div', { class: 'route-top' },
+        h('div', {}, h('div', { class: 'eyebrow', text: 'Rayon Dictées' }), h('h2', { text: r ? r.route : 'La salle d\'écoute' }),
+          h('p', { class: 'muted', text: 'Écoute le texte en entier, puis écris-le groupe de mots par groupe de mots : la voix dit la ponctuation. À la fin, chaque faute est expliquée et rangée par cause.' })),
+        h('div', { class: 'meter' },
+          h('div', { class: 'row' }, h('b', { text: `🏆 ${fmt(d.routes.dictees || 0)} trophées` })),
+          h('div', { class: 'small muted', text: `${E.dictees(0).filter(x => d.dictees[x.id]).length} / ${E.dictees(0).length} dictées faites dans tes thèmes` }))),
+      levelChips,
+      h('div', { class: 'dictee-grid' }, cards));
+  }
+
+  /** Lecteur : l'audio est chargé par fetch (réponse complète, que le service worker garde pour le hors-ligne). */
+  const audioCache = new Map();
+  function audioUrl(id, voice, n) { return `audio/${id}/${voice}-${n}.mp3`; }
+  function loadAudio(url) {
+    if (!audioCache.has(url)) {
+      audioCache.set(url, fetch(url).then(r => { if (!r.ok) throw new Error(String(r.status)); return r.blob(); })
+        .then(b => URL.createObjectURL(new Blob([b], { type: 'audio/mpeg' }))).catch(e => { audioCache.delete(url); throw e; }));
+    }
+    return audioCache.get(url);
+  }
+  const player = new Audio();
+  player.preservesPitch = true;
+  let playToken = 0;
+  function stopAudio() {
+    playToken++;
+    player.pause();
+    if (window.speechSynthesis) window.speechSynthesis.cancel();
+  }
+  /** Joue un fichier ; sans audio enregistré, la voix du navigateur prend le relais. */
+  function play(url, fallbackText, speed, onEnd) {
+    stopAudio();
+    const token = playToken;
+    const done = () => { if (token === playToken && onEnd) onEnd(); };
+    loadAudio(url).then(src => {
+      if (token !== playToken) return;
+      player.src = src;
+      player.playbackRate = speed;
+      player.onended = done;
+      return player.play();
+    }).catch(() => {
+      if (token !== playToken || !window.speechSynthesis) { done(); return; }
+      const u = new SpeechSynthesisUtterance(fallbackText);
+      u.lang = 'fr-FR';
+      u.rate = 0.9 * speed;
+      u.onend = done;
+      window.speechSynthesis.speak(u);
+    });
+  }
+
+  function renderDictee(id) {
+    const x = E.findDictee(id);
+    if (!x) { location.hash = '#/dictees'; return; }
+    const th = interestOf(x.theme);
+    const plain = DX.parse(x.text).plain;
+    const segs = DX.segments(plain);
+    let voice = voicePref(), speed = speedPref(), cur = 0; // cur : groupe en cours (1…n), 0 avant le début
+
+    const status = h('p', { class: 'dx-status', 'aria-live': 'polite' });
+    const nowPlaying = on => { app.querySelector('.dx-player').classList.toggle('playing', on); };
+    const playFull = () => {
+      nowPlaying(true);
+      status.textContent = 'Lecture du texte en entier…';
+      play(audioUrl(x.id, voice, 'full'), plain, speed, () => { nowPlaying(false); status.textContent = cur ? `Groupe ${cur} / ${segs.length}` : 'Quand tu es prêt, lance le premier groupe.'; });
+    };
+    const playSeg = n => {
+      if (n < 1 || n > segs.length) return;
+      cur = n;
+      nowPlaying(true);
+      status.textContent = `Groupe ${cur} / ${segs.length}`;
+      nextBtn.textContent = cur >= segs.length ? 'Fin ✓' : 'Suivant ▶';
+      nextBtn.disabled = cur >= segs.length;
+      prevBtn.disabled = cur <= 1;
+      againBtn.disabled = false;
+      play(audioUrl(x.id, voice, n), DX.spoken(segs[n - 1]), speed, () => nowPlaying(false));
+      if (n < segs.length) loadAudio(audioUrl(x.id, voice, n + 1)).catch(() => { /* lecture de secours */ });
+      area.focus();
+    };
+    const prevBtn = h('button', { class: 'btn', type: 'button', text: '◀ Précédent', disabled: true, onclick: () => playSeg(cur - 1) });
+    const againBtn = h('button', { class: 'btn', type: 'button', text: '⟲ Réécouter', disabled: true, onclick: () => playSeg(cur) });
+    const nextBtn = h('button', { class: 'btn primary', type: 'button', text: 'Premier groupe ▶', onclick: () => playSeg(cur + 1) });
+
+    const voiceChips = h('div', { class: 'chips', role: 'group', 'aria-label': 'Voix' }, VOICES.map(v => h('button', {
+      class: 'chip-toggle', type: 'button', 'aria-pressed': v.id === voice ? 'true' : 'false', text: v.label, onclick: ev => {
+        voice = v.id; setPref('lettres_dictee_voix', v.id);
+        ev.currentTarget.parentNode.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b === ev.currentTarget ? 'true' : 'false'));
+      }
+    })));
+    const speedOut = h('output', { text: `×${speed.toFixed(1).replace('.', ',')}` });
+    const speedInput = h('input', { type: 'range', min: '0.7', max: '1.3', step: '0.1', value: String(speed), 'aria-label': 'Vitesse de lecture', oninput: () => {
+      speed = Number(speedInput.value); setPref('lettres_dictee_vitesse', String(speed));
+      speedOut.textContent = `×${speed.toFixed(1).replace('.', ',')}`;
+      player.playbackRate = speed;
+    } });
+
+    const area = h('textarea', { class: 'dx-copy', rows: '8', autocomplete: 'off', autocapitalize: 'sentences', autocorrect: 'off', spellcheck: 'false',
+      'aria-label': 'Ta copie', placeholder: 'Écris ici ce que tu entends…', onkeydown: ev => {
+        // Raccourcis : Ctrl + Entrée pour le groupe suivant, Ctrl + Espace pour réécouter
+        if (ev.ctrlKey && ev.key === 'Enter') { ev.preventDefault(); playSeg(cur + 1); }
+        else if (ev.ctrlKey && ev.key === ' ') { ev.preventDefault(); if (cur) playSeg(cur); }
+      } });
+    const finish = h('button', { class: 'btn primary', type: 'button', text: 'Corriger ma dictée', onclick: () => {
+      if (!area.value.trim()) { toast('Écris d\'abord ta dictée.'); area.focus(); return; }
+      stopAudio();
+      const res = DX.correct(x.text, area.value);
+      const rec = E.recordDictee(x.id, res);
+      refreshHeader();
+      renderDicteeResult(x, area.value, res, rec);
+    } });
+
+    setScreen('route', h('div', { class: 'ex dictee' },
+      h('div', { class: 'terre-banner' },
+        h('div', {}, h('div', { class: 'eyebrow', text: `Dictée · ${LEVELS[x.level]} · ${th ? th.emoji + ' ' + th.label : ''}` }),
+          h('h2', { text: x.title }), h('span', { class: 'muted', text: `${wordCount(x)} mots · ${plural(segs.length, 'groupe')}` }))),
+      h('div', { class: 'card dx-player' },
+        h('div', { class: 'dx-settings' },
+          h('div', {}, h('span', { class: 'small muted', text: 'Voix' }), voiceChips),
+          h('label', { class: 'dx-speed' }, h('span', { class: 'small muted', text: 'Vitesse' }), speedInput, speedOut)),
+        h('div', { class: 'row' }, h('button', { class: 'btn dark', type: 'button', text: '🎧 Écouter tout le texte', onclick: playFull })),
+        status,
+        h('div', { class: 'row dx-nav' }, prevBtn, againBtn, nextBtn),
+        h('p', { class: 'small muted dx-keys', text: 'Astuce : Ctrl + Entrée lance le groupe suivant, Ctrl + Espace le fait réécouter, sans quitter ta copie.' })),
+      h('div', { class: 'card' }, area, accentPad(area),
+        h('div', { class: 'ex-actions' }, finish)),
+      h('p', { class: 'center' }, h('a', { class: 'small', href: '#/dictees', text: '← Toutes les dictées', onclick: stopAudio }))));
+    status.textContent = 'Commence par écouter le texte en entier.';
+  }
+
+  function renderDicteeResult(x, copy, res, rec) {
+    const detail = h('div', { class: 'dx-detail', 'aria-live': 'polite' });
+    const showFault = e => {
+      const c = causeInfo(e.tag);
+      const PN = { ',': 'une virgule', '.': 'un point', '!': 'un point d\'exclamation', '?': 'un point d\'interrogation', ':': 'deux-points', ';': 'un point-virgule' };
+      const what = e.ref === null ? (e.punct && PN[e.given] ? `Il y a ${PN[e.given]} en trop.` : `« ${e.given} » n'est pas dans le texte.`)
+        : !e.given ? (e.punct && PN[e.ref] ? `Il manque ${PN[e.ref]}.` : `Il manque « ${e.ref} ».`)
+          : `Tu as écrit « ${e.given} » : il fallait « ${e.ref} ».`;
+      detail.replaceChildren(h('div', { class: `dx-fault fam-line-${famClass(c.family)}` },
+        h('b', { text: c.label }), h('p', { text: what }), c.tip ? h('p', { class: 'small', text: c.tip }) : null),
+      ...(c.astuce && window.LETTRES_ASTUCES[c.astuce] ? [astuceCard(c.astuce)] : []));
+    };
+    // Copie corrigée : mots justes tels quels, fautes colorées par cause (clic : explication)
+    const words = [];
+    res.entries.forEach((e, i) => {
+      const glueLeft = e.punct && /^[.,]$/.test(e.ref || e.given);
+      const prev = i ? res.entries[i - 1] : null;
+      const afterApos = prev && /'$/.test(prev.ok ? prev.ref : (prev.ref || prev.given || ''));
+      if (i && !glueLeft && !afterApos) words.push(' ');
+      if (e.ok) { words.push(e.ref); return; }
+      const c = causeInfo(e.tag);
+      words.push(h('button', { class: `dw err fam-text-${famClass(c.family)}${!e.given ? ' miss' : ''}${e.ref === null ? ' extra' : ''}`, type: 'button',
+        title: c.label, 'aria-label': `${c.label} : ${e.ref === null ? 'mot en trop ' + e.given : (e.given ? e.given + ', il fallait ' + e.ref : 'il manque ' + e.ref)}`,
+        onclick: () => showFault(e) },
+      e.given && e.ref !== null ? h('s', { text: e.given }) : null,
+      e.ref !== null ? h('b', { text: e.ref }) : h('s', { text: e.given })));
+    });
+    // Bilan par cause
+    // À égalité, les causes qui ont une astuce (homophones, accords) passent devant ; la ponctuation en dernier
+    const rank = tag => (window.LETTRES_TAXONOMY[tag] ? 0 : tag === 'dict.ponct' || tag === 'dict.majuscule' ? 2 : 1);
+    const byCause = Object.entries(res.counts).sort((a, b) => b[1] - a[1] || rank(a[0]) - rank(b[0]));
+    const faults = res.entries.filter(e => !e.ok).length;
+    const main = byCause[0] ? causeInfo(byCause[0][0]) : null;
+    const summary = byCause.length
+      ? h('div', { class: 'dx-summary' },
+        h('h3', { text: 'Bilan par cause' }),
+        h('ul', { class: 'dx-causes' }, byCause.map(([tag, n]) => {
+          const c = causeInfo(tag);
+          return h('li', {}, h('span', { class: `bar fam-${famClass(c.family)}` }), h('span', { text: c.label }), h('b', { text: String(n) }));
+        })),
+        main ? h('p', {}, h('b', { text: 'Ta faute principale : ' }), `${main.label.toLowerCase()}. `,
+          main.astuce && window.LETTRES_ASTUCES[main.astuce] ? `Relis la carte astuce « ${window.LETTRES_ASTUCES[main.astuce].title} » : elle est juste en dessous quand tu cliques sur une faute.` : (main.tip || '')) : null)
+      : h('p', { class: 'feedback ok', text: 'Aucune faute : bravo, copie parfaite !' });
+    const score = rec.score;
+    setScreen('route', h('div', { class: 'ex dictee' },
+      h('div', { class: 'terre-banner' },
+        h('div', {}, h('div', { class: 'eyebrow', text: 'Correction' }), h('h2', { text: x.title }))),
+      h('div', { class: 'card dx-score' },
+        h('div', { class: 'big-score' + (score >= 90 ? ' gold' : ''), text: `${score} %` }),
+        h('div', {},
+          h('b', { text: `${res.wordsOk} mots justes sur ${res.words}` }),
+          h('p', { class: 'muted small', text: `${plural(faults, 'faute')} en tout${res.counts['dict.ponct'] ? `, dont ${res.counts['dict.ponct']} de ponctuation` : ''}.` }),
+          rec.trophies ? h('span', { class: 'gain', text: `+${rec.trophies} 🏆` }) : h('span', { class: 'small muted', text: rec.first ? '' : `Meilleur score : ${rec.best} %. Les trophées récompensent un nouveau record.` }))),
+      h('div', { class: 'card' },
+        h('h3', { text: 'Ta copie corrigée' }),
+        faults ? h('p', { class: 'small muted', text: 'Clique sur une faute pour comprendre pourquoi et retenir l\'astuce.' }) : null,
+        h('p', { class: 'dx-corrected' }, words),
+        detail),
+      h('div', { class: 'card' }, summary),
+      h('details', { class: 'card' }, h('summary', { text: 'Le texte de la dictée' }), h('p', { class: 'dx-text', text: DX.parse(x.text).plain })),
+      h('div', { class: 'row center' },
+        h('a', { class: 'btn', href: `#/dictee/${x.id}`, text: 'Refaire cette dictée', onclick: () => { if (location.hash === `#/dictee/${x.id}`) renderDictee(x.id); } }),
+        h('a', { class: 'btn primary', href: '#/dictees', text: 'Autre dictée' }))));
+    if (rec.unlocked.length) toast(`Nouvelle carte astuce : ${rec.unlocked.map(a => window.LETTRES_ASTUCES[a].title).join(', ')} 💡`);
+    const first = res.entries.find(e => !e.ok && rank(e.tag) === 0) || res.entries.find(e => !e.ok && rank(e.tag) === 1) || res.entries.find(e => !e.ok);
+    if (first) showFault(first);
+  }
+
+  // ---------------------------------------------------------------------------------------------
   // Astuces, carnet, réglages
   // ---------------------------------------------------------------------------------------------
   function renderAstuces() {
@@ -504,7 +753,7 @@
     setScreen('astuces',
       h('div', { class: 'eyebrow', text: 'Ma collection' }),
       h('h2', { text: 'Mes cartes astuces' }),
-      h('p', { class: 'muted', text: `${got} / ${ids.length} cartes. Une carte se débloque à ta première erreur sur un sosie (ou dans le coffre d'une terre), puis passe bronze, argent et or quand tu réussis ce sosie sur des jours différents.` }),
+      h('p', { class: 'muted', text: `${got} / ${ids.length} cartes. Une carte se débloque à ta première erreur sur un sosie ou une règle (ou dans le coffre d'une terre), puis passe bronze, argent et or quand tu la réussis sur des jours différents.` }),
       h('div', { class: 'astuce-grid' }, ids.map(id => {
         const a = window.LETTRES_ASTUCES[id];
         if (!d.astuces[id]) {
@@ -609,7 +858,7 @@
             } })),
           fileInput),
         h('div', { class: 'card' }, h('h3', { text: 'Crédits' }),
-          h('p', { class: 'muted small', text: 'Polices sous licence libre SIL OFL 1.1 : Fraunces (Undercase Type), Inter (Rasmus Andersson), OpenDyslexic (Abbie Gonzalez). Illustrations originales. Phrases d\'exercices originales.' }))));
+          h('p', { class: 'muted small', text: 'Polices sous licence libre SIL OFL 1.1 : Fraunces (Undercase Type), Inter (Rasmus Andersson), OpenDyslexic (Abbie Gonzalez). Illustrations originales. Phrases d\'exercices et textes de dictées originaux. Voix des dictées Jessica et Pierre : jeu de données UPMC (licence CC BY-SA 4.0), synthèse Piper (Open Home Foundation).' }))));
   }
 
   // ---------------------------------------------------------------------------------------------
@@ -646,7 +895,7 @@
     };
     if (name === 'rayon') renderRoute(arg);
     else if (name === 'terre') {
-      if (!E.isTerreOpen(arg)) { location.hash = '#/rayon/homophones'; return; }
+      if (!E.isTerreOpen(arg)) { location.hash = routeHref(arg); return; }
       if (!resume('terre', 'terreId', arg)) {
         if (E.placementAvailable(arg)) renderTerreDoor(arg);
         else { E.startTerre(arg); renderExercise(); }
@@ -659,7 +908,7 @@
       }
     } else if (name === 'gardien') {
       if (!resume('gardien', 'terreId', arg)) {
-        if (!E.isTerreOpen(arg) || !E.gardienAvailable(arg)) { location.hash = '#/rayon/homophones'; return; }
+        if (!E.isTerreOpen(arg) || !E.gardienAvailable(arg)) { location.hash = routeHref(arg); return; }
         E.startGardien(arg);
         renderExercise();
       }
@@ -670,7 +919,9 @@
         E.startQuest(tag);
         renderExercise();
       }
-    } else if (name === 'astuces') renderAstuces();
+    } else if (name === 'dictees') { stopAudio(); renderDictees(); }
+    else if (name === 'dictee') { stopAudio(); renderDictee(arg); }
+    else if (name === 'astuces') renderAstuces();
     else if (name === 'carnet') renderCarnet();
     else if (name === 'reglages') renderReglages();
     else renderHome();

@@ -121,5 +121,42 @@ window.LETTRES_ASTUCES = {
     why: 'Devant un verbe, « leur » veut dire « à eux » : il est invariable (je leur parle = je lui parle). Devant un nom, il s\'accorde : leur maison (une seule), leurs maisons (plusieurs).',
     others: '',
     trap: '« Ils prennent leur sac » : chacun a un seul sac, « leur » reste au singulier. Demande-toi : combien de sacs chacun a-t-il ?'
+  },
+
+  // -------------------------------------------------------------------------------------------
+  // Route des Chaînes (accords). kind 'form' : l'élève écrit le mot accordé à partir du mot de
+  // départ ; chaque question porte sa propre explication (note) et, en QCM, ses propres choix.
+  // -------------------------------------------------------------------------------------------
+  'pluriel-nom': {
+    kind: 'form',
+    title: 'Le pluriel des noms',
+    test: 'Regarde le petit mot devant le nom : les, des, mes, ces, deux, plusieurs… Alors le nom prend un s, parfois un x.',
+    why: 'On n\'entend pas le s du pluriel : c\'est le petit mot devant (le déterminant) qui prévient qu\'il y en a plusieurs.',
+    others: 'Les mots en -eau et -eu prennent un x (des bateaux, des jeux). Les mots en -al font -aux (des chevaux), sauf bal, carnaval, chacal, festival, récital et régal.',
+    trap: 'Sept mots en -ou prennent un x : « Viens, mon chou, mon bijou, mon joujou, sur mes genoux, et jette des cailloux à ce hibou plein de poux ! » Les autres prennent un s : des trous, des clous.'
+  },
+  'accord-adj': {
+    kind: 'form',
+    title: 'L\'accord de l\'adjectif',
+    test: 'Demande-toi : de quel nom parle l\'adjectif ? Il prend son genre (masculin, féminin) et son nombre (singulier, pluriel).',
+    why: 'L\'adjectif est le compagnon du nom : il s\'habille comme lui. Au féminin, on ajoute souvent un e ; au pluriel, un s.',
+    others: 'Certains féminins changent davantage : heureux → heureuse, neuf → neuve, léger → légère, gentil → gentille, bon → bonne.',
+    trap: 'Un nom masculin et un nom féminin ensemble : l\'adjectif se met au masculin pluriel (un chat et une chatte noirs).'
+  },
+  'sujet-verbe': {
+    kind: 'form',
+    title: 'Le verbe et son sujet',
+    test: 'Demande « Qui est-ce qui… ? » devant le verbe pour trouver le sujet, puis remplace-le par il ou ils.',
+    why: 'Le verbe s\'accorde avec son sujet. Avec ils ou elles, il prend -ent au présent, même si on ne l\'entend pas : ils chantent.',
+    others: 'Avec tu, le verbe prend presque toujours un s : tu chantes, tu finis. Avec je, regarde la terminaison : je chante, je finis.',
+    trap: '« Je les regarde » : « les » est devant le verbe, mais ce n\'est pas le sujet. Le sujet, c\'est « je » : pas de -ent.'
+  },
+  'chaine': {
+    kind: 'form',
+    title: 'La chaîne d\'accords',
+    test: 'Trouve le chef de la chaîne (le nom ou le sujet), puis donne ses marques à tous les mots qui dépendent de lui.',
+    why: 'Dans « Les petites souris grises courent », le nom « souris » commande : le déterminant, les adjectifs et le verbe portent tous sa marque du pluriel.',
+    others: 'Fais le trajet à voix haute : « les… petites… souris… grises… courent ». À chaque mot, demande : à qui je m\'accorde ?',
+    trap: 'Le sujet peut être loin du verbe, ou placé après lui : « Sur la branche chantent deux oiseaux ». Qui est-ce qui chante ? Deux oiseaux.'
   }
 };

@@ -30,6 +30,17 @@ window.LettresEngine = {
   now() { return Date.now(); },
   random() { return Math.random(); },
 
+  /** Série de jours : +1 si l'élève était là hier, sinon on repart à 1. */
+  touchDay(d, day, now) {
+    if (d.user.lastDay === day) return;
+    const y = new Date(now - 86400000);
+    const pad = n => String(n).padStart(2, '0');
+    const yesterday = `${y.getFullYear()}-${pad(y.getMonth() + 1)}-${pad(y.getDate())}`;
+    d.user.streak = d.user.lastDay === yesterday ? d.user.streak + 1 : 1;
+    d.user.bestStreak = Math.max(d.user.bestStreak, d.user.streak);
+    d.user.lastDay = day;
+  },
+
   // ---------------------------------------------------------------------------------------------
   // Modèle de paliers (porté du site de maths)
   // ---------------------------------------------------------------------------------------------
@@ -286,15 +297,7 @@ window.LettresEngine = {
     };
 
     window.LettresStorage.update(d => {
-      // Série de jours
-      if (d.user.lastDay !== day) {
-        const y = new Date(now - 86400000);
-        const pad = n => String(n).padStart(2, '0');
-        const yesterday = `${y.getFullYear()}-${pad(y.getMonth() + 1)}-${pad(y.getDate())}`;
-        d.user.streak = d.user.lastDay === yesterday ? d.user.streak + 1 : 1;
-        d.user.bestStreak = Math.max(d.user.bestStreak, d.user.streak);
-        d.user.lastDay = day;
-      }
+      this.touchDay(d, day, now);
       d.stats.answers++;
       if (ok) d.stats.good++;
 
@@ -507,5 +510,63 @@ window.LettresEngine = {
       });
     }
     return { kind: 'quest', passed, good, total: s.queue.length, trophies: passed ? this.TROPHIES.QUEST : 0 };
+  },
+
+  // ---------------------------------------------------------------------------------------------
+  // Dictées (correction : js/dictee.js)
+  // ---------------------------------------------------------------------------------------------
+  DICTEE: { BASE: 10, PER_POINT: 0.5, GAP_MAX: 2 },
+
+  /** Dictées des thèmes de l'élève (toutes s'il n'en a choisi aucun), éventuellement d'un niveau. */
+  dictees(level) {
+    const all = (window.LETTRES_DICTEES || []).filter(x => !level || x.level === level);
+    return this.themed(all);
+  },
+  findDictee(id) {
+    return (window.LETTRES_DICTEES || []).find(x => x.id === id) || null;
+  },
+
+  /**
+   * Enregistre une dictée corrigée. Trophées : 10 + la moitié de la note la première fois ;
+   * ensuite, seulement le progrès sur le meilleur score (jamais de perte).
+   * Les fautes dont la cause a une étiquette de la taxonomie (homophones, accords) vont au carnet de lacunes,
+   * au plus GAP_MAX par cause et par dictée, et débloquent la carte astuce correspondante.
+   */
+  recordDictee(id, res) {
+    const D = window.LettresDictee;
+    const score = D.score(res);
+    const day = this.today();
+    const now = this.now();
+    const out = { score, trophies: 0, best: score, first: false, improved: false, unlocked: [] };
+    const T = window.LETTRES_TAXONOMY;
+    window.LettresStorage.update(d => {
+      this.touchDay(d, day, now);
+      const prev = d.dictees[id];
+      out.first = !prev;
+      const before = prev ? prev.best : 0;
+      if (!prev) out.trophies = this.DICTEE.BASE + Math.round(score * this.DICTEE.PER_POINT);
+      else if (score > before) out.trophies = Math.round((score - before) * this.DICTEE.PER_POINT);
+      out.improved = !!prev && score > before;
+      out.best = Math.max(before, score);
+      d.dictees[id] = { best: out.best, attempts: (prev ? prev.attempts : 0) + 1, last: day };
+      d.user.trophies += out.trophies;
+      d.routes.dictees = (d.routes.dictees || 0) + out.trophies;
+      Object.entries(res.counts).forEach(([tag, n]) => {
+        const astuce = T[tag] ? T[tag].astuce : (D.CAUSES[tag] && D.CAUSES[tag].astuce);
+        if (T[tag]) {
+          const g = d.gaps[tag] || { n: 0, days: [], last: 0 };
+          g.n += Math.min(n, this.DICTEE.GAP_MAX);
+          if (!g.days.includes(day)) g.days.push(day);
+          g.last = now;
+          d.gaps[tag] = g;
+        }
+        if (astuce && window.LETTRES_ASTUCES[astuce] && !d.astuces[astuce]) {
+          d.astuces[astuce] = { at: day, days: [] };
+          out.unlocked.push(astuce);
+        }
+      });
+      return d;
+    });
+    return out;
   }
 };

@@ -20,7 +20,7 @@ const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'e2e-lettres-'));
 const PORT = 9300 + Math.floor(Math.random() * 500);
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8',
-  '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.webp': 'image/webp', '.woff2': 'font/woff2' };
+  '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.webp': 'image/webp', '.woff2': 'font/woff2', '.mp3': 'audio/mpeg', '.jpg': 'image/jpeg' };
 
 const bin = [process.env.CHROME_BIN].find(b => b && fs.existsSync(b));
 if (!bin) { console.error('Définir CHROME_BIN (chemin de Brave ou Chromium).'); process.exit(2); }
@@ -191,6 +191,27 @@ const nextQ = `document.querySelector('.ex-actions .btn').click(), true`;
     await shot('06-route-accueil');
     const exp = await ev('JSON.parse(LettresStorage.exportJson()).app');
     if (exp !== 'etabli-des-lettres') throw new Error('export');
+  });
+
+  await step('Dictée : liste des thèmes, audio, copie corrigée, trophées et carnet', async () => {
+    await ev(`location.hash = '#/dictees'`);
+    await waitFor('document.querySelectorAll(".dictee-card").length > 0');
+    const off = await ev(`(() => { const th = LettresStorage.load().user.interests; return [...document.querySelectorAll('.dictee-card')].filter(a => !th.includes(LettresEngine.findDictee(a.getAttribute('href').split('/').pop()).theme)).length; })()`);
+    if (off) throw new Error(`${off} dictée(s) hors des thèmes choisis`);
+    const id = await ev(`document.querySelector('.dictee-card').getAttribute('href').split('/').pop()`);
+    await ev(`location.hash = '#/dictee/${id}'`);
+    await waitFor('!!document.querySelector("textarea.dx-copy")');
+    const audio = await ev(`fetch('audio/${id}/jessica-1.mp3').then(r => r.ok && r.headers.get('content-type'))`);
+    if (!audio || !/audio|mpeg/.test(audio)) throw new Error('audio du premier groupe introuvable : ' + audio);
+    const before = await ev('LettresStorage.load().user.trophies');
+    // Copie avec une confusion et / est (si le texte en contient) et un accent oublié
+    await ev(`(() => { const p = LettresDictee.parse(LettresEngine.findDictee('${id}').text).plain;
+      document.querySelector('textarea.dx-copy').value = p.replace(/\\bet\\b/, 'est').replace('é', 'e');
+      document.querySelector('.dictee .ex-actions .btn').click(); return true; })()`);
+    await waitFor('!!document.querySelector(".dx-score")');
+    const r = await ev(`({ faults: document.querySelectorAll('.dw.err').length, score: LettresStorage.load().dictees['${id}'], tr: LettresStorage.load().user.trophies })`);
+    if (!r.faults || !r.score || r.score.best >= 100 || r.tr <= before) throw new Error('correction : ' + JSON.stringify(r));
+    await shot('06b-dictee-correction');
   });
 
   await step('Test express : 12 phrases justes donnent les 4 étoiles d\'office', async () => {

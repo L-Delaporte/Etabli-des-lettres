@@ -24,7 +24,8 @@ window.LettresStorage = {
       gaps: {},
       astuces: {},
       quests: { done: 0 },
-      stats: { answers: 0, good: 0 }
+      stats: { answers: 0, good: 0 },
+      dictees: {} // { id: { best: % de mots justes, attempts, last: jour } }
     };
   },
 
@@ -107,6 +108,13 @@ window.LettresStorage = {
       });
     }
     if (isObj(data.quests)) out.quests.done = num(data.quests.done);
+    if (isObj(data.dictees)) {
+      Object.keys(data.dictees).filter(k => this.isSafeId(k)).forEach(k => {
+        const x = data.dictees[k];
+        if (!isObj(x)) return;
+        out.dictees[k] = { best: Math.min(100, num(x.best)), attempts: num(x.attempts), last: isDay(x.last) ? x.last : '' };
+      });
+    }
     if (isObj(data.stats)) {
       out.stats.answers = num(data.stats.answers);
       out.stats.good = num(data.stats.good);

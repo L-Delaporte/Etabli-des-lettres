@@ -18,6 +18,19 @@ window.LettresChecker = {
       .toLocaleLowerCase('fr');
   },
 
+  /**
+   * Graphie rectifiée de 1990 d'un mot, ou null s'il n'en a pas : plus d'accent circonflexe sur i et u
+   * (île → ile, il connaît → il connait, goûter → gouter), sauf mûr, sûr, dû et jeûne, et « ognon ».
+   * Les terminaisons du passé simple et du subjonctif gardent le leur : elles ne sont pas employées ici.
+   */
+  rectif1990(word) {
+    const w = String(word || '');
+    if (/^(mûr|sûr|jeûn|dû$)/i.test(w)) return null;
+    let r = w.replace(/î/g, 'i').replace(/û/g, 'u').replace(/Î/g, 'I').replace(/Û/g, 'U');
+    r = r.replace(/^([Oo])ignon/, '$1gnon');
+    return r !== w ? r : null;
+  },
+
   stripAccents(s) {
     return s.normalize('NFD').replace(/[̀-ͯ]/g, '').normalize('NFC');
   },

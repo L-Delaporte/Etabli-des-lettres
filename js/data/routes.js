@@ -39,7 +39,24 @@ window.LETTRES_RAYONS = [
     ]
   },
   { id: 'usage', cover: 'img/rayons/rayon-2', name: 'Orthographe d\'usage', route: 'La route des Lettres Muettes', color: 'r2', terres: [] },
-  { id: 'accords', cover: 'img/rayons/rayon-3', name: 'Accords', route: 'La route des Chaînes', color: 'r3', terres: [] },
+  {
+    id: 'accords', cover: 'img/rayons/rayon-3', name: 'Accords', route: 'La route des Chaînes', color: 'r3',
+    intro: "Le nom est le chef : il donne ses marques à ceux qui l'accompagnent. Suis la chaîne, maillon après maillon.",
+    terres: [
+      { id: 'acc-1', gate: 0, name: 'Le Jardin des Pluriels', emoji: '🌱', sub: 'un chat, des chats · un cheval, des chevaux', bank: 'acc-1', inputFrom: 2, gardien: { name: 'Le hérisson jardinier' } },
+      { id: 'acc-2', gate: 400, name: 'Le Marché des Adjectifs', emoji: '🧺', sub: 'petit, petite, petits, petites', bank: 'acc-2', inputFrom: 2, gardien: { name: 'La pie marchande' } },
+      { id: 'acc-3', gate: 900, name: "La Place du Chef d'Orchestre", emoji: '🎼', sub: 'il chante, ils chantent', bank: 'acc-3', inputFrom: 2, gardien: { name: "Le merle chef d'orchestre" } },
+      { id: 'acc-4', gate: 1500, name: 'Le Fil des Chaînes', emoji: '🔗', sub: 'toute la chaîne, du nom au verbe', bank: 'acc-4', inputFrom: 2, gardien: { name: 'La chenille tisserande' } },
+      { id: 'acc-5', gate: 2200, name: "La Fontaine d'Être", emoji: '⛲', sub: 'elles sont parties : le participe avec être' },
+      { id: 'acc-6', gate: 3000, name: "Le Grenier d'Avoir", emoji: '🏚️', sub: "les fleurs que j'ai cueillies" },
+      { id: 'acc-7', gate: 3900, name: "L'Atelier des Couleurs", emoji: '🎨', sub: 'des yeux bleus, des robes orange' },
+      { id: 'acc-8', gate: 4900, name: "Les Chiffres d'Or", emoji: '🔢', sub: 'quatre-vingts, deux cents, mille' },
+      { id: 'acc-9', gate: 6000, name: 'Le Miroir de Même', emoji: '🪞', sub: 'tout, tous, toute · même, mêmes' },
+      { id: 'acc-10', gate: 7200, name: 'Le Pont des Pronominaux', emoji: '🌉', sub: 'elles se sont lavées' },
+      { id: 'acc-11', gate: 8500, name: 'Le Palais des Mots Composés', emoji: '🏛️', sub: 'des arcs-en-ciel, des porte-monnaie' },
+      { id: 'acc-12', gate: 10000, name: 'La Citadelle des Chaînes', emoji: '🏰', sub: 'tous les accords mélangés' }
+    ]
+  },
   { id: 'conjugaison', cover: 'img/rayons/rayon-4', name: 'Conjugaison', route: 'La route des Saisons', color: 'r4', terres: [] },
   { id: 'dictees', cover: 'img/rayons/rayon-5', name: 'Dictées', route: 'La salle d\'écoute', color: 'r7', terres: [] },
   { id: 'vocabulaire', cover: 'img/rayons/rayon-6', name: 'Vocabulaire', route: 'La route des Racines', color: 'r6', terres: [] },

@@ -39,6 +39,32 @@ window.LettresBank = {
       }, base);
     };
   },
+  /**
+   * Questions d'accord : l'élève écrit le mot accordé à partir du mot de départ (base).
+   *   const F = LettresBank.form('acc-1', 'pluriel-nom');
+   *   F(id, tier, theme, before, base, answer, after, note, [3 mauvaises formes pour le QCM])
+   * note : l'explication propre à la phrase (obligatoire), affichée après la réponse.
+   */
+  form(terreId, astuce) {
+    const t = this.terre(terreId);
+    const inputFrom = (t && t.inputFrom) || 2;
+    const tag = this.tagOf(astuce);
+    return (id, tier, theme, before, base, answer, after, note, wrong) => {
+      if (tier >= inputFrom) {
+        const v = window.LettresChecker && window.LettresChecker.rectif1990(answer);
+        return { id, tier, theme, kind: 'input', before, after, base, answer, astuce, tag, note, variants: v ? [v] : undefined };
+      }
+      const opts = [{ t: answer, ok: true }].concat((wrong || []).map(w => ({ t: w, tag })));
+      return { id, tier, theme, kind: 'mcq', before, after, base, astuce, note, options: opts };
+    };
+  },
+  /**
+   * Dictées : { id: 'd-esp-01', theme, level (1 courte, 2 moyenne, 3 longue), title, text, source? }
+   * text peut annoter un mot difficile : « Les enfants {chantent|acc.sujet-verbe} ». Voir js/dictee.js.
+   */
+  dictees(list) {
+    (window.LETTRES_DICTEES = window.LETTRES_DICTEES || []).push(...list);
+  },
   add(terreId, items) {
     (window.LETTRES_BANK[terreId] = window.LETTRES_BANK[terreId] || []).push(...items);
   }

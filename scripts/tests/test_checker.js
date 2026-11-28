@@ -38,4 +38,18 @@ n++; assert.strictEqual(d.filter(s => s.op !== 'del').map(s => s.s).join(''), 'a
 n++; assert.strictEqual(d.filter(s => s.op !== 'add').map(s => s.s).join(''), 'aparaitre', 'la différence doit reconstruire la saisie');
 n++; assert.ok(d.some(s => s.op === 'add' && s.s.includes('p')), 'le p manquant doit être signalé');
 
+// Orthographe rectifiée de 1990 : sans circonflexe sur i et u, sauf mûr, sûr, dû, jeûne
+{
+  const R = w => C.rectif1990(w);
+  const eq = (a, b) => { n++; assert.strictEqual(R(a), b, `rectif1990(${a})`); };
+  eq('îles', 'iles'); eq('goûte', 'goute'); eq('connaît', 'connait'); eq('Fraîches', 'Fraiches'); eq('oignons', 'ognons');
+  eq('mûrs', null); eq('sûre', null); eq('dû', null); eq('jeûne', null); eq('forêt', null); eq('chats', null);
+  ok('iles', 'îles', [R('îles')]);
+  const W = loadSite();
+  const items = Object.values(W.LETTRES_BANK).flat().filter(it => it.kind === 'input' && it.base && /[îû]/.test(it.answer) && R(it.answer));
+  items.forEach(it => { n++; assert.ok((it.variants || []).includes(R(it.answer)), `${it.id} : la graphie de 1990 doit être acceptée`); });
+  const D = W.LettresDictee;
+  n++; assert.ok(D.correct('Les îles sont belles.', 'Les iles sont belles.').entries.every(e => e.ok), 'dictée : « iles » accepté');
+}
+
 console.log(`✔ Correcteur strict : ${n} vérifications.`);

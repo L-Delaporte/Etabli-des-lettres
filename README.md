@@ -30,3 +30,11 @@ CHROME_BIN="…/brave.exe" node scripts/tests/e2e.js
 1. Créer `js/data/bank_<terre>.js` : chaque mauvaise réponse porte une étiquette de `taxonomy.js`, chaque question une astuce.
 2. Renseigner `bank` dans `routes.js` et ajouter le `<script>` dans `index.html`.
 3. Lancer `node scripts/build_versions.js` puis les tests.
+
+## Ajouter ou modifier une dictée
+
+1. Écrire la dictée dans `js/data/dictees/<thème>.js` (format et annotations `{mot|étiquette}` : voir `js/dictee.js`).
+2. Enregistrer l'audio : `node scripts/build_dictees_audio.js`. Seules les dictées nouvelles ou modifiées sont réenregistrées (`--force` refait tout).
+   Il faut Piper dans un venv (`PIPER_DIR`, par défaut `C:/Users/ldela/piper-tts`) avec le modèle `voix/fr_FR-upmc-medium.onnx`, et ffmpeg.
+   Voix : Jessica et Pierre (jeu de données UPMC, licence CC BY-SA 4.0).
+3. Lancer `node scripts/build_versions.js` puis les tests.

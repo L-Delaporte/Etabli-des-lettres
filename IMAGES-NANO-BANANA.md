@@ -75,6 +75,38 @@ La dernière terre, la plus impressionnante. Haute tour de bibliothèque en pier
 
 ---
 
+## 1 bis. La route des Chaînes (accords) : les terres et les gardiens
+
+> **Ajout du 28/11/2026.** Les terres 1 à 4 sont déjà jouables : elles passent en priorité, avec leurs 4 gardiens.
+
+Même format que les terres des Sosies : **carré 1:1**, sans personnage, sujet lisible en tout petit (64 px). Le fil rouge de la route : **une chaîne, une guirlande ou un fil doré** qui relie les éléments, comme les mots s'accordent entre eux.
+
+| # | Fichier | Terre | Prompt |
+|---|---|---|---|
+| 1 | `terre-acc-01-jardin-pluriels.png` | Le Jardin des Pluriels | Petit jardin potager clos de murets, avec une seule plante en pot au premier plan et, derrière, une rangée de plantes identiques qui se multiplient en s'éloignant. Une guirlande dorée court d'un pot à l'autre. Matin de printemps. |
+| 2 | `terre-acc-02-marche-adjectifs.png` | Le Marché des Adjectifs | Étal de marché couvert d'une toile rayée : paniers de fruits de tailles et de couleurs différentes, rangés par paires (un petit, un grand ; un rond, un long). Un fil doré relie les étiquettes vierges des paniers. Lumière chaude de midi. |
+| 3 | `terre-acc-03-place-chef-orchestre.png` | La Place du Chef d'Orchestre | Petite place pavée avec un kiosque à musique rond. Sur le pupitre, une baguette de chef ; autour, des instruments posés sur des chaises, tous tournés vers le pupitre. Des notes de musique abstraites flottent, reliées par un fil doré. Soirée d'été. |
+| 4 | `terre-acc-04-fil-chaines.png` | Le Fil des Chaînes | Atelier de tisserand avec un grand métier à tisser en bois. Un long fil doré part d'une bobine, traverse la pièce et relie plusieurs objets (un livre ouvert, une plume, une clochette). Lumière dorée par une fenêtre ronde. |
+| 5 | `terre-acc-05-fontaine-etre.png` | La Fontaine d'Être | Fontaine de pierre dans une cour fleurie. L'eau coule en plusieurs filets qui se rejoignent dans un même bassin. Des pétales flottent à la surface. |
+| 6 | `terre-acc-06-grenier-avoir.png` | Le Grenier d'Avoir | Grenier chaleureux sous une charpente, avec des malles ouvertes et des paniers de fleurs séchées et de fruits cueillis, posés sur une étagère. Rayon de soleil poussiéreux. |
+| 7 | `terre-acc-07-atelier-couleurs.png` | L'Atelier des Couleurs | Atelier de peintre avec des pots de peinture alignés, des pinceaux dans des bocaux et une palette aux couleurs simples et vives. Un tablier taché accroché au mur. |
+| 8 | `terre-acc-08-chiffres-or.png` | Les Chiffres d'Or | Salle de trésor douce et lumineuse : des pièces d'or empilées en petites tours de hauteurs différentes, un boulier en bois, une balance ancienne. Aucun chiffre visible. |
+| 9 | `terre-acc-09-miroir-meme.png` | Le Miroir de Même | Grand miroir ovale au cadre doré dans un salon ancien. Devant lui, un vase de fleurs, et son reflet exactement identique. Lumière tamisée. |
+| 10 | `terre-acc-10-pont-pronominaux.png` | Le Pont des Pronominaux | Pont de bois en arc au-dessus d'un étang, dont le reflet dans l'eau dessine un cercle parfait. Lanternes suspendues, saules, crépuscule. |
+| 11 | `terre-acc-11-palais-mots-composes.png` | Le Palais des Mots Composés | Palais fantaisiste fait de morceaux assemblés : une tour ronde accolée à une tour carrée, un pont qui relie deux ailes, un arc-en-ciel au-dessus. |
+| 12 | `terre-acc-12-citadelle-chaines.png` | La Citadelle des Chaînes | Citadelle sur une colline, dont les tours sont reliées entre elles par de longues guirlandes dorées. Drapeaux unis sans motif, ciel du soir. La plus majestueuse des terres, mais accueillante. |
+
+**Les gardiens des terres 1 à 4** (même style que ceux des Sosies : animal original, bienveillant, en buste, fond crème uni, carré 1:1) :
+
+| Fichier | Terre | Gardien |
+|---|---|---|
+| `gardien-acc-01-herisson-jardinier.png` | Jardin des Pluriels | Hérisson jardinier avec un chapeau de paille et un petit arrosoir, plusieurs pousses vertes dans un panier. |
+| `gardien-acc-02-pie-marchande.png` | Marché des Adjectifs | Pie marchande au tablier rayé, un petit panier de fruits sous l'aile, l'œil vif et malicieux. |
+| `gardien-acc-03-merle-chef-orchestre.png` | Place du Chef d'Orchestre | Merle chef d'orchestre en queue-de-pie, baguette levée, air concentré et joyeux. |
+| `gardien-acc-04-chenille-tisserande.png` | Fil des Chaînes | Chenille tisserande dodue, couleur vert tendre, avec de petites lunettes, tenant une bobine de fil doré. |
+
+---
+
 ## 2. Les couvertures des rayons (page d'accueil)
 
 Format **portrait 3:4**. Elles remplaceront les aplats de couleur des 8 couvertures. Le nom du rayon est écrit par le site par-dessus le **tiers bas**, donc **garde le tiers bas calme et simple** (sol, ciel, fond uni). Pas de texte dans l'image.
@@ -172,9 +204,10 @@ Ces cartes serviront aux fiches d'œuvres, quand la bibliothèque sera lancée. 
 | Lot | Nombre | Priorité |
 |---|---|---|
 | Terres de la route des Sosies | 11 | 1 (terres 2 à 4 d'abord) |
+| Terres et gardiens de la route des Chaînes | 12 + 4 | 1 (terres et gardiens 1 à 4 d'abord) |
 | Couvertures des rayons | 8 | 2 |
 | Gardiens | 12 | 3 |
 | Objets du jeu | 4 | 4 |
 | Partage et icône | 2 | 4 |
 | Personnages Jules Verne | 4 | plus tard |
-| **Total** | **41** | |
+| **Total** | **57** (41 + 16) | |

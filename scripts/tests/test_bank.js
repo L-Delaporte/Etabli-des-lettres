@@ -58,8 +58,8 @@ for (const [bankId, items] of Object.entries(W.LETTRES_BANK)) {
       it.options.filter(o => !o.ok).forEach(o => { if (!tags[o.tag]) err(it.id, `option « ${o.t} » sans étiquette connue`); });
       if (good.length === 1) expected = good[0].t;
       if (texts.length !== 4) err(it.id, `${texts.length} choix au lieu de 4`);
-      if (texts.map(t => t.toLocaleLowerCase('fr')).sort().join('|') !== a.options.slice().sort().join('|')) err(it.id, `options ${texts.join('/')} ≠ sosies de l'astuce ${a.options.join('/')}`);
-      if (good.length === 1 && !explains(a, good[0].t)) err(it.id, `la bonne réponse « ${good[0].t} » n'est pas départagée par le test de l'astuce`);
+      if (a.kind !== 'form' && texts.map(t => t.toLocaleLowerCase('fr')).sort().join('|') !== a.options.slice().sort().join('|')) err(it.id, `options ${texts.join('/')} ≠ sosies de l'astuce ${a.options.join('/')}`);
+      if (a.kind !== 'form' && good.length === 1 && !explains(a, good[0].t)) err(it.id, `la bonne réponse « ${good[0].t} » n'est pas départagée par le test de l'astuce`);
       if (it.tier >= inputFrom[bankId]) err(it.id, `QCM au palier ${it.tier} : cette terre passe en saisie libre au palier ${inputFrom[bankId]}`);
       // Une majuscule sur la seule bonne réponse la trahirait
       if (good.length === 1) { const up = t => t.charAt(0) !== t.charAt(0).toLocaleLowerCase('fr'); if (texts.some(t => up(t) !== up(good[0].t))) err(it.id, 'majuscules différentes entre les choix'); }
@@ -67,8 +67,14 @@ for (const [bankId, items] of Object.entries(W.LETTRES_BANK)) {
       expected = it.answer;
       if (it.tier < inputFrom[bankId]) err(it.id, `saisie libre au palier ${it.tier} : cette terre commence en QCM jusqu'au palier ${inputFrom[bankId] - 1}`);
       if (!tags[it.tag]) err(it.id, `étiquette inconnue ${it.tag}`);
-      if (!explains(a, it.answer)) err(it.id, `réponse « ${it.answer} » hors de l'astuce ${a.pair.join('/')}`);
+      if (a.kind !== 'form' && !explains(a, it.answer)) err(it.id, `réponse « ${it.answer} » hors de l'astuce ${a.pair.join('/')}`);
     } else err(it.id, `type inconnu ${it.kind}`);
+    // Accords : un mot de départ, une explication propre à la phrase, et une vraie forme à produire
+    if (a.kind === 'form') {
+      if (!it.base) err(it.id, 'mot de départ (base) manquant');
+      if (!it.note || it.note.length < 15) err(it.id, 'explication (note) manquante ou trop courte');
+      if (it.kind === 'mcq' && it.options.some(o => o.t === it.base) && it.base !== expected) { /* la forme de départ peut être un piège valable */ }
+    }
 
     // L'étiquette d'erreur doit renvoyer à l'astuce de la question
     W.LettresEngine.itemTags(it).forEach(tag => { if (tags[tag] && tags[tag].astuce !== it.astuce) err(it.id, `étiquette ${tag} sans lien avec l'astuce ${it.astuce}`); });
@@ -77,14 +83,14 @@ for (const [bankId, items] of Object.entries(W.LETTRES_BANK)) {
   }
   // Chaque sosie proposé doit être parfois la bonne réponse : sinon l'élève apprend à l'écarter sans réfléchir
   const answered = new Set(items.map(i => `${i.astuce}:${W.LettresEngine.correctText(i).toLocaleLowerCase('fr')}`));
-  new Set(items.filter(i => i.kind === 'mcq').map(i => i.astuce)).forEach(id => W.LETTRES_ASTUCES[id].options.forEach(o => {
+  new Set(items.filter(i => i.kind === 'mcq' && W.LETTRES_ASTUCES[i.astuce].kind !== 'form').map(i => i.astuce)).forEach(id => W.LETTRES_ASTUCES[id].options.forEach(o => {
     if (!items.some(i => answered.has(`${i.astuce}:${o}`) && (i.astuce === id || W.LETTRES_ASTUCES[i.astuce].options.includes(o)))) errors.push(`banque ${bankId} : « ${o} » n'est jamais la bonne réponse`);
   }));
   // Par thème et par palier : assez de phrases ; dans les paliers en QCM, chaque choix est parfois la bonne réponse
   interests.forEach(th => [1, 2, 3, 4].forEach(t => {
     const its = items.filter(i => i.theme === th && i.tier === t);
     if (its.length < MIN_PER_THEME_TIER) errors.push(`banque ${bankId} : thème ${th}, palier ${t} : ${its.length} phrases (minimum ${MIN_PER_THEME_TIER})`);
-    const mcq = its.filter(i => i.kind === 'mcq');
+    const mcq = its.filter(i => i.kind === 'mcq' && W.LETTRES_ASTUCES[i.astuce].kind !== 'form');
     if (!mcq.length) return;
     const goods = new Set(mcq.map(i => W.LettresEngine.correctText(i).toLocaleLowerCase('fr')));
     new Set(mcq.flatMap(i => i.options.map(o => o.t.toLocaleLowerCase('fr')))).forEach(o => {

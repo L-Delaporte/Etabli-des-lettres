@@ -21,5 +21,9 @@ window.LETTRES_TAXONOMY = {
   'homo.ou-ou': { label: 'ou / où', family: 'homophone', astuce: 'ou-ou', rayon: 'homophones' },
   'homo.ce-se': { label: 'ce / se', family: 'homophone', astuce: 'ce-se', rayon: 'homophones' },
   'homo.la-la': { label: "la / l'a / là", family: 'homophone', astuce: 'la-la', rayon: 'homophones' },
-  'homo.leur-leurs': { label: 'leur / leurs', family: 'homophone', astuce: 'leur-leurs', rayon: 'homophones' }
+  'homo.leur-leurs': { label: 'leur / leurs', family: 'homophone', astuce: 'leur-leurs', rayon: 'homophones' },
+  'acc.pluriel-nom': { label: 'Le pluriel des noms', family: 'accord', astuce: 'pluriel-nom', rayon: 'accords' },
+  'acc.adjectif': { label: "L'accord de l'adjectif", family: 'accord', astuce: 'accord-adj', rayon: 'accords' },
+  'acc.sujet-verbe': { label: 'Le verbe et son sujet', family: 'accord', astuce: 'sujet-verbe', rayon: 'accords' },
+  'acc.chaine': { label: "La chaîne d'accords", family: 'accord', astuce: 'chaine', rayon: 'accords' }
 };
