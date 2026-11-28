@@ -123,6 +123,7 @@
         h('div', {}, h('div', { class: 'k', text: `Carte astuce · ${a.title}` }), h('div', { class: 'h', text: a.test }))),
       demo,
       h('p', { class: 'why' }, h('b', { text: 'Pourquoi ? ' }), a.why),
+      a.others ? h('p', { class: 'why' }, h('b', { text: 'Et les autres sosies ? ' }), a.others) : null,
       h('div', { class: 'trap' }, '⚠️ ', h('b', { text: 'Piège : ' }), a.trap),
       levelRow(id));
   }
@@ -207,50 +208,85 @@
     const r = window.LETTRES_RAYONS.find(x => x.id === rayonId) || window.LETTRES_RAYONS[0];
     const d = S.load();
     const st = routeStars(r);
+    const have = d.routes[r.id] || 0;
+    const gate = E.nextGate(r.id);
     let currentSet = false;
     const stops = r.terres.map((t, i) => {
       const p = d.terres[t.id] || S.emptyTerre();
       const n = E.countValidatedTiers(p);
       const open = E.isTerreOpen(t.id);
+      const done = n >= 4 && p.chestOpened;
       let cls = 'locked', node = String(i + 1);
-      if (n >= 4) { cls = 'done'; node = '✓'; }
+      if (done) { cls = 'done'; node = '✓'; }
       else if (open && !currentSet) { cls = 'current'; currentSet = true; }
       const emb = t.img
         ? h('div', { class: 'emb' }, h('img', { src: `${t.img}-mini.webp`, alt: '', width: '56', height: '56', loading: 'lazy' }))
         : h('div', { class: 'emb', 'aria-hidden': 'true', text: t.emoji });
-      const right = h('div', { class: 'right' },
-        t.bank ? stars(n) : h('span', { class: 'reward', text: 'En préparation' }),
-        n >= 4 && p.chestOpened ? h('div', {}, h('span', { class: 'reward', text: '🎁 coffre ouvert' })) : null);
+      let chip = null;
+      if (!t.bank) chip = h('span', { class: 'reward', text: (t.gate || 0) > have ? `🔒 ${fmt(t.gate)} 🏆 · en préparation` : 'En préparation' });
+      else if (!open) chip = h('span', { class: 'reward', text: `🔒 ${fmt(t.gate)} 🏆` });
+      else if (n >= 4 && !p.chestOpened) chip = h('span', { class: 'reward', text: '🛡️ Le gardien t\'attend' });
+      else if (done) chip = h('span', { class: 'reward', text: '🎁 coffre ouvert' });
+      const right = h('div', { class: 'right' }, t.bank ? stars(n) : null, chip ? h('div', {}, chip) : null);
       const card = h('div', { class: 'card' }, emb,
         h('div', {}, h('div', { class: 'nm', text: t.name }), h('div', { class: 'sub', text: t.sub }),
-          cls === 'current' ? h('span', { class: 'btn sm primary', text: n ? 'Continuer' : 'Commencer' }) : null),
+          cls === 'current' ? h('span', { class: 'btn sm primary', text: n >= 4 ? 'Défier le gardien' : (p.attempts ? 'Continuer' : 'Commencer') }) : null),
         right);
       const inner = [h('div', { class: 'node', 'aria-hidden': 'true', text: node }), card];
       return open
         ? h('a', { class: `stop ${cls}`, href: `#/terre/${t.id}`, 'aria-label': `${t.name}, ${n} étoiles sur 4` }, inner)
         : h('div', { class: `stop ${cls}` }, inner);
     });
+    const prevGate = gate ? Math.max(0, ...r.terres.filter(t => (t.gate || 0) <= have).map(t => t.gate || 0)) : 0;
     setScreen('route',
       h('div', { class: 'route-top' },
         h('div', {}, h('div', { class: 'eyebrow', text: `Rayon ${r.name}` }), h('h2', { text: r.route }), h('p', { class: 'muted', text: r.intro || '' })),
         h('div', { class: 'meter' },
-          h('div', { class: 'row' }, h('b', { text: `⭐ ${st.got} / ${st.total} étoiles` }), h('span', { class: 'muted', text: `🏆 ${fmt(d.user.trophies)}` })),
-          bar('track', st.total ? (100 * st.got) / st.total : 0))),
+          h('div', { class: 'row' }, h('b', { text: `🏆 ${fmt(have)} trophées` }),
+            h('span', { class: 'muted', text: gate ? `${gate.name.replace(/^(La |Le |L')/, '')} à ${fmt(gate.gate)}` : 'Toutes les terres sont ouvertes' })),
+          bar('track', gate ? (100 * (have - prevGate)) / (gate.gate - prevGate) : 100),
+          h('div', { class: 'small muted', text: `⭐ ${st.got} / ${st.total} étoiles` }))),
       h('div', { class: 'road' }, stops),
-      h('p', { class: 'note', text: 'Chaque terre compte 4 étoiles. Les 4 étoiles ouvrent la porte de la terre suivante et le coffre. On ne perd jamais de trophées.' }));
+      h('p', { class: 'note', text: 'Chaque bonne réponse rapporte des trophées : ils ouvrent les terres suivantes, et on n\'en perd jamais. Chaque terre compte 4 étoiles ; après les 4 étoiles, bats le gardien pour ouvrir le coffre.' }));
   }
 
   // ---------------------------------------------------------------------------------------------
-  // Exercice (terre ou quête)
+  // Entrée d'une terre : test de positionnement proposé à la première visite
   // ---------------------------------------------------------------------------------------------
+  function renderTerreDoor(terreId) {
+    const f = E.findTerre(terreId);
+    setScreen('route', h('div', { class: 'ex' },
+      h('div', { class: 'terre-banner' },
+        f.terre.img ? h('img', { src: `${f.terre.img}-mini.webp`, alt: '', width: '64', height: '64' }) : null,
+        h('div', {}, h('div', { class: 'eyebrow', text: 'Nouvelle terre' }), h('h2', { text: f.terre.name }), h('span', { class: 'muted', text: f.terre.sub }))),
+      h('div', { class: 'card' },
+        h('h3', { text: 'Tu connais déjà ces sosies ?' }),
+        h('p', { class: 'muted', text: `Fais le test express : ${E.PLACEMENT.PER_TIER} phrases par étoile. Chaque série réussie sans faute te donne l'étoile directement. Le test ne se fait qu'une fois.` }),
+        h('div', { class: 'row' },
+          h('a', { class: 'btn primary', href: `#/test/${terreId}`, text: 'Faire le test express' }),
+          h('button', { class: 'btn', type: 'button', text: 'Commencer depuis le début', onclick: () => {
+            S.update(d => { const p = d.terres[terreId] || S.emptyTerre(); p.placed = true; d.terres[terreId] = p; return d; });
+            E.startTerre(terreId);
+            renderExercise();
+          } })))));
+  }
+
+  // ---------------------------------------------------------------------------------------------
+  // Exercice (terre, quête, gardien, test de positionnement)
+  // ---------------------------------------------------------------------------------------------
+  const SERIES = {
+    quest: { eyebrow: 'Quête de remédiation', rule: () => `${E.QUEST.PASS} bonnes réponses effacent la lacune` },
+    gardien: { eyebrow: 'Le gardien de la terre', rule: () => `${E.GARDIEN.PASS} bonnes réponses sur ${E.GARDIEN.SIZE} pour ouvrir le coffre` },
+    placement: { eyebrow: 'Test express', rule: () => `une série de ${E.PLACEMENT.PER_TIER} sans faute = une étoile` }
+  };
   function banner() {
     const s = E.state;
-    if (s.mode === 'quest') {
-      const tx = window.LETTRES_TAXONOMY[s.tag];
+    if (s.queue) {
+      const title = s.mode === 'quest' ? window.LETTRES_TAXONOMY[s.tag].label : E.findTerre(s.terreId).terre.name;
       return h('div', { class: 'terre-banner' },
-        h('div', {}, h('div', { class: 'eyebrow', text: 'Quête de remédiation' }),
-          h('h2', { text: tx.label }),
-          h('span', { class: 'muted small', text: `Question ${Math.min(s.results.length + 1, s.queue.length)} sur ${s.queue.length} · ${E.QUEST.PASS} bonnes réponses effacent la lacune` })));
+        h('div', {}, h('div', { class: 'eyebrow', text: SERIES[s.mode].eyebrow }),
+          h('h2', { text: title }),
+          h('span', { class: 'muted small', text: `Question ${Math.min(s.results.length + 1, s.queue.length)} sur ${s.queue.length} · ${SERIES[s.mode].rule()}` })));
     }
     const f = E.findTerre(s.terreId);
     const st = E.terreStatus(s.terreId);
@@ -261,14 +297,34 @@
       h('div', {},
         h('div', { class: 'eyebrow', text: f.terre.name }),
         h('div', { class: 'row' }, stars(st.stars),
-          h('span', { class: 'muted small', text: st.complete ? 'Terre terminée : entraînement libre' : `Étoile ${st.tier} : encore ${plural(st.remaining, 'bonne réponse')}` })),
-        dots));
+          h('span', { class: 'muted small', text: st.complete
+            ? (st.gardienBeaten ? 'Terre conquise : entraînement libre' : '4 étoiles : le gardien t\'attend !')
+            : `Étoile ${st.tier} : encore ${plural(st.remaining, 'bonne réponse')}` }),
+          st.complete && !st.gardienBeaten ? h('a', { class: 'btn sm dark', href: `#/gardien/${s.terreId}`, text: '🛡️ Défier le gardien' }) : null),
+        st.complete ? null : dots));
+  }
+
+  const ACCENTS = ['à', 'â', 'é', 'è', 'ê', 'ë', 'î', 'ï', 'ô', 'ù', 'û', 'ç', 'œ'];
+  function accentPad(input) {
+    return h('div', { class: 'accent-pad', role: 'group', 'aria-label': 'Lettres accentuées' }, ACCENTS.map(c => h('button', {
+      class: 'accent-key', type: 'button', text: c, tabindex: '-1',
+      onmousedown: e => e.preventDefault(),
+      onclick: () => {
+        if (input.disabled) return;
+        const a = input.selectionStart == null ? input.value.length : input.selectionStart;
+        const b = input.selectionEnd == null ? a : input.selectionEnd;
+        input.value = input.value.slice(0, a) + c + input.value.slice(b);
+        input.focus();
+        input.setSelectionRange(a + c.length, a + c.length);
+      }
+    })));
   }
 
   function renderExercise() {
     const s = E.state;
     const item = s.item;
     if (!item) {
+      if (s.done) { showSeriesEnd(s.done); return; }
       setScreen('route', h('div', { class: 'card empty' }, 'Cette terre est encore en préparation. ', h('a', { href: '#/rayon/homophones', text: 'Retour à la route' })));
       return;
     }
@@ -297,17 +353,16 @@
         }
         zone.appendChild(astuceCard(res.astuce, item));
       }
-      const nextBtn = h('button', { class: 'btn primary', type: 'button', text: s.mode === 'quest' && res.questDone ? 'Voir le résultat' : 'Phrase suivante →', onclick: goNext });
+      const nextBtn = h('button', { class: 'btn primary', type: 'button', text: res.done ? 'Voir le résultat' : 'Phrase suivante →', onclick: goNext });
       zone.appendChild(h('div', { class: 'ex-actions' }, nextBtn));
       nextBtn.focus();
       if (res.astuceUnlocked) toast(`Nouvelle carte astuce : ${window.LETTRES_ASTUCES[res.astuce].title} 💡`);
       if (res.astuceLevelUp) toast(`Carte astuce ${window.LETTRES_ASTUCES[res.astuce].title} : niveau ${res.astuceLevelUp} !`);
-      if (res.newStar && !res.terreComplete) toast(`⭐ Nouvelle étoile ! (+${E.TROPHIES.STAR} 🏆)`);
-      if (res.terreComplete) showChest();
-      if (res.questDone) s.questDone = res.questDone;
+      if (res.newStar && !res.gardienReady) toast(`⭐ Nouvelle étoile ! (+${E.TROPHIES.STAR} 🏆)`);
+      if (res.gardienReady) showGardienReady();
     };
     const goNext = () => {
-      if (s.mode === 'quest' && s.questDone) { showQuestEnd(s.questDone); return; }
+      if (s.done) { showSeriesEnd(s.done); return; }
       E.next();
       renderExercise();
     };
@@ -329,7 +384,7 @@
     } else {
       const input = h('input', { type: 'text', autocomplete: 'off', autocapitalize: 'off', autocorrect: 'off', spellcheck: 'false', 'aria-label': 'Ta réponse', placeholder: 'Écris le mot manquant' });
       const valid = h('button', { class: 'btn primary', type: 'submit', text: 'Valider' });
-      controls = h('form', { class: 'answer-input', onsubmit: ev => {
+      const form = h('form', { class: 'answer-input', onsubmit: ev => {
         ev.preventDefault();
         if (s.answered) { goNext(); return; }
         const res = E.submit(input.value);
@@ -338,6 +393,7 @@
         input.disabled = true; valid.disabled = true;
         onResult(res, input.value);
       } }, input, valid);
+      controls = h('div', {}, form, accentPad(input));
       setTimeout(() => input.focus(), 0);
     }
 
@@ -349,26 +405,48 @@
         s.mode === 'terre' ? h('p', { class: 'center' }, h('a', { class: 'small', href: '#/rayon/homophones', text: '← Retour à la route' })) : null));
   }
 
-  function showChest() {
-    const f = E.findTerre(E.state.terreId);
-    modal(h('div', { class: 'center' },
-      h('div', { class: 'chest', 'aria-hidden': 'true', text: '🎁' }),
-      h('h2', { text: 'Terre conquise !' }),
-      h('p', {}, `Tu as gagné les 4 étoiles de ${f.terre.name}. Le coffre s'ouvre : +${E.TROPHIES.TERRE + E.TROPHIES.STAR} 🏆 et toutes les cartes astuces de la terre.`),
-      h('p', { class: 'muted small', text: 'La porte de la terre suivante s\'ouvrira dès que son contenu sera prêt.' }),
-      h('button', { class: 'btn primary', type: 'button', text: 'Super !', onclick: () => document.querySelector('.overlay .close').click() })));
+  function showGardienReady() {
+    const id = E.state.terreId;
+    const close = modal(h('div', { class: 'center' },
+      h('div', { class: 'chest', 'aria-hidden': 'true', text: '🛡️' }),
+      h('h2', { text: '4 étoiles !' }),
+      h('p', { text: `Le gardien de ${E.findTerre(id).terre.name} t'attend : ${E.GARDIEN.SIZE} phrases de toute la terre, ${E.GARDIEN.PASS} justes pour ouvrir le coffre.` }),
+      h('div', { class: 'row' },
+        h('a', { class: 'btn primary', href: `#/gardien/${id}`, text: 'Défier le gardien', onclick: () => close() }),
+        h('button', { class: 'btn', type: 'button', text: 'Plus tard', onclick: () => close() }))));
   }
 
-  function showQuestEnd(q) {
-    const close = modal(h('div', { class: 'center' },
-      h('div', { class: 'chest', 'aria-hidden': 'true', text: q.passed ? '🏅' : '💪' }),
-      h('h2', { text: q.passed ? 'Lacune effacée !' : 'Encore un petit effort' }),
-      h('p', { text: q.passed
-        ? `${q.good} bonnes réponses sur ${q.total} : ce point disparaît de ton carnet. +${q.trophies} 🏆`
-        : `${q.good} bonnes réponses sur ${q.total}. Relis la carte astuce et retente la quête quand tu veux.` }),
-      h('button', { class: 'btn primary', type: 'button', text: 'Retour au carnet', onclick: () => { close(); location.hash = '#/carnet'; } })),
-    { onClose: () => { if (location.hash.startsWith('#/quete')) location.hash = '#/carnet'; } });
+  function showSeriesEnd(q) {
+    const s = E.state;
+    let icon, title, text, back, backLabel;
+    if (q.kind === 'quest') {
+      icon = q.passed ? '🏅' : '💪';
+      title = q.passed ? 'Lacune effacée !' : 'Encore un petit effort';
+      text = q.passed ? `${q.good} bonnes réponses sur ${q.total} : ce point disparaît de ton carnet. +${q.trophies} 🏆`
+        : `${q.good} bonnes réponses sur ${q.total}. Relis la carte astuce et retente la quête quand tu veux.`;
+      back = '#/carnet'; backLabel = 'Retour au carnet';
+    } else if (q.kind === 'gardien') {
+      icon = q.passed ? '🎁' : '🛡️';
+      title = q.passed ? 'Gardien vaincu, coffre ouvert !' : 'Le gardien résiste';
+      text = q.passed ? `${q.good} sur ${q.total} ! +${q.trophies} 🏆${q.astuces.length ? ' et de nouvelles cartes astuces' : ''}. La terre est conquise.`
+        : `${q.good} sur ${q.total} : il en faut ${q.need}. Entraîne-toi encore un peu dans la terre et reviens le défier.`;
+      back = `#/rayon/${E.findTerre(s.terreId).rayon.id}`; backLabel = 'Retour à la route';
+    } else {
+      icon = q.tiers ? '⭐' : '🌱';
+      title = q.tiers ? `${plural(q.tiers, 'étoile')} d'office !` : 'On commence au début';
+      text = q.tiers ? `Tu connais déjà bien ces sosies : ${plural(q.tiers, 'étoile')} validée${q.tiers > 1 ? 's' : ''}, +${q.trophies} 🏆. La suite t'attend.`
+        : 'Pas de souci : la terre commence par les bases, et chaque bonne réponse rapporte des trophées.';
+      back = `#/terre/${s.terreId}`; backLabel = 'Continuer la terre';
+    }
     refreshHeader();
+    const go = () => {
+      close();
+      if (q.kind === 'placement') { E.startTerre(s.terreId); renderExercise(); location.hash = back; } else location.hash = back;
+    };
+    const close = modal(h('div', { class: 'center' },
+      h('div', { class: 'chest', 'aria-hidden': 'true', text: icon }),
+      h('h2', { text: title }), h('p', { text }),
+      h('button', { class: 'btn primary', type: 'button', text: backLabel, onclick: go })), { noClose: true });
   }
 
   // ---------------------------------------------------------------------------------------------
@@ -420,6 +498,13 @@
     try { if (v === 'auto') localStorage.removeItem('lettres_theme'); else localStorage.setItem('lettres_theme', v); } catch (e) { /* aucun */ }
     if (v === 'auto') document.documentElement.removeAttribute('data-theme'); else document.documentElement.setAttribute('data-theme', v);
   }
+  function dysChoice() {
+    try { return localStorage.getItem('lettres_dys') === '1' ? '1' : '0'; } catch (e) { return '0'; }
+  }
+  function applyDys(v) {
+    try { if (v === '1') localStorage.setItem('lettres_dys', '1'); else localStorage.removeItem('lettres_dys'); } catch (e) { /* aucun */ }
+    if (v === '1') document.documentElement.setAttribute('data-dys', '1'); else document.documentElement.removeAttribute('data-dys');
+  }
   function interestChips(selected, onChange) {
     return h('div', { class: 'chips' }, window.LETTRES_INTERESTS.map(it => h('button', {
       class: 'chip-toggle', type: 'button', 'aria-pressed': selected.includes(it.id) ? 'true' : 'false',
@@ -456,7 +541,14 @@
             x.user.interests = on ? [...new Set(x.user.interests.concat(id))] : x.user.interests.filter(y => y !== id);
             return x;
           }))),
-        h('div', { class: 'card' }, h('h3', { text: 'Apparence' }), themeSeg),
+        h('div', { class: 'card' }, h('h3', { text: 'Apparence' }), themeSeg,
+          h('h3', { class: 'mt', text: 'Police de lecture' }),
+          h('p', { class: 'muted small', text: 'OpenDyslexic alourdit le bas des lettres et espace davantage le texte : certains lecteurs dyslexiques s\'y retrouvent mieux.' }),
+          h('div', { class: 'chips' }, [['0', 'Police habituelle'], ['1', 'OpenDyslexic']].map(([v, l]) =>
+            h('button', { class: 'chip-toggle' + (v === '1' ? ' dys-sample' : ''), type: 'button', 'data-dys': v, 'aria-pressed': dysChoice() === v ? 'true' : 'false', text: l, onclick: ev => {
+              applyDys(v);
+              ev.currentTarget.parentNode.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b === ev.currentTarget ? 'true' : 'false'));
+            } })))),
         h('div', { class: 'card' }, h('h3', { text: 'Ma progression' }),
           h('p', { class: 'muted small', text: 'Elle est enregistrée sur cet appareil uniquement. Pense à la sauvegarder dans un fichier pour la retrouver ailleurs.' }),
           h('div', { class: 'row' },
@@ -470,7 +562,9 @@
                   h('button', { class: 'btn primary', type: 'button', text: 'Oui, tout effacer', onclick: () => { S.reset(); close(); refreshHeader(); renderReglages(); toast('Progression effacée.'); } }),
                   h('button', { class: 'btn', type: 'button', text: 'Annuler', onclick: () => close() }))));
             } })),
-          fileInput)));
+          fileInput),
+        h('div', { class: 'card' }, h('h3', { text: 'Crédits' }),
+          h('p', { class: 'muted small', text: 'Polices sous licence libre SIL OFL 1.1 : Fraunces (Undercase Type), Inter (Rasmus Andersson), OpenDyslexic (Abbie Gonzalez). Illustrations originales. Phrases d\'exercices originales.' }))));
   }
 
   // ---------------------------------------------------------------------------------------------
@@ -497,22 +591,40 @@
   function route() {
     const parts = (location.hash.replace(/^#\/?/, '') || '').split('/');
     const [name, arg] = parts;
+    const st = E.state;
+    // Reprise d'une série en cours (on peut quitter l'écran et revenir) : la question suivante est jouable
+    const resume = (mode, key, val) => {
+      if (!st || st.mode !== mode || st[key] !== val || st.done) return false;
+      if (st.answered) E.next();
+      renderExercise();
+      return true;
+    };
     if (name === 'rayon') renderRoute(arg);
     else if (name === 'terre') {
-      if (!E.isTerreOpen(arg)) { renderRoute('homophones'); return; }
-      if (!E.state || E.state.mode !== 'terre' || E.state.terreId !== arg) E.startTerre(arg);
-      else if (E.state.answered) E.next();
-      renderExercise();
+      if (!E.isTerreOpen(arg)) { location.hash = '#/rayon/homophones'; return; }
+      if (!resume('terre', 'terreId', arg)) {
+        if (E.placementAvailable(arg)) renderTerreDoor(arg);
+        else { E.startTerre(arg); renderExercise(); }
+      }
+    } else if (name === 'test') {
+      if (!resume('placement', 'terreId', arg)) {
+        if (!E.isTerreOpen(arg) || !E.placementAvailable(arg)) { location.hash = `#/terre/${arg}`; return; }
+        E.startPlacement(arg);
+        renderExercise();
+      }
+    } else if (name === 'gardien') {
+      if (!resume('gardien', 'terreId', arg)) {
+        if (!E.isTerreOpen(arg) || !E.gardienAvailable(arg)) { location.hash = '#/rayon/homophones'; return; }
+        E.startGardien(arg);
+        renderExercise();
+      }
     } else if (name === 'quete') {
       const tag = decodeURIComponent(arg || '');
-      const sameQuest = E.state && E.state.mode === 'quest' && E.state.tag === tag && !E.state.questDone;
-      if (!sameQuest && (!window.LETTRES_TAXONOMY[tag] || !E.questItems(tag).length || !E.questAvailable(S.load().gaps[tag]))) {
-        location.hash = '#/carnet';
-        return;
+      if (!resume('quest', 'tag', tag)) {
+        if (!window.LETTRES_TAXONOMY[tag] || !E.questItems(tag).length || !E.questAvailable(S.load().gaps[tag])) { location.hash = '#/carnet'; return; }
+        E.startQuest(tag);
+        renderExercise();
       }
-      if (!sameQuest) E.startQuest(tag);
-      else if (E.state.answered) E.next();
-      renderExercise();
     } else if (name === 'astuces') renderAstuces();
     else if (name === 'carnet') renderCarnet();
     else if (name === 'reglages') renderReglages();

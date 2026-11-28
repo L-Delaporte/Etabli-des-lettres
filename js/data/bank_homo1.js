@@ -11,22 +11,18 @@
  * Contenus : textes originaux, positifs, rangés par centre d'intérêt (theme).
  */
 (function () {
-  const AA = (id, tier, theme, before, answer, after) => ({
-    id, tier, theme, kind: 'mcq', before, after, astuce: 'a-a',
-    options: answer === 'a' || answer === 'A'
-      ? [{ t: answer, ok: true }, { t: answer === 'A' ? 'À' : 'à', tag: 'homo.a-a' }]
-      : [{ t: answer === 'À' ? 'A' : 'a', tag: 'homo.a-a' }, { t: answer, ok: true }]
-  });
-  const EE = (id, tier, theme, before, answer, after) => ({
-    id, tier, theme, kind: 'mcq', before, after, astuce: 'et-est',
-    options: answer === 'est'
-      ? [{ t: 'et', tag: 'homo.et-est' }, { t: 'est', ok: true }]
-      : [{ t: 'et', ok: true }, { t: 'est', tag: 'homo.et-est' }]
-  });
-  const IN = (id, theme, before, answer, after, astuce) => ({
-    id, tier: 4, theme, kind: 'input', before, after, answer, astuce,
-    tag: astuce === 'a-a' ? 'homo.a-a' : 'homo.et-est'
-  });
+  const TAG = { 'a-a': 'homo.a-a', 'et-est': 'homo.et-est' };
+  // Paliers 1 et 2 : QCM à 4 sosies (a / à / as / ah, et / est / es / ai).
+  // Paliers 3 et 4 : l'élève écrit le mot lui-même (choix du professeur : moins de place au hasard).
+  const Q = astuce => (id, tier, theme, before, answer, after) => (tier >= 3
+    ? { id, tier, theme, kind: 'input', before, after, answer, astuce, tag: TAG[astuce] }
+    : {
+      id, tier, theme, kind: 'mcq', before, after, astuce,
+      options: window.LETTRES_ASTUCES[astuce].options.map(t => (t === answer ? { t, ok: true } : { t, tag: TAG[astuce] }))
+    });
+  const AA = Q('a-a');
+  const EE = Q('et-est');
+  const IN = (id, theme, before, answer, after, astuce) => Q(astuce)(id, 4, theme, before, answer, after);
 
   window.LETTRES_BANK = window.LETTRES_BANK || {};
   window.LETTRES_BANK['homo-1'] = [

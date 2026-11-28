@@ -6,13 +6,18 @@
  * coup (une de plus si un indice a servi), avec au moins MIN_ANSWERS questions. Un palier validé ne se
  * perd jamais. Une question de rappel d'un palier déjà validé revient toutes les REVIEW_EVERY questions.
  *
- * Trophées : on en gagne, on n'en perd jamais (une erreur rapporte 0).
+ * Route des trophées : chaque route compte ses trophées ; une terre s'ouvre quand la route atteint son
+ * palier de trophées (`gate` dans routes.js). On gagne des trophées, on n'en perd jamais.
+ * Après les 4 étoiles, le gardien de la terre (10 phrases, 9 justes) garde le coffre.
+ * Test de positionnement : 3 phrases par palier ; un palier réussi sans faute est validé d'office.
  * Carnet de lacunes : chaque erreur ajoute son étiquette ; au-delà d'un seuil, une quête de remédiation s'ouvre.
  */
 window.LettresEngine = {
   PROGRESSION: { WINDOW: 8, TARGET: 6, MIN_ANSWERS: 6, REVIEW_EVERY: 5 },
-  TROPHIES: { FIRST_TRY: 10, STREAK_BONUS: 2, STAR: 25, TERRE: 60, QUEST: 40 },
+  TROPHIES: { FIRST_TRY: 10, STREAK_BONUS: 2, STAR: 25, GARDIEN: 100, QUEST: 40 },
   QUEST: { SIZE: 6, PASS: 5, MIN_ERRORS: 3, MIN_DAYS: 2, SAME_DAY_ERRORS: 5 },
+  GARDIEN: { SIZE: 10, PASS: 9 },
+  PLACEMENT: { PER_TIER: 3 },
 
   state: null,
 
@@ -26,7 +31,7 @@ window.LettresEngine = {
   random() { return Math.random(); },
 
   // ---------------------------------------------------------------------------------------------
-  // Modèle de paliers (porté tel quel)
+  // Modèle de paliers (porté du site de maths)
   // ---------------------------------------------------------------------------------------------
   countValidatedTiers(p) {
     const v = (p && p.validatedTiers) || [];
@@ -93,14 +98,15 @@ window.LettresEngine = {
   terreStatus(terreId, p) {
     const prog = p || window.LettresStorage.getTerre(terreId);
     const stars = this.countValidatedTiers(prog);
-    if (stars >= 4) return { stars: 4, tier: 4, complete: true, mastery: 100, remaining: 0, marks: [] };
+    const base = { gardienBeaten: !!prog.chestOpened, placed: !!prog.placed, attempts: prog.attempts || 0 };
+    if (stars >= 4) return Object.assign(base, { stars: 4, tier: 4, complete: true, mastery: 100, remaining: 0, marks: [] });
     const tier = stars + 1;
-    return {
+    return Object.assign(base, {
       stars, tier, complete: false,
       mastery: this.computeMastery(prog),
       remaining: this.remainingCorrectFor(prog, tier),
       marks: this.tierMarksOf(prog, tier).slice(-this.PROGRESSION.WINDOW)
-    };
+    });
   },
 
   // ---------------------------------------------------------------------------------------------
@@ -117,13 +123,20 @@ window.LettresEngine = {
     const f = this.findTerre(terreId);
     return (f && f.terre.bank && (window.LETTRES_BANK || {})[f.terre.bank]) || [];
   },
-  /** Une terre est ouverte si c'est la première de sa route, ou si la précédente a ses 4 étoiles. */
+  routeTrophies(rayonId) {
+    return window.LettresStorage.load().routes[rayonId] || 0;
+  },
+  /** Une terre est ouverte quand son contenu existe et que sa route a atteint son palier de trophées. */
   isTerreOpen(terreId) {
     const f = this.findTerre(terreId);
     if (!f || !f.terre.bank) return false;
-    if (f.index === 0) return true;
-    const prev = f.rayon.terres[f.index - 1];
-    return this.countValidatedTiers(window.LettresStorage.getTerre(prev.id)) >= 4;
+    return this.routeTrophies(f.rayon.id) >= (f.terre.gate || 0);
+  },
+  /** Prochaine terre à ouvrir sur une route (palier de trophées non atteint), ou null. */
+  nextGate(rayonId) {
+    const r = window.LETTRES_RAYONS.find(x => x.id === rayonId);
+    const have = this.routeTrophies(rayonId);
+    return (r && r.terres.find(t => (t.gate || 0) > have)) || null;
   },
   correctText(item) {
     if (item.kind === 'input') return item.answer;
@@ -136,12 +149,17 @@ window.LettresEngine = {
     return (o && o.tag) || item.options.filter(x => !x.ok).map(x => x.tag)[0];
   },
   itemTags(item) {
-    return item.kind === 'input' ? [item.tag] : item.options.filter(o => !o.ok).map(o => o.tag);
+    return item.kind === 'input' ? [item.tag] : [...new Set(item.options.filter(o => !o.ok).map(o => o.tag))];
   },
 
   // ---------------------------------------------------------------------------------------------
   // Choix des questions
   // ---------------------------------------------------------------------------------------------
+  shuffle(arr) {
+    const a = arr.slice();
+    for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(this.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+    return a;
+  },
   /** Tire une question d'un palier : pas une des dernières vues, plutôt dans les centres d'intérêt. */
   pickItem(pool, recentIds) {
     if (!pool.length) return null;
@@ -152,9 +170,28 @@ window.LettresEngine = {
     const from = liked.length && this.random() < 0.7 ? liked : base;
     return from[Math.floor(this.random() * from.length)];
   },
+  /** Copie d'une question prête à afficher : choix du QCM mélangés. */
+  prepare(item, extra) {
+    const out = Object.assign({}, item, extra || {});
+    if (out.kind === 'mcq') out.options = this.shuffle(out.options);
+    return out;
+  },
+  /** n questions d'un palier, de préférence dans les centres d'intérêt, sans doublon. */
+  drawFromTier(bank, tier, n, exclude) {
+    const pool = bank.filter(it => it.tier === tier && !(exclude || []).includes(it.id));
+    const interests = window.LettresStorage.load().user.interests;
+    const liked = this.shuffle(pool.filter(it => interests.includes(it.theme)));
+    const rest = this.shuffle(pool.filter(it => !interests.includes(it.theme)));
+    return liked.concat(rest).slice(0, n);
+  },
+
+  newState(mode, extra) {
+    this.state = Object.assign({ mode, count: 0, recent: [], item: null, answered: false, results: [], queue: null, done: null }, extra);
+    return this.state;
+  },
 
   startTerre(terreId) {
-    this.state = { mode: 'terre', terreId, count: 0, recent: [], item: null, answered: false, results: [] };
+    this.newState('terre', { terreId });
     window.LettresStorage.update(d => { d.user.lastTerre = terreId; return d; });
     return this.next();
   },
@@ -163,8 +200,9 @@ window.LettresEngine = {
     const s = this.state;
     if (!s) return null;
     s.answered = false;
-    if (s.mode === 'quest') {
-      s.item = s.queue[s.results.length] || null;
+    if (s.queue) {
+      const it = s.done ? null : s.queue[s.results.length];
+      s.item = it ? this.prepare(it) : null;
       return s.item;
     }
     const bank = this.bankOf(s.terreId);
@@ -179,7 +217,7 @@ window.LettresEngine = {
       if (rt) { tier = rt; isReview = true; }
     }
     const item = this.pickItem(bank.filter(it => it.tier === tier), s.recent);
-    s.item = item ? Object.assign({}, item, { isReview }) : null;
+    s.item = item ? this.prepare(item, { isReview }) : null;
     if (item) s.recent = s.recent.concat(item.id).slice(-8);
     return s.item;
   },
@@ -187,6 +225,15 @@ window.LettresEngine = {
   // ---------------------------------------------------------------------------------------------
   // Réponse
   // ---------------------------------------------------------------------------------------------
+  rayonOfState(s) {
+    if (s.mode === 'quest') {
+      const tx = window.LETTRES_TAXONOMY[s.tag];
+      return tx && tx.rayon;
+    }
+    const f = this.findTerre(s.terreId);
+    return f && f.rayon.id;
+  },
+
   submit(given) {
     const s = this.state;
     const item = s && s.item;
@@ -207,9 +254,10 @@ window.LettresEngine = {
     const tag = ok ? null : this.errorTag(item, given);
     const day = this.today();
     const now = this.now();
+    const rayon = this.rayonOfState(s);
     const result = {
       ok, given, expected, tag, accentOnly, diff,
-      astuce: item.astuce, trophies: 0, newStar: 0, terreComplete: false, astuceUnlocked: false, astuceLevelUp: null
+      astuce: item.astuce, trophies: 0, newStar: 0, gardienReady: false, astuceUnlocked: false, astuceLevelUp: null
     };
 
     window.LettresStorage.update(d => {
@@ -252,7 +300,7 @@ window.LettresEngine = {
         if (after !== before) result.astuceLevelUp = after;
       }
 
-      // Progression de la terre (pas pendant une quête)
+      // Progression de la terre (en jeu libre seulement : ni quête, ni gardien, ni test)
       if (s.mode === 'terre') {
         const p = d.terres[s.terreId] || window.LettresStorage.emptyTerre();
         const tier = item.tier;
@@ -271,29 +319,129 @@ window.LettresEngine = {
           p.validatedTiers = [...new Set(p.validatedTiers.concat(frontierBefore))].sort();
           result.newStar = frontierBefore;
           result.trophies += this.TROPHIES.STAR;
-          if (frontierBefore === 4 && !p.chestOpened) {
-            p.chestOpened = true;
-            result.terreComplete = true;
-            result.trophies += this.TROPHIES.TERRE;
-            // Coffre : les cartes astuces de la terre sont offertes si elles manquent encore
-            this.bankOf(s.terreId).forEach(it => { if (!d.astuces[it.astuce]) d.astuces[it.astuce] = { at: day, days: [] }; });
-          }
+          if (frontierBefore === 4 && !p.chestOpened) result.gardienReady = true;
         }
+        d.terres[s.terreId] = p;
+      } else if (s.mode === 'gardien' || s.mode === 'placement') {
+        const p = d.terres[s.terreId] || window.LettresStorage.emptyTerre();
+        p.attempts++;
+        if (ok) p.successes++;
         d.terres[s.terreId] = p;
       }
       d.user.trophies += result.trophies;
+      if (rayon) d.routes[rayon] = (d.routes[rayon] || 0) + result.trophies;
       return d;
     });
 
-    s.results.push({ id: item.id, ok, tag });
-    if (s.mode === 'quest' && s.results.length >= s.queue.length) result.questDone = this.finishQuest();
+    s.results.push({ id: item.id, ok, tag, tier: item.tier });
+    const end = this.checkEnd();
+    if (end) result.done = end;
     return result;
+  },
+
+  /** Fin d'une série (quête, gardien, test de positionnement) : renvoie le bilan une seule fois. */
+  checkEnd() {
+    const s = this.state;
+    if (!s.queue || s.done) return null;
+    if (s.mode === 'placement') {
+      const k = this.PLACEMENT.PER_TIER;
+      const n = s.results.length;
+      const blockFailed = n % k === 0 && s.results.slice(n - k).some(r => !r.ok);
+      if (blockFailed || n >= s.queue.length) s.done = this.finishPlacement();
+    } else if (s.results.length >= s.queue.length) {
+      s.done = s.mode === 'quest' ? this.finishQuest() : this.finishGardien();
+    }
+    return s.done;
   },
 
   astuceLevel(a) {
     if (!a) return null;
     const n = a.days.length;
     return n >= 4 ? 'or' : n >= 2 ? 'argent' : 'bronze';
+  },
+
+  // ---------------------------------------------------------------------------------------------
+  // Gardien de fin de terre
+  // ---------------------------------------------------------------------------------------------
+  gardienAvailable(terreId) {
+    const p = window.LettresStorage.getTerre(terreId);
+    return this.countValidatedTiers(p) >= 4 && !p.chestOpened;
+  },
+  startGardien(terreId) {
+    const bank = this.bankOf(terreId);
+    const queue = this.shuffle([].concat(
+      this.drawFromTier(bank, 1, 2), this.drawFromTier(bank, 2, 2),
+      this.drawFromTier(bank, 3, 3), this.drawFromTier(bank, 4, 3)));
+    this.newState('gardien', { terreId, queue });
+    return this.next();
+  },
+  finishGardien() {
+    const s = this.state;
+    const good = s.results.filter(r => r.ok).length;
+    const passed = good >= this.GARDIEN.PASS;
+    let astuces = [];
+    if (passed) {
+      const day = this.today();
+      const rayon = this.rayonOfState(s);
+      window.LettresStorage.update(d => {
+        const p = d.terres[s.terreId] || window.LettresStorage.emptyTerre();
+        if (!p.chestOpened) {
+          p.chestOpened = true;
+          d.user.trophies += this.TROPHIES.GARDIEN;
+          if (rayon) d.routes[rayon] = (d.routes[rayon] || 0) + this.TROPHIES.GARDIEN;
+          // Coffre : les cartes astuces de la terre sont offertes si elles manquent encore
+          this.bankOf(s.terreId).forEach(it => {
+            if (!d.astuces[it.astuce]) { d.astuces[it.astuce] = { at: day, days: [] }; astuces.push(it.astuce); }
+          });
+        }
+        d.terres[s.terreId] = p;
+        return d;
+      });
+    }
+    return { kind: 'gardien', passed, good, total: s.queue.length, need: this.GARDIEN.PASS, trophies: passed ? this.TROPHIES.GARDIEN : 0, astuces: [...new Set(astuces)] };
+  },
+
+  // ---------------------------------------------------------------------------------------------
+  // Test de positionnement
+  // ---------------------------------------------------------------------------------------------
+  placementAvailable(terreId) {
+    const p = window.LettresStorage.getTerre(terreId);
+    return !p.placed && !(p.attempts > 0) && this.countValidatedTiers(p) === 0;
+  },
+  startPlacement(terreId) {
+    const bank = this.bankOf(terreId);
+    const k = this.PLACEMENT.PER_TIER;
+    const queue = [1, 2, 3, 4].map(t => this.drawFromTier(bank, t, k)).reduce((a, b) => a.concat(b), []);
+    this.newState('placement', { terreId, queue });
+    window.LettresStorage.update(d => {
+      const p = d.terres[terreId] || window.LettresStorage.emptyTerre();
+      p.placed = true; // une seule fois par terre, même interrompu
+      d.terres[terreId] = p;
+      d.user.lastTerre = terreId;
+      return d;
+    });
+    return this.next();
+  },
+  finishPlacement() {
+    const s = this.state;
+    const k = this.PLACEMENT.PER_TIER;
+    let tiers = 0;
+    for (let t = 0; t < 4; t++) {
+      const block = s.results.slice(t * k, (t + 1) * k);
+      if (block.length === k && block.every(r => r.ok)) tiers++; else break;
+    }
+    const bonus = tiers * this.TROPHIES.STAR;
+    const rayon = this.rayonOfState(s);
+    window.LettresStorage.update(d => {
+      const p = d.terres[s.terreId] || window.LettresStorage.emptyTerre();
+      for (let t = 1; t <= tiers; t++) if (!p.validatedTiers.includes(t)) p.validatedTiers.push(t);
+      p.validatedTiers.sort();
+      d.terres[s.terreId] = p;
+      d.user.trophies += bonus;
+      if (rayon) d.routes[rayon] = (d.routes[rayon] || 0) + bonus;
+      return d;
+    });
+    return { kind: 'placement', tiers, good: s.results.filter(r => r.ok).length, total: s.results.length, trophies: bonus };
   },
 
   // ---------------------------------------------------------------------------------------------
@@ -313,24 +461,24 @@ window.LettresEngine = {
     return all;
   },
   startQuest(tag) {
-    const pool = this.questItems(tag).slice();
-    const queue = [];
-    while (pool.length && queue.length < this.QUEST.SIZE) queue.push(pool.splice(Math.floor(this.random() * pool.length), 1)[0]);
-    this.state = { mode: 'quest', tag, queue, count: 0, recent: [], item: null, answered: false, results: [] };
+    const queue = this.shuffle(this.questItems(tag)).slice(0, this.QUEST.SIZE);
+    this.newState('quest', { tag, queue });
     return this.next();
   },
   finishQuest() {
     const s = this.state;
     const good = s.results.filter(r => r.ok).length;
     const passed = good >= Math.min(this.QUEST.PASS, s.queue.length);
+    const rayon = this.rayonOfState(s);
     if (passed) {
       window.LettresStorage.update(d => {
         delete d.gaps[s.tag];
         d.quests.done++;
         d.user.trophies += this.TROPHIES.QUEST;
+        if (rayon) d.routes[rayon] = (d.routes[rayon] || 0) + this.TROPHIES.QUEST;
         return d;
       });
     }
-    return { passed, good, total: s.queue.length, trophies: passed ? this.TROPHIES.QUEST : 0 };
+    return { kind: 'quest', passed, good, total: s.queue.length, trophies: passed ? this.TROPHIES.QUEST : 0 };
   }
 };

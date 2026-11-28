@@ -46,6 +46,17 @@
   --e-homo: #f08a70; --e-acc: #86b4f0; --e-usage: #c6a2f0; --e-accent: #e8c15a; --e-homo-soft: #3a211b;
 }
 
+/* Police adaptée à la dyslexie (réglage de l'élève) : une seule police, plus d'espace entre lettres et lignes */
+:root[data-dys="1"] {
+  --serif: OpenDyslexic, Verdana, sans-serif;
+  --sans: OpenDyslexic, Verdana, sans-serif;
+}
+:root[data-dys="1"] body { font-size: 15px; letter-spacing: 0; word-spacing: 0; line-height: 1.75; }
+:root[data-dys="1"] nav.tabs a { padding: 8px 9px; }
+:root[data-dys="1"] h1, :root[data-dys="1"] h2, :root[data-dys="1"] h3, :root[data-dys="1"] .serif { letter-spacing: 0; font-weight: 700; }
+:root[data-dys="1"] h1 { font-size: 2.1rem; }
+:root[data-dys="1"] .sentence { font-size: 1.4rem; line-height: 1.8; }
+
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 var(--sans); }
@@ -202,6 +213,14 @@ a.rayon:hover { transform: translateY(-3px); }
 .chip-toggle { border: 2px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 999px; padding: 8px 14px; font: 600 .95rem var(--sans); cursor: pointer; }
 .chip-toggle[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); }
 .settings { display: grid; gap: 18px; max-width: 760px; }
+.mt { margin-top: 18px; }
+.dys-sample { font-family: OpenDyslexic, Verdana, sans-serif; }
+
+/* Clavier des lettres accentuées (saisie libre) */
+.accent-pad { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; max-width: 420px; margin: -6px auto 16px; }
+.accent-key { min-width: 38px; height: 38px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg-2); color: var(--ink); font: 600 1.05rem var(--serif); cursor: pointer; }
+.accent-key:hover { border-color: var(--ink); }
+.choice-row { grid-template-columns: repeat(2, 1fr); max-width: 420px; }
 
 /* Fenêtres */
 .overlay { position: fixed; inset: 0; z-index: 50; background: rgba(20, 16, 12, .55); display: grid; place-items: center; padding: 16px; }

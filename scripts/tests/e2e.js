@@ -116,7 +116,12 @@ const nextQ = `document.querySelector('.ex-actions .btn').click(), true`;
 
   await step('Terre : 6 bonnes réponses donnent une étoile et des trophées', async () => {
     await ev(`location.hash = '#/terre/homo-1'`);
+    // Première visite : le test express est proposé ; on choisit de commencer au début
+    await waitFor('!!document.querySelector("a[href=\\"#/test/homo-1\\"]")');
+    await shot('02b-porte-terre');
+    await ev(`[...document.querySelectorAll('.card .btn')].find(b => /début/.test(b.textContent)).click(), true`);
     await waitFor('!!document.querySelector(".choice")');
+    if ((await ev('document.querySelectorAll(".choice").length')) !== 4) throw new Error('4 choix attendus');
     for (let i = 0; i < 6; i++) { await ev(answer(true)); await waitFor('!!document.querySelector(".ex-actions .btn")'); if (i < 5) await ev(nextQ); }
     const st = await ev(`LettresEngine.terreStatus('homo-1')`);
     const tr = await ev('LettresStorage.load().user.trophies');
@@ -182,6 +187,53 @@ const nextQ = `document.querySelector('.ex-actions .btn').click(), true`;
     await shot('06-route-accueil');
     const exp = await ev('JSON.parse(LettresStorage.exportJson()).app');
     if (exp !== 'etabli-des-lettres') throw new Error('export');
+  });
+
+  await step('Test express : 12 phrases justes donnent les 4 étoiles d\'office', async () => {
+    await ev(`(() => { const d = LettresStorage.load(); delete d.terres['homo-1']; LettresStorage.save(d); LettresEngine.state = null; location.hash = '#/test/homo-1'; return true; })()`);
+    await waitFor('LettresEngine.state && LettresEngine.state.mode === "placement" && !!document.querySelector(".choice, .answer-input input")');
+    for (let i = 0; i < 12; i++) {
+      await ev(answer(true));
+      await waitFor('!!document.querySelector(".ex-actions .btn")');
+      await ev(nextQ);
+      await sleep(60);
+    }
+    await waitFor('/étoiles d\'office/.test(document.querySelector(".overlay") ? document.querySelector(".overlay").textContent : "")');
+    if ((await ev(`LettresEngine.terreStatus('homo-1').stars`)) !== 4) throw new Error('4 étoiles attendues');
+    await ev(`document.querySelector('.overlay .btn.primary').click(), true`);
+    await sleep(200);
+  });
+
+  await step('Gardien : 10 phrases, coffre ouvert', async () => {
+    await ev(`location.hash = '#/rayon/homophones'`);
+    await waitFor('/gardien/.test(document.querySelector(".road").textContent)');
+    await ev(`location.hash = '#/gardien/homo-1'`);
+    await waitFor('LettresEngine.state && LettresEngine.state.mode === "gardien" && !!document.querySelector(".choice, .answer-input input")');
+    await shot('08-gardien');
+    for (let i = 0; i < 10; i++) {
+      await ev(answer(true));
+      await waitFor('!!document.querySelector(".ex-actions .btn")');
+      await ev(nextQ);
+      await sleep(60);
+    }
+    await waitFor('/coffre ouvert/.test(document.querySelector(".overlay") ? document.querySelector(".overlay").textContent : "")');
+    if (!(await ev(`LettresStorage.load().terres['homo-1'].chestOpened`))) throw new Error('coffre fermé');
+    await ev(`document.querySelector('.overlay .btn.primary').click(), true`);
+    await sleep(200);
+    await shot('09-route-conquise');
+  });
+
+  await step('Polices auto-hébergées et OpenDyslexic', async () => {
+    await ev(`location.hash = '#/reglages'`);
+    await sleep(200);
+    await ev('document.fonts.ready.then(() => true)');
+    const fr = await ev(`document.fonts.load('600 20px Fraunces').then(f => f.length > 0)`);
+    const it = await ev(`document.fonts.load('16px Inter').then(f => f.length > 0)`);
+    await ev(`document.querySelector('[data-dys="1"]').click(), true`);
+    const dys = await ev(`document.fonts.load('16px OpenDyslexic').then(f => f.length > 0) && getComputedStyle(document.body).fontFamily.includes('OpenDyslexic')`);
+    await shot('10-dyslexie');
+    await ev(`document.querySelector('[data-dys="0"]').click(), true`);
+    if (!fr || !it || !dys) throw new Error(`Fraunces ${fr}, Inter ${it}, OpenDyslexic ${dys}`);
   });
 
   await step('Service worker sous le sous-chemin GitHub Pages', async () => {

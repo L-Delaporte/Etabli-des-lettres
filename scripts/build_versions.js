@@ -46,7 +46,9 @@ const images = [];
   }
 })('img');
 
-const precache = ['./', './index.html', './manifest.json', ...assets.map(u => './' + u), ...images.sort().map(u => './' + u)];
+// Polices principales (sous-ensemble latin) ; les autres se mettent en cache à leur premier usage
+const fonts = fs.readdirSync(path.join(ROOT, 'fonts')).filter(f => /-latin\.woff2$/.test(f)).sort().map(f => `fonts/${f}`);
+const precache = ['./', './index.html', './manifest.json', ...assets.map(u => './' + u), ...images.sort().map(u => './' + u), ...fonts.map(u => './' + u)];
 const swPath = path.join(ROOT, 'sw.js');
 const sw = fs.readFileSync(swPath, 'utf8');
 const listJs = '[\n' + precache.map(u => `  '${u}'`).join(',\n') + '\n]';

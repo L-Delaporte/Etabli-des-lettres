@@ -50,16 +50,73 @@ const wrong = E => {
   check(res.astuceUnlocked && S.load().astuces['et-est'], 'la carte astuce est débloquée');
 }
 
-// 3. Les 4 étoiles ouvrent le coffre (une seule fois)
+// 3. Les 4 étoiles réveillent le gardien ; le battre (9/10) ouvre le coffre, une seule fois
 {
   const { E, S } = fresh();
   E.startTerre('homo-1');
-  let complete = 0;
-  for (let i = 0; i < 80 && E.terreStatus('homo-1').stars < 4; i++) { if (right(E).terreComplete) complete++; E.next(); }
+  let ready = 0;
+  for (let i = 0; i < 80 && E.terreStatus('homo-1').stars < 4; i++) { if (right(E).gardienReady) ready++; E.next(); }
   check(E.terreStatus('homo-1').stars === 4, 'la terre peut être terminée');
-  check(complete === 1, 'le coffre s\'ouvre une fois');
-  check(S.load().astuces['a-a'] && S.load().astuces['et-est'], 'le coffre offre les cartes de la terre');
-  for (let i = 0; i < 10; i++) { check(!right(E).terreComplete, 'pas de second coffre'); E.next(); }
+  check(ready === 1, 'le gardien se réveille une fois');
+  check(!S.load().terres['homo-1'].chestOpened && E.gardienAvailable('homo-1'), 'le coffre attend le gardien');
+  // Gardien raté (8/10) : rien n'est perdu, on peut réessayer
+  E.startGardien('homo-1');
+  check(E.state.queue.length === 10 && new Set(E.state.queue.map(q => q.id)).size === 10, 'gardien : 10 phrases distinctes');
+  check([1, 2, 3, 4].every(t => E.state.queue.some(q => q.tier === t)), 'gardien : tous les paliers');
+  let done = null;
+  for (let i = 0; i < 10; i++) { const r = i < 2 ? wrong(E) : right(E); done = r.done || done; E.next(); }
+  check(done && !done.passed && done.good === 8, 'gardien raté à 8/10');
+  check(E.gardienAvailable('homo-1') && E.terreStatus('homo-1').stars === 4, 'on peut redéfier le gardien, étoiles intactes');
+  const before = S.load().routes.homophones;
+  E.startGardien('homo-1');
+  for (let i = 0; i < 10; i++) { const r = i === 0 ? wrong(E) : right(E); done = r.done || done; E.next(); }
+  check(done.passed && done.good === 9, 'gardien vaincu à 9/10');
+  check(S.load().terres['homo-1'].chestOpened && !E.gardienAvailable('homo-1'), 'coffre ouvert, gardien vaincu une fois pour toutes');
+  check(S.load().routes.homophones >= before + E.TROPHIES.GARDIEN, 'le coffre rapporte des trophées à la route');
+}
+
+// 3 bis. Route des trophées : une terre s'ouvre au palier de trophées de sa route
+{
+  const { E, S, W } = fresh();
+  const homo2 = W.LETTRES_RAYONS[0].terres[1];
+  check(E.isTerreOpen('homo-1') && !E.isTerreOpen('homo-2'), 'seule la première terre est ouverte au départ');
+  check(E.nextGate('homophones').id === 'homo-2', 'prochaine porte : terre 2');
+  homo2.bank = 'homo-1'; // simulation d'une terre 2 prête
+  S.update(d => { d.routes.homophones = homo2.gate - 1; return d; });
+  check(!E.isTerreOpen('homo-2'), `fermée à ${homo2.gate - 1} trophées`);
+  E.startTerre('homo-1'); right(E);
+  check(E.isTerreOpen('homo-2'), 'ouverte en atteignant le palier');
+  check(S.load().routes.homophones === S.load().user.trophies + homo2.gate - 1, 'les trophées de la route suivent les réponses');
+}
+
+// 3 ter. QCM à 4 sosies, mélangés ; saisie libre dès le palier 3
+{
+  const { E, W } = fresh();
+  const bank = W.LETTRES_BANK['homo-1'];
+  check(bank.filter(i => i.tier <= 2).every(i => i.kind === 'mcq' && i.options.length === 4), 'paliers 1-2 : 4 choix');
+  check(bank.filter(i => i.tier >= 3).every(i => i.kind === 'input'), 'paliers 3-4 : saisie libre');
+  const it = bank.find(i => i.kind === 'mcq');
+  const orders = new Set();
+  for (let k = 0; k < 20; k++) orders.add(E.prepare(it).options.map(o => o.t).join());
+  check(orders.size > 1, 'les choix sont mélangés à l\'affichage');
+  check(Math.abs(E.answerCredit(it, false, 0, 0) + 1 / 3) < 1e-9, 'QCM à 4 choix : −1/3 en cas d\'erreur');
+}
+
+// 3 quater. Test de positionnement : une série de 3 sans faute = une étoile, arrêt à la première série ratée
+{
+  const { E, S } = fresh();
+  check(E.placementAvailable('homo-1'), 'test proposé à la première visite');
+  E.startPlacement('homo-1');
+  check(E.state.queue.length === 12, '12 phrases au plus');
+  let done = null;
+  // séries 1 et 2 sans faute, série 3 ratée
+  for (let i = 0; i < 9 && !done; i++) { const r = i === 7 ? wrong(E) : right(E); done = r.done || done; E.next(); }
+  check(done && done.kind === 'placement' && done.tiers === 2, `2 étoiles d'office (obtenu ${done && done.tiers})`);
+  check(E.terreStatus('homo-1').stars === 2, 'étoiles enregistrées');
+  check(!E.placementAvailable('homo-1'), 'le test ne se refait pas');
+  E.startTerre('homo-1');
+  check(E.state.item.tier === 3 || E.state.item.isReview, 'la terre reprend au palier 3');
+  check(S.load().routes.homophones > 0, 'trophées de la route crédités');
 }
 
 // 4. Rappel espacé : toutes les 5 questions, une question d'un palier déjà validé
@@ -86,7 +143,7 @@ const wrong = E => {
   check(E.state.queue.length === 6, 'la quête compte 6 phrases');
   check(E.state.queue.every(it => E.itemTags(it).includes('homo.a-a')), 'la quête ne porte que sur a / à');
   let done = null;
-  for (let i = 0; i < 6; i++) { const r = i === 0 ? wrong(E) : right(E); done = r.questDone || done; E.next(); }
+  for (let i = 0; i < 6; i++) { const r = i === 0 ? wrong(E) : right(E); done = r.done || done; E.next(); }
   check(done && done.passed && done.good === 5, 'quête réussie à 5 sur 6');
   check(!S.load().gaps['homo.a-a'], 'la lacune est effacée');
   check(S.load().quests.done === 1, 'quête comptée');

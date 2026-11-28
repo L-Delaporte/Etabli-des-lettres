@@ -20,6 +20,7 @@ window.LettresStorage = {
       version: this.VERSION,
       user: { trophies: 0, streak: 0, bestStreak: 0, lastDay: '', interests: [], onboarded: false, lastTerre: '' },
       terres: {},
+      routes: {},
       gaps: {},
       astuces: {},
       quests: { done: 0 },
@@ -36,7 +37,8 @@ window.LettresStorage = {
       tierLastAt: {},
       attempts: 0,
       successes: 0,
-      chestOpened: false
+      chestOpened: false,
+      placed: false
     };
   },
 
@@ -79,10 +81,14 @@ window.LettresStorage = {
         t.attempts = num(s.attempts);
         t.successes = num(s.successes);
         t.chestOpened = s.chestOpened === true;
+        t.placed = s.placed === true;
         out.terres[k] = t;
       });
     }
 
+    if (isObj(data.routes)) {
+      Object.keys(data.routes).filter(k => this.isSafeId(k)).forEach(k => { out.routes[k] = num(data.routes[k]); });
+    }
     if (isObj(data.gaps)) {
       Object.keys(data.gaps).filter(k => this.isSafeId(k)).forEach(k => {
         const g = data.gaps[k];

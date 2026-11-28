@@ -50,8 +50,10 @@ for (const [bankId, items] of Object.entries(W.LETTRES_BANK)) {
       if (new Set(texts).size !== texts.length) err(it.id, 'options en double');
       it.options.filter(o => !o.ok).forEach(o => { if (!tags[o.tag]) err(it.id, `option « ${o.t} » sans étiquette connue`); });
       if (good.length === 1) expected = good[0].t;
-      const pair = a.pair.slice().sort().join('|');
-      if (texts.map(t => t.toLocaleLowerCase('fr')).sort().join('|') !== pair) err(it.id, `options ${texts.join('/')} ≠ astuce ${a.pair.join('/')}`);
+      if (texts.length !== 4) err(it.id, `${texts.length} choix au lieu de 4`);
+      if (texts.map(t => t.toLocaleLowerCase('fr')).sort().join('|') !== a.options.slice().sort().join('|')) err(it.id, `options ${texts.join('/')} ≠ sosies de l'astuce ${a.options.join('/')}`);
+      if (good.length === 1 && !a.pair.includes(good[0].t.toLocaleLowerCase('fr'))) err(it.id, `la bonne réponse « ${good[0].t} » n'est pas départagée par le test de l'astuce`);
+      if (it.tier >= 3) err(it.id, 'QCM au palier 3 ou 4 : ces paliers se font en saisie libre');
     } else if (it.kind === 'input') {
       expected = it.answer;
       if (!tags[it.tag]) err(it.id, `étiquette inconnue ${it.tag}`);
