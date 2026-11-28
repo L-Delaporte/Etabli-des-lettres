@@ -14,7 +14,8 @@ Site sœur de L'Établi des Maths : écrire sans fautes, lire avec plaisir. Grat
 - `js/storage.js` : progression locale, normalisée à chaque lecture.
 - `js/engine.js` : paliers (6 bonnes réponses sur 8, porté du site de maths), trophées sans perte, carnet de lacunes, quêtes, cartes astuces.
 - `js/app.js` : interface. Le DOM est construit avec `h()`, sans `innerHTML`.
-- `maquette/` : maquettes graphiques et prompts d'illustration (`prompts-illustrations.md`).
+- `maquette/` : maquettes graphiques.
+- `IMAGES-NANO-BANANA.md` : toutes les images à générer, avec leur nom de fichier.
 
 ## Avant chaque mise en ligne
 
