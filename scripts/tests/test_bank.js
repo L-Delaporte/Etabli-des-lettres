@@ -11,7 +11,10 @@ const errors = [];
 const err = (id, msg) => errors.push(`${id} : ${msg}`);
 const interests = new Set(W.LETTRES_INTERESTS.map(i => i.id));
 const tags = W.LETTRES_TAXONOMY;
-const MIN_PER_TIER = 8;
+// Le site ne sert que les thèmes choisis par l'élève : chaque thème doit avoir, à chaque palier de chaque terre,
+// assez de phrases pour une étoile (6 justes sur 8), le test express, le gardien et les révisions, sans trop se répéter.
+const MIN_PER_THEME_TIER = 8;
+const seenSentences = new Map();
 let count = 0;
 
 Object.values(tags).forEach((t, i) => {
@@ -77,11 +80,34 @@ for (const [bankId, items] of Object.entries(W.LETTRES_BANK)) {
   new Set(items.filter(i => i.kind === 'mcq').map(i => i.astuce)).forEach(id => W.LETTRES_ASTUCES[id].options.forEach(o => {
     if (!items.some(i => answered.has(`${i.astuce}:${o}`) && (i.astuce === id || W.LETTRES_ASTUCES[i.astuce].options.includes(o)))) errors.push(`banque ${bankId} : « ${o} » n'est jamais la bonne réponse`);
   }));
-  [1, 2, 3, 4].forEach(t => { if (perTier[t] < MIN_PER_TIER) errors.push(`banque ${bankId} : palier ${t} n'a que ${perTier[t]} questions (minimum ${MIN_PER_TIER})`); });
+  // Par thème et par palier : assez de phrases ; dans les paliers en QCM, chaque choix est parfois la bonne réponse
+  interests.forEach(th => [1, 2, 3, 4].forEach(t => {
+    const its = items.filter(i => i.theme === th && i.tier === t);
+    if (its.length < MIN_PER_THEME_TIER) errors.push(`banque ${bankId} : thème ${th}, palier ${t} : ${its.length} phrases (minimum ${MIN_PER_THEME_TIER})`);
+    const mcq = its.filter(i => i.kind === 'mcq');
+    if (!mcq.length) return;
+    const goods = new Set(mcq.map(i => W.LettresEngine.correctText(i).toLocaleLowerCase('fr')));
+    new Set(mcq.flatMap(i => i.options.map(o => o.t.toLocaleLowerCase('fr')))).forEach(o => {
+      if (!goods.has(o)) errors.push(`banque ${bankId} : thème ${th}, palier ${t} : « ${o} » n'est jamais la bonne réponse`);
+    });
+  }));
+  // Pas deux fois la même phrase, dans aucune terre
+  items.forEach(i => {
+    const key = `${i.before} ${W.LettresEngine.correctText(i)} ${i.after}`.toLocaleLowerCase('fr').replace(/[^a-zà-ÿœæç]+/g, ' ').trim();
+    if (seenSentences.has(key)) errors.push(`${i.id} : même phrase que ${seenSentences.get(key)}`);
+    else seenSentences.set(key, i.id);
+  });
   // Chaque palier doit pouvoir servir chaque centre d'intérêt d'au moins une question sur l'ensemble de la terre
   const themes = new Set(items.map(i => i.theme));
   interests.forEach(th => { if (!themes.has(th)) errors.push(`banque ${bankId} : aucun texte sur le thème ${th}`); });
 }
+
+// Les quêtes de remédiation tirent par étiquette : chaque thème doit en fournir une série complète
+const allItems = Object.values(W.LETTRES_BANK).flat();
+new Set(allItems.flatMap(i => W.LettresEngine.itemTags(i))).forEach(tag => interests.forEach(th => {
+  const n = allItems.filter(i => i.theme === th && W.LettresEngine.itemTags(i).includes(tag)).length;
+  if (n < W.LettresEngine.QUEST.SIZE) errors.push(`quête ${tag} : thème ${th} : ${n} phrases (minimum ${W.LettresEngine.QUEST.SIZE})`);
+}));
 
 if (errors.length) {
   console.error('✖ Banques de questions :\n  ' + errors.join('\n  '));

@@ -28,6 +28,7 @@ window.LettresStorage = {
     };
   },
 
+  SEEN_MAX: 80,
   emptyTerre() {
     return {
       validatedTiers: [],
@@ -38,7 +39,8 @@ window.LettresStorage = {
       attempts: 0,
       successes: 0,
       chestOpened: false,
-      placed: false
+      placed: false,
+      seen: [] // dernières phrases servies (de la plus ancienne à la plus récente), pour varier d'un jour à l'autre
     };
   },
 
@@ -82,6 +84,7 @@ window.LettresStorage = {
         t.successes = num(s.successes);
         t.chestOpened = s.chestOpened === true;
         t.placed = s.placed === true;
+        t.seen = Array.isArray(s.seen) ? s.seen.filter(x => typeof x === 'string' && x.length <= 40).slice(-this.SEEN_MAX) : [];
         out.terres[k] = t;
       });
     }

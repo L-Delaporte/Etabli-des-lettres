@@ -11,24 +11,13 @@
  * Contenus : textes originaux, positifs, rangés par centre d'intérêt (theme).
  */
 (function () {
-  const TAG = { 'a-a': 'homo.a-a', 'et-est': 'homo.et-est' };
-  // Paliers 1 et 2 : QCM à 4 sosies (a / à / as / ah, et / est / es / ai).
-  // Paliers 3 et 4 : l'élève écrit le mot lui-même (choix du professeur : moins de place au hasard).
-  // En début de phrase, tous les choix prennent la majuscule : sinon la bonne réponse se repère toute seule.
-  const cap = (t, like) => (like.charAt(0) !== like.charAt(0).toLocaleLowerCase('fr') ? t.charAt(0).toLocaleUpperCase('fr') + t.slice(1) : t);
-  const Q = astuce => (id, tier, theme, before, answer, after) => (tier >= 3
-    ? { id, tier, theme, kind: 'input', before, after, answer, astuce, tag: TAG[astuce] }
-    : {
-      id, tier, theme, kind: 'mcq', before, after, astuce,
-      options: window.LETTRES_ASTUCES[astuce].options.map(t => (t === answer.toLocaleLowerCase('fr')
-        ? { t: answer, ok: true } : { t: cap(t, answer), tag: TAG[astuce] }))
-    });
-  const AA = Q('a-a');
-  const EE = Q('et-est');
-  const IN = (id, theme, before, answer, after, astuce) => Q(astuce)(id, 4, theme, before, answer, after);
+  // Paliers 1 et 2 : QCM à 4 sosies (a / à / as / ah, et / est / es / ai) ; paliers 3 et 4 : saisie libre.
+  // Fabrique commune : js/data/bank_tools.js. Les autres phrases, rangées par thème, sont dans js/data/homophones/.
+  const AA = LettresBank.maker('homo-1', 'a-a');
+  const EE = LettresBank.maker('homo-1', 'et-est');
+  const IN = (id, theme, before, answer, after, astuce) => LettresBank.maker('homo-1', astuce)(id, 4, theme, before, answer, after);
 
-  window.LETTRES_BANK = window.LETTRES_BANK || {};
-  window.LETTRES_BANK['homo-1'] = [
+  LettresBank.add('homo-1', [
     // Palier 1 : a / à
     AA('h1-101', 1, 'espace', 'La fusée', 'a', 'quitté la Terre ce matin.'),
     AA('h1-102', 1, 'espace', 'Les astronautes partent', 'à', 'la découverte de Mars.'),
@@ -109,5 +98,5 @@
     IN('h1-416', 'sport', 'Le marathon', 'est', 'long de 42 kilomètres.', 'et-est'),
     IN('h1-417', 'oceans', 'Il habite', 'à', 'deux pas de la mer.', 'a-a'),
     IN('h1-418', 'mythes', 'Hercule', 'est', 'célèbre pour ses douze travaux.', 'et-est')
-  ];
+  ]);
 })();

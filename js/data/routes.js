@@ -25,8 +25,8 @@ window.LETTRES_RAYONS = [
     terres: [
       { id: 'homo-1', gate: 0, name: 'La Clairière des Sosies', emoji: '🌿', sub: 'a / à · et / est', bank: 'homo-1', inputFrom: 3, img: 'img/terres/clairiere-sosies' },
       { id: 'homo-2', gate: 400, name: 'Le Pont des Jumeaux', emoji: '🌉', sub: 'son / sont · on / ont', bank: 'homo-2', inputFrom: 2 },
-      { id: 'homo-3', gate: 900, name: 'La Ruelle des Lanternes', emoji: '🏮', sub: 'ou / où · ce / se' },
-      { id: 'homo-4', gate: 1500, name: 'Le Cabinet des Clés', emoji: '🗝️', sub: 'la / l\'a / là · leur / leurs' },
+      { id: 'homo-3', gate: 900, name: 'La Ruelle des Lanternes', emoji: '🏮', sub: 'ou / où · ce / se', bank: 'homo-3', inputFrom: 2 },
+      { id: 'homo-4', gate: 1500, name: 'Le Cabinet des Clés', emoji: '🗝️', sub: 'la / l\'a / là · leur / leurs', bank: 'homo-4', inputFrom: 2 },
       { id: 'homo-5', gate: 2200, name: 'Le Marais des Faux-Amis', emoji: '🌫️', sub: 'ces / ses / c\'est / s\'est / sait' },
       { id: 'homo-6', gate: 3000, name: 'L\'Horloge du Plus-Tôt', emoji: '🕰️', sub: 'plus tôt / plutôt · quand / quant' },
       { id: 'homo-7', gate: 3900, name: 'Le Théâtre des Masques', emoji: '🎭', sub: 'tout / tous · quel / qu\'elle' },

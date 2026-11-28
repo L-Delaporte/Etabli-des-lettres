@@ -68,5 +68,58 @@ window.LETTRES_ASTUCES = {
     why: '« ont » est le verbe avoir (ils ont) : on peut le mettre à l\'imparfait. « on » désigne quelqu\'un : on peut le remplacer par « il ».',
     others: '« son » et « sont » commencent par le son « s » : ils ne vont pas dans cette phrase.',
     trap: '« Mes amis et moi, on adore… » : même si « on » parle de plusieurs personnes, il s\'écrit sans t. Et « on a » ne prend jamais de t non plus.'
+  },
+  // Terre 3 : ou / où et ce / se. Même principe que la terre 2 : QCM mélangé au palier 1, puis saisie libre.
+  'ou-ou': {
+    title: 'ou / où',
+    test: 'Remplace par « ou bien ».',
+    options: ['ou', 'où', 'ce', 'se'],
+    pair: ['ou', 'où'],
+    sub: 'ou bien',
+    works: 'ou',
+    why: '« ou » sans accent propose un choix : on peut dire « ou bien ». « où » avec un accent indique un lieu ou un moment (où vas-tu ? le jour où…).',
+    others: '« ce » et « se » ne se prononcent pas comme « ou » : ils ne vont pas dans cette phrase.',
+    trap: '« Le jour où il a neigé » : « où » parle aussi d\'un moment, pas seulement d\'un lieu. « ou bien » ne marche pas, donc accent.'
+  },
+  'ce-se': {
+    title: 'ce / se',
+    test: 'Remplace par « me » : si ça marche, c\'est « se ».',
+    options: ['ou', 'où', 'ce', 'se'],
+    pair: ['se', 'ce'],
+    sub: 'me',
+    works: 'se',
+    why: '« se » va avec un verbe : il se lave, ils se parlent (je me lave). « ce » montre une chose : ce livre, ce matin (au pluriel : ces livres).',
+    others: '« ou » et « où » ne commencent pas par le son « s » : ils ne vont pas dans cette phrase.',
+    trap: '« Ce » devant un nom se met au pluriel en « ces » : « ce chat » → « ces chats ». « se » ne change jamais devant un nom.'
+  },
+  // Terre 4 : la / l'a / là / las, puis leur / leurs.
+  'la-la': {
+    title: 'la / l\'a / là',
+    test: 'Remplace par « l\'avait ».',
+    options: ['la', 'l\'a', 'là', 'las'],
+    pair: ['l\'a', 'la'],
+    sub: 'l\'avait',
+    works: 'l\'a',
+    forms: {
+      'là': { sub: 'ici', note: '« là » indique un lieu : on peut le remplacer par « ici ».' },
+      las: { note: '« las » veut dire « fatigué » : il est las, elle est lasse.' }
+    },
+    why: '« l\'a » est le verbe avoir avec « l\' » devant (il l\'a vu = il l\'avait vu). « la » accompagne un nom (la mer) ou le remplace (je la vois). « là » indique un lieu.',
+    others: '« là » se remplace par « ici » ; « las » veut dire fatigué.',
+    trap: '« Il la regarde » : pas de verbe avoir, donc « la ». Mais « il l\'a regardé » : on peut dire « il l\'avait regardé ».'
+  },
+  'leur-leurs': {
+    title: 'leur / leurs',
+    test: 'Devant un verbe, remplace par « lui » : alors « leur » ne prend jamais de s.',
+    options: ['leur', 'leurs'],
+    pair: ['leur', 'leurs'],
+    sub: 'lui',
+    works: 'leur',
+    forms: {
+      leurs: { note: 'Devant un nom au pluriel (ils ont plusieurs chiens : leurs chiens), on écrit « leurs ».' }
+    },
+    why: 'Devant un verbe, « leur » veut dire « à eux » : il est invariable (je leur parle = je lui parle). Devant un nom, il s\'accorde : leur maison (une seule), leurs maisons (plusieurs).',
+    others: '',
+    trap: '« Ils prennent leur sac » : chacun a un seul sac, « leur » reste au singulier. Demande-toi : combien de sacs chacun a-t-il ?'
   }
 };

@@ -117,7 +117,10 @@
     const head = h('b', { text: `C'est bien « ${expected} »` });
     let body;
     const form = a.forms && a.forms[expected.toLocaleLowerCase('fr')];
-    if (form) {
+    if (item.note) {
+      // Règle propre à la phrase, quand le test de l'astuce ne suffit pas (« leur maison »)
+      body = [head, '. ', h('span', { class: 'ok-t', text: item.note })];
+    } else if (form) {
       // Un autre sosie est la bonne réponse (« tu as », « ah ! », « j'ai ») : sa propre règle
       body = form.sub
         ? [head, ', car on peut dire : ', quote(form.sub), h('br'), h('span', { class: 'ok-t', text: form.note })]

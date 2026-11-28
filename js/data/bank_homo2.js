@@ -6,22 +6,10 @@
  * Format des questions : voir bank_homo1.js.
  */
 (function () {
-  const TAG = { 'son-sont': 'homo.son-sont', 'on-ont': 'homo.on-ont' };
-  const INPUT_FROM = 2;
-  // En début de phrase, tous les choix prennent la majuscule : sinon la bonne réponse se repère toute seule.
-  const cap = (t, like) => (like.charAt(0) !== like.charAt(0).toLocaleLowerCase('fr') ? t.charAt(0).toLocaleUpperCase('fr') + t.slice(1) : t);
-  const Q = astuce => (id, tier, theme, before, answer, after) => (tier >= INPUT_FROM
-    ? { id, tier, theme, kind: 'input', before, after, answer, astuce, tag: TAG[astuce] }
-    : {
-      id, tier, theme, kind: 'mcq', before, after, astuce,
-      options: window.LETTRES_ASTUCES[astuce].options.map(t => (t.toLocaleLowerCase('fr') === answer.toLocaleLowerCase('fr')
-        ? { t: answer, ok: true } : { t: cap(t, answer), tag: TAG[astuce] }))
-    });
-  const SS = Q('son-sont');
-  const OO = Q('on-ont');
+  const SS = LettresBank.maker('homo-2', 'son-sont');
+  const OO = LettresBank.maker('homo-2', 'on-ont');
 
-  window.LETTRES_BANK = window.LETTRES_BANK || {};
-  window.LETTRES_BANK['homo-2'] = [
+  LettresBank.add('homo-2', [
     // Palier 1 : QCM, les deux paires mélangées
     SS('h2-101', 1, 'espace', 'Les étoiles', 'sont', 'très nombreuses cette nuit.'),
     SS('h2-102', 1, 'espace', 'Le robot a envoyé', 'son', 'premier message depuis Mars.'),
@@ -89,5 +77,5 @@
     SS('h2-414', 4, 'espace', 'Avec', 'son', 'télescope, Galilée a observé les lunes de Jupiter.'),
     OO('h2-415', 4, 'cuisine', 'Le chef nous a dit qu\'', 'on', 'pouvait goûter la sauce.'),
     SS('h2-416', 4, 'aventure', 'Les grottes que nous avons explorées', 'sont', 'immenses.')
-  ];
+  ]);
 })();

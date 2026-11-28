@@ -161,13 +161,30 @@ window.LettresEngine = {
     return a;
   },
   /** Tire une question d'un palier : pas une des dernières vues, plutôt dans les centres d'intérêt. */
-  pickItem(pool, recentIds) {
-    if (!pool.length) return null;
-    const fresh = pool.filter(it => !recentIds.includes(it.id));
-    const base = fresh.length ? fresh : pool;
+  /**
+   * Ne garde que les phrases des centres d'intérêt de l'élève. Les autres thèmes ne servent
+   * que si l'élève n'a rien choisi, ou si un thème n'a encore aucune phrase dans ce palier.
+   */
+  themed(pool) {
     const interests = window.LettresStorage.load().user.interests;
-    const liked = base.filter(it => interests.includes(it.theme));
-    const from = liked.length && this.random() < 0.7 ? liked : base;
+    if (!interests.length) return pool;
+    const liked = pool.filter(it => interests.includes(it.theme));
+    return liked.length ? liked : pool;
+  },
+  /**
+   * Une phrase pas encore vue récemment ; quand toutes l'ont été, l'une des plus anciennement vues.
+   * recentIds : de la plus ancienne à la plus récente.
+   */
+  pickItem(pool, recentIds) {
+    const base = this.themed(pool);
+    if (!base.length) return null;
+    const fresh = base.filter(it => !recentIds.includes(it.id));
+    let from = fresh;
+    if (!from.length) {
+      const age = it => recentIds.lastIndexOf(it.id);
+      const sorted = base.slice().sort((x, y) => age(x) - age(y));
+      from = sorted.slice(0, Math.max(1, Math.ceil(sorted.length / 3)));
+    }
     return from[Math.floor(this.random() * from.length)];
   },
   /** Copie d'une question prête à afficher : choix du QCM mélangés. */
@@ -179,9 +196,9 @@ window.LettresEngine = {
   /** n questions d'un palier, de préférence dans les centres d'intérêt, sans doublon. */
   drawFromTier(bank, tier, n, exclude) {
     const pool = bank.filter(it => it.tier === tier && !(exclude || []).includes(it.id));
-    const interests = window.LettresStorage.load().user.interests;
-    const liked = this.shuffle(pool.filter(it => interests.includes(it.theme)));
-    const rest = this.shuffle(pool.filter(it => !interests.includes(it.theme)));
+    const liked = this.shuffle(this.themed(pool));
+    // Complément hors thème seulement si les thèmes choisis n'ont pas assez de phrases
+    const rest = this.shuffle(pool.filter(it => !liked.includes(it)));
     return liked.concat(rest).slice(0, n);
   },
 
@@ -216,9 +233,17 @@ window.LettresEngine = {
       const rt = this.pickReviewTier(p, tier);
       if (rt) { tier = rt; isReview = true; }
     }
-    const item = this.pickItem(bank.filter(it => it.tier === tier), s.recent);
+    const seen = (p.seen || []).concat(s.recent);
+    const item = this.pickItem(bank.filter(it => it.tier === tier), seen);
     s.item = item ? this.prepare(item, { isReview }) : null;
-    if (item) s.recent = s.recent.concat(item.id).slice(-8);
+    if (item) {
+      s.recent = s.recent.concat(item.id).slice(-8);
+      window.LettresStorage.update(d => {
+        const t = d.terres[s.terreId] || (d.terres[s.terreId] = window.LettresStorage.emptyTerre());
+        t.seen = (t.seen || []).filter(x => x !== item.id).concat(item.id).slice(-window.LettresStorage.SEEN_MAX);
+        return d;
+      });
+    }
     return s.item;
   },
 
@@ -461,7 +486,9 @@ window.LettresEngine = {
     return all;
   },
   startQuest(tag) {
-    const queue = this.shuffle(this.questItems(tag)).slice(0, this.QUEST.SIZE);
+    const all = this.questItems(tag);
+    const liked = this.shuffle(this.themed(all));
+    const queue = liked.concat(this.shuffle(all.filter(it => !liked.includes(it)))).slice(0, this.QUEST.SIZE);
     this.newState('quest', { tag, queue });
     return this.next();
   },
