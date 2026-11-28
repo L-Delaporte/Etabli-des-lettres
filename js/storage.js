@@ -1,0 +1,157 @@
+/**
+ * Progression locale de l'élève — clé dédiée, distincte du site de maths.
+ * Tout reste sur l'appareil ; l'export/import en fichier permet de ne rien perdre
+ * (changement d'appareil, futur nom de domaine).
+ *
+ * Les données importées peuvent avoir été fabriquées : normalize() ne reprend que les champs connus,
+ * avec le type attendu. Tout nouveau champ doit y être ajouté.
+ */
+window.LettresStorage = {
+  KEY: 'lettres_progress_v1',
+  VERSION: 1,
+  _memory: null, // repli si le stockage du navigateur est indisponible (navigation privée…)
+
+  isSafeId(v) {
+    return typeof v === 'string' && /^[\w.:+-]{1,80}$/.test(v) && !['__proto__', 'constructor', 'prototype'].includes(v);
+  },
+
+  defaults() {
+    return {
+      version: this.VERSION,
+      user: { trophies: 0, streak: 0, bestStreak: 0, lastDay: '', interests: [], onboarded: false, lastTerre: '' },
+      terres: {},
+      gaps: {},
+      astuces: {},
+      quests: { done: 0 },
+      stats: { answers: 0, good: 0 }
+    };
+  },
+
+  emptyTerre() {
+    return {
+      validatedTiers: [],
+      tierWindows: { 1: [], 2: [], 3: [], 4: [] },
+      tierMarks: { 1: [], 2: [], 3: [], 4: [] },
+      tierAnswered: { 1: 0, 2: 0, 3: 0, 4: 0 },
+      tierLastAt: {},
+      attempts: 0,
+      successes: 0,
+      chestOpened: false
+    };
+  },
+
+  normalize(data) {
+    const isObj = v => v !== null && typeof v === 'object' && !Array.isArray(v);
+    const num = (v, min = 0, max = 1e9) => (Number.isFinite(v) ? Math.min(max, Math.max(min, v)) : 0);
+    const isDay = v => typeof v === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(v);
+    const ids = v => (Array.isArray(v) ? v.filter(x => this.isSafeId(x)).slice(0, 50) : []);
+    const days = v => (Array.isArray(v) ? [...new Set(v.filter(isDay))].sort().slice(-60) : []);
+    const out = this.defaults();
+    if (!isObj(data)) return out;
+
+    const u = isObj(data.user) ? data.user : {};
+    out.user.trophies = num(u.trophies);
+    out.user.streak = num(u.streak);
+    out.user.bestStreak = num(u.bestStreak);
+    out.user.lastDay = isDay(u.lastDay) ? u.lastDay : '';
+    out.user.interests = ids(u.interests);
+    out.user.onboarded = u.onboarded === true;
+    out.user.lastTerre = this.isSafeId(u.lastTerre) ? u.lastTerre : '';
+
+    if (isObj(data.terres)) {
+      Object.keys(data.terres).filter(k => this.isSafeId(k)).forEach(k => {
+        const s = data.terres[k];
+        if (!isObj(s)) return;
+        const t = this.emptyTerre();
+        t.validatedTiers = (Array.isArray(s.validatedTiers) ? s.validatedTiers : [])
+          .map(Number).filter(x => x >= 1 && x <= 4);
+        t.validatedTiers = [...new Set(t.validatedTiers)].sort();
+        [1, 2, 3, 4].forEach(tier => {
+          const w = isObj(s.tierWindows) && Array.isArray(s.tierWindows[tier]) ? s.tierWindows[tier] : [];
+          t.tierWindows[tier] = w.filter(Number.isFinite).map(c => Math.max(-1, Math.min(1, c))).slice(-16);
+          const m = isObj(s.tierMarks) && Array.isArray(s.tierMarks[tier]) ? s.tierMarks[tier] : [];
+          const marks = m.filter(x => ['g', 'h', 'o', 'r'].includes(x)).slice(-16);
+          t.tierMarks[tier] = marks.length === t.tierWindows[tier].length ? marks : t.tierWindows[tier].map(c => (c >= 1 ? 'g' : c >= 0.5 ? 'o' : 'r'));
+          t.tierAnswered[tier] = num(isObj(s.tierAnswered) ? s.tierAnswered[tier] : 0);
+          const last = isObj(s.tierLastAt) ? s.tierLastAt[tier] : 0;
+          if (Number.isFinite(last) && last > 0) t.tierLastAt[tier] = last;
+        });
+        t.attempts = num(s.attempts);
+        t.successes = num(s.successes);
+        t.chestOpened = s.chestOpened === true;
+        out.terres[k] = t;
+      });
+    }
+
+    if (isObj(data.gaps)) {
+      Object.keys(data.gaps).filter(k => this.isSafeId(k)).forEach(k => {
+        const g = data.gaps[k];
+        if (!isObj(g)) return;
+        out.gaps[k] = { n: num(g.n), days: days(g.days), last: num(g.last) };
+      });
+    }
+    if (isObj(data.astuces)) {
+      Object.keys(data.astuces).filter(k => this.isSafeId(k)).forEach(k => {
+        const a = data.astuces[k];
+        if (!isObj(a)) return;
+        out.astuces[k] = { at: isDay(a.at) ? a.at : '', days: days(a.days) };
+      });
+    }
+    if (isObj(data.quests)) out.quests.done = num(data.quests.done);
+    if (isObj(data.stats)) {
+      out.stats.answers = num(data.stats.answers);
+      out.stats.good = num(data.stats.good);
+    }
+    return out;
+  },
+
+  load() {
+    try {
+      if (this._memory !== null) return this.normalize(JSON.parse(this._memory));
+      const raw = window.localStorage.getItem(this.KEY);
+      return this.normalize(raw ? JSON.parse(raw) : null);
+    } catch (e) {
+      return this.normalize(null);
+    }
+  },
+
+  save(data) {
+    const json = JSON.stringify(this.normalize(data));
+    try {
+      if (this._memory !== null) { this._memory = json; return; }
+      window.localStorage.setItem(this.KEY, json);
+    } catch (e) {
+      this._memory = json;
+    }
+  },
+
+  /** Modifie la progression par une fonction et l'enregistre. Renvoie les données à jour. */
+  update(fn) {
+    const data = this.load();
+    const out = fn(data) || data;
+    this.save(out);
+    return this.load();
+  },
+
+  getTerre(id) {
+    const d = this.load();
+    return d.terres[id] || this.emptyTerre();
+  },
+
+  exportJson() {
+    return JSON.stringify({ app: 'etabli-des-lettres', exportedAt: new Date().toISOString(), data: this.load() }, null, 2);
+  },
+
+  /** Importe un fichier exporté. Renvoie true si le contenu était reconnu. */
+  importJson(text) {
+    let parsed;
+    try { parsed = JSON.parse(text); } catch (e) { return false; }
+    if (!parsed || parsed.app !== 'etabli-des-lettres' || !parsed.data) return false;
+    this.save(parsed.data);
+    return true;
+  },
+
+  reset() {
+    this.save(this.defaults());
+  }
+};

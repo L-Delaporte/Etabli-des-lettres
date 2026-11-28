@@ -1,0 +1,19 @@
+/**
+ * Taxonomie des erreurs — commune à toutes les routes, dictées et quêtes.
+ * Chaque mauvaise réponse d'un exercice porte l'une de ces étiquettes : le carnet de lacunes
+ * les cumule, quel que soit le rayon où l'erreur a été faite.
+ *
+ * family : couleur et regroupement dans le carnet.
+ * astuce : identifiant de la carte astuce qui aide à corriger (js/data/astuces.js).
+ */
+window.LETTRES_FAMILIES = {
+  homophone: { label: 'Homophones', color: 'homo' },
+  accord: { label: 'Accords et terminaisons', color: 'acc' },
+  usage: { label: "Orthographe d'usage", color: 'usage' },
+  accent: { label: 'Accents', color: 'accent' }
+};
+
+window.LETTRES_TAXONOMY = {
+  'homo.a-a': { label: 'a / à', family: 'homophone', astuce: 'a-a' },
+  'homo.et-est': { label: 'et / est', family: 'homophone', astuce: 'et-est' }
+};

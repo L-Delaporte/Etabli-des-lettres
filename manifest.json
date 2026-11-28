@@ -1,0 +1,14 @@
+{
+  "name": "L'Établi des Lettres",
+  "short_name": "Lettres",
+  "description": "Écrire sans fautes, lire avec plaisir.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#faf6f0",
+  "theme_color": "#c4532d",
+  "lang": "fr",
+  "icons": [
+    { "src": "img/logo.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

@@ -1,0 +1,45 @@
+/**
+ * Les rayons (catégories) et leur route des trophées.
+ * Chaque terre contient en interne 4 paliers (une étoile chacun). Une terre sans `bank` est en préparation.
+ * L'ordre des rayons met l'écrit concret d'abord ; la grammaire technique vient en dernier.
+ */
+window.LETTRES_INTERESTS = [
+  { id: 'espace', label: 'Espace', emoji: '🚀' },
+  { id: 'animaux', label: 'Animaux', emoji: '🦊' },
+  { id: 'sport', label: 'Sport', emoji: '⚽' },
+  { id: 'oceans', label: 'Océans', emoji: '🌊' },
+  { id: 'aventure', label: 'Aventure', emoji: '🧭' },
+  { id: 'mystere', label: 'Mystère', emoji: '🔎' },
+  { id: 'mythes', label: 'Mythes et héros', emoji: '🏛️' },
+  { id: 'cuisine', label: 'Cuisine', emoji: '🍰' },
+  { id: 'voyages', label: 'Voyages', emoji: '✈️' },
+  { id: 'inventions', label: 'Inventions', emoji: '💡' }
+];
+
+window.LETTRES_RAYONS = [
+  {
+    id: 'homophones', name: 'Homophones', route: 'La route des Sosies', color: 'r1',
+    intro: 'Des mots qui se prononcent pareil mais ne s\'écrivent pas pareil. Démasquez-les, terre après terre.',
+    terres: [
+      { id: 'homo-1', name: 'La Clairière des Sosies', emoji: '🌿', sub: 'a / à · et / est', bank: 'homo-1', img: 'img/terres/clairiere-sosies' },
+      { id: 'homo-2', name: 'Le Pont des Jumeaux', emoji: '🌉', sub: 'son / sont · on / ont' },
+      { id: 'homo-3', name: 'La Ruelle des Lanternes', emoji: '🏮', sub: 'ou / où · ce / se' },
+      { id: 'homo-4', name: 'Le Cabinet des Clés', emoji: '🗝️', sub: 'la / l\'a / là · leur / leurs' },
+      { id: 'homo-5', name: 'Le Marais des Faux-Amis', emoji: '🌫️', sub: 'ces / ses / c\'est / s\'est / sait' },
+      { id: 'homo-6', name: 'L\'Horloge du Plus-Tôt', emoji: '🕰️', sub: 'plus tôt / plutôt · quand / quant' },
+      { id: 'homo-7', name: 'Le Théâtre des Masques', emoji: '🎭', sub: 'tout / tous · quel / qu\'elle' },
+      { id: 'homo-8', name: 'Le Moulin des Peut-Être', emoji: '🌾', sub: 'peu / peut / peux · ni / n\'y' },
+      { id: 'homo-9', name: 'Le Port des Sans-Souci', emoji: '⚓', sub: 'sans / s\'en · dans / d\'en' },
+      { id: 'homo-10', name: 'La Forge des Mais', emoji: '⚒️', sub: 'mes / mais / met · près / prêt' },
+      { id: 'homo-11', name: 'L\'Observatoire des Quoique', emoji: '🔭', sub: 'quoique / quoi que · on / on n\'' },
+      { id: 'homo-12', name: 'La Tour du Grand Piège', emoji: '🏰', sub: 'tous les sosies mélangés' }
+    ]
+  },
+  { id: 'usage', name: 'Orthographe d\'usage', route: 'La route des Lettres Muettes', color: 'r2', terres: [] },
+  { id: 'accords', name: 'Accords', route: 'La route des Chaînes', color: 'r3', terres: [] },
+  { id: 'conjugaison', name: 'Conjugaison', route: 'La route des Saisons', color: 'r4', terres: [] },
+  { id: 'dictees', name: 'Dictées', route: 'La salle d\'écoute', color: 'r7', terres: [] },
+  { id: 'vocabulaire', name: 'Vocabulaire', route: 'La route des Racines', color: 'r6', terres: [] },
+  { id: 'lire', name: 'Lire & comprendre', route: 'La route des Indices', color: 'r5', terres: [] },
+  { id: 'grammaire', name: 'Grammaire', route: 'La route des Architectes', color: 'r8', terres: [], late: true }
+];

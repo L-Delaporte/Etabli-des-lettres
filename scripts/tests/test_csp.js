@@ -1,0 +1,38 @@
+#!/usr/bin/env node
+/**
+ * Content-Security-Policy : la page ne doit contenir ni script ni style en ligne,
+ * ni gestionnaire d'événement en attribut, et ne charger que des fichiers du site.
+ * Les scripts ne doivent pas écrire d'attribut style ni utiliser innerHTML/eval.
+ */
+const fs = require('fs');
+const path = require('path');
+const { ROOT } = require('./load');
+
+const errors = [];
+const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+const csp = (html.match(/http-equiv="Content-Security-Policy" content="([^"]+)"/) || [])[1] || '';
+if (!/script-src 'self'(;|$)/.test(csp)) errors.push('index.html : script-src doit être limité à \'self\'');
+if (!/style-src 'self'(;|$)/.test(csp)) errors.push('index.html : style-src doit être limité à \'self\'');
+if (/<script(?![^>]*\bsrc=)[^>]*>/.test(html)) errors.push('index.html : script en ligne');
+if (/<style/.test(html)) errors.push('index.html : balise <style>');
+if (/\sstyle="/.test(html)) errors.push('index.html : attribut style');
+if (/\son[a-z]+="/.test(html)) errors.push('index.html : gestionnaire d\'événement en attribut');
+if (/(src|href)="(https?:)?\/\//.test(html)) errors.push('index.html : ressource externe');
+
+(function walk(dir) {
+  for (const e of fs.readdirSync(path.join(ROOT, dir), { withFileTypes: true })) {
+    const rel = `${dir}/${e.name}`;
+    if (e.isDirectory()) { walk(rel); continue; }
+    if (!rel.endsWith('.js')) continue;
+    const src = fs.readFileSync(path.join(ROOT, rel), 'utf8');
+    if (/\.innerHTML\s*=|insertAdjacentHTML|outerHTML\s*=/.test(src)) errors.push(`${rel} : innerHTML (construire le DOM avec h())`);
+    if (/\beval\(|new Function\(/.test(src)) errors.push(`${rel} : eval`);
+    if (/setAttribute\(\s*['"]style['"]|['"]style['"]\s*:/.test(src)) errors.push(`${rel} : attribut style (bloqué par la CSP ; utiliser element.style ou une classe)`);
+  }
+})('js');
+
+if (errors.length) {
+  console.error('✖ CSP :\n  ' + errors.join('\n  '));
+  process.exit(1);
+}
+console.log('✔ Content-Security-Policy : page et scripts conformes.');

@@ -1,0 +1,201 @@
+#!/usr/bin/env node
+/**
+ * Test de bout en bout dans un navigateur Chromium headless (protocole DevTools, sans dépendance),
+ * porté de scripts/tests/e2e_brave.js du site de maths.
+ *   CHROME_BIN="…/brave.exe" node scripts/tests/e2e.js
+ * Parcours : premier lancement (centres d'intérêt), terre jouée jusqu'à une étoile, erreur → carte astuce
+ * et carnet, saisie libre stricte, quête de remédiation, réglages (export), service worker, mobile, sombre.
+ * Attendu : 0 erreur JavaScript, 0 violation de la Content-Security-Policy. Captures dans e2e_shots/.
+ */
+const { spawn } = require('child_process');
+const fs = require('fs');
+const path = require('path');
+const os = require('os');
+const http = require('http');
+
+const ROOT = path.resolve(__dirname, '..', '..');
+const OUT = path.join(__dirname, 'e2e_shots');
+fs.mkdirSync(OUT, { recursive: true });
+const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'e2e-lettres-'));
+const PORT = 9300 + Math.floor(Math.random() * 500);
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8',
+  '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.webp': 'image/webp', '.woff2': 'font/woff2' };
+
+const bin = [process.env.CHROME_BIN].find(b => b && fs.existsSync(b));
+if (!bin) { console.error('Définir CHROME_BIN (chemin de Brave ou Chromium).'); process.exit(2); }
+
+/** Sert le dépôt sous /Etabli-des-lettres/, comme l'adresse GitHub Pages par défaut. */
+const PREFIX = '/Etabli-des-lettres';
+function serve() {
+  const server = http.createServer((req, res) => {
+    try {
+      let { pathname } = new URL(req.url, 'http://127.0.0.1');
+      if (!pathname.startsWith(PREFIX + '/')) throw new Error('hors du site');
+      pathname = decodeURIComponent(pathname.slice(PREFIX.length));
+      let file = path.join(ROOT, pathname);
+      if (file !== ROOT && !file.startsWith(ROOT + path.sep)) throw new Error('hors du dépôt');
+      if (fs.statSync(file).isDirectory()) file = path.join(file, 'index.html');
+      res.writeHead(200, { 'Content-Type': MIME[path.extname(file)] || 'application/octet-stream' });
+      res.end(fs.readFileSync(file));
+    } catch (e) { res.writeHead(404); res.end('Introuvable'); }
+  });
+  return new Promise(r => server.listen(0, '127.0.0.1', () => r(server)));
+}
+
+const browser = spawn(bin, ['--headless=new', `--remote-debugging-port=${PORT}`, `--user-data-dir=${profile}`,
+  ...(process.env.CI ? ['--no-sandbox'] : []), '--disable-gpu', '--hide-scrollbars', '--no-first-run', '--window-size=1280,860', 'about:blank'], { stdio: 'ignore' });
+
+let ws, msgId = 0;
+const pending = new Map();
+const errors = [];
+const csp = [];
+const send = (method, params = {}) => { const id = ++msgId; ws.send(JSON.stringify({ id, method, params })); return new Promise(res => pending.set(id, res)); };
+async function ev(expr) {
+  const r = await send('Runtime.evaluate', { expression: expr, awaitPromise: true, returnByValue: true });
+  if (r.exceptionDetails) throw new Error(`${expr.slice(0, 70)} → ${(r.exceptionDetails.exception || {}).description}`);
+  return r.result.value;
+}
+async function waitFor(expr, timeout = 6000) {
+  const t0 = Date.now();
+  while (Date.now() - t0 < timeout) { try { if (await ev(expr)) return true; } catch (e) { /* encore */ } await sleep(120); }
+  throw new Error('Délai dépassé : ' + expr);
+}
+async function shot(name, w = 1280, h = 860, mobile = false) {
+  await send('Emulation.setDeviceMetricsOverride', { width: w, height: h, deviceScaleFactor: 1, mobile });
+  await sleep(350);
+  const r = await send('Page.captureScreenshot', { format: 'png' });
+  fs.writeFileSync(path.join(OUT, name + '.png'), Buffer.from(r.data, 'base64'));
+}
+const results = [];
+async function step(label, fn) {
+  try { results.push(['✔', label, (await fn()) || '']); } catch (e) { results.push(['✖', label, e.message]); }
+}
+const answer = good => `(() => { const it = LettresEngine.state.item;
+  if (it.kind === 'mcq') { const t = ${good} ? it.options.find(o => o.ok).t : it.options.find(o => !o.ok).t;
+    [...document.querySelectorAll('.choice')].find(b => b.textContent === t).click(); }
+  else { const i = document.querySelector('.answer-input input'); i.value = ${good} ? it.answer : 'xyz';
+    document.querySelector('.answer-input button').click(); }
+  return true; })()`;
+const nextQ = `document.querySelector('.ex-actions .btn').click(), true`;
+
+(async () => {
+  const server = await serve();
+  const BASE = `http://127.0.0.1:${server.address().port}${PREFIX}/`;
+  let target;
+  for (let i = 0; i < 60 && !target; i++) {
+    await sleep(400);
+    try { target = (await (await fetch(`http://127.0.0.1:${PORT}/json`)).json()).find(t => t.type === 'page'); } catch (e) { /* attente */ }
+  }
+  if (!target) { console.error('Le navigateur ne répond pas.'); browser.kill(); process.exit(2); }
+  ws = new WebSocket(target.webSocketDebuggerUrl);
+  await new Promise(r => ws.addEventListener('open', r));
+  ws.addEventListener('message', e => {
+    const m = JSON.parse(e.data);
+    if (m.id && pending.has(m.id)) { pending.get(m.id)(m.result || {}); pending.delete(m.id); }
+    if (m.method === 'Runtime.bindingCalled' && m.params.name === '__csp') csp.push(m.params.payload);
+    if (m.method === 'Runtime.exceptionThrown') errors.push('EXCEPTION ' + (m.params.exceptionDetails.exception || {}).description);
+    if (m.method === 'Runtime.consoleAPICalled' && m.params.type === 'error') errors.push('console.error ' + m.params.args.map(a => a.value || a.description).join(' '));
+    if (m.method === 'Log.entryAdded' && m.params.entry.level === 'error') errors.push('LOG ' + m.params.entry.text + ' ' + (m.params.entry.url || ''));
+  });
+  await send('Runtime.enable'); await send('Page.enable'); await send('Log.enable');
+  await send('Runtime.addBinding', { name: '__csp' });
+  await send('Page.addScriptToEvaluateOnNewDocument', { source: `document.addEventListener('securitypolicyviolation', e => { try { window.__csp((e.effectiveDirective || e.violatedDirective) + ' bloque ' + (e.blockedURI || '(inline)') + ' ' + e.sourceFile + ':' + e.lineNumber); } catch (_) {} }, true);` });
+  await send('Page.navigate', { url: BASE });
+  await waitFor('document.readyState === "complete" && !!window.LettresEngine');
+
+  await step('Premier lancement : choix des centres d\'intérêt', async () => {
+    await waitFor('!!document.querySelector(".overlay [data-interest]")');
+    await shot('01-bienvenue');
+    if (!(await ev('document.querySelector(".overlay .btn.primary").disabled'))) throw new Error('le bouton devrait attendre un choix');
+    await ev(`document.querySelector('[data-interest=espace]').click(); document.querySelector('[data-interest=animaux]').click(); document.querySelector('.overlay .btn.primary').click(); true`);
+    const d = await ev('LettresStorage.load().user');
+    if (!d.onboarded || d.interests.join() !== 'espace,animaux') throw new Error(JSON.stringify(d));
+    await shot('02-accueil');
+  });
+
+  await step('Terre : 6 bonnes réponses donnent une étoile et des trophées', async () => {
+    await ev(`location.hash = '#/terre/homo-1'`);
+    await waitFor('!!document.querySelector(".choice")');
+    for (let i = 0; i < 6; i++) { await ev(answer(true)); await waitFor('!!document.querySelector(".ex-actions .btn")'); if (i < 5) await ev(nextQ); }
+    const st = await ev(`LettresEngine.terreStatus('homo-1')`);
+    const tr = await ev('LettresStorage.load().user.trophies');
+    if (st.stars !== 1) throw new Error('étoiles : ' + st.stars);
+    if (!/🏆 93/.test(await ev('document.getElementById("hdrTrophies").textContent'))) throw new Error('en-tête non mis à jour');
+    return `${tr} trophées`;
+  });
+
+  await step('Erreur : carte astuce appliquée à la phrase, carnet', async () => {
+    await ev(nextQ);
+    await waitFor('!!document.querySelector(".choice")');
+    await ev(answer(false));
+    await waitFor('!!document.querySelector(".tip .demo")');
+    const demo = await ev('document.querySelector(".tip .demo").textContent');
+    const s = await ev('LettresStorage.load()');
+    if (!Object.keys(s.gaps).length) throw new Error('carnet vide');
+    await shot('03-astuce');
+    return demo.slice(0, 60);
+  });
+
+  await step('Saisie libre stricte : « a » refusé pour « à », différence affichée', async () => {
+    await ev(`location.hash = '#/carnet'`); await sleep(100);
+    await ev(`(() => { LettresEngine.startTerre('homo-1'); LettresEngine.state.item = Object.assign({}, LettresEngine.bankOf('homo-1').find(x => x.id === 'h1-417'));
+      location.hash = '#/terre/homo-1'; return true; })()`);
+    await waitFor('!!document.querySelector(".answer-input input")');
+    await ev(`document.querySelector('.answer-input input').value = 'a'; document.querySelector('.answer-input button').click(); true`);
+    await waitFor('!!document.querySelector(".feedback.ko")');
+    const fb = await ev('document.querySelector(".feedback.ko").textContent');
+    if (!/accent/.test(fb)) throw new Error(fb);
+    await shot('04-saisie');
+    return fb.slice(0, 60);
+  });
+
+  await step('Quête de remédiation : ouverture et réussite', async () => {
+    await ev(`LettresStorage.update(d => { d.gaps['homo.et-est'] = { n: 5, days: ['2026-11-28'], last: 0 }; return d; }), true`);
+    await ev(`location.hash = '#/carnet'`);
+    await waitFor('!!document.querySelector("a[href=\\"#/quete/homo.et-est\\"]")');
+    await shot('05-carnet');
+    await ev(`document.querySelector('a[href="#/quete/homo.et-est"]').click(), true`);
+    await waitFor('LettresEngine.state && LettresEngine.state.mode === "quest" && !!document.querySelector(".choice, .answer-input")');
+    for (let i = 0; i < 6; i++) {
+      await ev(answer(true));
+      await waitFor('!!document.querySelector(".ex-actions .btn")');
+      await ev(nextQ);
+      await sleep(80);
+    }
+    await waitFor('/Lacune effacée/.test(document.querySelector(".overlay") ? document.querySelector(".overlay").textContent : "")');
+    if (await ev(`!!LettresStorage.load().gaps['homo.et-est']`)) throw new Error('lacune toujours présente');
+    await ev(`document.querySelector('.overlay .btn.primary').click(), true`);
+  });
+
+  await step('Réglages, astuces, route', async () => {
+    for (const r of ['#/reglages', '#/astuces', '#/rayon/homophones', '#/']) { await ev(`location.hash = '${r}'`); await sleep(150); }
+    await shot('06-route-accueil');
+    const exp = await ev('JSON.parse(LettresStorage.exportJson()).app');
+    if (exp !== 'etabli-des-lettres') throw new Error('export');
+  });
+
+  await step('Service worker sous le sous-chemin GitHub Pages', async () => {
+    await waitFor('navigator.serviceWorker.getRegistration().then(r => !!(r && r.active))', 8000);
+    return await ev('navigator.serviceWorker.getRegistration().then(r => r.scope)');
+  });
+
+  await step('Mobile (390 px) et sombre : pas de débordement, barre d\'onglets en bas', async () => {
+    await send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-color-scheme', value: 'dark' }] });
+    for (const r of ['#/', '#/rayon/homophones', '#/terre/homo-1', '#/carnet', '#/astuces', '#/reglages']) {
+      await send('Emulation.setDeviceMetricsOverride', { width: 390, height: 844, deviceScaleFactor: 1, mobile: true });
+      await ev(`location.hash = '${r}'`); await sleep(200);
+      const w = await ev('document.documentElement.scrollWidth');
+      if (w > 390) throw new Error(`${r} déborde : ${w}px`);
+    }
+    const navTop = await ev('Math.round(document.querySelector("nav.tabs").getBoundingClientRect().top)');
+    if (navTop < 700) throw new Error('barre d\'onglets pas en bas : ' + navTop);
+    await shot('07-mobile-sombre', 390, 844, true);
+  });
+
+  results.forEach(([s, l, info]) => console.log(`${s} ${l}${info ? ' — ' + info : ''}`));
+  console.log(`Erreurs JavaScript / réseau : ${errors.length}`); errors.forEach(e => console.log('   ' + e));
+  console.log(`Violations de la Content-Security-Policy : ${csp.length}`); csp.forEach(e => console.log('   ' + e));
+  browser.kill(); server.close();
+  process.exit(results.some(r => r[0] === '✖') || errors.length || csp.length ? 1 : 0);
+})();

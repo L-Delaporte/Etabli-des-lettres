@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; worker-src 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>L'Établi des Lettres — écrire sans fautes, lire avec plaisir</title>
+  <meta name="description" content="Des routes à parcourir pour ne plus faire de fautes, des astuces à collectionner et des livres choisis pour donner envie de lire. Gratuit, sans publicité.">
+  <meta name="theme-color" content="#c4532d">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <script src="js/theme.js?v=4ef9abbd7f"></script>
+  <link rel="stylesheet" href="css/app.css?v=a0299ce451">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="logo" href="#/"><span class="mark">L</span><span class="txt">L'Établi des Lettres</span></a>
+      <nav class="tabs" aria-label="Navigation principale">
+        <a href="#/" data-nav="accueil"><span class="ic" aria-hidden="true">⌂</span>Librairie</a>
+        <a href="#/rayon/homophones" data-nav="route"><span class="ic" aria-hidden="true">🏆</span>Ma route</a>
+        <a href="#/astuces" data-nav="astuces"><span class="ic" aria-hidden="true">💡</span>Astuces</a>
+        <a href="#/carnet" data-nav="carnet"><span class="ic" aria-hidden="true">📓</span>Carnet</a>
+        <a href="#/reglages" data-nav="reglages"><span class="ic" aria-hidden="true">⚙</span>Réglages</a>
+      </nav>
+      <div class="hdr-right">
+        <span class="chip-stat" id="hdrTrophies" title="Trophées">🏆 0</span>
+        <span class="chip-stat x" id="hdrStreak" title="Jours d'affilée">🔥 0 j</span>
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="Changer de thème">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap" id="app" tabindex="-1">
+    <noscript><p class="card">Ce site a besoin de JavaScript pour fonctionner.</p></noscript>
+  </main>
+
+  <footer class="foot"><div class="wrap">L'Établi des Lettres — site sœur de L'Établi des Maths. Gratuit, sans publicité, votre progression reste sur votre appareil.</div></footer>
+
+  <script src="js/data/taxonomy.js?v=fc9ff0b45f"></script>
+  <script src="js/data/astuces.js?v=24e6f64738"></script>
+  <script src="js/data/routes.js?v=452ca4c174"></script>
+  <script src="js/data/bank_homo1.js?v=0f9f8d5e75"></script>
+  <script src="js/checker.js?v=c574ad4e62"></script>
+  <script src="js/storage.js?v=f2ac82c00b"></script>
+  <script src="js/engine.js?v=05cdc34fde"></script>
+  <script src="js/app.js?v=903dbab4ca"></script>
+</body>
+</html>

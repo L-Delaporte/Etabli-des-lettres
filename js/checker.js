@@ -1,0 +1,69 @@
+/**
+ * Correcteur strict des réponses écrites.
+ *
+ * Contrairement au correcteur des maths, il ne retire JAMAIS les accents ni le « s » final :
+ * « mange » n'est pas « mangé ». Il neutralise seulement ce qui ne relève pas de l'orthographe :
+ * forme Unicode (NFC), apostrophes typographiques (’ des claviers de téléphone), espaces insécables,
+ * espaces en trop, et la casse (la majuscule n'est pas l'objet de ces exercices).
+ * Les graphies de 1990 sont acceptées par une liste explicite de variantes, question par question.
+ */
+window.LettresChecker = {
+  normalize(s) {
+    return String(s == null ? '' : s)
+      .normalize('NFC')
+      .replace(/[’‘ʼ´`]/g, '\'')
+      .replace(/[    ]/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim()
+      .toLocaleLowerCase('fr');
+  },
+
+  stripAccents(s) {
+    return s.normalize('NFD').replace(/[̀-ͯ]/g, '').normalize('NFC');
+  },
+
+  /**
+   * Compare une saisie à la réponse attendue (et à ses variantes admises).
+   * Renvoie { ok, accentOnly, empty } : accentOnly signale une réponse juste à un accent près.
+   */
+  check(given, expected, variants) {
+    const g = this.normalize(given);
+    if (!g) return { ok: false, empty: true, accentOnly: false };
+    const accepted = [expected].concat(variants || []).map(v => this.normalize(v));
+    if (accepted.includes(g)) return { ok: true, empty: false, accentOnly: false };
+    const accentOnly = accepted.some(v => this.stripAccents(v) === this.stripAccents(g));
+    return { ok: false, empty: false, accentOnly };
+  },
+
+  /**
+   * Différence lettre à lettre (distance d'édition) pour montrer où est l'erreur.
+   * Renvoie une liste de segments { op: 'same' | 'add' | 'del', s } :
+   * 'add' = lettre attendue manquante, 'del' = lettre en trop dans la saisie.
+   */
+  diff(given, expected) {
+    const a = Array.from(this.normalize(given));
+    const b = Array.from(this.normalize(expected));
+    const n = a.length, m = b.length;
+    const d = [];
+    for (let i = 0; i <= n; i++) { d.push(new Array(m + 1).fill(0)); d[i][0] = i; }
+    for (let j = 0; j <= m; j++) d[0][j] = j;
+    for (let i = 1; i <= n; i++) {
+      for (let j = 1; j <= m; j++) {
+        d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      }
+    }
+    const out = [];
+    const push = (op, s) => {
+      const last = out[out.length - 1];
+      if (last && last.op === op) last.s = s + last.s; else out.push({ op, s });
+    };
+    let i = n, j = m;
+    while (i > 0 || j > 0) {
+      if (i > 0 && j > 0 && a[i - 1] === b[j - 1] && d[i][j] === d[i - 1][j - 1]) { push('same', a[i - 1]); i--; j--; }
+      else if (i > 0 && j > 0 && d[i][j] === d[i - 1][j - 1] + 1) { push('add', b[j - 1]); push('del', a[i - 1]); i--; j--; }
+      else if (j > 0 && d[i][j] === d[i][j - 1] + 1) { push('add', b[j - 1]); j--; }
+      else { push('del', a[i - 1]); i--; }
+    }
+    return out.reverse();
+  }
+};
