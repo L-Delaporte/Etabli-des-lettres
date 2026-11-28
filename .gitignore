@@ -3,3 +3,4 @@ node_modules/
 *.log
 scripts/tests/e2e_shots/
 A-VALIDER.md
+images-sources/
