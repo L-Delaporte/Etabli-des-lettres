@@ -7,6 +7,8 @@
  * sub     : le mot qui remplace la forme verbale quand le test « marche ».
  * works   : la graphie à écrire quand le remplacement marche (l'autre sinon).
  * others  : comment écarter les deux autres sosies.
+ * forms   : (facultatif) les autres sosies qui peuvent aussi être la bonne réponse (« tu as », « ah ! »),
+ *           avec leur remplacement éventuel (sub) et leur règle (note), pour le rappel après la réponse.
  * alt     : (facultatif) le mot qui remplace l'autre graphie (« mon » pour son), pour le rappel après chaque réponse.
  */
 window.LETTRES_ASTUCES = {
@@ -17,6 +19,10 @@ window.LETTRES_ASTUCES = {
     pair: ['a', 'à'],
     sub: 'avait',
     works: 'a',
+    forms: {
+      as: { sub: 'avais', note: 'Avec « tu », le verbe avoir s\'écrit « as » : tu as, tu avais.' },
+      ah: { note: '« Ah » exprime une émotion (surprise, joie, soulagement) : il est suivi d\'un point d\'exclamation ou d\'une virgule.' }
+    },
     why: '« a » est le verbe avoir : on peut donc le mettre à l\'imparfait. « à » est un petit mot invariable qui introduit un lieu, un moment, une manière.',
     others: '« as » ne va qu\'avec tu (tu as) ; « ah ! » exprime une émotion.',
     trap: '« Il a à faire » : les deux à la suite ! Teste chaque mot séparément.'
@@ -29,6 +35,10 @@ window.LETTRES_ASTUCES = {
     sub: 'était',
     works: 'est',
     alt: 'et puis',
+    forms: {
+      es: { sub: 'étais', note: 'Avec « tu », le verbe être s\'écrit « es » : tu es, tu étais.' },
+      ai: { sub: 'avais', note: 'Avec « je », le verbe avoir s\'écrit « ai » : j\'ai, j\'avais.' }
+    },
     why: '« est » est le verbe être : on peut le mettre à l\'imparfait. « et » relie deux mots ou deux idées : on peut le remplacer par « et puis ».',
     others: '« es » ne va qu\'avec tu (tu es) ; « ai » ne va qu\'avec je (j\'ai).',
     trap: '« C\'est » s\'écrit avec est : « C\'était à toi » marche bien.'

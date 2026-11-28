@@ -116,7 +116,13 @@
     const quote = w => h('span', { class: 'q' }, '« ', p.before, h('b', { text: like(w) }), p.after, ' »');
     const head = h('b', { text: `C'est bien « ${expected} »` });
     let body;
-    if (expected.toLocaleLowerCase('fr') === a.works) {
+    const form = a.forms && a.forms[expected.toLocaleLowerCase('fr')];
+    if (form) {
+      // Un autre sosie est la bonne réponse (« tu as », « ah ! », « j'ai ») : sa propre règle
+      body = form.sub
+        ? [head, ', car on peut dire : ', quote(form.sub), h('br'), h('span', { class: 'ok-t', text: form.note })]
+        : [head, '. ', h('span', { class: 'ok-t', text: form.note })];
+    } else if (expected.toLocaleLowerCase('fr') === a.works) {
       body = [head, ', car on peut dire : ', quote(a.sub), h('br'), h('span', { class: 'ok-t', text: `✓ « ${a.sub} » marche, donc on écrit « ${expected} ».` })];
     } else if (a.alt) {
       body = [head, ', car on peut dire : ', quote(a.alt), h('br'), h('span', { class: 'rule-t', text: `« ${a.sub} » ne marche pas ici, donc on écrit « ${expected} ».` })];

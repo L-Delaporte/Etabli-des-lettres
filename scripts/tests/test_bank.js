@@ -19,6 +19,8 @@ Object.values(tags).forEach((t, i) => {
   if (t.astuce && !W.LETTRES_ASTUCES[t.astuce]) errors.push(`taxonomie ${Object.keys(tags)[i]} : astuce inconnue ${t.astuce}`);
 });
 
+// Une réponse est expliquée par l'astuce : par son test (pair) ou par la règle d'un autre sosie (forms)
+const explains = (a, t) => { const l = String(t).toLocaleLowerCase('fr'); return a.pair.includes(l) || !!(a.forms && a.forms[l]); };
 const banksUsed = new Set();
 const inputFrom = {};
 W.LETTRES_RAYONS.forEach(r => r.terres.forEach(t => {
@@ -54,7 +56,7 @@ for (const [bankId, items] of Object.entries(W.LETTRES_BANK)) {
       if (good.length === 1) expected = good[0].t;
       if (texts.length !== 4) err(it.id, `${texts.length} choix au lieu de 4`);
       if (texts.map(t => t.toLocaleLowerCase('fr')).sort().join('|') !== a.options.slice().sort().join('|')) err(it.id, `options ${texts.join('/')} ≠ sosies de l'astuce ${a.options.join('/')}`);
-      if (good.length === 1 && !a.pair.includes(good[0].t.toLocaleLowerCase('fr'))) err(it.id, `la bonne réponse « ${good[0].t} » n'est pas départagée par le test de l'astuce`);
+      if (good.length === 1 && !explains(a, good[0].t)) err(it.id, `la bonne réponse « ${good[0].t} » n'est pas départagée par le test de l'astuce`);
       if (it.tier >= inputFrom[bankId]) err(it.id, `QCM au palier ${it.tier} : cette terre passe en saisie libre au palier ${inputFrom[bankId]}`);
       // Une majuscule sur la seule bonne réponse la trahirait
       if (good.length === 1) { const up = t => t.charAt(0) !== t.charAt(0).toLocaleLowerCase('fr'); if (texts.some(t => up(t) !== up(good[0].t))) err(it.id, 'majuscules différentes entre les choix'); }
@@ -62,7 +64,7 @@ for (const [bankId, items] of Object.entries(W.LETTRES_BANK)) {
       expected = it.answer;
       if (it.tier < inputFrom[bankId]) err(it.id, `saisie libre au palier ${it.tier} : cette terre commence en QCM jusqu'au palier ${inputFrom[bankId] - 1}`);
       if (!tags[it.tag]) err(it.id, `étiquette inconnue ${it.tag}`);
-      if (!a.pair.includes(String(it.answer).toLocaleLowerCase('fr'))) err(it.id, `réponse « ${it.answer} » hors de l'astuce ${a.pair.join('/')}`);
+      if (!explains(a, it.answer)) err(it.id, `réponse « ${it.answer} » hors de l'astuce ${a.pair.join('/')}`);
     } else err(it.id, `type inconnu ${it.kind}`);
 
     // L'étiquette d'erreur doit renvoyer à l'astuce de la question
@@ -70,6 +72,11 @@ for (const [bankId, items] of Object.entries(W.LETTRES_BANK)) {
     // Une réponse en majuscule n'a de sens qu'en début de phrase
     if (expected && expected !== expected.toLocaleLowerCase('fr') && it.before) err(it.id, 'majuscule au milieu de la phrase');
   }
+  // Chaque sosie proposé doit être parfois la bonne réponse : sinon l'élève apprend à l'écarter sans réfléchir
+  const answered = new Set(items.map(i => `${i.astuce}:${W.LettresEngine.correctText(i).toLocaleLowerCase('fr')}`));
+  new Set(items.filter(i => i.kind === 'mcq').map(i => i.astuce)).forEach(id => W.LETTRES_ASTUCES[id].options.forEach(o => {
+    if (!items.some(i => answered.has(`${i.astuce}:${o}`) && (i.astuce === id || W.LETTRES_ASTUCES[i.astuce].options.includes(o)))) errors.push(`banque ${bankId} : « ${o} » n'est jamais la bonne réponse`);
+  }));
   [1, 2, 3, 4].forEach(t => { if (perTier[t] < MIN_PER_TIER) errors.push(`banque ${bankId} : palier ${t} n'a que ${perTier[t]} questions (minimum ${MIN_PER_TIER})`); });
   // Chaque palier doit pouvoir servir chaque centre d'intérêt d'au moins une question sur l'ensemble de la terre
   const themes = new Set(items.map(i => i.theme));

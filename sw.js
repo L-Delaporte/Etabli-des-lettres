@@ -7,7 +7,7 @@
  *
  * NE PAS éditer à la main la liste ci-dessous ni CACHE_NAME : lancer `node scripts/build_versions.js`.
  */
-const CACHE_NAME = 'etabli-lettres-b9b96a5aca';
+const CACHE_NAME = 'etabli-lettres-efe3228acc';
 const RUNTIME_CACHE = 'etabli-lettres-ressources';
 
 // @precache-start
@@ -19,14 +19,14 @@ const PRECACHE_URLS = [
   './css/fonts.css?v=02a9e537e6',
   './css/app.css?v=010d104a68',
   './js/data/taxonomy.js?v=6e71fbfb37',
-  './js/data/astuces.js?v=86d0680bc9',
+  './js/data/astuces.js?v=5f0be70684',
   './js/data/routes.js?v=a3f487a4bb',
-  './js/data/bank_homo1.js?v=28d4379951',
+  './js/data/bank_homo1.js?v=107b5dac53',
   './js/data/bank_homo2.js?v=a48a0c44d3',
   './js/checker.js?v=c574ad4e62',
   './js/storage.js?v=4e0b8f0e42',
   './js/engine.js?v=d328bdeaab',
-  './js/app.js?v=6fd8066ae2',
+  './js/app.js?v=baec94b87d',
   './img/logo.svg',
   './img/terres/clairiere-sosies-mini.webp',
   './fonts/fraunces-italic-latin.woff2',

@@ -14,11 +14,14 @@
   const TAG = { 'a-a': 'homo.a-a', 'et-est': 'homo.et-est' };
   // Paliers 1 et 2 : QCM à 4 sosies (a / à / as / ah, et / est / es / ai).
   // Paliers 3 et 4 : l'élève écrit le mot lui-même (choix du professeur : moins de place au hasard).
+  // En début de phrase, tous les choix prennent la majuscule : sinon la bonne réponse se repère toute seule.
+  const cap = (t, like) => (like.charAt(0) !== like.charAt(0).toLocaleLowerCase('fr') ? t.charAt(0).toLocaleUpperCase('fr') + t.slice(1) : t);
   const Q = astuce => (id, tier, theme, before, answer, after) => (tier >= 3
     ? { id, tier, theme, kind: 'input', before, after, answer, astuce, tag: TAG[astuce] }
     : {
       id, tier, theme, kind: 'mcq', before, after, astuce,
-      options: window.LETTRES_ASTUCES[astuce].options.map(t => (t === answer ? { t, ok: true } : { t, tag: TAG[astuce] }))
+      options: window.LETTRES_ASTUCES[astuce].options.map(t => (t === answer.toLocaleLowerCase('fr')
+        ? { t: answer, ok: true } : { t: cap(t, answer), tag: TAG[astuce] }))
     });
   const AA = Q('a-a');
   const EE = Q('et-est');
@@ -43,6 +46,11 @@
     AA('h1-114', 1, 'inventions', 'Cette machine', 'à', 'vapeur fascinait les foules.'),
     AA('h1-115', 1, 'aventure', 'L\'exploratrice', 'a', 'franchi la rivière sur un tronc d\'arbre.'),
     AA('h1-116', 1, 'mythes', 'Thésée part', 'à', 'la recherche du Minotaure.'),
+    // « as » et « ah » sont parfois la bonne réponse : sinon l'élève apprendrait à les écarter sans réfléchir
+    AA('h1-117', 1, 'sport', 'Tu', 'as', 'couru plus vite que tout le monde !'),
+    AA('h1-118', 1, 'animaux', 'Tu', 'as', 'déjà vu un hérisson de près ?'),
+    AA('h1-119', 1, 'voyages', '', 'Ah', '! Voilà enfin la mer à l\'horizon.'),
+    AA('h1-120', 1, 'cuisine', '', 'Ah', ', ce gâteau sent vraiment bon !'),
 
     // Palier 2 : et / est
     EE('h1-201', 2, 'espace', 'La Lune', 'est', 'très lumineuse ce soir.'),
@@ -61,6 +69,11 @@
     EE('h1-214', 2, 'cuisine', 'Ajoute le sucre', 'et', 'mélange doucement.'),
     EE('h1-215', 2, 'voyages', 'Le village', 'est', 'perché en haut de la colline.'),
     EE('h1-216', 2, 'mystere', 'La clé', 'et', 'le cadenas ont disparu.'),
+    // « es » et « ai » sont parfois la bonne réponse
+    EE('h1-217', 2, 'espace', 'Tu', 'es', 'le premier à repérer l\'étoile polaire.'),
+    EE('h1-218', 2, 'mythes', 'Tu', 'es', 'aussi rusé qu\'Ulysse !'),
+    EE('h1-219', 2, 'aventure', 'J\'', 'ai', 'trouvé un vieux coffre au grenier.'),
+    EE('h1-220', 2, 'inventions', 'J\'', 'ai', 'construit une petite éolienne en carton.'),
 
     // Palier 3 : les deux sosies mélangés
     AA('h1-301', 3, 'voyages', 'Notre avion', 'a', 'décollé avec dix minutes d\'avance.'),
@@ -77,6 +90,9 @@
     EE('h1-312', 3, 'espace', 'Une comète', 'est', 'passée près de la Terre.'),
     AA('h1-313', 3, 'oceans', 'Le voilier navigue', 'à', 'travers la tempête.'),
     EE('h1-314', 3, 'sport', 'Le gardien plonge', 'et', 'arrête le ballon.'),
+    AA('h1-315', 3, 'mystere', 'Tu', 'as', 'résolu l\'énigme en deux minutes !'),
+    EE('h1-316', 3, 'oceans', 'Tu', 'es', 'un vrai poisson dans l\'eau !'),
+    EE('h1-317', 3, 'sport', 'J\'', 'ai', 'gagné ma première course.'),
 
     // Palier 4 : pièges, puis saisie libre
     AA('h1-401', 4, 'oceans', 'Le capitaine', 'a', 'à cœur de ramener tout l\'équipage.'),
