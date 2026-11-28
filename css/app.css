@@ -60,6 +60,9 @@
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 var(--sans); }
+/* Pied de page collé en bas, même sur une page courte */
+body { display: flex; flex-direction: column; min-height: 100vh; min-height: 100dvh; }
+body > main { flex: 1 0 auto; width: 100%; box-sizing: border-box; }
 h1, h2, h3, .serif { font-family: var(--serif); font-weight: 600; letter-spacing: -.01em; line-height: 1.15; margin: 0 0 .4em; }
 h1 { font-size: 2.6rem; }
 h2 { font-size: 1.8rem; }
@@ -88,7 +91,7 @@ nav.tabs a[aria-current="page"] { background: var(--ink); color: var(--bg); }
 .chip-stat { display: inline-flex; align-items: center; gap: 6px; background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; font-weight: 600; font-size: .9rem; white-space: nowrap; }
 .icon-btn { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; font-size: 1rem; }
 
-main { padding: 32px 0 110px; min-height: 60vh; }
+main.wrap { padding: 28px 16px 48px; }
 
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 22px; }
 .btn { display: inline-block; font: 600 .95rem var(--sans); border-radius: 999px; padding: 10px 18px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; text-decoration: none; }
@@ -232,7 +235,9 @@ a.rayon:hover { transform: translateY(-3px); }
 .toast { position: fixed; left: 50%; bottom: 96px; transform: translateX(-50%); z-index: 60; background: var(--ink); color: var(--bg); padding: 12px 18px; border-radius: 999px; font-weight: 600; box-shadow: var(--shadow); max-width: calc(100vw - 32px); text-align: center; }
 .chest { font-size: 3.4rem; text-align: center; margin: 4px 0 8px; }
 
-footer.foot { color: var(--muted); font-size: .85rem; padding: 0 0 30px; }
+footer.foot { color: var(--muted); font-size: .85rem; text-align: center; border-top: 1px solid var(--line); padding: 18px 0 24px; }
+footer.foot a { color: var(--accent); font-weight: 600; text-decoration: none; }
+footer.foot a:hover, footer.foot a:focus-visible { text-decoration: underline; }
 
 @media (max-width: 820px) {
   h1 { font-size: 2rem; }
@@ -251,6 +256,7 @@ footer.foot { color: var(--muted); font-size: .85rem; padding: 0 0 30px; }
   .sentence { font-size: 1.3rem; }
   .stop .right { display: none; }
   .toast { bottom: 84px; }
+  footer.foot { padding-bottom: calc(88px + env(safe-area-inset-bottom)); }
 }
 @media (max-width: 400px) {
   .rayon { min-height: 150px; padding: 14px 12px 12px; }

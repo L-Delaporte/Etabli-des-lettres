@@ -17,7 +17,8 @@ if (/<script(?![^>]*\bsrc=)[^>]*>/.test(html)) errors.push('index.html : script 
 if (/<style/.test(html)) errors.push('index.html : balise <style>');
 if (/\sstyle="/.test(html)) errors.push('index.html : attribut style');
 if (/\son[a-z]+="/.test(html)) errors.push('index.html : gestionnaire d\'événement en attribut');
-if (/(src|href)="(https?:)?\/\//.test(html)) errors.push('index.html : ressource externe');
+// Ressources chargées (script, style, image…) ; un simple lien <a href> vers un autre site est permis
+if (/<(?!a\s)[a-z]+\s[^>]*\b(src|href)="(https?:)?\/\//i.test(html)) errors.push('index.html : ressource externe');
 
 (function walk(dir) {
   for (const e of fs.readdirSync(path.join(ROOT, dir), { withFileTypes: true })) {
