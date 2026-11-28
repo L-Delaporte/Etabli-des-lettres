@@ -1,0 +1,220 @@
+/** Thème aventure : phrases des terres 9 à 12 de la route des Sosies. Textes originaux. */
+(function () {
+  const T = 'aventure';
+  const SA = LettresBank.maker('homo-9', 'sans-sen'), DA = LettresBank.maker('homo-9', 'dans-den');
+  const ME = LettresBank.maker('homo-10', 'mes-mais'), PR = LettresBank.maker('homo-10', 'pres-pret');
+  const QO = LettresBank.maker('homo-11', 'quoique'), QL = LettresBank.maker('homo-11', 'quelque');
+
+  LettresBank.add('homo-9', [
+    // Palier 1 : QCM sans / s'en / sent / cent
+    SA('h9-ave-101', 1, T, 'Les explorateurs avancent', 'sans', 'bruit pour observer les singes.', 'Le contraire serait « avec bruit » : « sans » s\'oppose à « avec ». Ce n\'est ni un verbe ni un nombre, donc « sans ».'),
+    SA('h9-ave-102', 1, T, 'Le campement est bien caché : on ne le trouve pas', 'sans', 'la carte au trésor.', 'On pourrait dire le contraire, « avec la carte » : « sans » s\'oppose à « avec ». On écrit donc « sans ».'),
+    SA('h9-ave-103', 1, T, 'Ne pars jamais en montagne', 'sans', 'ta boussole et ta gourde.', '« Sans ta boussole » est le contraire de « avec ta boussole » : c\'est le petit mot « sans ».'),
+    SA('h9-ave-104', 1, T, 'Le campement est rangé : les explorateurs', 's\'en', 'vont vers la montagne.', 'Avec « je », on dirait « je m\'en vais » : « s\'en » devient « m\'en ». C\'est donc « s\'en ».'),
+    SA('h9-ave-105', 1, T, 'Cette carte au trésor est si belle que Noé', 's\'en', 'souviendra toute sa vie.', 'Avec « je », on dirait « je m\'en souviendrai » : « s\'en » devient « m\'en ». On écrit « s\'en ».'),
+    SA('h9-ave-106', 1, T, 'La guide a trouvé un bâton solide, et elle', 's\'en', 'sert pour marcher.', 'Avec « je », on dirait « je m\'en sers pour marcher » : le test marche, c\'est « s\'en ».'),
+    SA('h9-ave-107', 1, T, 'Au cœur de la jungle, Inès', 'sent', 'le doux parfum des orchidées.', 'On peut dire « Inès sentait le parfum » : c\'est le verbe sentir. On écrit « sent », avec un t.'),
+    SA('h9-ave-108', 1, T, 'Près du feu de camp, on', 'sent', 'une bonne odeur de châtaignes grillées.', 'On peut dire « on sentait une bonne odeur » : c\'est le verbe sentir avec « on », donc « sent ».'),
+    SA('h9-ave-109', 1, T, 'Le pont de lianes mesure presque', 'cent', 'mètres de long.', 'C\'est un nombre : le pont mesure presque 100 mètres. Le nombre 100 s\'écrit « cent ».'),
+    SA('h9-ave-110', 1, T, 'Pour atteindre la grotte, nous montons', 'cent', 'vingt marches taillées dans la roche.', 'On compte les marches : cent vingt, c\'est 120. Le nombre 100 s\'écrit « cent ».'),
+
+    // Palier 2 : saisie dans / d'en / dent
+    DA('h9-ave-201', 2, T, 'Nous avons dormi', 'dans', 'une cabane en bambou au bord du fleuve.', '« Dans » dit où l\'on a dormi : à l\'intérieur de la cabane. Aucun verbe ne suit, donc on écrit « dans ».'),
+    DA('h9-ave-202', 2, T, 'Le trésor est caché', 'dans', 'un coffre au fond de la grotte.', 'Le coffre est l\'endroit où se trouve le trésor : on écrit « dans ». « De cela » ne marcherait pas ici.'),
+    DA('h9-ave-203', 2, T, 'Le bateau viendra nous chercher', 'dans', 'deux jours.', '« Dans deux jours » dit dans combien de temps le bateau viendra : c\'est « dans ».'),
+    DA('h9-ave-204', 2, T, 'Les singes se balancent', 'dans', 'les arbres au-dessus de nos têtes.', 'Les arbres sont l\'endroit où jouent les singes : on écrit « dans ». Il n\'y a pas de verbe juste après.'),
+    DA('h9-ave-205', 2, T, 'Ces mangues sont si mûres que nous avons hâte', 'd\'en', 'goûter une.', 'Un verbe suit, « goûter » : on a hâte de goûter une de ces mangues. C\'est « de » + « en », donc « d\'en ».'),
+    DA('h9-ave-206', 2, T, 'Le guide connaît bien la montagne, et il est ravi', 'd\'en', 'parler.', 'On peut dire « ravi de parler de cela » : « d\'en » est suivi du verbe « parler ». On écrit « d\'en ».'),
+    DA('h9-ave-207', 2, T, 'Il reste des fruits secs : tu as le droit', 'd\'en', 'prendre une poignée.', 'On peut dire « le droit de prendre une poignée de ces fruits » : un verbe suit, donc « d\'en ».'),
+    DA('h9-ave-208', 2, T, 'Cette grotte est immense : nous essayons', 'd\'en', 'dessiner le plan.', 'Un verbe suit, « dessiner » : on dessine le plan « de cela », de la grotte. On écrit « d\'en ».'),
+    DA('h9-ave-209', 2, T, 'Le petit Tom a perdu une', 'dent', 'de lait pendant le camp d\'été.', 'On parle d\'une partie de la bouche : « une dent » est un nom. On écrit « dent », avec un t.'),
+    DA('h9-ave-210', 2, T, 'Le guide nous montre une', 'dent', 'de dinosaure trouvée dans la falaise.', '« Une dent » est un nom, comme celles de notre bouche : on écrit « dent ». Ici, c\'est un fossile de dinosaure.'),
+
+    // Palier 3 : saisie, 5 sans / s'en puis 5 dans / d'en
+    SA('h9-ave-301', 3, T, 'Mia a traversé le pont suspendu', 'sans', 'difficulté.', 'Le contraire serait « avec difficulté » : « sans » s\'oppose à « avec ». On écrit donc « sans ».'),
+    SA('h9-ave-302', 3, T, 'Le perroquet a vu nos biscuits, et il', 's\'en', 'approche doucement.', 'Avec « je », on dirait « je m\'en approche » : « s\'en » devient « m\'en ». C\'est « s\'en ».'),
+    SA('h9-ave-303', 3, T, 'Le chien de l\'expédition', 'sent', 'la piste du renard dans la neige.', 'On peut dire « le chien sentait la piste » : c\'est le verbe sentir. On écrit « sent », avec un t.'),
+    SA('h9-ave-304', 3, T, 'Cette vieille boussole a plus de', 'cent', 'ans.', 'C\'est un nombre : la boussole a plus de 100 ans. Le nombre 100 s\'écrit « cent ».'),
+    SA('h9-ave-305', 3, T, 'Hugo note chaque étape du voyage dans son carnet pour', 's\'en', 'souvenir.', 'Avec « je », on dirait « pour m\'en souvenir » : le test marche. On écrit « s\'en ».'),
+    DA('h9-ave-306', 3, T, 'Nous rangeons la carte au trésor', 'dans', 'un tube imperméable.', 'Le tube est l\'endroit où l\'on range la carte : c\'est « dans ». Aucun verbe ne suit le mot.'),
+    DA('h9-ave-307', 3, T, 'Ce sentier est magnifique : nous rêvions', 'd\'en', 'faire le tour depuis longtemps.', 'On peut dire « rêver de faire le tour de cela » : un verbe suit, « faire ». C\'est « de » + « en », donc « d\'en ».'),
+    DA('h9-ave-308', 3, T, 'Sur la plage, Jade a trouvé une', 'dent', 'de requin polie par les vagues.', '« Une dent » est un nom : c\'est la dent d\'un requin. On l\'écrit avec un t, comme « dentiste ».'),
+    DA('h9-ave-309', 3, T, '', 'Dans', 'une heure, nous atteindrons le col.', '« Dans une heure » dit dans combien de temps on arrivera au col. On écrit « dans ».'),
+    DA('h9-ave-310', 3, T, 'Notre gourde est presque vide : il est temps', 'd\'en', 'remplir une autre à la source.', 'On peut dire « temps de remplir une autre de ces gourdes » : un verbe suit. C\'est « d\'en ».'),
+
+    // Palier 4 : pièges
+    SA('h9-ave-401', 4, T, 'Le renard a vu nos tentes, et il', 's\'en', 'éloigne sans se presser.', '« Sans » est déjà écrit. Pour le trou, on dirait « je m\'en éloigne » : c\'est « s\'en ».'),
+    SA('h9-ave-402', 4, T, 'Nos amis marchent des heures', 'sans', 's\'en plaindre une seule fois.', '« S\'en plaindre » est déjà écrit. Le trou veut dire « pas avec » : c\'est le petit mot « sans ».'),
+    DA('h9-ave-403', 4, T, 'Il reste des noisettes', 'dans', 'le sac : tu as le droit d\'en prendre.', 'Le sac est l\'endroit où sont les noisettes : c\'est « dans ». Le « d\'en » de la fin est suivi du verbe « prendre ».'),
+    DA('h9-ave-404', 4, T, 'La grotte aux cristaux est célèbre : les guides de la région ne cessent', 'd\'en', 'parler.', 'Un verbe suit : « ne cessent de parler de cela ». On écrit « d\'en », même si on entend « dans ».'),
+    SA('h9-ave-405', 4, T, 'Dans la grotte, on', 'sent', 'une fraîcheur agréable, sans le moindre courant d\'air.', 'On peut dire « on sentait une fraîcheur » : c\'est le verbe sentir. Le « sans » de la fin veut dire « pas avec ».'),
+    SA('h9-ave-406', 4, T, 'Les cent explorateurs du club partent', 'sans', 'leur chef, qui les rejoindra demain.', 'Ils partent « pas avec » leur chef : c\'est « sans ». Le nombre « cent » est déjà écrit au début.'),
+    DA('h9-ave-407', 4, T, 'Le gros crocodile du parc, que nous observons depuis le bateau, a perdu une', 'dent', ': elle repoussera bientôt.', '« Une dent » est un nom : c\'est une dent du crocodile, loin au début de la phrase. Les crocodiles en changent toute leur vie !'),
+    DA('h9-ave-408', 4, T, 'Ce trésor, Lina en rêvait depuis longtemps : elle est fière', 'd\'en', 'avoir trouvé la clé.', 'Le mot est loin de « trésor », mais un verbe suit : « fière d\'avoir trouvé la clé de cela ». C\'est « d\'en ».'),
+    SA('h9-ave-409', 4, T, 'Ce vieux sentier de montagne, mon grand-père', 's\'en', 'souvient très bien.', 'Le sentier est au début de la phrase, loin du trou. Avec « je », on dirait « je m\'en souviens » : c\'est « s\'en ».'),
+    DA('h9-ave-410', 4, T, '', 'Dans', 'cent pas, nous arriverons au campement, sans aucun effort.', '« Dans cent pas » dit quand on arrivera. Le nombre « cent » et le petit mot « sans » sont déjà écrits.')
+  ]);
+
+  LettresBank.add('homo-10', [
+    // Palier 1 : QCM mes / mais / met / mets
+    ME('h10-ave-101', 1, T, 'Avant de grimper, je vérifie', 'mes', 'cordes et mon casque.', 'Au singulier, on dirait « ma corde », comme « mon casque » : ce sont les miennes. On écrit « mes ».'),
+    ME('h10-ave-102', 1, T, 'J\'ai collé', 'mes', 'plus belles photos de la jungle dans mon carnet.', 'On peut dire « ma plus belle photo » : les photos sont à moi, ce sont les miennes. C\'est « mes ».'),
+    ME('h10-ave-103', 1, T, 'Pendant le voyage en radeau,', 'mes', 'amis et moi chantons sous le soleil.', '« Mes amis » veut dire « les miens » : au singulier, on dirait « mon ami ». On écrit « mes ».'),
+    ME('h10-ave-104', 1, T, 'La montée est longue,', 'mais', 'la vue sur la vallée est magnifique.', 'On peut dire « la montée est longue, pourtant la vue est magnifique » : le test marche, c\'est « mais ».'),
+    ME('h10-ave-105', 1, T, 'Le radeau est petit,', 'mais', 'il est très solide.', 'Deux idées s\'opposent : petit, pourtant solide. On peut dire « pourtant » : on écrit « mais ».'),
+    ME('h10-ave-106', 1, T, 'Nous avons cherché le coffre partout,', 'mais', 'il était sous nos pieds !', 'On peut dire « pourtant il était sous nos pieds » : le test marche, c\'est « mais ».'),
+    ME('h10-ave-107', 1, T, 'Le guide', 'met', 'une bûche dans le feu de camp.', 'On peut dire « le guide mettait une bûche » : c\'est le verbe mettre avec « il ». On écrit « met ».'),
+    ME('h10-ave-108', 1, T, 'Avant la pluie, Clara', 'met', 'sa cape imperméable.', 'On peut dire « Clara mettait sa cape » : c\'est le verbe mettre. Avec « elle », on écrit « met ».'),
+    ME('h10-ave-109', 1, T, 'Je', 'mets', 'la boussole à plat dans ma main.', 'On peut dire « je mettais la boussole » : c\'est le verbe mettre. Avec « je », on écrit « mets ».'),
+    ME('h10-ave-110', 1, T, 'Tu', 'mets', 'ta lampe frontale avant d\'entrer dans la grotte ?', 'On peut dire « tu mettais ta lampe » : c\'est le verbe mettre. Avec « tu », on écrit « mets ».'),
+
+    // Palier 2 : saisie près / prêt / prête / prêts
+    PR('h10-ave-201', 2, T, 'Nous plantons la tente', 'près', 'du lac.', '« Près du lac » veut dire « pas loin du lac ». On ne peut pas dire « prête du lac » : c\'est « près ».'),
+    PR('h10-ave-202', 2, T, 'La grotte se trouve tout', 'près', 'de la cascade.', 'La grotte n\'est pas loin de la cascade : « près de ». Ce n\'est pas « préparé », donc on écrit « près ».'),
+    PR('h10-ave-203', 2, T, 'Viens t\'asseoir', 'près', 'du feu pour te réchauffer.', '« Près du feu » veut dire « pas loin du feu ». Au féminin, « prête du feu » n\'a pas de sens : c\'est « près ».'),
+    PR('h10-ave-204', 2, T, 'Mon frère est', 'prêt', 'à traverser la rivière en radeau.', 'On peut dire « ma sœur est prête à traverser » : cela veut dire préparé. On écrit « prêt », au masculin.'),
+    PR('h10-ave-205', 2, T, 'Le campement est', 'prêt', 'pour la nuit.', 'Le campement est préparé. On dirait « la tente est prête » : c\'est « prêt », au masculin singulier.'),
+    PR('h10-ave-206', 2, T, 'Le capitaine se dit', 'prêt', 'à hisser la voile.', 'Le capitaine est préparé : on dirait « la capitaine est prête ». Devant « à », c\'est « prêt ».'),
+    PR('h10-ave-207', 2, T, 'Ma tante est', 'prête', 'à escalader la falaise.', '« Ma tante » est féminin, et elle est préparée : on écrit « prête », avec un e.'),
+    PR('h10-ave-208', 2, T, 'La carte au trésor est enfin', 'prête', ': Léa a dessiné la croix rouge.', 'La carte est préparée, terminée. « Carte » est un nom féminin : on écrit « prête », avec un e.'),
+    PR('h10-ave-209', 2, T, 'Les explorateurs sont', 'prêts', 'à partir dès l\'aube.', 'Les explorateurs sont préparés. Ils sont plusieurs, au masculin : on écrit « prêts », avec un s.'),
+    PR('h10-ave-210', 2, T, 'Les sacs à dos sont', 'prêts', 'pour la grande randonnée.', 'Les sacs sont préparés. « Sacs » est masculin pluriel : on écrit « prêts », avec un s.'),
+
+    // Palier 3 : saisie, 5 mes / mais puis 5 près / prêt
+    ME('h10-ave-301', 3, T, 'Je', 'mets', 'un caillou blanc à chaque croisement du sentier.', 'On peut dire « je mettais un caillou » : c\'est le verbe mettre avec « je ». On écrit « mets ».'),
+    ME('h10-ave-302', 3, T, 'La jungle est chaude et humide,', 'mais', 'nous adorons y marcher.', 'On peut dire « pourtant nous adorons y marcher » : les deux idées s\'opposent. On écrit « mais ».'),
+    ME('h10-ave-303', 3, T, 'J\'ai attaché', 'mes', 'deux gourdes à mon sac.', '« Mes gourdes » : ce sont les miennes, comme « mon sac ». Au singulier, on dirait « ma gourde ».'),
+    ME('h10-ave-304', 3, T, 'Le chef du campement', 'met', 'la marmite sur le feu.', 'On peut dire « le chef mettait la marmite » : c\'est le verbe mettre. Avec « il », on écrit « met ».'),
+    ME('h10-ave-305', 3, T, 'Cette carte est très ancienne,', 'mais', 'elle indique encore le bon chemin.', 'On peut dire « pourtant elle indique encore le bon chemin » : le test marche, c\'est « mais ».'),
+    PR('h10-ave-306', 3, T, 'Un toucan s\'est posé tout', 'près', 'de notre hamac.', 'Le toucan n\'est pas loin du hamac : « près de ». On ne pourrait pas dire « prête de » : c\'est « près ».'),
+    PR('h10-ave-307', 3, T, 'Le dîner est', 'prêt', ': à table, les aventuriers !', 'Le dîner est préparé. On dirait « la soupe est prête » : c\'est « prêt », au masculin singulier.'),
+    PR('h10-ave-308', 3, T, 'Nina est', 'prête', 'à explorer la grotte avec sa lampe.', 'Nina est préparée. C\'est une fille : on écrit « prête », au féminin, avec un e.'),
+    PR('h10-ave-309', 3, T, 'Les chamois vivent', 'près', 'des sommets enneigés.', '« Près des sommets » veut dire « pas loin des sommets ». Ce n\'est pas « préparés » : on écrit « près ».'),
+    PR('h10-ave-310', 3, T, 'Les deux cousins sont', 'prêts', 'à descendre le fleuve en pirogue.', 'Les deux cousins sont préparés. Ce sont deux garçons : on écrit « prêts », avec un s.'),
+
+    // Palier 4 : pièges
+    ME('h10-ave-401', 4, T, 'Tu', 'mets', 'mes jumelles dans ton sac, mais garde la boussole.', 'On peut dire « tu mettais » : c\'est le verbe mettre avec « tu », donc « mets ». « Mes » et « mais » sont déjà écrits.'),
+    ME('h10-ave-402', 4, T, 'Le guide met', 'mes', 'affaires près du feu pour les sécher.', '« Mes affaires » : ce sont les miennes. Le « met » du début est le verbe mettre, il ne change rien au trou.'),
+    PR('h10-ave-403', 4, T, 'Le refuge est tout', 'près', ', mais nous ne sommes pas encore prêts à dormir.', 'Le refuge n\'est pas loin : c\'est « près », qui ne change jamais. « Prêts », à la fin, veut dire préparés.'),
+    PR('h10-ave-404', 4, T, 'Ma cousine, qui a passé l\'été dans la montagne, est', 'prête', 'à guider le groupe.', 'Le mot est loin de « ma cousine », mais c\'est elle qui est préparée : on écrit « prête », au féminin.'),
+    PR('h10-ave-405', 4, T, 'Les grimpeurs, assis près du feu, sont', 'prêts', 'pour l\'ascension de demain.', '« Près du feu » est déjà écrit. Le trou parle des grimpeurs préparés : c\'est « prêts », au pluriel.'),
+    ME('h10-ave-406', 4, T, 'Mon équipe est petite,', 'mais', 'mes coéquipiers sont rapides.', 'On peut dire « pourtant mes coéquipiers sont rapides » : c\'est « mais ». « Mes », juste après, veut dire « les miens ».'),
+    ME('h10-ave-407', 4, T, 'Mon père, qui adore les volcans,', 'met', 'toujours sa carte dans sa poche.', 'Le sujet est « mon père », loin du trou : on dirait « il mettait ». Avec « il », on écrit « met ».'),
+    PR('h10-ave-408', 4, T, 'Le bateau est', 'prêt', 'à partir : le capitaine attend près du quai.', 'Le bateau est préparé : on dirait « la barque est prête ». C\'est « prêt ». Le « près » de la fin veut dire « pas loin ».'),
+    ME('h10-ave-409', 4, T, 'J\'ai rangé', 'mes', 'cartes au trésor, mais tu peux les regarder.', '« Mes cartes » : ce sont les miennes, au singulier « ma carte ». Le « mais » de la suite veut dire « pourtant ».'),
+    PR('h10-ave-410', 4, T, 'Malgré la pluie, Sami reste', 'prêt', 'à continuer jusqu\'au col.', 'Sami est préparé, prêt à continuer. On dirait « Sara reste prête » : c\'est « prêt », au masculin.')
+  ]);
+
+  LettresBank.add('homo-11', [
+    // Palier 1 : QCM quoique / quoi que
+    QO('h11-ave-101', 1, T, '', 'Quoique', 'le sentier soit raide, nous chantons en montant.', 'On peut dire « bien que le sentier soit raide » : le test marche. On écrit « quoique » en un seul mot.'),
+    QO('h11-ave-102', 1, T, 'Le radeau avance bien,', 'quoique', 'le courant soit faible.', 'On peut dire « bien que le courant soit faible » : ça marche, donc « quoique », en un mot.'),
+    QO('h11-ave-103', 1, T, 'Nous continuons la marche,', 'quoique', 'la nuit tombe déjà.', 'On peut dire « bien que la nuit tombe déjà » : le test marche, on écrit « quoique » en un mot.'),
+    QO('h11-ave-104', 1, T, 'La grotte est magnifique,', 'quoique', 'très humide.', 'On peut dire « bien que très humide » : le mot veut dire « bien que ». On écrit « quoique », en un seul mot.'),
+    QO('h11-ave-105', 1, T, '', 'Quoique', 'nos sacs soient lourds, nous atteignons le sommet.', 'On peut dire « bien que nos sacs soient lourds » : le test marche. C\'est « quoique », en un mot.'),
+    QO('h11-ave-106', 1, T, '', 'Quoi que', 'tu trouves dans la grotte, montre-le-moi.', 'Cela veut dire « quelle que soit la chose que tu trouves ». « Bien que tu trouves » n\'a pas de sens : deux mots.'),
+    QO('h11-ave-107', 1, T, '', 'Quoi que', 'dise la carte, suivons d\'abord la rivière.', 'Cela veut dire « quelle que soit la chose que dise la carte » : on écrit « quoi que », en deux mots.'),
+    QO('h11-ave-108', 1, T, 'Le guide sourit,', 'quoi que', 'nous lui demandions.', 'Cela veut dire « quelle que soit la chose que nous lui demandions » : on écrit « quoi que » en deux mots.'),
+    QO('h11-ave-109', 1, T, '', 'Quoi que', 'tu emportes dans ton sac, n\'oublie pas la gourde.', '« Quelle que soit la chose que tu emportes » : le verbe « emportes » n\'a pas de complément. C\'est « quoi que ».'),
+    QO('h11-ave-110', 1, T, 'Nous serons heureux,', 'quoi que', 'nous découvrions au bout du chemin.', 'Cela veut dire « quelle que soit la chose que nous découvrions » : on écrit « quoi que », en deux mots.'),
+
+    // Palier 2 : saisie quelque / quelques / quel que / quelle que
+    QL('h11-ave-201', 2, T, 'Le chien a flairé', 'quelque', 'chose sous le sable.', '« Quelque chose » s\'écrit en un mot, sans s : ce n\'est pas devant le verbe « soit ».'),
+    QL('h11-ave-202', 2, T, 'Le trésor est caché', 'quelque', 'part dans la jungle.', '« Quelque part » veut dire « à un endroit ». Il n\'y a pas de verbe « soit » après : un seul mot, sans s.'),
+    QL('h11-ave-203', 2, T, 'Nous resterons au campement', 'quelque', 'temps avant de repartir.', '« Quelque temps » veut dire « un certain temps ». Devant un nom au singulier, on écrit « quelque », sans s.'),
+    QL('h11-ave-204', 2, T, 'Il reste', 'quelques', 'biscuits au fond du sac.', '« Biscuits » est au pluriel, et cela veut dire « un petit nombre » : on écrit « quelques », avec un s.'),
+    QL('h11-ave-205', 2, T, 'Dans', 'quelques', 'minutes, le soleil se lèvera sur la montagne.', '« Minutes » est au pluriel : il y en a un petit nombre. Devant un nom pluriel, c\'est « quelques ».'),
+    QL('h11-ave-206', 2, T, 'Nous avons ramassé', 'quelques', 'coquillages pour décorer le radeau.', '« Coquillages » est au pluriel : un petit nombre de coquillages. On écrit « quelques », avec un s.'),
+    QL('h11-ave-207', 2, T, '', 'Quel que', 'soit le temps, nous partirons à l\'aube.', 'Devant « soit », on écrit en deux mots. « Le temps » est masculin singulier : c\'est « quel que ».'),
+    QL('h11-ave-208', 2, T, 'Nous suivrons la boussole,', 'quel que', 'soit le chemin.', 'Le verbe « soit » suit, donc deux mots. « Le chemin » est masculin singulier : on écrit « quel que ».'),
+    QL('h11-ave-209', 2, T, '', 'Quelle que', 'soit la météo, le guide garde le sourire.', 'Devant « soit », deux mots. « La météo » est féminin singulier : on accorde, « quelle que ».'),
+    QL('h11-ave-210', 2, T, 'Nous atteindrons le sommet,', 'quelle que', 'soit la hauteur de la montagne.', '« Soit » suit, donc deux mots. « La hauteur » est un nom féminin : on écrit « quelle que ».'),
+
+    // Palier 3 : saisie, 5 quoique / quoi que puis 5 quelque / quel que
+    QO('h11-ave-301', 3, T, 'Ce pont de lianes est solide,', 'quoique', 'très ancien.', 'On peut dire « bien que très ancien » : le test marche. On écrit « quoique » en un seul mot.'),
+    QO('h11-ave-302', 3, T, '', 'Quoi que', 'nous trouvions dans le coffre, nous le partagerons.', 'Cela veut dire « quelle que soit la chose que nous trouvions » : on écrit « quoi que » en deux mots.'),
+    QO('h11-ave-303', 3, T, 'Les enfants rient,', 'quoique', 'la pluie mouille leurs tentes.', 'On peut dire « bien que la pluie mouille leurs tentes » : ça marche, c\'est « quoique », en un mot.'),
+    QO('h11-ave-304', 3, T, 'Garde ton calme,', 'quoi que', 'tu voies dans la jungle.', '« Quelle que soit la chose que tu voies » : le verbe « voies » n\'a pas de complément, c\'est « quoi que ».'),
+    QO('h11-ave-305', 3, T, '', 'Quoique', 'la boussole soit vieille, elle indique bien le nord.', 'On peut dire « bien que la boussole soit vieille » : le test marche. On écrit « quoique » en un mot.'),
+    QL('h11-ave-306', 3, T, 'Le guide a allumé', 'quelques', 'lanternes autour du campement.', '« Lanternes » est au pluriel : un petit nombre de lanternes. On écrit « quelques », avec un s.'),
+    QL('h11-ave-307', 3, T, '', 'Quel que', 'soit le trésor, nous le montrerons au musée.', 'Devant « soit », deux mots. « Le trésor » est masculin singulier : on écrit « quel que », sans e.'),
+    QL('h11-ave-308', 3, T, 'J\'ai vu', 'quelque', 'chose briller au fond de la rivière.', '« Quelque chose » s\'écrit toujours en un mot, sans s. Il n\'y a pas de verbe « soit » ensuite.'),
+    QL('h11-ave-309', 3, T, 'Nous irons jusqu\'à la grotte,', 'quelle que', 'soit la distance.', '« Soit » suit, donc deux mots. « La distance » est féminin singulier : on accorde, « quelle que ».'),
+    QL('h11-ave-310', 3, T, 'Après', 'quelques', 'heures de marche, nous voyons enfin la mer.', '« Heures » est au pluriel : un petit nombre d\'heures. Devant un nom pluriel, on écrit « quelques ».'),
+
+    // Palier 4 : pièges
+    QO('h11-ave-401', 4, T, '', 'Quoique', 'quelques nuages cachent le soleil, la vue est superbe.', 'On peut dire « bien que quelques nuages cachent le soleil » : c\'est « quoique ». « Quelques » est déjà écrit.'),
+    QO('h11-ave-402', 4, T, '', 'Quoi que', 'tu fasses, prends quelques photos de la cascade !', '« Quelle que soit la chose que tu fasses » : le verbe « fasses » n\'a pas de complément. C\'est « quoi que ».'),
+    QO('h11-ave-403', 4, T, 'Ils resteront au refuge quelque temps,', 'quoique', 'le ciel soit déjà bleu.', 'On peut dire « bien que le ciel soit déjà bleu » : c\'est « quoique », en un mot. Ici, « soit » ne change rien.'),
+    QL('h11-ave-404', 4, T, '', 'Quelle que', 'soit l\'heure de l\'arrivée, nous fêterons la fin du voyage.', 'Attention : « l\'heure » cache son genre, mais on dit « une heure ». Le nom est féminin : « quelle que ».'),
+    QL('h11-ave-405', 4, T, '', 'Quel que', 'soit l\'itinéraire choisi, la boussole nous guidera.', 'On dit « un itinéraire » : le nom est masculin, même caché derrière « l\' ». Devant « soit », c\'est « quel que ».'),
+    QL('h11-ave-406', 4, T, 'Cette grotte, quoique sombre, cache', 'quelques', 'cristaux qui brillent.', '« Cristaux » est au pluriel : un petit nombre de cristaux. Le « quoique » d\'avant n\'y change rien : « quelques ».'),
+    QL('h11-ave-407', 4, T, 'Le capitaine, quoique fatigué, garde le cap,', 'quel que', 'soit le vent.', '« Soit » suit, donc deux mots, et « le vent » est masculin singulier : « quel que ». « Quoique » est déjà écrit.'),
+    QO('h11-ave-408', 4, T, 'Les explorateurs avancent,', 'quoi que', 'leur réserve la forêt.', 'Cela veut dire « quelle que soit la chose que la forêt leur réserve » : on écrit « quoi que », en deux mots.'),
+    QL('h11-ave-409', 4, T, 'Nous dormirons à la belle étoile', 'quelque', 'part entre les deux montagnes.', '« Quelque part » veut dire « à un endroit » : un seul mot, sans s. Il n\'y a pas de verbe « soit ».'),
+    QO('h11-ave-410', 4, T, 'Le petit radeau, que nous avons construit nous-mêmes, flotte très bien,', 'quoique', 'les vagues soient hautes.', 'Le mot est loin du début. On peut dire « bien que les vagues soient hautes » : on écrit « quoique » en un mot.')
+  ]);
+
+  // Terre 12 : toutes les cartes des terres 1 à 11, en saisie libre
+  const AA = LettresBank.maker('homo-12', 'a-a'), EE = LettresBank.maker('homo-12', 'et-est');
+  const SS = LettresBank.maker('homo-12', 'son-sont'), OO = LettresBank.maker('homo-12', 'on-ont');
+  const OU = LettresBank.maker('homo-12', 'ou-ou'), CE = LettresBank.maker('homo-12', 'ce-se');
+  const LA = LettresBank.maker('homo-12', 'la-la'), LE = LettresBank.maker('homo-12', 'leur-leurs');
+  const CS = LettresBank.maker('homo-12', 'ces-ses'), CT = LettresBank.maker('homo-12', 'cest-sest');
+  const PT = LettresBank.maker('homo-12', 'plus-tot'), QQ = LettresBank.maker('homo-12', 'quand-quant');
+  const TT = LettresBank.maker('homo-12', 'tout-tous'), QE = LettresBank.maker('homo-12', 'quel-quelle');
+  const PP = LettresBank.maker('homo-12', 'peu-peut'), NY = LettresBank.maker('homo-12', 'ni-ny');
+  const S2 = LettresBank.maker('homo-12', 'sans-sen'), D2 = LettresBank.maker('homo-12', 'dans-den');
+  const M2 = LettresBank.maker('homo-12', 'mes-mais'), P2 = LettresBank.maker('homo-12', 'pres-pret');
+  const Q2 = LettresBank.maker('homo-12', 'quoique'), L2 = LettresBank.maker('homo-12', 'quelque');
+
+  LettresBank.add('homo-12', [
+    // Palier 1 : les sosies les plus courants
+    AA('h12-ave-101', 1, T, 'Nous arrivons', 'à', 'la cascade après une heure de marche.', 'On ne peut pas dire « nous arrivons avait la cascade » : ce n\'est pas le verbe avoir. C\'est « à », avec un accent.'),
+    EE('h12-ave-102', 1, T, 'La forêt', 'est', 'pleine de lianes et de fleurs.', 'On peut dire « la forêt était pleine de lianes » : c\'est le verbe être. On écrit « est ».'),
+    SS('h12-ave-103', 1, T, 'Les tentes', 'sont', 'montées au pied de la colline.', 'On peut dire « les tentes étaient montées » : c\'est le verbe être. On écrit « sont », avec un t.'),
+    OO('h12-ave-104', 1, T, 'Mes cousins', 'ont', 'trouvé une pièce d\'or dans le sable.', 'On peut dire « mes cousins avaient trouvé » : c\'est le verbe avoir. On écrit « ont », avec un t.'),
+    OU('h12-ave-105', 1, T, 'Pour traverser le lac, préfères-tu le radeau', 'ou', 'la pirogue ?', 'On peut dire « le radeau ou bien la pirogue » : c\'est un choix. On écrit « ou », sans accent.'),
+    PP('h12-ave-106', 1, T, 'Il reste un', 'peu', 'd\'eau dans ma gourde.', '« Un peu d\'eau » veut dire « pas beaucoup ». « Un pouvait d\'eau » n\'a pas de sens : on écrit « peu ».'),
+    M2('h12-ave-107', 1, T, 'Le chemin est étroit,', 'mais', 'il est sûr.', 'On peut dire « pourtant il est sûr » : les deux idées s\'opposent. On écrit « mais ».'),
+    P2('h12-ave-108', 1, T, 'Nous pique-niquons', 'près', 'de la rivière.', '« Près de la rivière » veut dire « pas loin ». On ne dirait pas « prête de la rivière » : c\'est « près ».'),
+    LE('h12-ave-109', 1, T, 'Les explorateurs racontent', 'leurs', 'découvertes au village.', '« Découvertes » est au pluriel : ils ont fait plusieurs découvertes. Devant un nom pluriel, c\'est « leurs ».'),
+    CE('h12-ave-110', 1, T, 'Le soir, les randonneurs', 'se', 'reposent autour du feu.', 'On peut dire « je me repose » : c\'est un verbe en « se ». On écrit donc « se ».'),
+
+    // Palier 2 : les sosies des terres 5 à 9
+    TT('h12-ave-201', 2, T, 'Nous avons marché', 'toute', 'la matinée dans la jungle.', '« La matinée » est un nom féminin singulier : on écrit « toute la matinée », avec un e.'),
+    QE('h12-ave-202', 2, T, '', 'Quel', 'trésor vont-ils trouver au fond de la grotte ?', '« Trésor » est un nom masculin singulier, et « qu\'il trésor » n\'a pas de sens : on écrit « quel ».'),
+    QQ('h12-ave-203', 2, T, '', 'Quand', 'le soleil se couche, nous allumons le feu de camp.', 'On peut dire « lorsque le soleil se couche » : le test marche. On écrit « quand », avec un d.'),
+    PT('h12-ave-204', 2, T, 'Demain, nous partirons', 'plus tôt', 'pour voir le lever du soleil.', 'On peut dire le contraire, « plus tard » : la phrase garde un sens. C\'est « plus tôt », en deux mots.'),
+    CT('h12-ave-205', 2, T, '', 'C\'est', 'le plus beau campement de tout le voyage !', 'On peut dire « cela est le plus beau campement » : le test marche. On écrit « c\'est ».'),
+    CS('h12-ave-206', 2, T, 'Le capitaine range', 'ses', 'cartes et sa longue-vue.', 'Au singulier, on dirait « sa carte », comme « sa longue-vue » : ce sont les siennes. C\'est « ses ».'),
+    NY('h12-ave-207', 2, T, 'Ce sentier est fermé : nous', 'n\'y', 'passerons pas aujourd\'hui.', 'On peut dire « nous ne passerons pas là » : « y » veut dire « sur ce sentier ». C\'est « n\'y ».'),
+    S2('h12-ave-208', 2, T, 'Le singe a pris une banane, et il', 's\'en', 'régale.', 'Avec « je », on dirait « je m\'en régale » : « s\'en » devient « m\'en ». On écrit « s\'en ».'),
+    D2('h12-ave-209', 2, T, 'Le coffre est enterré', 'dans', 'le sable, au pied du palmier.', 'Le sable est l\'endroit où est enterré le coffre : c\'est « dans ». Aucun verbe ne suit le mot.'),
+    LA('h12-ave-210', 2, T, 'Où est la boussole ? Malo', 'l\'a', 'dans sa poche.', 'On peut dire « Malo l\'avait dans sa poche » : c\'est le verbe avoir avec « l\' ». On écrit « l\'a ».'),
+
+    // Palier 3 : les formes moins fréquentes et les terres 10 et 11
+    Q2('h12-ave-301', 3, T, '', 'Quoique', 'la jungle soit dense, le guide trouve toujours le chemin.', 'On peut dire « bien que la jungle soit dense » : le test marche. C\'est « quoique », en un mot.'),
+    L2('h12-ave-302', 3, T, '', 'Quelle que', 'soit la saison, cette grotte reste fraîche.', 'Devant « soit », deux mots. « La saison » est féminin singulier : on accorde, « quelle que ».'),
+    EE('h12-ave-303', 3, T, 'Tu', 'es', 'la meilleure grimpeuse de notre équipe !', 'Avec « tu », le verbe être s\'écrit « es » : on dirait « tu étais la meilleure ». C\'est « es ».'),
+    AA('h12-ave-304', 3, T, 'Est-ce que tu', 'as', 'pensé à prendre la lampe torche ?', 'Avec « tu », le verbe avoir s\'écrit « as » : on dirait « tu avais pensé ». C\'est « as ».'),
+    OO('h12-ave-305', 3, T, 'Du haut de la colline,', 'on', 'voit tout le campement.', 'On peut dire « il voit tout le campement » : le mot désigne quelqu\'un. On écrit « on », sans t.'),
+    SS('h12-ave-306', 3, T, 'Léo a oublié', 'son', 'chapeau au bord du lac.', 'On peut dire « mon chapeau » : le chapeau est à Léo. On écrit « son », sans t.'),
+    M2('h12-ave-307', 3, T, 'Chaque soir, l\'exploratrice', 'met', 'son journal de bord à jour.', 'On peut dire « elle mettait son journal à jour » : c\'est le verbe mettre. Avec « elle », c\'est « met ».'),
+    P2('h12-ave-308', 3, T, 'Les chiens de traîneau sont', 'prêts', 'à partir sur la neige.', 'Les chiens sont préparés. Ils sont plusieurs : on écrit « prêts », au masculin pluriel, avec un s.'),
+    QQ('h12-ave-309', 3, T, 'Les autres dorment ;', 'quant', 'à moi, je regarde les étoiles.', '« Quant » est suivi de « à » : « quant à moi » veut dire « pour ce qui est de moi ». On écrit « quant ».'),
+    CT('h12-ave-310', 3, T, 'Le brouillard', 's\'est', 'levé sur la vallée.', 'C\'est le verbe « se lever » : avec « je », on dirait « je me suis levé ». On écrit « s\'est ».'),
+
+    // Palier 4 : pièges, sosies côte à côte ou loin de leur nom
+    AA('h12-ave-401', 4, T, 'Elle', 'a', 'à peine posé son sac qu\'elle repart explorer.', 'On peut dire « elle avait à peine posé » : c\'est le verbe avoir, « a ». Le « à » qui suit ne passe pas le test.'),
+    EE('h12-ave-402', 4, T, 'La cabane est petite', 'et', 'elle est perchée dans un arbre.', 'On peut dire « et puis elle est perchée » : le mot relie deux idées, c\'est « et ». Le « est » d\'après passe le test.'),
+    SS('h12-ave-403', 4, T, 'Les guides de la vallée, qu\'on voit là-bas,', 'sont', 'très gentils.', 'Le sujet « les guides » est loin, mais on peut dire « ils étaient très gentils » : c\'est le verbe être, « sont ».'),
+    OO('h12-ave-404', 4, T, 'Mes amis et moi, on adore les grottes, et nos parents', 'ont', 'promis de nous y emmener.', 'On peut dire « nos parents avaient promis » : c\'est le verbe avoir. Le « on » du début, lui, reste sans t.'),
+    OU('h12-ave-405', 4, T, 'Le village', 'où', 'nous dormons ce soir est au bord du fleuve.', '« Ou bien » ne marche pas : le mot indique le lieu où l\'on dort. On écrit « où », avec un accent.'),
+    LE('h12-ave-406', 4, T, 'Les randonneurs n\'ont pas de boussole, alors le guide', 'leur', 'prête la sienne.', 'On peut dire « il lui prête la sienne » : devant un verbe, « leur » ne prend jamais de s.'),
+    TT('h12-ave-407', 4, T, 'Toute la nuit, nous avons écouté', 'tous', 'les chants des grenouilles.', '« Toute la nuit » est féminin. Mais le trou va avec « les chants », masculin pluriel : on écrit « tous ».'),
+    QE('h12-ave-408', 4, T, 'La carte que Lou a dessinée est si précise', 'qu\'elle', 'nous mène droit au trésor.', 'On peut dire « si précis qu\'il nous mène » : le test marche. C\'est « que » + « elle », donc « qu\'elle ».'),
+    PT('h12-ave-409', 4, T, 'Ce sommet, qu\'on croyait difficile, est', 'plutôt', 'facile à atteindre.', '« Plutôt facile » veut dire « assez facile ». « Plus tard facile » ne veut rien dire : c\'est « plutôt », en un mot.'),
+    D2('h12-ave-410', 4, T, 'Il reste du chocolat chaud : qui a envie', 'd\'en', 'boire une tasse ?', 'Un verbe suit : « envie de boire une tasse de cela ». C\'est « de » + « en », donc « d\'en ».')
+  ]);
+})();

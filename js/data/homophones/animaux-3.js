@@ -1,0 +1,219 @@
+/** Thème animaux : phrases des terres 9 à 12 de la route des Sosies. Textes originaux. */
+(function () {
+  const T = 'animaux';
+  const SS = LettresBank.maker('homo-9', 'sans-sen'), DD = LettresBank.maker('homo-9', 'dans-den');
+  const MM = LettresBank.maker('homo-10', 'mes-mais'), PR = LettresBank.maker('homo-10', 'pres-pret');
+  const QO = LettresBank.maker('homo-11', 'quoique'), QL = LettresBank.maker('homo-11', 'quelque');
+  // Terre 12 : une fabrique par carte
+  const A = LettresBank.maker('homo-12', 'a-a'), E = LettresBank.maker('homo-12', 'et-est');
+  const S = LettresBank.maker('homo-12', 'son-sont'), O = LettresBank.maker('homo-12', 'on-ont');
+  const U = LettresBank.maker('homo-12', 'ou-ou'), C = LettresBank.maker('homo-12', 'ce-se');
+  const L = LettresBank.maker('homo-12', 'la-la'), R = LettresBank.maker('homo-12', 'leur-leurs');
+  const XS = LettresBank.maker('homo-12', 'ces-ses'), XE = LettresBank.maker('homo-12', 'cest-sest');
+  const XP = LettresBank.maker('homo-12', 'plus-tot'), XQ = LettresBank.maker('homo-12', 'quand-quant');
+  const XT = LettresBank.maker('homo-12', 'tout-tous'), XL = LettresBank.maker('homo-12', 'quel-quelle');
+  const XU = LettresBank.maker('homo-12', 'peu-peut'), XN = LettresBank.maker('homo-12', 'ni-ny');
+  const XD = LettresBank.maker('homo-12', 'dans-den'), XS2 = LettresBank.maker('homo-12', 'sans-sen');
+  const XM = LettresBank.maker('homo-12', 'mes-mais'), XR = LettresBank.maker('homo-12', 'pres-pret');
+  const XO = LettresBank.maker('homo-12', 'quoique');
+
+  LettresBank.add('homo-9', [
+    // Palier 1 : QCM sans / s'en / sent / cent
+    SS('h9-ani-101', 1, T, 'Le hibou vole', 'sans', 'bruit dans la nuit.', '« Sans bruit » est le contraire de « avec du bruit » : le hibou ne fait pas de bruit. On écrit « sans ».'),
+    SS('h9-ani-102', 1, T, 'La cigogne quitte la ferme en août et', 's\'en', 'va vers l\'Afrique.', 'Avec « je », on dirait « je m\'en vais » : c\'est le verbe « s\'en aller ». On écrit donc « s\'en ».'),
+    SS('h9-ani-103', 1, T, 'Le chien', 'sent', 'l\'odeur du lapin dans le jardin.', 'On peut dire « le chien sentait l\'odeur » : c\'est le verbe sentir, avec le nez. On écrit « sent ».'),
+    SS('h9-ani-104', 1, T, 'Une tortue géante peut vivre plus de', 'cent', 'ans.', 'Il s\'agit d\'un nombre : plus de 100 ans. Le nombre 100 s\'écrit « cent », avec un c.'),
+    SS('h9-ani-105', 1, T, 'Le chameau peut marcher plusieurs jours', 'sans', 'boire.', 'Le chameau ne boit pas : c\'est le contraire de « avec de l\'eau ». « Je m\'en boire » ne veut rien dire : c\'est « sans ».'),
+    SS('h9-ani-106', 1, T, 'Le petit garçon a reçu un lapin et il', 's\'en', 'occupe tous les jours.', 'Avec « je », on dirait « je m\'en occupe » : c\'est le verbe « s\'occuper de ». On écrit donc « s\'en ».'),
+    SS('h9-ani-107', 1, T, 'Après la pluie, le jardin', 'sent', 'bon et les escargots sortent.', 'On peut dire « le jardin sentait bon » : c\'est le verbe sentir, comme une odeur. On écrit « sent ».'),
+    SS('h9-ani-108', 1, T, 'Le soigneur prépare', 'cent', 'kilos de foin pour les éléphants.', 'On compte les kilos de foin : c\'est le nombre 100. Le nombre s\'écrit « cent », avec un c.'),
+    SS('h9-ani-109', 1, T, 'Quand la ruche est pleine, une partie des abeilles', 's\'en', 'va avec la reine.', 'Avec « je », on dirait « je m\'en vais » : c\'est le verbe « s\'en aller ». On écrit « s\'en ».'),
+    SS('h9-ani-110', 1, T, 'Le poussin sort de son œuf', 'sans', 'l\'aide de sa mère.', '« Sans l\'aide » est le contraire de « avec l\'aide » : le poussin se débrouille seul. On écrit « sans ».'),
+
+    // Palier 2 : saisie dans / d'en / dent
+    DD('h9-ani-201', 2, T, 'Le lapin dort', 'dans', 'son terrier.', 'Le mot dit où dort le lapin : à l\'intérieur du terrier. « De cela » ne marche pas : c\'est « dans ».'),
+    DD('h9-ani-202', 2, T, 'Le chiot a perdu sa première', 'dent', 'de lait.', 'C\'est un nom : on peut dire « une dent », comme celles qu\'on a dans la bouche. On écrit « dent ».'),
+    DD('h9-ani-203', 2, T, 'Ces noisettes sont délicieuses : l\'écureuil a hâte', 'd\'en', 'croquer une.', 'On peut dire « a hâte de croquer une de ces noisettes » : c\'est « de » + « en », devant un verbe. On écrit « d\'en ».'),
+    DD('h9-ani-204', 2, T, 'La cigogne construit son nid', 'dans', 'un grand arbre ou sur un toit.', 'Le mot dit où se trouve le nid : dans l\'arbre. Il est suivi d\'un nom, pas d\'un verbe : c\'est « dans ».'),
+    DD('h9-ani-205', 2, T, 'Le narval porte une très longue', 'dent', 'en forme de corne.', 'La corne du narval est en fait une dent : c\'est un nom, « une dent ». On écrit « dent », avec un t.'),
+    DD('h9-ani-206', 2, T, 'Le miel des abeilles est si bon que Léa rêve', 'd\'en', 'goûter une cuillère.', 'On peut dire « rêve de goûter une cuillère de ce miel » : c\'est « de » + « en », devant un verbe : « d\'en ».'),
+    DD('h9-ani-207', 2, T, '', 'Dans', 'la savane, les zèbres broutent l\'herbe sèche.', 'Le mot dit où broutent les zèbres : dans la savane. Il est suivi d\'un nom : on écrit « dans ».'),
+    DD('h9-ani-208', 2, T, 'Le vétérinaire a peu de vaccins pour les chiots et il vient', 'd\'en', 'commander.', 'On peut dire « il vient de commander de ces vaccins » : c\'est « de » + « en », devant un verbe : « d\'en ».'),
+    DD('h9-ani-209', 2, T, 'Les fourmis rentrent', 'dans', 'la fourmilière avant la pluie.', 'Le mot dit où rentrent les fourmis : à l\'intérieur de la fourmilière. On écrit « dans ».'),
+    DD('h9-ani-210', 2, T, 'Les fraises du potager attirent les merles, qui essaient', 'd\'en', 'picorer quelques-unes.', 'On peut dire « essaient de picorer quelques-unes de ces fraises » : « de » + « en » devant un verbe, donc « d\'en ».'),
+
+    // Palier 3 : saisie, 5 sans / s'en puis 5 dans / d'en
+    SS('h9-ani-301', 3, T, 'Le paon ouvre sa queue et', 's\'en', 'sert pour séduire la femelle.', 'Avec « je », on dirait « je m\'en sers » : c\'est le verbe « se servir de ». On écrit « s\'en ».'),
+    SS('h9-ani-302', 3, T, 'Ce gros chien', 'sent', 'le gâteau depuis le salon.', 'On peut dire « ce gros chien sentait le gâteau » : c\'est le verbe sentir. On écrit « sent ».'),
+    SS('h9-ani-303', 3, T, 'Le serpent avance', 'sans', 'pattes en ondulant sur le sol.', 'Le serpent n\'a pas de pattes : c\'est le contraire de « avec des pattes ». On écrit « sans ».'),
+    SS('h9-ani-304', 3, T, 'Dans ce grand zoo, on compte plus de', 'cent', 'espèces d\'oiseaux.', 'On compte les espèces : il y en a plus de 100. Le nombre 100 s\'écrit « cent », avec un c.'),
+    SS('h9-ani-305', 3, T, 'La vache a trouvé de l\'herbe fraîche et', 's\'en', 'régale.', 'Avec « je », on dirait « je m\'en régale » : c\'est le verbe « se régaler de ». On écrit « s\'en ».'),
+    DD('h9-ani-306', 3, T, 'La taupe creuse des galeries', 'dans', 'le jardin.', 'Le mot dit où la taupe creuse : sous la terre du jardin. Il est suivi d\'un nom : c\'est « dans ».'),
+    DD('h9-ani-307', 3, T, 'Le cheval a mal à une', 'dent', ': le vétérinaire vient l\'examiner.', 'C\'est un nom : « une dent », comme dans la bouche. Le cheval a mal aux dents, on écrit « dent ».'),
+    DD('h9-ani-308', 3, T, 'Ces graines plaisent aux mésanges, qui viennent', 'd\'en', 'manger chaque matin.', 'On peut dire « viennent manger de ces graines » : c\'est « de » + « en », devant un verbe. On écrit « d\'en ».'),
+    DD('h9-ani-309', 3, T, 'La maman kangourou garde son bébé', 'dans', 'sa poche pendant plusieurs mois.', 'Le mot dit où se trouve le bébé : à l\'intérieur de la poche. Il est suivi d\'un nom : « dans ».'),
+    DD('h9-ani-310', 3, T, 'Il y a des glands partout et le sanglier est ravi', 'd\'en', 'trouver autant.', 'On peut dire « ravi de trouver autant de glands » : c\'est « de » + « en », devant un verbe. On écrit « d\'en ».'),
+
+    // Palier 4 : pièges
+    SS('h9-ani-401', 4, T, 'Le chat s\'en va', 'sans', 'bruit, sur la pointe des pattes.', 'Le premier mot donne « je m\'en vais ». Le second est le contraire de « avec du bruit » : c\'est « sans ».'),
+    SS('h9-ani-402', 4, T, 'Sans se presser, la tortue', 's\'en', 'va brouter les fraises.', '« Sans se presser » veut dire lentement. Ensuite, on dirait « je m\'en vais » : c\'est « s\'en ».'),
+    DD('h9-ani-403', 4, T, 'Dans le verger, les guêpes tournent autour des prunes et ont envie', 'd\'en', 'goûter.', 'Le mot est suivi du verbe « goûter » : on peut dire « envie de goûter de ces prunes ». On écrit « d\'en ».'),
+    DD('h9-ani-404', 4, T, 'Avant d\'en manger, le raton laveur trempe ses fruits', 'dans', 'l\'eau.', '« D\'en manger » est suivi d\'un verbe. Ici, le mot dit où il trempe ses fruits, devant un nom : « dans ».'),
+    DD('h9-ani-405', 4, T, 'Dans la bouche du castor, chaque', 'dent', 'de devant est orange.', 'Après « chaque », on attend un nom : « une dent ». Le castor a des dents orange et solides : « dent ».'),
+    SS('h9-ani-406', 4, T, 'Le chien sent une odeur de croquettes et', 's\'en', 'approche en remuant la queue.', 'Le premier mot vient de sentir. Ici, on dirait « je m\'en approche » : c\'est « s\'en ».'),
+    SS('h9-ani-407', 4, T, 'Le berger compte cent brebis et rentre', 'sans', 'en oublier une seule.', 'Il n\'en oublie aucune : c\'est le contraire de « avec ». « Je m\'en oublier » ne veut rien dire : « sans ».'),
+    SS('h9-ani-408', 4, T, 'Le soigneur met des fruits dans la cage et le singe', 's\'en', 'empare aussitôt.', 'Avec « je », on dirait « je m\'en empare » : c\'est le verbe « s\'emparer de ». On écrit « s\'en ».'),
+    DD('h9-ani-409', 4, T, 'Il y a des têtards dans la mare et les enfants sont heureux', 'd\'en', 'observer quelques-uns.', 'Le mot est suivi d\'un verbe : « heureux d\'observer quelques-uns de ces têtards ». C\'est « d\'en ».'),
+    DD('h9-ani-410', 4, T, 'La poule s\'en va pondre', 'dans', 'le nid de paille.', '« S\'en va » donne « je m\'en vais ». Ici, le mot dit où la poule pond, devant un nom : c\'est « dans ».')
+  ]);
+
+  LettresBank.add('homo-10', [
+    // Palier 1 : QCM mes / mais / met / mets
+    MM('h10-ani-101', 1, T, 'Je donne des graines à', 'mes', 'poules et à mon coq.', 'On peut dire « ma poule », comme « mon coq » : ce sont les poules à moi, les miennes. On écrit « mes ».'),
+    MM('h10-ani-102', 1, T, 'La tortue est lente,', 'mais', 'elle ne se fatigue jamais.', 'On peut dire « la tortue est lente, pourtant elle ne se fatigue jamais » : les idées s\'opposent. C\'est « mais ».'),
+    MM('h10-ani-103', 1, T, 'Le soigneur', 'met', 'des branches feuillues dans l\'enclos des girafes.', 'On peut dire « le soigneur mettait des branches » : c\'est le verbe mettre, avec « il ». On écrit « met ».'),
+    MM('h10-ani-104', 1, T, 'Je', 'mets', 'de l\'eau propre dans la gamelle du chien.', 'On peut dire « je mettais de l\'eau » : c\'est le verbe mettre. Avec « je », on écrit « mets ».'),
+    MM('h10-ani-105', 1, T, 'J\'ai collé', 'mes', 'plus belles photos de papillons dans un album.', 'Les photos sont à moi, ce sont les miennes : on dirait « ma plus belle photo ». On écrit « mes ».'),
+    MM('h10-ani-106', 1, T, 'Le paresseux est très lent,', 'mais', 'il nage plutôt bien.', 'On peut dire « il est très lent, pourtant il nage bien » : les deux idées s\'opposent. On écrit « mais ».'),
+    MM('h10-ani-107', 1, T, 'Chaque soir, la fermière', 'met', 'les poules à l\'abri dans le poulailler.', 'On peut dire « la fermière mettait les poules à l\'abri » : c\'est le verbe mettre. On écrit « met ».'),
+    MM('h10-ani-108', 1, T, 'Tu', 'mets', 'tes bottes pour aller voir les cochons.', 'On peut dire « tu mettais tes bottes » : c\'est le verbe mettre. Avec « tu », on écrit « mets ».'),
+    MM('h10-ani-109', 1, T, '', 'Mes', 'chats dorment au soleil, et mon chien aussi.', 'On peut dire « mon chat », comme « mon chien » : ce sont les chats à moi, les miens. On écrit « mes ».'),
+    MM('h10-ani-110', 1, T, 'Le kiwi est un oiseau,', 'mais', 'il ne sait pas voler.', 'On peut dire « c\'est un oiseau, pourtant il ne sait pas voler » : les idées s\'opposent. C\'est « mais ».'),
+
+    // Palier 2 : saisie près / prêt / prête / prêts
+    PR('h10-ani-201', 2, T, 'Les hirondelles font leur nid', 'près', 'du toit de la grange.', '« Près de » veut dire « pas loin de » : le nid est proche du toit. On ne peut pas dire « prête » : c\'est « près ».'),
+    PR('h10-ani-202', 2, T, 'Le poulain est', 'prêt', 'à faire ses premiers pas.', 'Le poulain est préparé : on dirait « la pouliche est prête ». Masculin singulier, on écrit « prêt ».'),
+    PR('h10-ani-203', 2, T, 'La jument est', 'prête', 'pour la promenade.', 'La jument est préparée pour partir : « prêt » au féminin devient « prête ». On écrit « prête ».'),
+    PR('h10-ani-204', 2, T, 'Les chiots sont', 'prêts', 'à jouer dans le jardin.', 'Les chiots sont préparés : on dirait « les chiennes sont prêtes ». Masculin pluriel : « prêts », avec un s.'),
+    PR('h10-ani-205', 2, T, 'Les flamants roses vivent', 'près', 'des lagunes salées.', '« Près des lagunes » veut dire « pas loin des lagunes ». On ne peut pas dire « prête » ici : c\'est « près ».'),
+    PR('h10-ani-206', 2, T, 'Mon chat dort', 'près', 'du radiateur en hiver.', 'Le chat dort « pas loin du » radiateur. « Près de » ne change jamais : on écrit « près », avec un s.'),
+    PR('h10-ani-207', 2, T, 'La jeune chouette est', 'prête', 'à quitter le nid pour son premier vol.', 'La chouette est préparée à s\'envoler : « prêt à », au féminin. On écrit « prête ».'),
+    PR('h10-ani-208', 2, T, 'Le vétérinaire est', 'prêt', 'à examiner le petit lapin.', 'Le vétérinaire est préparé : on dirait « la vétérinaire est prête ». Ici, au masculin : « prêt ».'),
+    PR('h10-ani-209', 2, T, 'Les ours sont', 'prêts', 'à dormir tout l\'hiver dans leur tanière.', 'Les ours sont préparés pour l\'hiver : « prêt à », au masculin pluriel. On écrit « prêts ».'),
+    PR('h10-ani-210', 2, T, 'Le crocodile se repose', 'près', 'de la rivière, au soleil.', '« Près de la rivière » veut dire « pas loin de la rivière ». On ne peut pas dire « prête » : c\'est « près ».'),
+
+    // Palier 3 : saisie, 5 mes / mais / met / mets puis 5 près / prêt
+    MM('h10-ani-301', 3, T, 'Le hamster', 'met', 'des graines dans ses joues pour les transporter.', 'On peut dire « le hamster mettait des graines » : c\'est le verbe mettre, avec « il ». On écrit « met ».'),
+    MM('h10-ani-302', 3, T, 'L\'autruche ne vole pas,', 'mais', 'elle court très vite.', 'On peut dire « elle ne vole pas, pourtant elle court très vite » : les idées s\'opposent. C\'est « mais ».'),
+    MM('h10-ani-303', 3, T, 'Je', 'mets', 'un nichoir dans le jardin pour les mésanges.', 'On peut dire « je mettais un nichoir » : c\'est le verbe mettre. Avec « je », on écrit « mets ».'),
+    MM('h10-ani-304', 3, T, 'Je montre', 'mes', 'dessins de libellules à ma maîtresse.', 'On peut dire « mon dessin », comme « ma maîtresse » : les dessins sont à moi. On écrit « mes ».'),
+    MM('h10-ani-305', 3, T, 'Ce plat de poisson est un', 'mets', 'de choix pour les loutres.', 'Ici, c\'est un nom : « un mets » veut dire « un plat ». Il s\'écrit toujours avec -ts : « mets ».'),
+    PR('h10-ani-306', 3, T, 'Le lapin reste', 'près', 'de son terrier.', 'Le lapin reste « pas loin de » son terrier. On ne peut pas dire « prête » : on écrit « près ».'),
+    PR('h10-ani-307', 3, T, 'La biche est', 'prête', 'à bondir au moindre bruit.', 'La biche est préparée à sauter : « prêt à », au féminin. On écrit « prête ».'),
+    PR('h10-ani-308', 3, T, 'Les jeunes cygnes sont', 'prêts', 'à suivre leurs parents sur le lac.', 'Les cygnes sont préparés : on dirait « les jeunes oies sont prêtes ». Masculin pluriel : « prêts ».'),
+    PR('h10-ani-309', 3, T, 'Le vétérinaire habite', 'près', 'de la ferme du village.', 'Il habite « pas loin de » la ferme. On ne peut pas dire « prête » : c\'est « près », qui ne change jamais.'),
+    PR('h10-ani-310', 3, T, 'Le cheval est', 'prêt', 'pour la course de demain.', 'Le cheval est préparé : on dirait « la jument est prête ». Au masculin singulier, on écrit « prêt ».'),
+
+    // Palier 4 : pièges
+    MM('h10-ani-401', 4, T, 'Je mets', 'mes', 'gants pour nourrir les ânes, et mon bonnet aussi.', '« Je mets » vient de mettre. Ensuite, on dirait « mon gant », comme « mon bonnet » : c\'est « mes ».'),
+    MM('h10-ani-402', 4, T, 'Mes canards adorent l\'eau,', 'mais', 'ils n\'aiment pas le vent froid.', '« Mes canards » sont à moi. Ici, on peut dire « pourtant ils n\'aiment pas le vent » : c\'est « mais ».'),
+    PR('h10-ani-403', 4, T, 'Le soigneur pose le seau', 'près', 'de l\'enclos et il est prêt à nourrir les zèbres.', '« Prêt à nourrir » veut dire préparé. Ici, le seau est « pas loin de » l\'enclos : c\'est « près ».'),
+    PR('h10-ani-404', 4, T, 'Près de la mare, la grenouille est', 'prête', 'à sauter.', '« Près de la mare » veut dire « pas loin ». Ici, la grenouille est préparée à sauter : « prête ».'),
+    MM('h10-ani-405', 4, T, 'Mais où donc le chat', 'met', '-il ses jouets ?', '« Mais » ouvre la question. Ici, on peut dire « mettait-il » : c\'est le verbe mettre avec « il », donc « met ».'),
+    MM('h10-ani-406', 4, T, 'Tu ranges', 'mes', 'graines d\'oiseaux à côté de ton sac.', 'Attention, « tu » n\'est pas devant ce mot. Les graines sont à moi, ce sont les miennes : c\'est « mes ».'),
+    PR('h10-ani-407', 4, T, 'Les lionceaux restent', 'près', 'de leur mère, prêts à jouer.', '« Prêts à jouer » veut dire préparés. Ici, ils restent « pas loin de » leur mère : c\'est « près ».'),
+    PR('h10-ani-408', 4, T, 'La ruche est près du verger, et l\'apiculteur est', 'prêt', 'à récolter le miel.', 'La ruche est « près du » verger, pas loin. L\'apiculteur, lui, est préparé : « prêt à », au masculin.'),
+    MM('h10-ani-409', 4, T, 'Il fait froid,', 'mais', 'mes lapins ont une cabane bien chaude.', '« Mes lapins » sont à moi. Ici, on peut dire « pourtant mes lapins ont une cabane » : c\'est « mais ».'),
+    MM('h10-ani-410', 4, T, 'Mais oui, le canard', 'met', 'sa tête sous son aile pour dormir.', '« Mais oui » marque l\'accord. Ici, on dirait « le canard mettait sa tête » : c\'est le verbe mettre, « met ».')
+  ]);
+
+  LettresBank.add('homo-11', [
+    // Palier 1 : QCM quoique / quoi que
+    QO('h11-ani-101', 1, T, '', 'Quoique', 'le paresseux soit lent, il ne tombe presque jamais de son arbre.', 'On peut dire « bien que le paresseux soit lent » : le sens ne change pas. On écrit « quoique », en un mot.'),
+    QO('h11-ani-102', 1, T, '', 'Quoi que', 'tu lui donnes, ma chèvre le goûte.', 'Cela veut dire « n\'importe quelle chose que tu lui donnes ». « Bien que » ne marche pas : c\'est « quoi que ».'),
+    QO('h11-ani-103', 1, T, 'Le hérisson sort la nuit,', 'quoique', 'sa vue soit faible.', 'On peut dire « bien que sa vue soit faible » : le sens reste le même. On écrit « quoique », en un mot.'),
+    QO('h11-ani-104', 1, T, 'Mon perroquet,', 'quoi que', 'tu dises, le répète aussitôt.', 'Le perroquet répète n\'importe quelle chose que tu dis. « Bien que tu dises » n\'a pas ce sens : « quoi que ».'),
+    QO('h11-ani-105', 1, T, 'L\'autruche ne vole pas,', 'quoique', 'ce soit un oiseau.', 'On peut dire « bien que ce soit un oiseau » : le sens ne change pas. On écrit « quoique », en un seul mot.'),
+    QO('h11-ani-106', 1, T, '', 'Quoi que', 'le chien trouve dans le jardin, il le rapporte fièrement.', 'Cela veut dire « n\'importe quelle chose que le chien trouve ». « Bien que » ne va pas : c\'est « quoi que ».'),
+    QO('h11-ani-107', 1, T, 'Le chat reste calme,', 'quoique', 'le chiot saute partout autour de lui.', 'On peut dire « bien que le chiot saute partout » : le sens reste le même. On écrit « quoique ».'),
+    QO('h11-ani-108', 1, T, 'Le vétérinaire reste doux,', 'quoi que', 'fasse le petit chaton.', 'Il reste doux, peu importe ce que fait le chaton. « Bien que fasse » ne veut rien dire : « quoi que ».'),
+    QO('h11-ani-109', 1, T, 'Les abeilles butinent,', 'quoique', 'le ciel soit un peu gris.', 'On peut dire « bien que le ciel soit un peu gris » : le sens ne change pas. On écrit « quoique ».'),
+    QO('h11-ani-110', 1, T, 'Mon lapin est content,', 'quoi que', 'je lui offre à manger.', 'Il est content de n\'importe quelle chose que je lui offre. « Bien que » ne va pas : c\'est « quoi que ».'),
+
+    // Palier 2 : saisie quelque / quelques / quel que / quelle que
+    QL('h11-ani-201', 2, T, 'Les cigognes reviennent après', 'quelques', 'mois en Afrique.', 'Devant le nom pluriel « mois », le mot veut dire « un petit nombre de » : on écrit « quelques », avec un s.'),
+    QL('h11-ani-202', 2, T, '', 'Quel que', 'soit le temps, le berger sort ses moutons.', 'Devant « soit », on écrit en deux mots. « Le temps » est masculin singulier : on écrit « quel que ».'),
+    QL('h11-ani-203', 2, T, 'Le chat se cache', 'quelque', 'part dans le grenier.', '« Quelque part » veut dire « dans un endroit ». Devant un nom singulier, c\'est un seul mot : « quelque ».'),
+    QL('h11-ani-204', 2, T, '', 'Quelle que', 'soit la saison, l\'écureuil garde sa queue touffue.', 'Devant « soit », on écrit en deux mots. « La saison » est féminin singulier : on écrit « quelle que ».'),
+    QL('h11-ani-205', 2, T, 'Le jardin abrite', 'quelques', 'hérissons qui sortent la nuit.', 'Devant le nom pluriel « hérissons », le mot veut dire « un petit nombre de » : on écrit « quelques ».'),
+    QL('h11-ani-206', 2, T, 'Le vétérinaire viendra dans', 'quelque', 'temps pour vacciner le veau.', '« Dans quelque temps » veut dire « bientôt ». Devant ce nom singulier, on écrit « quelque », sans s.'),
+    QL('h11-ani-207', 2, T, 'Le soigneur nourrit les lions', 'quel que', 'soit le jour.', 'Devant « soit », on écrit en deux mots. « Le jour » est masculin singulier : on écrit « quel que ».'),
+    QL('h11-ani-208', 2, T, 'La fourmi travaille', 'quelle que', 'soit l\'heure.', 'Devant « soit », on écrit en deux mots. « L\'heure » est féminin : « une heure ». On écrit « quelle que ».'),
+    QL('h11-ani-209', 2, T, 'Nous avons vu', 'quelques', 'chevreuils au bord du bois.', 'Devant le nom pluriel « chevreuils », le mot veut dire « un petit nombre de » : « quelques », avec un s.'),
+    QL('h11-ani-210', 2, T, 'Le hibou a', 'quelque', 'chose de mystérieux dans le regard.', '« Quelque chose » veut dire « une chose ». Devant ce nom au singulier, on écrit « quelque », en un mot.'),
+
+    // Palier 3 : saisie, 5 quoique / quoi que puis 5 quelque
+    QO('h11-ani-301', 3, T, 'Le koala dort beaucoup,', 'quoique', 'ce petit-là semble bien réveillé ce matin.', 'On peut dire « bien que ce petit-là semble réveillé » : le sens ne change pas. On écrit « quoique ».'),
+    QO('h11-ani-302', 3, T, '', 'Quoi que', 'fasse la mère poule, ses poussins la suivent.', 'Les poussins suivent leur mère, peu importe ce qu\'elle fait. « Bien que » ne va pas : « quoi que ».'),
+    QO('h11-ani-303', 3, T, 'La tortue arrive toujours au but,', 'quoique', 'sa marche soit lente.', 'On peut dire « bien que sa marche soit lente » : le sens reste le même. On écrit « quoique ».'),
+    QO('h11-ani-304', 3, T, 'Ma chienne remue la queue,', 'quoi que', 'je lui dise.', 'Elle remue la queue pour n\'importe quelle chose que je lui dis. « Bien que » ne va pas : « quoi que ».'),
+    QO('h11-ani-305', 3, T, 'La coccinelle est jolie,', 'quoique', 'sa taille soit minuscule.', 'On peut dire « bien que sa taille soit minuscule » : le sens ne change pas. On écrit « quoique ».'),
+    QL('h11-ani-306', 3, T, 'Les merles chantent', 'quelques', 'minutes avant le lever du soleil.', 'Devant le nom pluriel « minutes », le mot veut dire « un petit nombre de » : on écrit « quelques ».'),
+    QL('h11-ani-307', 3, T, '', 'Quel que', 'soit son âge, un perroquet aime jouer.', 'Devant « soit », on écrit en deux mots. « Son âge » est masculin singulier : on écrit « quel que ».'),
+    QL('h11-ani-308', 3, T, 'La loutre est partie pêcher', 'quelque', 'part le long de la rivière.', '« Quelque part » veut dire « dans un endroit ». Devant ce nom singulier, on écrit « quelque », sans s.'),
+    QL('h11-ani-309', 3, T, '', 'Quelle que', 'soit la couleur de son pelage, ce chat est adorable.', 'Devant « soit », on écrit en deux mots. « La couleur » est féminin singulier : c\'est « quelle que ».'),
+    QL('h11-ani-310', 3, T, 'La fermière ramasse', 'quelques', 'œufs chaque matin.', 'Devant le nom pluriel « œufs », le mot veut dire « un petit nombre de » : on écrit « quelques ».'),
+
+    // Palier 4 : pièges
+    QL('h11-ani-401', 4, T, 'Quoique le lynx soit discret, on trouve', 'quelques', 'traces de ses pattes dans la neige.', '« Quoique » veut dire « bien que ». Ensuite, devant le nom pluriel « traces », on écrit « quelques ».'),
+    QL('h11-ani-402', 4, T, '', 'Quel que', 'soit l\'animal qu\'il soigne, le vétérinaire reste doux.', 'Avec « l\' », le genre se cache : on dit « un animal », masculin singulier. Devant « soit » : « quel que ».'),
+    QL('h11-ani-403', 4, T, '', 'Quelle que', 'soit l\'espèce, chaque abeille a un rôle dans la ruche.', 'Avec « l\' », le genre se cache : on dit « une espèce », féminin. Devant « soit », on écrit « quelle que ».'),
+    QO('h11-ani-404', 4, T, 'Le jeune singe fait quelques grimaces,', 'quoi que', 'dise le soigneur.', '« Quelques » parle d\'un petit nombre. Ici, peu importe ce que dit le soigneur : c\'est « quoi que ».'),
+    QO('h11-ani-405', 4, T, 'Quelques poussins piaillent fort,', 'quoique', 'la poule les couve tranquillement.', 'On peut dire « bien que la poule les couve tranquillement » : le sens ne change pas. On écrit « quoique ».'),
+    QO('h11-ani-406', 4, T, 'Le chien de berger revient en quelques secondes,', 'quoi que', 'le berger lui demande.', 'Il revient, peu importe ce que le berger demande. « Bien que » ne va pas ici : on écrit « quoi que ».'),
+    QL('h11-ani-407', 4, T, 'Le hérisson se met en boule', 'quel que', 'soit le bruit qu\'il entend.', 'Devant « soit », on écrit en deux mots. « Le bruit » est masculin singulier : on écrit « quel que ».'),
+    QO('h11-ani-408', 4, T, 'La gazelle bondit très haut,', 'quoique', 'ses pattes soient fines.', 'On peut dire « bien que ses pattes soient fines » : le sens reste le même. On écrit « quoique ».'),
+    QL('h11-ani-409', 4, T, 'Le grillon chante depuis', 'quelque', 'temps sous la fenêtre.', '« Depuis quelque temps » veut dire « depuis un moment ». « Temps » est ici au singulier : « quelque ».'),
+    QL('h11-ani-410', 4, T, 'Quoique le zoo soit grand, le soigneur reconnaît chaque animal,', 'quel que', 'soit son enclos.', '« Quoique » veut dire « bien que ». Ensuite, devant « soit » et « son enclos », masculin : « quel que ».')
+  ]);
+
+  LettresBank.add('homo-12', [
+    // Palier 1 : saisie, les sosies les plus simples
+    A('h12-ani-101', 1, T, 'Le poney', 'a', 'une crinière blonde et douce.', 'On peut dire « le poney avait une crinière » : c\'est le verbe avoir. On écrit « a », sans accent.'),
+    E('h12-ani-102', 1, T, 'Le zèbre', 'est', 'rayé de noir et de blanc.', 'On peut dire « le zèbre était rayé » : c\'est le verbe être. On écrit « est ».'),
+    S('h12-ani-103', 1, T, 'Les marmottes', 'sont', 'sorties de leur terrier.', 'On peut dire « les marmottes étaient sorties » : c\'est le verbe être. On écrit « sont ».'),
+    O('h12-ani-104', 1, T, 'Au zoo,', 'on', 'nourrit les manchots avec des poissons.', 'On peut dire « au zoo, il nourrit les manchots » : le mot désigne quelqu\'un. On écrit « on », sans t.'),
+    U('h12-ani-105', 1, T, 'Au goûter, le cochon d\'Inde mange une carotte', 'ou', 'une pomme.', 'On peut dire « une carotte ou bien une pomme » : c\'est un choix. On écrit « ou », sans accent.'),
+    C('h12-ani-106', 1, T, 'Le chat', 'se', 'lave avec sa langue.', 'Avec « je », on dirait « je me lave » : c\'est le verbe « se laver ». On écrit « se ».'),
+    L('h12-ani-107', 1, T, 'Pose le seau', 'là', ', à côté de l\'abreuvoir.', 'On peut dire « pose le seau ici » : le mot indique un lieu. On écrit « là », avec un accent.'),
+    R('h12-ani-108', 1, T, 'Les oiseaux nourrissent', 'leurs', 'petits dans le nid.', 'Chaque couple d\'oiseaux a plusieurs petits : devant ce nom au pluriel, on écrit « leurs », avec un s.'),
+    XP('h12-ani-109', 1, T, 'En hiver, les poules se couchent', 'plus tôt', 'qu\'en été.', 'On peut dire « plus tard qu\'en été » : la phrase garde un sens, celui du moment. On écrit « plus tôt ».'),
+    XU('h12-ani-110', 1, T, 'Le dromadaire', 'peut', 'marcher longtemps dans le désert.', 'On peut dire « le dromadaire pouvait marcher » : c\'est le verbe pouvoir, avec « il ». On écrit « peut ».'),
+
+    // Palier 2 : saisie, les sosies des terres 5 à 11
+    XS('h12-ani-201', 2, T, 'Le paon étale', 'ses', 'plumes et sa longue traîne.', 'On peut dire « sa plume », comme « sa traîne » : ce sont les plumes du paon, les siennes. C\'est « ses ».'),
+    XE('h12-ani-202', 2, T, 'Regarde dans l\'arbre :', 'c\'est', 'un écureuil roux !', 'On peut dire « cela est un écureuil roux » : on présente l\'animal. On écrit « c\'est ».'),
+    XQ('h12-ani-203', 2, T, '', 'Quand', 'il fait chaud, le chien se couche à l\'ombre.', 'On peut dire « lorsqu\'il fait chaud » : le mot parle du moment. On écrit « quand », avec un d.'),
+    XT('h12-ani-204', 2, T, 'Le berger connaît', 'tous', 'ses moutons.', 'Le mot va avec « ses moutons », un nom masculin pluriel : on écrit « tous », avec un s.'),
+    XL('h12-ani-205', 2, T, 'La pie est curieuse : on dit', 'qu\'elle', 'aime les objets brillants.', 'Pour un oiseau mâle, on dirait « on dit qu\'il aime » : c\'est « que » + « elle ». On écrit « qu\'elle ».'),
+    XN('h12-ani-206', 2, T, 'Le poulailler est bien fermé : le renard', 'n\'y', 'entre jamais.', 'On peut dire « le renard n\'entre jamais là » (dans le poulailler) : c\'est « ne » + « y ». On écrit « n\'y ».'),
+    XS2('h12-ani-207', 2, T, 'Le perroquet parle', 'sans', 'arrêt toute la journée.', '« Sans arrêt » veut dire « tout le temps », le contraire de « avec des pauses ». On écrit « sans ».'),
+    XD('h12-ani-208', 2, T, 'Les poussins dorment', 'dans', 'la paille, serrés les uns contre les autres.', 'Le mot dit où dorment les poussins : dans la paille. Il est suivi d\'un nom : on écrit « dans ».'),
+    XM('h12-ani-209', 2, T, 'Le lama est doux,', 'mais', 'il crache quand il est fâché.', 'On peut dire « le lama est doux, pourtant il crache » : les idées s\'opposent. On écrit « mais ».'),
+    XR('h12-ani-210', 2, T, 'La ruche est installée', 'près', 'des fleurs du verger.', '« Près des fleurs » veut dire « pas loin des fleurs ». On ne peut pas dire « prête » : c\'est « près ».'),
+
+    // Palier 3 : saisie, des formes moins fréquentes
+    E('h12-ani-301', 3, T, 'Le cygne est blanc', 'et', 'il nage avec grâce sur l\'étang.', 'On peut dire « le cygne est blanc et puis il nage » : le mot relie deux idées. On écrit « et ».'),
+    A('h12-ani-302', 3, T, 'Tu', 'as', 'un très joli chaton tigré.', 'On peut dire « tu avais un chaton » : c\'est le verbe avoir. Avec « tu », on écrit « as ».'),
+    L('h12-ani-303', 3, T, 'Le chien a trouvé la balle et il', 'l\'a', 'rapportée à son maître.', 'On peut dire « il l\'avait rapportée » : c\'est le verbe avoir avec « l\' » devant. On écrit « l\'a ».'),
+    R('h12-ani-304', 3, T, 'Les vaches attendent le fermier : il', 'leur', 'apporte du foin.', 'Devant le verbe, on peut dire « il lui apporte du foin » : le mot ne prend jamais de s. On écrit « leur ».'),
+    XQ('h12-ani-305', 3, T, '', 'Quant', 'aux lapins, ils préfèrent les carottes.', 'Le mot est suivi de « aux » : « quant aux lapins » veut dire « pour les lapins ». On écrit « quant », avec un t.'),
+    XE('h12-ani-306', 3, T, 'Le chat', 's\'est', 'endormi sur le canapé.', 'Avec « je », on dirait « je me suis endormi » : c\'est le verbe « s\'endormir ». On écrit « s\'est ».'),
+    XP('h12-ani-307', 3, T, 'Le chat de la ferme est', 'plutôt', 'gourmand.', 'Le mot veut dire « assez » : le chat est assez gourmand. « Plus tard gourmand » ne veut rien dire : « plutôt ».'),
+    XL('h12-ani-308', 3, T, '', 'Quelle', 'belle queue a ce paon !', 'On s\'exclame sur « queue », un nom féminin singulier. « Qu\'il belle queue » ne va pas : c\'est « quelle ».'),
+    S('h12-ani-309', 3, T, 'Le chien a enterré', 'son', 'os au fond du jardin.', 'On peut dire « mon os » : l\'os est au chien, c\'est le sien. « Étaient os » ne va pas : on écrit « son ».'),
+    C('h12-ani-310', 3, T, 'J\'adore', 'ce', 'petit poney à la crinière grise.', 'On montre le poney. Au pluriel, on dirait « ces petits poneys » : c\'est « ce », qui accompagne un nom.'),
+
+    // Palier 4 : pièges, deux sosies dans la même phrase
+    A('h12-ani-401', 4, T, 'La chouette a appris', 'à', 'voler en quelques jours.', 'Le premier « a » donne « avait appris ». « Avait voler » ne va pas ici : c\'est « à », avec un accent.'),
+    O('h12-ani-402', 4, T, 'Les canards', 'ont', 'des pattes palmées, on le voit bien.', 'On peut dire « les canards avaient des pattes palmées » : c\'est le verbe avoir. On écrit « ont ».'),
+    R('h12-ani-403', 4, T, 'Les fermiers aiment', 'leurs', 'vaches et leur parlent doucement.', 'Le second « leur » est devant un verbe. Le premier est devant « vaches », nom au pluriel : « leurs ».'),
+    XT('h12-ani-404', 4, T, 'Tous les matins, le soigneur nourrit', 'toutes', 'les chèvres de l\'enclos.', '« Tous les matins » est masculin. Ici, le mot va avec « les chèvres », féminin pluriel : « toutes ».'),
+    XE('h12-ani-405', 4, T, 'C\'est sûr, ce chien', 'sait', 'rapporter la balle.', '« C\'est sûr » veut dire « cela est sûr ». Ici, on dirait « ce chien savait rapporter » : verbe savoir, « sait ».'),
+    S('h12-ani-406', 4, T, 'Son chat et son chien', 'sont', 'les meilleurs amis du monde.', '« Son chat » veut dire « le sien ». Ici, on dirait « étaient les meilleurs amis » : c\'est le verbe être, « sont ».'),
+    XO('h12-ani-407', 4, T, '', 'Quoi que', 'tu en penses, le crapaud est un ami du jardin.', 'Peu importe ce que tu en penses : « bien que tu en penses » n\'a pas de sens. On écrit « quoi que », en deux mots.'),
+    XR('h12-ani-408', 4, T, 'Près de la porte, les chiens sont', 'prêts', 'pour la promenade.', '« Près de la porte » veut dire « pas loin ». Les chiens sont préparés : masculin pluriel, « prêts ».'),
+    U('h12-ani-409', 4, T, 'Le chat ou le chien ? Personne ne sait', 'où', 'ils se cachent.', 'Le premier « ou » propose un choix. Ici, le mot parle d\'un lieu : « ou bien ils se cachent » ne va pas. C\'est « où ».'),
+    XS('h12-ani-410', 4, T, 'C\'est l\'heure : la poule rassemble', 'ses', 'poussins et son coq la suit.', '« C\'est l\'heure » veut dire « cela est l\'heure ». Ici, on dirait « son poussin », comme « son coq » : « ses ».')
+  ]);
+})();
