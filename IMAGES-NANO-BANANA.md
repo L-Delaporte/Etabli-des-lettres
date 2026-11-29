@@ -1,6 +1,6 @@
 # Images à générer avec Nano Banana — L'Établi des Lettres
 
-> **État au 28/11/2026 : lot 1 reçu, 42 images.** Elles sont intégrées au site : terres, couvertures, gardiens, objets, icône et image de partage. Les portraits de Jules Verne sont mis de côté pour la bibliothèque.
+> **Nouveau au 29/11/2026 : le lot 2 (112 images) est juste en dessous.** Lot 1 reçu le 28/11/2026, 42 images. Elles sont intégrées au site : terres, couvertures, gardiens, objets, icône et image de partage. Les portraits de Jules Verne sont mis de côté pour la bibliothèque.
 > Les noms de fichiers étaient mélangés dans l'archive. Je les ai réattribués d'après le contenu, dans `images-sources/lot-1-renomme/`.
 
 **Mode d'emploi**
@@ -21,6 +21,198 @@
 2. les 8 couvertures de rayons (page d'accueil) ;
 3. les gardiens ;
 4. le reste.
+
+---
+
+## Lot 2 : les quatre nouvelles routes et les gardiens manquants (ajout du 29/11/2026)
+
+**112 images**, toutes dans le **style commun A** (plus bas) :
+- les **48 terres** des routes des Lettres Muettes, des Racines, des Indices et des Architectes ;
+- leurs **48 gardiens** ;
+- les **16 gardiens** des terres 5 à 12 des Chaînes et des Saisons.
+
+Formats, comme au lot 1 :
+- **Terres** : carré 1:1, sans personnage, sujet lisible en tout petit (64 px).
+- **Gardiens** : animal original et bienveillant, en buste, regard vers le spectateur, **fond crème uni**, carré 1:1.
+
+**Ordre conseillé** : les terres et gardiens 1 à 4 de chaque route d'abord (ce sont les premiers jouables), puis le reste.
+
+---
+
+### 2-A. La route des Lettres Muettes (orthographe d'usage)
+
+Fil rouge de la route : **un jardin et un village paisibles où les choses discrètes se révèlent** (une graine sous la terre, une lettre cachée dans un objet). Toutes les formes de lettres restent abstraites et illisibles.
+
+| # | Fichier | Terre | Prompt |
+|---|---|---|---|
+| 1 | `terre-us-01-jardin-lettres-muettes.png` | Le Jardin des Lettres Muettes | Petit jardin clos au lever du jour. Au premier plan, une plate-bande où certaines graines viennent de germer et d'autres dorment encore sous la terre, marquées d'un petit caillou blanc. Arrosoir en zinc, rosée, lumière douce. |
+| 2 | `terre-us-02-moulin-doubles.png` | Le Moulin des Doubles | Moulin à vent à deux paires d'ailes jumelles au sommet d'une colline de blé, deux portes rondes identiques côte à côte. Ciel d'été, quelques nuages en forme de paires. |
+| 3 | `terre-us-03-foret-accents.png` | La Forêt des Accents | Forêt de sapins dont les cimes pointues ressemblent à de petits chapeaux ; certaines sont penchées à gauche, d'autres à droite, une a la forme d'un petit toit. Sentier moussu, lumière dorée entre les troncs. |
+| 4 | `terre-us-04-pont-m.png` | Le Pont des M | Pont de pierre à trois arches arrondies et régulières au-dessus d'un ruisseau. Une pompe à eau ancienne et une petite jambe de bois de bateau rangée près de la berge. Après-midi calme. |
+| 5 | `terre-us-05-grotte-serpents.png` | La Grotte des Serpents | Entrée de grotte accueillante, éclairée de lanternes, dont les galeries sinueuses ondulent comme des rubans. Des cristaux doux et des racines en spirale. Rien d'inquiétant : lumière chaude à l'intérieur. |
+| 6 | `terre-us-06-ruisseau-g.png` | Le Ruisseau des G | Ruisseau joyeux qui serpente entre des galets ronds, un gâteau de pique-nique posé sur une nappe, une guitare appuyée contre un saule. Aucun animal. Printemps. |
+| 7 | `terre-us-07-halle-savants.png` | La Halle des Savants | Grande halle aux poutres de bois et verrière, remplie d'étagères à flacons colorés, de globes, d'un petit théâtre de marionnettes et d'un pupitre de chorale. Lumière zénithale. |
+| 8 | `terre-us-08-grenier-tion.png` | Le Grenier des -tion | Grenier rangé et chaleureux : rangées de boîtes d'archives identiques, une petite invention à engrenages posée sur une table, une échelle. Rayon de soleil poussiéreux par une lucarne ronde. |
+| 9 | `terre-us-09-marche-o.png` | Le Marché des [o] | Marché en plein air au bord de l'eau : un vélo appuyé contre un étal, une casserole de sauce qui fume, un petit bateau amarré tout près, des paniers ronds. Matinée ensoleillée. |
+| 10 | `terre-us-10-phare-finales.png` | Le Phare des Finales | Phare blanc et terracotta sur un rocher fleuri, un vieux réveil posé sur le rebord d'une fenêtre, des feuilles qui volent, une ruche dans le jardin du gardien. Fin de journée, mer calme. |
+| 11 | `terre-us-11-ruche-invariables.png` | La Ruche des Invariables | Grande ruche en paille tressée au milieu d'un pré de lavande, ses alvéoles parfaitement régulières et toutes identiques, quelques abeilles stylisées. Lumière chaude de juillet. |
+| 12 | `terre-us-12-cime-lettres.png` | La Cime des Lettres | Sommet de montagne verdoyant, un sentier en lacets qui y mène, et tout en haut un petit refuge éclairé d'où l'on voit les toits du jardin, du moulin et du phare en contrebas. Ciel du soir. |
+
+**Les gardiens**
+
+| Fichier | Terre | Gardien |
+|---|---|---|
+| `gardien-us-01-escargot-botaniste.png` | Jardin des Lettres Muettes | Escargot botaniste à la coquille spiralée vert et or, petit chapeau de jardinier, une loupe et un brin de plante. |
+| `gardien-us-02-mulot-boulanger.png` | Moulin des Doubles | Mulot boulanger au tablier enfariné, toque minuscule, tenant deux petits pains jumeaux. |
+| `gardien-us-03-pic-vert-bucheron.png` | Forêt des Accents | Pic-vert bûcheron à chemise à carreaux, petite hachette de bois posée sur l'épaule, air jovial. |
+| `gardien-us-04-castor-batisseur.png` | Pont des M | Castor bâtisseur au casque de chantier, mètre ruban en bois, sourire fier. |
+| `gardien-us-05-couleuvre-speleologue.png` | Grotte des Serpents | Couleuvre spéléologue vert tendre, toute douce et souriante, casque à lampe frontale, enroulée en spirale. Pas du tout inquiétante. |
+| `gardien-us-06-martin-pecheur-garde-riviere.png` | Ruisseau des G | Martin-pêcheur garde-rivière au plumage bleu vif, petite casquette de garde, bottes de pluie. |
+| `gardien-us-07-paon-apothicaire.png` | Halle des Savants | Paon apothicaire, queue repliée et élégante, petites lunettes, tenant une fiole colorée. |
+| `gardien-us-08-souris-archiviste.png` | Grenier des -tion | Souris archiviste aux lunettes rondes, manchettes de lustrine, une pile de fiches dans les bras. |
+| `gardien-us-09-cochon-primeur.png` | Marché des [o] | Cochon primeur rose et souriant, tablier vert, cageot de légumes sous le bras. |
+| `gardien-us-10-mouette-gardienne-phare.png` | Phare des Finales | Mouette gardienne de phare, vareuse bleue, petite lanterne à la patte, regard bienveillant. |
+| `gardien-us-11-bourdon-apiculteur.png` | Ruche des Invariables | Bourdon apiculteur tout rond, voile d'apiculteur relevé sur la tête, petit pot de miel. |
+| `gardien-us-12-chamois-guide.png` | Cime des Lettres | Chamois guide de montagne, sac à dos et corde enroulée, foulard rouge, air serein. |
+
+---
+
+### 2-B. La route des Racines (vocabulaire)
+
+Fil rouge : **les arbres, les racines et les branches**, qui montrent comment les mots naissent les uns des autres.
+
+| # | Fichier | Terre | Prompt |
+|---|---|---|---|
+| 1 | `terre-voc-01-verger-familles.png` | Le Verger des Familles | Verger où un grand arbre central étend ses branches vers des arbres plus petits qui lui ressemblent, tous reliés par leurs racines visibles sous une coupe de terre. Poires mûres, fin d'été. |
+| 2 | `terre-voc-02-porte-prefixes.png` | La Porte des Préfixes | Porte de jardin en bois dans un mur de pierre, avec plusieurs petites portes ajoutées devant elle, l'une ouverte, l'autre fermée. Glycine en fleurs. |
+| 3 | `terre-voc-03-atelier-suffixes.png` | L'Atelier des Suffixes | Atelier de menuisier : sur l'établi, une même pièce de bois prolongée par différentes rallonges sculptées. Copeaux, outils accrochés au mur, lumière dorée. |
+| 4 | `terre-voc-04-lac-synonymes.png` | Le Lac des Synonymes | Lac paisible où plusieurs barques de formes différentes mais de même couleur glissent dans la même direction. Roseaux, brume légère du matin. |
+| 5 | `terre-voc-05-colline-contraires.png` | La Colline des Contraires | Colline coupée en deux moitiés : un côté en plein jour, l'autre sous un ciel étoilé, un côté en été, l'autre sous une neige douce. Un fil de funambule tendu entre deux poteaux au sommet. |
+| 6 | `terre-voc-06-miroir-sens.png` | Le Miroir des Sens | Grand miroir sur pied dans une clairière : on y voit un cœur en pierre posé sur une table, mais le reflet montre un cœur en fleurs. Lumière poétique. |
+| 7 | `terre-voc-07-maison-mille-sens.png` | La Maison aux Mille Sens | Drôle de maison à étages, chaque fenêtre ouvrant sur une pièce différente : une bibliothèque, une serre, un atelier, un salon de musique. Soirée, toutes les fenêtres éclairées. |
+| 8 | `terre-voc-08-temple-racines-grecques.png` | Le Temple des Racines grecques | Petit temple grec blanc aux colonnes, entouré d'oliviers, dont les racines géantes s'enroulent doucement autour du soubassement. Ciel bleu méditerranéen. |
+| 9 | `terre-voc-09-forum-racines-latines.png` | Le Forum des Racines latines | Forum romain ensoleillé avec une fontaine et un aqueduc en arrière-plan, des arcades et des cyprès. Aucune inscription sur les pierres. |
+| 10 | `terre-voc-10-salon-expressions.png` | Le Salon des Expressions | Salon douillet aux fauteuils de velours, une théière, un coussin en forme de cœur posé sur une main de porcelaine, des nuages dessinés au plafond. Ambiance chaleureuse et un peu fantaisiste. |
+| 11 | `terre-voc-11-escalier-registres.png` | L'Escalier des Registres | Escalier extérieur à trois paliers : en bas, une simple marche de bois ; au milieu, des marches de pierre ; en haut, un escalier de marbre élégant à rampe dorée. Jardins à chaque palier. |
+| 12 | `terre-voc-12-grande-bibliotheque.png` | La Grande Bibliothèque | Immense bibliothèque circulaire aux rayonnages de bois montant jusqu'à une coupole vitrée, au centre un arbre véritable dont les branches touchent les étagères. Lumière dorée. |
+
+**Les gardiens**
+
+| Fichier | Terre | Gardien |
+|---|---|---|
+| `gardien-voc-01-marmotte-arboricultrice.png` | Verger des Familles | Marmotte arboricultrice au chapeau de paille, sécateur à la ceinture, une poire dans les pattes. |
+| `gardien-voc-02-saint-bernard-portier.png` | Porte des Préfixes | Saint-bernard portier en livrée bordeaux, trousseau de clés, air accueillant. |
+| `gardien-voc-03-fourmi-menuisiere.png` | Atelier des Suffixes | Fourmi menuisière au tablier de cuir, crayon derrière l'oreille, petit rabot. |
+| `gardien-voc-04-cygne-batelier.png` | Lac des Synonymes | Cygne batelier au canotier de paille, petite rame, port élégant. |
+| `gardien-voc-05-chevre-funambule.png` | Colline des Contraires | Chèvre funambule en tenue de cirque à rayures, petite ombrelle, l'air amusé. |
+| `gardien-voc-06-cameleon-miroitier.png` | Miroir des Sens | Caméléon miroitier aux couleurs changeantes, monocle, petit miroir à main. |
+| `gardien-voc-07-koala-concierge.png` | Maison aux Mille Sens | Koala concierge en uniforme à boutons dorés, trousseau de clés, sourire endormi. |
+| `gardien-voc-08-cigogne-archeologue.png` | Temple des Racines grecques | Cigogne archéologue au chapeau d'explorateur, petit pinceau et fragment de poterie sans motif. |
+| `gardien-voc-09-aigle-orateur.png` | Forum des Racines latines | Aigle orateur drapé dans une toge blanche, une aile levée comme pour parler, regard noble et doux. |
+| `gardien-voc-10-perroquet-maitre-ceremonie.png` | Salon des Expressions | Perroquet maître de cérémonie en habit à basques, nœud papillon, plumage multicolore. |
+| `gardien-voc-11-lama-majordome.png` | Escalier des Registres | Lama majordome très digne, gilet rayé, plateau d'argent à la patte. |
+| `gardien-voc-12-elephant-libraire.png` | Grande Bibliothèque | Éléphant libraire aux lunettes rondes, trompe tenant un livre ouvert, gilet de laine. |
+
+---
+
+### 2-C. La route des Indices (lire et comprendre)
+
+Fil rouge : **les livres ouverts et les enquêtes douces**, avec une loupe, des pages et des chemins qui mènent d'un indice à l'autre.
+
+| # | Fichier | Terre | Prompt |
+|---|---|---|---|
+| 1 | `terre-lire-01-loge-personnages.png` | La Loge des Personnages | Loge de théâtre avec un portant de costumes colorés, des chapeaux sur des têtes de bois, un grand miroir entouré d'ampoules. Ambiance joyeuse d'avant le spectacle. |
+| 2 | `terre-lire-02-carte-lieu-temps.png` | La Carte du Lieu et du Temps | Grande carte ancienne dépliée sur une table, sans aucun nom, avec une boussole, un sablier et une bougie posés dessus. Fenêtre ouverte sur la mer. |
+| 3 | `terre-lire-03-fil-reprises.png` | Le Fil des Reprises | Un fil rouge part d'une pelote et relie plusieurs portraits encadrés, vides de visage (silhouettes simples), accrochés à un mur de papier peint fleuri. |
+| 4 | `terre-lire-04-frise-evenements.png` | La Frise des Événements | Long couloir où une frise de petits tableaux sans texte montre, de gauche à droite, une graine, une pousse, un arbre en fleurs et un arbre chargé de fruits. |
+| 5 | `terre-lire-05-bureau-deductions.png` | Le Bureau des Déductions | Bureau de détective accueillant : loupe, chapeau de détective posé sur le bureau, empreintes de pattes sur le tapis menant à une fenêtre ouverte. Lumière de lampe verte. |
+| 6 | `terre-lire-06-jardin-emotions.png` | Le Jardin des Émotions | Jardin où chaque massif a une couleur d'humeur : jaune soleil, rose tendre, bleu calme, orange vif. Un petit banc au centre, des papillons. |
+| 7 | `terre-lire-07-loupe-mots.png` | La Loupe des Mots | Grande loupe en laiton posée sur un livre ouvert aux lignes illisibles ; sous la loupe, une petite fleur dessinée en marge apparaît nettement. Bureau en bois, lumière douce. |
+| 8 | `terre-lire-08-titre-secret.png` | Le Titre Secret | Vieille imprimerie : une presse en bois, des casses à caractères aux casiers vides, une feuille fraîchement imprimée de motifs abstraits, une enveloppe scellée de cire. |
+| 9 | `terre-lire-09-engrenages.png` | Les Engrenages | Mécanisme d'engrenages en laiton et bois, où une petite bille roule sur une rampe et fait tourner une roue qui fait sonner une clochette. Atelier lumineux. |
+| 10 | `terre-lire-10-tour-narrateur.png` | La Tour du Narrateur | Tour ronde en pierre au sommet d'une colline, une seule fenêtre éclairée en haut d'où s'échappent des feuilles de papier qui volent vers le village. Crépuscule. |
+| 11 | `terre-lire-11-bibliotheque-savoirs.png` | La Bibliothèque des Savoirs | Salle de lecture d'un musée d'histoire naturelle : globe terrestre, maquette de dinosaure souriant au loin, herbier ouvert, tiroirs de collections. |
+| 12 | `terre-lire-12-grand-livre.png` | Le Grand Livre | Livre géant ouvert dans une prairie, ses pages formant des collines ; un petit chemin monte sur les pages vers un château lointain. Lumière dorée, ciel immense. |
+
+**Les gardiens**
+
+| Fichier | Terre | Gardien |
+|---|---|---|
+| `gardien-lire-01-belette-costumiere.png` | Loge des Personnages | Belette costumière, mètre ruban autour du cou, pelote d'épingles au poignet, sourire malicieux. |
+| `gardien-lire-02-albatros-navigateur.png` | Carte du Lieu et du Temps | Albatros navigateur en caban, compas de marine, longue-vue sous l'aile. |
+| `gardien-lire-03-araignee-couturiere.png` | Fil des Reprises | Araignée couturière toute ronde et souriante, grands yeux doux, petit dé à coudre, fil rouge. Mignonne, pas du tout effrayante. |
+| `gardien-lire-04-panda-historien.png` | Frise des Événements | Panda historien aux lunettes, écharpe de laine, rouleau de parchemin vierge. |
+| `gardien-lire-05-basset-detective.png` | Bureau des Déductions | Basset détective aux longues oreilles, casquette à carreaux, grande loupe, air réfléchi. |
+| `gardien-lire-06-papillon-fleuriste.png` | Jardin des Émotions | Papillon fleuriste aux ailes multicolores, petit tablier, bouquet de fleurs des champs. |
+| `gardien-lire-07-scarabee-naturaliste.png` | Loupe des Mots | Scarabée naturaliste aux reflets verts, chapeau colonial, carnet de croquis. |
+| `gardien-lire-08-hamster-imprimeur.png` | Titre Secret | Hamster imprimeur aux joues rebondies, tablier taché d'encre, visière verte. |
+| `gardien-lire-09-pieuvre-mecanicienne.png` | Engrenages | Pieuvre mécanicienne souriante, chaque bras tenant un petit outil, lunettes de protection relevées. |
+| `gardien-lire-10-rossignol-troubadour.png` | Tour du Narrateur | Rossignol troubadour au béret à plume, petit luth, bec ouvert comme pour chanter. |
+| `gardien-lire-11-dauphin-encyclopediste.png` | Bibliothèque des Savoirs | Dauphin encyclopédiste aux lunettes, sortant la tête de l'eau, un livre ouvert sur une bouée. |
+| `gardien-lire-12-baleine-ecrivaine.png` | Grand Livre | Baleine écrivaine bleu tendre, une plume d'oie à la nageoire, des pages qui flottent autour d'elle. La plus majestueuse des gardiennes, mais douce. |
+
+---
+
+### 2-D. La route des Architectes (grammaire)
+
+Fil rouge : **un chantier joyeux**, avec des échafaudages, des pierres taillées et des plans **sans aucune inscription** : la phrase se construit comme un bâtiment.
+
+| # | Fichier | Terre | Prompt |
+|---|---|---|---|
+| 1 | `terre-gram-01-chantier-natures.png` | Le Chantier des Natures | Chantier en plein air où des pierres de formes différentes (cube, cylindre, arche, triangle) sont rangées par familles sur des palettes, une grue en bois au fond. Matin clair. |
+| 2 | `terre-gram-02-tour-sujet.png` | La Tour du Sujet | Haute tour de guet en pierre, un drapeau uni au sommet, un oiseau stylisé posé sur le créneau, toute la vallée visible en contrebas. |
+| 3 | `terre-gram-03-kiosque-phrases.png` | Le Kiosque des Phrases | Kiosque à journaux rond et coloré sur une place, avec des journaux pliés sans texte, un point d'interrogation et un point d'exclamation sculptés en décoration du toit. |
+| 4 | `terre-gram-04-atelier-determinants.png` | L'Atelier des Déterminants | Atelier de relieur : livres en cours de reliure, petits signets de couleur, presse à relier en bois, étagère de pots de colle. |
+| 5 | `terre-gram-05-pont-cod.png` | Le Pont du COD | Pont de bois droit et solide qui relie directement deux rives, une charrette de pommes au milieu. Rivière claire. |
+| 6 | `terre-gram-06-pont-coi.png` | Le Pont du COI | Pont de bois avec une petite guérite de péage au milieu et une barrière levée, un panier de lettres posé à côté. Rivière, saules. |
+| 7 | `terre-gram-07-place-circonstances.png` | La Place des Circonstances | Place de village avec une horloge sans chiffres, une girouette, une rose des vents en pavés au sol et un pigeonnier. Après-midi ensoleillé. |
+| 8 | `terre-gram-08-balcon-attribut.png` | Le Balcon de l'Attribut | Balcon fleuri d'une maison colorée, avec des pots de fleurs de couleurs vives et un portrait encadré qui sourit (silhouette simple). |
+| 9 | `terre-gram-09-labyrinthe-propositions.png` | Le Labyrinthe des Propositions | Labyrinthe de haies taillées vu de haut, plusieurs allées reliées par de petits ponts, une fontaine au centre. Lumière douce du soir. |
+| 10 | `terre-gram-10-escalier-relatives.png` | L'Escalier des Relatives | Escalier en colimaçon extérieur qui grimpe autour d'une tour, chaque palier relié à une maison voisine par une passerelle. Toits de tuiles. |
+| 11 | `terre-gram-11-boite-invariables.png` | La Boîte des Invariables | Grande boîte à outils en bois ouverte, aux compartiments remplis de petites clés, charnières et serrures toutes identiques par compartiment. |
+| 12 | `terre-gram-12-palais-architecte.png` | Le Palais de l'Architecte | Palais lumineux en construction presque achevée, échafaudages légers, plans roulés au premier plan, jardin à la française. La plus belle des terres de la route. |
+
+**Les gardiens**
+
+| Fichier | Terre | Gardien |
+|---|---|---|
+| `gardien-gram-01-raton-laveur-chef-chantier.png` | Chantier des Natures | Raton laveur chef de chantier, casque jaune, gilet orange, plan roulé sous le bras. |
+| `gardien-gram-02-faucon-guetteur.png` | Tour du Sujet | Faucon guetteur au regard perçant mais bienveillant, petite longue-vue, écharpe. |
+| `gardien-gram-03-pingouin-marchand-journaux.png` | Kiosque des Phrases | Pingouin marchand de journaux, casquette gavroche, pile de journaux sans texte sous l'aile. |
+| `gardien-gram-04-mesange-relieuse.png` | Atelier des Déterminants | Mésange relieuse bleue et jaune, petit tablier, aiguille et fil de lin. |
+| `gardien-gram-05-ragondin-pontonnier.png` | Pont du COD | Ragondin pontonnier, ciré jaune, corde enroulée, sourire tranquille. |
+| `gardien-gram-06-crapaud-gardien-peage.png` | Pont du COI | Crapaud gardien du péage, képi, petite sacoche, air débonnaire. |
+| `gardien-gram-07-pigeon-facteur.png` | Place des Circonstances | Pigeon facteur à la casquette, sacoche de lettres en bandoulière. |
+| `gardien-gram-08-girafe-decoratrice.png` | Balcon de l'Attribut | Girafe décoratrice au foulard coloré, rouleau de papier peint fleuri, très élégante. |
+| `gardien-gram-09-furet-cartographe.png` | Labyrinthe des Propositions | Furet cartographe, compas à pointe, carte roulée sans aucun nom, lunettes sur le nez. |
+| `gardien-gram-10-gecko-couvreur.png` | Escalier des Relatives | Gecko couvreur vert vif, accroché à une tuile, petit marteau à la ceinture. |
+| `gardien-gram-11-tatou-serrurier.png` | Boîte des Invariables | Tatou serrurier à la carapace brillante, trousseau de petites clés, loupe. |
+| `gardien-gram-12-ours-architecte.png` | Palais de l'Architecte | Ours architecte au nœud papillon, équerre et crayon, plan déroulé. Le plus impressionnant des gardiens de la route, mais très doux. |
+
+---
+
+### 2-E. Les gardiens des terres 5 à 12 des Chaînes et des Saisons
+
+| Fichier | Terre | Gardien |
+|---|---|---|
+| `gardien-acc-05-canard-fontainier.png` | Fontaine d'Être | Canard fontainier en bleu de travail, petite clé à molette, gouttes d'eau scintillantes autour. |
+| `gardien-acc-06-loir-collectionneur.png` | Grenier d'Avoir | Loir collectionneur aux grands yeux, gilet de velours, petite boîte à trésors (boutons, coquillages). |
+| `gardien-acc-07-toucan-peintre.png` | Atelier des Couleurs | Toucan peintre au grand bec orange, béret, palette de couleurs simples et pinceau. |
+| `gardien-acc-08-pangolin-tresorier.png` | Chiffres d'Or | Pangolin trésorier aux écailles dorées, petites lunettes, boulier en bois. |
+| `gardien-acc-09-hermine-coquette.png` | Miroir de Même | Hermine coquette au pelage blanc, petit nœud, miroir à main au cadre doré. |
+| `gardien-acc-10-grue-danseuse.png` | Pont des Pronominaux | Grue danseuse en tutu léger, sur une patte, ailes gracieusement ouvertes. |
+| `gardien-acc-11-ornithorynque-assembleur.png` | Palais des Mots Composés | Ornithorynque assembleur jovial, casquette, tournevis, une petite maquette faite de morceaux assemblés. |
+| `gardien-acc-12-lion-sentinelle.png` | Citadelle des Chaînes | Lion sentinelle à la crinière dorée, cape rouge, air noble et bienveillant. Le plus majestueux des gardiens de la route, sans rien d'effrayant. |
+| `gardien-conj-05-kangourou-porteur.png` | Pont du Passé composé | Kangourou porteur, sacoche de colis sans inscription dans la poche, casquette, sourire. |
+| `gardien-conj-06-flamant-reveur.png` | Lac du Conditionnel | Flamant rose rêveur sur une patte, regard perdu vers les nuages, petit carnet. |
+| `gardien-conj-07-macareux-timonier.png` | Phare des Ordres | Macareux timonier au bec coloré, casquette de marin, petite roue de gouvernail. |
+| `gardien-conj-08-chauve-souris-conteuse.png` | Grotte du Passé simple | Chauve-souris conteuse toute ronde et douce, grands yeux, petite lanterne et livre de contes. Mignonne, pas effrayante. |
+| `gardien-conj-09-hibou-souvenirs.png` | Grenier du Plus-que-parfait | Hibou gardien des souvenirs, plumage brun et crème, album photo sans images lisibles sous l'aile. |
+| `gardien-conj-10-biche-reveuse.png` | Forêt du Subjonctif | Biche rêveuse aux grands yeux doux, couronne de fleurs des bois. |
+| `gardien-conj-11-coccinelle-jardiniere.png` | Jardin des Participes | Coccinelle jardinière, petit chapeau de paille, arrosoir minuscule. |
+| `gardien-conj-12-yack-montagnard.png` | Cime des Saisons | Yack montagnard au long pelage, écharpe tricotée aux couleurs des quatre saisons, air paisible. |
+
+**Total du lot 2 : 112 images** (48 terres et 64 gardiens).
 
 ---
 
@@ -243,4 +435,5 @@ Ces cartes serviront aux fiches d'œuvres, quand la bibliothèque sera lancée. 
 | Objets du jeu | 4 | 4 |
 | Partage et icône | 2 | 4 |
 | Personnages Jules Verne | 4 | plus tard |
-| **Total** | **73** (41 + 32) | |
+| **Lot 2** : nouvelles routes et gardiens manquants | 48 + 64 | 1 (terres et gardiens 1 à 4 d'abord) |
+| **Total** | **185** (lot 1 : 73, lot 2 : 112) | |
