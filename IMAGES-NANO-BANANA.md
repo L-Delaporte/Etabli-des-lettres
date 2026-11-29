@@ -1,6 +1,17 @@
 # Images à générer avec Nano Banana — L'Établi des Lettres
 
-> **Nouveau au 29/11/2026 : le lot 2 (112 images) est juste en dessous.** Lot 1 reçu le 28/11/2026, 42 images. Elles sont intégrées au site : terres, couvertures, gardiens, objets, icône et image de partage. Les portraits de Jules Verne sont mis de côté pour la bibliothèque.
+> **Au 29/11/2026, archive « lot2-nouvelles-images » reçue : 56 nouvelles images intégrées** (les 42 autres étaient des doublons du lot 1, et les noms étaient de nouveau mélangés : je les ai réattribués d'après le contenu).
+> **Reste à générer : 88 images**
+> - Racines : `terre-voc-06` à `12`, `gardien-voc-02` à `12`.
+> - Indices : les 12 terres `terre-lire-…`, et les gardiens `gardien-lire-01`, `02` et `05` à `12`.
+> - Architectes : `terre-gram-05` à `12`, `gardien-gram-05` à `12`.
+> - Chaînes : `terre-acc-05` à `12`, `gardien-acc-05` à `12`.
+> - Saisons : `terre-conj-05` à `12`, `gardien-conj-05` à `12`.
+>
+> **À regénérer si tu veux** : `gardien-lire-03-araignee-couturiere` (le personnage ressemble peu à une araignée).
+> **Astuce** : envoie un lot avec seulement les nouvelles images, ça évite les doublons.
+>
+> Le lot 2 complet (112 prompts) est juste en dessous. Lot 1 reçu le 28/11/2026, 42 images. Elles sont intégrées au site : terres, couvertures, gardiens, objets, icône et image de partage. Les portraits de Jules Verne sont mis de côté pour la bibliothèque.
 > Les noms de fichiers étaient mélangés dans l'archive. Je les ai réattribués d'après le contenu, dans `images-sources/lot-1-renomme/`.
 
 **Mode d'emploi**
