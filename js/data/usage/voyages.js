@@ -79,7 +79,7 @@
     D('u2-voy-207', 2, T, 'En quittant la gare, le train', 'a…élère', 'accélère', 'doucement.', 'Au début du mot, ac- double souvent le c : accélère, comme accrocher. Ici, on entend bien « ks ».'),
     D('u2-voy-208', 2, T, 'Le coucher du soleil sur la mer fait un bel', 'e…et', 'effet', '.', 'Au début du mot, ef- double souvent le f : un effet, comme un effort.'),
     D('u2-voy-209', 2, T, 'Je ferme mon sac de voyage avec une', 'fice…e', 'ficelle', 'solide.', 'Pour la fin -elle, on double le l : une ficelle, comme une pelle.'),
-    D('u2-voy-210', 2, T, 'Nous faisons le tour du lac à', 'bicycle…e', 'bicyclette', '.', 'Pour la fin -ette, on double le t : une bicyclette, comme une trottinette.'),
+    D('u2-voy-210', 2, T, 'À Amsterdam, tout le monde se déplace à', 'bicycle…e', 'bicyclette', '.', 'Pour la fin -ette, on double le t : une bicyclette, comme une trottinette.'),
 
     // Palier 3 : saisie, mots plus longs (at-, af-, -onne)
     D('u2-voy-301', 3, T, 'Dans dix minutes, l\'avion va', 'a…errir', 'atterrir', 'à Montréal.', 'Au début du mot, at- double souvent le t : atterrir, comme attendre. Pense aussi aux deux r de « terre ».'),
