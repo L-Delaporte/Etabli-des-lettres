@@ -195,13 +195,13 @@
     // Palier 4 : pièges
     A('g8-spo-401', 4, T, 'Quelle phrase contient un [attribut du sujet] ?', 'Le gardien reste concentré.', ['Le gardien reste dans les buts.', 'Le gardien regarde le ballon.', 'Le gardien plonge vers la gauche.'], 'Piège : « reste dans les buts » dit où il reste, pas comment il est. « concentré » dit comment il est : attribut.'),
     A('g8-spo-402', 4, T, 'Dans « En finale, Léo bat [le champion de l\'an dernier] », ' + FCT, COD, [ATT, SUJ, CCT], 'Piège : Léo n\'est pas le champion, il le bat. Ce sont deux personnes : c\'est un COD, pas un attribut.'),
-    A('g8-spo-403', 4, T, 'Dans « Cette année, Clara est devenue [ceinture noire] de judo », ' + FCT, ATT, [COD, SUJ, CCT], 'Piège : le verbe est au passé composé, mais c\'est « devenir ». Clara = ceinture noire : c\'est un attribut.'),
+    A('g8-spo-403', 4, T, 'Dans « Cette année, Clara est devenue [ceinture noire de judo] », ' + FCT, ATT, [COD, SUJ, CCT], 'Piège : le verbe est au passé composé, mais c\'est « devenir ». Clara = ceinture noire de judo : c\'est un attribut.'),
     A('g8-spo-404', 4, T, 'Quelle forme de l\'[attribut] convient : « La victoire de nos joueuses semble … » ?', 'méritée', ['méritées', 'mérité', 'mérités'], 'Piège : le sujet est « la victoire », pas « nos joueuses ». L\'attribut s\'accorde au féminin singulier.'),
     A('g8-spo-405', 4, T, 'Dans « Pour la course, le cycliste a [un maillot jaune] », ' + FCT, COD, [ATT, SUJ, CCL], 'Piège : « avoir » seul n\'est pas un verbe d\'état. Le cycliste n\'est pas le maillot : c\'est un COD.'),
     A('g8-spo-406', 4, T, 'Laquelle de ces phrases contient un [COD] ?', 'La capitaine encourage l\'arbitre.', ['La capitaine devient arbitre.', 'La capitaine paraît sereine.', 'La capitaine reste joyeuse.'], 'La capitaine n\'est pas l\'arbitre : elle l\'encourage, c\'est un COD. Après devient, paraît, reste : attribut.'),
     A('g8-spo-407', 4, T, 'Dans « Ma tante est [une passionnée de vélo] », ' + FCT, ATT, [COD, SUJ, CCL], 'Piège : le groupe commence par « une » comme un COD, mais le verbe est « être ». Ma tante = une passionnée.'),
     A('g8-spo-408', 4, T, 'Quelle forme de l\'[attribut] convient : « Mon frère et ma sœur restent … » ?', 'concentrés', ['concentrées', 'concentré', 'concentrée'], 'Piège : un garçon et une fille forment un sujet pluriel au masculin. L\'attribut s\'écrit donc « concentrés ».'),
     A('g8-spo-409', 4, T, 'Dans « Sur les pistes, le moniteur semble [un homme patient] », ' + FCT, ATT, [COD, SUJ, CCL], 'Piège : malgré « un », le verbe est « sembler ». Le moniteur = un homme patient : c\'est un attribut.'),
-    A('g8-spo-410', 4, T, 'Dans « Pour la finale, les joueurs invitent [des amis] », ' + FCT, COD, [ATT, SUJ, CCT], 'Piège : on pourrait penser à « devenir des amis ». Mais les joueurs invitent qui ? des amis : c\'est un COD.')
+    A('g8-spo-410', 4, T, 'Dans « Pour la finale, les joueurs invitent [des amis] », ' + FCT, COD, [ATT, SUJ, CCT], 'Piège : les joueurs ne sont pas « des amis », il n\'y a pas de signe =. Ils invitent qui ? des amis : c\'est un COD.')
   ]);
 })();
