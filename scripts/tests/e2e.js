@@ -272,6 +272,12 @@ const nextQ = `document.querySelector('.ex-actions .btn').click(), true`;
     await ev(`document.querySelector('.overlay .btn.primary').click(), true`);
     await sleep(200);
     await shot('09-route-conquise');
+    // Le coffre ouvert de la route rouvre la fenêtre de la récompense, avec les cartes de la terre
+    await waitFor('!!document.querySelector(".tc-chest")');
+    await ev(`document.querySelector('.tc-chest').click(), true`);
+    await waitFor('/Le coffre de la terre/.test(document.querySelector(".overlay") ? document.querySelector(".overlay").textContent : "") && !!document.querySelector(".overlay .chest-card")');
+    await shot('10-coffre');
+    await ev(`document.querySelector('.overlay .btn.primary').click(), true`);
   });
 
   await step('Polices auto-hébergées et OpenDyslexic', async () => {

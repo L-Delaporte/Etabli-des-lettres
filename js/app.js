@@ -246,6 +246,46 @@
     return h('div', { class: 'chest' }, h('img', { class: 'chest-img', src, alt: alt || '', width: '160', height: '160' }));
   }
 
+  /**
+   * Fenêtre du coffre : à l'ouverture (fresh, après le gardien) ou au clic sur un coffre ouvert de la route.
+   * Contenu : les trophées du gardien, sa carte dans la collection des gardiens, et les cartes astuces
+   * de la terre (chargées à la demande si les phrases de la terre ne sont pas encore là).
+   */
+  function chestContents(terreId, fresh) {
+    const f = E.findTerre(terreId);
+    const g = f.terre.gardien;
+    const cards = h('div', { class: 'chest-cards' }, h('span', { class: 'small muted', text: 'Cartes astuces de la terre…' }));
+    const fill = () => {
+      const ids = [...new Set(E.bankOf(terreId).map(it => it.astuce))].filter(id => window.LETTRES_ASTUCES[id]);
+      const fresh2 = fresh && fresh.astuces ? fresh.astuces : [];
+      cards.replaceChildren(...(ids.length ? ids.map(id => h('a', { class: 'chest-card', href: '#/astuces' },
+        h('img', { src: 'img/objets/carte-astuce-dos-mini.webp', alt: '', width: '30', height: '37' }),
+        h('span', { text: window.LETTRES_ASTUCES[id].title }),
+        fresh2.includes(id) ? h('b', { class: 'new', text: 'nouvelle' }) : null)) : [h('span', { class: 'small muted', text: 'Aucune carte pour cette terre.' })]));
+    };
+    const need = E.missingFor([terreId]);
+    if (need.length) window.LettresBank.loadFiles(need).then(fill, () => cards.replaceChildren(h('span', { class: 'small muted', text: 'Les cartes s\'afficheront une fois connecté.' })));
+    else fill();
+    return h('div', { class: 'chest-loot' },
+      h('div', { class: 'loot-row' }, h('span', { class: 'loot-ico', 'aria-hidden': 'true', text: '🏆' }),
+        h('div', {}, h('b', { text: `${fresh ? '+' : ''}${fmt(E.TROPHIES.GARDIEN)} trophées` }), h('span', { class: 'small muted', text: fresh ? 'Ils comptent pour ouvrir les terres suivantes.' : 'Gagnés en battant le gardien.' }))),
+      h('div', { class: 'loot-row' },
+        g && g.img ? h('img', { class: 'loot-face', src: `${g.img}-mini.webp`, alt: '', width: '56', height: '56' }) : h('span', { class: 'loot-ico', 'aria-hidden': 'true', text: '🛡️' }),
+        h('div', {}, h('b', { text: g ? g.name : 'Le gardien' }), h('span', { class: 'small muted', text: fresh ? 'rejoint ta collection de gardiens.' : 'est dans ta collection de gardiens.' }))),
+      h('div', { class: 'loot-cards' }, h('b', { text: 'Cartes astuces' }), cards));
+  }
+  function openChest(terreId) {
+    const f = E.findTerre(terreId);
+    const close = modal(h('div', { class: 'center' },
+      bigPicture('img/objets/coffre-ouvert-mini.webp'),
+      h('div', { class: 'eyebrow', text: 'Le coffre de la terre' }),
+      h('h2', { text: f.terre.name }),
+      chestContents(terreId, null),
+      h('div', { class: 'row center' },
+        h('a', { class: 'btn', href: '#/astuces', text: 'Voir mes gardiens', onclick: () => { close(); setTimeout(() => { const el = document.getElementById('gardiens'); if (el) el.scrollIntoView(); }, 250); } }),
+        h('button', { class: 'btn primary', type: 'button', text: 'Fermer', onclick: () => close() }))));
+  }
+
   /** Lien vers la route de la terre (route des Sosies par défaut). */
   function routeHref(terreId) {
     const f = terreId && E.findTerre(terreId);
@@ -264,26 +304,36 @@
       const n = E.countValidatedTiers(p);
       const open = E.isTerreOpen(t.id);
       const done = n >= 4 && p.chestOpened;
-      let cls = 'locked', node = String(i + 1);
-      if (done) { cls = 'done'; node = '✓'; }
+      const waiting = n >= 4 && !p.chestOpened;
+      let cls = 'locked';
+      if (done) cls = 'done';
       else if (open && !currentSet) { cls = 'current'; currentSet = true; }
-      const emb = t.img
-        ? h('div', { class: 'emb' }, h('img', { src: `${t.img}-mini.webp`, alt: '', width: '56', height: '56', loading: 'lazy' }))
-        : h('div', { class: 'emb', 'aria-hidden': 'true', text: t.emoji });
-      let chip = null;
-      if (!t.bank) chip = h('span', { class: 'reward', text: (t.gate || 0) > have ? `🔒 ${fmt(t.gate)} 🏆 · en préparation` : 'En préparation' });
-      else if (!open) chip = h('span', { class: 'reward', text: `🔒 ${fmt(t.gate)} 🏆` });
-      else if (n >= 4 && !p.chestOpened) chip = h('span', { class: 'reward' }, face(t.gardien), `${t.gardien ? t.gardien.name : 'Le gardien'} t'attend`);
-      else if (done) chip = h('span', { class: 'reward' }, objet('coffre-ouvert'), 'coffre ouvert');
-      const right = h('div', { class: 'right' }, t.bank ? stars(n) : null, chip ? h('div', {}, chip) : null);
-      const card = h('div', { class: 'card' }, emb,
-        h('div', {}, h('div', { class: 'nm', text: t.name }), h('div', { class: 'sub', text: t.sub }),
-          cls === 'current' ? h('span', { class: 'btn sm primary', text: n >= 4 ? 'Défier le gardien' : (p.attempts ? 'Continuer' : 'Commencer') }) : null),
-        right);
-      const inner = [h('div', { class: 'node', 'aria-hidden': 'true', text: node }), card];
-      return open
-        ? h('a', { class: `stop ${cls}`, href: `#/terre/${t.id}`, 'aria-label': `${t.name}, ${n} étoiles sur 4` }, inner)
-        : h('div', { class: `stop ${cls}` }, inner);
+      else if (open) cls = 'open';
+      const pic = t.img
+        ? h('img', { class: 'tc-img', src: `${t.img}.webp`, alt: '', width: '720', height: '720', loading: 'lazy' })
+        : h('div', { class: 'tc-img tc-emoji', 'aria-hidden': 'true', text: t.emoji });
+      // Brouillard : la terre reste devinée derrière, avec ce qu'il faut de trophées pour la dégager
+      const fog = !open ? h('div', { class: 'tc-fog' },
+        h('span', { class: 'tc-lock', text: t.bank ? `🔒 ${fmt(t.gate)} 🏆` : (t.gate || 0) > have ? `🔒 ${fmt(t.gate)} 🏆 · en préparation` : 'En préparation' })) : null;
+      const st = open && t.bank && !done && !waiting ? E.terreStatus(t.id, p) : null;
+      const progress = st ? h('div', { class: 'tc-prog' },
+        bar('track', st.mastery),
+        h('span', { class: 'small', text: `${st.mastery} % · étoile ${st.tier} sur 4` })) : null;
+      const label = cls === 'current' || cls === 'open'
+        ? h('span', { class: 'btn sm ' + (cls === 'current' ? 'primary' : ''), text: waiting ? 'Défier le gardien' : (p.attempts ? 'Continuer' : 'Commencer') }) : null;
+      const gardienChip = waiting && open ? h('span', { class: 'reward' }, face(t.gardien), `${t.gardien ? t.gardien.name : 'Le gardien'} garde le coffre`) : null;
+      const body = h('div', { class: 'tc-body' },
+        h('div', { class: 'tc-top' }, t.bank ? stars(n) : null),
+        h('div', { class: 'nm', text: t.name }), h('div', { class: 'sub', text: t.sub }),
+        progress, gardienChip, label);
+      const link = open
+        ? h('a', { class: 'tc-link', href: `#/terre/${t.id}`, 'aria-label': `${t.name}, ${n} étoile${n > 1 ? 's' : ''} sur 4` })
+        : null;
+      // Coffre ouvert : un bouton (hors du lien de la carte) rouvre la fenêtre de la récompense
+      const chest = done ? h('button', { class: 'tc-chest', type: 'button', 'aria-label': `Voir le coffre de ${t.name}`,
+        onclick: () => openChest(t.id) }, objet('coffre-ouvert', 'tc-chest-img'), h('span', { text: 'Coffre ouvert' })) : null;
+      return h('div', { class: `stop terre-card ${cls}` },
+        pic, fog, h('div', { class: 'tc-num', 'aria-hidden': 'true', text: done ? '✓' : String(i + 1) }), body, link, chest);
     });
     const prevGate = gate ? Math.max(0, ...r.terres.filter(t => (t.gate || 0) <= have).map(t => t.gate || 0)) : 0;
     setScreen('route',
@@ -294,7 +344,7 @@
             h('span', { class: 'muted', text: gate ? `${gate.name.replace(/^(La |Le |L')/, '')} à ${fmt(gate.gate)}` : 'Toutes les terres sont ouvertes' })),
           bar('track', gate ? (100 * (have - prevGate)) / (gate.gate - prevGate) : 100),
           h('div', { class: 'small muted', text: `⭐ ${st.got} / ${st.total} étoiles` }))),
-      h('div', { class: 'road' }, stops),
+      h('div', { class: 'road terres-grid' }, stops),
       h('p', { class: 'note', text: 'Chaque bonne réponse rapporte des trophées : ils ouvrent les terres suivantes, et on n\'en perd jamais. Chaque terre compte 4 étoiles ; après les 4 étoiles, bats le gardien pour ouvrir le coffre.' }));
   }
 
@@ -501,7 +551,7 @@
       const g = E.findTerre(s.terreId).terre.gardien;
       pic = q.passed ? bigPicture('img/objets/coffre-ouvert-mini.webp') : (g && g.img ? bigPicture(`${g.img}.webp`, g.name) : null);
       title = q.passed ? 'Gardien vaincu, coffre ouvert !' : `${g ? g.name : 'Le gardien'} résiste`;
-      text = q.passed ? `${q.good} sur ${q.total} ! +${q.trophies} 🏆${q.astuces.length ? ' et de nouvelles cartes astuces' : ''}. La terre est conquise.`
+      text = q.passed ? `${q.good} sur ${q.total} ! La terre est conquise. Voici ce que contient le coffre :`
         : `${q.good} sur ${q.total} : il en faut ${q.need}. Entraîne-toi encore un peu dans la terre et reviens le défier.`;
       back = `#/rayon/${E.findTerre(s.terreId).rayon.id}`; backLabel = 'Retour à la route';
     } else {
@@ -516,9 +566,10 @@
       close();
       if (q.kind === 'placement') { E.startTerre(s.terreId); renderExercise(); location.hash = back; } else location.hash = back;
     };
-    const close = modal(h('div', { class: 'center' },
+    const loot = q.kind === 'gardien' && q.passed ? chestContents(s.terreId, q) : null;
+    const close = modal(h('div', { class: 'center' + (loot ? ' chest-open' : '') },
       pic || h('div', { class: 'chest', 'aria-hidden': 'true', text: icon }),
-      h('h2', { text: title }), h('p', { text }),
+      h('h2', { text: title }), h('p', { text }), loot,
       h('button', { class: 'btn primary', type: 'button', text: backLabel, onclick: go })), { noClose: true });
   }
 
@@ -781,6 +832,24 @@
             h('p', { class: 'small muted', text: 'Continue ta route : elle arrive.' })));
         }
         return h('div', { class: 'astuce-card' }, astuceCard(id));
+      })),
+      gardiensSection(d));
+  }
+  /** Collection des gardiens : un par terre, gagné en ouvrant son coffre. */
+  function gardiensSection(d) {
+    const all = [];
+    window.LETTRES_RAYONS.forEach(r => (r.terres || []).forEach(t => { if (t.gardien && t.bank) all.push({ r, t }); }));
+    const got = all.filter(x => d.terres[x.t.id] && d.terres[x.t.id].chestOpened).length;
+    return h('section', { id: 'gardiens' },
+      h('div', { class: 'section-head' }, h('h2', { text: 'Mes gardiens' })),
+      h('p', { class: 'muted', text: `${got} / ${all.length} gardiens. Chaque gardien battu rejoint ta collection, avec le coffre de sa terre.` }),
+      h('div', { class: 'gardien-grid' }, all.map(({ r, t }) => {
+        const won = !!(d.terres[t.id] && d.terres[t.id].chestOpened);
+        const g = t.gardien;
+        return h('div', { class: 'gardien-card' + (won ? '' : ' locked') },
+          g.img ? h('img', { src: `${g.img}-mini.webp`, alt: '', width: '96', height: '96', loading: 'lazy' }) : h('div', { class: 'gc-ico', 'aria-hidden': 'true', text: won ? '🛡️' : '?' }),
+          h('b', { text: won ? g.name : 'Gardien caché' }),
+          h('span', { class: 'small muted', text: `${t.name} · ${r.name}` }));
       })));
   }
 

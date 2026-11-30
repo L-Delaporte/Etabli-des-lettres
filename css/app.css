@@ -15,6 +15,7 @@
   --gold-ink: #7a5a14;
   --gold-soft: #f6ecd2;
   --gold-line: #e4cd94;
+  --fog: 243, 236, 225;
   --header-bg: rgba(250, 246, 240, .94);
   --quote-line: rgba(250, 246, 240, .35);
   --shadow: 0 1px 2px rgba(31,26,21,.05), 0 8px 24px rgba(31,26,21,.07);
@@ -29,7 +30,7 @@
   :root:not([data-theme="light"]) {
     --bg: #14120f; --bg-2: #1c1915; --surface: #211d18; --ink: #f4eee5; --muted: #a99e90; --line: #332d25;
     --accent: #ec8a64; --accent-ink: #1b120d; --accent-soft: #3a2419; --green: #7cc7a0; --green-soft: #1d3127;
-    --gold: #e2bc62; --gold-ink: #f0d58f; --gold-soft: #3a301a; --gold-line: #5c4a22;
+    --gold: #e2bc62; --gold-ink: #f0d58f; --gold-soft: #3a301a; --gold-line: #5c4a22; --fog: 44, 39, 33;
     --header-bg: rgba(20, 18, 15, .94); --quote-line: rgba(20, 18, 15, .35);
     --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.35);
     --cover-shadow: 0 2px 4px rgba(0,0,0,.4), 0 12px 24px rgba(0,0,0,.45);
@@ -39,7 +40,7 @@
 :root[data-theme="dark"] {
   --bg: #14120f; --bg-2: #1c1915; --surface: #211d18; --ink: #f4eee5; --muted: #a99e90; --line: #332d25;
   --accent: #ec8a64; --accent-ink: #1b120d; --accent-soft: #3a2419; --green: #7cc7a0; --green-soft: #1d3127;
-  --gold: #e2bc62; --gold-ink: #f0d58f; --gold-soft: #3a301a; --gold-line: #5c4a22;
+  --gold: #e2bc62; --gold-ink: #f0d58f; --gold-soft: #3a301a; --gold-line: #5c4a22; --fog: 44, 39, 33;
   --header-bg: rgba(20, 18, 15, .94); --quote-line: rgba(20, 18, 15, .35);
   --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.35);
   --cover-shadow: 0 2px 4px rgba(0,0,0,.4), 0 12px 24px rgba(0,0,0,.45);
@@ -153,22 +154,48 @@ a.card.gap:hover, a.card.gap:focus-visible { transform: translateY(-2px); border
 .meter .row { justify-content: space-between; font-size: .9rem; margin-bottom: 8px; }
 .track { height: 10px; border-radius: 999px; background: var(--bg-2); overflow: hidden; }
 .track i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--gold), var(--accent)); border-radius: 999px; transition: width .4s ease; }
-.road { position: relative; padding-left: 38px; }
-.road::before { content: ""; position: absolute; left: 17px; top: 10px; bottom: 10px; width: 3px; background: var(--line); border-radius: 3px; }
-.stop { position: relative; margin-bottom: 14px; display: block; color: inherit; text-decoration: none; }
-.stop .node { position: absolute; left: -38px; top: 18px; width: 37px; height: 37px; border-radius: 50%; display: grid; place-items: center; background: var(--surface); border: 3px solid var(--line); font-size: .95rem; font-weight: 700; z-index: 1; }
-.stop.done .node { background: var(--green); border-color: var(--green); color: #fff; }
-.stop.current .node { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); box-shadow: 0 0 0 6px var(--accent-soft); }
-.stop .card { display: flex; gap: 16px; align-items: center; padding: 14px 18px; }
-.stop .emb { flex: none; width: 56px; height: 56px; border-radius: 14px; display: grid; place-items: center; font-size: 1.5rem; background: var(--bg-2); overflow: hidden; }
-.stop .emb img { width: 100%; height: 100%; object-fit: cover; }
-.stop.current .card { border-color: var(--accent); }
-.stop.locked { opacity: .55; }
-.stop .nm { font: 600 1.15rem var(--serif); }
-.stop .sub { font-size: .88rem; color: var(--muted); }
+/* Route : grandes cartes illustrées, comme les couvertures de l'accueil */
+.terres-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.terre-card { position: relative; aspect-ratio: 4 / 5; display: flex; flex-direction: column; justify-content: flex-end; padding-top: 54px; border-radius: 16px; overflow: hidden; color: #fff; background: #3b342c; box-shadow: var(--cover-shadow); transition: transform .15s; isolation: isolate; }
+.terre-card:has(.tc-link):hover { transform: translateY(-3px); }
+.terre-card .tc-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+.terre-card .tc-emoji { display: grid; place-items: start center; padding-top: 16%; font-size: 5rem; background: radial-gradient(circle at 50% 38%, #8a6a4a, #3b342c 75%); }
+.terre-card::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(to top, rgba(18,14,10,.92) 0%, rgba(18,14,10,.66) 38%, rgba(18,14,10,0) 66%); }
+.tc-body { position: relative; padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+.tc-body .nm { font: 600 1.25rem/1.15 var(--serif); text-shadow: 0 1px 6px rgba(0,0,0,.5); }
+.tc-body .sub { font-size: .85rem; opacity: .88; }
+.tc-body .stars { color: #f3cf6b; }
+.tc-body .stars .off { opacity: .35; }
+.tc-num { position: absolute; top: 12px; left: 12px; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; background: rgba(18,14,10,.55); border: 2px solid rgba(255,255,255,.7); backdrop-filter: blur(4px); }
+.terre-card.done .tc-num { background: var(--green); border-color: var(--green); }
+.terre-card.current { box-shadow: 0 0 0 3px var(--accent), var(--cover-shadow); }
+.terre-card.current .tc-num { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.tc-prog { width: 100%; display: flex; flex-direction: column; gap: 4px; }
+.tc-prog .track { height: 8px; background: rgba(255,255,255,.25); }
+.tc-prog .small { opacity: .9; }
+.tc-link { position: absolute; inset: 0; z-index: 1; border-radius: inherit; }
+.tc-link:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+.tc-body .btn { position: relative; z-index: 0; pointer-events: none; }
+.tc-chest { position: absolute; top: 10px; right: 10px; z-index: 2; display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px 4px 4px; border-radius: 999px; border: 0; font: 600 .8rem var(--sans); background: var(--gold-soft); color: var(--gold-ink); cursor: pointer; box-shadow: var(--shadow); }
+.tc-chest:hover, .tc-chest:focus-visible { transform: scale(1.05); }
+.tc-chest .tc-chest-img { width: 30px; height: 30px; border-radius: 50%; object-fit: cover; }
+/* Brouillard sur les terres verrouillées : on devine la terre, le nom et le seuil restent lisibles */
+.terre-card.locked .tc-img { filter: blur(3px) grayscale(.5) brightness(.85); transform: scale(1.08); }
+.tc-fog { position: absolute; inset: 0; z-index: -1; display: grid; place-items: start center; padding-top: 28%; overflow: hidden;
+  background: linear-gradient(180deg, rgba(var(--fog), .7), rgba(var(--fog), .25) 55%, rgba(var(--fog), .05)); }
+.tc-fog::before, .tc-fog::after { content: ""; position: absolute; inset: -40% -60%; z-index: -1; pointer-events: none;
+  background: radial-gradient(ellipse 30% 18% at 30% 40%, rgba(var(--fog), .75), transparent 70%),
+    radial-gradient(ellipse 34% 20% at 70% 62%, rgba(var(--fog), .6), transparent 70%),
+    radial-gradient(ellipse 26% 16% at 48% 22%, rgba(var(--fog), .55), transparent 70%);
+  animation: fog-drift 18s ease-in-out infinite alternate; }
+.tc-fog::after { animation-duration: 26s; animation-direction: alternate-reverse; opacity: .8; }
+@keyframes fog-drift { from { transform: translateX(-12%); } to { transform: translateX(12%); } }
+@media (prefers-reduced-motion: reduce) { .tc-fog::before, .tc-fog::after { animation: none; } }
+.tc-lock { font-weight: 700; font-size: .95rem; padding: 6px 14px; border-radius: 999px; background: rgba(18,14,10,.6); color: #fff; }
+.terre-card.locked .tc-body { opacity: .92; }
+.terre-card .reward { font-size: .75rem; }
 .stars { font-size: .95rem; letter-spacing: 2px; color: var(--gold); white-space: nowrap; }
 .stars .off { opacity: .28; }
-.stop .right { margin-left: auto; text-align: right; flex: none; }
 .reward { display: inline-flex; align-items: center; gap: 6px; font-size: .8rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; background: var(--gold-soft); color: var(--gold-ink); }
 
 /* Exercice */
@@ -269,7 +296,15 @@ footer.foot a:hover, footer.foot a:focus-visible { text-decoration: underline; }
   nav.tabs a .ic { display: block; font-size: 1.15rem; }
   nav.tabs a[aria-current="page"] { background: var(--accent-soft); color: var(--accent); }
   .sentence { font-size: 1.3rem; }
-  .stop .right { display: none; }
+  .terres-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .tc-body { padding: 10px 11px 12px; gap: 4px; }
+  .tc-body .nm { font-size: 1.02rem; }
+  .tc-body .sub { font-size: .75rem; }
+  .tc-num { width: 30px; height: 30px; top: 8px; left: 8px; font-size: .85rem; }
+  .terre-card { padding-top: 44px; aspect-ratio: 3 / 4; }
+  .terre-card .tc-emoji { font-size: 2.6rem; padding-top: 6%; }
+  .tc-chest span { display: none; }
+  .tc-chest { padding: 3px; }
   .toast { bottom: 84px; }
   footer.foot { padding-bottom: calc(88px + env(safe-area-inset-bottom)); }
 }
@@ -332,3 +367,21 @@ details.card summary { cursor: pointer; font-weight: 600; }
 .sentence.prompt mark { background: var(--gold-soft); color: inherit; padding: 0 4px; border-radius: 4px; border-bottom: 2px solid var(--gold); }
 .passage { background: var(--bg-2); border-radius: var(--radius); padding: 14px 18px; margin: 6px 0 14px; text-align: left; font: 1.08rem/1.7 var(--serif); max-height: 340px; overflow-y: auto; }
 .passage p { margin: 0 0 8px; }
+
+/* ---------- Coffre et collection des gardiens ---------- */
+.chest-loot { text-align: left; display: flex; flex-direction: column; gap: 10px; margin: 10px 0 16px; }
+.loot-row { display: flex; gap: 12px; align-items: center; padding: 10px 12px; border-radius: 12px; background: var(--bg-2); border: 1px solid var(--line); }
+.loot-row b, .loot-cards > b { display: block; }
+.loot-ico { width: 56px; height: 56px; flex: none; display: grid; place-items: center; font-size: 1.9rem; border-radius: 50%; background: var(--gold-soft); }
+.loot-face { width: 56px; height: 56px; flex: none; border-radius: 50%; object-fit: cover; box-shadow: var(--shadow); }
+.loot-cards { padding: 10px 12px; border-radius: 12px; background: var(--bg-2); border: 1px solid var(--line); }
+.chest-cards { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.chest-card { display: inline-flex; align-items: center; gap: 8px; padding: 4px 10px 4px 4px; border-radius: 10px; background: var(--surface); border: 1px solid var(--line); color: inherit; text-decoration: none; font-size: .85rem; font-weight: 600; }
+.chest-card img { width: 30px; height: 37px; object-fit: cover; border-radius: 4px; }
+.chest-card .new { font-size: .7rem; text-transform: uppercase; letter-spacing: .04em; color: var(--accent); }
+.gardien-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; margin-top: 12px; }
+.gardien-card { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px; padding: 14px 10px; border-radius: 14px; background: var(--surface); border: 1px solid var(--line); }
+.gardien-card img, .gardien-card .gc-ico { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; }
+.gardien-card .gc-ico { display: grid; place-items: center; font-size: 2.6rem; background: var(--bg-2); }
+.gardien-card.locked img { filter: brightness(0) opacity(.35); }
+.gardien-card.locked b { color: var(--muted); }
