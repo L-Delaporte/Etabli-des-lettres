@@ -533,11 +533,14 @@
   const speedPref = () => { const v = Number(pref('lettres_dictee_vitesse', '1')); return v >= 0.7 && v <= 1.3 ? v : 1; };
   const wordCount = d => DX.tokenize(DX.parse(d.text).plain).filter(t => !/^[.,;:!?…]$/.test(t)).length;
   /** Famille d'une cause de faute (couleur) : taxonomie des exercices, sinon causes propres aux dictées. */
-  function causeInfo(tag) {
-    const T = window.LETTRES_TAXONOMY[tag];
-    if (T) return { label: T.label, family: T.family, astuce: T.astuce, tip: null };
-    const c = DX.CAUSES[tag] || DX.CAUSES['dict.usage'];
-    return { label: c.label, family: c.family, astuce: c.astuce || null, tip: c.tip };
+  const causeInfo = tag => DX.helpFor(tag);
+  /** Carte d'aide propre aux dictées (majuscule, ponctuation, mot oublié…), au format des cartes astuces. */
+  function causeCard(card) {
+    return h('div', { class: 'tip' },
+      h('div', { class: 'tip-head' }, h('span', { class: 'badge', 'aria-hidden': 'true', text: '💡' }),
+        h('div', {}, h('div', { class: 'k', text: `Astuce de dictée · ${card.title}` }), h('div', { class: 'h', text: card.test }))),
+      h('p', { class: 'why' }, h('b', { text: 'Pourquoi ? ' }), card.why),
+      h('div', { class: 'trap' }, '⚠️ ', h('b', { text: 'Piège : ' }), card.trap));
   }
   const famClass = f => ({ homophone: 'homo', accord: 'acc', conjugaison: 'conj', usage: 'usage', accent: 'accent', ponct: 'ponct', mot: 'mot', vocabulaire: 'voc', grammaire: 'gram', lecture: 'lire' }[f] || 'usage');
 
@@ -696,7 +699,7 @@
           : `Tu as écrit « ${e.given} » : il fallait « ${e.ref} ».`;
       detail.replaceChildren(h('div', { class: `dx-fault fam-line-${famClass(c.family)}` },
         h('b', { text: c.label }), h('p', { text: what }), c.tip ? h('p', { class: 'small', text: c.tip }) : null),
-      ...(c.astuce && window.LETTRES_ASTUCES[c.astuce] ? [astuceCard(c.astuce)] : []));
+      ...[c.astuce && window.LETTRES_ASTUCES[c.astuce] ? astuceCard(c.astuce) : (c.card ? causeCard(c.card) : null)].filter(Boolean));
     };
     // Copie corrigée : mots justes tels quels, fautes colorées par cause (clic : explication)
     const words = [];
@@ -727,7 +730,7 @@
           return h('li', {}, h('span', { class: `bar fam-${famClass(c.family)}` }), h('span', { text: c.label }), h('b', { text: String(n) }));
         })),
         main ? h('p', {}, h('b', { text: 'Ta faute principale : ' }), `${main.label.toLowerCase()}. `,
-          main.astuce && window.LETTRES_ASTUCES[main.astuce] ? `Relis la carte astuce « ${window.LETTRES_ASTUCES[main.astuce].title} » : elle est juste en dessous quand tu cliques sur une faute.` : (main.tip || '')) : null)
+          main.astuce && window.LETTRES_ASTUCES[main.astuce] ? `Relis la carte astuce « ${window.LETTRES_ASTUCES[main.astuce].title} » : elle s'affiche quand tu cliques sur une faute.` : (main.card ? `Clique sur une faute pour voir l'astuce « ${main.card.title} ».` : (main.tip || ''))) : null)
       : h('p', { class: 'feedback ok', text: 'Aucune faute : bravo, copie parfaite !' });
     const score = rec.score;
     setScreen('route', h('div', { class: 'ex dictee' },

@@ -35,7 +35,7 @@ const tagsOf = (src, copy) => D.correct(src, copy).entries.filter(e => !e.ok).ma
 // Causes de fautes
 const SRC = 'Le chevalier {a|homo.a-a} rejoint la forêt. Les enfants {chantent|acc.sujet-verbe} et la fée sourit, parce que tout va bien.';
 check(tagsOf(SRC, 'Le chevalier à rejoint la forêt. Les enfants chantent et la fée sourit, parce que tout va bien.')[0] === 'homo.a-a', 'a / à : homophone');
-check(tagsOf(SRC, 'Le chevalier a rejoint la foret. Les enfants chantent et la fée sourit, parce que tout va bien.')[0] === 'dict.accent', 'forêt sans accent : accent');
+check(tagsOf(SRC, 'Le chevalier a rejoint la foret. Les enfants chantent et la fée sourit, parce que tout va bien.')[0] === 'us.accent', 'forêt sans accent : accent');
 check(tagsOf(SRC, 'Le chevalier a rejoint la forêt. Les enfants chante et la fée sourit, parce que tout va bien.')[0] === 'acc.sujet-verbe', 'chante : annotation d\'accord');
 check(tagsOf(SRC, 'Le chevalier a rejoint la forêt. Les enfants chantent est la fée sourit, parce que tout va bien.')[0] === 'homo.et-est', 'et / est reconnu sans annotation');
 check(tagsOf(SRC, 'Le chevalier a rejoint la forêt. Les enfants chantent et la fée sourit, par ce que tout va bien.')[0] === 'dict.coupure', 'par ce que : mots coupés');
@@ -44,7 +44,29 @@ check(tagsOf(SRC, 'le chevalier a rejoint la forêt. Les enfants chantent et la 
 check(tagsOf(SRC, 'Le chevalier a rejoint la forêt. Les enfants chantent et la fée, parce que tout va bien.').includes('dict.oubli'), 'mot oublié');
 check(tagsOf('Ils vont chanter demain.', 'Ils vont chanté demain.')[0] === 'conj.e-er', 'chanter / chanté : é ou er');
 check(tagsOf('Les grandes maisons.', 'Les grande maisons.')[0] === 'dict.accord', 'grande : accord deviné');
-check(tagsOf('Une jolie colline.', 'Une jolie coline.')[0] === 'dict.double', 'coline : lettre double');
+check(tagsOf('Une jolie colline.', 'Une jolie coline.')[0] === 'us.double', 'coline : lettre double');
+// Chaque faute reçoit l'astuce qui l'explique
+check(tagsOf('Il se lave.', 'Il ce lave.')[0] === 'homo.ce-se', 'ce / se : carte ce / se (et non ou / où)');
+check(tagsOf('Ils ont faim.', 'Ils on faim.')[0] === 'homo.on-ont', 'on / ont : carte on / ont (et non son / sont)');
+check(tagsOf('Où vas-tu ?', 'Ou vas-tu ?')[0] === 'homo.ou-ou', 'ou / où');
+check(tagsOf("Il l'a vue.", "Il la vue.")[0] === "homo.la-la", "la pour l'a : sosie, pas mots collés");
+check(tagsOf("Il part sans bruit.", "Il part s'en bruit.")[0] === "homo.sans-sen", "s'en pour sans : sosie, pas mot coupé");
+check(tagsOf("Il est venu plus tôt.", "Il est venu plutôt.")[0] === "homo.plus-tot", "plutôt pour plus tôt");
+check(tagsOf("Les {jolies|acc.adjectif} fleurs.", "Les jollies fleurs.")[0] === "us.double", "faute dans le radical d'un mot annoté : pas l'astuce d'accord");
+check(tagsOf("Les {jolies|acc.adjectif} fleurs.", "Les jolie fleurs.")[0] === "acc.adjectif", "faute dans la terminaison : astuce d'accord");
+check(tagsOf('Le chat dort.', 'Le cha dort.')[0] === 'us.muette', 'cha : lettre muette');
+check(tagsOf('Une ambulance passe.', 'Une anbulance passe.')[0] === 'us.m-mbp', 'anbulance : m devant b');
+check(tagsOf('Un bateau passe.', 'Un batau passe.')[0] === 'us.o-au-eau', 'batau : o, au, eau');
+check(tagsOf('Il a {chanté|dict.e-er} fort.', 'Il a chante fort.')[0] === 'conj.e-er', 'chante pour chanté annoté : é, er');
+// Toute étiquette possible a une aide : carte astuce existante ou carte de dictée complète
+{
+  const tags = Object.keys(D.CAUSES).concat(Object.keys(W.LETTRES_TAXONOMY));
+  tags.forEach(t => {
+    const hlp = D.helpFor(t);
+    const ok = (hlp.astuce && W.LETTRES_ASTUCES[hlp.astuce]) || (hlp.card && hlp.card.title && hlp.card.test && hlp.card.why && hlp.card.trap);
+    check(ok, `aide pour ${t}`);
+  });
+}
 check(tagsOf('Il regarde le paysage.', 'Il regarde le péizage.')[0] === 'dict.usage', 'péizage : orthographe du mot');
 {
   const r = D.correct(SRC, 'Le chevalier a rejoint la forêt. Les enfants chantent et la fée sourit, parce que tout va bien.');
