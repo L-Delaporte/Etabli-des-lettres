@@ -1,0 +1,73 @@
+#!/usr/bin/env node
+/** Librairie : catalogue bien formé, fiches complètes, recommandations valides, étagère normalisée à l'import. */
+const assert = require('assert');
+const { loadSite } = require('./load');
+
+let n = 0;
+const check = (cond, msg) => { n++; assert.ok(cond, msg); };
+
+const W = loadSite();
+const S = W.LettresStorage;
+const L = W.LETTRES_LIVRES || [];
+const genres = new Set((W.LETTRES_GENRES || []).map(g => g.id));
+const niveaux = new Set((W.LETTRES_NIVEAUX || []).map(x => x.id));
+const ids = new Set();
+const str = (v, min, max) => typeof v === 'string' && v.trim().length >= min && v.length <= max;
+
+check(L.length >= 10, 'au moins 10 livres au catalogue');
+L.forEach(b => {
+  const k = b.id;
+  check(S.isSafeId(k) && /^[a-z0-9-]+$/.test(k), `${k} : identifiant`);
+  check(!ids.has(k), `${k} : identifiant en double`);
+  ids.add(k);
+  check(str(b.titre, 2, 90) && str(b.auteur, 2, 60) && str(b.pays, 2, 30), `${k} : titre, auteur, pays`);
+  check(/^1[5-9]\d\d$|^20[0-2]\d$/.test(b.annee), `${k} : année`);
+  check(Number.isInteger(b.age) && b.age >= 7 && b.age <= 18, `${k} : âge`);
+  check(niveaux.has(b.niveau), `${k} : niveau`);
+  check(b.heures > 0 && b.heures <= 40, `${k} : durée`);
+  check(Array.isArray(b.genres) && b.genres.length >= 1 && b.genres.every(g => genres.has(g)), `${k} : genres`);
+  check(['public', 'protege'].includes(b.droits), `${k} : droits`);
+  check(Number.isInteger(b.couleur) && b.couleur >= 1 && b.couleur <= 8, `${k} : couleur`);
+  check(str(b.pitch, 60, 300), `${k} : « pourquoi le lire » de 60 à 300 caractères`);
+  // Œuvre protégée : on la présente, on ne la cite pas
+  if (b.droits === 'protege' && b.fiche) check(!b.fiche.apres.passage, `${k} : pas de passage cité d'une œuvre protégée`);
+});
+
+L.filter(b => b.fiche).forEach(b => {
+  const f = b.fiche;
+  const k = b.id;
+  check(Array.isArray(f.auteur) && f.auteur.length >= 2 && f.auteur.every(p => str(p, 40, 500)), `${k} : l'auteur et le livre`);
+  check(str(f.avant.resume, 60, 400), `${k} : résumé sans rien dévoiler`);
+  check(f.avant.conseils.length >= 2 && f.avant.conseils.every(c => str(c, 20, 240)), `${k} : conseils pour démarrer`);
+  check(f.avant.personnages.length >= 2 && f.avant.personnages.every(p => str(p.nom, 2, 40) && str(p.alias, 3, 80) && str(p.role, 10, 200)), `${k} : personnages`);
+  check(f.pendant.length >= 1 && f.pendant.every(p => str(p.partie, 3, 40) && str(p.reperes, 30, 400)), `${k} : repères de lecture`);
+  check(f.apres.questions.length >= 2, `${k} : questions de réflexion`);
+  [...f.apres.aime, ...f.apres.pasaime].forEach(r => {
+    check(ids.has(r.id) || L.some(o => o.id === r.id), `${k} : recommandation ${r.id} absente du catalogue`);
+    check(r.id !== k, `${k} : se recommande lui-même`);
+    check(str(r.pourquoi, 20, 200), `${k} : recommandation ${r.id} sans explication`);
+  });
+  check(f.apres.aime.length >= 2 && f.apres.pasaime.length >= 2, `${k} : 2 recommandations « aimé » et 2 « pas pour moi »`);
+  check(f.quiz.length >= 3 && f.quiz.every(q => str(q.q, 10, 160) && q.choix.length === 4 && new Set(q.choix).size === 4
+    && Number.isInteger(q.ok) && q.ok >= 0 && q.ok < 4), `${k} : quiz (4 choix distincts, une bonne réponse)`);
+  check(f.carte && str(f.carte.nom, 2, 60) && /^\d{4}-\d{4}$|^né en \d{4}$/.test(f.carte.dates) && str(f.carte.fait, 30, 220), `${k} : carte d'auteur`);
+});
+
+// Étagère : un fichier importé fabriqué est nettoyé
+{
+  S.reset();
+  const long = 'x'.repeat(5000);
+  S.save({ livres: {
+    'vingt-mille-lieues': { statut: 'lu', note: 9, avis: long, citation: long, jour: '2026-12-01', partie: 99, quiz: true },
+    'ile-tresor': { statut: 'volé', note: 3 },
+    '__proto__': { statut: 'lu' },
+    'hobbit': 'lu'
+  } });
+  const d = S.load();
+  const v = d.livres['vingt-mille-lieues'];
+  check(v && v.statut === 'lu' && v.note === 5 && v.avis.length === S.AVIS_MAX && v.citation.length === S.CITATION_MAX && v.partie === 20 && v.quiz === true, 'étagère : valeurs bornées');
+  check(!d.livres['ile-tresor'] && !d.livres.hobbit && !Object.prototype.hasOwnProperty.call(d.livres, '__proto__'), 'étagère : entrées invalides ignorées');
+  check(JSON.stringify(S.defaults().livres) === '{}', 'étagère vide par défaut');
+}
+
+console.log(`✔ Librairie : ${L.length} livres, ${L.filter(b => b.fiche).length} fiche(s) complète(s) (${n} vérifications)`);

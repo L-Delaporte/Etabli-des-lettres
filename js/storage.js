@@ -26,11 +26,15 @@ window.LettresStorage = {
       quests: { done: 0 },
       stats: { answers: 0, good: 0 },
       dictees: {}, // { id: { best: % de mots justes, attempts, last: jour } }
-      style: { cadre: '', palette: '' } // cadre et palette choisis parmi ceux gagnés (js/data/cosmetics.js)
+      style: { cadre: '', palette: '' }, // cadre et palette choisis parmi ceux gagnés (js/data/cosmetics.js)
+      // Mon étagère : { id du livre : { statut: envie | encours | lu, note 0-5, avis, citation, jour, partie, quiz } }
+      livres: {}
     };
   },
 
   SEEN_MAX: 80,
+  AVIS_MAX: 600,
+  CITATION_MAX: 240,
   emptyTerre() {
     return {
       validatedTiers: [],
@@ -119,6 +123,22 @@ window.LettresStorage = {
     if (isObj(data.style)) {
       out.style.cadre = this.isSafeId(data.style.cadre) ? data.style.cadre : '';
       out.style.palette = this.isSafeId(data.style.palette) ? data.style.palette : '';
+    }
+    if (isObj(data.livres)) {
+      const text = (v, max) => (typeof v === 'string' ? v.replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, '').slice(0, max) : '');
+      Object.keys(data.livres).filter(k => this.isSafeId(k)).slice(0, 300).forEach(k => {
+        const b = data.livres[k];
+        if (!isObj(b) || !['envie', 'encours', 'lu'].includes(b.statut)) return;
+        out.livres[k] = {
+          statut: b.statut,
+          note: Math.round(Math.min(5, num(b.note))),
+          avis: text(b.avis, this.AVIS_MAX),
+          citation: text(b.citation, this.CITATION_MAX),
+          jour: isDay(b.jour) ? b.jour : '',
+          partie: Math.round(Math.min(20, num(b.partie))),
+          quiz: b.quiz === true
+        };
+      });
     }
     if (isObj(data.stats)) {
       out.stats.answers = num(data.stats.answers);

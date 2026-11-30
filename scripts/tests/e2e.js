@@ -305,13 +305,46 @@ const nextQ = `document.querySelector('.ex-actions .btn').click(), true`;
     return await ev('navigator.serviceWorker.getRegistration().then(r => r.scope)');
   });
 
+  await step('Librairie : catalogue, filtres, fiche, étagère, avis et quiz du lecteur', async () => {
+    await ev(`location.hash = '#/livres'`);
+    await waitFor('document.querySelectorAll(".book-grid .book-tile").length >= 10');
+    const all = await ev('document.querySelectorAll(".book-grid:last-of-type .book-tile").length');
+    await ev(`[...document.querySelectorAll('.filter-row button')].find(b => /Théâtre/.test(b.textContent)).click(), true`); await sleep(100);
+    const theatre = await ev('document.querySelectorAll(".book-grid:last-of-type .book-tile").length');
+    if (!(theatre >= 1 && theatre < all)) throw new Error(`filtre Théâtre : ${theatre} sur ${all}`);
+    await ev(`location.hash = '#/livre/vingt-mille-lieues'`);
+    await waitFor('document.querySelectorAll(".steps button").length === 4');
+    await ev(`[...document.querySelectorAll('.steps button')][1].click(), true`);
+    await waitFor('document.querySelectorAll(".person").length >= 2');
+    await ev(`[...document.querySelectorAll('.shelf-btns button')].find(b => /Lu/.test(b.textContent)).click(), true`);
+    await waitFor('!!document.querySelector(".review-card") && !!document.querySelector(".quiz")');
+    await ev(`document.querySelectorAll('.star-btn')[3].click(); document.querySelector('.review-card textarea').value = 'Le Nautilus est fascinant.'; [...document.querySelectorAll('.review-card button')].pop().click(), true`);
+    // Quiz : on clique la bonne réponse de chaque question (les choix sont mélangés à l'affichage)
+    await ev(`(() => { const L = LETTRES_LIVRES.find(b => b.id === 'vingt-mille-lieues').fiche.quiz;
+      document.querySelectorAll('.quiz-q').forEach((q, i) => [...q.querySelectorAll('button')].find(b => b.textContent === L[i].choix[L[i].ok]).click()); return true; })()`);
+    await waitFor('LettresStorage.load().livres["vingt-mille-lieues"].quiz === true');
+    const b = await ev('LettresStorage.load().livres["vingt-mille-lieues"]');
+    if (b.statut !== 'lu' || b.note !== 4 || !/Nautilus/.test(b.avis)) throw new Error('étagère : ' + JSON.stringify(b));
+    await ev(`location.hash = '#/etagere'`);
+    await waitFor('!!document.querySelector(".author-card") && document.querySelectorAll(".cent.has").length === 1');
+    await shot('08-etagere');
+  });
+
   await step('Mobile (390 px) et sombre : pas de débordement, barre d\'onglets en bas', async () => {
     await send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-color-scheme', value: 'dark' }] });
-    for (const r of ['#/', '#/rayon/homophones', '#/terre/homo-1', '#/carnet', '#/astuces', '#/reglages']) {
+    // Rien ne sort de l'écran ni de sa carte (ex. : un mot long dans un bouton de réponse)
+    const overflow = `(() => { const W = document.documentElement.clientWidth; return [...document.querySelectorAll('main *')].filter(e => {
+      const r = e.getBoundingClientRect(); if (!r.width || e.closest('.steps')) return false; if (r.right > W + 1) return true;
+      const c = e.parentElement && e.parentElement.closest('.card'); return !!c && r.right > c.getBoundingClientRect().right + 1;
+    }).slice(0, 3).map(e => e.tagName + '.' + e.className + ' « ' + e.textContent.trim().slice(0, 30) + ' »'); })()`;
+    await ev(`LettresStorage.update(d => { d.routes.vocabulaire = Math.max(d.routes.vocabulaire || 0, 400); return d; }), true`);
+    for (const r of ['#/', '#/rayon/homophones', '#/terre/homo-1', '#/terre/voc-2', '#/carnet', '#/astuces', '#/reglages', '#/livres', '#/livre/vingt-mille-lieues', '#/etagere']) {
       await send('Emulation.setDeviceMetricsOverride', { width: 390, height: 844, deviceScaleFactor: 1, mobile: true });
-      await ev(`location.hash = '${r}'`); await sleep(200);
+      await ev(`location.hash = '${r}'`); await sleep(r.startsWith('#/terre') ? 1500 : 300);
       const w = await ev('document.documentElement.scrollWidth');
       if (w > 390) throw new Error(`${r} déborde : ${w}px`);
+      const bad = await ev(overflow);
+      if (bad.length) throw new Error(`${r} : ${bad.join(' ; ')}`);
     }
     const navTop = await ev('Math.round(document.querySelector("nav.tabs").getBoundingClientRect().top)');
     if (navTop < 700) throw new Error('barre d\'onglets pas en bas : ' + navTop);

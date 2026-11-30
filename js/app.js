@@ -44,7 +44,7 @@
     return window.LETTRES_INTERESTS.find(x => x.id === id);
   }
   function setScreen(nav, ...nodes) {
-    app.replaceChildren(...nodes);
+    app.replaceChildren(...nodes.filter(Boolean));
     document.querySelectorAll('nav.tabs a').forEach(a => {
       if (a.dataset.nav === nav) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
     });
@@ -205,7 +205,7 @@
         h('div', { class: 'eyebrow', text: 'Votre librairie d\'écriture' }),
         h('h1', {}, 'Écrire sans fautes,', h('br'), 'lire avec plaisir.'),
         h('p', { class: 'lead' }, 'Des routes à parcourir pour ne plus confondre ', h('em', { text: 'a' }), ' et ', h('em', { text: 'à' }),
-          ', des astuces à collectionner, et bientôt des centaines de livres choisis pour donner envie de lire.'),
+          ', des astuces à collectionner, et une librairie de livres choisis pour donner envie de lire.'),
         h('div', { class: 'hero-actions' },
           h('a', { class: 'btn primary', href: `#/terre/${last}`, text: d.stats.answers ? 'Reprendre ma route' : 'Commencer' }),
           h('a', { class: 'btn', href: '#/rayon/homophones', text: 'Voir la route des Sosies' }))),
@@ -235,7 +235,9 @@
     setScreen('accueil', hero,
       h('div', { class: 'section-head' }, h('h2', { text: 'Les rayons' })), rayons,
       h('div', { class: 'section-head' }, h('h2', { text: 'Mes points à travailler' }), h('a', { class: 'small', href: '#/carnet', text: 'Tout le carnet →' })),
-      h('div', { class: 'gaps' }, gapCards(3)));
+      h('div', { class: 'gaps' }, gapCards(3)),
+      LIVRES().length ? h('div', { class: 'section-head' }, h('h2', { text: 'En vitrine à la librairie' }), h('a', { class: 'small', href: '#/livres', text: 'Tous les livres →' })) : null,
+      LIVRES().length ? h('div', { class: 'book-grid vitrine' }, LIVRES().filter(b => b.fiche).concat(LIVRES().filter(b => !b.fiche)).slice(0, 6).map(b => bookTile(b))) : null);
   }
 
   // ---------------------------------------------------------------------------------------------
@@ -1055,6 +1057,302 @@
   }
 
   // ---------------------------------------------------------------------------------------------
+  // La librairie : catalogue, fiche d'une œuvre, mon étagère
+  // ---------------------------------------------------------------------------------------------
+  const LIVRES = () => window.LETTRES_LIVRES || [];
+  const livreById = id => LIVRES().find(b => b.id === id);
+  const genreOf = id => (window.LETTRES_GENRES || []).find(g => g.id === id);
+  const niveauLabel = id => ((window.LETTRES_NIVEAUX || []).find(n => n.id === id) || {}).label || '';
+  const STATUTS = { envie: '🔖 À lire', encours: '📖 En cours', lu: '✅ Lu' };
+  const siecle = b => Math.floor((parseInt(b.annee, 10) - 1) / 100) + 1;
+  const romain = n => ({ 16: 'XVIe', 17: 'XVIIe', 18: 'XVIIIe', 19: 'XIXe', 20: 'XXe', 21: 'XXIe' })[n] || `${n}e`;
+  // Centres d'intérêt de l'élève → genres de la librairie (pour « Choisis pour toi »)
+  const INTEREST_GENRES = { espace: 'sciences', inventions: 'sciences', animaux: 'nature', oceans: 'aventure', aventure: 'aventure',
+    voyages: 'voyages', mystere: 'mystere', mythes: 'imaginaire', sport: 'amitie', cuisine: 'humour' };
+  const livresFilter = { age: '', genre: '', niveau: '' };
+
+  /** Couverture dessinée (aucune image d'édition) : auteur, emoji, titre. */
+  function bookCover(b, big) {
+    return h('div', { class: `book-cover cov-${b.couleur || 1}${big ? ' big' : ''}`, 'aria-hidden': 'true' },
+      h('span', { class: 'bc-a', text: b.auteur }),
+      h('span', { class: 'bc-e', text: b.emoji || '📖' }),
+      h('span', { class: 'bc-t', text: b.titre }));
+  }
+  function bookTile(b, extra) {
+    const mine = S.load().livres[b.id];
+    return h('a', { class: 'book-tile', href: `#/livre/${b.id}` },
+      bookCover(b),
+      h('div', { class: 'bt-t', text: b.titre }),
+      h('div', { class: 'bt-a', text: b.auteur }),
+      extra || (mine ? h('div', { class: 'bt-s', text: STATUTS[mine.statut] }) : h('div', { class: 'bt-s muted', text: `dès ${b.age} ans` })));
+  }
+  function setLivre(id, fn) {
+    S.update(d => {
+      const cur = d.livres[id] || { statut: 'envie', note: 0, avis: '', citation: '', jour: '', partie: 0, quiz: false };
+      const next = fn(cur);
+      if (next) d.livres[id] = next; else delete d.livres[id];
+      return d;
+    });
+  }
+
+  function renderLivres() {
+    const d = S.load();
+    const all = LIVRES();
+    const mine = Object.keys(d.livres).filter(livreById);
+    const wanted = new Set((d.user.interests || []).map(i => INTEREST_GENRES[i]).filter(Boolean));
+    const pourToi = all.filter(b => b.genres.some(g => wanted.has(g)) && !d.livres[b.id]).slice(0, 6);
+
+    const grid = h('div', { class: 'book-grid' });
+    const count = h('p', { class: 'small muted', role: 'status' });
+    function draw() {
+      const f = livresFilter;
+      const list = all.filter(b => (!f.genre || b.genres.includes(f.genre)) && (!f.niveau || b.niveau === f.niveau)
+        && (!f.age || (f.age === '8' ? b.age <= 10 : f.age === '11' ? b.age >= 10 && b.age <= 12 : b.age >= 12)));
+      grid.replaceChildren(...(list.length ? list.map(b => bookTile(b)) : [h('div', { class: 'card empty', text: 'Aucun livre pour ces critères. Essaie d\'en retirer un.' })]));
+      count.textContent = `${plural(list.length, 'livre')} sur ${all.length}`;
+    }
+    function chipRow(label, key, options) {
+      const row = h('div', { class: 'filter-row' }, h('span', { class: 'fl', text: label }));
+      const btns = [['', 'Tous'], ...options].map(([v, txt]) => h('button', { class: 'chip-toggle sm', type: 'button', 'aria-pressed': String(livresFilter[key] === v), text: txt,
+        onclick: () => { livresFilter[key] = v; btns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === v))); draw(); } }));
+      btns.forEach((b, i) => { b.dataset.v = i ? options[i - 1][0] : ''; });
+      row.append(...btns);
+      return row;
+    }
+    draw();
+
+    setScreen('livres',
+      h('div', { class: 'lib-top' },
+        h('div', {}, h('div', { class: 'eyebrow', text: 'La librairie' }), h('h1', { text: 'Des livres qui donnent envie de lire' }),
+          h('p', { class: 'lead muted', text: 'Des œuvres choisies pour leur écriture et le plaisir qu\'elles donnent. Pour chacune : l\'auteur et l\'histoire du livre, de quoi bien démarrer sans rien dévoiler, puis des idées pour la suite.' })),
+        h('a', { class: 'btn', href: '#/etagere', text: `📚 Mon étagère${mine.length ? ` (${mine.length})` : ''}` })),
+      pourToi.length ? h('div', { class: 'section-head' }, h('h2', { text: 'Choisis pour toi' }), h('span', { class: 'small muted', text: 'd\'après tes centres d\'intérêt' })) : null,
+      pourToi.length ? h('div', { class: 'book-grid' }, pourToi.map(b => bookTile(b))) : null,
+      h('div', { class: 'section-head' }, h('h2', { text: 'Tous les livres' }), count),
+      h('div', { class: 'card filters' },
+        chipRow('Âge', 'age', [['8', '8 à 10 ans'], ['11', '10 à 12 ans'], ['13', '12 ans et plus']]),
+        chipRow('Envie', 'genre', (window.LETTRES_GENRES || []).map(g => [g.id, `${g.emoji} ${g.label}`])),
+        chipRow('Difficulté', 'niveau', (window.LETTRES_NIVEAUX || []).map(n => [n.id, n.label]))),
+      grid);
+  }
+
+  function renderLivre(id) {
+    const b = livreById(id);
+    const d = S.load();
+    const mine = d.livres[id];
+    const f = b.fiche;
+    const statusBtns = h('div', { class: 'shelf-btns' }, Object.entries(STATUTS).map(([k, label]) =>
+      h('button', { class: 'btn' + (mine && mine.statut === k ? ' primary' : ''), type: 'button', 'aria-pressed': String(!!mine && mine.statut === k), text: label,
+        onclick: () => {
+          const was = mine && mine.statut;
+          setLivre(id, cur => (was === k ? null : { ...cur, statut: k, jour: k === 'lu' ? E.today() : cur.jour }));
+          toast(was === k ? 'Retiré de ton étagère.' : k === 'lu' ? 'Bravo ! Donne ton avis plus bas.' : 'Rangé sur ton étagère.');
+          renderLivre(id);
+        } })));
+
+    const head = h('div', { class: 'work' },
+      bookCover(b, true),
+      h('div', {},
+        h('div', { class: 'eyebrow', text: b.genres.map(g => (genreOf(g) || {}).label).filter(Boolean).join(' · ') }),
+        h('h1', { class: 'work-title', text: b.titre }),
+        h('p', { class: 'work-author', text: `${b.auteur} · ${b.pays}` }),
+        h('p', { class: 'lead', text: b.pitch }),
+        h('div', { class: 'facts' },
+          h('div', { class: 'fact' }, h('small', { text: 'Âge' }), h('b', { text: `dès ${b.age} ans` })),
+          h('div', { class: 'fact' }, h('small', { text: 'Difficulté' }), h('b', { text: niveauLabel(b.niveau) })),
+          h('div', { class: 'fact' }, h('small', { text: 'Lecture' }), h('b', { text: `≈ ${b.heures} h` })),
+          h('div', { class: 'fact' }, h('small', { text: 'Parution' }), h('b', { text: b.annee }))),
+        statusBtns,
+        h('p', { class: 'small muted', text: b.droits === 'public'
+          ? 'Ce livre appartient au domaine public : on le trouve gratuitement en bibliothèque et en ligne.'
+          : 'Ce livre est encore protégé par le droit d\'auteur : emprunte-le en bibliothèque ou au CDI.' })));
+
+    const review = mine && mine.statut === 'lu' ? reviewCard(b, mine) : null;
+
+    if (!f) {
+      setScreen('livres', head, review,
+        h('div', { class: 'card mt' }, h('h3', { text: 'Fiche complète en préparation' }),
+          h('p', { class: 'muted', text: 'Bientôt : qui était l\'auteur et pourquoi il a écrit ce livre, les personnages du début, des conseils pour bien démarrer, puis des questions et des idées de lectures pour la suite.' })),
+        h('p', { class: 'center mt' }, h('a', { class: 'small', href: '#/livres', text: '← Toute la librairie' })));
+      return;
+    }
+
+    // Les quatre temps de la fiche
+    const panes = [
+      ['auteur', 'L\'auteur et le livre', () => h('div', {}, f.auteur.map((p, i) => h('p', { class: i ? '' : 'dropcap', text: p })))],
+      ['avant', 'Avant de lire', () => h('div', {},
+        h('p', {}, h('b', { text: 'Sans rien dévoiler : ' }), f.avant.resume),
+        h('h3', { class: 'mt', text: 'Pour bien démarrer' }),
+        h('ul', { class: 'tips-list' }, f.avant.conseils.map(c => h('li', { text: c }))),
+        h('h3', { class: 'mt', text: 'Les personnages du début' }),
+        h('div', { class: 'people' }, f.avant.personnages.map(p => h('div', { class: 'person' },
+          h('div', { class: 'pic', 'aria-hidden': 'true', text: p.emoji || '👤' }),
+          h('div', { class: 'bd' }, h('div', { class: 'nm', text: p.nom }), h('div', { class: 'al', text: p.alias }), p.role)))),
+        f.avant.glossaire && f.avant.glossaire.length ? h('div', {}, h('h3', { class: 'mt', text: 'Les mots à connaître' }),
+          h('dl', { class: 'glossary' }, f.avant.glossaire.flatMap(g => [h('dt', { text: g.mot }), h('dd', { text: g.def })]))) : null)],
+      ['pendant', 'Pendant', () => {
+        const box = h('div');
+        const draw = () => {
+          const at = (S.load().livres[id] || {}).partie || 0;
+          box.replaceChildren(
+            h('p', { class: 'muted', text: 'Les repères ne parlent que de ce que tu as déjà lu. Indique où tu en es pour voir la suite.' }),
+            ...f.pendant.slice(0, Math.max(1, at)).map(p => h('div', { class: 'part' }, h('b', { text: p.partie }), h('p', { text: p.reperes }))),
+            h('div', { class: 'chips mt' }, f.pendant.map((p, i) => h('button', { class: 'chip-toggle sm', type: 'button', 'aria-pressed': String(at === i + 1),
+              text: i + 1 < f.pendant.length ? `J'ai lu la ${p.partie.toLowerCase()}` : 'J\'ai tout lu',
+              onclick: () => { setLivre(id, cur => ({ ...cur, statut: i + 1 === f.pendant.length ? 'lu' : (cur.statut === 'lu' ? 'lu' : 'encours'), partie: i + 2 > f.pendant.length ? f.pendant.length : i + 2, jour: i + 1 === f.pendant.length && !cur.jour ? E.today() : cur.jour })); renderLivre(id); selectPane('pendant'); } }))));
+        };
+        draw();
+        return box;
+      }],
+      ['apres', 'Après', () => h('div', {},
+        h('h3', { text: 'Pour réfléchir' }),
+        h('ul', { class: 'tips-list' }, f.apres.questions.map(q => h('li', { text: q }))),
+        f.apres.passage ? h('blockquote', { class: 'passage-quote' }, h('p', { class: 'pq', text: `« ${f.apres.passage.texte} »` }), h('p', { class: 'small muted', text: f.apres.passage.sens })) : null,
+        h('div', { class: 'recos mt' },
+          recoCol('❤️ Je l\'ai aimé', f.apres.aime),
+          recoCol('🙅 Pas pour moi', f.apres.pasaime)),
+        quizBox(b))]
+    ];
+    const tabs = h('div', { class: 'steps', role: 'tablist' });
+    const box = h('div', { class: 'card pane-box', role: 'tabpanel' });
+    function selectPane(key) {
+      const p = panes.find(x => x[0] === key) || panes[0];
+      tabs.querySelectorAll('button').forEach(t => t.setAttribute('aria-selected', String(t.dataset.k === p[0])));
+      box.replaceChildren(p[2]());
+    }
+    panes.forEach(([k, label]) => {
+      const t = h('button', { type: 'button', role: 'tab', text: label, onclick: () => selectPane(k) });
+      t.dataset.k = k;
+      tabs.appendChild(t);
+    });
+    setScreen('livres', head, review, tabs, box,
+      h('p', { class: 'center mt' }, h('a', { class: 'small', href: '#/livres', text: '← Toute la librairie' })));
+    selectPane(mine && mine.statut === 'lu' ? 'apres' : mine && mine.statut === 'encours' ? 'pendant' : 'auteur');
+  }
+  function recoCol(title, list) {
+    return h('div', { class: 'reco-col' }, h('h3', { text: title }), (list || []).map(r => {
+      const o = livreById(r.id);
+      if (!o) return null;
+      return h('a', { class: 'reco', href: `#/livre/${o.id}` }, bookCover(o),
+        h('div', {}, h('b', { text: `${o.titre} · ${o.auteur}` }), h('span', { text: r.pourquoi })));
+    }));
+  }
+  /** Mini-quiz après la lecture : trois bonnes réponses débloquent la carte d'auteur. */
+  function quizBox(b) {
+    const f = b.fiche;
+    if (!f.quiz || !f.quiz.length) return null;
+    const box = h('div', { class: 'quiz mt' });
+    const draw = () => {
+      const mine = S.load().livres[b.id];
+      if (mine && mine.quiz) { box.replaceChildren(h('h3', { text: '🃏 Carte d\'auteur débloquée' }), authorCard(b)); return; }
+      const picks = [];
+      const rows = f.quiz.map((q, qi) => {
+        // Choix mélangés à chaque essai (dans les données, la bonne réponse est souvent la première)
+        const order = q.choix.map((c, ci) => ({ ci, r: Math.random() })).sort((a, z) => a.r - z.r).map(x => x.ci);
+        const btns = order.map(ci => h('button', { class: 'choice sm', type: 'button', text: q.choix[ci], onclick: () => {
+          if (picks[qi] !== undefined) return;
+          picks[qi] = ci;
+          btns.forEach((x, k) => { x.disabled = true; if (order[k] === q.ok) x.classList.add('right'); else if (order[k] === ci) x.classList.add('wrong'); });
+          if (picks.filter(x => x !== undefined).length === f.quiz.length) {
+            const ok = f.quiz.every((qq, k) => picks[k] === qq.ok);
+            if (ok) { setLivre(b.id, cur => ({ ...cur, quiz: true, statut: 'lu', jour: cur.jour || E.today() })); toast('🃏 Carte d\'auteur débloquée !'); setTimeout(draw, 900); }
+            else box.appendChild(h('p', { class: 'mt' }, 'Presque ! ', h('button', { class: 'btn sm', type: 'button', text: 'Réessayer', onclick: draw })));
+          }
+        } }));
+        return h('div', { class: 'quiz-q' }, h('p', { text: `${qi + 1}. ${q.q}` }), h('div', { class: 'quiz-choices' }, btns));
+      });
+      box.replaceChildren(h('h3', { text: 'Le quiz du lecteur' }),
+        h('p', { class: 'small muted', text: 'Tu as fini le livre ? Trois bonnes réponses débloquent la carte de l\'auteur pour ta frise des siècles.' }), ...rows);
+    };
+    draw();
+    return box;
+  }
+  function authorCard(b) {
+    const c = b.fiche && b.fiche.carte;
+    if (!c) return null;
+    return h('div', { class: `author-card cov-${b.couleur || 1}` },
+      h('div', { class: 'ac-top', text: romain(siecle(b)) + ' siècle' }),
+      h('div', { class: 'ac-nm', text: c.nom }),
+      h('div', { class: 'ac-dt', text: c.dates }),
+      h('p', { class: 'ac-ft', text: c.fait }));
+  }
+  /** Avis de l'élève sur un livre lu : note, avis, citation préférée (gardés sur l'appareil). */
+  function reviewCard(b, mine) {
+    let note = mine.note || 0;
+    const starBtns = [1, 2, 3, 4, 5].map(n => h('button', { class: 'star-btn' + (n <= note ? ' on' : ''), type: 'button', 'aria-label': `${n} étoile${n > 1 ? 's' : ''}`, text: '★',
+      onclick: () => { note = n; starBtns.forEach((s, i) => s.classList.toggle('on', i < n)); } }));
+    const avis = h('textarea', { class: 'field', rows: '3', maxlength: String(S.AVIS_MAX), placeholder: 'Ce que tu as aimé, ce qui t\'a surpris, à qui tu le conseillerais…' });
+    avis.value = mine.avis || '';
+    const cit = h('input', { class: 'field', type: 'text', maxlength: String(S.CITATION_MAX), placeholder: 'Une phrase que tu veux garder' });
+    cit.value = mine.citation || '';
+    return h('div', { class: 'card review-card mt' },
+      h('div', { class: 'exl', 'aria-hidden': 'true' }, 'EX', h('br'), 'LIBRIS'),
+      h('div', {},
+        h('h3', { text: 'Mon avis' }),
+        h('div', { class: 'star-row', role: 'group', 'aria-label': 'Ma note' }, starBtns),
+        h('label', { class: 'small muted', text: 'Mon avis' }), avis,
+        h('label', { class: 'small muted', text: 'Ma citation préférée' }), cit,
+        h('button', { class: 'btn primary sm mt', type: 'button', text: 'Enregistrer', onclick: () => {
+          setLivre(b.id, cur => ({ ...cur, note, avis: avis.value, citation: cit.value }));
+          toast('Avis enregistré sur ton étagère.');
+        } })));
+  }
+
+  /** Badges de lecteur, calculés depuis l'étagère (aucun trophée : la lecture se déclare, elle ne se vérifie pas). */
+  function readerBadges(lus, cartes) {
+    const pays = new Set(lus.map(b => b.pays)).size;
+    const siecles = new Set(lus.map(siecle)).size;
+    const genres = new Set(lus.flatMap(b => b.genres)).size;
+    return [
+      ['📗', 'Premier livre', 'un livre lu', lus.length, 1],
+      ['🌍', 'Tour du monde', 'des livres de 5 pays', pays, 5],
+      ['⏳', 'Voyageur du temps', 'des livres de 3 siècles', siecles, 3],
+      ['🎨', 'Touche-à-tout', '5 envies différentes', genres, 5],
+      ['🃏', 'Collectionneur', '3 cartes d\'auteur', cartes, 3]
+    ].map(([ic, nm, goal, have, need]) => h('span', { class: 'bdg' + (have >= need ? '' : ' off'), title: goal },
+      h('i', { text: ic }), have >= need ? nm : `${nm} · ${Math.min(have, need)}/${need}`));
+  }
+  function renderEtagere() {
+    const d = S.load();
+    const entries = Object.entries(d.livres).map(([id, m]) => ({ b: livreById(id), m })).filter(x => x.b);
+    const by = st => entries.filter(x => x.m.statut === st);
+    const lus = by('lu').map(x => x.b);
+    const cartes = entries.filter(x => x.m.quiz && x.b.fiche && x.b.fiche.carte);
+    const shelf = (title, list) => list.length ? h('div', {},
+      h('div', { class: 'shelf-title', text: title }),
+      h('div', { class: 'shelf' }, h('div', { class: 'shelf-books' }, list.map(x => bookTile(x.b,
+        x.m.statut === 'lu' && x.m.note ? h('div', { class: 'bt-s stars-gold', text: '★'.repeat(x.m.note) + '☆'.repeat(5 - x.m.note) }) : h('div', { class: 'bt-s', text: STATUTS[x.m.statut] })))))) : null;
+    const reviews = by('lu').filter(x => x.m.avis || x.m.citation);
+    const centuries = [17, 18, 19, 20, 21];
+
+    setScreen('livres',
+      h('div', { class: 'lib-top' },
+        h('div', {}, h('div', { class: 'eyebrow', text: 'Ma bibliothèque' }), h('h1', { text: 'Mon étagère' })),
+        h('div', { class: 'kpis' },
+          h('div', { class: 'kpi' }, h('b', { text: String(by('lu').length) }), h('small', { text: 'lus' })),
+          h('div', { class: 'kpi' }, h('b', { text: String(by('encours').length) }), h('small', { text: 'en cours' })),
+          h('div', { class: 'kpi' }, h('b', { text: String(by('envie').length) }), h('small', { text: 'à lire' })))),
+      entries.length ? null : h('div', { class: 'card empty' }, 'Ton étagère est vide. Choisis un livre dans ', h('a', { href: '#/livres', text: 'la librairie' }), ' et range-le ici.'),
+      shelf('En cours', by('encours')), shelf('À lire', by('envie')), shelf('Lus', by('lu')),
+      reviews.length ? h('div', {}, h('h2', { class: 'mt', text: 'Mes avis' }), reviews.map(x => h('a', { class: 'card review-line', href: `#/livre/${x.b.id}` },
+        h('b', { class: 'serif', text: x.b.titre }), x.m.note ? h('span', { class: 'stars-gold', text: ' ' + '★'.repeat(x.m.note) }) : null,
+        x.m.avis ? h('p', { class: 'rv-avis', text: x.m.avis }) : null,
+        x.m.citation ? h('p', { class: 'rv-cit', text: `« ${x.m.citation} »` }) : null,
+        x.m.jour ? h('span', { class: 'small muted', text: `Lu le ${x.m.jour.split('-').reverse().join('/')}` }) : null))) : null,
+      h('h2', { class: 'mt', text: 'Ma frise des siècles' }),
+      h('div', { class: 'timeline' }, centuries.map(c => {
+        const auteurs = [...new Set(lus.filter(b => siecle(b) === c).map(b => b.auteur))];
+        return h('div', { class: 'cent' + (auteurs.length ? ' has' : '') }, h('b', { text: romain(c) }), auteurs.length ? auteurs.join(', ') : 'à découvrir');
+      })),
+      h('h2', { class: 'mt', text: 'Mes badges de lecteur' }),
+      h('div', { class: 'badges' }, readerBadges(lus, cartes.length)),
+      h('h2', { class: 'mt', text: 'Mes cartes d\'auteur' }),
+      cartes.length ? h('div', { class: 'author-grid' }, cartes.map(x => authorCard(x.b)))
+        : h('p', { class: 'muted', text: 'Termine le quiz du lecteur, à la fin d\'une fiche, pour gagner la carte de son auteur.' }),
+      h('p', { class: 'small muted mt', text: 'Ton étagère reste sur cet appareil. Pense à sauvegarder ta progression dans les réglages.' }));
+  }
+
+  // ---------------------------------------------------------------------------------------------
   // Premier lancement : centres d'intérêt
   // ---------------------------------------------------------------------------------------------
   function onboarding() {
@@ -1135,6 +1433,11 @@
       if (!E.isTerreOpen(arg)) { location.hash = '#/rayon/dictees'; return; }
       renderSalle(arg);
     } else if (name === 'dictee') { releaseAudio(); renderDictee(arg); }
+    else if (name === 'livres') renderLivres();
+    else if (name === 'livre') {
+      if (!livreById(arg)) { location.hash = '#/livres'; return; }
+      renderLivre(arg);
+    } else if (name === 'etagere') renderEtagere();
     else if (name === 'astuces') renderAstuces();
     else if (name === 'carnet') renderCarnet();
     else if (name === 'reglages') renderReglages();
