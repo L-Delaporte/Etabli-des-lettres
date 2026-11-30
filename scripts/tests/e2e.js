@@ -307,11 +307,17 @@ const nextQ = `document.querySelector('.ex-actions .btn').click(), true`;
 
   await step('Librairie : catalogue, filtres, fiche, étagère, avis et quiz du lecteur', async () => {
     await ev(`location.hash = '#/livres'`);
-    await waitFor('document.querySelectorAll(".book-grid .book-tile").length >= 10');
-    const all = await ev('document.querySelectorAll(".book-grid:last-of-type .book-tile").length');
+    await waitFor('document.querySelectorAll(".book-list .book-tile").length >= 60');
+    const all = await ev('document.querySelectorAll(".book-list .book-tile").length');
+    if (await ev('document.querySelectorAll(".book-rayon").length') !== 4) throw new Error('4 rayons attendus');
     await ev(`[...document.querySelectorAll('.filter-row button')].find(b => /Théâtre/.test(b.textContent)).click(), true`); await sleep(100);
-    const theatre = await ev('document.querySelectorAll(".book-grid:last-of-type .book-tile").length');
+    const theatre = await ev('document.querySelectorAll(".book-list .book-tile").length');
     if (!(theatre >= 1 && theatre < all)) throw new Error(`filtre Théâtre : ${theatre} sur ${all}`);
+    await ev(`[...document.querySelectorAll('.filter-row button')].find(b => /Théâtre/.test(b.textContent)).closest('.filter-row').querySelector('button').click(), true`);
+    await ev(`[...document.querySelectorAll('.filter-row button')].find(b => /18 ans et plus/.test(b.textContent)).click(), true`); await sleep(100);
+    const adultes = await ev(`[...document.querySelectorAll('.book-list .book-tile')].length`);
+    if (!adultes || adultes !== await ev(`LETTRES_LIVRES.filter(b => b.age >= 18).length`)) throw new Error('filtre 18 ans et plus : ' + adultes);
+    await ev(`[...document.querySelectorAll('.filter-row button')].find(b => /18 ans et plus/.test(b.textContent)).closest('.filter-row').querySelector('button').click(), true`);
     await ev(`location.hash = '#/livre/vingt-mille-lieues'`);
     await waitFor('document.querySelectorAll(".steps button").length === 4');
     await ev(`[...document.querySelectorAll('.steps button')][1].click(), true`);

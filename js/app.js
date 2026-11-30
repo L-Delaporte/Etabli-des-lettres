@@ -1064,18 +1064,27 @@
   const genreOf = id => (window.LETTRES_GENRES || []).find(g => g.id === id);
   const niveauLabel = id => ((window.LETTRES_NIVEAUX || []).find(n => n.id === id) || {}).label || '';
   const STATUTS = { envie: '🔖 À lire', encours: '📖 En cours', lu: '✅ Lu' };
-  const siecle = b => Math.floor((parseInt(b.annee, 10) - 1) / 100) + 1;
-  const romain = n => ({ 16: 'XVIe', 17: 'XVIIe', 18: 'XVIIIe', 19: 'XIXe', 20: 'XXe', 21: 'XXIe' })[n] || `${n}e`;
+  // Époque d'un livre pour la frise : Antiquité (avant 500), Moyen Âge (avant 1500), puis siècle par siècle
+  const dateOf = b => (Number.isFinite(b.date) ? b.date : parseInt(b.annee, 10));
+  const siecle = b => { const y = dateOf(b); return y < 500 ? 'antiquite' : y < 1500 ? 'moyen-age' : Math.floor((y - 1) / 100) + 1; };
+  const romain = n => ({ antiquite: 'Antiquité', 'moyen-age': 'Moyen Âge', 16: 'XVIe s.', 17: 'XVIIe s.', 18: 'XVIIIe s.', 19: 'XIXe s.', 20: 'XXe s.', 21: 'XXIe s.' })[n] || `${n}e s.`;
   // Centres d'intérêt de l'élève → genres de la librairie (pour « Choisis pour toi »)
   const INTEREST_GENRES = { espace: 'sciences', inventions: 'sciences', animaux: 'nature', oceans: 'aventure', aventure: 'aventure',
     voyages: 'voyages', mystere: 'mystere', mythes: 'imaginaire', sport: 'amitie', cuisine: 'humour' };
-  const livresFilter = { age: '', genre: '', niveau: '' };
+  const livresFilter = { rayon: '', age: '', genre: '', niveau: '' };
+  // Tranches d'âge du filtre, d'après l'âge conseillé (« dès … ans ») : [valeur, de, jusqu'à (exclu), libellé]
+  const AGE_TRANCHES = [['8', 0, 10, '8 à 10 ans'], ['10', 10, 12, '10 à 12 ans'], ['12', 12, 15, '12 à 15 ans'], ['15', 15, 18, '15 à 18 ans'], ['18', 18, 99, '18 ans et plus']];
 
-  /** Couverture dessinée (aucune image d'édition) : auteur, emoji, titre. */
+  /**
+   * Couverture : illustration originale (img/livres/<id>, jamais une couverture d'édition) avec l'auteur et
+   * le titre posés dessus ; en attendant l'illustration, couverture dessinée (dégradé et emoji).
+   */
   function bookCover(b, big) {
-    return h('div', { class: `book-cover cov-${b.couleur || 1}${big ? ' big' : ''}`, 'aria-hidden': 'true' },
+    const cls = `book-cover cov-${b.couleur || 1}${big ? ' big' : ''}${b.img ? ' has-img' : ''}`;
+    return h('div', { class: cls, 'aria-hidden': 'true' },
+      b.img ? h('img', { class: 'bc-img', src: `${b.img}${big ? '' : '-mini'}.webp`, alt: '', width: big ? '400' : '200', height: big ? '600' : '300', loading: 'lazy' }) : null,
       h('span', { class: 'bc-a', text: b.auteur }),
-      h('span', { class: 'bc-e', text: b.emoji || '📖' }),
+      b.img ? h('span', { class: 'bc-sp' }) : h('span', { class: 'bc-e', text: b.emoji || '📖' }),
       h('span', { class: 'bc-t', text: b.titre }));
   }
   function bookTile(b, extra) {
@@ -1102,13 +1111,25 @@
     const wanted = new Set((d.user.interests || []).map(i => INTEREST_GENRES[i]).filter(Boolean));
     const pourToi = all.filter(b => b.genres.some(g => wanted.has(g)) && !d.livres[b.id]).slice(0, 6);
 
-    const grid = h('div', { class: 'book-grid' });
+    const grid = h('div', { class: 'book-list' });
     const count = h('p', { class: 'small muted', role: 'status' });
     function draw() {
       const f = livresFilter;
-      const list = all.filter(b => (!f.genre || b.genres.includes(f.genre)) && (!f.niveau || b.niveau === f.niveau)
-        && (!f.age || (f.age === '8' ? b.age <= 10 : f.age === '11' ? b.age >= 10 && b.age <= 12 : b.age >= 12)));
-      grid.replaceChildren(...(list.length ? list.map(b => bookTile(b)) : [h('div', { class: 'card empty', text: 'Aucun livre pour ces critères. Essaie d\'en retirer un.' })]));
+      const tranche = AGE_TRANCHES.find(t => t[0] === f.age);
+      const list = all.filter(b => (!f.rayon || b.rayon === f.rayon)
+        && (!f.genre || b.genres.includes(f.genre)) && (!f.niveau || b.niveau === f.niveau)
+        && (!tranche || (b.age >= tranche[1] && b.age < tranche[2])));
+      if (!list.length) grid.replaceChildren(h('div', { class: 'card empty', text: 'Aucun livre pour ces critères. Essaie d\'en retirer un.' }));
+      else {
+        // Rangés par rayon, du plus ancien au plus récent dans chaque rayon
+        const byDate = (a, z) => dateOf(a) - dateOf(z);
+        grid.replaceChildren(...(window.LETTRES_RAYONS_LIVRES || []).map(r => {
+          const inR = list.filter(b => b.rayon === r.id).sort(byDate);
+          return inR.length ? h('section', { class: 'book-rayon' },
+            h('h3', { class: 'rayon-title' }, `${r.emoji} ${r.label}`, h('span', { class: 'small muted', text: ` · ${inR.length}` })),
+            h('div', { class: 'book-grid' }, inR.map(b => bookTile(b)))) : null;
+        }).filter(Boolean));
+      }
       count.textContent = `${plural(list.length, 'livre')} sur ${all.length}`;
     }
     function chipRow(label, key, options) {
@@ -1130,7 +1151,8 @@
       pourToi.length ? h('div', { class: 'book-grid' }, pourToi.map(b => bookTile(b))) : null,
       h('div', { class: 'section-head' }, h('h2', { text: 'Tous les livres' }), count),
       h('div', { class: 'card filters' },
-        chipRow('Âge', 'age', [['8', '8 à 10 ans'], ['11', '10 à 12 ans'], ['13', '12 ans et plus']]),
+        chipRow('Rayon', 'rayon', (window.LETTRES_RAYONS_LIVRES || []).map(r => [r.id, `${r.emoji} ${r.label}`])),
+        chipRow('Âge', 'age', AGE_TRANCHES.map(([v, , , label]) => [v, label])),
         chipRow('Envie', 'genre', (window.LETTRES_GENRES || []).map(g => [g.id, `${g.emoji} ${g.label}`])),
         chipRow('Difficulté', 'niveau', (window.LETTRES_NIVEAUX || []).map(n => [n.id, n.label]))),
       grid);
@@ -1271,7 +1293,7 @@
     const c = b.fiche && b.fiche.carte;
     if (!c) return null;
     return h('div', { class: `author-card cov-${b.couleur || 1}` },
-      h('div', { class: 'ac-top', text: romain(siecle(b)) + ' siècle' }),
+      h('div', { class: 'ac-top', text: romain(siecle(b)) }),
       h('div', { class: 'ac-nm', text: c.nom }),
       h('div', { class: 'ac-dt', text: c.dates }),
       h('p', { class: 'ac-ft', text: c.fait }));
@@ -1323,7 +1345,7 @@
       h('div', { class: 'shelf' }, h('div', { class: 'shelf-books' }, list.map(x => bookTile(x.b,
         x.m.statut === 'lu' && x.m.note ? h('div', { class: 'bt-s stars-gold', text: '★'.repeat(x.m.note) + '☆'.repeat(5 - x.m.note) }) : h('div', { class: 'bt-s', text: STATUTS[x.m.statut] })))))) : null;
     const reviews = by('lu').filter(x => x.m.avis || x.m.citation);
-    const centuries = [17, 18, 19, 20, 21];
+    const centuries = ['antiquite', 'moyen-age', 16, 17, 18, 19, 20, 21];
 
     setScreen('livres',
       h('div', { class: 'lib-top' },

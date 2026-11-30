@@ -1,9 +1,7 @@
 # Images à générer avec Nano Banana — L'Établi des Lettres
 
-> **Au 29/11/2026, archive « lot2-nouvelles-images » reçue : 56 nouvelles images intégrées** (les 42 autres étaient des doublons du lot 1, et les noms étaient de nouveau mélangés : je les ai réattribués d'après le contenu).
-> **Reste à générer : 88 images**
-> - Racines : `terre-voc-06` à `12`, `gardien-voc-02` à `12`.
-> - Indices : les 12 terres `terre-lire-…`, et les gardiens `gardien-lire-01`, `02` et `05` à `12`.
+> **Au 30/11/2026, archive « etabli-des-lettres-images-generees » reçue : les 40 images des Racines et des Indices sont intégrées** (32 noms étaient mélangés : réattribués d'après le contenu, dans `images-sources/lot-4-renomme/`).
+> **Reste à générer : 48 images**
 > - Architectes : `terre-gram-05` à `12`, `gardien-gram-05` à `12`.
 > - Chaînes : `terre-acc-05` à `12`, `gardien-acc-05` à `12`.
 > - Saisons : `terre-conj-05` à `12`, `gardien-conj-05` à `12`.

@@ -116,35 +116,35 @@ window.LETTRES_RAYONS = [
     intro: 'Sous chaque mot se cachent des racines : apprends à les reconnaître, et tu comprendras des mots que tu n\'as jamais lus.',
     terres: [
       { id: 'voc-1', gate: 0, name: 'Le Verger des Familles', emoji: '🍐', sub: 'terre, terrain, terrestre', bank: 'voc-1', inputFrom: 3, img: 'img/terres/voc-01', gardien: { name: 'La marmotte arboricultrice', img: 'img/gardiens/voc-01' } },
-      { id: 'voc-2', gate: 400, name: 'La Porte des Préfixes', emoji: '🚪', sub: 'faire, défaire, refaire', bank: 'voc-2', inputFrom: 3, img: 'img/terres/voc-02', gardien: { name: 'Le saint-bernard portier' } },
-      { id: 'voc-3', gate: 900, name: 'L\'Atelier des Suffixes', emoji: '🪚', sub: 'jardin → jardinier, lent → lentement', bank: 'voc-3', inputFrom: 3, img: 'img/terres/voc-03', gardien: { name: 'La fourmi menuisière' } },
-      { id: 'voc-4', gate: 1500, name: 'Le Lac des Synonymes', emoji: '🦢', sub: 'rapide, vif, prompt', bank: 'voc-4', inputFrom: 3, img: 'img/terres/voc-04', gardien: { name: 'Le cygne batelier' } },
-      { id: 'voc-5', gate: 2200, name: 'La Colline des Contraires', emoji: '⛰️', sub: 'généreux ↔ avare', bank: 'voc-5', inputFrom: 3, img: 'img/terres/voc-05', gardien: { name: 'La chèvre funambule' } },
-      { id: 'voc-6', gate: 3000, name: 'Le Miroir des Sens', emoji: '🪞', sub: 'un cœur de pierre', bank: 'voc-6', inputFrom: 3, gardien: { name: 'Le caméléon miroitier' } },
-      { id: 'voc-7', gate: 3900, name: 'La Maison aux Mille Sens', emoji: '🏡', sub: 'la souris du chat, la souris de l\'ordinateur', bank: 'voc-7', inputFrom: 3, gardien: { name: 'Le koala concierge' } },
-      { id: 'voc-8', gate: 4900, name: 'Le Temple des Racines grecques', emoji: '🏛️', sub: 'géographie, téléphone, biologie', bank: 'voc-8', inputFrom: 3, gardien: { name: 'La cigogne archéologue' } },
-      { id: 'voc-9', gate: 6000, name: 'Le Forum des Racines latines', emoji: '📜', sub: 'aquarium, omnivore, multicolore', bank: 'voc-9', inputFrom: 3, gardien: { name: 'L\'aigle orateur' } },
-      { id: 'voc-10', gate: 7200, name: 'Le Salon des Expressions', emoji: '🎩', sub: 'avoir le cœur sur la main', bank: 'voc-10', inputFrom: 3, gardien: { name: 'Le perroquet maître de cérémonie' } },
-      { id: 'voc-11', gate: 8500, name: 'L\'Escalier des Registres', emoji: '🪜', sub: 'une bagnole, une voiture, une automobile', bank: 'voc-11', inputFrom: 3, gardien: { name: 'Le lama majordome' } },
-      { id: 'voc-12', gate: 10000, name: 'La Grande Bibliothèque', emoji: '📚', sub: 'tous les mots mélangés', bank: 'voc-12', inputFrom: 3, gardien: { name: 'L\'éléphant libraire' } }
+      { id: 'voc-2', gate: 400, name: 'La Porte des Préfixes', emoji: '🚪', sub: 'faire, défaire, refaire', bank: 'voc-2', inputFrom: 3, img: 'img/terres/voc-02', gardien: { name: 'Le saint-bernard portier', img: 'img/gardiens/voc-02' } },
+      { id: 'voc-3', gate: 900, name: 'L\'Atelier des Suffixes', emoji: '🪚', sub: 'jardin → jardinier, lent → lentement', bank: 'voc-3', inputFrom: 3, img: 'img/terres/voc-03', gardien: { name: 'La fourmi menuisière', img: 'img/gardiens/voc-03' } },
+      { id: 'voc-4', gate: 1500, name: 'Le Lac des Synonymes', emoji: '🦢', sub: 'rapide, vif, prompt', bank: 'voc-4', inputFrom: 3, img: 'img/terres/voc-04', gardien: { name: 'Le cygne batelier', img: 'img/gardiens/voc-04' } },
+      { id: 'voc-5', gate: 2200, name: 'La Colline des Contraires', emoji: '⛰️', sub: 'généreux ↔ avare', bank: 'voc-5', inputFrom: 3, img: 'img/terres/voc-05', gardien: { name: 'La chèvre funambule', img: 'img/gardiens/voc-05' } },
+      { id: 'voc-6', gate: 3000, name: 'Le Miroir des Sens', emoji: '🪞', sub: 'un cœur de pierre', bank: 'voc-6', inputFrom: 3, img: 'img/terres/voc-06', gardien: { name: 'Le caméléon miroitier', img: 'img/gardiens/voc-06' } },
+      { id: 'voc-7', gate: 3900, name: 'La Maison aux Mille Sens', emoji: '🏡', sub: 'la souris du chat, la souris de l\'ordinateur', bank: 'voc-7', inputFrom: 3, img: 'img/terres/voc-07', gardien: { name: 'Le koala concierge', img: 'img/gardiens/voc-07' } },
+      { id: 'voc-8', gate: 4900, name: 'Le Temple des Racines grecques', emoji: '🏛️', sub: 'géographie, téléphone, biologie', bank: 'voc-8', inputFrom: 3, img: 'img/terres/voc-08', gardien: { name: 'La cigogne archéologue', img: 'img/gardiens/voc-08' } },
+      { id: 'voc-9', gate: 6000, name: 'Le Forum des Racines latines', emoji: '📜', sub: 'aquarium, omnivore, multicolore', bank: 'voc-9', inputFrom: 3, img: 'img/terres/voc-09', gardien: { name: 'L\'aigle orateur', img: 'img/gardiens/voc-09' } },
+      { id: 'voc-10', gate: 7200, name: 'Le Salon des Expressions', emoji: '🎩', sub: 'avoir le cœur sur la main', bank: 'voc-10', inputFrom: 3, img: 'img/terres/voc-10', gardien: { name: 'Le perroquet maître de cérémonie', img: 'img/gardiens/voc-10' } },
+      { id: 'voc-11', gate: 8500, name: 'L\'Escalier des Registres', emoji: '🪜', sub: 'une bagnole, une voiture, une automobile', bank: 'voc-11', inputFrom: 3, img: 'img/terres/voc-11', gardien: { name: 'Le lama majordome', img: 'img/gardiens/voc-11' } },
+      { id: 'voc-12', gate: 10000, name: 'La Grande Bibliothèque', emoji: '📚', sub: 'tous les mots mélangés', bank: 'voc-12', inputFrom: 3, img: 'img/terres/voc-12', gardien: { name: 'L\'éléphant libraire', img: 'img/gardiens/voc-12' } }
     ]
   },
   {
     id: 'lire', cover: 'img/rayons/rayon-7', name: 'Lire & comprendre', route: 'La route des Indices', color: 'r5',
     intro: 'Un texte est plein d\'indices : qui, où, quand, pourquoi… Ouvre l\'œil et mène l\'enquête, phrase après phrase.',
     terres: [
-      { id: 'lire-1', gate: 0, name: 'La Loge des Personnages', emoji: '🎭', sub: 'qui fait quoi, qui parle ?', bank: 'lire-1', inputFrom: 9, gardien: { name: 'La belette costumière' } },
-      { id: 'lire-2', gate: 400, name: 'La Carte du Lieu et du Temps', emoji: '🗺️', sub: 'où et quand se passe l\'histoire', bank: 'lire-2', inputFrom: 9, gardien: { name: 'L\'albatros navigateur' } },
-      { id: 'lire-3', gate: 900, name: 'Le Fil des Reprises', emoji: '🧵', sub: 'il, elle, celui-ci : qui est-ce ?', bank: 'lire-3', inputFrom: 9, gardien: { name: 'L\'araignée couturière', img: 'img/gardiens/lire-03' } },
-      { id: 'lire-4', gate: 1500, name: 'La Frise des Événements', emoji: '📅', sub: 'd\'abord, ensuite, enfin', bank: 'lire-4', inputFrom: 9, gardien: { name: 'Le panda historien', img: 'img/gardiens/lire-04' } },
-      { id: 'lire-5', gate: 2200, name: 'Le Bureau des Déductions', emoji: '🔍', sub: 'deviner ce qui n\'est pas écrit', bank: 'lire-5', inputFrom: 9, gardien: { name: 'Le basset détective' } },
-      { id: 'lire-6', gate: 3000, name: 'Le Jardin des Émotions', emoji: '🌸', sub: 'des joues qui rougissent : la timidité', bank: 'lire-6', inputFrom: 9, gardien: { name: 'Le papillon fleuriste' } },
-      { id: 'lire-7', gate: 3900, name: 'La Loupe des Mots', emoji: '🔎', sub: 'deviner un mot inconnu', bank: 'lire-7', inputFrom: 9, gardien: { name: 'Le scarabée naturaliste' } },
-      { id: 'lire-8', gate: 4900, name: 'Le Titre Secret', emoji: '🔖', sub: 'le meilleur titre, le meilleur résumé', bank: 'lire-8', inputFrom: 9, gardien: { name: 'Le hamster imprimeur' } },
-      { id: 'lire-9', gate: 6000, name: 'Les Engrenages', emoji: '⚙️', sub: 'pourquoi ? et ensuite ?', bank: 'lire-9', inputFrom: 9, gardien: { name: 'La pieuvre mécanicienne' } },
-      { id: 'lire-10', gate: 7200, name: 'La Tour du Narrateur', emoji: '🏯', sub: '« je » ou « il » ?', bank: 'lire-10', inputFrom: 9, gardien: { name: 'Le rossignol troubadour' } },
-      { id: 'lire-11', gate: 8500, name: 'La Bibliothèque des Savoirs', emoji: '🧭', sub: 'trouver une information dans un documentaire', bank: 'lire-11', inputFrom: 9, gardien: { name: 'Le dauphin encyclopédiste' } },
-      { id: 'lire-12', gate: 10000, name: 'Le Grand Livre', emoji: '📖', sub: 'de plus longs textes, toutes les enquêtes', bank: 'lire-12', inputFrom: 9, gardien: { name: 'La baleine écrivaine' } }
+      { id: 'lire-1', gate: 0, name: 'La Loge des Personnages', emoji: '🎭', sub: 'qui fait quoi, qui parle ?', bank: 'lire-1', inputFrom: 9, img: 'img/terres/lire-01', gardien: { name: 'La belette costumière', img: 'img/gardiens/lire-01' } },
+      { id: 'lire-2', gate: 400, name: 'La Carte du Lieu et du Temps', emoji: '🗺️', sub: 'où et quand se passe l\'histoire', bank: 'lire-2', inputFrom: 9, img: 'img/terres/lire-02', gardien: { name: 'L\'albatros navigateur', img: 'img/gardiens/lire-02' } },
+      { id: 'lire-3', gate: 900, name: 'Le Fil des Reprises', emoji: '🧵', sub: 'il, elle, celui-ci : qui est-ce ?', bank: 'lire-3', inputFrom: 9, img: 'img/terres/lire-03', gardien: { name: 'L\'araignée couturière', img: 'img/gardiens/lire-03' } },
+      { id: 'lire-4', gate: 1500, name: 'La Frise des Événements', emoji: '📅', sub: 'd\'abord, ensuite, enfin', bank: 'lire-4', inputFrom: 9, img: 'img/terres/lire-04', gardien: { name: 'Le panda historien', img: 'img/gardiens/lire-04' } },
+      { id: 'lire-5', gate: 2200, name: 'Le Bureau des Déductions', emoji: '🔍', sub: 'deviner ce qui n\'est pas écrit', bank: 'lire-5', inputFrom: 9, img: 'img/terres/lire-05', gardien: { name: 'Le basset détective', img: 'img/gardiens/lire-05' } },
+      { id: 'lire-6', gate: 3000, name: 'Le Jardin des Émotions', emoji: '🌸', sub: 'des joues qui rougissent : la timidité', bank: 'lire-6', inputFrom: 9, img: 'img/terres/lire-06', gardien: { name: 'Le papillon fleuriste', img: 'img/gardiens/lire-06' } },
+      { id: 'lire-7', gate: 3900, name: 'La Loupe des Mots', emoji: '🔎', sub: 'deviner un mot inconnu', bank: 'lire-7', inputFrom: 9, img: 'img/terres/lire-07', gardien: { name: 'Le scarabée naturaliste', img: 'img/gardiens/lire-07' } },
+      { id: 'lire-8', gate: 4900, name: 'Le Titre Secret', emoji: '🔖', sub: 'le meilleur titre, le meilleur résumé', bank: 'lire-8', inputFrom: 9, img: 'img/terres/lire-08', gardien: { name: 'Le hamster imprimeur', img: 'img/gardiens/lire-08' } },
+      { id: 'lire-9', gate: 6000, name: 'Les Engrenages', emoji: '⚙️', sub: 'pourquoi ? et ensuite ?', bank: 'lire-9', inputFrom: 9, img: 'img/terres/lire-09', gardien: { name: 'La pieuvre mécanicienne', img: 'img/gardiens/lire-09' } },
+      { id: 'lire-10', gate: 7200, name: 'La Tour du Narrateur', emoji: '🏯', sub: '« je » ou « il » ?', bank: 'lire-10', inputFrom: 9, img: 'img/terres/lire-10', gardien: { name: 'Le rossignol troubadour', img: 'img/gardiens/lire-10' } },
+      { id: 'lire-11', gate: 8500, name: 'La Bibliothèque des Savoirs', emoji: '🧭', sub: 'trouver une information dans un documentaire', bank: 'lire-11', inputFrom: 9, img: 'img/terres/lire-11', gardien: { name: 'Le dauphin encyclopédiste', img: 'img/gardiens/lire-11' } },
+      { id: 'lire-12', gate: 10000, name: 'Le Grand Livre', emoji: '📖', sub: 'de plus longs textes, toutes les enquêtes', bank: 'lire-12', inputFrom: 9, img: 'img/terres/lire-12', gardien: { name: 'La baleine écrivaine', img: 'img/gardiens/lire-12' } }
     ]
   },
   {

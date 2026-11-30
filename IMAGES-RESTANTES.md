@@ -1,6 +1,6 @@
 # Images restantes à générer — L'Établi des Lettres
 
-> État au 29/11/2026. Ce fichier ne contient **que les images qui manquent encore** au site. Le catalogue complet reste dans IMAGES-NANO-BANANA.md.
+> État au 30/11/2026 : 48 images (les Racines et les Indices sont intégrés). Ce fichier ne contient **que les images qui manquent encore** au site. Le catalogue complet reste dans IMAGES-NANO-BANANA.md.
 
 **Mode d'emploi**
 1. Un prompt = une image. Colle d'abord **le style commun** ci-dessous, puis le prompt de l'image.
@@ -19,74 +19,6 @@
 ## Style commun (à coller avant chaque prompt)
 
 > Style : illustration de livre jeunesse, gouache et encre, traits doux, palette chaude et limitée (terracotta, vert forêt, bleu profond, crème, or pâle), lumière douce et dorée, légère texture de papier. Composition simple et lisible, sujet centré avec de la marge autour, détails lisibles même en petit. Pas de texte, pas de lettres lisibles, pas de chiffres, pas de logo, pas de cadre. Ambiance bienveillante et merveilleuse.
-
----
-
-## La route des Racines (vocabulaire) : 18 images
-
-### Terres
-
-| Fichier | Terre | Prompt |
-|---|---|---|
-| `terre-voc-06-miroir-sens.png` | Le Miroir des Sens | Grand miroir sur pied dans une clairière : on y voit un cœur en pierre posé sur une table, mais le reflet montre un cœur en fleurs. Lumière poétique. |
-| `terre-voc-07-maison-mille-sens.png` | La Maison aux Mille Sens | Drôle de maison à étages, chaque fenêtre ouvrant sur une pièce différente : une bibliothèque, une serre, un atelier, un salon de musique. Soirée, toutes les fenêtres éclairées. |
-| `terre-voc-08-temple-racines-grecques.png` | Le Temple des Racines grecques | Petit temple grec blanc aux colonnes, entouré d'oliviers, dont les racines géantes s'enroulent doucement autour du soubassement. Ciel bleu méditerranéen. |
-| `terre-voc-09-forum-racines-latines.png` | Le Forum des Racines latines | Forum romain ensoleillé avec une fontaine et un aqueduc en arrière-plan, des arcades et des cyprès. Aucune inscription sur les pierres. |
-| `terre-voc-10-salon-expressions.png` | Le Salon des Expressions | Salon douillet aux fauteuils de velours, une théière, un coussin en forme de cœur posé sur une main de porcelaine, des nuages dessinés au plafond. Ambiance chaleureuse et un peu fantaisiste. |
-| `terre-voc-11-escalier-registres.png` | L'Escalier des Registres | Escalier extérieur à trois paliers : en bas, une simple marche de bois ; au milieu, des marches de pierre ; en haut, un escalier de marbre élégant à rampe dorée. Jardins à chaque palier. |
-| `terre-voc-12-grande-bibliotheque.png` | La Grande Bibliothèque | Immense bibliothèque circulaire aux rayonnages de bois montant jusqu'à une coupole vitrée, au centre un arbre véritable dont les branches touchent les étagères. Lumière dorée. |
-
-### Gardiens
-
-| Fichier | Terre | Gardien |
-|---|---|---|
-| `gardien-voc-02-saint-bernard-portier.png` | Porte des Préfixes | Saint-bernard portier en livrée bordeaux, trousseau de clés, air accueillant. |
-| `gardien-voc-03-fourmi-menuisiere.png` | Atelier des Suffixes | Fourmi menuisière au tablier de cuir, crayon derrière l'oreille, petit rabot. |
-| `gardien-voc-04-cygne-batelier.png` | Lac des Synonymes | Cygne batelier au canotier de paille, petite rame, port élégant. |
-| `gardien-voc-05-chevre-funambule.png` | Colline des Contraires | Chèvre funambule en tenue de cirque à rayures, petite ombrelle, l'air amusé. |
-| `gardien-voc-06-cameleon-miroitier.png` | Miroir des Sens | Caméléon miroitier aux couleurs changeantes, monocle, petit miroir à main. |
-| `gardien-voc-07-koala-concierge.png` | Maison aux Mille Sens | Koala concierge en uniforme à boutons dorés, trousseau de clés, sourire endormi. |
-| `gardien-voc-08-cigogne-archeologue.png` | Temple des Racines grecques | Cigogne archéologue au chapeau d'explorateur, petit pinceau et fragment de poterie sans motif. |
-| `gardien-voc-09-aigle-orateur.png` | Forum des Racines latines | Aigle orateur drapé dans une toge blanche, une aile levée comme pour parler, regard noble et doux. |
-| `gardien-voc-10-perroquet-maitre-ceremonie.png` | Salon des Expressions | Perroquet maître de cérémonie en habit à basques, nœud papillon, plumage multicolore. |
-| `gardien-voc-11-lama-majordome.png` | Escalier des Registres | Lama majordome très digne, gilet rayé, plateau d'argent à la patte. |
-| `gardien-voc-12-elephant-libraire.png` | Grande Bibliothèque | Éléphant libraire aux lunettes rondes, trompe tenant un livre ouvert, gilet de laine. |
-
----
-
-## La route des Indices (lire et comprendre) : 22 images
-
-### Terres
-
-| Fichier | Terre | Prompt |
-|---|---|---|
-| `terre-lire-01-loge-personnages.png` | La Loge des Personnages | Loge de théâtre avec un portant de costumes colorés, des chapeaux sur des têtes de bois, un grand miroir entouré d'ampoules. Ambiance joyeuse d'avant le spectacle. |
-| `terre-lire-02-carte-lieu-temps.png` | La Carte du Lieu et du Temps | Grande carte ancienne dépliée sur une table, sans aucun nom, avec une boussole, un sablier et une bougie posés dessus. Fenêtre ouverte sur la mer. |
-| `terre-lire-03-fil-reprises.png` | Le Fil des Reprises | Un fil rouge part d'une pelote et relie plusieurs portraits encadrés, vides de visage (silhouettes simples), accrochés à un mur de papier peint fleuri. |
-| `terre-lire-04-frise-evenements.png` | La Frise des Événements | Long couloir où une frise de petits tableaux sans texte montre, de gauche à droite, une graine, une pousse, un arbre en fleurs et un arbre chargé de fruits. |
-| `terre-lire-05-bureau-deductions.png` | Le Bureau des Déductions | Bureau de détective accueillant : loupe, chapeau de détective posé sur le bureau, empreintes de pattes sur le tapis menant à une fenêtre ouverte. Lumière de lampe verte. |
-| `terre-lire-06-jardin-emotions.png` | Le Jardin des Émotions | Jardin où chaque massif a une couleur d'humeur : jaune soleil, rose tendre, bleu calme, orange vif. Un petit banc au centre, des papillons. |
-| `terre-lire-07-loupe-mots.png` | La Loupe des Mots | Grande loupe en laiton posée sur un livre ouvert aux lignes illisibles ; sous la loupe, une petite fleur dessinée en marge apparaît nettement. Bureau en bois, lumière douce. |
-| `terre-lire-08-titre-secret.png` | Le Titre Secret | Vieille imprimerie : une presse en bois, des casses à caractères aux casiers vides, une feuille fraîchement imprimée de motifs abstraits, une enveloppe scellée de cire. |
-| `terre-lire-09-engrenages.png` | Les Engrenages | Mécanisme d'engrenages en laiton et bois, où une petite bille roule sur une rampe et fait tourner une roue qui fait sonner une clochette. Atelier lumineux. |
-| `terre-lire-10-tour-narrateur.png` | La Tour du Narrateur | Tour ronde en pierre au sommet d'une colline, une seule fenêtre éclairée en haut d'où s'échappent des feuilles de papier qui volent vers le village. Crépuscule. |
-| `terre-lire-11-bibliotheque-savoirs.png` | La Bibliothèque des Savoirs | Salle de lecture d'un musée d'histoire naturelle : globe terrestre, maquette de dinosaure souriant au loin, herbier ouvert, tiroirs de collections. |
-| `terre-lire-12-grand-livre.png` | Le Grand Livre | Livre géant ouvert dans une prairie, ses pages formant des collines ; un petit chemin monte sur les pages vers un château lointain. Lumière dorée, ciel immense. |
-
-### Gardiens
-
-| Fichier | Terre | Gardien |
-|---|---|---|
-| `gardien-lire-01-belette-costumiere.png` | Loge des Personnages | Belette costumière, mètre ruban autour du cou, pelote d'épingles au poignet, sourire malicieux. |
-| `gardien-lire-02-albatros-navigateur.png` | Carte du Lieu et du Temps | Albatros navigateur en caban, compas de marine, longue-vue sous l'aile. |
-| `gardien-lire-05-basset-detective.png` | Bureau des Déductions | Basset détective aux longues oreilles, casquette à carreaux, grande loupe, air réfléchi. |
-| `gardien-lire-06-papillon-fleuriste.png` | Jardin des Émotions | Papillon fleuriste aux ailes multicolores, petit tablier, bouquet de fleurs des champs. |
-| `gardien-lire-07-scarabee-naturaliste.png` | Loupe des Mots | Scarabée naturaliste aux reflets verts, chapeau colonial, carnet de croquis. |
-| `gardien-lire-08-hamster-imprimeur.png` | Titre Secret | Hamster imprimeur aux joues rebondies, tablier taché d'encre, visière verte. |
-| `gardien-lire-09-pieuvre-mecanicienne.png` | Engrenages | Pieuvre mécanicienne souriante, chaque bras tenant un petit outil, lunettes de protection relevées. |
-| `gardien-lire-10-rossignol-troubadour.png` | Tour du Narrateur | Rossignol troubadour au béret à plume, petit luth, bec ouvert comme pour chanter. |
-| `gardien-lire-11-dauphin-encyclopediste.png` | Bibliothèque des Savoirs | Dauphin encyclopédiste aux lunettes, sortant la tête de l'eau, un livre ouvert sur une bouée. |
-| `gardien-lire-12-baleine-ecrivaine.png` | Grand Livre | Baleine écrivaine bleu tendre, une plume d'oie à la nageoire, des pages qui flottent autour d'elle. La plus majestueuse des gardiennes, mais douce. |
 
 ---
 

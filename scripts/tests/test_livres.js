@@ -1,7 +1,9 @@
 #!/usr/bin/env node
 /** Librairie : catalogue bien formé, fiches complètes, recommandations valides, étagère normalisée à l'import. */
 const assert = require('assert');
-const { loadSite } = require('./load');
+const fs = require('fs');
+const path = require('path');
+const { loadSite, ROOT } = require('./load');
 
 let n = 0;
 const check = (cond, msg) => { n++; assert.ok(cond, msg); };
@@ -10,18 +12,27 @@ const W = loadSite();
 const S = W.LettresStorage;
 const L = W.LETTRES_LIVRES || [];
 const genres = new Set((W.LETTRES_GENRES || []).map(g => g.id));
+const rayons = new Set((W.LETTRES_RAYONS_LIVRES || []).map(r => r.id));
 const niveaux = new Set((W.LETTRES_NIVEAUX || []).map(x => x.id));
 const ids = new Set();
 const str = (v, min, max) => typeof v === 'string' && v.trim().length >= min && v.length <= max;
 
-check(L.length >= 10, 'au moins 10 livres au catalogue');
+check(L.length >= 60, 'au moins 60 livres au catalogue');
+rayons.forEach(r => check(L.filter(b => b.rayon === r).length >= 5, `rayon ${r} : au moins 5 livres`));
 L.forEach(b => {
   const k = b.id;
   check(S.isSafeId(k) && /^[a-z0-9-]+$/.test(k), `${k} : identifiant`);
   check(!ids.has(k), `${k} : identifiant en double`);
   ids.add(k);
   check(str(b.titre, 2, 90) && str(b.auteur, 2, 60) && str(b.pays, 2, 30), `${k} : titre, auteur, pays`);
-  check(/^1[5-9]\d\d$|^20[0-2]\d$/.test(b.annee), `${k} : année`);
+  check(str(b.annee, 4, 30), `${k} : année affichée`);
+  const date = Number.isFinite(b.date) ? b.date : parseInt(b.annee, 10);
+  check(Number.isInteger(date) && date >= -1000 && date <= 2030, `${k} : date (nombre, ou année en tête de « annee »)`);
+  check(rayons.has(b.rayon), `${k} : rayon`);
+  if (b.img) {
+    check(/^img\/livres\/[a-z0-9-]+$/.test(b.img), `${k} : chemin de l'illustration`);
+    ['.webp', '-mini.webp'].forEach(ext => check(fs.existsSync(path.join(ROOT, b.img + ext)), `${k} : ${b.img}${ext} introuvable`));
+  }
   check(Number.isInteger(b.age) && b.age >= 7 && b.age <= 18, `${k} : âge`);
   check(niveaux.has(b.niveau), `${k} : niveau`);
   check(b.heures > 0 && b.heures <= 40, `${k} : durée`);
