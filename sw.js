@@ -7,7 +7,7 @@
  *
  * NE PAS éditer à la main la liste ci-dessous ni CACHE_NAME : lancer `node scripts/build_versions.js`.
  */
-const CACHE_NAME = 'etabli-lettres-52e3b7ea7a';
+const CACHE_NAME = 'etabli-lettres-6142b6c244';
 const RUNTIME_CACHE = 'etabli-lettres-ressources';
 
 // @precache-start
@@ -23,7 +23,7 @@ const PRECACHE_URLS = [
   './js/data/astuces.js?v=0141799705',
   './js/data/routes.js?v=bf15eba3d3',
   './js/data/bank_tools.js?v=30f804827d',
-  './js/data/manifest.js?v=401fc2d107',
+  './js/data/manifest.js?v=d5797a7f80',
   './js/data/bank_homo1.js?v=1fab9ffd4b',
   './js/data/bank_homo2.js?v=21ef99eeff',
   './js/data/dictees/espace.js?v=dbb96f4447',
