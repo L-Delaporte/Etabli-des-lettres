@@ -101,7 +101,7 @@
     D('u2-cui-405', 4, T, 'Au carnaval, nous mangeons une', 'gau…re', 'gaufre', 'au sucre.', 'Piège : « gaufre » ne prend qu\'un f. Retiens-le avec « gaufrier », le moule à gaufres, lui aussi à un seul f.'),
     D('u2-cui-406', 4, T, 'Le serveur pose une', 'cara…e', 'carafe', 'd\'eau fraîche sur la table.', 'Piège : « carafe » n\'a qu\'un f, comme « girafe ». Retiens que ces deux mots se ressemblent.'),
     D('u2-cui-407', 4, T, 'Une', 'made…eine', 'madeleine', 'bien dorée a une jolie bosse sur le dos.', 'Piège : « madeleine » n\'a qu\'un l. Ce n\'est pas la finale -elle : le mot finit en -eine.'),
-    D('u2-cui-408', 4, T, 'Sur le gâteau aux pommes, je saupoudre un peu de', 'ca…e', 'cannelle', '.', 'Le mot « cannelle » double deux fois : deux n, puis deux l avec la finale -elle. Can-nel-le.'),
+    D('u2-cui-408', 4, T, 'Sur le gâteau aux pommes, je saupoudre un peu de', 'ca…e', 'cannelle', '.', 'Le mot « cannelle » a deux consonnes doubles : deux n, puis deux l avec la finale -elle. Can-nel-le.'),
     D('u2-cui-409', 4, T, 'Il faut bien', 'assaiso…er', 'assaisonner', 'la salade avant de la servir.', 'Piège : « saison » n\'a qu\'un n, mais « assaisonner » en prend deux, comme « assaisonnement ».'),
     D('u2-cui-410', 4, T, 'Sur le feu, la soupe', 'bouillo…e', 'bouillonne', 'doucement dans la marmite.', 'Piège : « bouillon » n\'a qu\'un n, mais le verbe « bouillonner » en prend deux : la soupe bouillonne.')
   ]);
@@ -165,7 +165,7 @@
     B('u4-cui-105', 1, T, 'En dessert, nous partageons un', 'cru…ble', 'crumble', 'aux pommes.', 'Devant le b, on écrit m au lieu de n : crum-ble. Ce mot vient de l\'anglais.', ['crunble', 'cronble', 'cranble']),
     B('u4-cui-106', 1, T, 'Après la vaisselle, j\'', 'e…pile', 'empile', 'les assiettes dans le placard.', 'Devant le p, on écrit m au lieu de n : j\'em-pi-le les assiettes en pile.', ['enpile', 'ampile', 'inpile']),
     B('u4-cui-107', 1, T, 'Maman se demande', 'co…bien', 'combien', 'd\'œufs il faut pour le flan.', 'Devant le b, on écrit m au lieu de n : com-bien. Les lèvres se ferment pour dire m, puis b.', ['conbien', 'conbiens', 'quonbien']),
-    B('u4-cui-108', 1, T, 'En', 'se…tembre', 'septembre', ', nous cueillons les premières pommes du verger.', 'Devant le b de « -bre », on écrit m : sep-tem-bre, comme dans novembre et décembre.', ['septenbre', 'septambre', 'septinbre']),
+    B('u4-cui-108', 1, T, 'En', 'septe…bre', 'septembre', ', nous cueillons les premières pommes du verger.', 'Devant le b de « -bre », on écrit m : sep-tem-bre, comme dans novembre et décembre.', ['septenbre', 'septambre', 'septinbre']),
     B('u4-cui-109', 1, T, 'Le boulanger', 'e…balle', 'emballe', 'les croissants dans un sachet.', 'Devant le b, on écrit m au lieu de n : il em-bal-le, comme dans « emballage ».', ['enballe', 'amballe', 'anballe']),
     B('u4-cui-110', 1, T, 'Le', 'came…bert', 'camembert', 'est un fromage né en Normandie.', 'Devant le b, on écrit m au lieu de n : ca-mem-bert. Les lèvres se ferment pour m et pour b.', ['camenbert', 'camambert', 'camanbert']),
 
@@ -178,7 +178,7 @@
     B('u4-cui-206', 2, T, 'En Argentine, on mange des', 'e…panadas', 'empanadas', ', de petits chaussons farcis.', 'Devant le p, on écrit m au lieu de n : em-pa-na-das, des chaussons venus d\'Amérique du Sud.'),
     B('u4-cui-207', 2, T, 'Aux Antilles, le', 'colo…bo', 'colombo', 'est un plat parfumé aux épices.', 'Devant le b, on écrit m au lieu de n : co-lom-bo. Les lèvres se ferment pour m et pour b.'),
     B('u4-cui-208', 2, T, 'Après le repas, la cuisine du chef est', 'i…peccable', 'impeccable', '.', 'Devant le p, on écrit m au lieu de n : im-pec-ca-ble, c\'est-à-dire parfaitement propre.'),
-    B('u4-cui-209', 2, T, 'Ma sœur', 'e…prunte', 'emprunte', 'un moule à tarte à la voisine.', 'Devant le p, on écrit m au lieu de n : elle em-prun-te, elle demande pour un moment.'),
+    B('u4-cui-209', 2, T, 'Ma sœur', 'e…prunte', 'emprunte', 'un moule à tarte à la voisine.', 'Devant le p, on écrit m au lieu de n : elle em-prun-te le moule, puis elle le rendra.'),
     B('u4-cui-210', 2, T, 'Dans la salade, j\'ajoute des rondelles de', 'conco…bre', 'concombre', '.', 'Devant le b, on écrit m : con-com-bre. Mais devant le c du milieu, on garde un n.'),
 
     // Palier 3 : saisie, mots plus longs, mm et m dans des mots du monde

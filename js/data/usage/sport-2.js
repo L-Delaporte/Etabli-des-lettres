@@ -8,7 +8,7 @@
 
   LettresBank.add('us-5', [
     // Palier 1 : QCM, le son « s » ou « z » s'entend bien dans la phrase
-    S('u5-spo-101', 1, T, 'Sur la piste, Léa court', '…ent', 'cent', 'mètres sans s\'arrêter.', 'Le c fait « s » devant e, i, y : on écrit « cent » comme le nombre. Le mot « sent » vient du verbe sentir.', ['sent', 'ssent', 'çent']),
+    S('u5-spo-101', 1, T, 'Sur la piste, Léa court', '…ent', 'cent', 'mètres sans s\'arrêter.', 'Ici, c\'est le nombre 100. Le c fait « s » devant e, i, y : cent. Le mot « sent » vient du verbe sentir.', ['sent', 'ssent', 'çent']),
     S('u5-spo-102', 1, T, 'Les patineurs aiment', 'gli…er', 'glisser', 'sur la glace de la patinoire.', 'On entend « s » entre deux voyelles : il faut deux s. Avec un seul s, on lirait « gli-zer ».', ['gliser', 'glicer', 'gliçer']),
     S('u5-spo-103', 1, T, 'Le petit', 'gar…on', 'garçon', 'marque son premier but au football.', 'Devant le o, le c a besoin d\'une cédille pour faire « s » : un garçon. Sans elle, on lirait « garcon » avec un son « k ».', ['garcon', 'garson', 'garsson']),
     S('u5-spo-104', 1, T, 'Toute la classe participe à la grande', 'cour…e', 'course', 'du printemps.', 'Après une consonne comme le r, un seul s suffit pour faire « s » : une course, comme une danse.', ['coursse', 'cource', 'courçe']),
@@ -34,7 +34,7 @@
     // Palier 3 : saisie, tous les cas mêlés
     S('u5-spo-301', 3, T, 'Ballon au pied, nous', 'avan…ons', 'avançons', 'vers le but adverse.', 'Devant le o, le c prend une cédille pour garder le son « s » : nous avançons, comme avancer.'),
     S('u5-spo-302', 3, T, 'Au rugby, Jules marque un', 'e…ai', 'essai', 'magnifique.', 'On entend « s » entre deux voyelles : il faut deux s. Avec un seul s, on lirait « ézai ».'),
-    S('u5-spo-303', 3, T, 'Après l\'effort, le cycliste prend une', 'boi…on', 'boisson', 'bien fraîche.', 'On entend « s » entre deux voyelles : deux s. Avec un seul s, on lirait « boizon », un tout autre mot.'),
+    S('u5-spo-303', 3, T, 'Après l\'effort, le cycliste prend une', 'boi…on', 'boisson', 'bien fraîche.', 'On entend « s » entre deux voyelles : deux s. Avec un seul s, on lirait « boizon ». Boire, boisson : même famille.'),
     S('u5-spo-304', 3, T, 'Au judo, Yanis réussit une belle', 'pri…e', 'prise', 'et salue son partenaire.', 'On entend « z » entre deux voyelles : un seul s, comme dans « une rose ». Pris, prise : même famille.'),
     S('u5-spo-305', 3, T, 'Au tennis, Emma serre la main de son', 'adver…aire', 'adversaire', 'après le match.', 'Après une consonne comme le r, un seul s suffit pour faire « s » : adversaire, comme une danse.'),
     S('u5-spo-306', 3, T, 'Au tennis, Paul réussit un', 'servi…e', 'service', 'très rapide.', 'Le c fait « s » devant e, i, y : un service. Devant le e, le c n\'a pas besoin de cédille.'),
@@ -132,7 +132,7 @@
     V('u7-spo-210', 2, T, 'Au judo, Sacha apprend une nouvelle', 'te…nique', 'technique', '.', 'Dans ce mot savant, ch se prononce « k » : une technique. Pense à « technicien », même famille.'),
 
     // Palier 3 : saisie, mots plus longs
-    V('u7-spo-301', 3, T, 'Le vainqueur du tour de France fait une arrivée en', 'triom…e', 'triomphe', '.', 'Le son « f » s\'écrit ph : un triomphe. Pense à « triompher » ou « triomphal », même famille.'),
+    V('u7-spo-301', 3, T, 'Le vainqueur du Tour de France fait une arrivée en', 'triom…e', 'triomphe', '.', 'Le son « f » s\'écrit ph : un triomphe. Pense à « triompher » ou « triomphal », même famille.'),
     V('u7-spo-302', 3, T, 'Avant la finale, les joueurs chantent un', '…mne', 'hymne', 'joyeux.', 'Ce mot savant commence par hy, avec un h muet et un y qui fait « i » : un hymne. À retenir.'),
     V('u7-spo-303', 3, T, 'Notre entraîneur a une bonne', 'mé…ode', 'méthode', 'pour apprendre à nager.', 'Le son « t » s\'écrit th : une méthode. Pense à « méthodique », le mot de la même famille.'),
     V('u7-spo-304', 3, T, 'Pendant l\'effort, le coureur pense à sa bonne', '…dratation', 'hydratation', '.', 'Ce mot savant commence par hy : hydratation. Hydro veut dire « eau » en grec, comme dans hydravion.'),
@@ -152,14 +152,14 @@
     V('u7-spo-406', 4, T, 'Ce nageur a un', 'st…le', 'style', 'très élégant.', 'Le son « i » s\'écrit ici y : un style. Pense à « styliste », le mot de la même famille.'),
     V('u7-spo-407', 4, T, 'Courir chaque matin est une bonne', '…abitude', 'habitude', '.', 'Le h du début ne se prononce pas : une habitude. Pense à « habituel » ou « s\'habituer », toujours avec un h.'),
     V('u7-spo-408', 4, T, 'Dans la montagne, un', 'é…o', 'écho', 'répète les cris joyeux des skieurs.', 'Dans ce mot savant, ch se prononce « k » : un écho. C\'est un mot venu du grec, à mémoriser.'),
-    V('u7-spo-409', 4, T, 'La flamme est le', 's…mbole', 'symbole', 'des Jeux olympiques.', 'Le son « i » s\'écrit ici y : un symbole. Pense à « symbolique », le mot de la même famille.'),
-    V('u7-spo-410', 4, T, 'Notre meneuse de jeu est rapide et', 'd…namique', 'dynamique', '.', 'Le son « i » s\'écrit ici y : dynamique. Dyna veut dire « force » en grec, comme dans dynamite.')
+    V('u7-spo-409', 4, T, 'La flamme est un', 's…mbole', 'symbole', 'des Jeux olympiques.', 'Le son « i » s\'écrit ici y : un symbole. Pense à « symbolique », le mot de la même famille.'),
+    V('u7-spo-410', 4, T, 'Notre meneuse de jeu est rapide et', 'd…namique', 'dynamique', '.', 'Le son « i » s\'écrit ici y : dynamique. Il vient d\'un mot grec qui veut dire « force », comme dynamite.')
   ]);
 
   LettresBank.add('us-8', [
     // Palier 1 : QCM, -tion, -ssion, -sion
     N('u8-spo-101', 1, T, 'Le mardi soir, Léna va à la', 'nata…ion', 'natation', 'avec sa sœur.', '-tion est la fin la plus fréquente : la natation, comme la récréation. Le t s\'y prononce « s ».', ['natassion', 'natasion', 'natacion']),
-    N('u8-spo-102', 1, T, 'La victoire donne une grande', 'émo…ion', 'émotion', 'à toute l\'équipe.', '-tion est la fin la plus fréquente : une émotion. Le t s\'y prononce « s », comme dans « émotif ».', ['émossion', 'émosion', 'émocion']),
+    N('u8-spo-102', 1, T, 'La victoire donne une grande', 'émo…ion', 'émotion', 'à toute l\'équipe.', '-tion est la fin la plus fréquente : une émotion. Le t s\'y prononce « s ». Pense à « émotif », avec un t.', ['émossion', 'émosion', 'émocion']),
     N('u8-spo-103', 1, T, 'Avant le match, le coach donne une', 'explica…ion', 'explication', 'très claire.', '-tion est la fin la plus fréquente : une explication. Les mots en -ation s\'écrivent avec un t.', ['explicassion', 'explicasion', 'explicacion']),
     N('u8-spo-104', 1, T, 'Le basket est sa grande', 'pa…ion', 'passion', 'depuis l\'âge de six ans.', 'Passion fait partie des noms très courants en -ssion, avec impression et discussion : il faut le retenir.', ['pation', 'pasion', 'pacion']),
     N('u8-spo-105', 1, T, 'Sans hésiter, l\'arbitre prend la bonne', 'déci…ion', 'décision', '.', 'On entend « zion » : c\'est -sion avec un seul s, comme une décision. Pense au verbe « décider ».', ['décission', 'décition', 'décicion']),
@@ -170,9 +170,9 @@
     N('u8-spo-110', 1, T, 'À la radio, j\'écoute une', 'émi…ion', 'émission', 'sur le football.', 'Avec les verbes en -mettre, c\'est -ssion : émettre donne émission, comme permettre donne permission.', ['émition', 'émision', 'émicion']),
 
     // Palier 2 : saisie, le verbe de la famille aide
-    N('u8-spo-201', 2, T, 'Mila fait partie de la', 'sélec…ion', 'sélection', 'de football de sa ville.', 'Cherche le verbe : sélectionner garde le t. On écrit donc la sélection, avec -tion.'),
+    N('u8-spo-201', 2, T, 'Mila fait partie de la', 'sélec…ion', 'sélection', 'de football de sa ville.', 'Pense au mot « sélectif » : il contient un t. On écrit donc la sélection, avec -tion.'),
     N('u8-spo-202', 2, T, 'Le coureur part dans la bonne', 'direc…ion', 'direction', '.', 'Pense au mot « directeur » : il contient un t. On écrit donc la direction, avec -tion.'),
-    N('u8-spo-203', 2, T, 'Dimanche, notre club organise une', 'excur…ion', 'excursion', 'à vélo.', 'Après le r, on trouve -sion : une excursion, comme une version. Le s fait « s » après la consonne.'),
+    N('u8-spo-203', 2, T, 'Dimanche, notre club organise une', 'excur…ion', 'excursion', 'à vélo.', 'Après le r, on trouve aussi -sion : une excursion, comme une version. C\'est un mot à retenir.'),
     N('u8-spo-204', 2, T, 'L\'entraîneur nous donne la', 'permi…ion', 'permission', 'de jouer encore.', 'Avec les verbes en -mettre, c\'est -ssion : permettre donne la permission.'),
     N('u8-spo-205', 2, T, 'Avant la finale, notre équipe déborde de', 'motiva…ion', 'motivation', '.', 'Cherche le verbe : motiver donne motivation. Les mots en -ation s\'écrivent avec -tion.'),
     N('u8-spo-206', 2, T, 'À la', 'récréa…ion', 'récréation', ', nous jouons au ballon.', '-tion est la fin la plus fréquente : la récréation. Le t s\'y prononce « s ».'),
@@ -189,7 +189,7 @@
     N('u8-spo-305', 3, T, 'Notre club de football joue en première', 'divi…ion', 'division', '.', 'On entend « zion » : c\'est -sion avec un seul s. Pense au verbe « diviser », avec un seul s.'),
     N('u8-spo-306', 3, T, 'Après la victoire, la ville prépare une grande', 'célébra…ion', 'célébration', '.', 'Cherche le verbe : célébrer donne célébration. Les mots en -ation s\'écrivent avec -tion.'),
     N('u8-spo-307', 3, T, 'Le saut de la patineuse fait une forte', 'impre…ion', 'impression', 'sur le public.', 'Impression fait partie des noms très courants en -ssion, avec passion et discussion : il faut le retenir.'),
-    N('u8-spo-308', 3, T, 'Au rugby, Jules réussit la', 'conver…ion', 'conversion', 'de l\'essai.', 'Après le r, on trouve -sion : une conversion, comme une version. Pense à « convertir ».'),
+    N('u8-spo-308', 3, T, 'Au rugby, Jules réussit la', 'conver…ion', 'conversion', 'de l\'essai.', 'Après le r, on trouve aussi -sion : une conversion, comme une version. C\'est un mot à retenir.'),
     N('u8-spo-309', 3, T, 'Notre équipe monte en ligue supérieure : c\'est la', 'promo…ion', 'promotion', '!', '-tion est la fin la plus fréquente : la promotion. Le t s\'y prononce « s ».'),
     N('u8-spo-310', 3, T, 'Avant le plongeon, le nageur prend une grande', 'inspira…ion', 'inspiration', '.', 'Cherche le verbe : inspirer donne inspiration. Les mots en -ation s\'écrivent avec -tion.'),
 
@@ -203,6 +203,6 @@
     N('u8-spo-407', 4, T, 'Le public regarde la nageuse avec', 'admira…ion', 'admiration', '.', 'Cherche le verbe : admirer donne admiration. Les mots en -ation s\'écrivent avec -tion.'),
     N('u8-spo-408', 4, T, 'Au relais, la', 'transmi…ion', 'transmission', 'du témoin est parfaite.', 'Avec les verbes en -mettre, c\'est -ssion : transmettre donne transmission, comme permettre donne permission.'),
     N('u8-spo-409', 4, T, 'Le patineur réussit une triple', 'rota…ion', 'rotation', 'dans les airs.', 'Les mots en -ation s\'écrivent avec -tion : une rotation. Pense à « rotatif », avec un t.'),
-    N('u8-spo-410', 4, T, 'Ma tante a fait du ski sa', 'profe…ion', 'profession', '.', 'Pense à « professionnel » : on y entend « s » avec deux s. On écrit donc la profession, avec -ssion.')
+    N('u8-spo-410', 4, T, 'Ma tante a fait du ski sa', 'profe…ion', 'profession', '.', 'Pense à « professeur » : on y entend « s » avec deux s. On écrit donc la profession, avec -ssion.')
   ]);
 })();

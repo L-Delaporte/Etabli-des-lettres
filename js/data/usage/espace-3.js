@@ -28,7 +28,7 @@
     O('u9-esp-107', 1, T, 'Une', '…rore', 'aurore', 'boréale colore le ciel en vert au-dessus du pôle.', 'Aurore commence par au, comme automne ou auteur. C\'est un mot à mémoriser : au-ro-re.', ['orore', 'eaurore', 'haurore']),
     O('u9-esp-108', 1, T, 'Depuis la station spatiale, la Terre ressemble à un', 'gl…be', 'globe', 'bleu.', 'Au milieu du mot, le son « o » s\'écrit souvent avec un simple o, comme dans « tomate » : globe.', ['glaube', 'gleaube', 'glôbe']),
     O('u9-esp-109', 1, T, 'La station spatiale porte d\'immenses', 'pann…x', 'panneaux', 'solaires.', 'Un nom masculin en -eau, comme bateau. Au pluriel, il prend un x : un panneau, des panneaux.', ['pannaux', 'pannox', 'panneaus']),
-    O('u9-esp-110', 1, T, 'Le', 'm…teur', 'moteur', 'de la fusée crache une longue flamme.', 'Au milieu du mot, on écrit ici un simple o, comme dans « vélo ». Pense à « motoriser ».', ['mauteur', 'meauteur', 'motteur']),
+    O('u9-esp-110', 1, T, 'Le', 'm…teur', 'moteur', 'de la fusée crache une longue flamme.', 'Au milieu du mot, on écrit ici un simple o. Pense à la « moto » et à « motoriser » : la famille garde le o.', ['mauteur', 'meauteur', 'motteur']),
 
     // Palier 2 : saisie, mots fréquents
     O('u9-esp-201', 2, T, 'Saturne est entourée de grands', 'ann…x', 'anneaux', 'de glace et de poussière.', 'Un anneau finit par -eau, comme bateau. Au pluriel, on ajoute un x : des anneaux.'),
@@ -164,7 +164,7 @@
     I('u11-esp-407', 4, T, 'Depuis la station, l\'astronaute voit les nuages de très', 'pr…', 'près', '.', 'Piège : près, qui veut dire « pas loin », prend un accent grave et un s. Ne le confonds pas avec « prêt ».'),
     I('u11-esp-408', 4, T, 'Dans l\'espace, on ne peut pas sortir', 's…', 'sans', 'son scaphandre.', 'Piège : sans, le contraire de « avec », s\'écrit -ans. Ne le confonds pas avec « sang » ni « cent ».'),
     I('u11-esp-409', 4, T, 'En apesanteur, on peut dormir', 'debo…', 'debout', 'dans un sac attaché au mur.', 'Debout finit par un t muet, comme « bout ». Pense : de-bout. Ce mot ne change jamais.'),
-    I('u11-esp-410', 4, T, 'Saturne est', 'tellem…', 'tellement', 'légère qu\'elle flotterait sur l\'eau.', 'Tellement finit par -ment, comme les adverbes : il est invariable. Il vient de « telle », avec deux l.')
+    I('u11-esp-410', 4, T, 'Saturne est', 'tellem…', 'tellement', 'peu dense qu\'elle flotterait sur l\'eau.', 'Tellement est un adverbe en -ment : il est invariable. Il vient de « telle », avec deux l.')
   ]);
 
   LettresBank.add('us-12', [
@@ -200,7 +200,7 @@
     Ss('u12-esp-305', 3, T, 'Chaque matin, la station', 're…oit', 'reçoit', 'des messages du centre de contrôle.', 'Devant o, le c a besoin d\'une cédille pour faire « s » : il reçoit, comme un reçu.'),
     Gu('u12-esp-306', 3, T, 'Pour nous entraîner comme les astronautes, nous', 'plon…ons', 'plongeons', 'dans une grande piscine.', 'Devant o, il faut un e pour garder le g doux : nous plongeons, comme nous mangeons.'),
     Sa('u12-esp-307', 3, T, 'Pour calculer la route des fusées, les ingénieurs font des', 'ma…ématiques', 'mathématiques', '.', 'Mathématiques vient du grec et garde un th, qui se prononce « t ». C\'est un mot savant à mémoriser.'),
-    Ti('u12-esp-308', 3, T, 'L\'', 'ascen…', 'ascension', 'de la fusée jusqu\'à l\'orbite dure moins de dix minutes.', 'Ascension fait partie des mots en -sion après n, comme « tension ». C\'est un mot à mémoriser.'),
+    Ti('u12-esp-308', 3, T, 'L\'', 'ascen…', 'ascension', 'de la fusée jusqu\'à l\'orbite dure moins de dix minutes.', 'Ascension finit par -sion, comme tension ou dimension, et commence par asc-. C\'est un mot à mémoriser.'),
     Ob('u12-esp-309', 3, T, 'Pour les savants, cette météorite est un vrai', 'trés…r', 'trésor', '.', 'Au milieu du mot, le son « o » s\'écrit ici avec un simple o : tré-sor. C\'est un mot à mémoriser.'),
     In('u12-esp-310', 3, T, 'Avec la lunette, Sacha voit', 'mie…', 'mieux', 'les cratères de la Lune.', 'Mieux finit par un x muet, comme « deux ». Ce mot invariable ne change jamais : m-i-e-u-x.'),
 

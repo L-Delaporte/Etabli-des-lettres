@@ -117,7 +117,7 @@
     H('u7-mys-107', 1, T, 'Le', '…armacien', 'pharmacien', 'a retrouvé le parapluie oublié.', 'Le ph se prononce « f » : pharmacien. Pense à « pharmacie », de la même famille, qui garde le ph.', ['farmacien', 'fharmacien', 'ffarmacien']),
     H('u7-mys-108', 1, T, 'L\'enquêtrice propose une', 'h…pothèse', 'hypothèse', 'pour expliquer la disparition.', 'Ici, le son « i » s\'écrit y, une lettre venue du grec : hypothèse. C\'est un mot savant à mémoriser.', ['hipothèse', 'hhypothèse', 'hiypothèse']),
     H('u7-mys-109', 1, T, 'Grâce à une loupe, le', 'm…stère', 'mystère', 'est enfin résolu.', 'Ici, le son « i » s\'écrit y : mystère. Pense à « mystérieux », de la même famille, qui garde le y.', ['mistère', 'mysstère', 'miystère']),
-    H('u7-mys-110', 1, T, 'Le chien qui a retrouvé la balle est le', '…éros', 'héros', 'du jour.', 'Le h du début s\'écrit même s\'il ne s\'entend pas : le héros. Pense à « héroïne », de la même famille.', ['éros', 'hhéros', 'ééros']),
+    H('u7-mys-110', 1, T, 'Le chien qui a retrouvé la balle est le', '…éros', 'héros', 'du jour.', 'Le h du début s\'écrit même s\'il ne s\'entend pas : le héros. Pense à « héroïne », de la même famille.', ['théros', 'hhéros', 'ééros']),
 
     // Palier 2 : saisie
     H('u7-mys-201', 2, T, 'Le code est caché dans un livre de la', 'biblio…èque', 'bibliothèque', '.', 'Le th se prononce « t » : bibliothèque. C\'est un mot savant venu du grec, à mémoriser avec son th.'),
@@ -165,7 +165,7 @@
     N('u8-mys-105', 1, T, 'Une', 'déci…', 'décision', 'rapide permet de retrouver le chat.', 'On entend « zion » : c\'est -sion avec un seul s. Pense au verbe « décider ».', ['décition', 'décission', 'décicion']),
     N('u8-mys-106', 1, T, 'Grâce à son', 'imagina…', 'imagination', ', Léa invente un nouveau code secret.', 'C\'est -tion, la fin la plus fréquente : l\'imagination, comme la récréation. Le t s\'y prononce « s ».', ['imaginasion', 'imaginassion', 'imaginacion']),
     N('u8-mys-107', 1, T, 'Pour monter au grenier, il faut la', 'permi…', 'permission', 'de grand-mère.', 'Le verbe est « permettre » : avec les verbes en -mettre, c\'est -ssion. On écrit donc permission.', ['permition', 'permision', 'permicion']),
-    N('u8-mys-108', 1, T, 'Une longue', 'discu…', 'discussion', 'permet de trier tous les indices.', 'Discussion fait partie des noms courants en -ssion, comme passion. Pense à « discuter » et retiens ss.', ['discution', 'discusion', 'discucion']),
+    N('u8-mys-108', 1, T, 'Une longue', 'discu…', 'discussion', 'permet de trier tous les indices.', 'Discussion fait partie des noms courants en -ssion, comme passion. Discuter a un t, mais retiens bien ss ici.', ['discution', 'discusion', 'discucion']),
     N('u8-mys-109', 1, T, 'La', 'direc…', 'direction', 'de la flèche indique la cachette.', 'C\'est -tion, la fin la plus fréquente : la direction. Pense à « directeur », qui contient un t.', ['direcsion', 'direcssion', 'direccion']),
     N('u8-mys-110', 1, T, 'À la', 'télévi…', 'télévision', ', on parle du chat retrouvé sur le toit.', 'On entend « zion » : c\'est -sion avec un seul s, comme la télévision. Pense à « vision ».', ['télévition', 'télévission', 'télévicion']),
 
@@ -187,7 +187,7 @@
     N('u8-mys-303', 3, T, 'L\'enquêteur fait une', 'déduc…', 'déduction', 'grâce aux miettes sur la table.', 'C\'est -tion, la fin la plus fréquente : une déduction, comme une direction.'),
     N('u8-mys-304', 3, T, 'La', 'dispari…', 'disparition', 'du chapeau de papi reste une énigme.', 'C\'est -tion, la fin la plus fréquente : la disparition, comme l\'apparition.'),
     N('u8-mys-305', 3, T, 'Hugo écrit la', 'descrip…', 'description', 'du sac perdu.', 'C\'est -tion, la fin la plus fréquente : une description. Le t s\'y prononce « s ».'),
-    N('u8-mys-306', 3, T, 'Le jeu de piste est une', 'excur…', 'excursion', 'dans les bois.', 'Après le r, on trouve -sion : une excursion. C\'est la même fin que dans « version ».'),
+    N('u8-mys-306', 3, T, 'Le jeu de piste est une', 'excur…', 'excursion', 'dans les bois.', 'Après le r, on trouve aussi -sion : une excursion. C\'est la même fin que dans « version ».'),
     N('u8-mys-307', 3, T, 'Les enquêteurs emportent des', 'provi…', 'provisions', 'pour la longue chasse au trésor.', 'On entend « zion » : c\'est -sion avec un seul s. Des provisions, comme une décision.'),
     N('u8-mys-308', 3, T, 'Ce dessin est une', 'illu…', 'illusion', 'd\'optique : le vase devient deux visages.', 'On entend « zion » : c\'est -sion avec un seul s. Une illusion, comme la télévision.'),
     N('u8-mys-309', 3, T, 'Il faut une grande', 'préci…', 'précision', 'pour dessiner le plan du grenier.', 'On entend « zion » : c\'est -sion avec un seul s. Pense à « précis » et à « préciser ».'),
@@ -196,7 +196,7 @@
     // Palier 4 : pièges (noms courants en -ssion, -sion après r, -tion à ne pas confondre)
     N('u8-mys-401', 4, T, 'Ce portrait aux yeux malins donne une drôle d\'', 'impre…', 'impression', '.', 'Piège ! Impression fait partie des noms courants en -ssion. Pense à « impressionnant », qui garde ss.'),
     N('u8-mys-402', 4, T, 'Les enfants ont une vraie', 'pa…', 'passion', 'pour les jeux de piste.', 'Piège ! Passion fait partie des noms courants en -ssion. Pense à « passionnant », qui garde ss.'),
-    N('u8-mys-403', 4, T, 'La nouvelle', 'ver…', 'version', 'du code est plus facile à lire.', 'Piège ! Après le r, on trouve -sion : une version. Retiens-la avec « excursion ».'),
+    N('u8-mys-403', 4, T, 'La nouvelle', 'ver…', 'version', 'du code est plus facile à lire.', 'Piège ! Après le r, on trouve aussi -sion : une version. Retiens-la avec « excursion ».'),
     N('u8-mys-404', 4, T, 'Une', 'divi…', 'division', 'permet de trouver le dernier chiffre du code.', 'Piège ! On entend « zion » : c\'est -sion avec un seul s. Pense au verbe « diviser ».'),
     N('u8-mys-405', 4, T, 'L\'enquêtrice a une bonne', 'intui…', 'intuition', ': le chat est dans l\'armoire !', 'Piège ! On entend « sion », mais intuition finit par -tion, la fin la plus fréquente. Pense à « intuitif ».'),
     N('u8-mys-406', 4, T, 'Zoé a l\'', 'inten…', 'intention', 'de résoudre l\'énigme avant midi.', 'Piège ! On pourrait écrire -sion, mais intention s\'écrit -tion, comme attention. Pense à « intentionnel ».'),

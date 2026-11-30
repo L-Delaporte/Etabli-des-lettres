@@ -44,7 +44,7 @@
 
     // Palier 3 : saisie, mots plus longs et « au » caché au milieu
     O('u9-ave-301', 3, T, 'Au croisement, un', 'pot…', 'poteau', 'en bois indique le chemin du refuge.', 'Le poteau est « un » poteau : nom masculin. Le son « o » de la fin s\'écrit donc -eau, comme dans « un bateau ».'),
-    O('u9-ave-302', 3, T, 'Le guide traverse le désert sur une vieille', 'mot…', 'moto', 'rouge.', 'On dit « une moto » : un nom féminin ne finit pas en -eau. Il s\'écrit avec un simple o, comme « photo ».'),
+    O('u9-ave-302', 3, T, 'Le guide traverse le désert sur une vieille', 'mot…', 'moto', 'rouge.', 'On dit « une moto » : un nom féminin ne finit presque jamais en -eau. Il s\'écrit avec un simple o, comme « photo ».'),
     O('u9-ave-303', 3, T, 'L\'alpiniste déroule un long', 'roul…', 'rouleau', 'de corde.', 'Pense au verbe « rouler » : un rouleau, c\'est une corde bien roulée. Ce nom masculin finit par -eau.'),
     O('u9-ave-304', 3, T, 'Après la traversée du torrent, Zoé fait sécher ses', 'ch…ssettes', 'chaussettes', 'au soleil.', 'On retrouve « au » dans toute la famille : chausser, une chaussure, des chaussettes. Le son « o » s\'y écrit au.'),
     O('u9-ave-305', 3, T, 'Dans la savane, une', '…truche', 'autruche', 'court plus vite que notre jeep.', 'Au début du mot, le son « o » s\'écrit ici au, comme dans « un automne » : au-tru-che. À mémoriser.'),

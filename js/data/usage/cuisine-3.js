@@ -60,7 +60,7 @@
     O('u9-cui-403', 4, T, 'Au potager, papi déroule le', 'tuy…', 'tuyau', 'pour arroser les salades.', 'Piège : tuyau s\'écrit -au, et pas -eau, comme « noyau ». Au pluriel, on ajoute un x : des tuyaux.'),
     O('u9-cui-404', 4, T, 'Au marché, le fermier vend un', 'gr…s', 'gros', 'chou vert.', 'Pense au féminin « grosse » : on entend un o simple et le s. Le mot « gros » s\'écrit donc o, puis un s muet.'),
     O('u9-cui-405', 4, T, 'Mamie range ses confitures dans de grands', 'boc…x', 'bocaux', 'en verre.', 'Piège : un bocal, des bocaux. Les mots en -al font leur pluriel en -aux, sans e : ce n\'est pas la finale -eau.'),
-    O('u9-cui-406', 4, T, 'Le pot de miel est rangé tout en', 'h…t', 'haut', 'du placard.', 'Pense à « haute » et à « hauteur » : on y voit au et on entend le t. Le mot « haut » commence par un h muet.'),
+    O('u9-cui-406', 4, T, 'Le pot de miel est rangé tout en', 'h…t', 'haut', 'du placard.', 'Pense à « haute » et à « hauteur » : on y voit au et on entend le t. Le mot « haut » commence aussi par un h, qu\'on n\'entend pas.'),
     O('u9-cui-407', 4, T, 'J\'étale le coulis de fraises avec le', 'd…s', 'dos', 'd\'une cuillère.', 'Pense à « dossier » et à « adosser » : on y entend un o simple et le s. Le mot « dos » finit donc par un s muet.'),
     O('u9-cui-408', 4, T, 'Une fois pétrie, la pâte à pain a besoin d\'une heure de', 'rep…s', 'repos', '.', 'Pense au verbe « reposer » : on y entend le s. Le mot « repos » s\'écrit donc avec un simple o et un s muet.'),
     O('u9-cui-409', 4, T, 'Je trempe le bout de mon', 'artich…', 'artichaut', 'dans la vinaigrette.', 'Piège : artichaut finit par -aut, avec au et un t muet. C\'est un mot à mémoriser, comme « un saut ».'),
@@ -193,7 +193,7 @@
     In('u12-cui-210', 2, T, 'J\'aime les tartes aux pommes, et j\'aime', 'auss…', 'aussi', 'les tartes aux poires.', 'Aussi commence par au, prend deux s et finit par un simple i, sans s ni t. Il ne change jamais.'),
 
     // Palier 3 : saisie, mots plus longs
-    Mu('u12-cui-301', 3, T, 'Je mélange un fromage', 'blan…', 'blanc', 'avec des fines herbes.', 'Au féminin, on dit « blanche » : la lettre c s\'y fait entendre avec le h. « Blanc » finit donc par un c muet.'),
+    Mu('u12-cui-301', 3, T, 'Je mélange un fromage', 'blan…', 'blanc', 'avec des fines herbes.', 'Au féminin, on écrit « blanche » : on y voit le c, devant le h. « Blanc » finit donc par un c muet.'),
     Do('u12-cui-302', 3, T, 'Une salade verte', 'a…ompagne', 'accompagne', 'très bien la quiche au fromage.', 'Au début du mot, ac- double souvent la consonne : accompagner, comme accrocher. On écrit deux c.'),
     Ac('u12-cui-303', 3, T, 'Le thermomètre indique la', 'temp…rature', 'température', 'du four.', 'Coupe : tem-pé-ra-tu-re. Le e finit sa syllabe et se prononce « é » : il prend un accent aigu.'),
     Mb('u12-cui-304', 3, T, 'Le vendredi soir, nous achetons des crêpes à', 'e…porter', 'emporter', '.', 'Devant le p, on écrit m au lieu de n : em-por-ter. Les lèvres se ferment pour dire m, puis p.'),

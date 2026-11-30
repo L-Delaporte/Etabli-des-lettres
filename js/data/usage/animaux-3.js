@@ -107,12 +107,12 @@
     L('u10-ani-401', 4, T, 'Le fermier range ses billets dans son', 'portefe…', 'portefeuille', 'avant le marché aux bestiaux.', 'Piège ! On dit « un portefeuille », et pourtant la fin est longue : c\'est une exception de la carte.'),
     L('u10-ani-402', 4, T, 'Le refuge pour chiens réserve un bel', 'acc…', 'accueil', 'aux visiteurs.', 'Piège ! Après c, on écrit -ueil et non -euil, pour garder le son « k » : l\'accueil.'),
     L('u10-ani-403', 4, T, 'Ce', 'recu…', 'recueil', 'de poèmes parle des oiseaux du jardin.', 'Piège ! Après c, on écrit -ueil : un recueil, comme l\'accueil. Ainsi, le c garde le son « k ».'),
-    L('u10-ani-404', 4, T, 'Le jeune poulain se', 'débrou…', 'débrouille', 'déjà tout seul.', 'Piège ! On dit « il », mais c\'est un verbe : pour les verbes, c\'est toujours la forme longue, -ouille.'),
+    L('u10-ani-404', 4, T, 'Le jeune poulain se', 'débrou…', 'débrouille', 'déjà tout seul.', 'Piège ! Débrouille n\'est pas un nom ici : c\'est le verbe se débrouiller. Pour les verbes, c\'est toujours la forme longue, -ouille.'),
     L('u10-ani-405', 4, T, 'Le lapin grignote une branche de', 'fen…', 'fenouil', '.', 'Piège ! On dit « le fenouil », un nom masculin : la fin est courte, -ouil, sans e à la fin.'),
     L('u10-ani-406', 4, T, 'Avec sa roue bleue et verte, ce paon est une vraie', 'merve…', 'merveille', '.', 'Piège ! On dit « une merveille » : un nom féminin, donc la fin est longue, -eille.'),
     L('u10-ani-407', 4, T, 'Le soigneur mesure la', 'ta…', 'taille', 'du bébé girafe.', 'Piège ! On dit « la taille » : c\'est un nom féminin, donc la fin est longue, -aille, comme la paille.'),
     L('u10-ani-408', 4, T, 'Mon chien a gagné une', 'méda…', 'médaille', 'au concours.', 'Piège ! On dit « une médaille » : un nom féminin, donc c\'est la fin longue, -aille.'),
-    L('u10-ani-409', 4, T, 'La photographe règle son', 'appar…', 'appareil', 'pour prendre le lion.', 'Piège ! On dit « un appareil », un nom masculin : la fin est courte, -eil, comme un réveil.'),
+    L('u10-ani-409', 4, T, 'La photographe règle son', 'appar…', 'appareil', 'pour photographier le lion.', 'Piège ! On dit « un appareil », un nom masculin : la fin est courte, -eil, comme un réveil.'),
     L('u10-ani-410', 4, T, 'Les deux chatons ont un pelage', 'pare…', 'pareil', '.', 'Piège ! « Pelage » est masculin : la fin est courte, pareil. Au féminin, on écrirait pareille.')
   ]);
 
@@ -123,7 +123,7 @@
     I('u11-ani-103', 1, T, 'Dans la nature, les tortues vivent très', 'longtem…', 'longtemps', '.', 'Longtemps finit par ps, comme le mot « temps ». C\'est un mot invariable : il ne change jamais.', ['longtemp', 'longtems', 'longtemt']),
     I('u11-ani-104', 1, T, 'Le petit zèbre se cache', 'parm…', 'parmi', 'les grands du troupeau.', 'Parmi n\'a jamais de s : c\'est le piège de la carte. C\'est un mot invariable à retenir.', ['parmis', 'parmit', 'parmie']),
     I('u11-ani-105', 1, T, 'Le hibou chasse', 'pendan…', 'pendant', 'la nuit.', 'Pendant finit par un t muet, comme souvent et maintenant. C\'est un mot invariable de la carte.', ['pendans', 'pendand', 'pendan']),
-    I('u11-ani-106', 1, T, 'Le pigeon voyageur ne se perd', 'jamai…', 'jamais', '.', 'Jamais finit par un s, comme toujours et depuis. C\'est un mot invariable : il ne change pas.', ['jamai', 'jamait', 'jamaix']),
+    I('u11-ani-106', 1, T, 'Le pigeon voyageur ne se perd presque', 'jamai…', 'jamais', '.', 'Jamais finit par un s, comme toujours et depuis. C\'est un mot invariable : il ne change pas.', ['jamai', 'jamait', 'jamaix']),
     I('u11-ani-107', 1, T, 'La chèvre grimpe', 'souven…', 'souvent', 'sur les rochers.', 'Souvent finit par un t muet, comme pendant. Range-le dans la liste des mots invariables en t.', ['souvens', 'souvend', 'souven']),
     I('u11-ani-108', 1, T, 'Ce chiot gourmand mange', 'tro…', 'trop', 'vite sa pâtée.', 'Trop finit par un p muet, comme beaucoup. Ces deux mots invariables vont ensemble dans la liste en p.', ['trot', 'tros', 'trau']),
     I('u11-ani-109', 1, T, 'Le renard boit d\'abord, il se couche', 'ensuit…', 'ensuite', 'au soleil.', 'Ensuite finit par un e, comme le mot « suite ». C\'est un mot invariable de la carte.', ['ensuit', 'ensuites', 'ensuitte']),
@@ -163,13 +163,13 @@
     I('u11-ani-407', 4, T, 'Ce poisson rouge nage', 'mieu…', 'mieux', 'depuis que l\'eau est propre.', 'Piège ! Mieux finit par un x, comme le mot « deux ». C\'est un mot invariable qui ne change jamais.'),
     I('u11-ani-408', 4, T, 'Le chien attend son petit maître', 'devan…', 'devant', 'l\'école.', 'Piège ! Devant finit par un t muet, comme avant. C\'est un mot invariable, le contraire de derrière.'),
     I('u11-ani-409', 4, T, 'Le lionceau est petit,', 'pourtan…', 'pourtant', 'il rugit déjà fort.', 'Piège ! Pourtant finit par un t muet, comme pendant. C\'est un mot invariable à retenir.'),
-    I('u11-ani-410', 4, T, 'Le vieux chat dort', 'parfoi…', 'parfois', 'dans le panier du chien.', 'Piège ! Parfois finit par un s, même s\'il parle d\'une seule fois, comme autrefois.')
+    I('u11-ani-410', 4, T, 'Le vieux chat dort', 'parfoi…', 'parfois', 'dans le panier du chien.', 'Piège ! Parfois finit toujours par un s, comme le mot « fois » et comme autrefois. C\'est un mot invariable.')
   ]);
 
   LettresBank.add('us-12', [
     // Palier 1 : QCM, une carte différente par question
     XM('u12-ani-101', 1, T, 'Le petit lapin', 'blan…', 'blanc', 'dort au fond de son clapier, roulé en boule.', 'Au féminin, on dit « blanche » : on entend le son du c. Le mot « blanc » garde donc un c muet.', ['blan', 'blanq', 'blans']),
-    XD('u12-ani-102', 1, T, 'Debout sur un rocher, la', 'marmo…e', 'marmotte', 'siffle pour prévenir toute sa famille.', 'On entend « ote » à la fin : le t se double, marmotte, comme une chouette. C\'est un mot à mémoriser.', ['marmote', 'marmothe', 'marmoette']),
+    XD('u12-ani-102', 1, T, 'Debout sur un rocher, la', 'marmo…e', 'marmotte', 'siffle pour prévenir toute sa famille.', 'Marmotte prend deux t, comme une chouette ou une carotte. Rien ne l\'indique à l\'oreille : c\'est un mot à mémoriser.', ['marmote', 'marmothe', 'marmoette']),
     XA('u12-ani-103', 1, T, 'Le guépard est un', 'f…lin', 'félin', 'très rapide qui vit dans la savane africaine.', 'Coupe en syllabes : fé-lin. Le e finit la syllabe et se prononce « é » : il prend un accent aigu.', ['felin', 'fèlin', 'fêlin']),
     XB('u12-ani-104', 1, T, 'Le', 'ca…pagnol', 'campagnol', 'fait son nid sous les herbes hautes de la prairie.', 'Devant p, on écrit m au lieu de n : campagnol, comme campagne. Les lèvres se ferment pour dire p.', ['canpagnol', 'cenpagnol', 'cammpagnol']),
     XS('u12-ani-105', 1, T, 'La couleuvre a une peau', 'li…e', 'lisse', 'et brillante qui glisse entre les herbes.', 'Pour entendre « s » entre deux voyelles, on double le s : lisse. Avec un seul s, on lirait « lize ».', ['lise', 'lice', 'lisce']),
@@ -188,7 +188,7 @@
     XS('u12-ani-206', 2, T, 'Sur la plage, le crabe ouvre et referme ses', 'pin…es', 'pinces', '.', 'Après une consonne, le son « s » s\'écrit ici c, car un c devant e fait « s » : des pinces, comme une cerise.'),
     XG('u12-ani-207', 2, T, 'Au bord de la rivière, le castor', 'ron…e', 'ronge', 'le tronc d\'un jeune arbre.', 'Devant e, le g est doux comme un j : il ronge, comme il mange. Pas besoin d\'ajouter un u.'),
     XH('u12-ani-208', 2, T, 'La vache ne mange que des plantes : c\'est un animal', '…erbivore', 'herbivore', '.', 'Pense à « herbe » : herbivore garde le h muet du début, comme toute sa famille.'),
-    XT('u12-ani-209', 2, T, 'Pour aider les personnes aveugles, le chien guide suit une longue', 'forma…ion', 'formation', '.', 'Pense à « former » et à « formateur » : on y voit le t. On écrit donc formation.'),
+    XT('u12-ani-209', 2, T, 'Pour aider les personnes aveugles, le chien-guide suit une longue', 'forma…ion', 'formation', '.', 'Pense à « formateur », de la même famille : on y voit le t. On écrit donc formation, avec -tion.'),
     XO('u12-ani-210', 2, T, 'Dans la basse-cour, le petit de la dinde est le', 'dindonn…', 'dindonneau', '.', 'Le petit de la dinde est un nom masculin en -eau, comme le chevreau et le souriceau.'),
 
     // Palier 3 : saisie, phrases plus longues
@@ -213,6 +213,6 @@
     XB('u12-ani-407', 4, T, 'En jouant, les chatons', 'e…mêlent', 'emmêlent', 'toute la pelote de laine.', 'Piège ! Devant m aussi, on écrit m : emmêler, comme emmener. On entend « an », puis un m.'),
     XS('u12-ani-408', 4, T, 'Notre classe fait une', 'vi…ite', 'visite', 'à la ferme des chèvres.', 'Piège ! On entend « z » entre deux voyelles : un seul s suffit pour visite, comme pour une rose.'),
     XG('u12-ani-409', 4, T, 'Le', 'g…ai', 'geai', 'cache des glands dans la forêt pour l\'hiver.', 'Piège ! Le geai garde un e après le g pour faire le son « j » devant a, comme dans un pigeon.'),
-    XT('u12-ani-410', 4, T, 'Le dresseur répète ses gestes avec patience pour faciliter la', 'compréhen…ion', 'compréhension', 'du jeune chien.', 'Piège ! Après le son « an », c\'est -sion avec un seul s, comme une pension. Pense à « compréhensible ».')
+    XT('u12-ani-410', 4, T, 'Le dresseur répète ses gestes avec patience pour faciliter la', 'compréhen…ion', 'compréhension', 'du jeune chien.', 'Piège ! Pense à « compréhensible », de la même famille : on y voit un s. On écrit donc compréhension, avec -sion.')
   ]);
 })();

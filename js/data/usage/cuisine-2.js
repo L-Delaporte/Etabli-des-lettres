@@ -10,7 +10,7 @@
     // Palier 1 : QCM, le son « s » ou « z » s'entend bien dans la phrase
     S('u5-cui-101', 1, T, 'Le chef ajoute une', 'pin…ée', 'pincée', 'de sel dans la soupe.', 'Après le n, le c fait « s » devant é : une pincée. Devant le é, pas besoin de cédille.', ['pinsée', 'pinssée', 'pinçée']),
     S('u5-cui-102', 1, T, 'Le matin, je bois mon chocolat chaud dans une grande', 'ta…e', 'tasse', '.', 'On entend « s » entre deux voyelles : il faut deux s. Avec un seul s, on lirait « taze ».', ['tase', 'tace', 'taçe']),
-    S('u5-cui-103', 1, T, 'Dans mon jus de fruits, je mets un', 'gla…on', 'glaçon', 'pour le rafraîchir.', 'Devant le o, le c prend une cédille pour faire « s » : un glaçon. Sans elle, on lirait « glacon » avec un son « k ».', ['glacon', 'glason', 'glasson']),
+    S('u5-cui-103', 1, T, 'Dans mon jus de fruits, je mets un', 'gla…on', 'glaçon', 'pour le rafraîchir.', 'Devant le o, le c prend une cédille pour faire « s » : un glaçon. Sans elle, on lirait « glakon », avec un son « k ».', ['glacon', 'glason', 'glasson']),
     S('u5-cui-104', 1, T, 'Au marché, nous achetons une barquette de', 'frai…es', 'fraises', 'bien sucrées.', 'On entend « z » entre deux voyelles : un seul s suffit, comme dans « une rose ».', ['fraisses', 'fraices', 'fraiçes']),
     S('u5-cui-105', 1, T, 'Au pique-nique, papa fait griller une', 'sauci…e', 'saucisse', 'pour chacun.', 'On entend « s » entre deux voyelles : on double le s. Avec un seul s, on lirait « saucize ».', ['saucise', 'saucice', 'sauciçe']),
     S('u5-cui-106', 1, T, 'Le', 'cui…inier', 'cuisinier', 'du restaurant porte une grande toque blanche.', 'On entend « z » entre deux voyelles : un seul s suffit. C\'est la même famille que « cuisine ».', ['cuissinier', 'cuicinier', 'cuiçinier']),
@@ -47,7 +47,7 @@
     S('u5-cui-401', 4, T, 'Le pâtissier fouette une crème bien', 'épai…e', 'épaisse', '.', 'Au féminin, épais devient épaisse : deux s pour garder le son « s ». Avec un seul, on lirait « épaize ».'),
     S('u5-cui-402', 4, T, 'Le pêcheur vend un beau', 'poi…on', 'poisson', 'frais au marché du port.', 'Entre deux voyelles, deux s font « s » : un poisson. Avec un seul s, on entendrait « z » et ce serait un autre mot.'),
     S('u5-cui-403', 4, T, 'Le chef', 're…oit', 'reçoit', 'ses invités avec un grand sourire.', 'Devant le o, le c prend une cédille : il reçoit. Devant e, elle disparaît : recevoir, nous recevons.'),
-    S('u5-cui-404', 4, T, 'Pendant la cuisson, papa doit', 'arro…er', 'arroser', 'le poulet avec son jus.', 'Pense à « arrosoir » : un seul s, qui chante « z » entre deux voyelles. Avec deux s, on lirait « arrosser ».'),
+    S('u5-cui-404', 4, T, 'Pendant la cuisson, papa doit', 'arro…er', 'arroser', 'le poulet avec son jus.', 'Pense à « arrosoir » : un seul s, qui chante « z » entre deux voyelles. Avec deux s, on entendrait « s » et non « z ».'),
     S('u5-cui-405', 4, T, 'Avec une fourchette, il faut', 'écra…er', 'écraser', 'les pommes de terre pour la purée.', 'Un seul s entre deux voyelles chante « z » : écraser. Deux s feraient « écrasser », qui n\'existe pas.'),
     S('u5-cui-406', 4, T, 'Pour faire une omelette, je dois', 'ca…er', 'casser', 'quatre œufs dans un bol.', 'Deux s pour entendre « s » : casser des œufs. Avec un seul s, c\'est « caser », ranger dans une petite place.'),
     S('u5-cui-407', 4, T, 'Le boulanger saupoudre ses petits pains de graines de', 'sé…ame', 'sésame', '.', 'Entre le é et le a, on entend « z » : un seul s suffit. Le début du mot, lui, prend un s simple.'),
@@ -141,7 +141,7 @@
     V('u7-cui-307', 3, T, 'Le boulanger façonne une brioche en forme d\'', 'élé…ant', 'éléphant', '.', 'Le ph se prononce « f » : un éléphant. C\'est un mot savant venu du grec, à mémoriser.'),
     V('u7-cui-308', 3, T, 'Je pétris la pâte au', 'r…thme', 'rythme', 'de la musique.', 'Le y se prononce « i » : le rythme. Ce mot savant cache aussi un th, comme dans « rythmique ».'),
     V('u7-cui-309', 3, T, 'L\'', '…orloge', 'horloge', 'de la cuisine annonce l\'heure du goûter.', 'Le h du début ne se prononce pas : une horloge. C\'est un mot à mémoriser, comme « heure ».'),
-    V('u7-cui-310', 3, T, 'Au goûter, je mange un', '…aourt', 'yaourt', 'nature avec du miel.', 'Ce mot venu de Turquie commence par un y qui se lit « i » : un yaourt. Il est à mémoriser.'),
+    V('u7-cui-310', 3, T, 'Au goûter, je mange un', '…aourt', 'yaourt', 'nature avec du miel.', 'Ce mot venu de la langue turque commence par un y, qu\'on entend comme au début de « yeux » : un yaourt. À mémoriser.'),
 
     // Palier 4 : pièges, mots savants moins fréquents
     V('u7-cui-401', 4, T, 'Avec le rôti, mamie sert un gratin', 'dau…inois', 'dauphinois', '.', 'Le ph se prononce « f » : dauphinois. Ce plat vient du Dauphiné, une région des Alpes.'),
@@ -179,7 +179,7 @@
     N('u8-cui-207', 2, T, 'La', 'nutri…ion', 'nutrition', 'étudie les aliments et leurs bienfaits.', 'Pense à « nutritif », de la même famille, qui a un t : on écrit -tion. La nutrition.'),
     N('u8-cui-208', 2, T, 'Ce gâteau renversé est une', 'inven…ion', 'invention', 'de mon grand-père.', 'Pense au verbe « inventer » : il contient un t, donc on écrit -tion. Une invention.'),
     N('u8-cui-209', 2, T, 'Chez nous, les crêpes de la Chandeleur sont une', 'tradi…ion', 'tradition', '.', '-tion est la fin la plus fréquente : une tradition. Le t se prononce « s », comme dans « traditionnel ».'),
-    N('u8-cui-210', 2, T, 'Avant la randonnée, nous préparons les', 'provi…ions', 'provisions', 'du pique-nique.', 'Entre le i et le o, on entend « z » : un seul s suffit. Des provisions, comme une division.'),
+    N('u8-cui-210', 2, T, 'Avant la randonnée, nous préparons les', 'provi…ions', 'provisions', 'du pique-nique.', 'On entend « zion » après une voyelle : c\'est -sion avec un seul s. Des provisions, comme une division.'),
 
     // Palier 3 : saisie, mots plus longs
     N('u8-cui-301', 3, T, 'Le fromager propose une', 'sélec…ion', 'sélection', 'de fromages de montagne.', 'Pense au mot « sélectif » : on y entend le t. On écrit donc -tion : la sélection.'),

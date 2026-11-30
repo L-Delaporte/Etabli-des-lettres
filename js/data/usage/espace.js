@@ -136,8 +136,8 @@
     A('u3-esp-302', 3, T, 'Le', 't…lescope', 'télescope', 'de l\'observatoire est pointé vers Saturne.', 'Coupe : té-les-co-pe. Le premier e finit la syllabe : « é ». Le deuxième, suivi d\'un s, n\'a pas d\'accent.'),
     A('u3-esp-303', 3, T, 'Tout l\'', '…quipage', 'équipage', 'se prépare pour le décollage.', 'Coupe : é-qui-pa-ge. Le e finit la syllabe et se dit « é » : il prend un accent aigu.'),
     A('u3-esp-304', 3, T, 'Chaque', 'r…acteur', 'réacteur', 'de la fusée crache une longue flamme.', 'Coupe : ré-ac-teur. Le e finit la syllabe et se dit « é » : il prend un accent aigu.'),
-    A('u3-esp-305', 3, T, 'Jupiter est une planète', 'g…ante', 'géante', 'faite surtout de gaz.', 'Coupe : gé-ante. Le e finit la syllabe et se dit « é » : accent aigu, comme dans « un géant ».'),
-    A('u3-esp-306', 3, T, 'Le tardigrade est une', 'esp…ce', 'espèce', 'minuscule qui résiste au froid de l\'espace.', 'Coupe : es-pè-ce. Devant la syllabe « ce » au e muet, on écrit è. Le premier e, suivi d\'un s, reste sans accent.'),
+    A('u3-esp-305', 3, T, 'Jupiter est une planète', 'g…ante', 'géante', 'faite surtout de gaz.', 'Coupe : gé-an-te. Le e finit la syllabe et se dit « é » : accent aigu, comme dans « un géant ».'),
+    A('u3-esp-306', 3, T, 'Dans la station, les astronautes font pousser une', 'esp…ce', 'espèce', 'de laitue rouge.', 'Coupe : es-pè-ce. Devant la syllabe « ce » au e muet, on écrit è. Le premier e, suivi d\'un s, reste sans accent.'),
     A('u3-esp-307', 3, T, 'Dans la station, les astronautes mènent une', 'exp…rience', 'expérience', 'sur les plantes.', 'Coupe : ex-pé-rien-ce. Le e de « pé » finit la syllabe et se dit « é » : il prend un accent aigu.'),
     A('u3-esp-308', 3, T, 'Au moment de l\'', 'arr…t', 'arrêt', 'des moteurs, la capsule flotte en silence.', 'C\'est un mot à mémoriser : comme « arrêter », « arrêt » porte un accent circonflexe sur le e.'),
     A('u3-esp-309', 3, T, 'La nuit, les étoiles brillent au-dessus de nos', 't…tes', 'têtes', '.', 'C\'est un mot à mémoriser : « tête » porte un accent circonflexe, comme « fête » et « tempête ».'),
@@ -203,6 +203,6 @@
     B('u4-esp-407', 4, T, 'Au', 'pri…temps', 'printemps', ', les nuits deviennent plus courtes.', 'Piège ! « Prin » est suivi d\'un t : on écrit n. Mais dans « temps », on écrit bien m devant le p.'),
     B('u4-esp-408', 4, T, 'Les savants observent une planète', 'i…connue', 'inconnue', 'très loin d\'ici.', 'Piège ! La lettre suivante est un c, pas m, b ou p : on écrit donc n, comme dans « inviter ».'),
     B('u4-esp-409', 4, T, 'Au planétarium, chaque', 'e…fant', 'enfant', 'reçoit une carte du ciel.', 'Piège ! Devant le f, on écrit n, pas m : un enfant. Le m ne va que devant m, b et p.'),
-    B('u4-esp-410', 4, T, 'Le soir, nous aimons', 'co…templer', 'contempler', 'la Voie lactée.', 'Piège ! Devant le t, on écrit n : con-. Puis, dans « templer », on écrit m devant le p.')
+    B('u4-esp-410', 4, T, 'Le soir, nous aimons', 'co…templer', 'contempler', 'la Voie lactée.', 'Piège ! Devant le t, on écrit n : con-. Puis, dans la syllabe « tem », on écrit m devant le p.')
   ]);
 })();

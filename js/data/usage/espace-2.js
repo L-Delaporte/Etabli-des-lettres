@@ -27,7 +27,7 @@
     S('u5-esp-205', 2, T, 'Mon amie a', 're…u', 'reçu', 'un livre sur les planètes.', 'Devant le u, le c ferait « k ». Il faut la cédille pour entendre « s » : elle a reçu.'),
     S('u5-esp-206', 2, T, 'La', 'surfa…e', 'surface', 'de Mars est couverte de cailloux rouges.', 'Devant le e, le c chante « s » : la surface. La cédille ne sert que devant a, o et u.'),
     S('u5-esp-207', 2, T, 'Au planétarium, nous apprenons une', 'le…on', 'leçon', 'sur les étoiles.', 'Devant le o, le c ferait « k ». La cédille lui garde le son « s » : une leçon.'),
-    S('u5-esp-208', 2, T, 'Vénus est la planète', 'voi…ine', 'voisine', 'de la Terre.', 'Entre deux voyelles, un seul s chante « z » : voisine. Avec deux s, on lirait « voissine ».'),
+    S('u5-esp-208', 2, T, 'Vénus est une planète', 'voi…ine', 'voisine', 'de la Terre.', 'Entre deux voyelles, un seul s chante « z » : voisine. Avec deux s, on lirait « voissine ».'),
     S('u5-esp-209', 2, T, 'Le', 'vi…age', 'visage', 'de l\'astronaute sourit derrière la vitre du casque.', 'Entre deux voyelles, un seul s fait « z » : vi-sage. Deux s donneraient le son « s ».'),
     S('u5-esp-210', 2, T, 'Au', 'mu…ée', 'musée', 'de l\'air et de l\'espace, nous voyons une vraie fusée.', 'Entre u et é, un seul s chante « z » : un musée, comme une fusée ou une rose.'),
 
@@ -101,7 +101,7 @@
     G('u6-esp-405', 4, T, 'Une fusée', 'ar…entée', 'argentée', 'brille au soleil.', 'Piège ! On entend « j », mais devant le e, c\'est un g : argentée, comme l\'argent.'),
     G('u6-esp-406', 4, T, 'Les savants découvrent une planète', 'étran…e', 'étrange', '.', 'Piège ! Devant le e, le son « j » s\'écrit g : étrange. Pense à « étrangeté », qui garde le g.'),
     G('u6-esp-407', 4, T, 'Dans la station, rien ne', 'bou…ait', 'bougeait', 'pendant la nuit.', 'Piège ! Devant le a, on glisse un e pour garder le son « j » : il bougeait, du verbe bouger.'),
-    G('u6-esp-408', 4, T, 'La fusée', '…rimpe', 'grimpe', 'tout droit vers le ciel.', 'Piège ! Devant une consonne comme le r, le g est toujours dur : elle grimpe. Le u ne sert à rien ici.'),
+    G('u6-esp-408', 4, T, 'La fusée', '…rimpe', 'grimpe', 'tout droit vers le ciel.', 'Piège ! Devant le r, le g est dur, comme devant a, o et u : elle grimpe. Le u ne sert à rien ici.'),
     G('u6-esp-409', 4, T, 'Le pilote porte une', 'ba…e', 'bague', 'en forme d\'étoile.', 'Piège ! On n\'entend pas le u, mais il est indispensable : sans lui, on lirait « baje ».'),
     G('u6-esp-410', 4, T, 'Sur la Lune, l\'astronaute se sent très', 'lé…er', 'léger', '.', 'Piège ! Devant le e, le g chante « j » : léger. Pense à « légèreté », qui garde aussi le g.')
   ]);
@@ -121,7 +121,7 @@
 
     // Palier 2 : saisie
     H('u7-esp-201', 2, T, 'Par le', '…ublot', 'hublot', ', l\'astronaute voit la Terre toute bleue.', 'Le h du début ne se prononce pas, mais il s\'écrit : un hublot. C\'est un mot à mémoriser.'),
-    H('u7-esp-202', 2, T, 'L\'', '…élium', 'hélium', 'est le deuxième gaz du Soleil.', 'Le h ne s\'entend pas, mais il s\'écrit : l\'hélium. Ce nom vient de « hélios », le Soleil en grec.'),
+    H('u7-esp-202', 2, T, 'L\'', '…élium', 'hélium', 'est le deuxième gaz le plus présent dans le Soleil.', 'Le h ne s\'entend pas, mais il s\'écrit : l\'hélium. Ce nom vient de « hélios », le Soleil en grec.'),
     H('u7-esp-203', 2, T, 'Le', 'gra…ique', 'graphique', 'montre la vitesse de la fusée.', 'Le ph se prononce « f » : graphique. Pense à « photographie », qui contient aussi -graph-.'),
     H('u7-esp-204', 2, T, 'Neil Armstrong est le premier être', '…umain', 'humain', 'à marcher sur la Lune.', 'Le h du début ne s\'entend pas : humain. Pense à « humanité », de la même famille, qui garde le h.'),
     H('u7-esp-205', 2, T, 'Le Soleil est une étoile d\'un', 't…pe', 'type', 'assez commun.', 'Le son « i » s\'écrit y : un type. Pense à « typique », de la même famille, qui garde le y.'),
@@ -150,7 +150,7 @@
     H('u7-esp-404', 4, T, 'Par', '…asard', 'hasard', ', la sonde a découvert une petite lune de Saturne.', 'Piège ! On n\'entend pas le h du début, mais il s\'écrit : par hasard. C\'est un mot à mémoriser.'),
     H('u7-esp-405', 4, T, 'Les élèves écoutent l\'astronome dans un grand', 'am…ithéâtre', 'amphithéâtre', '.', 'Piège ! Deux lettres savantes : ph se prononce « f » et th « t ». Amphithéâtre se termine comme théâtre.'),
     H('u7-esp-406', 4, T, 'L\'', '…ôtesse', 'hôtesse', 'nous accueille au planétarium.', 'Piège ! Le h du début ne s\'entend pas : l\'hôtesse. Il s\'écrit, comme dans « hôtel », de la même famille.'),
-    H('u7-esp-407', 4, T, 'Au tout début, l\'Univers était un grand', '…aos', 'chaos', '.', 'Piège ! Ici, ch se prononce « k » : le chaos. Pense à « chaotique », de la même famille.'),
+    H('u7-esp-407', 4, T, 'Pour les Grecs anciens, au début du monde, tout était un grand', '…aos', 'chaos', '.', 'Piège ! Ici, ch se prononce « k » : le chaos. Pense à « chaotique », de la même famille.'),
     H('u7-esp-408', 4, T, 'Chaque jour, l\'astronaute fait de la', 'g…mnastique', 'gymnastique', '.', 'Piège ! Le son « i » s\'écrit y : gymnastique. Pense à « gymnase », de la même famille.'),
     H('u7-esp-409', 4, T, 'Les savants ont une', 'mé…ode', 'méthode', 'pour peser les planètes.', 'Piège ! On entend « t », mais on écrit th : une méthode. C\'est un mot savant à mémoriser.'),
     H('u7-esp-410', 4, T, 'Les astronautes rentrent sur Terre en', 'triom…e', 'triomphe', '.', 'Piège ! On entend « f », mais on écrit ph : un triomphe. Pense à « triompher », de la même famille.')

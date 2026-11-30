@@ -27,7 +27,7 @@
     M('u1-ani-205', 2, T, 'Au lever du jour, le', 'chan…', 'chant', 'du merle réveille la ferme.', 'Pense au verbe « chanter » : on y entend le t. Le mot « chant » finit donc par un t muet.'),
     M('u1-ani-206', 2, T, 'Le pic tape sur le', 'boi…', 'bois', 'pour trouver des insectes.', 'Pense à un chemin « boisé », plein d\'arbres : on y entend le s. Le mot « bois » finit donc par un s muet.'),
     M('u1-ani-207', 2, T, 'L\'ours polaire a un pelage', 'épai…', 'épais', 'qui le protège du froid.', 'Au féminin, on dit « épaisse », et on dit aussi « épaisseur » : le s s\'entend. « Épais » garde un s muet.'),
-    M('u1-ani-208', 2, T, 'Le hibou part chasser', 'tar…', 'tard', 'dans la nuit.', 'Pense au verbe « tarder » et à « en retard » : on y entend le d. Le mot « tard » finit donc par un d muet.'),
+    M('u1-ani-208', 2, T, 'Le hibou part chasser', 'tar…', 'tard', 'dans la nuit.', 'Pense au verbe « tarder » et à l\'adjectif « tardif » : on y entend le d. Le mot « tard » finit donc par un d muet.'),
     M('u1-ani-209', 2, T, 'Le bœuf est assez', 'for…', 'fort', 'pour tirer une charrette.', 'Au féminin, on dit « forte » : le t s\'entend. Au masculin, « fort » garde donc un t muet.'),
     M('u1-ani-210', 2, T, 'L\'ourson', 'gourman…', 'gourmand', 'plonge sa patte dans le miel.', 'Au féminin, on dit « gourmande » : on entend le d. Le mot « gourmand » finit donc par un d muet.'),
 
@@ -141,7 +141,7 @@
     A('u3-ani-307', 3, T, 'Le coq dresse fièrement sa', 'cr…te', 'crête', 'rouge.', 'Autrefois, on écrivait « creste », avec un s. Ce s a disparu et l\'accent circonflexe l\'a remplacé.'),
     A('u3-ani-308', 3, T, 'Une', 'gu…pe', 'guêpe', 'tourne autour du pot de confiture.', 'Autrefois, on écrivait « guespe », avec un s. Ce s a disparu : l\'accent circonflexe le remplace.'),
     A('u3-ani-309', 3, T, 'Le pic creuse son nid dans le tronc du', 'ch…ne', 'chêne', '.', 'Autrefois, on écrivait « chesne », avec un s. Ce s a disparu et l\'accent circonflexe l\'a remplacé.'),
-    A('u3-ani-310', 3, T, 'L\'', '…crevisse', 'écrevisse', 'marche à reculons au fond du ruisseau.', 'Coupe en syllabes : é-cre-visse. Le premier e finit sa syllabe et se dit « é » ; le deuxième est muet.'),
+    A('u3-ani-310', 3, T, 'L\'', '…crevisse', 'écrevisse', 'se cache sous les pierres du ruisseau.', 'Coupe en syllabes : é-cre-visse. Le premier e finit sa syllabe et se dit « é » ; le deuxième est muet.'),
 
     // Palier 4 : pièges, pas d'accent devant deux consonnes ou une consonne prononcée
     A('u3-ani-401', 4, T, 'Le', 'p…rroquet', 'perroquet', 'répète les mots de la petite fille.', 'Piège ! Le e est suivi de deux r : pas d\'accent. On l\'entend pourtant « è », comme dans « terre ».'),
@@ -162,7 +162,7 @@
     B('u4-ani-102', 1, T, 'Le gorille tape sur sa poitrine comme sur un', 'ta…bour', 'tambour', '.', 'Après le « an », il y a un b. Devant b, on écrit m : un tambour, comme une jambe.', ['tanbour', 'tembour', 'tamboure']),
     B('u4-ani-103', 1, T, 'Les moutons broutent l\'herbe du', 'cha…p', 'champ', 'voisin.', 'Le mot finit par un p muet. Devant ce p, on écrit m au lieu de n : un champ, comme une lampe.', ['chanp', 'chemp', 'champt']),
     B('u4-ani-104', 1, T, 'L\'éléphant aspire l\'eau avec sa', 'tro…pe', 'trompe', '.', 'Regarde la lettre qui suit : c\'est un p. Devant p, on écrit m au lieu de n : une trompe.', ['tronpe', 'trompre', 'tromppe']),
-    B('u4-ani-105', 1, T, 'Une', 'colo…be', 'colombe', 'blanche roucoule sur la place.', 'Après le « on », il y a un b. Devant b, on écrit m : une colombe, comme une bombe.', ['colonbe', 'collombe', 'colombre']),
+    B('u4-ani-105', 1, T, 'Une', 'colo…be', 'colombe', 'blanche roucoule sur la place.', 'Après le « on », il y a un b. Devant b, on écrit m : une colombe, comme une ombre.', ['colonbe', 'collombe', 'colombre']),
     B('u4-ani-106', 1, T, 'Les flamants roses sont très', 'no…breux', 'nombreux', 'sur l\'étang.', 'Après le « on », il y a un b. Devant b, on écrit m : nombreux, comme « un nombre ».', ['nonbreux', 'nombreu', 'nombraux']),
     B('u4-ani-107', 1, T, 'L\'ours brun adore cueillir les', 'fra…boises', 'framboises', 'sauvages.', 'Regarde la lettre qui suit le « an » : c\'est un b. Devant b, on écrit m : des framboises.', ['franboises', 'frambroises', 'framboisses']),
     B('u4-ani-108', 1, T, 'Le', 'chi…panzé', 'chimpanzé', 'casse des noix avec une pierre.', 'Après le « in », il y a un p. Devant p, on écrit m : chimpanzé, comme dans « simple ».', ['chinpanzé', 'chimpansé', 'chimpenzé']),
@@ -177,7 +177,7 @@
     B('u4-ani-205', 2, T, 'À la course, le guépard est', 'i…battable', 'imbattable', '.', 'Après le « i », il y a un b. Devant b, on écrit m : imbattable, comme impossible devant le p.'),
     B('u4-ani-206', 2, T, 'La chauve-souris dort dans une grotte', 'so…bre', 'sombre', '.', 'Après le « on », il y a un b. Devant b, on écrit m : sombre, comme une ombre.'),
     B('u4-ani-207', 2, T, 'Le koala aime', 'gri…per', 'grimper', 'en haut des eucalyptus.', 'Après le « in », il y a un p. Devant p, on écrit m : grimper, comme dans « simple ».'),
-    B('u4-ani-208', 2, T, 'Les loups vivent en meute et chassent', 'ense…ble', 'ensemble', '.', 'Dans « semble », le b suit le son « an » : on écrit m. Au début, le s demande un n : ensemble.'),
+    B('u4-ani-208', 2, T, 'Les loups vivent en meute et chassent', 'ense…ble', 'ensemble', '.', 'Dans « semble », le b suit le son « an » : on écrit m. Au début, la lettre qui suit est un s : on garde le n.'),
     B('u4-ani-209', 2, T, 'Les lapins de garenne vivent à la', 'ca…pagne', 'campagne', '.', 'Après le « an », il y a un p. Devant p, on écrit m : la campagne, comme un camp.'),
     B('u4-ani-210', 2, T, 'Le petit singe', 'e…brasse', 'embrasse', 'sa maman sur la joue.', 'Regarde la lettre qui suit : c\'est un b. Devant b, on écrit m : il embrasse, comme une jambe.'),
 

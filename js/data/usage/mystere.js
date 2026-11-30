@@ -129,7 +129,7 @@
     A('u3-mys-207', 2, T, 'La dernière énigme est cachée près du', 'man…ge', 'manège', '.', 'Coupe : ma-nè-ge. Devant la syllabe « ge » au e muet, on écrit è, comme dans « collègue ».'),
     A('u3-mys-208', 2, T, 'Le bus s\'immobilise à l\'', 'arr…t', 'arrêt', 'où attend le dernier indice.', 'L\'accent circonflexe remplace un ancien s, qu\'on retrouve dans « arrestation ».'),
     A('u3-mys-209', 2, T, 'Le coffre du grenier est rempli de vieux', 'v…tements', 'vêtements', '.', 'L\'accent circonflexe remplace un ancien s, qu\'on retrouve dans « vestiaire », où l\'on range ses habits.'),
-    A('u3-mys-210', 2, T, 'Léa a une', 'id…e', 'idée', 'géniale pour ouvrir le cadenas.', 'Coupe : i-dée. Le e finit la syllabe et se dit « é » : il prend un accent aigu.'),
+    A('u3-mys-210', 2, T, 'Léa a une', 'id…e', 'idée', 'géniale pour ouvrir le cadenas.', 'Coupe : i-dée. Le e qui se dit « é » n\'est suivi d\'aucune consonne : il prend un accent aigu, comme dans « fée ».'),
 
     // Palier 3 : saisie, mots plus longs, circonflexes retrouvés grâce à la famille
     A('u3-mys-301', 3, T, 'Ce vieux carnet appartenait à un', 'anc…tre', 'ancêtre', 'de Jules.', 'L\'accent circonflexe remplace un ancien s, qu\'on retrouve dans « ancestral », qui vient des ancêtres.'),
@@ -171,7 +171,7 @@
 
     // Palier 2 : saisie
     B('u4-mys-201', 2, T, 'Papa va nous', 'e…ener', 'emmener', 'au musée des énigmes.', 'Devant le m, on écrit m au lieu de n : emmener. On écrit donc deux m de suite.'),
-    B('u4-mys-202', 2, T, 'Chaque indice porte un', 'ta…pon', 'tampon', 'en forme d\'étoile.', 'Devant le p, on écrit m au lieu de n : un tampon. Le deuxième « on », suivi de rien, garde son n.'),
+    B('u4-mys-202', 2, T, 'Chaque indice porte un', 'ta…pon', 'tampon', 'en forme d\'étoile.', 'Devant le p, on écrit m au lieu de n : un tampon. Le deuxième « on », à la fin du mot, garde son n.'),
     B('u4-mys-203', 2, T, 'Le coffre est', 're…pli', 'rempli', 'de vieilles cartes au trésor.', 'Devant le p, on écrit m au lieu de n : rempli, comme remplacer.'),
     B('u4-mys-204', 2, T, 'Un indice est caché sous un gros', 'cha…pignon', 'champignon', 'en plastique.', 'Devant le p, on écrit m au lieu de n : un champignon, comme la campagne.'),
     B('u4-mys-205', 2, T, 'Les indices sont', 'no…breux', 'nombreux', 'dans ce jardin.', 'Devant le b, on écrit m au lieu de n : nombreux, comme le nombre.'),

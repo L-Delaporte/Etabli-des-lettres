@@ -111,7 +111,7 @@
     K('u7-myt-101', 1, T, 'Les grandes', 'p…ramides', 'pyramides', 'd\'Égypte se dressent près du Nil.', 'Le son « i » s\'écrit y dans ce mot venu du grec. Pense à « pyramidal », de la même famille.', ['piramides', 'pirramides', 'pyramydes']),
     K('u7-myt-102', 1, T, 'Apollon joue de la', 'l…re', 'lyre', 'pour les dieux de l\'Olympe.', 'Le son « i » s\'écrit y dans ce mot grec : la lyre. Avec un i, on écrirait le verbe « lire ».', ['lire', 'lirre', 'lhyre']),
     K('u7-myt-103', 1, T, 'Le maître raconte l\'', '…istoire', 'histoire', 'd\'Ulysse à la classe.', 'Histoire commence par un h muet : on fait l\'élision, l\'histoire. Pense à « historien ».', ['istoire', 'hystoire', 'ystoire']),
-    K('u7-myt-104', 1, T, 'Les', 'dau…ins', 'dauphins', 'sont les amis de Poséidon.', 'Le son « f » s\'écrit ph dans ce mot à mémoriser : un dauphin. Pense à « dauphine ».', ['daufins', 'dauffins', 'dofins']),
+    K('u7-myt-104', 1, T, 'Les', 'dau…ins', 'dauphins', 'sont les amis de Poséidon.', 'Le son « f » s\'écrit ph dans ce mot à mémoriser : un dauphin, comme un phoque, autre ami de la mer.', ['daufins', 'dauffins', 'dofins']),
     K('u7-myt-105', 1, T, 'Chaque', 'm…e', 'mythe', 'grec raconte une aventure des dieux.', 'Ce mot grec s\'écrit avec un y et un th. Pense à « mythologie », de la même famille.', ['mite', 'mithe', 'myte']),
     K('u7-myt-106', 1, T, 'Apollon dirige la', '…orale', 'chorale', 'des neuf Muses.', 'Dans ce mot savant, ch se prononce « k » : une chorale. C\'est l\'exemple de la carte.', ['corale', 'korale', 'qorale']),
     K('u7-myt-107', 1, T, 'Selon la légende, le', '…énix', 'phénix', 'renaît toujours de ses cendres.', 'Le son « f » s\'écrit ph dans ce mot venu du grec : le phénix. C\'est un mot à mémoriser.', ['fénix', 'ffénix', 'fénics']),
@@ -160,7 +160,7 @@
     // Palier 1 : QCM, -tion, -ssion ou -sion
     N('u8-myt-101', 1, T, 'Ce mythe grec raconte la', 'créa…ion', 'création', 'du monde.', 'Pense à « créateur » : on y voit le t. On écrit donc création, avec la fin la plus fréquente.', ['créassion', 'créasion', 'créacion']),
     N('u8-myt-102', 1, T, 'Les Muses donnent l\'', 'inspira…ion', 'inspiration', 'aux poètes.', '-tion est la fin la plus fréquente, et on dit « inspirateur » avec un t : inspiration.', ['inspirassion', 'inspirasion', 'inspiracion']),
-    N('u8-myt-103', 1, T, 'Hermès a une', 'mi…ion', 'mission', ': porter les messages de Zeus.', 'Mission est de la famille de « transmettre » : avec -mettre, c\'est -ssion. Un seul s ferait « z ».', ['mition', 'mision', 'micion']),
+    N('u8-myt-103', 1, T, 'Hermès a une', 'mi…ion', 'mission', ': porter les messages de Zeus.', 'Mission est un nom courant en -ssion, à retenir, comme passion. Avec un seul s, on entendrait « z ».', ['mition', 'mision', 'micion']),
     N('u8-myt-104', 1, T, 'Zeus prend une', 'déci…ion', 'décision', 'importante pour les dieux.', 'On entend « zion » : c\'est -sion avec un seul s. C\'est l\'exemple de la carte : une décision.', ['décition', 'décission', 'décizion']),
     N('u8-myt-105', 1, T, 'Athéna offre sa', 'protec…ion', 'protection', 'à la ville d\'Athènes.', 'Pense à « protecteur » : on y voit le t. On écrit donc protection.', ['protecsion', 'protecssion', 'proteccion']),
     N('u8-myt-106', 1, T, 'Écoute avec', 'atten…ion', 'attention', 'l\'histoire d\'Ulysse.', 'Pense à « attentif » : on y entend le t. On écrit donc attention.', ['attension', 'attenssion', 'attencion']),
@@ -202,7 +202,7 @@
     N('u8-myt-406', 4, T, 'Le marteau de Thor est sa', 'posse…ion', 'possession', 'la plus précieuse.', 'Piège ! Pense à « posséder », qui a déjà deux s. On entend « s » entre deux voyelles : possession.'),
     N('u8-myt-407', 4, T, 'Artémis vise toujours avec une grande', 'préci…ion', 'précision', '.', 'Piège ! On entend « zion » : -sion avec un seul s. Pense à « précise », qui a aussi un s.'),
     N('u8-myt-408', 4, T, 'Prométhée a une bonne', 'inten…ion', 'intention', ': aider les humains.', 'Piège ! On entend « s », mais c\'est -tion, la fin la plus fréquente, comme dans « attention ».'),
-    N('u8-myt-409', 4, T, 'Ulysse trouve toujours une', 'solu…ion', 'solution', 'astucieuse.', 'Piège ! Aucun verbe ne montre le t, mais -tion est la fin la plus fréquente : une solution.'),
+    N('u8-myt-409', 4, T, 'Ulysse trouve toujours une', 'solu…ion', 'solution', 'astucieuse.', 'Piège ! On entend « sion », mais c\'est -tion, la fin la plus fréquente : une solution, comme une addition.'),
     N('u8-myt-410', 4, T, 'Sur cette', 'illustra…ion', 'illustration', ', Thor tient son marteau magique.', 'Piège ! Pense à « illustrateur » : on y voit le t. On écrit donc illustration.')
   ]);
 })();

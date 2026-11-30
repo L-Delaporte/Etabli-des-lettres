@@ -49,7 +49,7 @@
     M('u1-oce-403', 4, T, 'Le', 'cor…', 'corps', 'du dauphin glisse très vite dans l\'eau.', 'Pense à « corporel » : on y entend le p. Mais « corps » prend aussi un s muet après le p, à mémoriser.'),
     M('u1-oce-404', 4, T, 'Le', 'tem…', 'temps', 'est doux, idéal pour une sortie en bateau.', 'Pense à « temporaire » : on y entend le p. Mais « temps » prend aussi un s muet après le p, à mémoriser.'),
     M('u1-oce-405', 4, T, 'Le', 'poi…', 'poids', 'd\'une baleine bleue peut dépasser cent tonnes.', 'C\'est un mot à mémoriser : « poids » prend un d et un s muets. Ne le confonds pas avec le « pois », le petit légume.'),
-    M('u1-oce-406', 4, T, 'Les tortues marines nagent en', 'pai…', 'paix', 'dans la baie.', 'Piège ! Dans « paisible », on entend un s, mais « paix » s\'écrit avec un x muet. C\'est un mot à mémoriser.'),
+    M('u1-oce-406', 4, T, 'Les tortues marines nagent en', 'pai…', 'paix', 'dans la baie.', 'Piège ! Dans « paisible », on entend un s qui se dit « z », mais « paix » s\'écrit avec un x muet. C\'est un mot à mémoriser.'),
     M('u1-oce-407', 4, T, 'Un banc de', 'haren…s', 'harengs', 'brille sous la surface de l\'eau.', 'Aucun mot de la famille n\'aide : c\'est à mémoriser. « Hareng » finit par -ng, comme « rang » ou « étang ».'),
     M('u1-oce-408', 4, T, 'Par le', 'hublo…', 'hublot', ', Tom voit passer des poissons de toutes les couleurs.', 'C\'est un mot à mémoriser : « hublot » finit par un t muet, comme « matelot », un autre mot de marin.'),
     M('u1-oce-409', 4, T, 'Un', 'goélan…', 'goéland', 'se pose sur le toit du phare.', 'Aucun mot de la famille n\'aide ici : c\'est à mémoriser. « Goéland » finit par un d muet, comme « grand ».'),
@@ -67,11 +67,11 @@
     D('u2-oce-107', 1, T, 'Je vais', 'o…rir', 'offrir', 'ce joli coquillage à ma grand-mère.', 'Au début du mot, of- double le f : offrir, comme « offrande ». Les deux f ne changent pas le son.', ['ofrir', 'ofrire', 'offrire']),
     D('u2-oce-108', 1, T, 'La marée montante va', 'e…acer', 'effacer', 'nos traces dans le sable.', 'Au début du mot, ef- double le f : effacer, comme « effort » ou « efficace ». On n\'écrit pas d\'accent.', ['efacer', 'éfacer', 'éffacer']),
     D('u2-oce-109', 1, T, 'Avec sa', 'pe…e', 'pelle', ', Tom creuse un grand trou dans le sable.', 'On entend « è » devant le l : il faut deux l, comme dans « belle » ou « vaisselle ». Une pelle.', ['pele', 'pèle', 'pell']),
-    D('u2-oce-110', 1, T, 'Après la baignade, je m\'enroule dans ma', 'servie…e', 'serviette', '.', 'La fin « ète » s\'écrit ici -ette, avec deux t, comme dans « assiette » : une serviette de plage.', ['serviete', 'serviète', 'servièttes']),
+    D('u2-oce-110', 1, T, 'Après la baignade, je m\'enroule dans ma', 'servie…e', 'serviette', '.', 'La fin « ète » s\'écrit ici -ette, avec deux t, comme dans « assiette » : une serviette de plage.', ['serviete', 'serviète', 'serviaite']),
 
     // Palier 2 : saisie
     D('u2-oce-201', 2, T, 'Pour plonger, Nina ajuste ses', 'lune…es', 'lunettes', 'et son tuba.', 'La fin « ète » s\'écrit ici -ette, avec deux t, comme dans « chouette » : des lunettes de plongée.'),
-    D('u2-oce-202', 2, T, 'Avec son', 'épuise…e', 'épuisette', ', Hugo observe les petits poissons de la flaque.', 'La fin « ète » s\'écrit -ette, avec deux t, comme dans « casquette » : une épuisette pour pêcher à la main.'),
+    D('u2-oce-202', 2, T, 'Avec son', 'épuise…e', 'épuisette', ', Hugo observe les petits poissons de la flaque.', 'La fin « ète » s\'écrit -ette, avec deux t, comme dans « casquette » : une épuisette, un petit filet à manche.'),
     D('u2-oce-203', 2, T, 'Avec des', 'jume…es', 'jumelles', ', on voit les baleines au loin.', 'Pense à « jumeau » → « jumelle », comme « beau » → « belle » : la fin -elle prend deux l.'),
     D('u2-oce-204', 2, T, 'Les passagers montent à bord par la', 'passere…e', 'passerelle', '.', 'On entend « è » devant le l à la fin : il faut deux l, comme dans « belle » ou « échelle ».'),
     D('u2-oce-205', 2, T, 'Autrefois, les', 'carave…es', 'caravelles', 'traversaient l\'océan à la voile.', 'On entend « è » devant le l à la fin : -elle prend deux l, comme dans « belle ». Une caravelle.'),
@@ -103,7 +103,7 @@
     D('u2-oce-407', 4, T, 'Le village veut', 'ho…orer', 'honorer', 'les sauveteurs en mer.', 'Piège ! On écrit « honneur » avec deux n, mais « honorer » n\'en prend qu\'un. C\'est à mémoriser.'),
     D('u2-oce-408', 4, T, 'La corne de brume du phare est très', 'so…ore', 'sonore', '.', 'Piège ! On écrit « sonner » avec deux n, mais « sonore » n\'en prend qu\'un, comme « honorer ».'),
     D('u2-oce-409', 4, T, 'Une grosse vague', 'a…latit', 'aplatit', 'le château de sable.', 'Piège ! « Aplatir » vient de « plat » : il commence par ap- mais n\'a qu\'un p. La vague aplatit.'),
-    D('u2-oce-410', 4, T, 'Pour les marins, le phare est un ami', 'fidè…e', 'fidèle', '.', 'Piège ! « Fidèle » finit par -èle avec un seul l, comme « modèle ». L\'accent grave remplace le double l.')
+    D('u2-oce-410', 4, T, 'Pour les marins, le phare est un ami', 'fidè…e', 'fidèle', '.', 'Piège ! « Fidèle » finit par -èle avec un seul l, comme « modèle ». On entend « è », écrit ici avec un accent grave.')
   ]);
 
   LettresBank.add('us-3', [
@@ -125,7 +125,7 @@
     A('u3-oce-203', 2, T, 'L\'', 'h…lice', 'hélice', 'du bateau tourne très vite dans l\'eau.', 'Coupe en syllabes : hé-li-ce. Le e finit la syllabe et se dit « é » : il prend un accent aigu.'),
     A('u3-oce-204', 2, T, 'Cet été, nous partons en', 'croisi…re', 'croisière', 'sur la Méditerranée.', 'Coupe en syllabes : croi-siè-re. Devant la syllabe « re » au e muet, on écrit è, comme dans « rivière ».'),
     A('u3-oce-205', 2, T, 'Une', 'barri…re', 'barrière', 'de corail protège la plage des grosses vagues.', 'Coupe en syllabes : bar-riè-re. Devant la syllabe « re » au e muet, on écrit è, comme dans « lumière ».'),
-    A('u3-oce-206', 2, T, 'Dans le conte, une', 'sir…ne', 'sirène', 'chante sur un rocher.', 'On entend « è » devant la syllabe « ne » au e muet : on écrit è, comme dans « une reine » ou « graine ».'),
+    A('u3-oce-206', 2, T, 'Dans le conte, une', 'sir…ne', 'sirène', 'chante sur un rocher.', 'On entend « è » devant la syllabe « ne » au e muet : on écrit è, comme dans « elle se promène ».'),
     A('u3-oce-207', 2, T, 'Une', '…toile', 'étoile', 'de mer est accrochée au rocher.', 'Coupe en syllabes : é-toi-le. Le e finit la syllabe et se dit « é » : il prend un accent aigu.'),
     A('u3-oce-208', 2, T, 'La plume de la mouette est très', 'lég…re', 'légère', '.', 'Coupe en syllabes : lé-gè-re. Devant la syllabe « re » au e muet, on écrit è, comme dans « mère ».'),
     A('u3-oce-209', 2, T, 'Tout l\'', '…quipage', 'équipage', 'salue les passagers du bateau.', 'Coupe en syllabes : é-qui-pa-ge. Le e finit la syllabe et se dit « é » : il prend un accent aigu.'),
@@ -167,7 +167,7 @@
     B('u4-oce-107', 1, T, 'Tout au fond de l\'océan, l\'eau est très', 'so…bre', 'sombre', '.', 'Regarde la lettre qui suit : c\'est un b. Devant b, on écrit m et non n : sombre.', ['sonbre', 'sambre', 'sanbre']),
     B('u4-oce-108', 1, T, 'De', 'no…breux', 'nombreux', 'poissons vivent autour du récif.', 'Regarde la lettre qui suit : c\'est un b. Devant b, on écrit m : nombreux, comme « nombre ».', ['nonbreux', 'nombreus', 'nonbreus']),
     B('u4-oce-109', 1, T, 'Jules aime', 'tre…per', 'tremper', 'ses pieds dans les vagues.', 'Regarde la lettre qui suit : c\'est un p. Devant p, on écrit m et non n : tremper.', ['trenper', 'tramper', 'tranper']),
-    B('u4-oce-110', 1, T, 'En', 'septe…bre', 'septembre', ', l\'eau de la mer est encore douce.', 'Regarde la lettre qui suit : c\'est un b. Devant b, on écrit m : septembre, comme « novembre ».', ['septenbre', 'septambre', 'septanbre']),
+    B('u4-oce-110', 1, T, 'En', 'septe…bre', 'septembre', ', la mer est encore agréable pour nager.', 'Regarde la lettre qui suit : c\'est un b. Devant b, on écrit m : septembre, comme « novembre ».', ['septenbre', 'septambre', 'septanbre']),
 
     // Palier 2 : saisie
     B('u4-oce-201', 2, T, 'Sur le sable, on voit les', 'e…preintes', 'empreintes', 'd\'une tortue.', 'Regarde la lettre qui suit : c\'est un p. Devant p, on écrit m et non n : des empreintes.'),

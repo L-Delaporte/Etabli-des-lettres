@@ -51,7 +51,7 @@
     M('u1-voy-405', 4, T, 'Le', 'parcour…', 'parcours', 'de notre marche longe la rivière.', 'Piège ! « Parcourir » ne le montre pas, mais « parcours » finit par un s muet, même au singulier.'),
     M('u1-voy-406', 4, T, 'Notre logement se trouve sur un grand', 'boulevar…', 'boulevard', 'plein de cafés.', 'Piège ! Aucun mot de la famille ne t\'aide : « boulevard » finit par un d muet, comme « regard ».'),
     M('u1-voy-407', 4, T, 'À l\'aéroport, on vérifie le', 'poi…', 'poids', 'de chaque valise.', 'Piège ! « Poids » finit par deux lettres muettes, d et s, même au singulier. C\'est un mot à mémoriser.'),
-    M('u1-voy-408', 4, T, 'Dans le bus de la ville, je reste', 'debou…', 'debout', 'près de la porte.', 'Pense au « bout » et au verbe « aboutir » : on y entend le t. « Debout » finit donc par un t muet.'),
+    M('u1-voy-408', 4, T, 'Dans le bus de la ville, je reste', 'debou…', 'debout', 'près de la porte.', '« Debout » vient de « bout ». Pense au verbe « aboutir », arriver au bout : on y entend le t, muet dans « debout ».'),
     M('u1-voy-409', 4, T, 'Avant la marche, je fais un double', 'nœu…', 'nœud', 'à mes lacets.', 'Piège ! « Nouer » n\'a pas de d, mais « nœud » finit par un d muet. C\'est un mot à mémoriser.'),
     M('u1-voy-410', 4, T, 'Ce matin, un léger', 'brouillar…', 'brouillard', 'cache le sommet de la montagne.', 'Piège ! Aucun mot de la famille ne t\'aide : « brouillard » finit en -ard avec un d muet, comme « bavard ».')
   ]);

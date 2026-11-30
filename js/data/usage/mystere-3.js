@@ -26,7 +26,7 @@
     O('u9-mys-105', 1, T, 'Une tache de', 's…ce', 'sauce', 'tomate sur la nappe désigne le gourmand.', 'Au milieu d\'un mot, le son « o » s\'écrit o ou au. Ici, c\'est au : une sauce. Retiens : s-au-ce.', ['soce', 'seauce', 'sôce']),
     O('u9-mys-106', 1, T, 'La sonnette du', 'vél…', 'vélo', 'de Jade avait disparu : elle était au fond de son sac.', 'Vélo finit par un simple o, sans lettre muette, comme « moto ». C\'est un mot à mémoriser : v-é-l-o.', ['vélau', 'véleau', 'vélot']),
     O('u9-mys-107', 1, T, 'Un', 'cad…', 'cadeau', 'sans étiquette attend sous le sapin : qui l\'a déposé ?', 'Cadeau est un nom masculin qui finit par le son « o » : on écrit -eau, comme un rideau.', ['cadau', 'cado', 'cadot']),
-    O('u9-mys-108', 1, T, 'La clé du grenier était cachée dans le', 'pian…', 'piano', 'du salon.', 'Piano finit par un simple o, comme vélo. Pense à « pianoter » : on n\'y entend que le o.', ['pianau', 'pianeau', 'pianot']),
+    O('u9-mys-108', 1, T, 'La clé du grenier était cachée dans le', 'pian…', 'piano', 'du salon.', 'Piano finit par un simple o, comme vélo. Pense à « pianiste » : aucune lettre muette ne s\'ajoute après le o.', ['pianau', 'pianeau', 'pianot']),
     O('u9-mys-109', 1, T, 'Une plume bleue prouve qu\'un', 'ois…', 'oiseau', 'a visité le grenier.', 'Oiseau est un nom masculin qui finit par le son « o » : on écrit -eau. Au pluriel : des oiseaux.', ['oisau', 'oiso', 'oisot']),
     O('u9-mys-110', 1, T, 'Le pain est encore', 'ch…d', 'chaud', ': le boulanger disparu n\'est donc pas loin.', 'Cherche le féminin : « chaude ». On y entend le d, et le son « o » s\'écrit au. Donc : chaud.', ['chod', 'cheaud', 'chôd']),
 
@@ -45,7 +45,7 @@
     // Palier 3 : saisie, mots plus longs, au au début, o sans lettre muette
     O('u9-mys-301', 3, T, 'Ce', 'morc…', 'morceau', 'de papier déchiré complète le message secret.', 'Morceau est un nom masculin qui finit par le son « o » : il s\'écrit -eau. Au pluriel : des morceaux.'),
     O('u9-mys-302', 3, T, 'Avec un', 'pinc…', 'pinceau', 'et de la poudre, Inès fait apparaître une empreinte.', 'Pinceau est un nom masculin qui finit par « o » : on écrit -eau. Le c, devant e, chante « s ».'),
-    O('u9-mys-303', 3, T, 'Pour résoudre cette énigme, il faut faire travailler son', 'cerv…', 'cerveau', '.', 'Cerveau finit par -eau, comme beaucoup de noms masculins. Pense à « cervelle », qui garde le e.'),
+    O('u9-mys-303', 3, T, 'Pour résoudre cette énigme, il faut faire travailler son', 'cerv…', 'cerveau', '.', 'Cerveau est un nom masculin qui finit par le son « o » : on écrit -eau, comme un chapeau. Au pluriel : des cerveaux.'),
     O('u9-mys-304', 3, T, 'Les', 'cis…x', 'ciseaux', 'de la couturière étaient rangés dans le pot de fleurs.', 'Ciseaux finit par -eau, comme oiseau, avec le x du pluriel : on dit « une paire de ciseaux ».'),
     O('u9-mys-305', 3, T, 'L\'', '…teur', 'auteur', 'du message mystérieux signe chaque fois d\'une petite lune.', 'Auteur commence par au, comme automne ou aussi. C\'est un mot à mémoriser : au-teur.'),
     O('u9-mys-306', 3, T, 'Chaque', '…tomne', 'automne', ', l\'école organise un grand jeu de piste en forêt.', 'Automne commence par au, comme auteur. Attention aussi à son m muet : au-tom-ne. À mémoriser.'),

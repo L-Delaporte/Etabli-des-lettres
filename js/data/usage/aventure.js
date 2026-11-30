@@ -25,7 +25,7 @@
     M('u1-ave-203', 2, T, 'On entend le', 'brui…', 'bruit', 'joyeux de la cascade.', 'Pense au « bruitage », les bruits d\'un film : on y entend le t. Le mot « bruit » finit donc par un t muet.'),
     M('u1-ave-204', 2, T, 'Le sentier devient', 'étroi…', 'étroit', 'entre les rochers.', 'Au féminin, on dit « étroite » : on entend le t. Au masculin, « étroit » garde donc un t muet.'),
     M('u1-ave-205', 2, T, 'Le', 'ven…', 'vent', 'gonfle la voile du radeau.', 'Pense à « venteux », un jour plein de vent : on y entend le t. Le mot « vent » finit donc par un t muet.'),
-    M('u1-ave-206', 2, T, 'Le soir, grand-père fait le', 'réci…', 'récit', 'de son voyage en Amazonie.', 'Pense au verbe « réciter », raconter à voix haute : on y entend le t. « Récit » finit donc par un t muet.'),
+    M('u1-ave-206', 2, T, 'Le soir, grand-père fait le', 'réci…', 'récit', 'de son voyage en Amazonie.', 'Pense au verbe « réciter », dire un texte à voix haute : on y entend le t. « Récit » finit donc par un t muet.'),
     M('u1-ave-207', 2, T, 'Les mules assurent le', 'transpor…', 'transport', 'du matériel jusqu\'au col.', 'Pense au verbe « transporter » : on y entend le t. Le mot « transport » finit donc par un t muet.'),
     M('u1-ave-208', 2, T, 'Ce hamac offre un', 'confor…', 'confort', 'parfait pour la sieste.', 'Pense à « confortable » : on y entend le t. Le mot « confort » finit donc par un t muet.'),
     M('u1-ave-209', 2, T, 'D\'un', 'cou…', 'coup', 'de pagaie, Léa éloigne le radeau de la rive.', 'Pense au verbe « couper » : on y entend le p. Le mot « coup » finit donc par un p muet.'),
@@ -39,7 +39,7 @@
     M('u1-ave-305', 3, T, 'Ce plan', 'préci…', 'précis', 'mène tout droit au trésor.', 'Au féminin, on dit « précise » : on entend le s, qui chante « z ». Au masculin, « précis » garde un s muet.'),
     M('u1-ave-306', 3, T, 'Après la marche, les explorateurs ont un', 'appéti…', 'appétit', 'de géant.', 'Pense à « appétissant », qui donne envie de manger : on y entend le t. « Appétit » finit donc par un t muet.'),
     M('u1-ave-307', 3, T, 'Elle gonfle son', 'matela…', 'matelas', 'avant de dormir sous la tente.', 'Pense à « matelassé », rembourré comme un matelas : on y entend le s. « Matelas » finit donc par un s muet.'),
-    M('u1-ave-308', 3, T, 'Les enfants traversent le ruisseau sur un', 'tron…', 'tronc', 'couché.', 'Pense à un « tronçon », un morceau de tronc : on y entend le c, avec une cédille. « Tronc » finit par un c muet.'),
+    M('u1-ave-308', 3, T, 'Les enfants traversent le ruisseau sur un', 'tron…', 'tronc', 'couché.', 'Pense à un « tronçon », un morceau de tronc : on y voit le c, avec une cédille. « Tronc » finit par un c muet.'),
     M('u1-ave-309', 3, T, 'Au', 'bou…', 'bout', 'du sentier, on découvre un lac turquoise.', 'Pense au verbe « aboutir », arriver au bout : on y entend le t. Le mot « bout » finit donc par un t muet.'),
     M('u1-ave-310', 3, T, 'Le singe croque un', 'frui…', 'fruit', 'tombé de l\'arbre.', 'Pense à un « arbre fruitier », qui donne des fruits : on y entend le t. « Fruit » finit donc par un t muet.'),
 
@@ -47,9 +47,9 @@
     M('u1-ave-401', 4, T, 'Au retour, Malik est le', 'héro…', 'héros', 'du village.', 'Piège ! « Héroïne » et « héroïque » n\'ont pas de s, mais « héros » finit par un s muet. C\'est un mot à mémoriser.'),
     M('u1-ave-402', 4, T, 'Le trésor est caché dans un rocher', 'creu…', 'creux', 'près de la plage.', 'Piège ! Au féminin, on dit « creuse », avec un s. Pourtant, le masculin « creux » finit par un x. À mémoriser.'),
     M('u1-ave-403', 4, T, 'Le radeau glisse lentement sur le', 'marai…', 'marais', '.', 'Piège ! Aucun mot courant de la famille ne fait entendre ce s : « marais » est un mot à mémoriser, comme « palais ».'),
-    M('u1-ave-404', 4, T, 'Le sommet est couvert d\'un manteau', 'blan…', 'blanc', '.', 'Piège ! Le féminin « blanche » fait entendre « ch », mais « blanc » finit par un c muet. Retiens-le avec « blancheur ».'),
-    M('u1-ave-405', 4, T, 'Le', 'genti…', 'gentil', 'guide nous aide à porter les sacs.', 'Piège ! Ici, c\'est le l qui est muet : on dit « janti ». Le féminin « gentille » fait entendre ce l.'),
-    M('u1-ave-406', 4, T, 'La boussole est l\'', 'outi…', 'outil', 'le plus utile de l\'explorateur.', 'Piège ! Le l de « outil » ne se prononce pas. Pense à « l\'outillage », tous les outils : là, on l\'entend.'),
+    M('u1-ave-404', 4, T, 'Le sommet est couvert d\'un manteau', 'blan…', 'blanc', '.', 'Piège ! Le féminin « blanche » fait entendre « ch », mais « blanc » finit par un c muet. Ce c est déjà écrit dans « blanche ».'),
+    M('u1-ave-405', 4, T, 'Le', 'genti…', 'gentil', 'guide nous aide à porter les sacs.', 'Piège ! Ici, c\'est le l qui est muet : on dit « genti ». Au féminin, « gentille » garde ce l, et l\'écrit même deux fois.'),
+    M('u1-ave-406', 4, T, 'La boussole est l\'', 'outi…', 'outil', 'le plus utile de l\'explorateur.', 'Piège ! Le l de « outil » ne se prononce pas. Pense à « outiller », équiper d\'outils : le l y est toujours écrit.'),
     M('u1-ave-407', 4, T, 'Les campeurs regardent les étoiles toute la', 'nui…', 'nuit', '.', 'Piège ! On n\'entend rien à la fin, mais « nuit » prend un t, comme une « nuitée », une nuit passée au refuge.'),
     M('u1-ave-408', 4, T, 'Les explorateurs marchent dans le', 'respe…', 'respect', 'de la nature.', 'Piège ! Deux lettres muettes à la fin : le c et le t. Pense au verbe « respecter », où on les entend toutes les deux.'),
     M('u1-ave-409', 4, T, 'Un', 'tapi…', 'tapis', 'de mousse recouvre le sol de la forêt.', 'Piège ! On n\'entend pas le s, mais pense au verbe « tapisser », couvrir comme un tapis : le s revient.'),
@@ -77,7 +77,7 @@
     D('u2-ave-205', 2, T, 'Une', 'éche…e', 'échelle', 'de corde descend dans la grotte.', 'La fin -elle double le l : une échelle. Les deux l font chanter le e en « è », comme dans « pelle ».'),
     D('u2-ave-206', 2, T, 'Léo craque une', 'allume…e', 'allumette', 'pour faire le feu de camp.', 'La fin -ette double le t : une allumette, qui sert à allumer. On entend « è » devant les deux t.'),
     D('u2-ave-207', 2, T, 'Chaque', 'perso…e', 'personne', 'porte une lampe frontale.', 'La fin -onne double le n : une personne, comme « bonne ». Les deux n se suivent avant le e muet.'),
-    D('u2-ave-208', 2, T, 'Mia enfonce sa', 'casque…e', 'casquette', 'pour se protéger du soleil.', 'La fin -ette double le t : une casquette, comme une petite casque. On entend « è » devant les deux t.'),
+    D('u2-ave-208', 2, T, 'Mia enfonce sa', 'casque…e', 'casquette', 'pour se protéger du soleil.', 'La fin -ette double le t : une casquette, comme un petit casque. On entend « è » devant les deux t.'),
     D('u2-ave-209', 2, T, 'On découvre une', 'nouve…e', 'nouvelle', 'route vers la vallée.', 'Pense au masculin « nouvel », comme bel → belle : au féminin, on double le l. On écrit « nouvelle ».'),
     D('u2-ave-210', 2, T, 'Les villageois', 'a…laudissent', 'applaudissent', 'les explorateurs à leur retour.', 'Au début du mot, ap- double souvent le p : applaudir, comme « apporter ». Retiens les deux p.'),
 
@@ -102,7 +102,7 @@
     D('u2-ave-406', 4, T, 'Le guide a l\'', 'ho…eur', 'honneur', 'de planter le drapeau au sommet.', 'Piège ! « Honneur » double le n, alors que « honorer » n\'en a qu\'un. Retiens : honneur, deux n.'),
     D('u2-ave-407', 4, T, 'Le guide entre dans une', 'zo…e', 'zone', 'de jungle très dense.', 'Piège ! « Zone » n\'a qu\'un n, comme « téléphone » : la fin -onne ne vaut pas pour tous les mots. À mémoriser.'),
     D('u2-ave-408', 4, T, 'Ils rêvent de faire le tour de la', 'planè…e', 'planète', '.', 'Piège ! On entend « è » comme dans « chouette », mais « planète » prend un accent grave et un seul t.'),
-    D('u2-ave-409', 4, T, 'Elle sort son', 'a…areil', 'appareil', 'photo devant la cascade.', 'Au début du mot, ap- double le p : un appareil. Attention, le r reste seul : a-ppa-reil.'),
+    D('u2-ave-409', 4, T, 'Elle sort son', 'a…areil', 'appareil', 'photo devant la cascade.', 'Au début du mot, ap- double le p : un appareil. Attention, le r reste seul : ap-pa-reil.'),
     D('u2-ave-410', 4, T, 'La', 'bo…é', 'bonté', 'du vieux guide touche tous les voyageurs.', 'Piège ! « Bonne » double le n, mais « bonté » n\'en a qu\'un. Les mots d\'une famille ne doublent pas toujours pareil.')
   ]);
 

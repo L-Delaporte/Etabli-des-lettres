@@ -25,7 +25,7 @@
     O('u9-voy-104', 1, T, 'Devant la gare, un', '…tobus', 'autobus', 'rouge attend les voyageurs.', 'Autobus commence par au, comme automobile. Retiens bien ses trois syllabes : au-to-bus.', ['otobus', 'eautobus', 'hautobus']),
     O('u9-voy-105', 1, T, 'À midi, il fait très', 'ch…d', 'chaud', 'sur les marches de l\'Acropole.', 'Au féminin, on dit « chaude » : le son « o » s\'y écrit au, et le d muet se réveille.', ['chod', 'cheaud', 'chôd']),
     O('u9-voy-106', 1, T, 'Ma valise pèse un', 'kil…', 'kilo', 'de trop : je retire deux livres.', 'Kilo finit par un simple o, comme vélo. C\'est le petit nom du « kilogramme ».', ['kilau', 'kileau', 'kilot']),
-    O('u9-voy-107', 1, T, 'À New York, presque tous les taxis sont peints en', 'j…ne', 'jaune', '.', 'Jaune s\'écrit avec au, comme le verbe « jaunir ». Au milieu d\'un mot, on ne trouve presque jamais -eau.', ['jone', 'jeaune', 'jône']),
+    O('u9-voy-107', 1, T, 'À New York, presque tous les taxis sont peints en', 'j…ne', 'jaune', '.', 'Jaune s\'écrit avec au, comme le verbe « jaunir » : toute la famille garde au. C\'est un mot à mémoriser.', ['jone', 'jeaune', 'jône']),
     O('u9-voy-108', 1, T, 'Dans le train de nuit, je tire le', 'rid…', 'rideau', 'pour dormir tranquille.', 'Rideau est un nom masculin qui finit par « o » : on écrit -eau, comme un bateau ou un manteau.', ['ridau', 'rido', 'rideaut']),
     O('u9-voy-109', 1, T, 'À la sortie du métro, tournez à', 'g…che', 'gauche', 'pour voir la cathédrale.', 'Gauche s\'écrit avec au, comme « gaucher », celui qui écrit de la main gauche. Mot à mémoriser.', ['goche', 'geauche', 'gôche']),
     O('u9-voy-110', 1, T, 'Sur le quai, un', 'pann…', 'panneau', 'lumineux annonce le train pour Venise.', 'Panneau est un nom masculin qui finit par « o » : on écrit -eau. Au pluriel : des panneaux.', ['pannau', 'panno', 'panneo']),
@@ -148,7 +148,7 @@
     I('u11-voy-303', 3, T, 'À Amsterdam, on voit des vélos', 'part…', 'partout', '.', 'Partout, c\'est « par » collé à « tout » : on garde le t muet de « tout ». Il ne change jamais.'),
     I('u11-voy-304', 3, T, 'La terrasse est pleine : nous irons déjeuner', 'aill…', 'ailleurs', '.', 'Ailleurs prend deux l et finit par un s muet, comme toujours. Ce mot invariable est à mémoriser.'),
     I('u11-voy-305', 3, T, 'J\'ouvre ma valise et je range mes souvenirs', 'ded…', 'dedans', '.', 'Dedans, c\'est « de » collé à « dans » : on garde le s muet de « dans ». Il ne change jamais.'),
-    I('u11-voy-306', 3, T, 'Courage, nous sommes', 'pres…', 'presque', 'arrivés au sommet !', 'Presque finit par -que, comme « que ». Il garde toujours son e, même devant une voyelle.'),
+    I('u11-voy-306', 3, T, 'Courage, nous sommes', 'pres…', 'presque', 'arrivés au sommet !', 'Presque finit par -que, comme le petit mot « que », avec un e muet. Ce mot invariable ne change jamais.'),
     I('u11-voy-307', 3, T, 'Le vol de Paris à Rome dure', 'envir…', 'environ', 'deux heures.', 'Environ finit par -on, sans lettre muette : ni s ni t. C\'est un mot à mémoriser : en-vi-ron.'),
     I('u11-voy-308', 3, T, 'Du train, on aperçoit', 'parf…', 'parfois', 'un château sur une colline.', 'Parfois, c\'est « par » collé à « fois » : on garde le s de « fois », comme dans autrefois.'),
     I('u11-voy-309', 3, T, 'J\'aime', 'surt…', 'surtout', 'les voyages en train de nuit.', 'Surtout, c\'est « sur » collé à « tout » : on garde le t muet de « tout », comme dans partout.'),
@@ -205,13 +205,13 @@
     In('u12-voy-310', 3, T, 'Il fait si beau que nous déjeunons', 'deh…', 'dehors', ', sous un figuier.', 'Dehors, c\'est « de » collé à « hors » : on garde le h et le s muet. Il ne change jamais.'),
 
     // Palier 4 : saisie, pièges de toutes les cartes
-    Mu('u12-voy-401', 4, T, 'Quand la pluie arrive, nous trouvons un', 'abr…', 'abri', 'sous un vieux pont.', 'Piège ! On dit « abriter », mais « abri » s\'écrit sans t, comme « favori ». C\'est un mot à mémoriser.'),
+    Mu('u12-voy-401', 4, T, 'Quand la pluie arrive, nous trouvons un', 'abr…', 'abri', 'sous un vieux pont.', 'Piège ! On dit « abriter », mais « abri » s\'écrit sans t à la fin. C\'est un mot à mémoriser : un abri.'),
     Do('u12-voy-402', 4, T, 'Dans la savane, notre jeep s\'arrête à l\'ombre d\'un grand', 'a…acia', 'acacia', '.', 'Piège ! Acacia est une exception : malgré son début en ac-, il ne prend qu\'un seul c.'),
     Ac('u12-voy-403', 4, T, 'À Madrid, mon cousin commande le repas en', '…spagnol', 'espagnol', '.', 'Piège ! Coupe : es-pa-gnol. Le e est suivi du s dans la même syllabe : il ne prend pas d\'accent.'),
     Mb('u12-voy-404', 4, T, 'L\'Afrique est un', 'co…tinent', 'continent', 'immense, grand comme trois fois l\'Europe.', 'Piège ! Devant le t, on écrit n : un continent. Le m ne va que devant m, b et p.'),
     Ss('u12-voy-405', 4, T, 'Après le plat, le serveur nous apporte un', 'de…ert', 'dessert', 'glacé.', 'Piège ! Deux s pour entendre « s » : le dessert se mange. Avec un seul s, c\'est le désert de sable.'),
     Gu('u12-voy-406', 4, T, 'Un', 'villa…ois', 'villageois', 'nous indique gentiment le chemin du lac.', 'Devant o, il faut un e pour garder le g doux de « village » : un villageois, comme nous mangeons.'),
-    Sa('u12-voy-407', 4, T, 'Le soir, l\'', 'atmos…ère', 'atmosphère', 'du vieux marché est joyeuse.', 'Piège ! Atmosphère contient le mot « sphère », avec ph. Mais après le t, pas de h : at-mo-sphè-re.'),
+    Sa('u12-voy-407', 4, T, 'Le soir, l\'', 'atmos…ère', 'atmosphère', 'du vieux marché est joyeuse.', 'Piège ! Atmosphère contient le mot « sphère », avec ph. Mais il n\'y a pas de h après le t : at-mos-phè-re.'),
     Ti('u12-voy-408', 4, T, 'Guide de montagne est une belle', 'profe…', 'profession', 'pour qui aime marcher.', 'Piège ! Pense à « professeur » : on y voit deux s. On écrit donc profession, avec -ssion.'),
     Ai('u12-voy-409', 4, T, 'Ma sœur se', 'débr…', 'débrouille', 'très bien en anglais avec les passants.', 'Piège : c\'est un verbe, elle se débrouille. Les verbes prennent toujours la fin longue, -ouille.'),
     In('u12-voy-410', 4, T, 'Le sentier est raide ;', 'toutef…', 'toutefois', 'il reste facile pour les enfants.', 'Toutefois s\'écrit en un seul mot : « toute » collé à « fois ». On garde le e et le s muet.')

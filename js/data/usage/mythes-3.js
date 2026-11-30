@@ -59,10 +59,10 @@
     O('u9-myt-402', 4, T, 'La flûte de Pan est faite de plusieurs', 'tuy…x', 'tuyaux', 'de longueurs différentes.', 'Piège ! Tuyau s\'écrit avec -au, sans e. Au pluriel, il prend un x : des tuyaux.'),
     O('u9-myt-403', 4, T, 'Le collier de la déesse Freyja est un', 'joy…', 'joyau', 'merveilleux.', 'Piège ! Joyau finit par -au, sans e, comme tuyau. Ce mot est à mémoriser ; au pluriel : des joyaux.'),
     O('u9-myt-404', 4, T, 'Apollon passe pour l\'un des plus', 'b…x', 'beaux', 'dieux de l\'Olympe.', 'Piège ! Beau finit par -eau, comme dans « beauté ». Au pluriel, il prend un x et pas un s : beaux.'),
-    O('u9-myt-405', 4, T, 'Thor a un très', 'gr…s', 'gros', 'appétit : il peut manger un bœuf entier.', 'Pense au féminin « grosse » : on y entend un o simple. Le mot « gros » s\'écrit avec o et un s muet.'),
+    O('u9-myt-405', 4, T, 'Thor a un très', 'gr…s', 'gros', 'appétit : il peut manger un bœuf entier.', 'Pense au féminin « grosse » : on y entend le s. « Gros » s\'écrit donc avec un simple o et un s muet.'),
     O('u9-myt-406', 4, T, 'Le héros Héraclès accomplit douze', 'trav…x', 'travaux', 'célèbres.', 'Piège ! Un travail, des travaux : la fin -ail devient -aux, sans e. On n\'écrit jamais « traveaux ».'),
     O('u9-myt-407', 4, T, 'Aux jeux d\'Olympie, les athlètes lancent le', 'javel…', 'javelot', '.', 'Piège ! Ici, le son « o » final s\'écrit -ot, avec un t muet, comme dans « sabot ». Mot à mémoriser.'),
-    O('u9-myt-408', 4, T, 'Le géant Atlas porte le ciel sans jamais faire de', 'p…se', 'pause', '.', 'Piège ! Une pause, c\'est un arrêt : elle s\'écrit avec au. La « pose », c\'est la façon de se tenir.'),
+    O('u9-myt-408', 4, T, 'Quand Héraclès porte le ciel à sa place, le géant Atlas fait enfin une', 'p…se', 'pause', '.', 'Piège ! Une pause, c\'est un arrêt : elle s\'écrit avec au. La « pose », c\'est la façon de se tenir.'),
     O('u9-myt-409', 4, T, 'Face à la devinette du Sphinx, Œdipe fait', 'zér…', 'zéro', 'faute.', 'Piège ! Zéro finit par un simple o, pas par -eau, comme numéro ou vélo. C\'est un mot à mémoriser.'),
     O('u9-myt-410', 4, T, 'Pour les Grecs,', '…cun', 'aucun', 'cheval ne vole aussi haut que Pégase.', 'Aucun commence par au, comme autre ou aussi. Ce petit mot très courant est à mémoriser : au-cun.')
   ]);
@@ -70,7 +70,7 @@
   LettresBank.add('us-10', [
     // Palier 1 : QCM, un ou une devant le nom
     L('u10-myt-101', 1, T, 'Le berger Aristée soigne une', 'ab…', 'abeille', 'tombée de la ruche.', 'Avec « une », la fin est longue : une abeille, avec -eille. Le e final marque le féminin.', ['abeil', 'abeile', 'abeye']),
-    L('u10-myt-102', 1, T, 'Déposé endormi sur son île, Ulysse a un', 'rév…', 'réveil', 'plein de surprise.', 'Avec « un », la fin est courte : un réveil, sans e final. C\'est un nom masculin.', ['réveille', 'réveile', 'révei']),
+    L('u10-myt-102', 1, T, 'Déposé endormi sur son île, Ulysse a un', 'rév…', 'réveil', 'plein de surprises.', 'Avec « un », la fin est courte : un réveil, sans e final. C\'est un nom masculin.', ['réveille', 'réveile', 'révei']),
     L('u10-myt-103', 1, T, 'Le coiffeur du roi Midas aperçoit une', 'or…', 'oreille', 'd\'âne sous son bonnet.', 'Avec « une », la fin est longue : une oreille, avec -eille, comme une abeille.', ['oreil', 'oreile', 'aureille']),
     L('u10-myt-104', 1, T, 'Héphaïstos fabrique un', 'faut…', 'fauteuil', 'd\'or pour sa mère Héra.', 'Avec « un », la fin est courte : un fauteuil, avec -euil, sans e final.', ['fauteuille', 'fauteil', 'fauteuile']),
     L('u10-myt-105', 1, T, 'Apollon choisit une', 'f…', 'feuille', 'de laurier pour sa couronne.', 'Avec « une », la fin est longue : une feuille, avec -euille. Le e final marque le féminin.', ['feuil', 'feille', 'feuile']),
@@ -128,7 +128,7 @@
     I('u11-myt-107', 1, T, 'Thésée déroule le fil d\'Ariane,', 'ensui…', 'ensuite', 'il le suit pour ressortir.', 'Ensuite est invariable et finit par -te, comme « suite ». Pense : en-suite, ce qui vient après.', ['ensuit', 'ensuitte', 'ensuis']),
     I('u11-myt-108', 1, T, 'Ulysse voyage', 'pend…', 'pendant', 'dix ans avant de revoir Ithaque.', 'Pendant finit par un t muet, comme souvent et maintenant. Ce mot invariable ne change jamais.', ['pendan', 'pendent', 'pendand']),
     I('u11-myt-109', 1, T, 'Zeus se change', 'souv…', 'souvent', 'en animal pour visiter la Terre.', 'Souvent finit par -ent avec un t muet, comme pendant et maintenant, les mots invariables en t.', ['souvant', 'souven', 'souvents']),
-    I('u11-myt-110', 1, T, 'Les planètes portent', 'mainten…', 'maintenant', 'le nom des dieux romains.', 'Maintenant finit par un t muet, comme pendant et souvent. Ce mot invariable ne prend jamais de s.', ['maintenan', 'maintenent', 'maintenants']),
+    I('u11-myt-110', 1, T, 'Lina sait', 'mainten…', 'maintenant', 'que Mars est le nom romain du dieu Arès.', 'Maintenant finit par un t muet, comme pendant et souvent. Ce mot invariable ne prend jamais de s.', ['maintenan', 'maintenent', 'maintenants']),
 
     // Palier 2 : saisie, petits mots fréquents
     I('u11-myt-201', 2, T, 'Lina a lu', 'hi…', 'hier', 'soir l\'histoire du cheval Pégase.', 'Hier est un mot invariable court à mémoriser : h-i-e-r, avec un h muet au début.'),
@@ -138,7 +138,7 @@
     I('u11-myt-205', 2, T, 'Héraclès est', 'ass…', 'assez', 'fort pour porter le ciel un moment.', 'Assez finit par -ez, comme « nez ». C\'est un mot invariable à mémoriser, avec deux s.'),
     I('u11-myt-206', 2, T, 'Le dieu Thot est', 'tr…s', 'très', 'savant : il a inventé l\'écriture.', 'Très est invariable : il finit par -ès, avec un accent grave et un s muet, comme « près ».'),
     I('u11-myt-207', 2, T, 'Le temple d\'Athéna se dresse', 'enc…', 'encore', 'sur l\'Acropole.', 'Encore est invariable et finit par -ore, avec un e muet à la fin. Il ne prend jamais de s.'),
-    I('u11-myt-208', 2, T, 'Dès sa naissance, Athéna porte', 'dé…', 'déjà', 'son casque.', 'Déjà prend deux accents : é au début et à à la fin. Ce mot invariable est à mémoriser.'),
+    I('u11-myt-208', 2, T, 'Dès sa naissance, Athéna porte', 'dé…', 'déjà', 'son casque.', 'Déjà prend deux accents : un accent aigu sur le é et un accent grave sur le à final. Mot à mémoriser.'),
     I('u11-myt-209', 2, T, 'Pégase s\'envole', 've…', 'vers', 'le sommet de l\'Olympe.', 'Vers finit par un s muet. Ne le confonds pas avec « vert », la couleur, ni avec « verre ».'),
     I('u11-myt-210', 2, T, 'Orphée voyage', 'av…', 'avec', 'les Argonautes et chante pour eux.', 'Avec finit par un c qu\'on entend bien. Ce mot invariable ne change jamais : a-v-e-c.'),
 
@@ -164,7 +164,7 @@
     I('u11-myt-407', 4, T, 'Les nymphes vivent tout', 'pr…', 'près', 'des rivières et des fontaines.', 'Piège ! Près, qui veut dire « pas loin », prend un accent grave et un s. Ne le confonds pas avec « prêt ».'),
     I('u11-myt-408', 4, T, 'Héraclès soulève le rocher', 's…', 'sans', 'le moindre effort.', 'Piège ! Sans, le contraire de « avec », s\'écrit -ans. Ne le confonds pas avec « sang » ni « cent ».'),
     I('u11-myt-409', 4, T, 'La grande statue d\'Athéna se tenait', 'debo…', 'debout', 'dans le Parthénon.', 'Debout finit par un t muet, comme « bout ». Pense : de-bout. Ce mot ne change jamais.'),
-    I('u11-myt-410', 4, T, 'Sleipnir galope', 'tellem…', 'tellement', 'vite qu\'il dépasse le vent.', 'Tellement finit par -ment, comme les adverbes : il est invariable. Il vient de « telle », avec deux l.')
+    I('u11-myt-410', 4, T, 'Sleipnir galope', 'tellem…', 'tellement', 'vite qu\'il dépasse le vent.', 'Tellement est un adverbe en -ment, fait sur « telle » avec deux l. Comme tous les adverbes, il est invariable.')
   ]);
 
   LettresBank.add('us-12', [
@@ -196,8 +196,8 @@
     Mu('u12-myt-301', 3, T, 'Avant le', 'dépar…', 'départ', 'des Argonautes, Orphée chante pour donner du courage.', 'Pense au verbe « partir » : on y entend le t. Le mot « départ » finit donc par un t muet.'),
     Do('u12-myt-302', 3, T, 'Un', 'gri…on', 'griffon', ', mi-aigle, mi-lion, garde l\'or des montagnes du Nord.', 'Griffon prend deux f, comme « une griffe » et « griffer » : toute la famille double le f.'),
     Ac('u12-myt-303', 3, T, 'Le grand Sphinx regarde le soleil se lever sur le', 'd…sert', 'désert', '.', 'Coupe : dé-sert. Le e qui finit la première syllabe se prononce « é » : il prend un accent aigu.'),
-    Mb('u12-myt-304', 3, T, 'La flamme', 'oly…pique', 'olympique', 'est allumée en Grèce, à Olympie.', 'Devant le p, on écrit m au lieu de n : olympique, comme Olympie. Ici, le y fait le son « in ».'),
-    Ss('u12-myt-305', 3, T, 'Ersa, la déesse de la', 'ro…ée', 'rosée', ', est une fille de Zeus et de la Lune.', 'Entre deux voyelles, un seul s chante « z » : la rosée, comme une rose. Avec deux s, on lirait « rossée ».'),
+    Mb('u12-myt-304', 3, T, 'La flamme', 'oly…pique', 'olympique', 'est allumée en Grèce, à Olympie.', 'Devant le p, on écrit m au lieu de n : olympique, comme Olympie. Ici, « ym » se prononce « in ».'),
+    Ss('u12-myt-305', 3, T, 'Ersa, la déesse de la', 'ro…ée', 'rosée', ', est une fille de Zeus et de la Lune.', 'Entre deux voyelles, un seul s chante « z » : la rosée, comme une rose. Avec deux s, on entendrait « s ».'),
     Gu('u12-myt-306', 3, T, 'Chaque', 'villa…ois', 'villageois', 'apporte des fruits au temple de Déméter.', 'Devant o, il faut un e pour garder le g doux : villageois, comme un pigeon. Pense à « village ».'),
     Sa('u12-myt-307', 3, T, 'Chaque soir, la barque du dieu Râ descend derrière l\'', '…orizon', 'horizon', '.', 'Horizon commence par un h muet, qu\'on retrouve dans « horizontal ». C\'est un mot à mémoriser.'),
     Ti('u12-myt-308', 3, T, 'Chaque été, l\'', 'inonda…', 'inondation', 'du Nil, offerte par le dieu Hâpy, rend la terre fertile.', 'Pense à « inonder » : les noms en « -ation » s\'écrivent avec -tion, comme « natation ».'),

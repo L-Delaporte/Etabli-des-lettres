@@ -32,7 +32,7 @@
     M('u1-myt-210', 2, T, 'Les nymphes chantent et dansent dans le', 'boi…', 'bois', 'sacré.', 'Pense à « boisé » ou à « boiserie » : on y entend le s. Le mot « bois » finit donc par un s muet.'),
 
     // Palier 3 : saisie, la famille est moins facile à trouver
-    M('u1-myt-301', 3, T, 'Chaque soir, Hélios dételle ses chevaux et prend un peu de', 'repo…', 'repos', '.', 'Pense au verbe « reposer » : on y entend le s, qui chante « z ». Le mot « repos » garde donc un s muet.'),
+    M('u1-myt-301', 3, T, 'Chaque soir, Hélios dételle ses chevaux et prend un peu de', 'repo…', 'repos', '.', 'Pense au verbe « reposer » : on y entend le s, qui se prononce « z ». Le mot « repos » garde donc un s muet.'),
     M('u1-myt-302', 3, T, 'Les dryades sont des nymphes qui vivent dans le', 'tron…', 'tronc', 'des arbres.', 'Pense à « tronçon », un morceau de tronc : on y entend le c, devenu ç. Le mot « tronc » garde un c muet.'),
     M('u1-myt-303', 3, T, 'Sur sa lyre, Orphée joue un', 'accor…', 'accord', 'très doux.', 'Pense au verbe « accorder » : on y entend le d. Le mot « accord » finit donc par un d muet.'),
     M('u1-myt-304', 3, T, 'Pégase laisse le héros Bellérophon monter sur son', 'do…', 'dos', '.', 'Pense à « dossier » ou à « dossard » : on y entend le s. Le mot « dos » finit donc par un s muet.'),
@@ -52,7 +52,7 @@
     M('u1-myt-406', 4, T, 'Odin a deux compagnons : chacun est un', 'lou…', 'loup', 'qui le suit partout.', 'Piège ! « Louve » et « louveteau » donnent un v. Le p de « loup » ne s\'entend nulle part : à mémoriser.'),
     M('u1-myt-407', 4, T, 'Le géant Atlas porte sur ses épaules le', 'poi…', 'poids', 'du ciel.', 'Piège ! « Poids » finit par ds, sans qu\'aucun mot de sa famille ne les fasse entendre : à mémoriser.'),
     M('u1-myt-408', 4, T, 'Le chant des Muses est', 'dou…', 'doux', 'comme le miel.', 'Piège ! Au féminin, on dit « douce », mais au masculin, « doux » finit par un x muet.'),
-    M('u1-myt-409', 4, T, 'Le dieu forgeron Héphaïstos range chaque', 'outi…', 'outil', 'de sa forge.', 'Pense à « outiller » ou à « outillage » : on y entend le l. Le mot « outil » finit donc par un l muet.'),
+    M('u1-myt-409', 4, T, 'Le dieu forgeron Héphaïstos range chaque', 'outi…', 'outil', 'de sa forge.', 'Piège ! On dit « outi », mais on écrit un l muet à la fin. « Outillage » garde ce l : pense à lui pour t\'en souvenir.'),
     M('u1-myt-410', 4, T, 'Atalante court si vite que son', 'pie…', 'pied', 'touche à peine le sol.', 'Piège ! « Piéton » fait penser à un t, mais « pied » finit par un d, comme dans « pédale ».')
   ]);
 
@@ -102,7 +102,7 @@
     D('u2-myt-406', 4, T, 'Triton souffle dans un coquillage : son appel est', 'so…ore', 'sonore', 'et puissant.', 'Piège ! On écrit « sonner » avec deux n, mais « sonore » n\'en a qu\'un, comme « le son ».'),
     D('u2-myt-407', 4, T, 'Pendant vingt ans, le chien Argos reste', 'fid…', 'fidèle', 'à Ulysse.', 'Piège ! On entend « èle », mais « fidèle » prend un accent grave et un seul l, comme « modèle ».'),
     D('u2-myt-408', 4, T, 'La', 'plan…', 'planète', 'Vénus porte le nom de la déesse romaine de l\'amour.', 'Piège ! On entend « ète », mais « planète » prend un accent grave et un seul t, comme « comète ».'),
-    D('u2-myt-409', 4, T, 'Sur l\'Olympe, Zeus est assis sur un', 'trô…e', 'trône', 'd\'or.', 'Piège ! On entend « ône » comme dans « couronne », mais « trône » prend un accent circonflexe et un seul n.'),
+    D('u2-myt-409', 4, T, 'Sur l\'Olympe, Zeus est assis sur un', 'trô…e', 'trône', 'd\'or.', 'Piège ! « Couronne » prend deux n, mais « trône » n\'en prend qu\'un, avec un accent circonflexe sur le o.'),
     D('u2-myt-410', 4, T, 'Hermès est aussi agile et rapide qu\'un', 'a…robate', 'acrobate', '.', 'Piège ! Malgré « accrocher », « acrobate » ne prend qu\'un seul c. C\'est un mot à mémoriser.')
   ]);
 
@@ -123,7 +123,7 @@
     A('u3-myt-201', 2, T, 'Pour les Grecs, les Titans sont les', 'anc…tres', 'ancêtres', 'des dieux de l\'Olympe.', 'L\'accent circonflexe remplace un ancien s, qu\'on retrouve dans « ancestral », qui vient des ancêtres.'),
     A('u3-myt-202', 2, T, 'Phrixos s\'envole sur le dos d\'un', 'b…lier', 'bélier', 'à la toison d\'or.', 'Coupe : bé-lier. Le e finit la syllabe et se dit « é » : il prend un accent aigu.'),
     A('u3-myt-203', 2, T, 'Pour les Argonautes, la Toison d\'or est un vrai', 'tr…sor', 'trésor', '.', 'Coupe : tré-sor. Le e finit la syllabe et se dit « é » : il prend un accent aigu.'),
-    A('u3-myt-204', 2, T, 'Selon les Grecs, Gaïa est la toute', 'premi…re', 'première', 'déesse du monde.', 'Coupe : pre-miè-re. Devant la syllabe « re » au e muet, on écrit è, comme dans « rivière ».'),
+    A('u3-myt-204', 2, T, 'Selon les Grecs, Gaïa est l\'une des', 'premi…res', 'premières', 'déesses du monde.', 'Coupe : pre-miè-res. Devant la syllabe « re » au e muet, on écrit è, comme dans « rivière ».'),
     A('u3-myt-205', 2, T, 'Morphée envoie un', 'r…ve', 'rêve', 'doux à chaque dormeur.', 'C\'est un mot à mémoriser : le e de « rêve » porte un accent circonflexe, comme celui de « fête ».'),
     A('u3-myt-206', 2, T, 'Dans sa main, Zeus tient toujours un', '…clair', 'éclair', '.', 'Coupe : é-clair. Le e finit la syllabe et se dit « é » : il prend un accent aigu.'),
     A('u3-myt-207', 2, T, 'Les Grecs jouent les histoires des dieux au', 'th…âtre', 'théâtre', '.', 'Coupe : thé-â-tre. Le e finit la syllabe et se dit « é » : il prend un accent aigu.'),
@@ -200,9 +200,9 @@
     B('u4-myt-404', 4, T, 'Hermès est malicieux dès sa petite', 'e…fance', 'enfance', '.', 'Piège ! Devant le f, on écrit n : l\'enfance, comme un enfant. Seuls m, b et p appellent le m.'),
     B('u4-myt-405', 4, T, 'Pégase est prêt à s\'', 'e…voler', 'envoler', 'vers l\'Olympe.', 'Piège ! Pense à « voler » : devant le v, on écrit n. On ne met un m que devant m, b et p.'),
     B('u4-myt-406', 4, T, 'Grâce à son casque magique, Hadès peut devenir', 'i…visible', 'invisible', '.', 'Piège ! Devant le v de « visible », on écrit n : invisible, comme inventer.'),
-    B('u4-myt-407', 4, T, 'Les Muses habitent sur le mont Hélicon, une', 'mo…tagne', 'montagne', 'de Grèce.', 'Piège ! Devant le t, on écrit n : une montagne. Le t ne fait pas fermer les lèvres, comme m, b et p.'),
+    B('u4-myt-407', 4, T, 'Les Muses habitent sur le mont Hélicon, une', 'mo…tagne', 'montagne', 'de Grèce.', 'Piège ! Devant le t, on écrit n : une montagne. Le t ne fait pas fermer les lèvres, alors que m, b et p, si.'),
     B('u4-myt-408', 4, T, 'Les nymphes aiment', 'da…ser', 'danser', 'au bord des sources.', 'Piège ! Devant le s, on écrit n : danser. La lettre m ne vient que devant m, b et p.'),
     B('u4-myt-409', 4, T, 'La', 'co…stellation', 'constellation', 'd\'Orion brille dans le ciel d\'hiver.', 'Piège ! Devant le s, on écrit n : constellation, comme dans « construire ». Pas de m ici.'),
-    B('u4-myt-410', 4, T, 'Hermès noue une', 'sa…dale', 'sandale', 'ailée à chaque pied.', 'Piège ! Devant le d, on écrit n : une sandale. Le d ne fait pas fermer les lèvres, comme m, b et p.')
+    B('u4-myt-410', 4, T, 'Hermès noue une', 'sa…dale', 'sandale', 'ailée à chaque pied.', 'Piège ! Devant le d, on écrit n : une sandale. Le d ne fait pas fermer les lèvres, alors que m, b et p, si.')
   ]);
 })();

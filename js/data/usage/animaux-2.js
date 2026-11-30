@@ -17,7 +17,7 @@
     S('u5-ani-107', 1, T, 'Le manchot avance en se dandinant sur la', 'gla…e', 'glace', '.', 'Devant e, le c fait déjà « s » : une glace. La cédille ne sert que devant a, o, u.', ['glasse', 'glase', 'glaçe']),
     S('u5-ani-108', 1, T, 'Le lièvre laisse des', 'tra…es', 'traces', 'dans la neige fraîche.', 'Devant e, le c fait « s » : des traces. Pense au verbe « tracer », qui garde le c.', ['trasses', 'trases', 'traçes']),
     S('u5-ani-109', 1, T, 'Le renard est un animal très', 'ru…é', 'rusé', 'et très malin.', 'On entend « z » entre deux voyelles : un seul s. Pense à « une ruse », qui s\'écrit aussi avec un s.', ['russé', 'rucé', 'ruzé']),
-    S('u5-ani-110', 1, T, 'La', '…igale', 'cigale', 'chante tout l\'été dans les pins.', 'Devant i, le c fait « s » : une cigale. C\'est un mot à mémoriser, comme une cerise.', ['sigale', 'ssigale', 'çigale']),
+    S('u5-ani-110', 1, T, 'La', '…igale', 'cigale', 'chante tout l\'été dans les pins.', 'Devant i, le c fait « s » : une cigale. C\'est un mot à mémoriser, comme un citron.', ['sigale', 'ssigale', 'çigale']),
 
     // Palier 2 : saisie, le son s'entend bien
     S('u5-ani-201', 2, T, 'Le petit', 'pou…in', 'poussin', 'jaune suit la poule partout.', 'On entend « s » entre deux voyelles : il faut deux s. Avec un seul s, on lirait « pouzin ».'),
@@ -46,7 +46,7 @@
     // Palier 4 : pièges, une lettre de plus et le mot change
     S('u5-ani-401', 4, T, 'Le dromadaire traverse le', 'dé…ert', 'désert', 'sans boire pendant des jours.', 'Piège ! On entend « z » : un seul s. Avec deux s, on écrirait « dessert », un plat sucré.'),
     S('u5-ani-402', 4, T, 'Le chat ronronne sur un', 'cou…in', 'coussin', 'moelleux.', 'Piège ! On entend « s » : il faut deux s. Avec un seul s, on écrirait « cousin », un membre de la famille.'),
-    S('u5-ani-403', 4, T, 'Le lynx est un', 'cou…in', 'cousin', 'sauvage du chat de la maison.', 'Piège ! On entend « z » : un seul s. Avec deux s, on écrirait « coussin », un oreiller.'),
+    S('u5-ani-403', 4, T, 'Le lynx est un', 'cou…in', 'cousin', 'sauvage du chat de la maison.', 'Piège ! On entend « z » : un seul s. Avec deux s, on écrirait « coussin », celui du canapé.'),
     S('u5-ani-404', 4, T, 'Le pingouin du zoo joue avec un', 'gla…on', 'glaçon', '.', 'Piège ! Glace s\'écrit avec un c, mais devant o, il faut une cédille pour garder le « s ».'),
     S('u5-ani-405', 4, T, 'Nous', 'pla…ons', 'plaçons', 'de la paille fraîche dans la niche.', 'Piège ! Placer s\'écrit avec un c, mais devant o, il faut une cédille : nous plaçons.'),
     S('u5-ani-406', 4, T, 'Le chiot a', 're…u', 'reçu', 'un gros os pour son anniversaire.', 'Piège ! Devant u, le c ferait « k ». Il faut une cédille pour garder le son « s » : reçu.'),
@@ -133,7 +133,7 @@
 
     // Palier 3 : saisie, mots savants moins fréquents
     K('u7-ani-301', 3, T, 'La chenille se transforme en', '…rysalide', 'chrysalide', '.', 'Le son « k » s\'écrit ch dans ce mot savant, c\'est l\'exemple de la carte : une chrysalide.'),
-    K('u7-ani-302', 3, T, 'Le', 'mammou…', 'mammouth', 'vivait il y a très longtemps.', 'Le mot finit par th, qu\'on n\'entend pas. Mammouth est un mot à mémoriser.'),
+    K('u7-ani-302', 3, T, 'Le', 'mammou…', 'mammouth', 'vivait il y a très longtemps.', 'On entend « t » à la fin, mais ce mot savant l\'écrit th, avec un h muet. Mammouth est un mot à mémoriser.'),
     K('u7-ani-303', 3, T, 'Les six pattes de l\'insecte sont attachées au', '…orax', 'thorax', '.', 'Le son « t » s\'écrit th dans ce mot savant. Thorax est un mot à mémoriser, comme « thermomètre ».'),
     K('u7-ani-304', 3, T, 'La soigneuse prend un pansement dans la', '…armacie', 'pharmacie', 'du zoo.', 'Le son « f » s\'écrit ph : pharmacie. Pense à « pharmacien », c\'est l\'exemple de la carte.'),
     K('u7-ani-305', 3, T, 'Le cœur du colibri bat à un', 'r…thme', 'rythme', 'très rapide.', 'Le son « i » s\'écrit y dans ce mot savant. Pense à « rythmique », c\'est l\'exemple de la carte.'),
@@ -158,15 +158,15 @@
 
   LettresBank.add('us-8', [
     // Palier 1 : QCM, -tion, -ssion ou -sion
-    N('u8-ani-101', 1, T, 'La', 'protec…ion', 'protection', 'des animaux sauvages est l\'affaire de tous.', 'Pense au verbe « protéger » et à « protecteur » : on y voit le t. On écrit donc protection.', ['protecsion', 'protecssion', 'proteccion']),
+    N('u8-ani-101', 1, T, 'La', 'protec…ion', 'protection', 'des animaux sauvages est l\'affaire de tous.', 'Pense à « protecteur », de la même famille : on y entend le t. On écrit donc protection.', ['protecsion', 'protecssion', 'proteccion']),
     N('u8-ani-102', 1, T, 'Le lapin écoute avec', 'atten…ion', 'attention', 'le moindre bruit.', 'Pense à « attentif », de la même famille : on y entend le t. On écrit donc attention.', ['attension', 'attenssion', 'attencion']),
     N('u8-ani-103', 1, T, 'Le soigneur nous donne la', 'permi…ion', 'permission', 'de nourrir les chèvres.', 'Le verbe est « permettre ». Avec les verbes en -mettre, on écrit -ssion : la permission.', ['permition', 'permision', 'permicion']),
     N('u8-ani-104', 1, T, 'Nous regardons une', 'émi…ion', 'émission', 'sur les ours polaires.', 'Le verbe est « émettre ». Avec les verbes en -mettre, on écrit -ssion : une émission.', ['émition', 'émision', 'émicion']),
     N('u8-ani-105', 1, T, 'Ce soir, on voit des lions à la', 'télévi…ion', 'télévision', '.', 'On entend « zion » : c\'est -sion avec un seul s, comme dans l\'exemple de la carte.', ['télévition', 'télévission', 'télévizion']),
     N('u8-ani-106', 1, T, 'Le vétérinaire prend une bonne', 'déci…ion', 'décision', 'pour le poulain.', 'On entend « zion » : c\'est -sion avec un seul s. Pense au verbe « décider ».', ['décition', 'décission', 'décizion']),
-    N('u8-ani-107', 1, T, 'Le hibou est un champion de l\'', 'observa…ion', 'observation', '.', 'Pense au verbe « observer » et à « observateur » : le t apparaît. On écrit donc observation.', ['observassion', 'observasion', 'observacion']),
+    N('u8-ani-107', 1, T, 'Le hibou est un champion de l\'', 'observa…ion', 'observation', '.', 'Pense à « observateur », de la même famille : on y entend le t. On écrit donc observation.', ['observassion', 'observasion', 'observacion']),
     N('u8-ani-108', 1, T, 'La', 'migra…ion', 'migration', 'des oies sauvages commence à l\'automne.', 'Pense à « migrateur », de la même famille : on y entend le t. On écrit donc migration.', ['migrassion', 'migrasion', 'migracion']),
-    N('u8-ani-109', 1, T, 'Notre classe part en', 'excur…ion', 'excursion', 'dans une ferme pédagogique.', 'Après un r, on trouve -sion : une excursion. C\'est l\'exemple de la carte.', ['excurtion', 'excurssion', 'excurcion']),
+    N('u8-ani-109', 1, T, 'Notre classe part en', 'excur…ion', 'excursion', 'dans une ferme pédagogique.', 'Après un r, on trouve aussi -sion : une excursion. C\'est l\'exemple de la carte, à mémoriser.', ['excurtion', 'excurssion', 'excurcion']),
     N('u8-ani-110', 1, T, 'Les chevaux, c\'est sa grande', 'pa…ion', 'passion', '.', 'Passion fait partie des noms courants en -ssion de la carte : on les retient par cœur.', ['pation', 'pasion', 'pacion']),
 
     // Palier 2 : saisie, le verbe de la famille aide
@@ -178,7 +178,7 @@
     N('u8-ani-206', 2, T, 'Le chiot va chez le vétérinaire pour sa', 'vaccina…ion', 'vaccination', '.', '-tion est la fin la plus fréquente, et le t s\'y prononce « s ». Pense à « vacciner ».'),
     N('u8-ani-207', 2, T, 'La', 'popula…ion', 'population', 'de cigognes augmente dans la région.', '-tion est la fin la plus fréquente : la population. Le t s\'y prononce « s ».'),
     N('u8-ani-208', 2, T, 'Les enfants regardent le paon avec', 'admira…ion', 'admiration', '.', 'Pense à « admirateur », de la même famille : on y entend le t. On écrit donc admiration.'),
-    N('u8-ani-209', 2, T, 'La', 'mi…ion', 'mission', 'du chien de berger est de garder le troupeau.', 'Mission est un nom courant en -ssion, comme permission : on entend « s » entre deux voyelles, il faut deux s.'),
+    N('u8-ani-209', 2, T, 'La', 'mi…ion', 'mission', 'du chien de berger est de garder le troupeau.', 'Mission est un nom courant en -ssion, comme passion : on le retient par cœur, avec ses deux s.'),
     N('u8-ani-210', 2, T, 'L\'aigle a une', 'vi…ion', 'vision', 'excellente, même de très haut.', 'On entend « zion » : c\'est -sion avec un seul s. Pense à « visible » ou « visuel ».'),
 
     // Palier 3 : saisie, les trois fins
@@ -196,13 +196,13 @@
     // Palier 4 : pièges, les noms à retenir
     N('u8-ani-401', 4, T, 'Le zoo est une belle', 'occa…ion', 'occasion', 'de voir des girafes.', 'Piège ! On entend « zion » : c\'est -sion avec un seul s. Deux s feraient le son « s ».'),
     N('u8-ani-402', 4, T, 'La vétérinaire signe l\'', 'admi…ion', 'admission', 'du jeune hérisson au centre de soins.', 'Piège ! Le verbe est « admettre ». Avec les verbes en -mettre, on écrit -ssion.'),
-    N('u8-ani-403', 4, T, 'La naissance du poulain donne une grande', 'émo…ion', 'émotion', 'à toute la ferme.', 'Piège ! Aucun verbe ne montre le t, mais -tion est la fin la plus fréquente : émotion.'),
+    N('u8-ani-403', 4, T, 'La naissance du poulain donne une grande', 'émo…ion', 'émotion', 'à toute la ferme.', 'Piège ! On entend « s », mais pense à « émotif », de la même famille : on y entend le t. On écrit donc émotion.'),
     N('u8-ani-404', 4, T, 'Pendant la', 'récréa…ion', 'récréation', ', nous observons les moineaux.', 'Piège ! On entend « s », mais c\'est -tion, la fin la plus fréquente. C\'est l\'exemple de la carte.'),
     N('u8-ani-405', 4, T, 'Le bébé panda est la grande', 'attrac…ion', 'attraction', 'du zoo.', 'Piège ! Pense à « attractif » : on y entend le t. On écrit donc attraction.'),
     N('u8-ani-406', 4, T, 'Fais la', 'descrip…ion', 'description', 'de ton animal préféré.', 'Piège ! Le verbe « décrire » n\'a pas de t, mais on dit « descriptif » : description.'),
     N('u8-ani-407', 4, T, 'Ce vieux chien a une', 'expre…ion', 'expression', 'très douce.', 'Piège ! Expression se retient avec deux s, comme « impression », un nom courant de la carte.'),
     N('u8-ani-408', 4, T, 'Le lièvre et le lapin se ressemblent : évite la', 'confu…ion', 'confusion', '.', 'Piège ! On entend « zion » : c\'est -sion avec un seul s, comme une décision.'),
-    N('u8-ani-409', 4, T, 'Pendant les vacances, notre chien part en', 'pen…ion', 'pension', '.', 'Piège ! Après le son « an », on écrit -sion avec un seul s : pension est un mot à mémoriser.'),
+    N('u8-ani-409', 4, T, 'Pendant les vacances, notre chien part en', 'pen…ion', 'pension', '.', 'Piège ! Après le n, un seul s suffit pour faire « s », comme dans « une danse ». Pension est un mot à mémoriser.'),
     N('u8-ani-410', 4, T, 'Le cheval reçoit sa', 'ra…ion', 'ration', 'd\'avoine chaque matin.', 'Piège ! On entend « rassion », mais c\'est -tion, la fin la plus fréquente : la ration.')
   ]);
 })();

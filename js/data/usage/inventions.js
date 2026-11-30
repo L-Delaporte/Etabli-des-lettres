@@ -63,7 +63,7 @@
     D('u2-inv-103', 1, T, 'Ce robot sait', 'e…acer', 'effacer', 'le tableau tout seul.', 'Au début du mot, ef- double le f : effacer. On l\'entend « é », mais on écrit deux f.', ['efacer', 'éfacer', 'effasser']),
     D('u2-inv-104', 1, T, 'L\'inventeur va', 'o…rir', 'offrir', 'son prototype au musée.', 'Au début du mot, of- double le f : offrir, comme une offre.', ['ofrir', 'aufrir', 'hofrir']),
     D('u2-inv-105', 1, T, 'La chimiste verse le liquide bleu dans une', 'éprouve…e', 'éprouvette', '.', 'Le son « ette » à la fin d\'un nom s\'écrit souvent avec deux t : une éprouvette, comme une fourchette.', ['éprouvète', 'éprouvete', 'éprouvaite']),
-    D('u2-inv-106', 1, T, 'Cette', 'nouve…e', 'nouvelle', 'machine fabrique des jouets en bois.', 'Au masculin, on dit « nouvel » : au féminin, le l se double, comme bel → belle.', ['nouvele', 'nouvèle', 'nouvaile']),
+    D('u2-inv-106', 1, T, 'Cette', 'nouve…e', 'nouvelle', 'machine fabrique des jouets en bois.', 'Devant une voyelle, on dit « un nouvel outil » : au féminin, le l se double, comme bel → belle.', ['nouvele', 'nouvèle', 'nouvaile']),
     D('u2-inv-107', 1, T, 'Le petit robot', 'fonctio…e', 'fonctionne', 'avec une seule pile.', '« Fonctionner » vient de « fonction » : on double le n devant le e, comme bon → bonne.', ['fonctione', 'fonctionnes', 'fonctiaune']),
     D('u2-inv-108', 1, T, 'Les élèves vont', 'a…rendre', 'apprendre', 'à programmer un robot.', 'Au début du mot, ap- double souvent le p : apprendre, comme appuyer.', ['aprendre', 'aprandre', 'happrendre']),
     D('u2-inv-109', 1, T, 'Le jeune pilote porte une', 'casque…e', 'casquette', 'et de grosses lunettes.', 'Le son « ette » à la fin du mot s\'écrit avec deux t : une casquette, comme une éprouvette.', ['casquète', 'casquete', 'casquaite']),
@@ -139,7 +139,7 @@
     A('u3-inv-305', 3, T, 'Le', 'd…tecteur', 'détecteur', 'de fumée sonne au moindre nuage gris.', 'Coupe : dé-tec-teur. Le e finit la syllabe et se dit « é » : il prend un accent aigu.'),
     A('u3-inv-306', 3, T, 'Ce robot plie les', 'v…tements', 'vêtements', 'à toute vitesse.', 'L\'accent circonflexe remplace un ancien s, qu\'on retrouve dans « veste » et « vestiaire ».'),
     A('u3-inv-307', 3, T, 'Marie Curie est la', 'premi…re', 'première', 'femme à recevoir le prix Nobel.', 'Coupe : pre-miè-re. Devant la syllabe « re » au e muet, on écrit è, comme dans « barrière ».'),
-    A('u3-inv-308', 3, T, 'Le robot de l\'', 'h…tel', 'hôtel', 'porte les valises jusqu\'aux chambres.', 'L\'accent circonflexe remplace un ancien s, qu\'on retrouve dans « hôtesse » et « hospitalité ».'),
+    A('u3-inv-308', 3, T, 'Le robot de l\'', 'h…tel', 'hôtel', 'porte les valises jusqu\'aux chambres.', 'L\'accent circonflexe remplace un ancien s, qu\'on retrouve dans « hospitalité » et « hospitalier ».'),
     A('u3-inv-309', 3, T, 'Une', 'd…couverte', 'découverte', 'importante peut changer le monde.', 'Coupe : dé-cou-ver-te. Le e finit la syllabe et se dit « é » : il prend un accent aigu.'),
     A('u3-inv-310', 3, T, 'Sur l\'écran, une', 'fl…che', 'flèche', 'montre le chemin au robot.', 'Coupe : flè-che. Devant la syllabe « che » au e muet, on écrit è, comme dans « achève ».'),
 
@@ -152,7 +152,7 @@
     A('u3-inv-406', 4, T, 'Avant de peindre la maquette, la colle doit être bien', 's…che', 'sèche', '.', 'Piège ! « Sec » n\'a pas d\'accent, mais au féminin, devant la syllabe « che », on écrit è : sèche.'),
     A('u3-inv-407', 4, T, 'Le menuisier coupe une planche de', 'ch…ne', 'chêne', '.', 'Piège ! On entend « è », mais l\'arbre « chêne » prend un accent circonflexe. C\'est à mémoriser.'),
     A('u3-inv-408', 4, T, 'La savante pose une', 'qu…stion', 'question', 'à son assistant.', 'Piège ! Le e est suivi de s et t, et le s se dit dans la même syllabe, « ques » : pas d\'accent.'),
-    A('u3-inv-409', 4, T, 'La', 's…rrure', 'serrure', 'de la porte s\'ouvre avec un code.', 'Piège ! On entend « è », mais le e est suivi de deux r : pas d\'accent, comme dans « verre ».'),
+    A('u3-inv-409', 4, T, 'La', 's…rrure', 'serrure', 'de la porte s\'ouvre avec un code.', 'Piège ! Le e est suivi de deux r : il ne prend pas d\'accent, comme dans « verre » et « terre ».'),
     A('u3-inv-410', 4, T, 'Ce', 'd…ssin', 'dessin', 'de Léonard de Vinci montre une machine volante.', 'Piège ! On entend « é », mais le e est suivi de deux s : pas d\'accent, comme dans « dessert ».')
   ]);
 

@@ -45,7 +45,7 @@
 
     // Palier 4 : pièges
     S('u5-voy-401', 4, T, 'Nous traversons le', 'dé…ert', 'désert', 'du Sahara à dos de dromadaire.', 'Piège ! On entend « z » : un seul s, désert. Avec deux s, le dessert est ce qu\'on mange à la fin du repas.'),
-    S('u5-voy-402', 4, T, 'Au port, nous mangeons du', 'poi…on', 'poisson', 'grillé.', 'Piège ! On entend « s » : il faut deux s, poisson. Avec un seul s, le poison est très dangereux !'),
+    S('u5-voy-402', 4, T, 'Au port, nous mangeons du', 'poi…on', 'poisson', 'grillé.', 'Piège ! On entend « s » : il faut deux s, poisson. Avec un seul s, on lirait « poizon », un tout autre mot.'),
     S('u5-voy-403', 4, T, 'Les voyageurs', 're…oivent', 'reçoivent', 'leur carte d\'embarquement.', 'Piège ! « Recevoir » s\'écrit sans cédille, mais devant le o, il en faut une : ils reçoivent.'),
     S('u5-voy-404', 4, T, 'Au Brésil, nous apprenons une', 'dan…e', 'danse', 'joyeuse au son des tambours.', 'Piège ! Après une consonne comme le n, un seul s suffit pour faire « s » : une danse.'),
     S('u5-voy-405', 4, T, 'Un', 'commer…ant', 'commerçant', 'du marché nous offre une figue.', 'Piège ! On pense au verbe « commercer », mais devant le a, le c a besoin d\'une cédille : commerçant.'),
@@ -74,7 +74,7 @@
     G('u6-voy-202', 2, T, 'Notre chambre d\'hôtel est au troisième', 'éta…e', 'étage', '.', 'Devant le e, le g devient doux comme un j : un étage. On n\'écrit pas de j ici.'),
     G('u6-voy-203', 2, T, 'Le soir, sur la plage, mon oncle joue de la', '…itare', 'guitare', '.', 'Devant le i, il faut un u pour garder le g dur : une guitare. C\'est l\'exemple de la carte.'),
     G('u6-voy-204', 2, T, 'Nous', 'na…ons', 'nageons', 'dans un lac de montagne tout bleu.', 'Devant le o, on glisse un e pour garder le son « j » du verbe nager : nous nageons.'),
-    G('u6-voy-205', 2, T, 'Nous dormons dans une', 'auber…e', 'auberge', 'au bord du lac.', 'Devant le e, le g chante « j » : une auberge. On n\'écrit pas de j à la fin des mots.'),
+    G('u6-voy-205', 2, T, 'Nous dormons dans une', 'auber…e', 'auberge', 'au bord du lac.', 'Devant le e, le g chante « j » : une auberge. On n\'écrit pas de j ici, c\'est à retenir.'),
     G('u6-voy-206', 2, T, 'Au marché, nous achetons une', 'ba…ette', 'baguette', 'encore chaude.', 'Sans le u, on lirait « bajette ». Le u garde le g dur devant le e : une baguette.'),
     G('u6-voy-207', 2, T, 'Au Canada, nous voyons un arbre', '…éant', 'géant', '.', 'Devant le é, le g chante « j » : géant. Pense à « gigantesque », qui garde le g.'),
     G('u6-voy-208', 2, T, 'Je remplis ma', '…ourde', 'gourde', 'avant la randonnée.', 'Devant le o, le g est déjà dur : une gourde. On n\'ajoute pas de u devant le o.'),
@@ -101,7 +101,7 @@
     G('u6-voy-405', 4, T, 'Au Brésil, les habitants parlent', 'portu…ais', 'portugais', '.', 'Piège ! Devant le a, le g est déjà dur : portugais. On n\'ajoute pas de u devant le a.'),
     G('u6-voy-406', 4, T, 'Depuis le rocher, mon frère fait un', 'plon…on', 'plongeon', 'dans la mer.', 'Piège ! Devant le o, on glisse un e pour garder le son « j » du verbe plonger : un plongeon.'),
     G('u6-voy-407', 4, T, 'Nous traversons la petite rivière à', '…é', 'gué', ', en sautant sur les pierres.', 'Piège ! Un g seul devant le é ferait « jé ». Le u, qu\'on n\'entend pas, garde le g dur : à gué.'),
-    G('u6-voy-408', 4, T, 'Un douanier très', '…entil', 'gentil', 'vérifie nos papiers.', 'Piège ! On entend « j », mais devant le e, c\'est un g : gentil. Pense à « gentillesse ».'),
+    G('u6-voy-408', 4, T, 'Un douanier très', '…entil', 'gentil', 'vérifie nos papiers.', 'Piège ! On entend « j », mais gentil s\'écrit avec un g, doux devant le e. Pense à « gentillesse ».'),
     G('u6-voy-409', 4, T, 'À Kyoto, nous pique-niquons dans un', '…ardin', 'jardin', 'japonais.', 'Piège ! Devant le a, un g serait dur et ferait « gardin ». Le son « j » s\'écrit ici avec un j.'),
     G('u6-voy-410', 4, T, 'Nous nous promenons sur la', 'di…e', 'digue', 'qui protège le port.', 'Piège ! Le u ne s\'entend pas, mais sans lui on lirait « dije ». Il garde le g dur : une digue.')
   ]);
@@ -116,7 +116,7 @@
     H('u7-voy-106', 1, T, 'Sur la grande place, un', 'or…estre', 'orchestre', 'joue de la musique.', 'Ici, ch se prononce « k », comme dans une chorale. C\'est un mot savant, à retenir.', ['orkestre', 'orquestre', 'orcestre']),
     H('u7-voy-107', 1, T, 'Un', '…élicoptère', 'hélicoptère', 'survole le glacier.', 'Le h du début ne se prononce pas : un hélicoptère. Cette lettre vient du grec, à retenir.', ['élicoptère', 'ellicoptère', 'éhlicoptère']),
     H('u7-voy-108', 1, T, 'En Égypte, nous admirons une', 'p…ramide', 'pyramide', 'immense.', 'Ici, le son « i » s\'écrit y, une lettre venue du grec : pyramide. Pense à « pyramidal ».', ['piramide', 'pyrramide', 'pirramide']),
-    H('u7-voy-109', 1, T, 'Prendre le train est une', '…abitude', 'habitude', 'pour mon oncle.', 'Le h ne s\'entend pas : une habitude. Pense au verbe « habiter » et à « habituel », qui gardent le h.', ['abitude', 'abbitude', 'habbitude']),
+    H('u7-voy-109', 1, T, 'Prendre le train est une', '…abitude', 'habitude', 'pour mon oncle.', 'Le h ne s\'entend pas : une habitude. Pense à « habituel » et à « s\'habituer », qui gardent le h.', ['abitude', 'abbitude', 'habbitude']),
     H('u7-voy-110', 1, T, 'Dans une église de Vienne, une', '…orale', 'chorale', 'chante.', 'Ici, ch se prononce « k » : une chorale. C\'est l\'exemple de la carte, à retenir.', ['corale', 'korale', 'quorale']),
 
     // Palier 2 : saisie
