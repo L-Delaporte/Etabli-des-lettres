@@ -1,6 +1,6 @@
 # Couvertures de la librairie — prompts pour Nano Banana
 
-139 couvertures, une par livre du catalogue (`js/data/livres.js`). Tant qu'une couverture manque, le site affiche une couverture dessinée (dégradé et emoji).
+217 couvertures, une par livre du catalogue (`js/data/livres.js`). Tant qu'une couverture manque, le site affiche une couverture dessinée (dégradé et emoji).
 
 **Mode d'emploi**
 1. Un prompt = une image. Colle **le style commun C** puis la scène du livre.
@@ -17,7 +17,7 @@
 
 > Style : illustration de couverture de livre jeunesse, gouache et encre, traits doux, couleurs riches mais harmonieuses, lumière douce et chaude, légère texture de papier. Composition verticale lisible, sujet principal au centre, haut et bas de l'image plus calmes. Pas de texte, pas de lettres lisibles, pas de chiffres, pas de logo, pas de cadre. Ambiance bienveillante et merveilleuse qui donne envie d'ouvrir le livre.
 
-## Littérature française (51)
+## Littérature française (70)
 
 | # | Fichier | Livre | Scène |
 |---|---|---|---|
@@ -72,8 +72,27 @@
 | 49 | `livre-terre-hommes.png` | *Terre des hommes* (Antoine de Saint-Exupéry) | Un petit avion postal des années 1930 qui survole des montagnes enneigées et un désert de dunes au crépuscule, une étoile qui brille. |
 | 50 | `livre-reveries.png` | *Les Rêveries du promeneur solitaire* (Jean-Jacques Rousseau) | Une barque immobile sur un lac suisse au soleil couchant, une petite île boisée, un herbier ouvert et un chapeau de paille posés sur la rive. |
 | 51 | `livre-memoires-hadrien.png` | *Mémoires d'Hadrien* (Marguerite Yourcenar) | Une villa romaine aux colonnades au bord d'un bassin, des cyprès et des statues, une tablette de cire et un stylet sur un banc de marbre, lumière dorée. |
+| 52 | `livre-rayon-vert.png` | *Le Rayon vert* (Jules Verne) | Un coucher de soleil sur la mer au large d'îles écossaises, un dernier éclat de lumière verte à l'horizon, une longue-vue posée sur un rocher couvert de bruyère. |
+| 53 | `livre-lettres-moulin.png` | *Lettres de mon moulin* (Alphonse Daudet) | Un vieux moulin à vent sur une colline de Provence, entouré de pins et de lavande, sous un ciel bleu balayé par le mistral. |
+| 54 | `livre-petite-fadette.png` | *La Petite Fadette* (George Sand) | Une prairie du Berry au bord d'une rivière, un gué de pierres, un feu follet lumineux au crépuscule près des saules. |
+| 55 | `livre-mare-au-diable.png` | *La Mare au diable* (George Sand) | Une petite mare entourée de chênes dans la brume nocturne, un feu de camp et un cheval au repos sous un croissant de lune. |
+| 56 | `livre-cyrano.png` | *Cyrano de Bergerac* (Edmond Rostand) | Un balcon fleuri sous la lune dans une rue ancienne de Paris, une plume posée sur une lettre cachetée et un chapeau à grand panache. |
+| 57 | `livre-capitaine-fracasse.png` | *Le Capitaine Fracasse* (Théophile Gautier) | Un chariot de comédiens bariolé roulant sur une route de campagne, un château en ruine couvert de lierre au loin, des masques de théâtre accrochés au chariot. |
+| 58 | `livre-le-cid.png` | *Le Cid* (Pierre Corneille) | Une cour de palais espagnol ancien au coucher du soleil, une épée posée sur un coussin rouge et une fontaine de mosaïque bleue. |
+| 59 | `livre-barbier-seville.png` | *Le Barbier de Séville* (Beaumarchais) | Une rue de Séville avec une fenêtre à jalousie fleurie, une guitare appuyée contre le mur et une échelle dressée dans une nuit douce. |
+| 60 | `livre-derborence.png` | *Derborence* (Charles-Ferdinand Ramuz) | Un alpage suisse avec un chalet de pierre, des moutons et une haute paroi rocheuse, la lumière du matin sur les sommets. |
+| 61 | `livre-ami-fritz.png` | *L'Ami Fritz* (Erckmann-Chatrian) | Une ferme alsacienne à colombages au printemps, un cerisier chargé de fruits, une échelle appuyée contre le tronc et un panier de cerises. |
+| 62 | `livre-oreille-cassee.png` | *L'Homme à l'oreille cassée* (Edmond About) | Un laboratoire du dix-neuvième siècle plein de bocaux, de cornues et d'appareils électriques, une grande caisse de bois ouverte sous une lampe. |
+| 63 | `livre-chambre-jaune.png` | *Le Mystère de la chambre jaune* (Gaston Leroux) | Une chambre aux murs jaunes vue par une porte entrouverte, une fenêtre à barreaux, une lampe allumée et une clé posée sur le parquet. |
+| 64 | `livre-regrets.png` | *Les Regrets* (Joachim du Bellay) | Les ruines antiques de Rome au soleil couchant, et en médaillon une petite maison d'Anjou au bord de la Loire. |
+| 65 | `livre-telemaque.png` | *Les Aventures de Télémaque* (Fénelon) | Un navire antique aux voiles blanches approchant d'une île verdoyante, un vieux sage et un jeune homme à la proue vus de dos. |
+| 66 | `livre-discours-methode.png` | *Discours de la méthode* (René Descartes) | Une petite chambre chauffée par un grand poêle de faïence en hiver, une table couverte de plumes, de compas et de feuilles, une fenêtre sur un village allemand enneigé. |
+| 67 | `livre-livre-ami.png` | *Le Livre de mon ami* (Anatole France) | Les quais de la Seine au dix-neuvième siècle, des boîtes de bouquinistes ouvertes, une pile de vieux livres et un cerf-volant au-dessus des arbres. |
+| 68 | `livre-fantasio.png` | *Fantasio* (Alfred de Musset) | Un jardin de palais bavarois au clair de lune, un bonnet de bouffon à grelots posé sur un banc de pierre près d'un parterre de tulipes. |
+| 69 | `livre-voyages-zigzag.png` | *Voyages en zigzag* (Rodolphe Töpffer) | Une file d'écoliers en randonnée avec sacs et bâtons sur un sentier de montagne, des glaciers étincelants et une auberge au loin. |
+| 70 | `livre-perrichon.png` | *Le Voyage de monsieur Perrichon* (Eugène Labiche et Édouard Martin) | Une vallée alpine avec un glacier, une diligence arrêtée devant un chalet, un carnet de voyage et un bâton de marche posés sur un rocher. |
 
-## Mythes et épopées (10)
+## Mythes et épopées (28)
 
 | # | Fichier | Livre | Scène |
 |---|---|---|---|
@@ -87,8 +106,26 @@
 | 8 | `livre-voyage-ouest.png` | *Le Voyage vers l'Ouest* (Wu Cheng'en) | Un roi-singe espiègle debout sur un nuage tourbillonnant, un bâton doré à la main, au-dessus de montagnes chinoises dans la brume, un moine et un cheval blanc sur un sentier en contrebas. |
 | 9 | `livre-lusiades.png` | *Les Lusiades* (Luís de Camões) | Une caravelle portugaise aux voiles marquées d'une croix rouge qui affronte l'océan, des dieux antiques à peine visibles dans les nuages qui l'observent, côte lointaine dorée. |
 | 10 | `livre-argonautiques.png` | *Les Argonautiques* (Apollonios de Rhodes) | Le navire Argo aux cinquante rames qui file sur une mer bleue, une toison dorée qui brille sur un arbre au loin sur la côte. |
+| 11 | `livre-livre-merveilles.png` | *Le Livre des merveilles* (Nathaniel Hawthorne) | Une véranda en bois sous un grand arbre d'automne, des enfants assis en cercle écoutant un conteur, un petit cheval ailé dans le ciel. |
+| 12 | `livre-contes-tanglewood.png` | *Les Contes de Tanglewood* (Nathaniel Hawthorne) | Une pelote de fil d'or déroulée à l'entrée d'un labyrinthe de pierres moussues, sous une lumière douce. |
+| 13 | `livre-heros-kingsley.png` | *Les Héros* (Charles Kingsley) | Une paire de sandales ailées posée sur un rocher face à une mer grecque turquoise. |
+| 14 | `livre-legendes-schwab.png` | *Les Plus Belles Légendes de l'Antiquité* (Gustav Schwab) | Le mont Olympe enveloppé de nuages dorés, des colonnes et une amphore peinte au premier plan. |
+| 15 | `livre-dieux-irlande.png` | *Dieux et Guerriers d'Irlande* (Lady Augusta Gregory) | Des collines vertes d'Irlande sous un ciel de nuages argentés, un saumon bondissant dans une rivière claire. |
+| 16 | `livre-kojiki.png` | *Le Kojiki* (Ō no Yasumaro) | Une lance ornée suspendue au-dessus d'un océan nacré d'où émergent de petites îles, un soleil levant derrière. |
+| 17 | `livre-roi-arthur.png` | *Le Roi Arthur et ses chevaliers* (Howard Pyle) | Une épée plantée dans une pierre au milieu d'une clairière fleurie, un château lointain dans la brume. |
+| 18 | `livre-robin-hood.png` | *Les Joyeuses Aventures de Robin des Bois* (Howard Pyle) | Un arc et un carquois appuyés contre un chêne immense de la forêt de Sherwood, rayons de soleil entre les feuilles. |
+| 19 | `livre-saga-erik.png` | *La Saga d'Érik le Rouge* (Auteur anonyme) | Un drakkar aux voiles rayées voguant entre des icebergs vers une côte verte couverte de forêts. |
+| 20 | `livre-monts-mers.png` | *Le Classique des monts et des mers* (Auteurs anonymes) | Des montagnes chinoises en pain de sucre dans la brume, un renard à neuf queues sur un rocher et des oiseaux fabuleux. |
+| 21 | `livre-bylines.png` | *Les Bylines* (Chants anonymes recueillis par Pavel Rybnikov) | Un cheval blanc galopant dans une plaine russe vers une ville aux bulbes dorés. |
+| 22 | `livre-hiawatha.png` | *Le Chant de Hiawatha* (Henry Wadsworth Longfellow) | Un canot d'écorce de bouleau sur un grand lac au lever du soleil, des pins et des oiseaux autour. |
+| 23 | `livre-popol-vuh.png` | *Le Popol Vuh* (Auteurs anonymes) | Des épis de maïs dorés devant une pyramide maya dans la jungle, un terrain de jeu de balle en pierre. |
+| 24 | `livre-samguk-yusa.png` | *Légendes des Trois Royaumes* (Il-yeon) | L'entrée d'une grotte dans une montagne coréenne embrumée, une ourse paisible assise devant, un grand œuf doré posé sur la mousse. |
+| 25 | `livre-legendes-boheme.png` | *Les Vieilles Légendes tchèques* (Alois Jirásek) | Une ville aux toits rouges et aux clochers au bord d'une rivière sous un ciel étoilé, vue depuis une colline boisée. |
+| 26 | `livre-legendes-sioux.png` | *Vieilles Légendes indiennes* (Zitkala-Ša) | Un tipi dans une prairie dorée au crépuscule, une araignée tissant sa toile dans les herbes hautes. |
+| 27 | `livre-legendes-australie.png` | *Légendes d'Australie* (Katie Langloh Parker) | Un émeu et un kookaburra sous un eucalyptus au lever du soleil, dans le bush rouge australien. |
+| 28 | `livre-mythes-maoris.png` | *Mythologie polynésienne* (George Grey) | Un hameçon sculpté en os relié par une ligne à une île verte qui sort de l'océan Pacifique. |
 
-## Contes, fables et légendes (17)
+## Contes, fables et légendes (36)
 
 | # | Fichier | Livre | Scène |
 |---|---|---|---|
@@ -109,8 +146,27 @@
 | 15 | `livre-kachtanka.png` | *Kachtanka* (Anton Tchekhov) | Une petite chienne rousse assise dans un cirque d'hiver illuminé, à côté d'un jars, d'un chat et d'un cochon, sous un chapiteau de velours. |
 | 16 | `livre-contes-magyars.png` | *Contes et légendes magyars* (Elek Benedek) | Un petit berger hongrois en gilet brodé au pied d'un arbre immense qui monte jusqu'au ciel, un cheval magique ailé dans la plaine de la puszta, broderies de fleurs rouges en bordure. |
 | 17 | `livre-plus-grande-fleur.png` | *La Plus Grande Fleur du monde* (José Saramago) | Un petit garçon qui porte de l'eau dans ses mains jointes vers une fleur gigantesque qui se redresse au sommet d'une colline, village portugais blanc au loin. |
+| 18 | `livre-coeur-froid.png` | *Le Cœur froid* (Wilhelm Hauff) | Une hutte de charbonnier au milieu d'immenses sapins de la Forêt-Noire, un petit éclat de verre lumineux brillant entre les racines. |
+| 19 | `livre-contes-bechstein.png` | *Le Livre des contes allemands* (Ludwig Bechstein) | Une clairière de forêt allemande avec une maisonnette à colombages, des champignons, un âne et un petit nain lanterne à la main. |
+| 20 | `livre-contes-nemcova.png` | *Contes et légendes tchèques* (Božena Němcová) | Douze silhouettes en manteaux aux couleurs des saisons assises autour d'un feu sur une montagne enneigée de Bohême, une jeune fille s'approchant avec un panier. |
+| 21 | `livre-contes-slovaques.png` | *Contes populaires slovaques* (Pavol Dobšinský) | Un cheval blanc galopant au-dessus des sommets des Tatras vers un soleil levant, villages aux toits de bois dans la vallée. |
+| 22 | `livre-contes-italiens.png` | *Contes italiens* (Italo Calvino) | Une mosaïque de paysages italiens, citronniers, collines toscanes, lagune et ruelle en escalier, réunis comme dans une carte enchantée. |
+| 23 | `livre-contes-topelius.png` | *Lectures pour les enfants* (Zacharias Topelius) | Une forêt finlandaise sous la neige au crépuscule, un petit lutin à bonnet rouge près d'un sapin éclairé de lanternes. |
+| 24 | `livre-fables-krylov.png` | *Fables* (Ivan Krylov) | Un cygne, une écrevisse et un brochet attelés à une petite charrette au bord d'une rivière russe, chacun tirant dans une direction. |
+| 25 | `livre-fables-florian.png` | *Fables* (Jean-Pierre Claris de Florian) | Un grillon dans l'herbe haute regardant passer un papillon coloré, campagne française au soleil. |
+| 26 | `livre-jataka.png` | *Contes des vies antérieures du Bouddha (Jātaka)* (Auteurs anonymes) | Un éléphant majestueux sous un grand banian, un lièvre et un singe près de lui, lune pleine au-dessus d'une forêt indienne. |
+| 27 | `livre-restaurant-commandes.png` | *Le Restaurant aux nombreuses commandes* (Kenji Miyazawa) | Une élégante maison de style occidental isolée au milieu d'une montagne japonaise d'automne, porte entrouverte, feuilles rousses tourbillonnant. |
+| 28 | `livre-contes-estoniens.png` | *Contes anciens du peuple estonien* (Friedrich Reinhold Kreutzwald) | Un rivage de la Baltique bordé de pins, une fée des eaux à peine visible dans la brume et une petite barque. |
+| 29 | `livre-spriditis.png` | *Sprīdītis* (Anna Brigadere) | Un tout petit garçon avec un bâton de marche sur un chemin de campagne lettone menant vers une forêt immense, gros champignons et fleurs autour de lui. |
+| 30 | `livre-contes-bretons.png` | *Contes populaires de Basse-Bretagne* (François-Marie Luzel) | Une côte bretonne avec un phare, des rochers de granit rose et un château enchanté qui scintille au loin sur la lande. |
+| 31 | `livre-contes-grand-mere.png` | *Contes d'une grand-mère* (George Sand) | Un jardin fleuri du Berry au pied d'un vieux château, une grand-mère et deux fillettes regardant un petit nuage rose descendre vers elles. |
+| 32 | `livre-contes-anglais.png` | *Contes de fées anglais* (Joseph Jacobs) | Une immense tige de haricot montant à travers les nuages au-dessus d'une chaumière anglaise, une petite vache dans le pré. |
+| 33 | `livre-casse-noisette.png` | *Casse-Noisette et le Roi des souris* (E. T. A. Hoffmann) | Un salon du XIXe siècle la nuit de Noël, un sapin illuminé, une armoire vitrée pleine de jouets et un casse-noisette en bois sur le tapis. |
+| 34 | `livre-boite-malachite.png` | *La Boîte de malachite* (Pavel Bajov) | Une grotte de montagne de l'Oural tapissée de pierres vertes veinées, une fleur de pierre étincelante posée sur un rocher. |
+| 35 | `livre-roi-riviere-or.png` | *Le Roi de la Rivière d'or* (John Ruskin) | Une vallée alpine verdoyante entre des sommets enneigés, une cascade qui brille comme de l'or au soleil couchant. |
+| 36 | `livre-contes-islandais.png` | *Contes et légendes d'Islande* (Jón Árnason) | Un paysage islandais de rochers moussus et de glaciers sous une aurore boréale, de petites fenêtres lumineuses dans les rochers. |
 
-## Romans du monde (61)
+## Romans du monde (83)
 
 | # | Fichier | Livre | Scène |
 |---|---|---|---|
@@ -175,4 +231,26 @@
 | 59 | `livre-eloge-folie.png` | *Éloge de la folie* (Érasme) | Un grelot de fou et un bonnet de bouffon à clochettes posés sur une chaire d'université de la Renaissance, des canaux et maisons à pignons de Rotterdam par la fenêtre. |
 | 60 | `livre-jeune-poete.png` | *Lettres à un jeune poète* (Rainer Maria Rilke) | Une écritoire près d'une fenêtre ouverte sur un jardin au crépuscule, une lettre cachetée, une plume et une bougie, des feuilles d'automne qui entrent. |
 | 61 | `livre-livre-the.png` | *Le Livre du thé* (Okakura Kakuzō) | Une petite maison de thé japonaise dans un jardin de mousse, une bouilloire en fonte sur le foyer, un bol de thé vert et une seule branche fleurie dans un vase. |
+| 62 | `livre-winnie.png` | *Winnie l'ourson* (A. A. Milne) | Un pot de miel posé au pied d'un grand chêne creux, dans une forêt anglaise douce et ensoleillée, avec un petit pont de bois sur un ruisseau. |
+| 63 | `livre-dachenka.png` | *Dachenka ou la Vie d'un chiot* (Karel Čapek) | Un petit chiot blanc tacheté de noir qui joue avec une pantoufle sur un tapis, dans un bureau d'écrivain plein de crayons et de papiers épars. |
+| 64 | `livre-deux-lotte.png` | *Deux pour une (Les Deux Lotte)* (Erich Kästner) | Une colonie de vacances au bord d'un lac de montagne, deux valises identiques posées côte à côte sur un ponton de bois. |
+| 65 | `livre-ronya.png` | *Ronya, fille de brigand* (Astrid Lindgren) | Un château de pierre perché sur une falaise et fendu en deux par un gouffre, au-dessus d'une immense forêt de sapins au printemps. |
+| 66 | `livre-enfants-chemin-fer.png` | *Les Enfants du chemin de fer* (Edith Nesbit) | Trois enfants agitant des mouchoirs rouges en haut d'un talus fleuri, tandis qu'un train à vapeur passe dans une vallée verdoyante. |
+| 67 | `livre-pollyanna.png` | *Pollyanna* (Eleanor H. Porter) | Un prisme de cristal accroché à une fenêtre ensoleillée, qui projette des arcs-en-ciel sur les murs d'une chambre mansardée. |
+| 68 | `livre-patins-argent.png` | *Les Patins d'argent* (Mary Mapes Dodge) | Des patineurs sur un canal gelé de Hollande, bordé de moulins à vent et de maisons à pignons sous un ciel d'hiver rose. |
+| 69 | `livre-robinson-suisse.png` | *Le Robinson suisse* (Johann David Wyss) | Une cabane construite dans les branches d'un arbre géant, au bord d'une plage tropicale, avec une échelle de corde et un radeau sur le sable. |
+| 70 | `livre-miroir.png` | *De l'autre côté du miroir* (Lewis Carroll) | Un grand miroir au cadre doré au-dessus d'une cheminée, dont le reflet s'ouvre sur un paysage en damier vert et blanc. |
+| 71 | `livre-swami.png` | *Swami et ses amis* (R. K. Narayan) | Une rue ensoleillée d'une petite ville du sud de l'Inde, avec une batte de cricket appuyée contre un mur et des cerfs-volants dans le ciel. |
+| 72 | `livre-emilie-nouvelle-lune.png` | *Émilie de la Nouvelle Lune* (Lucy Maud Montgomery) | Une ferme blanche au bord de la mer sur une île du Canada, sous un mince croissant de lune, avec un carnet ouvert sur un rebord de fenêtre. |
+| 73 | `livre-cristal-roche.png` | *Cristal de roche* (Adalbert Stifter) | Deux enfants emmitouflés marchant main dans la main sur un sentier de montagne enneigé, entre des sapins, sous un ciel étoilé. |
+| 74 | `livre-lettre-roi.png` | *La Lettre pour le roi* (Tonke Dragt) | Une lettre scellée de cire posée sur une selle de cheval, devant un chemin qui serpente vers de hautes montagnes bleues. |
+| 75 | `livre-prince-pauvre.png` | *Le Prince et le Pauvre* (Mark Twain) | Une ruelle pavée du vieux Londres au pied d'un palais Tudor, avec une couronne et une casquette de toile posées côte à côte sur une marche. |
+| 76 | `livre-enleve.png` | *Enlevé !* (Robert Louis Stevenson) | Un voilier ancien au large de côtes écossaises escarpées, sous un ciel de nuages argentés, des landes violettes au loin. |
+| 77 | `livre-soirees-dikanka.png` | *Les Soirées du hameau* (Nicolas Gogol) | Un village ukrainien sous la neige la nuit de Noël, des isbas éclairées, une lune ronde et une petite silhouette volant au loin dans le ciel. |
+| 78 | `livre-enfance-tolstoi.png` | *Enfance* (Léon Tolstoï) | Un manoir de bois de la campagne russe en été, avec une allée de bouleaux, un cerf-volant dans le ciel et une table de thé sur la terrasse. |
+| 79 | `livre-wang-wei.png` | *Poèmes* (Wang Wei) | Une montagne couverte de pins dans la brume, un pavillon chinois au bord d'une rivière et un rayon de soleil sur la mousse. |
+| 80 | `livre-recits-chasseur.png` | *Mémoires d'un chasseur* (Ivan Tourgueniev) | Un feu de camp au bord d'une prairie russe au crépuscule, des chevaux qui paissent et un fusil de chasse posé contre un bouleau. |
+| 81 | `livre-je-suis-chat.png` | *Je suis un chat* (Natsume Sōseki) | Un chat tigré couché sur la véranda d'une maison japonaise de l'ère Meiji, près d'un bureau couvert de livres et d'un jardin de mousse. |
+| 82 | `livre-festin-babette.png` | *Le Festin de Babette* (Karen Blixen) | Une longue table dressée avec des chandelles, de la porcelaine et des verres de cristal, dans une maison de bois au bord d'un fjord. |
+| 83 | `livre-messire-thadee.png` | *Messire Thadée* (Adam Mickiewicz) | Un manoir blanc à colonnes au milieu des champs de Lituanie en automne, avec des paniers de champignons posés au bord d'une forêt. |
 
