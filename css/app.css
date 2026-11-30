@@ -319,7 +319,7 @@ footer.foot a:hover, footer.foot a:focus-visible { text-decoration: underline; }
 .dictee-card:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
 .dictee-card .nm { font: 600 1.2rem var(--serif); }
 .dc-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-.score-pill { font-weight: 700; font-size: .85rem; padding: 2px 9px; border-radius: 99px; background: var(--bg-2); border: 1px solid var(--line); }
+.score-pill { white-space: nowrap; font-weight: 700; font-size: .85rem; padding: 2px 9px; border-radius: 99px; background: var(--bg-2); border: 1px solid var(--line); }
 .score-pill.gold { background: var(--gold-soft); border-color: var(--gold-line); color: var(--gold-ink); }
 .dictee .card + .card { margin-top: 14px; }
 .dx-settings { display: flex; flex-wrap: wrap; gap: 18px 28px; align-items: flex-end; margin-bottom: 14px; }
@@ -385,3 +385,85 @@ details.card summary { cursor: pointer; font-weight: 600; }
 .gardien-card .gc-ico { display: grid; place-items: center; font-size: 2.6rem; background: var(--bg-2); }
 .gardien-card.locked img { filter: brightness(0) opacity(.35); }
 .gardien-card.locked b { color: var(--muted); }
+
+/* ---------- Cadres et palettes (js/data/cosmetics.js) ---------- */
+:root[data-palette="clairiere"]:not([data-theme="dark"]) { --accent: #3f8a4a; --accent-ink: #ffffff; --accent-soft: #e3f1e2; }
+:root[data-palette="encre"]:not([data-theme="dark"]) { --accent: #2f5d9a; --accent-ink: #ffffff; --accent-soft: #e1eaf6; }
+:root[data-palette="emeraude"]:not([data-theme="dark"]) { --accent: #1f8a72; --accent-ink: #ffffff; --accent-soft: #dcf1ea; }
+:root[data-palette="automne"]:not([data-theme="dark"]) { --accent: #b0661a; --accent-ink: #ffffff; --accent-soft: #f6e7cf; }
+:root[data-palette="mousse"]:not([data-theme="dark"]) { --accent: #5f7d22; --accent-ink: #ffffff; --accent-soft: #ebf0d6; }
+:root[data-palette="lavande"]:not([data-theme="dark"]) { --accent: #7a55b0; --accent-ink: #ffffff; --accent-soft: #ece4f6; }
+:root[data-palette="ardoise"]:not([data-theme="dark"]) { --accent: #456075; --accent-ink: #ffffff; --accent-soft: #e3e9ee; }
+:root[data-palette="framboise"]:not([data-theme="dark"]) { --accent: #b3306a; --accent-ink: #ffffff; --accent-soft: #f6dfe8; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"])[data-palette="clairiere"] { --accent: #7fcf8a; --accent-ink: #12100d; --accent-soft: #1d3322; }
+  :root:not([data-theme="light"])[data-palette="encre"] { --accent: #86aee8; --accent-ink: #12100d; --accent-soft: #1c2a3d; }
+  :root:not([data-theme="light"])[data-palette="emeraude"] { --accent: #5fd1b4; --accent-ink: #12100d; --accent-soft: #173329; }
+  :root:not([data-theme="light"])[data-palette="automne"] { --accent: #f0a85a; --accent-ink: #12100d; --accent-soft: #3a2a16; }
+  :root:not([data-theme="light"])[data-palette="mousse"] { --accent: #b5d070; --accent-ink: #12100d; --accent-soft: #2a3118; }
+  :root:not([data-theme="light"])[data-palette="lavande"] { --accent: #b99ae8; --accent-ink: #12100d; --accent-soft: #2c2340; }
+  :root:not([data-theme="light"])[data-palette="ardoise"] { --accent: #9db4c8; --accent-ink: #12100d; --accent-soft: #222b33; }
+  :root:not([data-theme="light"])[data-palette="framboise"] { --accent: #f080ac; --accent-ink: #12100d; --accent-soft: #3a1b28; }
+}
+:root[data-theme="dark"][data-palette="clairiere"] { --accent: #7fcf8a; --accent-ink: #12100d; --accent-soft: #1d3322; }
+.swatch[data-swatch="clairiere"] i:nth-child(1) { background: #3f8a4a; } .swatch[data-swatch="clairiere"] i:nth-child(2) { background: #e3f1e2; } .swatch[data-swatch="clairiere"] i:nth-child(3) { background: #7fcf8a; }
+:root[data-theme="dark"][data-palette="encre"] { --accent: #86aee8; --accent-ink: #12100d; --accent-soft: #1c2a3d; }
+.swatch[data-swatch="encre"] i:nth-child(1) { background: #2f5d9a; } .swatch[data-swatch="encre"] i:nth-child(2) { background: #e1eaf6; } .swatch[data-swatch="encre"] i:nth-child(3) { background: #86aee8; }
+:root[data-theme="dark"][data-palette="emeraude"] { --accent: #5fd1b4; --accent-ink: #12100d; --accent-soft: #173329; }
+.swatch[data-swatch="emeraude"] i:nth-child(1) { background: #1f8a72; } .swatch[data-swatch="emeraude"] i:nth-child(2) { background: #dcf1ea; } .swatch[data-swatch="emeraude"] i:nth-child(3) { background: #5fd1b4; }
+:root[data-theme="dark"][data-palette="automne"] { --accent: #f0a85a; --accent-ink: #12100d; --accent-soft: #3a2a16; }
+.swatch[data-swatch="automne"] i:nth-child(1) { background: #b0661a; } .swatch[data-swatch="automne"] i:nth-child(2) { background: #f6e7cf; } .swatch[data-swatch="automne"] i:nth-child(3) { background: #f0a85a; }
+:root[data-theme="dark"][data-palette="mousse"] { --accent: #b5d070; --accent-ink: #12100d; --accent-soft: #2a3118; }
+.swatch[data-swatch="mousse"] i:nth-child(1) { background: #5f7d22; } .swatch[data-swatch="mousse"] i:nth-child(2) { background: #ebf0d6; } .swatch[data-swatch="mousse"] i:nth-child(3) { background: #b5d070; }
+:root[data-theme="dark"][data-palette="lavande"] { --accent: #b99ae8; --accent-ink: #12100d; --accent-soft: #2c2340; }
+.swatch[data-swatch="lavande"] i:nth-child(1) { background: #7a55b0; } .swatch[data-swatch="lavande"] i:nth-child(2) { background: #ece4f6; } .swatch[data-swatch="lavande"] i:nth-child(3) { background: #b99ae8; }
+:root[data-theme="dark"][data-palette="ardoise"] { --accent: #9db4c8; --accent-ink: #12100d; --accent-soft: #222b33; }
+.swatch[data-swatch="ardoise"] i:nth-child(1) { background: #456075; } .swatch[data-swatch="ardoise"] i:nth-child(2) { background: #e3e9ee; } .swatch[data-swatch="ardoise"] i:nth-child(3) { background: #9db4c8; }
+:root[data-theme="dark"][data-palette="framboise"] { --accent: #f080ac; --accent-ink: #12100d; --accent-soft: #3a1b28; }
+.swatch[data-swatch="framboise"] i:nth-child(1) { background: #b3306a; } .swatch[data-swatch="framboise"] i:nth-child(2) { background: #f6dfe8; } .swatch[data-swatch="framboise"] i:nth-child(3) { background: #f080ac; }
+.cadre-feuillage { --frame: repeating-linear-gradient(45deg, #4f8a3c 0 8px, #8cc46a 8px 16px); }
+.cadre-plume { --frame: linear-gradient(135deg, #2f5d9a, #a9c6ec 45%, #2f5d9a 55%, #a9c6ec); }
+.cadre-maillons { --frame: repeating-linear-gradient(90deg, #5f6670 0 10px, #c9ced6 10px 14px); }
+.cadre-saisons { --frame: conic-gradient(from 45deg, #6aa84f, #e8c13d, #d9692c, #5d9fd6, #6aa84f); }
+.cadre-racines { --frame: repeating-linear-gradient(135deg, #6e4826 0 6px, #b08354 6px 12px); }
+.cadre-loupe { --frame: repeating-linear-gradient(45deg, #5b3f7a 0 7px, #c4abe6 7px 10px); }
+.cadre-engrenages { --frame: repeating-conic-gradient(from 0deg at 50% 50%, #4a5568 0 8deg, #a9b6c6 8deg 16deg); }
+.cadre-portees { --frame: repeating-linear-gradient(0deg, #9a3d55 0 2px, #f3d9e1 2px 6px); }
+.cadre-sosies-or { --frame: linear-gradient(135deg, #a87b12, #f7d774 22%, #c89b3c 45%, #fff1b8 62%, #b8860b 85%, #f7d774); --frame-line: #b8462a; }
+.cadre-muettes-or { --frame: linear-gradient(135deg, #a87b12, #f7d774 22%, #c89b3c 45%, #fff1b8 62%, #b8860b 85%, #f7d774); --frame-line: #2f5f8a; }
+.cadre-chaines-or { --frame: linear-gradient(135deg, #a87b12, #f7d774 22%, #c89b3c 45%, #fff1b8 62%, #b8860b 85%, #f7d774); --frame-line: #2f6b4f; }
+.cadre-saisons-or { --frame: linear-gradient(135deg, #a87b12, #f7d774 22%, #c89b3c 45%, #fff1b8 62%, #b8860b 85%, #f7d774); --frame-line: #8a6a2a; }
+.cadre-racines-or { --frame: linear-gradient(135deg, #a87b12, #f7d774 22%, #c89b3c 45%, #fff1b8 62%, #b8860b 85%, #f7d774); --frame-line: #24646b; }
+.cadre-indices-or { --frame: linear-gradient(135deg, #a87b12, #f7d774 22%, #c89b3c 45%, #fff1b8 62%, #b8860b 85%, #f7d774); --frame-line: #5b3f7a; }
+.cadre-architectes-or { --frame: linear-gradient(135deg, #a87b12, #f7d774 22%, #c89b3c 45%, #fff1b8 62%, #b8860b 85%, #f7d774); --frame-line: #4a4540; }
+.cadre-ecoute-or { --frame: linear-gradient(135deg, #a87b12, #f7d774 22%, #c89b3c 45%, #fff1b8 62%, #b8860b 85%, #f7d774); --frame-line: #9a3d55; }
+
+.framed { border: 7px solid transparent; background: linear-gradient(var(--surface), var(--surface)) padding-box, var(--frame, linear-gradient(var(--line), var(--line))) border-box; }
+.framed[class*="-or"] { box-shadow: inset 0 0 0 3px var(--frame-line, transparent), 0 0 0 1px rgba(184,134,11,.35), 0 6px 22px rgba(200,155,60,.28); }
+.framed-chip { border: 2px solid transparent; background: linear-gradient(var(--surface), var(--surface)) padding-box, var(--frame) border-box; }
+.student-card { position: relative; border-radius: 20px; padding: 18px 20px; margin: 8px 0 22px; display: flex; flex-wrap: wrap; gap: 16px 28px; align-items: center; justify-content: space-between; }
+.student-card.cadre-aucun { border-width: 1px; }
+.sc-head { display: flex; gap: 12px; align-items: center; }
+.sc-mark { width: 46px; height: 46px; border-radius: 12px; display: grid; place-items: center; background: var(--accent); color: var(--accent-ink); font: italic 700 1.6rem var(--serif); }
+.sc-title { font: 600 1.2rem var(--serif); }
+.sc-orn { position: absolute; top: -14px; right: 16px; font-size: 1.4rem; background: var(--surface); border-radius: 50%; width: 36px; height: 36px; display: grid; place-items: center; box-shadow: var(--shadow); }
+.sc-stats { display: flex; flex-wrap: wrap; gap: 10px 22px; }
+.sc-stat { display: flex; flex-direction: column; }
+.sc-stat b { font-size: 1.1rem; }
+.sc-stat span { font-size: .78rem; color: var(--muted); }
+.cosm-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; margin: 12px 0; }
+.cosm-card { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px; padding: 14px 10px; border-radius: 14px; background: var(--surface); border: 1px solid var(--line); }
+.cosm-card.chosen { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
+.cosm-card.locked b { color: var(--muted); }
+.cosm-prev { width: 64px; height: 64px; border-radius: 14px; display: grid; place-items: center; font-size: 1.6rem; flex: none; }
+.cosm-prev.locked { filter: grayscale(1) opacity(.45); color: var(--muted); font-weight: 700; }
+.cosm-prev.swatch { display: flex; gap: 4px; align-items: center; justify-content: center; background: var(--bg-2); border: 1px solid var(--line); }
+.cosm-prev.swatch i { width: 16px; height: 16px; border-radius: 50%; display: block; border: 1px solid rgba(0,0,0,.08); }
+.loot-style .cosm-prev { width: 56px; height: 56px; }
+
+
+/* ---------- Salle d'écoute : une terre de dictées ---------- */
+.salle-head { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin-bottom: 8px; }
+.salle-head .stars { font-size: 1.2rem; }
+.dictee-card.defi { border-color: var(--gold-line); background: linear-gradient(160deg, var(--gold-soft), var(--surface) 55%); }
+.dictee-card.locked { opacity: .6; }

@@ -92,7 +92,25 @@ window.LETTRES_RAYONS = [
       { id: 'conj-12', gate: 10000, name: 'La Cime des Saisons', emoji: '🏔️', sub: 'tous les temps mélangés', bank: 'conj-12', inputFrom: 2, gardien: { name: 'Le yack montagnard' } }
     ]
   },
-  { id: 'dictees', cover: 'img/rayons/rayon-5', name: 'Dictées', route: 'La salle d\'écoute', color: 'r7', terres: [] },
+  {
+    id: 'dictees', cover: 'img/rayons/rayon-5', name: 'Dictées', route: 'La salle d\'écoute', color: 'r7',
+    intro: 'Écoute, écris, puis découvre chaque faute expliquée. Chaque dictée réussie à 80 % donne une étoile ; avec trois étoiles, le gardien de la salle te lance sa dictée-défi.',
+    // dictees : numéro de la terre dans les dictées (champ terre de js/data/dictees/*.js) ; 3 dictées à étoile + 1 défi par thème
+    terres: [
+      { id: 'dic-1', gate: 0, name: 'Le Vestibule des Échos', emoji: '🔔', sub: 'présent · a / à · et / est', dictees: 1, gardien: { name: 'Le perroquet portier' } },
+      { id: 'dic-2', gate: 150, name: 'Le Kiosque à Musique', emoji: '🎶', sub: 'pluriel des noms · son / sont · on / ont', dictees: 2, gardien: { name: 'La cigale chef d\'orchestre' } },
+      { id: 'dic-3', gate: 300, name: 'La Galerie des Murmures', emoji: '🐚', sub: 'accord de l\'adjectif · ou / où · ce / se', dictees: 3, gardien: { name: 'Le bernard-l\'ermite conteur' } },
+      { id: 'dic-4', gate: 450, name: 'Le Jardin des Carillons', emoji: '🎐', sub: 'imparfait · leur / leurs · é / er', dictees: 4, gardien: { name: 'Le merle carillonneur' } },
+      { id: 'dic-5', gate: 600, name: 'La Volière des Mots', emoji: '🐦', sub: 'futur · ces / ses · c\'est / s\'est', dictees: 5, gardien: { name: 'La mésange messagère' } },
+      { id: 'dic-6', gate: 750, name: 'Le Théâtre d\'Ombres', emoji: '🎭', sub: 'passé composé · questions et dialogues', dictees: 6, gardien: { name: 'Le chat souffleur' } },
+      { id: 'dic-7', gate: 900, name: 'Le Phare des Voix', emoji: '🗼', sub: 'participe passé avec être · la / l\'a / là', dictees: 7, gardien: { name: 'La mouette veilleuse' } },
+      { id: 'dic-8', gate: 1050, name: 'La Grotte aux Échos', emoji: '🪨', sub: 'passé simple · tout / tous · quand / quant', dictees: 8, gardien: { name: 'La chauve-souris écho' } },
+      { id: 'dic-9', gate: 1200, name: 'Le Moulin à Paroles', emoji: '🌬️', sub: 'participe passé avec avoir · peu / peut', dictees: 9, gardien: { name: 'Le hamster meunier' } },
+      { id: 'dic-10', gate: 1350, name: 'La Bibliothèque Chuchotante', emoji: '📚', sub: 'sujet éloigné · qui, que, où', dictees: 10, gardien: { name: 'Le hibou bibliothécaire' } },
+      { id: 'dic-11', gate: 1500, name: 'L\'Observatoire des Sons', emoji: '🔭', sub: 'tous les accords · plus tôt / plutôt', dictees: 11, gardien: { name: 'La girafe astronome' } },
+      { id: 'dic-12', gate: 1650, name: 'La Grande Salle de Concert', emoji: '🎻', sub: 'la grande dictée finale', dictees: 12, gardien: { name: 'Le cygne maestro' } }
+    ]
+  },
   {
     id: 'vocabulaire', cover: 'img/rayons/rayon-6', name: 'Vocabulaire', route: 'La route des Racines', color: 'r6',
     intro: 'Sous chaque mot se cachent des racines : apprends à les reconnaître, et tu comprendras des mots que tu n\'as jamais lus.',

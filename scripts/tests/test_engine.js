@@ -220,4 +220,54 @@ const wrong = E => {
   check(!S.importJson('{"app":"autre"}') && !S.importJson('pas du json'), 'fichiers étrangers refusés');
 }
 
+// 9. Salle d'écoute : 3 dictées à 80 % = 3 étoiles, puis la dictée-défi ouvre le coffre ;
+//    un élève d'un seul thème qui réussit tout juste ses dictées ouvre toujours la salle suivante.
+{
+  const { W, E, S } = fresh();
+  const D = W.LettresDictee;
+  S.update(d => { d.user.interests = ['espace']; d.user.onboarded = true; return d; });
+  const txt = 'Le chat dort sur le mur. La pluie tombe et le vent souffle doucement. Tom regarde le ciel gris par la fenêtre.';
+  // Une salle complète pour un seul thème, dans chacune des 12 terres (les vraies dictées arrivent peu à peu)
+  W.LETTRES_DICTEES = W.LETTRES_DICTEES.filter(x => x.theme !== 'espace');
+  for (let t = 1; t <= 12; t++) for (let k = 1; k <= 4; k++) {
+    W.LETTRES_DICTEES.push({ id: `d-esp-t${String(t).padStart(2, '0')}-${k}`, theme: 'espace', terre: t, defi: k === 4, title: 'Essai', text: txt });
+  }
+  // Copie notée exactement 80 % : on retire des mots jusqu'à atteindre la note
+  const words = D.tokenize(txt).filter(w => !/^[.,;:!?…]$/.test(w));
+  const resAt = pct => {
+    for (let drop = 0; drop < words.length; drop++) {
+      const copy = txt.split(' ').map((w, i) => (i < drop ? w + 'x' : w)).join(' ');
+      const r = D.correct(txt, copy);
+      if (D.score(r) <= pct) return r;
+    }
+    return D.correct(txt, '');
+  };
+  const r80 = (() => { for (let p = 80; p <= 100; p++) { const r = resAt(p); if (D.score(r) >= 80) return r; } return D.correct(txt, txt); })();
+  check(D.score(r80) >= 80 && D.score(r80) < 90, `copie juste au-dessus de 80 % (${D.score(r80)} %)`);
+  check(E.isTerreOpen('dic-1') && !E.isTerreOpen('dic-2'), 'seule la première salle est ouverte au départ');
+  for (let t = 1; t <= 11; t++) {
+    let rec;
+    for (let k = 1; k <= 3; k++) rec = E.recordDictee(`d-esp-t${String(t).padStart(2, '0')}-${k}`, r80);
+    check(rec.newStar === 3, `salle ${t} : troisième étoile`);
+    check(E.isTerreOpen(`dic-${t + 1}`), `salle ${t} réussie tout juste : la salle ${t + 1} s'ouvre (${S.load().routes.dictees} trophées)`);
+  }
+  const before = S.load().routes.dictees;
+  const defi = E.recordDictee('d-esp-t01-4', r80);
+  check(defi.chest && S.load().terres['dic-1'].chestOpened, 'la dictée-défi ouvre le coffre');
+  check(S.load().routes.dictees >= before + E.TROPHIES.GARDIEN, 'le coffre rapporte les trophées du gardien');
+  check(E.cosmeticOf('dic-4') && E.cosmeticOf('dic-4').kind === 'cadre', 'le coffre de la salle 4 donne un cadre');
+}
+
+// 10. Cadres et palettes : gagnés aux coffres des terres 4, 8 et 12, choisis seulement s'ils sont gagnés
+{
+  const { E, S } = fresh();
+  check(!E.setStyle('cadre', 'feuillage'), 'un cadre pas encore gagné ne peut pas être choisi');
+  S.update(d => { const p = S.emptyTerre(); p.validatedTiers = [1, 2, 3, 4]; p.chestOpened = true; d.terres['homo-4'] = p; return d; });
+  check(E.cosmeticsUnlocked().some(c => c.id === 'feuillage'), 'le coffre de la terre 4 des Sosies donne le cadre feuillage');
+  check(E.setStyle('cadre', 'feuillage') && E.currentStyle().cadre === 'feuillage', 'cadre choisi');
+  check(!E.setStyle('palette', 'feuillage'), 'un cadre ne peut pas servir de palette');
+  S.update(d => { d.style.palette = 'lavande'; return d; }); // import fabriqué
+  check(E.currentStyle().palette === '', 'une palette non gagnée est ignorée');
+}
+
 console.log(`✔ Moteur de progression : ${n} vérifications.`);

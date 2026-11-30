@@ -25,7 +25,8 @@ window.LettresStorage = {
       astuces: {},
       quests: { done: 0 },
       stats: { answers: 0, good: 0 },
-      dictees: {} // { id: { best: % de mots justes, attempts, last: jour } }
+      dictees: {}, // { id: { best: % de mots justes, attempts, last: jour } }
+      style: { cadre: '', palette: '' } // cadre et palette choisis parmi ceux gagnés (js/data/cosmetics.js)
     };
   },
 
@@ -114,6 +115,10 @@ window.LettresStorage = {
         if (!isObj(x)) return;
         out.dictees[k] = { best: Math.min(100, num(x.best)), attempts: num(x.attempts), last: isDay(x.last) ? x.last : '' };
       });
+    }
+    if (isObj(data.style)) {
+      out.style.cadre = this.isSafeId(data.style.cadre) ? data.style.cadre : '';
+      out.style.palette = this.isSafeId(data.style.palette) ? data.style.palette : '';
     }
     if (isObj(data.stats)) {
       out.stats.answers = num(data.stats.answers);

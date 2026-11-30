@@ -50,9 +50,18 @@
     });
     window.scrollTo(0, 0);
   }
+  /** Palette choisie : attribut sur <html>, et copie dans le stockage pour theme.js au prochain chargement. */
+  function applyPalette() {
+    const pal = E.currentStyle().palette;
+    if (pal) document.documentElement.setAttribute('data-palette', pal); else document.documentElement.removeAttribute('data-palette');
+    try { if (pal) localStorage.setItem('lettres_palette', pal); else localStorage.removeItem('lettres_palette'); } catch (e) { /* aucun */ }
+  }
   function refreshHeader() {
     const d = S.load();
-    document.getElementById('hdrTrophies').textContent = `🏆 ${fmt(d.user.trophies)}`;
+    const tro = document.getElementById('hdrTrophies');
+    tro.textContent = `🏆 ${fmt(d.user.trophies)}`;
+    const st = E.currentStyle();
+    tro.className = 'chip-stat' + (st.cadre ? ` framed-chip cadre-${st.cadre}` : '');
     document.getElementById('hdrStreak').textContent = `🔥 ${d.user.streak} j`;
   }
   let toastTimer = null;
@@ -156,8 +165,9 @@
   function routeStars(rayon) {
     const d = S.load();
     let got = 0;
-    rayon.terres.forEach(t => { got += E.countValidatedTiers(d.terres[t.id] || S.emptyTerre()); });
-    return { got, total: rayon.terres.length * 4 };
+    let total = 0;
+    rayon.terres.forEach(t => { got += E.countValidatedTiers(d.terres[t.id] || S.emptyTerre()); total += E.terreMax(t.id); });
+    return { got, total };
   }
   function astuceOfTheDay() {
     const ids = Object.keys(window.LETTRES_ASTUCES);
@@ -208,20 +218,17 @@
 
     const nDictees = (window.LETTRES_DICTEES || []).length;
     const rayons = h('div', { class: 'rayons' }, window.LETTRES_RAYONS.map((r, i) => {
-      const isDictees = r.id === 'dictees' && nDictees > 0;
-      const playable = isDictees || r.terres.some(t => t.bank);
-      const st = isDictees
-        ? { got: E.dictees(0).filter(x => d.dictees[x.id]).length, total: E.dictees(0).length }
-        : routeStars(r);
+      const playable = r.terres.some(t => t.bank || (t.dictees && nDictees > 0));
+      const st = routeStars(r);
       const inner = [
         r.cover ? h('img', { class: 'cover', src: `${r.cover}-mini.webp`, alt: '', width: '420', height: '560', loading: 'lazy' }) : null,
         h('div', {}, h('div', { class: 'rs', text: `Rayon ${i + 1}` }), h('div', { class: 'rn', text: r.name })),
         h('div', {},
           playable ? bar('prog', st.total ? (100 * st.got) / st.total : 0) : null,
-          h('div', { class: 'foot' }, h('span', { text: playable ? (isDictees ? `${st.got} / ${st.total} dictées` : `${st.got} / ${st.total} étoiles`) : (r.late ? 'Plus loin sur la route' : 'En préparation') })))
+          h('div', { class: 'foot' }, h('span', { text: playable ? `${st.got} / ${st.total} étoiles` : (r.late ? 'Plus loin sur la route' : 'En préparation') })))
       ];
       return playable
-        ? h('a', { class: `rayon ${r.color}${r.cover ? ' has-cover' : ''}`, href: isDictees ? '#/dictees' : `#/rayon/${r.id}` }, inner)
+        ? h('a', { class: `rayon ${r.color}${r.cover ? ' has-cover' : ''}`, href: `#/rayon/${r.id}` }, inner)
         : h('div', { class: `rayon ${r.color} soon${r.cover ? ' has-cover' : ''}` }, inner);
     }));
 
@@ -256,7 +263,9 @@
     const g = f.terre.gardien;
     const cards = h('div', { class: 'chest-cards' }, h('span', { class: 'small muted', text: 'Cartes astuces de la terre…' }));
     const fill = () => {
-      const ids = [...new Set(E.bankOf(terreId).map(it => it.astuce))].filter(id => window.LETTRES_ASTUCES[id]);
+      const fromDictees = () => E.dicteesOfTerre(terreId, true).flatMap(x => [...DX.parse(x.text).tags.values()])
+        .map(tag => window.LETTRES_TAXONOMY[tag] && window.LETTRES_TAXONOMY[tag].astuce);
+      const ids = [...new Set(f.terre.dictees ? fromDictees() : E.bankOf(terreId).map(it => it.astuce))].filter(id => id && window.LETTRES_ASTUCES[id]);
       const fresh2 = fresh && fresh.astuces ? fresh.astuces : [];
       cards.replaceChildren(...(ids.length ? ids.map(id => h('a', { class: 'chest-card', href: '#/astuces' },
         h('img', { src: 'img/objets/carte-astuce-dos-mini.webp', alt: '', width: '30', height: '37' }),
@@ -272,7 +281,30 @@
       h('div', { class: 'loot-row' },
         g && g.img ? h('img', { class: 'loot-face', src: `${g.img}-mini.webp`, alt: '', width: '56', height: '56' }) : h('span', { class: 'loot-ico', 'aria-hidden': 'true', text: '🛡️' }),
         h('div', {}, h('b', { text: g ? g.name : 'Le gardien' }), h('span', { class: 'small muted', text: fresh ? 'rejoint ta collection de gardiens.' : 'est dans ta collection de gardiens.' }))),
+      cosmeticRow(terreId, fresh),
       h('div', { class: 'loot-cards' }, h('b', { text: 'Cartes astuces' }), cards));
+  }
+  function cosmeticRow(terreId, fresh) {
+    const c = E.cosmeticOf(terreId);
+    if (!c) return null;
+    return h('div', { class: 'loot-row loot-style' }, cosmeticPreview(c),
+      h('div', {}, h('b', { text: c.name }),
+        h('span', { class: 'small muted', text: `${c.kind === 'cadre' ? 'Un cadre pour ta carte d\'élève' : 'Une palette de couleurs pour tout le site'}${fresh ? ' : à choisir dans ta collection.' : '.'}` })));
+  }
+  /** Aperçu d'un cadre (petite carte encadrée) ou d'une palette (pastilles de couleur). */
+  function cosmeticPreview(c, locked) {
+    if (c.kind === 'cadre') return h('span', { class: `cosm-prev framed cadre-${c.id}${locked ? ' locked' : ''}`, 'aria-hidden': 'true', text: locked ? '?' : c.emoji });
+    return h('span', { class: `cosm-prev swatch${locked ? ' locked' : ''}`, 'data-swatch': c.id, 'aria-hidden': 'true' }, h('i'), h('i'), h('i'));
+  }
+  function chestWon(terreId, q) {
+    refreshHeader();
+    const f = E.findTerre(terreId);
+    const close = modal(h('div', { class: 'center chest-open' },
+      bigPicture('img/objets/coffre-ouvert-mini.webp'),
+      h('h2', { text: 'Défi réussi, coffre ouvert !' }),
+      h('p', { text: `${f.terre.gardien ? f.terre.gardien.name : 'Le gardien'} te remet le coffre de ${f.terre.name} :` }),
+      chestContents(terreId, q),
+      h('button', { class: 'btn primary', type: 'button', text: 'Voir ma copie', onclick: () => close() })), { noClose: true });
   }
   function openChest(terreId) {
     const f = E.findTerre(terreId);
@@ -302,9 +334,11 @@
     const stops = r.terres.map((t, i) => {
       const p = d.terres[t.id] || S.emptyTerre();
       const n = E.countValidatedTiers(p);
+      const max = E.terreMax(t.id);
       const open = E.isTerreOpen(t.id);
-      const done = n >= 4 && p.chestOpened;
-      const waiting = n >= 4 && !p.chestOpened;
+      const done = n >= max && p.chestOpened;
+      const waiting = n >= max && !p.chestOpened;
+      const ready = t.bank || (t.dictees && E.dicteesOfTerre(t.id).length);
       let cls = 'locked';
       if (done) cls = 'done';
       else if (open && !currentSet) { cls = 'current'; currentSet = true; }
@@ -314,20 +348,23 @@
         : h('div', { class: 'tc-img tc-emoji', 'aria-hidden': 'true', text: t.emoji });
       // Brouillard : la terre reste devinée derrière, avec ce qu'il faut de trophées pour la dégager
       const fog = !open ? h('div', { class: 'tc-fog' },
-        h('span', { class: 'tc-lock', text: t.bank ? `🔒 ${fmt(t.gate)} 🏆` : (t.gate || 0) > have ? `🔒 ${fmt(t.gate)} 🏆 · en préparation` : 'En préparation' })) : null;
-      const st = open && t.bank && !done && !waiting ? E.terreStatus(t.id, p) : null;
-      const progress = st ? h('div', { class: 'tc-prog' },
-        bar('track', st.mastery),
-        h('span', { class: 'small', text: `${st.mastery} % · étoile ${st.tier} sur 4` })) : null;
+        h('span', { class: 'tc-lock', text: ready ? `🔒 ${fmt(t.gate)} 🏆` : (t.gate || 0) > have ? `🔒 ${fmt(t.gate)} 🏆 · en préparation` : 'En préparation' })) : null;
+      let progress = null;
+      if (open && t.dictees && !done && !waiting) {
+        progress = h('div', { class: 'tc-prog' }, bar('track', (100 * n) / max), h('span', { class: 'small', text: `${n} / ${max} dictées réussies à ${E.DICTEE.PASS} %` }));
+      } else if (open && t.bank && !done && !waiting) {
+        const st = E.terreStatus(t.id, p);
+        progress = h('div', { class: 'tc-prog' }, bar('track', st.mastery), h('span', { class: 'small', text: `${st.mastery} % · étoile ${st.tier} sur 4` }));
+      }
       const label = cls === 'current' || cls === 'open'
-        ? h('span', { class: 'btn sm ' + (cls === 'current' ? 'primary' : ''), text: waiting ? 'Défier le gardien' : (p.attempts ? 'Continuer' : 'Commencer') }) : null;
+        ? h('span', { class: 'btn sm ' + (cls === 'current' ? 'primary' : ''), text: waiting ? (t.dictees ? 'Dictée-défi du gardien' : 'Défier le gardien') : (p.attempts || n ? 'Continuer' : 'Commencer') }) : null;
       const gardienChip = waiting && open ? h('span', { class: 'reward' }, face(t.gardien), `${t.gardien ? t.gardien.name : 'Le gardien'} garde le coffre`) : null;
       const body = h('div', { class: 'tc-body' },
-        h('div', { class: 'tc-top' }, t.bank ? stars(n) : null),
+        h('div', { class: 'tc-top' }, ready ? stars(n, max) : null),
         h('div', { class: 'nm', text: t.name }), h('div', { class: 'sub', text: t.sub }),
         progress, gardienChip, label);
       const link = open
-        ? h('a', { class: 'tc-link', href: `#/terre/${t.id}`, 'aria-label': `${t.name}, ${n} étoile${n > 1 ? 's' : ''} sur 4` })
+        ? h('a', { class: 'tc-link', href: t.dictees ? `#/salle/${t.id}` : `#/terre/${t.id}`, 'aria-label': `${t.name}, ${n} étoile${n > 1 ? 's' : ''} sur ${max}` })
         : null;
       // Coffre ouvert : un bouton (hors du lien de la carte) rouvre la fenêtre de la récompense
       const chest = done ? h('button', { class: 'tc-chest', type: 'button', 'aria-label': `Voir le coffre de ${t.name}`,
@@ -345,7 +382,9 @@
           bar('track', gate ? (100 * (have - prevGate)) / (gate.gate - prevGate) : 100),
           h('div', { class: 'small muted', text: `⭐ ${st.got} / ${st.total} étoiles` }))),
       h('div', { class: 'road terres-grid' }, stops),
-      h('p', { class: 'note', text: 'Chaque bonne réponse rapporte des trophées : ils ouvrent les terres suivantes, et on n\'en perd jamais. Chaque terre compte 4 étoiles ; après les 4 étoiles, bats le gardien pour ouvrir le coffre.' }));
+      h('p', { class: 'note', text: r.terres.some(t => t.dictees)
+        ? `Chaque dictée rapporte des trophées : ils ouvrent les salles suivantes, et on n'en perd jamais. Chaque dictée réussie à ${E.DICTEE.PASS} % donne une étoile ; avec trois étoiles, réussis la dictée-défi du gardien pour ouvrir le coffre.`
+        : 'Chaque bonne réponse rapporte des trophées : ils ouvrent les terres suivantes, et on n\'en perd jamais. Chaque terre compte 4 étoiles ; après les 4 étoiles, bats le gardien pour ouvrir le coffre.' }));
   }
 
   // ---------------------------------------------------------------------------------------------
@@ -581,7 +620,6 @@
     { id: 'jessica', label: 'Jessica' },
     { id: 'pierre', label: 'Pierre' }
   ];
-  const LEVELS = { 1: 'Courte', 2: 'Moyenne', 3: 'Longue' };
   const pref = (k, def) => { try { return localStorage.getItem(k) || def; } catch (e) { return def; } };
   const setPref = (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* aucun */ } };
   const voicePref = () => { const v = pref('lettres_dictee_voix', 'jessica'); return VOICES.some(x => x.id === v) ? v : 'jessica'; };
@@ -599,40 +637,62 @@
   }
   const famClass = f => ({ homophone: 'homo', accord: 'acc', conjugaison: 'conj', usage: 'usage', accent: 'accent', ponct: 'ponct', mot: 'mot', vocabulaire: 'voc', grammaire: 'gram', lecture: 'lire' }[f] || 'usage');
 
-  let dicteeLevel = 0;
-  function renderDictees() {
+  /** Salle d'une terre de dictées : 3 dictées à étoile par thème de l'élève, puis la dictée-défi du gardien. */
+  function renderSalle(terreId) {
+    const f = E.findTerre(terreId);
     const d = S.load();
-    const r = window.LETTRES_RAYONS.find(x => x.id === 'dictees');
-    const list = E.dictees(dicteeLevel);
-    const levelChips = h('div', { class: 'chips' }, [[0, 'Toutes'], [1, 'Courtes'], [2, 'Moyennes'], [3, 'Longues']].map(([v, l]) =>
-      h('button', { class: 'chip-toggle', type: 'button', 'aria-pressed': dicteeLevel === v ? 'true' : 'false', text: l, onclick: () => { dicteeLevel = v; renderDictees(); } })));
-    const cards = list.length ? list.map(x => {
+    const p = d.terres[terreId] || S.emptyTerre();
+    const n = E.countValidatedTiers(p);
+    const list = E.dicteesOfTerre(terreId);
+    const card = x => {
       const th = interestOf(x.theme);
       const res = d.dictees[x.id];
-      return h('a', { class: 'card dictee-card', href: `#/dictee/${x.id}` },
-        h('div', { class: 'dc-top' },
-          h('span', { class: 'muted small', text: `${th ? th.emoji + ' ' + th.label : ''} · ${LEVELS[x.level]} · ${wordCount(x)} mots` }),
-          res ? h('span', { class: 'score-pill' + (res.best >= 90 ? ' gold' : ''), text: `${res.best} %` }) : null),
-        h('div', { class: 'nm', text: x.title }),
-        h('span', { class: 'small', text: res ? `Meilleur score · ${plural(res.attempts, 'essai')}` : 'Pas encore faite' }));
-    }) : [h('div', { class: 'card empty' }, 'Aucune dictée dans tes thèmes pour ce niveau. ', h('a', { href: '#/reglages', text: 'Choisir d\'autres thèmes' }))];
-    setScreen('route',
-      h('div', { class: 'route-top' },
-        h('div', {}, h('div', { class: 'eyebrow', text: 'Rayon Dictées' }), h('h2', { text: r ? r.route : 'La salle d\'écoute' }),
-          h('p', { class: 'muted', text: 'Écoute le texte en entier, puis écris-le groupe de mots par groupe de mots : la voix dit la ponctuation. À la fin, chaque faute est expliquée et rangée par cause.' })),
-        h('div', { class: 'meter' },
-          h('div', { class: 'row' }, h('b', { text: `🏆 ${fmt(d.routes.dictees || 0)} trophées` })),
-          h('div', { class: 'small muted', text: `${E.dictees(0).filter(x => d.dictees[x.id]).length} / ${E.dictees(0).length} dictées faites dans tes thèmes` }))),
-      levelChips,
-      h('div', { class: 'dictee-grid' }, cards));
+      const locked = x.defi && !E.defiAvailable(terreId);
+      const ok = res && res.best >= E.DICTEE.PASS;
+      const top = h('div', { class: 'dc-top' },
+        h('span', { class: 'muted small', text: `${th ? th.emoji + ' ' + th.label : ''} · ${wordCount(x)} mots` }),
+        res ? h('span', { class: 'score-pill' + (res.best >= 90 ? ' gold' : ''), text: `${ok ? '★ ' : ''}${res.best} %` }) : null);
+      const body = [top, h('div', { class: 'nm', text: x.title }),
+        h('span', { class: 'small', text: locked ? `🔒 Réussis d'abord ${E.DICTEE.STARS} dictées de cette salle`
+          : res ? (ok ? (x.defi ? 'Défi réussi' : 'Étoile gagnée') + ` · ${plural(res.attempts, 'essai')}` : `Pas encore ${E.DICTEE.PASS} % · ${plural(res.attempts, 'essai')}`)
+            : (x.defi ? `${E.DICTEE.PASS} % pour ouvrir le coffre` : `${E.DICTEE.PASS} % pour gagner une étoile`) })];
+      return locked
+        ? h('div', { class: 'card dictee-card locked' + (x.defi ? ' defi' : '') }, ...body)
+        : h('a', { class: 'card dictee-card' + (x.defi ? ' defi' : ''), href: `#/dictee/${x.id}` }, ...body);
+    };
+    const normal = list.filter(x => !x.defi), defis = list.filter(x => x.defi);
+    const g = f.terre.gardien;
+    setScreen('route', h('div', { class: 'ex salle' },
+      h('div', { class: 'terre-banner' },
+        h('div', {}, h('div', { class: 'eyebrow', text: `Salle d'écoute · salle ${f.index + 1}` }), h('h2', { text: f.terre.name }),
+          h('span', { class: 'muted', text: f.terre.sub }))),
+      h('div', { class: 'card salle-head' }, stars(n, E.DICTEE.STARS),
+        h('span', { text: n >= E.DICTEE.STARS ? (p.chestOpened ? 'Salle conquise : le coffre est ouvert.' : `${g ? g.name : 'Le gardien'} t'attend avec sa dictée-défi.`)
+          : `Réussis ${E.DICTEE.STARS} dictées à ${E.DICTEE.PASS} % pour faire venir le gardien.` }),
+        p.chestOpened ? h('button', { class: 'btn sm', type: 'button', text: 'Voir le coffre', onclick: () => openChest(terreId) }) : null),
+      h('div', { class: 'section-head' }, h('h3', { text: 'Les dictées de la salle' })),
+      normal.length ? h('div', { class: 'dictee-grid' }, normal.map(card))
+        : h('div', { class: 'card empty' }, 'Les dictées de cette salle arrivent bientôt dans tes thèmes. ', h('a', { href: '#/reglages', text: 'Choisir d\'autres thèmes' })),
+      defis.length ? h('div', { class: 'section-head' }, h('h3', { text: `La dictée-défi${g ? ' · ' + g.name : ''}` })) : null,
+      defis.length ? h('div', { class: 'dictee-grid' }, defis.map(card)) : null,
+      h('p', { class: 'center' }, h('a', { class: 'small', href: '#/rayon/dictees', text: '← La salle d\'écoute' }))));
   }
 
-  /** Lecteur : l'audio est chargé par fetch (réponse complète, que le service worker garde pour le hors-ligne). */
+  /**
+   * Lecteur : l'audio d'une dictée n'est téléchargé qu'à son ouverture (fetch sans cache, que le service worker
+   * ne garde pas), gardé en mémoire le temps de la dictée, puis libéré (releaseAudio) quand on la quitte.
+   */
   const audioCache = new Map();
   function audioUrl(id, voice, n) { return `audio/${id}/${voice}-${n}.mp3`; }
+  function releaseAudio() {
+    stopAudio();
+    player.removeAttribute('src');
+    audioCache.forEach(pr => pr.then(u => URL.revokeObjectURL(u), () => {}));
+    audioCache.clear();
+  }
   function loadAudio(url) {
     if (!audioCache.has(url)) {
-      audioCache.set(url, fetch(url).then(r => { if (!r.ok) throw new Error(String(r.status)); return r.blob(); })
+      audioCache.set(url, fetch(url, { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(String(r.status)); return r.blob(); })
         .then(b => URL.createObjectURL(new Blob([b], { type: 'audio/mpeg' }))).catch(e => { audioCache.delete(url); throw e; }));
     }
     return audioCache.get(url);
@@ -668,7 +728,9 @@
 
   function renderDictee(id) {
     const x = E.findDictee(id);
-    if (!x) { location.hash = '#/dictees'; return; }
+    if (!x) { location.hash = '#/rayon/dictees'; return; }
+    const salle = `#/salle/dic-${E.dicteeTerre(x)}`;
+    if (!E.isTerreOpen(`dic-${E.dicteeTerre(x)}`) || (x.defi && !E.defiAvailable(`dic-${E.dicteeTerre(x)}`))) { location.hash = salle; return; }
     const th = interestOf(x.theme);
     const plain = DX.parse(x.text).plain;
     const segs = DX.segments(plain);
@@ -728,7 +790,7 @@
 
     setScreen('route', h('div', { class: 'ex dictee' },
       h('div', { class: 'terre-banner' },
-        h('div', {}, h('div', { class: 'eyebrow', text: `Dictée · ${LEVELS[x.level]} · ${th ? th.emoji + ' ' + th.label : ''}` }),
+        h('div', {}, h('div', { class: 'eyebrow', text: `${x.defi ? 'Dictée-défi du gardien' : 'Dictée'} · ${E.findTerre(`dic-${E.dicteeTerre(x)}`).terre.name} · ${th ? th.emoji + ' ' + th.label : ''}` }),
           h('h2', { text: x.title }), h('span', { class: 'muted', text: `${wordCount(x)} mots · ${plural(segs.length, 'groupe')}` }))),
       h('div', { class: 'card dx-player' },
         h('div', { class: 'dx-settings' },
@@ -740,7 +802,7 @@
         h('p', { class: 'small muted dx-keys', text: 'Astuce : Ctrl + Entrée lance le groupe suivant, Ctrl + Espace le fait réécouter, sans quitter ta copie.' })),
       h('div', { class: 'card' }, area, accentPad(area),
         h('div', { class: 'ex-actions' }, finish)),
-      h('p', { class: 'center' }, h('a', { class: 'small', href: '#/dictees', text: '← Toutes les dictées', onclick: stopAudio }))));
+      h('p', { class: 'center' }, h('a', { class: 'small', href: salle, text: '← Les dictées de la salle', onclick: stopAudio }))));
     status.textContent = 'Commence par écouter le texte en entier.';
   }
 
@@ -806,8 +868,11 @@
       h('details', { class: 'card' }, h('summary', { text: 'Le texte de la dictée' }), h('p', { class: 'dx-text', text: DX.parse(x.text).plain })),
       h('div', { class: 'row center' },
         h('a', { class: 'btn', href: `#/dictee/${x.id}`, text: 'Refaire cette dictée', onclick: () => { if (location.hash === `#/dictee/${x.id}`) renderDictee(x.id); } }),
-        h('a', { class: 'btn primary', href: '#/dictees', text: 'Autre dictée' }))));
+        h('a', { class: 'btn primary', href: `#/salle/dic-${E.dicteeTerre(x)}`, text: 'Retour à la salle' }))));
+    releaseAudio();
     if (rec.unlocked.length) toast(`Nouvelle carte astuce : ${rec.unlocked.map(a => window.LETTRES_ASTUCES[a].title).join(', ')} 💡`);
+    if (rec.newStar) toast(`⭐ Étoile gagnée : ${rec.newStar} / ${E.DICTEE.STARS} dans cette salle`);
+    if (rec.chest) chestWon(rec.terreId, rec.chest);
     const first = res.entries.find(e => !e.ok && rank(e.tag) === 0) || res.entries.find(e => !e.ok && rank(e.tag) === 1) || res.entries.find(e => !e.ok);
     if (first) showFault(first);
   }
@@ -821,7 +886,10 @@
     const got = ids.filter(id => d.astuces[id]).length;
     setScreen('astuces',
       h('div', { class: 'eyebrow', text: 'Ma collection' }),
-      h('h2', { text: 'Mes cartes astuces' }),
+      studentCard(d),
+      styleSection(d),
+      gardiensSection(d),
+      h('div', { class: 'section-head' }, h('h2', { text: 'Mes cartes astuces' })),
       h('p', { class: 'muted', text: `${got} / ${ids.length} cartes. Une carte se débloque à ta première erreur sur un sosie ou une règle (ou dans le coffre d'une terre), puis passe bronze, argent et or quand tu la réussis sur des jours différents.` }),
       h('div', { class: 'astuce-grid' }, ids.map(id => {
         const a = window.LETTRES_ASTUCES[id];
@@ -832,13 +900,51 @@
             h('p', { class: 'small muted', text: 'Continue ta route : elle arrive.' })));
         }
         return h('div', { class: 'astuce-card' }, astuceCard(id));
-      })),
-      gardiensSection(d));
+      })));
+  }
+  /** Carte d'élève : ce que l'élève a gagné, dans le cadre qu'il a choisi. */
+  function studentCard(d) {
+    const st = E.currentStyle();
+    const stars = window.LETTRES_RAYONS.reduce((n, r) => n + r.terres.reduce((k, t) => k + E.countValidatedTiers(d.terres[t.id] || S.emptyTerre()), 0), 0);
+    const gardiens = Object.values(d.terres).filter(t => t.chestOpened).length;
+    const cartes = Object.keys(window.LETTRES_ASTUCES).filter(id => d.astuces[id]).length;
+    const stat = (v, l) => h('div', { class: 'sc-stat' }, h('b', { text: v }), h('span', { text: l }));
+    const orn = st.cadre ? (window.LETTRES_COSMETICS.find(c => c.id === st.cadre) || {}).emoji : null;
+    return h('div', { class: 'student-card framed' + (st.cadre ? ` cadre-${st.cadre}` : ' cadre-aucun') },
+      orn ? h('span', { class: 'sc-orn', 'aria-hidden': 'true', text: orn }) : null,
+      h('div', { class: 'sc-head' }, h('span', { class: 'sc-mark', 'aria-hidden': 'true', text: 'L' }),
+        h('div', {}, h('div', { class: 'eyebrow', text: 'Carte d\'élève' }), h('b', { class: 'sc-title', text: 'L\'Établi des Lettres' }))),
+      h('div', { class: 'sc-stats' }, stat(`🏆 ${fmt(d.user.trophies)}`, 'trophées'), stat(`⭐ ${stars}`, 'étoiles'),
+        stat(`🛡️ ${gardiens}`, 'gardiens'), stat(`💡 ${cartes}`, 'cartes'), stat(`🔥 ${d.user.bestStreak}`, 'meilleure série')));
+  }
+  /** Cadres et palettes : gagnés aux coffres des terres 4, 8 et 12 de chaque route. */
+  function styleSection(d) {
+    const got = E.cosmeticsUnlocked(d);
+    const st = E.currentStyle();
+    const all = window.LETTRES_COSMETICS || [];
+    const choose = (c, on) => { E.setStyle(c.kind, on ? c.id : ''); applyPalette(); refreshHeader(); renderAstuces(); };
+    const item = c => {
+      const won = got.some(x => x.id === c.id);
+      const chosen = st[c.kind] === c.id;
+      const r = window.LETTRES_RAYONS.find(x => x.id === c.rayon);
+      const t = r && r.terres[c.terre - 1];
+      return h('div', { class: 'cosm-card' + (won ? '' : ' locked') + (chosen ? ' chosen' : '') },
+        cosmeticPreview(c, !won),
+        h('b', { text: won ? c.name : (c.kind === 'cadre' ? 'Cadre à gagner' : 'Palette à gagner') }),
+        h('span', { class: 'small muted', text: t ? `${r.route} · coffre de la terre ${c.terre} (${t.name})` : r ? r.route : '' }),
+        won ? h('button', { class: 'btn sm' + (chosen ? ' primary' : ''), type: 'button', 'aria-pressed': chosen ? 'true' : 'false',
+          text: chosen ? 'Choisi ✓' : 'Choisir', onclick: () => choose(c, !chosen) }) : null);
+    };
+    return h('section', { id: 'cadres' },
+      h('div', { class: 'section-head' }, h('h2', { text: 'Cadres et palettes' })),
+      h('p', { class: 'muted', text: `${got.length} / ${all.length} gagnés. Dans chaque route, le coffre de la terre 4 donne un cadre, celui de la terre 8 une palette de couleurs, celui de la terre 12 un cadre doré. Clique de nouveau sur un objet choisi pour revenir au style de départ.` }),
+      h('div', { class: 'cosm-grid' }, all.filter(c => c.kind === 'cadre').map(item)),
+      h('div', { class: 'cosm-grid' }, all.filter(c => c.kind === 'palette').map(item)));
   }
   /** Collection des gardiens : un par terre, gagné en ouvrant son coffre. */
   function gardiensSection(d) {
     const all = [];
-    window.LETTRES_RAYONS.forEach(r => (r.terres || []).forEach(t => { if (t.gardien && t.bank) all.push({ r, t }); }));
+    window.LETTRES_RAYONS.forEach(r => (r.terres || []).forEach(t => { if (t.gardien && (t.bank || t.dictees)) all.push({ r, t }); }));
     const got = all.filter(x => d.terres[x.t.id] && d.terres[x.t.id].chestOpened).length;
     return h('section', { id: 'gardiens' },
       h('div', { class: 'section-head' }, h('h2', { text: 'Mes gardiens' })),
@@ -973,6 +1079,7 @@
     const parts = (location.hash.replace(/^#\/?/, '') || '').split('/');
     const [name, arg] = parts;
     const st = E.state;
+    if (name !== 'dictee') releaseAudio();
     // Les phrases d'une terre (ou d'une route, pour une quête) se chargent à la demande
     const need = ['terre', 'test', 'gardien'].includes(name) ? E.missingFor([arg])
       : name === 'quete' || name === 'entrainement' ? E.missingForTag(decodeURIComponent(arg || '')) : [];
@@ -1023,8 +1130,11 @@
         E.startQuest(tag, true);
         renderExercise();
       }
-    } else if (name === 'dictees') { stopAudio(); renderDictees(); }
-    else if (name === 'dictee') { stopAudio(); renderDictee(arg); }
+    } else if (name === 'dictees') { location.hash = '#/rayon/dictees'; return; }
+    else if (name === 'salle') {
+      if (!E.isTerreOpen(arg)) { location.hash = '#/rayon/dictees'; return; }
+      renderSalle(arg);
+    } else if (name === 'dictee') { releaseAudio(); renderDictee(arg); }
     else if (name === 'astuces') renderAstuces();
     else if (name === 'carnet') renderCarnet();
     else if (name === 'reglages') renderReglages();
@@ -1038,6 +1148,8 @@
     applyTheme(dark ? 'light' : 'dark');
   });
   window.addEventListener('hashchange', route);
+  applyPalette();
+  S.update(d => E.syncDictees(d)); // étoiles des anciennes dictées réussies, rangées dans les salles 2, 6 et 10
   route();
   if (!S.load().user.onboarded) onboarding();
 

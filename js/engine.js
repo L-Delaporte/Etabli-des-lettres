@@ -155,7 +155,7 @@ window.LettresEngine = {
   /** Une terre est ouverte quand son contenu existe et que sa route a atteint son palier de trophées. */
   isTerreOpen(terreId) {
     const f = this.findTerre(terreId);
-    if (!f || !f.terre.bank) return false;
+    if (!f || !(f.terre.bank || (f.terre.dictees && this.dicteesOfTerre(terreId).length))) return false;
     return this.routeTrophies(f.rayon.id) >= (f.terre.gate || 0);
   },
   /** Prochaine terre à ouvrir sur une route (palier de trophées non atteint), ou null. */
@@ -445,6 +445,36 @@ window.LettresEngine = {
   },
 
   // ---------------------------------------------------------------------------------------------
+  // Cadres et palettes (js/data/cosmetics.js) : gagnés avec le coffre des terres 4, 8 et 12 de chaque route
+  // ---------------------------------------------------------------------------------------------
+  cosmeticTerre(c) {
+    const r = (window.LETTRES_RAYONS || []).find(x => x.id === c.rayon);
+    const t = r && r.terres[c.terre - 1];
+    return t ? t.id : null;
+  },
+  cosmeticOf(terreId) {
+    return (window.LETTRES_COSMETICS || []).find(c => this.cosmeticTerre(c) === terreId) || null;
+  },
+  /** Objets gagnés : déduits des coffres ouverts, donc aussi pour les coffres ouverts avant leur création. */
+  cosmeticsUnlocked(data) {
+    const d = data || window.LettresStorage.load();
+    return (window.LETTRES_COSMETICS || []).filter(c => { const id = this.cosmeticTerre(c); return id && d.terres[id] && d.terres[id].chestOpened; });
+  },
+  /** Choisit (ou retire, avec '') le cadre ou la palette ; seulement parmi les objets gagnés. */
+  setStyle(kind, id) {
+    if (id && !this.cosmeticsUnlocked().some(c => c.id === id && c.kind === kind)) return false;
+    window.LettresStorage.update(d => { d.style[kind] = id || ''; return d; });
+    return true;
+  },
+  /** Le style choisi, s'il est toujours gagné (après un import, par exemple). */
+  currentStyle() {
+    const d = window.LettresStorage.load();
+    const got = this.cosmeticsUnlocked(d);
+    const ok = (kind, id) => (got.some(c => c.id === id && c.kind === kind) ? id : '');
+    return { cadre: ok('cadre', d.style.cadre), palette: ok('palette', d.style.palette) };
+  },
+
+  // ---------------------------------------------------------------------------------------------
   // Test de positionnement
   // ---------------------------------------------------------------------------------------------
   placementAvailable(terreId) {
@@ -535,7 +565,46 @@ window.LettresEngine = {
   // ---------------------------------------------------------------------------------------------
   // Dictées (correction : js/dictee.js)
   // ---------------------------------------------------------------------------------------------
-  DICTEE: { BASE: 10, PER_POINT: 0.5, GAP_MAX: 2 },
+  DICTEE: { BASE: 10, PER_POINT: 0.5, GAP_MAX: 2, PASS: 80, STARS: 3 },
+  /** Les anciennes dictées (niveaux 1, 2, 3, sans champ terre) sont rangées dans les terres 2, 6 et 10. */
+  LEVEL_TERRE: { 1: 2, 2: 6, 3: 10 },
+  dicteeTerre(x) {
+    return x.terre || this.LEVEL_TERRE[x.level] || 1;
+  },
+  /** Dictées d'une terre de la salle d'écoute (dic-N) : celles des thèmes de l'élève, ou de tous les thèmes. */
+  dicteesOfTerre(terreId, allThemes) {
+    const f = this.findTerre(terreId);
+    const n = f && f.terre.dictees;
+    if (!n) return [];
+    const list = (window.LETTRES_DICTEES || []).filter(x => this.dicteeTerre(x) === n);
+    return allThemes ? list : this.themed(list);
+  },
+  /** Nombre d'étoiles d'une terre : 4 paliers pour les routes d'exercices, 3 dictées réussies pour la salle d'écoute. */
+  terreMax(terreId) {
+    const f = this.findTerre(terreId);
+    return f && f.terre.dictees ? this.DICTEE.STARS : 4;
+  },
+  /**
+   * Recalcule les étoiles des terres de la salle d'écoute d'après les meilleurs scores (tous thèmes confondus,
+   * pour qu'un changement de centres d'intérêt ne fasse rien perdre). Modifie d sur place.
+   */
+  syncDictees(d) {
+    const r = (window.LETTRES_RAYONS || []).find(x => x.id === 'dictees');
+    if (!r) return d;
+    r.terres.forEach(t => {
+      const passed = this.dicteesOfTerre(t.id, true).filter(x => !x.defi && d.dictees[x.id] && d.dictees[x.id].best >= this.DICTEE.PASS).length;
+      const stars = Math.min(this.DICTEE.STARS, passed);
+      if (!stars && !d.terres[t.id]) return;
+      const p = d.terres[t.id] || window.LettresStorage.emptyTerre();
+      p.validatedTiers = [...new Set(p.validatedTiers.concat(Array.from({ length: stars }, (_, i) => i + 1)))].sort();
+      d.terres[t.id] = p;
+    });
+    return d;
+  },
+  /** La dictée-défi d'une terre ne s'ouvre qu'avec ses trois étoiles. */
+  defiAvailable(terreId) {
+    return this.countValidatedTiers(window.LettresStorage.getTerre(terreId)) >= this.DICTEE.STARS;
+  },
 
   /** Dictées des thèmes de l'élève (toutes s'il n'en a choisi aucun), éventuellement d'un niveau. */
   dictees(level) {
@@ -571,6 +640,29 @@ window.LettresEngine = {
       d.dictees[id] = { best: out.best, attempts: (prev ? prev.attempts : 0) + 1, last: day };
       d.user.trophies += out.trophies;
       d.routes.dictees = (d.routes.dictees || 0) + out.trophies;
+      // Salle d'écoute : étoile de la terre (dictée réussie à 80 %), puis coffre avec la dictée-défi
+      const x = this.findDictee(id);
+      const terreId = x ? `dic-${this.dicteeTerre(x)}` : null;
+      if (terreId && this.findTerre(terreId)) {
+        const starsBefore = this.countValidatedTiers(d.terres[terreId] || window.LettresStorage.emptyTerre());
+        this.syncDictees(d);
+        const p = d.terres[terreId] || window.LettresStorage.emptyTerre();
+        const stars = this.countValidatedTiers(p);
+        out.terreId = terreId;
+        if (stars > starsBefore) out.newStar = stars;
+        if (x.defi && score >= this.DICTEE.PASS && starsBefore >= this.DICTEE.STARS && !p.chestOpened) {
+          p.chestOpened = true;
+          d.terres[terreId] = p;
+          d.user.trophies += this.TROPHIES.GARDIEN;
+          d.routes.dictees += this.TROPHIES.GARDIEN;
+          const cards = [];
+          this.dicteesOfTerre(terreId, true).forEach(y => window.LettresDictee.parse(y.text).tags.forEach(tag => {
+            const a = T[tag] && T[tag].astuce;
+            if (a && window.LETTRES_ASTUCES[a] && !d.astuces[a]) { d.astuces[a] = { at: day, days: [] }; cards.push(a); }
+          }));
+          out.chest = { kind: 'gardien', passed: true, trophies: this.TROPHIES.GARDIEN, astuces: [...new Set(cards)] };
+        }
+      }
       Object.entries(res.counts).forEach(([tag, n]) => {
         const astuce = T[tag] ? T[tag].astuce : (D.CAUSES[tag] && D.CAUSES[tag].astuce);
         if (T[tag]) {

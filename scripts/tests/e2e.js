@@ -219,12 +219,16 @@ const nextQ = `document.querySelector('.ex-actions .btn').click(), true`;
     return `${r.n} fichier(s) sur ${r.total}`;
   });
 
-  await step('Dictée : liste des thèmes, audio, copie corrigée, trophées et carnet', async () => {
-    await ev(`location.hash = '#/dictees'`);
-    await waitFor('document.querySelectorAll(".dictee-card").length > 0');
-    const off = await ev(`(() => { const th = LettresStorage.load().user.interests; return [...document.querySelectorAll('.dictee-card')].filter(a => !th.includes(LettresEngine.findDictee(a.getAttribute('href').split('/').pop()).theme)).length; })()`);
+  await step('Dictée : salle d\'écoute, audio sans cache, copie corrigée, trophées et carnet', async () => {
+    // La salle 2 accueille les dictées courtes : on lui donne les trophées qui l'ouvrent
+    await ev(`LettresStorage.update(d => { d.routes.dictees = Math.max(d.routes.dictees || 0, 150); return d; }), true`);
+    await ev(`location.hash = '#/rayon/dictees'`);
+    await waitFor('!!document.querySelector("a.tc-link[href=\\"#/salle/dic-2\\"]")');
+    await ev(`location.hash = '#/salle/dic-2'`);
+    await waitFor('document.querySelectorAll("a.dictee-card").length > 0');
+    const off = await ev(`(() => { const th = LettresStorage.load().user.interests; return [...document.querySelectorAll('a.dictee-card')].filter(a => !th.includes(LettresEngine.findDictee(a.getAttribute('href').split('/').pop()).theme)).length; })()`);
     if (off) throw new Error(`${off} dictée(s) hors des thèmes choisis`);
-    const id = await ev(`document.querySelector('.dictee-card').getAttribute('href').split('/').pop()`);
+    const id = await ev(`document.querySelector('a.dictee-card').getAttribute('href').split('/').pop()`);
     await ev(`location.hash = '#/dictee/${id}'`);
     await waitFor('!!document.querySelector("textarea.dx-copy")');
     const audio = await ev(`fetch('audio/${id}/jessica-1.mp3').then(r => r.ok && r.headers.get('content-type'))`);
@@ -238,6 +242,9 @@ const nextQ = `document.querySelector('.ex-actions .btn').click(), true`;
     const r = await ev(`({ faults: document.querySelectorAll('.dw.err').length, score: LettresStorage.load().dictees['${id}'], tr: LettresStorage.load().user.trophies })`);
     if (!r.faults || !r.score || r.score.best >= 100 || r.tr <= before) throw new Error('correction : ' + JSON.stringify(r));
     await shot('06b-dictee-correction');
+    // L'audio n'est gardé ni par le service worker ni en mémoire une fois la dictée corrigée
+    const kept = await ev(`caches.keys().then(ks => Promise.all(ks.map(k => caches.open(k).then(c => c.keys())))).then(all => all.flat().filter(r => /\\/audio\\//.test(r.url)).length)`);
+    if (kept) throw new Error(`${kept} fichier(s) audio gardés en cache`);
   });
 
   await step('Test express : 12 phrases justes donnent les 4 étoiles d\'office', async () => {
