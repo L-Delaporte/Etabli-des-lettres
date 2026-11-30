@@ -133,7 +133,7 @@
     QL('h11-myt-201', 2, T, 'Le dieu Thot écrit', 'quelques', 'mots sur son rouleau de papyrus.', '« Mots » est au pluriel : le mot veut dire « un petit nombre de mots ». On écrit « quelques », avec un s.'),
     QL('h11-myt-202', 2, T, 'En', 'quelques', 'secondes, Hermès traverse toute la Grèce.', '« Secondes » est au pluriel : le mot veut dire « un petit nombre de secondes ». On écrit « quelques ».'),
     QL('h11-myt-203', 2, T, 'La licorne se cache', 'quelque', 'part dans la forêt.', '« Quelque part » veut dire « dans un endroit » : il n\'y a ni pluriel ni verbe « être ». On écrit « quelque ».'),
-    QL('h11-myt-204', 2, T, 'Les nains préparent', 'quelque', 'chose de merveilleux pour Thor.', '« Quelque chose » s\'écrit en un mot, sans s : il n\'y a ni pluriel ni verbe « être » après.'),
+    QL('h11-myt-204', 2, T, 'Les nains préparent', 'quelque', 'chose de merveilleux pour Thor.', 'Dans « quelque chose », « quelque » s\'écrit en un mot, sans s : il n\'y a ni pluriel ni verbe « être » après.'),
     QL('h11-myt-205', 2, T, 'Ulysse est resté', 'quelque', 'temps chez la magicienne Circé.', '« Quelque temps » veut dire « un certain temps » : le nom est au singulier et sans verbe « être ». En un mot.'),
     QL('h11-myt-206', 2, T, '', 'Quel que', 'soit le temps, Hélios conduit son char dans le ciel.', 'Devant « soit », on écrit en deux mots. « Le temps » est masculin singulier : on écrit « quel que ».'),
     QL('h11-myt-207', 2, T, 'Hermès livre toujours ses messages,', 'quel que', 'soit le chemin.', 'Devant « soit », on écrit en deux mots et on accorde. « Le chemin » est masculin singulier : « quel que ».'),
@@ -156,12 +156,12 @@
     // Palier 4 : pièges
     QO('h11-myt-401', 4, T, 'Quoique Thor soit fort, il écoute Odin,', 'quoi que', 'celui-ci lui demande.', '« Quoique Thor soit fort » veut dire « bien que ». Ici, on veut dire « peu importe ce qu\'il demande » : en deux mots.'),
     QL('h11-myt-402', 4, T, 'Quel que soit le vent, Pégase vole', 'quelques', 'heures sans se poser.', '« Quel que soit » est en deux mots devant « soit ». Ici, « heures » est au pluriel : on écrit « quelques ».'),
-    QO('h11-myt-403', 4, T, 'Hâpy apporte quelque chose de précieux à l\'Égypte,', 'quoique', 'personne ne le voie jamais.', '« Quelque chose » s\'écrit en un mot. Ici, on peut dire « bien que personne ne le voie » : c\'est « quoique ».'),
+    QO('h11-myt-403', 4, T, 'Hâpy apporte quelque chose de précieux à l\'Égypte,', 'quoique', 'personne ne le voie jamais.', 'Dans « quelque chose », « quelque » est en un mot. Ici, on peut dire « bien que personne ne le voie » : c\'est « quoique ».'),
     QL('h11-myt-404', 4, T, 'Quoique le voyage soit long, Ulysse garde espoir,', 'quelle que', 'soit la distance.', '« Quoique » veut dire « bien que ». Ici, « la distance » est féminin singulier, devant « soit » : « quelle que ».'),
     QO('h11-myt-405', 4, T, 'Le dieu Râ éclaire la Terre,', 'quoique', 'quelques nuages cachent parfois le soleil.', 'On peut dire « bien que quelques nuages cachent le soleil » : c\'est « quoique ». « Quelques » va avec « nuages ».'),
     QL('h11-myt-406', 4, T, 'Avec quelques étoiles sur le corps, Nout couvre le ciel,', 'quel que', 'soit le moment de la nuit.', '« Quelques étoiles » est au pluriel. Ici, devant « soit », « le moment » est masculin singulier : « quel que ».'),
     QO('h11-myt-407', 4, T, 'Les nains, qui forgent de vrais trésors, réussissent toujours,', 'quoi que', 'Thor leur demande.', 'Le mot est loin des « nains » : on veut dire « peu importe ce que Thor demande ». En deux mots, « quoi que ».'),
-    QL('h11-myt-408', 4, T, 'Quel que soit son chemin, Hermès rapporte toujours', 'quelque', 'chose de beau de ses voyages.', '« Quel que soit » est en deux mots devant « soit ». Ici, « quelque chose » s\'écrit en un mot, sans s.'),
+    QL('h11-myt-408', 4, T, 'Quel que soit son chemin, Hermès rapporte toujours', 'quelque', 'chose de beau de ses voyages.', '« Quel que soit » est en deux mots devant « soit ». Ici, dans « quelque chose », « quelque » s\'écrit en un mot, sans s.'),
     QO('h11-myt-409', 4, T, '', 'Quoique', 'le phénix vive très longtemps, on n\'en voit jamais plus d\'un à la fois.', 'On peut dire « bien que le phénix vive très longtemps » : ça marche, on écrit « quoique » en un seul mot.'),
     QL('h11-myt-410', 4, T, 'Les nymphes, qui gardent les sources et les bois, offrent', 'quelques', 'fleurs aux voyageurs.', 'Le mot est loin des « nymphes », mais il va avec « fleurs », au pluriel : un petit nombre de fleurs, « quelques ».')
   ]);
@@ -176,7 +176,7 @@
     XC('h12-myt-106', 1, T, 'Le chat de la déesse Bastet', 'se', 'lave avec sa patte.', 'Avec « je », on dirait « je me lave » : c\'est le verbe « se laver », donc « se ».'),
     XR('h12-myt-107', 1, T, 'Les Muses accordent', 'leurs', 'lyres avant de chanter.', 'Le nom « lyres » est au pluriel, et le mot est devant un nom, pas un verbe : on écrit « leurs », avec un s.'),
     XPP('h12-myt-108', 1, T, 'Le dieu Horus', 'peut', 'voler comme un faucon.', 'On peut dire « Horus pouvait voler » : c\'est le verbe pouvoir, donc « peut ».'),
-    XL('h12-myt-109', 1, T, 'Regarde', 'là', '-haut : c\'est le cheval Pégase !', 'Le mot indique un lieu : on pourrait dire « regarde ici, en haut ». Dans « là-haut », il garde son accent.'),
+    XL('h12-myt-109', 1, T, 'Le cheval Pégase est', 'là', ', tout en haut du ciel !', 'Le mot indique un lieu : on pourrait dire « Pégase est ici, en haut du ciel ». On écrit « là », avec un accent.'),
     XTT('h12-myt-110', 1, T, 'Les nymphes connaissent', 'toutes', 'les plantes de la forêt.', '« Les plantes » est un nom féminin pluriel : on écrit « toutes les plantes », avec -es.'),
 
     // Palier 2 : saisie, cartes plus récentes
@@ -194,7 +194,7 @@
     // Palier 3 : saisie, toutes les terres
     XQO('h12-myt-301', 3, T, '', 'Quoique', 'le pont Bifröst soit fragile, les dieux le traversent chaque jour.', 'On peut dire « bien que le pont soit fragile » : ça marche, on écrit « quoique » en un seul mot.'),
     XQL('h12-myt-302', 3, T, 'Depuis son trône, Odin voit tout,', 'quel que', 'soit le monde.', 'Devant « soit », on écrit en deux mots. « Le monde » est masculin singulier : on écrit « quel que ».'),
-    XCS('h12-myt-303', 3, T, 'Freyja caresse', 'ses', 'deux chats et son sanglier d\'or.', 'On dirait « son chat », comme « son sanglier » : les chats sont à Freyja, ce sont les siens. On écrit « ses ».'),
+    XCS('h12-myt-303', 3, T, 'Freyja caresse', 'ses', 'propres chats, ceux qui tirent son char.', 'On dirait « son propre chat », comme « son char » : les chats sont à Freyja, ce sont les siens. On écrit « ses ».'),
     XE('h12-myt-304', 3, T, 'Isis', 'et', 'Osiris sont les parents du dieu Horus.', 'On ne peut pas dire « Isis était Osiris » : le mot relie deux noms. On écrit « et ».'),
     XO('h12-myt-305', 3, T, 'Dans l\'Égypte ancienne,', 'on', 'écrivait sur des feuilles de papyrus.', 'On peut dire « il écrivait » : c\'est le pronom « on ». « Avaient écrivait » n\'a pas de sens.'),
     XR('h12-myt-306', 3, T, 'Les dieux aiment Idunn, car elle', 'leur', 'offre des pommes de jeunesse.', 'Devant le verbe « offre », on peut dire « elle lui offre » : ici, « leur » ne prend jamais de s.'),
@@ -204,7 +204,7 @@
     XSS('h12-myt-310', 3, T, 'Ce collier d\'or plaît à Freyja, et elle', 's\'en', 'pare pour la fête.', 'Avec « je », on dirait « je m\'en pare » : c\'est le verbe « se parer », donc « s\'en ».'),
 
     // Palier 4 : saisie, pièges
-    XA('h12-myt-401', 4, T, 'Thor a', 'à', 'traverser la mer pour rendre visite aux géants.', '« Thor a » vient du verbe avoir. Ensuite, « Thor avait avait traverser » ne marche pas : c\'est « à ».'),
+    XA('h12-myt-401', 4, T, 'Thor a', 'à', 'traverser la mer pour rendre visite aux géants.', '« Thor a » vient du verbe avoir. Ensuite, « Thor a avait traverser » ne marche pas : c\'est « à ».'),
     XS('h12-myt-402', 4, T, 'Les chèvres de Thor sont attelées à', 'son', 'char.', '« Sont » vient du verbe être. Ici, on peut dire « à mon char » : c\'est le possessif « son ».'),
     XU('h12-myt-403', 4, T, 'Où vit le phénix : en Égypte', 'ou', 'en Arabie ?', '« Où » ouvre la question. Ici, on peut dire « en Égypte ou bien en Arabie » : c\'est « ou », sans accent.'),
     XE('h12-myt-404', 4, T, 'Hermès est rapide et Iris', 'est', 'aussi rapide que lui.', 'Le premier « et » relie deux idées. Ici, on peut dire « Iris était aussi rapide » : c\'est le verbe être, donc « est ».'),

@@ -40,10 +40,10 @@
     DD('h9-oce-207', 2, T, 'Le capitaine connaît bien les marées : il vient', 'd\'en', 'parler aux enfants.', 'On peut dire « il vient de parler de cela » : « d\'en » est suivi du verbe parler. On écrit « d\'en ».'),
     DD('h9-oce-208', 2, T, 'Ce livre sur les tortues marines est passionnant : Zoé est ravie', 'd\'en', 'lire un chapitre chaque soir.', '« d\'en lire » veut dire « lire un chapitre de ce livre » : « d\'en » est suivi du verbe lire.'),
     DD('h9-oce-209', 2, T, 'Le requin perd souvent une', 'dent', ', mais une nouvelle la remplace vite.', '« une dent » est un nom : c\'est une des dents du requin. On peut dire « des dents », on écrit « dent ».'),
-    DD('h9-oce-210', 2, T, 'Le narval a une longue', 'dent', 'en spirale qui sort de sa bouche.', '« une longue dent » est un nom : la corne du narval est en fait une vraie dent. On écrit « dent ».'),
+    DD('h9-oce-210', 2, T, 'Le narval a une longue', 'dent', 'en spirale qui traverse sa lèvre du haut.', '« une longue dent » est un nom : la corne du narval est en fait une vraie dent. On écrit « dent ».'),
 
     // Palier 3 : saisie, 5 sans / s'en / sent / cent puis 5 dans / d'en / dent
-    SS('h9-oce-301', 3, T, 'Les baleines voyagent des milliers de kilomètres', 'sans', 'presque rien manger.', 'Avec « je », « je m\'en manger » n\'a pas de sens : ici le mot veut dire « en ne mangeant pas ». C\'est « sans ».'),
+    SS('h9-oce-301', 3, T, 'Les baleines voyagent des milliers de kilomètres', 'sans', 'presque rien manger.', '« sans presque rien manger » veut dire « en ne mangeant presque rien ». Avec « je », pas de « m\'en » possible : c\'est « sans ».'),
     SS('h9-oce-302', 3, T, 'Le bernard-l\'ermite trouve un coquillage vide et il', 's\'en', 'fait une nouvelle maison.', 'Avec « je », on dirait « je m\'en fais une maison » : c\'est « se » + « en ». On écrit « s\'en ».'),
     SS('h9-oce-303', 3, T, 'Le plongeur', 'sent', 'l\'eau devenir plus fraîche en descendant.', 'On peut dire « le plongeur sentait l\'eau devenir fraîche » : c\'est le verbe sentir. On écrit « sent ».'),
     SS('h9-oce-304', 3, T, 'Ce récif s\'étend sur plus de', 'cent', 'kilomètres le long de la côte.', '« cent » est le nombre 100 : on mesure la longueur du récif en kilomètres. On écrit « cent ».'),
@@ -62,7 +62,7 @@
     SS('h9-oce-405', 4, T, 'Sans masque ni tuba, Nina', 'sent', 'déjà l\'eau fraîche sur ses pieds.', 'On peut dire « Nina sentait l\'eau fraîche » : c\'est le verbe sentir. Le « Sans » du début est un autre sosie.'),
     DD('h9-oce-406', 4, T, 'Dans le musée de la mer, on peut admirer la', 'dent', 'géante d\'un mégalodon.', '« la dent » est un nom : on pourrait dire « les dents ». Le « Dans » du début est un autre sosie, il dit où.'),
     SS('h9-oce-407', 4, T, 'Sans compter les petits, il y a', 'cent', 'dauphins dans ce groupe.', '« cent » est le nombre 100 : on compte les dauphins. Le « Sans » du début veut dire « en ne comptant pas ».'),
-    SS('h9-oce-408', 4, T, 'Les grandes baleines filtrent l\'eau et avalent le krill', 'sans', 'le mâcher.', 'Elles ne mâchent pas le krill : c\'est le contraire de « en le mâchant ». « je m\'en le mâcher » n\'a pas de sens : « sans ».'),
+    SS('h9-oce-408', 4, T, 'Les grandes baleines filtrent l\'eau et avalent le krill', 'sans', 'le mâcher.', '« sans le mâcher » veut dire « en ne le mâchant pas » : les baleines n\'ont pas de dents pour mâcher. C\'est « sans ».'),
     DD('h9-oce-409', 4, T, 'Mon grand-père s\'en souvient : c\'était', 'dans', 'une petite crique de Bretagne.', '« dans » dit où était ce souvenir : dans une crique. Un nom suit, pas un verbe : ce n\'est pas « d\'en ».'),
     SS('h9-oce-410', 4, T, 'La tortue marine, après avoir mangé une méduse,', 's\'en', 'retourne vers le large.', 'Le sujet est loin du trou. Avec « je », on dirait « je m\'en retourne » : c\'est « s\'en ».')
   ]);
@@ -74,7 +74,7 @@
     MM('h10-oce-103', 1, T, 'Regarde', 'mes', 'coquillages : je les ai trouvés ce matin !', '« mes coquillages » : ce sont les miens, je les ai trouvés. Au singulier, on dirait « mon coquillage ».'),
     MM('h10-oce-104', 1, T, 'La baleine bleue est énorme,', 'mais', 'elle se nourrit de minuscules crevettes.', 'On peut dire « pourtant elle se nourrit de minuscules crevettes » : les idées s\'opposent. C\'est « mais ».'),
     MM('h10-oce-105', 1, T, 'Le récif semble immobile,', 'mais', 'il grouille de vie.', 'On peut dire « pourtant il grouille de vie » : le récif paraît calme, et il est plein d\'animaux. C\'est « mais ».'),
-    MM('h10-oce-106', 1, T, 'L\'eau est froide,', 'mais', 'les plongeurs portent une combinaison chaude.', 'On peut remplacer par « pourtant » : les deux idées s\'opposent. On écrit donc « mais ».'),
+    MM('h10-oce-106', 1, T, 'L\'eau est froide,', 'mais', 'les plongeurs n\'ont pas froid dans leur combinaison.', 'On peut dire « pourtant les plongeurs n\'ont pas froid » : les deux idées s\'opposent. On écrit donc « mais ».'),
     MM('h10-oce-107', 1, T, 'Le marin', 'met', 'son ciré jaune avant de monter sur le pont.', 'On peut dire « le marin mettait son ciré » : c\'est le verbe mettre. Avec « il », on écrit « met ».'),
     MM('h10-oce-108', 1, T, 'Le gardien du phare', 'met', 'la grande lampe en marche chaque soir.', 'On peut dire « le gardien mettait la lampe en marche » : c\'est le verbe mettre, avec « il ». On écrit « met ».'),
     MM('h10-oce-109', 1, T, 'Avant de plonger, je', 'mets', 'toujours de la crème solaire.', 'On peut dire « je mettais de la crème » : c\'est le verbe mettre avec « je », qui s\'écrit « mets ».'),
@@ -124,7 +124,7 @@
     QO('h11-oce-103', 1, T, 'Les dauphins nous suivent,', 'quoique', 'notre bateau file à toute vitesse.', 'On peut dire « bien que notre bateau file vite » : le sens reste le même. C\'est « quoique » en un mot.'),
     QO('h11-oce-104', 1, T, 'La tortue marine nage lentement,', 'quoique', 'ses nageoires soient puissantes.', 'On peut remplacer par « bien que » : « bien que ses nageoires soient puissantes ». On écrit « quoique ».'),
     QO('h11-oce-105', 1, T, '', 'Quoique', 'le récif paraisse calme, des milliers d\'animaux y vivent.', 'On peut dire « Bien que le récif paraisse calme » : même sens. On écrit donc « quoique » en un mot.'),
-    QO('h11-oce-106', 1, T, '', 'Quoi que', 'tu trouves sur la plage, laisse les coquillages habités.', 'Cela veut dire « peu importe ce que tu trouves ». « Bien que tu trouves sur la plage » n\'a pas de sens : deux mots.'),
+    QO('h11-oce-106', 1, T, '', 'Quoi que', 'tu trouves dans les flaques, remets-le doucement dans l\'eau.', 'Cela veut dire « peu importe ce que tu trouves ». « Bien que tu trouves dans les flaques » n\'a pas de sens : deux mots.'),
     QO('h11-oce-107', 1, T, '', 'Quoi que', 'nous fassions, la marée remonte toujours.', 'Cela veut dire « peu importe ce que nous faisons ». On ne peut pas dire « Bien que nous fassions » : deux mots.'),
     QO('h11-oce-108', 1, T, 'Notre guide a toujours une réponse,', 'quoi que', 'nous lui demandions sur les baleines.', 'Cela veut dire « peu importe ce que nous demandons ». « bien que nous lui demandions » n\'a pas de sens ici.'),
     QO('h11-oce-109', 1, T, '', 'Quoi que', 'tu en penses, les requins-baleines sont inoffensifs.', 'Cela veut dire « peu importe ce que tu en penses ». « Bien que tu en penses » ne marche pas : en deux mots.'),

@@ -37,7 +37,7 @@
     Q('c9-oce-204', 2, T, 'Quand notre bateau s\'est approché, la baleine', EA, 'avait', 'déjà plongé vers les profondeurs.', '« Déjà » : elle a plongé avant notre arrivée. « Plonger » prend avoir (comme « elle a plongé ») : elle avait.'),
     Q('c9-oce-205', 2, T, 'Le soir, vous étiez fatigués, car vous', EA, 'aviez', 'nagé toute la matinée dans les vagues.', 'La nage du matin vient avant la fatigue du soir : plus-que-parfait. « Nager » prend avoir : vous aviez, en -iez.'),
     Q('c9-oce-206', 2, T, 'Quand ses amis sont venus la chercher, Inès', EA, 'était', 'déjà arrivée au phare.', 'Inès est arrivée avant ses amis : plus-que-parfait. « Arriver » prend être, et « arrivée » s\'accorde avec Inès : elle était.'),
-    Q('c9-oce-207', 2, T, 'Je ne voyais plus le crabe : il', EA, 'était', 'déjà retourné sous son rocher.', '« Déjà » : il est rentré avant que je regarde. « Retourner » sous un rocher est un mouvement, donc être : il était.'),
+    Q('c9-oce-207', 2, T, 'Je ne voyais plus le crabe : il', EA, 'était', 'déjà retourné sous son rocher.', '« Déjà » : il est retourné sous son rocher avant que je regarde. C\'est un mouvement, donc être : il était.'),
     Q('c9-oce-208', 2, T, 'Le matin, le sable était tout lisse, car pendant la nuit la mer', EA, 'avait', 'effacé nos traces.', '« Pendant la nuit » : avant le matin, donc plus-que-parfait. « Effacer » prend avoir : la mer avait, en -ait.'),
     Q('c9-oce-209', 2, T, 'Quand le capitaine a donné le signal, les marins', EA, 'avaient', 'déjà hissé les voiles.', '« Déjà » : les voiles sont hissées avant le signal. « Hisser » prend avoir : les marins avaient, en -aient.'),
     Q('c9-oce-210', 2, T, 'Les enfants étaient ravis, car la veille ils', EA, 'étaient', 'allés voir les phoques sur la plage.', '« La veille » : la sortie vient avant la joie. « Aller » prend être, et « allés » s\'accorde avec « ils » : ils étaient.'),
@@ -120,14 +120,14 @@
   LettresBank.add('conj-11', [
     // Palier 1 : QCM, participe présent (invariable) ou adjectif (accordé)
     A('c11-oce-101', 1, T, 'Les dauphins jouent en', 'sauter', 'sautant', 'par-dessus les vagues.', 'Après « en », c\'est un participe présent (gérondif) : il est invariable, toujours en -ant.', ['sautants', 'sautante', 'sautent']),
-    A('c11-oce-102', 1, T, 'Le soir, le phare envoie une lumière', 'briller', 'brillante', 'sur la mer.', '« Brillante » décrit la lumière : c\'est un adjectif. Il s\'accorde avec « une lumière », au féminin singulier.', ['brillant', 'brillants', 'brillantes']),
+    A('c11-oce-102', 1, T, 'Le soir, le phare envoie sur la mer une lumière', 'briller', 'brillante', '.', '« Brillante » décrit la lumière : c\'est un adjectif. Il s\'accorde avec « une lumière », au féminin singulier.', ['brillant', 'brillants', 'brillantes']),
     A('c11-oce-103', 1, T, 'En', 'nager', 'nageant', 'doucement, tu verras mieux les poissons.', 'Après « en », participe présent invariable. On garde le e après le g pour le son doux : nageant.', ['nagant', 'nageants', 'nageante']),
     A('c11-oce-104', 1, T, 'Les tortues marines,', 'traverser', 'traversant', 'l\'océan, parcourent des milliers de kilomètres.', 'Suivi d\'un complément (« l\'océan »), c\'est un participe présent : il ne s\'accorde pas, toujours -ant.', ['traversantes', 'traversante', 'traversants']),
     A('c11-oce-105', 1, T, 'Ces coquillages ont des couleurs', 'étonner', 'étonnantes', ', du rose au violet.', '« Étonnantes » décrit une qualité des couleurs : adjectif. Il s\'accorde au féminin pluriel : -antes.', ['étonnant', 'étonnants', 'étonnante']),
     A('c11-oce-106', 1, T, 'Les marins chantent en', 'hisser', 'hissant', 'les voiles du grand bateau.', 'Après « en », participe présent (gérondif) : invariable. On écrit hissant, sans s ni e.', ['hissants', 'hissante', 'hissent']),
     A('c11-oce-107', 1, T, 'Nous avons passé une journée', 'amuser', 'amusante', 'sur le bateau de pêche.', '« Amusante » décrit la journée : adjectif. Il s\'accorde avec « une journée », féminin singulier : -ante.', ['amusant', 'amusants', 'amusantes']),
     A('c11-oce-108', 1, T, 'Les vagues', 'arriver', 'arrivant', 'sur la plage effacent nos traces.', 'Suivi d\'un complément (« sur la plage »), il montre une action : participe présent, invariable en -ant.', ['arrivantes', 'arrivante', 'arrivants']),
-    A('c11-oce-109', 1, T, 'Les plongeurs ont filmé des poissons aux reflets', 'changer', 'changeants', 'sous le soleil.', '« Changeants » décrit les reflets : adjectif, masculin pluriel. On garde le e après le g : -geants.', ['changeant', 'changeantes', 'changants']),
+    A('c11-oce-109', 1, T, 'Les plongeurs ont filmé des poissons aux reflets', 'changer', 'changeants', '.', '« Changeants » décrit les reflets : adjectif, masculin pluriel. On garde le e après le g : -geants.', ['changeant', 'changeantes', 'changants']),
     A('c11-oce-110', 1, T, 'Le gardien monte l\'escalier du phare en', 'siffler', 'sifflant', '.', 'Après « en », c\'est le gérondif : un participe présent qui ne change jamais. On écrit sifflant.', ['sifflants', 'sifflante', 'sifflent']),
 
     // Palier 2 : saisie
@@ -173,7 +173,7 @@
     XI('c12-oce-102', 1, T, 'Autrefois, chaque soir, le gardien', 'monter', 'montait', 'allumer la lampe du phare.', '« Autrefois, chaque soir » : une habitude du passé, donc l\'imparfait. Avec « il », la terminaison est -ait.', ['monte', 'montera', 'montais']),
     XF('c12-oce-103', 1, T, 'L\'été prochain, quand nous serons en Bretagne, nous', 'visiter', 'visiterons', 'le phare.', '« L\'été prochain » et « quand nous serons » : futur. Avec « nous », la terminaison est -rons.', ['visitons', 'visiterions', 'visiterez']),
     XE('c12-oce-104', 1, T, 'Demain, nous allons', 'observer', 'observer', 'les marées depuis la falaise.', 'Après le verbe « aller », le second verbe reste à l\'infinitif : remplace par « vendre », c\'est -er.', ['observé', 'observions', 'observez']),
-    XC('c12-oce-105', 1, T, 'Hier, au large, nous avons', 'apercevoir', 'aperçu', 'trois baleines.', '« Hier » et « avons » : passé composé. Le participe passé de « apercevoir » est aperçu, avec une cédille et -u.', ['aperçus', 'apercevoir', 'aperçut']),
+    XC('c12-oce-105', 1, T, 'Hier, au large, nous avons', 'apercevoir', 'aperçu', 'trois baleines.', '« Hier » et « avons » : passé composé. Le participe passé d\'« apercevoir » est aperçu, avec une cédille et -u.', ['aperçus', 'apercevoir', 'aperçut']),
     XD('c12-oce-106', 1, T, 'Si j\'avais un bateau, je', 'naviguer', 'naviguerais', 'jusqu\'aux îles.', '« Si j\'avais » (si + imparfait) demande le conditionnel. Avec « je », la terminaison est -rais, avec un s.', ['naviguerai', 'navigue', 'naviguera']),
     XO('c12-oce-107', 1, T, '', 'regarder', 'Regardez', ', les enfants : un dauphin saute près du bateau !', 'On donne un ordre aux enfants, sans sujet : impératif avec « vous ». La terminaison est -ez : regardez.', ['Regarder', 'Regardé', 'Regardes']),
     XS('c12-oce-108', 1, T, 'Soudain, une tortue marine', 'sortir', 'sortit', 'la tête de l\'eau pour respirer.', '« Soudain » annonce une action brève : passé simple. « Sortir » fait elle sortit, avec -it.', ['sortait', 'sortira', 'sortirent']),
@@ -188,7 +188,7 @@
     XP('c12-oce-205', 2, T, 'En ce moment, vous', 'prendre', 'prenez', 'le bateau pour l\'île aux oiseaux.', '« En ce moment » : présent. Avec « vous », « prendre » fait vous prenez, avec un seul n et -ez.'),
     XS('c12-oce-206', 2, T, 'Ce jour-là, les marins', 'lever', 'levèrent', 'l\'ancre à l\'aube et quittèrent la baie.', '« Ce jour-là » et « quittèrent » : passé simple. Avec « ils », un verbe en -er prend -èrent : levèrent.'),
     XO('c12-oce-207', 2, T, '', 'finir', 'Finis', 'ton sandwich, Hugo, le bateau va partir !', 'Ordre donné à Hugo, sans sujet : impératif avec « tu ». « Finir » n\'est pas en -er, il garde son s : finis.'),
-    XC('c12-oce-208', 2, T, 'Ce matin, la monitrice a', 'ouvrir', 'ouvert', 'le coffre aux palmes.', '« Ce matin » et l\'auxiliaire « a » : passé composé. Le participe passé de « ouvrir » est ouvert, en -ert.'),
+    XC('c12-oce-208', 2, T, 'Ce matin, la monitrice a', 'ouvrir', 'ouvert', 'le coffre aux palmes.', '« Ce matin » et l\'auxiliaire « a » : passé composé. Le participe passé d\'« ouvrir » est ouvert, en -ert.'),
     XJ('c12-oce-209', 2, T, 'Le guide veut que vous', 'rester', 'restiez', 'près de la bouée jaune.', '« Veut que » demande le subjonctif. Avec « vous », la terminaison est -iez : que vous restiez.'),
     XE('c12-oce-210', 2, T, 'Après la plongée, Léa a', 'rincer', 'rincé', 'son masque à l\'eau douce.', 'Après l\'auxiliaire « a », c\'est le participe passé : remplace par « vendu », c\'est la forme en -é.'),
 

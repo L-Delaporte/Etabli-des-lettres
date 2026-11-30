@@ -26,7 +26,7 @@
     M('a9-cui-105', 1, T, 'Les deux cuisiniers portent les', 'même', 'mêmes', 'tabliers rayés.', '« Même » veut dire « pareil » et parle de « les tabliers », au pluriel : il s\'accorde et prend un s, « mêmes ».', ['même', 'mèmes', 'mêmmes']),
     M('a9-cui-106', 1, T, '', 'même', 'Même', 'les petits adorent cette soupe de potiron.', 'Ici, « même » veut dire « aussi » : dans ce sens, il ne change jamais, même devant « les petits » au pluriel.', ['Mêmes', 'Mème', 'Mèmes']),
     M('a9-cui-107', 1, T, 'Papa a mangé', 'tout', 'tout', 'le gratin de courgettes.', '« Tout » est devant « le gratin », masculin singulier : il garde sa forme de départ, « tout ».', ['toute', 'tous', 'toutes']),
-    M('a9-cui-108', 1, T, 'On ramasse des', 'tout', 'tout', 'petits radis dans le potager.', 'Devant l\'adjectif « petits », « tout » veut dire « très » : il reste « tout », même devant un masculin pluriel.', ['tous', 'toute', 'toutes']),
+    M('a9-cui-108', 1, T, 'On ramasse de', 'tout', 'tout', 'petits radis dans le potager.', 'Devant l\'adjectif « petits », « tout » veut dire « très » : il reste « tout », même devant un masculin pluriel.', ['tous', 'toute', 'toutes']),
     M('a9-cui-109', 1, T, 'Grand-mère découpe une', 'tout', 'toute', 'petite part de gâteau pour moi.', 'Devant « petite », un féminin qui commence par une consonne, « tout » s\'accorde : une « toute » petite part.', ['tout', 'tous', 'toutes']),
     M('a9-cui-110', 1, T, 'Le primeur ouvre', 'tout', 'toutes', 'les caisses de pêches.', '« Tout » est devant « les caisses », féminin pluriel : il s\'accorde avec ce nom et devient « toutes ».', ['tout', 'tous', 'toute']),
     // Palier 2 : saisie, tout devant un nom, même « pareil » ou « aussi »
@@ -41,7 +41,7 @@
     M('a9-cui-209', 2, T, 'Mes cousines aiment les', 'même', 'mêmes', 'fruits que moi.', '« Même » veut dire « pareil » et parle de « les fruits », au pluriel : il s\'accorde et prend un s.'),
     M('a9-cui-210', 2, T, 'Dans ce café, on sert des crêpes', 'tout', 'toute', 'l\'année.', '« Tout » est devant « l\'année », féminin singulier : il s\'accorde avec ce nom et devient « toute ».'),
     // Palier 3 : saisie, tout devant un adjectif, même « aussi »
-    M('a9-cui-301', 3, T, 'Le cuisinier sert des', 'tout', 'toutes', 'jeunes carottes du jardin.', 'Devant « jeunes », un féminin qui commence par une consonne, « tout » s\'accorde avec « carottes » : toutes jeunes.'),
+    M('a9-cui-301', 3, T, 'Le cuisinier sert de', 'tout', 'toutes', 'jeunes carottes du jardin.', 'Devant « jeunes », un féminin qui commence par une consonne, « tout » s\'accorde avec « carottes » : toutes jeunes.'),
     M('a9-cui-302', 3, T, 'La crème fouettée est', 'tout', 'toute', 'légère et mousseuse.', 'Devant « légère », un féminin qui commence par une consonne, « tout » s\'accorde avec « la crème » : toute légère.'),
     M('a9-cui-303', 3, T, 'Le pain sort du four', 'tout', 'tout', 'chaud et croustillant.', 'Devant l\'adjectif « chaud », « tout » veut dire « très » et parle du « pain », masculin : il reste « tout ».'),
     M('a9-cui-304', 3, T, 'La pâte à crêpes est', 'tout', 'tout', 'onctueuse ce matin.', '« Onctueuse » est féminin, mais il commence par une voyelle : « tout », qui veut dire « très », ne change pas.'),
@@ -50,7 +50,7 @@
     M('a9-cui-307', 3, T, 'Les boulangers du quartier vendent le', 'même', 'même', 'pain aux noix.', '« Même » veut dire « pareil » et parle de « le pain », au singulier : il reste « même », malgré « les boulangers ».'),
     M('a9-cui-308', 3, T, 'Le cuisinier ajoute', 'même', 'même', 'une pincée de cannelle dans la compote.', 'Ici, « même » veut dire « aussi » : il est placé près du verbe et ne change jamais de forme.'),
     M('a9-cui-309', 3, T, 'Mes amis et moi prenons toujours les', 'même', 'mêmes', 'glaces à la fraise.', '« Même » veut dire « pareil » et parle de « les glaces », au pluriel : il s\'accorde et prend un s.'),
-    M('a9-cui-310', 3, T, 'Le chef prépare des', 'tout', 'tout', 'petits choux à la crème.', 'Devant l\'adjectif « petits », « tout » veut dire « très » : avec un masculin pluriel, il reste « tout ».'),
+    M('a9-cui-310', 3, T, 'Le chef prépare de', 'tout', 'tout', 'petits choux à la crème.', 'Devant l\'adjectif « petits », « tout » veut dire « très » : avec un masculin pluriel, il reste « tout ».'),
     // Palier 4 : saisie, pièges (voyelle, h muet, à toute heure, même devant un pluriel)
     M('a9-cui-401', 4, T, 'Ma cousine est', 'tout', 'tout', 'heureuse devant son gâteau d\'anniversaire.', '« Heureuse » est féminin, mais il commence par un h muet, comme une voyelle : « tout » (très) ne change pas.'),
     M('a9-cui-402', 4, T, 'La tarte était encore', 'tout', 'toute', 'tiède à l\'heure du goûter.', 'Devant « tiède », un féminin qui commence par une consonne, « tout » s\'accorde avec « la tarte » : toute tiède.'),
@@ -148,7 +148,7 @@
     // Palier 4 : saisie, pièges (singulier après chaque, demi, arrière-grand, mot + à + nom)
     W('a11-cui-401', 4, T, 'Les', 'chef-d\'œuvre', 'chefs-d\'œuvre', 'de ce pâtissier sont exposés en vitrine.', 'Ce sont plusieurs chefs, mais « d\'œuvre » ne change pas : seul « chef » prend un s, chefs-d\'œuvre.'),
     W('a11-cui-402', 4, T, 'Chaque', 'chou-fleur', 'chou-fleur', 'du panier pèse près d\'un kilo.', 'Après « chaque », le nom reste toujours au singulier : on écrit chou-fleur, sans x ni s.'),
-    W('a11-cui-403', 4, T, 'Ces', 'arrière-grand-mère', 'arrière-grands-mères', 'ont transmis leurs recettes de confiture.', '« Arrière » ne change pas ; l\'adjectif « grand » et le nom « mère » prennent un s : arrière-grands-mères.'),
+    W('a11-cui-403', 4, T, 'Ces', 'arrière-grand-père', 'arrière-grands-pères', 'ont transmis leurs recettes de confiture.', '« Arrière » ne change pas ; l\'adjectif « grand » et le nom « père » prennent un s : arrière-grands-pères.'),
     W('a11-cui-404', 4, T, 'Ajoute deux', 'cuillère à soupe', 'cuillères à soupe', 'de sucre dans la pâte.', 'Il y a deux cuillères, mais la soupe n\'est pas comptée : seul « cuillère » prend un s après « deux ».'),
     W('a11-cui-405', 4, T, 'Les deux', 'croque-madame', 'croque-madame', 'sont servis avec un œuf.', '« Croque » est un verbe et « madame » ne change pas : on écrit des croque-madame. Depuis 1990, croque-madames est admis.', { variants: ['croque-madames'] }),
     W('a11-cui-406', 4, T, 'On a rangé les', 'sous-verre', 'sous-verre', 'dans le buffet.', '« Sous » est un petit mot : chacun se met sous un verre, qui ne change pas. Depuis 1990, sous-verres est admis.', { variants: ['sous-verres'] }),
@@ -198,7 +198,7 @@
     XR('a12-cui-403', 4, T, 'Les deux sœurs se sont', 'offrir', 'offert', 'des pains au chocolat.', 'Elles ont offert quoi ? « des pains au chocolat », placé après le verbe : le participe ne s\'accorde pas.'),
     XE('a12-cui-404', 4, T, 'Léo et sa sœur sont', 'rentrer', 'rentrés', 'du marché avec des paniers pleins.', 'Le sujet réunit un garçon et une fille : avec « être », le participe se met au masculin pluriel, rentrés.'),
     XA('a12-cui-405', 4, T, 'Le melon et la pêche sont', 'sucré', 'sucrés', 'à point.', 'L\'adjectif parle d\'un nom masculin et d\'un nom féminin : il se met au masculin pluriel, sucrés.'),
-    XN('a12-cui-406', 4, T, 'Ce marché accueille', '1200', 'mille deux cents', 'visiteurs chaque dimanche.', '« Mille » ne prend jamais de s ; « cent » est multiplié par deux et termine le nombre : deux cents.'),
+    XN('a12-cui-406', 4, T, 'Ce marché accueille', '1200', 'mille deux cents', 'visiteurs chaque dimanche.', '« Mille » ne prend jamais de s ; « cent » est multiplié par deux et termine le nombre : deux cents.', { variants: ['douze cents', 'douze-cents'] }),
     XM('a12-cui-407', 4, T, 'La pâte feuilletée est', 'tout', 'toute', 'prête à être étalée.', 'Devant « prête », un féminin qui commence par une consonne, « tout » s\'accorde avec « la pâte » : toute.'),
     XW('a12-cui-408', 4, T, 'Les', 'garde-manger', 'garde-manger', 'de la vieille ferme sont remplis de confitures.', '« Garde » et « manger » sont deux verbes : rien ne prend de s. Depuis 1990, garde-mangers est aussi admis.', { variants: ['garde-mangers'] }),
     XC('a12-cui-409', 4, T, 'Sur la table du goûter', 'trôner', 'trônent', 'un gâteau et une grande tarte aux prunes.', 'Qui est-ce qui trône ? « un gâteau et une tarte », deux sujets placés après : le verbe prend -ent.'),

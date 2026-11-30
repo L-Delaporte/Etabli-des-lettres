@@ -39,7 +39,7 @@
     E('a5-ani-305', 3, T, 'La harde de biches est', 'sortir', 'sortie', 'du bois au lever du jour.', 'Le sujet est « la harde », pas « biches » : il est féminin singulier, donc le participe prend un seul e, sortie.'),
     E('a5-ani-306', 3, T, 'Le troupeau de vaches est', 'descendre', 'descendu', 'des alpages à la fin de l\'été.', 'Le sujet est « le troupeau », masculin singulier, pas « vaches » : le participe reste « descendu ».'),
     E('a5-ani-307', 3, T, 'Les longues plumes du paon sont', 'tomber', 'tombées', 'pendant sa mue, à la fin de l\'été.', 'Qui est-ce qui est tombé ? « Les longues plumes », pas « le paon » : féminin pluriel, donc tombées.'),
-    E('a5-ani-308', 3, T, 'Avec leurs parents, les jeunes manchots sont', 'partir', 'partis', 'vers la mer pour la première fois.', 'Le sujet « les jeunes manchots » est masculin pluriel : avec « être », le participe prend un s, partis.'),
+    E('a5-ani-308', 3, T, 'Une fois leurs plumes poussées, les jeunes manchots sont', 'partir', 'partis', 'vers la mer pour la première fois.', 'Le sujet « les jeunes manchots » est masculin pluriel : avec « être », le participe prend un s, partis.'),
     E('a5-ani-309', 3, T, 'Paul et Hugo, vous êtes', 'aller', 'allés', 'donner du foin aux lapins de la ferme ?', '« Vous » désigne Paul et Hugo, deux garçons : avec « être », le participe est au masculin pluriel, allés.'),
     E('a5-ani-310', 3, T, 'La longue file de fourmis est', 'retourner', 'retournée', 'à la fourmilière avant la pluie.', 'Le sujet est « la longue file », pas « fourmis » : il est féminin singulier, donc retournée.'),
 
@@ -117,7 +117,7 @@
     K('a7-ani-107', 1, T, 'Les cygnes du lac sont', 'blanc', 'blancs', 'comme la neige.', '« Blanc » est une couleur simple : elle s\'accorde avec « les cygnes », masculin pluriel, et prend un s.', ['blanc', 'blanche', 'blanches']),
     K('a7-ani-108', 1, T, 'Les flamants ont des plumes', 'rose', 'roses', 'grâce aux petites crevettes qu\'ils mangent.', '« Rose » vient d\'une fleur, mais fait partie des couleurs qui s\'accordent : des plumes roses.', ['rose', 'rosent', 'rosé']),
     K('a7-ani-109', 1, T, 'Le perroquet a de longues plumes', 'rouge', 'rouges', 'sur la queue.', '« Rouge » est une couleur simple : elle s\'accorde avec « de longues plumes », au pluriel, et prend un s.', ['rouge', 'rougent', 'rougis']),
-    K('a7-ani-110', 1, T, 'À la naissance, les chatons ont les yeux', 'bleu', 'bleus', 'et ne voient presque rien.', '« Bleu » est une couleur simple : elle s\'accorde avec « les yeux », masculin pluriel, et prend un s.', ['bleu', 'bleue', 'bleues']),
+    K('a7-ani-110', 1, T, 'Quand ils ouvrent les paupières, les chatons ont les yeux', 'bleu', 'bleus', 'et voient encore mal.', '« Bleu » est une couleur simple : elle s\'accorde avec « les yeux », masculin pluriel, et prend un s.', ['bleu', 'bleue', 'bleues']),
 
     // Palier 2 : saisie, couleurs simples et couleurs venant d'un nom
     K('a7-ani-201', 2, T, 'Le geai a de petites plumes', 'bleu', 'bleues', 'sur les ailes.', 'La couleur simple « bleu » s\'accorde avec « de petites plumes », féminin pluriel : on écrit « bleues ».'),
@@ -177,7 +177,7 @@
     N('a8-ani-205', 2, T, 'L\'apicultrice s\'occupe de', '21', 'vingt et un', 'ruches dans son verger.', 'Avec « et », on ne met pas de traits d\'union entre les mots, et « vingt » reste sans s : vingt et un.'),
     N('a8-ani-206', 2, T, 'Le troupeau de rennes compte', '300', 'trois cents', 'bêtes au pelage épais.', '« Cent » est multiplié par trois et finit le nombre : on lui ajoute un s, trois cents.'),
     N('a8-ani-207', 2, T, 'Cette réserve abrite', '1200', 'mille deux cents', 'flamants roses.', '« Mille » ne change jamais. « Cent », multiplié par deux, termine le nombre : il prend un s.'),
-    N('a8-ani-208', 2, T, 'Certains colibris battent des ailes jusqu\'à', '80', 'quatre-vingts', 'fois par seconde.', '« Vingt » est multiplié par quatre et termine le nombre : il prend un s. On écrit « quatre-vingts fois ».'),
+    N('a8-ani-208', 2, T, 'Certains colibris battent des ailes environ', '80', 'quatre-vingts', 'fois par seconde.', '« Vingt » est multiplié par quatre et termine le nombre : il prend un s. On écrit « quatre-vingts fois ».'),
     N('a8-ani-209', 2, T, 'Le parc compte', '600', 'six cents', 'arbres où nichent les oiseaux.', '« Cent » est multiplié par six et termine le nombre : il prend un s, six cents.'),
     N('a8-ani-210', 2, T, 'La colonie de notre vivarium compte environ', '2000', 'deux mille', 'fourmis.', '« Mille » ne prend jamais de s, même multiplié par deux : on écrit « deux mille ».'),
 
@@ -198,11 +198,11 @@
     N('a8-ani-402', 4, T, 'Cet hiver,', '7200', 'sept mille deux cents', 'canards ont fait halte sur le lac.', '« Mille » reste invariable. « Cent », multiplié par deux, termine le nombre : on écrit « deux cents ».'),
     N('a8-ani-403', 4, T, 'Ce printemps, l\'élevage a vu éclore', '381', 'trois cent quatre-vingt-un', 'poussins.', 'Après « quatre-vingt », on n\'écrit pas « et » : quatre-vingt-un. « Cent » et « vingt » ne finissent pas le nombre.'),
     N('a8-ani-404', 4, T, 'Chaque matin,', '5600', 'cinq mille six cents', 'abeilles sortent de cette ruche.', '« Mille » ne prend jamais de s. « Cent », multiplié par six, termine le nombre : il prend un s.'),
-    N('a8-ani-405', 4, T, 'Sur cet étang du sud, près de', '20 000', 'vingt mille', 'flamants roses viennent nicher.', 'Piège : « vingt » n\'est multiplié par rien, et « mille » ne change jamais. On écrit « vingt mille », sans s.'),
+    N('a8-ani-405', 4, T, 'Certaines années, sur un étang de Camargue, plus de', '20 000', 'vingt mille', 'flamants roses viennent nicher.', 'Piège : « vingt » n\'est multiplié par rien, et « mille » ne change jamais. On écrit « vingt mille », sans s.'),
     N('a8-ani-406', 4, T, 'Les enfants ont compté', '280', 'deux cent quatre-vingts', 'graines de tournesol dans la mangeoire.', '« Cent » est suivi d\'autres nombres : pas de s. « Vingt », multiplié par quatre, finit le nombre : il prend un s.'),
     N('a8-ani-407', 4, T, 'En une semaine, cette cigogne a parcouru', '900', 'neuf cents', 'kilomètres.', '« Cent » est multiplié par neuf et termine le nombre : il prend un s. On écrit « neuf cents ».'),
     N('a8-ani-408', 4, T, 'Le grand parc ornithologique compte', '1081', 'mille quatre-vingt-un', 'oiseaux.', 'Après « quatre-vingt », pas de « et » : quatre-vingt-un. « Vingt » est suivi de « un », donc il reste sans s.'),
     N('a8-ani-409', 4, T, 'Les bénévoles ont aidé', '4280', 'quatre mille deux cent quatre-vingts', 'crapauds à traverser la route.', '« Mille » ne change pas, « cent » est suivi d\'autres nombres : pas de s. « Quatre-vingts » finit le nombre : un s.'),
-    N('a8-ani-410', 4, T, 'Chaque automne, environ', '300 000', 'trois cent mille', 'grues cendrées traversent la France.', 'Piège : « cent » est suivi de « mille », il ne termine donc pas le nombre et reste sans s. « Mille » ne change pas.'),
+    N('a8-ani-410', 4, T, 'Chaque automne, plus de', '200 000', 'deux cent mille', 'grues cendrées traversent la France.', 'Piège : « cent » est suivi de « mille », il ne termine donc pas le nombre et reste sans s. « Mille » ne change pas.'),
   ]);
 })();

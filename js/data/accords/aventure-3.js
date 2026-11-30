@@ -108,7 +108,7 @@
     Z('a11-ave-105', 1, T, 'Les explorateurs gardent leurs cartes dans deux', 'coffre-fort', 'coffres-forts', '.', 'Un nom et un adjectif : « coffre » et « fort » prennent tous les deux un s, des coffres-forts.', ['coffre-forts', 'coffres-fort', 'coffre-fort']),
     Z('a11-ave-106', 1, T, 'Au bord de la jungle, on aperçoit des', 'oiseau-mouche', 'oiseaux-mouches', 'qui butinent les fleurs.', 'Deux noms : « oiseau » prend un x et « mouche » prend un s, des oiseaux-mouches.', ['oiseau-mouches', 'oiseaux-mouche', 'oiseaus-mouches']),
     Z('a11-ave-107', 1, T, 'Le long du sentier, des', 'rouge-gorge', 'rouges-gorges', 'chantent sur les branches.', 'Un adjectif et un nom : « rouge » et « gorge » s\'accordent tous les deux, des rouges-gorges.', ['rouge-gorges', 'rouges-gorge', 'rouge-gorge']),
-    Z('a11-ave-108', 1, T, 'La grotte abrite des peintures anciennes, de vrais', 'chef-d\'œuvre', 'chefs-d\'œuvre', '.', 'Seul « chef » prend un s : ce sont des chefs d\'une œuvre chacun. On écrit « chefs-d\'œuvre ».', ['chef-d\'œuvres', 'chefs-d\'œuvres', 'chef-d\'œuvre']),
+    Z('a11-ave-108', 1, T, 'La grotte abrite des peintures anciennes, de vrais', 'chef-d\'œuvre', 'chefs-d\'œuvre', '.', 'Seul « chef » prend un s : « d\'œuvre » ne change pas. On écrit « chefs-d\'œuvre », comme on écrit des arcs-en-ciel.', ['chef-d\'œuvres', 'chefs-d\'œuvres', 'chef-d\'œuvre']),
     Z('a11-ave-109', 1, T, 'Dans la grotte, des', 'chauve-souris', 'chauves-souris', 'dorment la tête en bas.', 'L\'adjectif « chauve » prend un s, et « souris » finit déjà par un s : des chauves-souris.', ['chauve-souris', 'chauve-souries', 'chauves-souri']),
     Z('a11-ave-110', 1, T, 'Nous préparons des', 'pique-nique', 'pique-niques', 'pour la journée en montagne.', 'Dans « pique-nique », seul le second mot prend un s : des pique-niques. « Pique » ne change pas.', ['piques-niques', 'piques-nique', 'pique-nique']),
     // Palier 2 : saisie, noms courants (graphie de 1990 admise)
@@ -132,7 +132,7 @@
     Z('a11-ave-307', 3, T, 'Dans nos sacs, nous gardons des', 'casse-croûte', 'casse-croûte', 'pour la montée.', '« Casse » est un verbe : rien ne change, des casse-croûte. Depuis 1990, on admet aussi casse-croûtes.', { variants: ['casse-croûtes', 'casse-croutes'] }),
     Z('a11-ave-308', 3, T, 'Les rivières de la jungle abritent des', 'poisson-chat', 'poissons-chats', 'aux longues moustaches.', 'Deux noms : un poisson qui ressemble à un chat. Les deux mots prennent un s, des poissons-chats.'),
     Z('a11-ave-309', 3, T, 'Au campement, nous faisons cuire des', 'pomme de terre', 'pommes de terre', 'sous la cendre.', 'Seul « pomme » prend un s : ce sont des pommes qui poussent dans la terre. On écrit « pommes de terre ».'),
-    Z('a11-ave-310', 3, T, 'Sur les cartes anciennes, on voit des', 'rose des vents', 'roses des vents', 'aux couleurs vives.', 'Seul « rose » prend un s ; « des vents » ne change pas, il vient déjà au pluriel. On écrit « roses des vents ».'),
+    Z('a11-ave-310', 3, T, 'Sur les cartes anciennes, on voit des', 'rose des vents', 'roses des vents', 'aux couleurs vives.', 'Seul « rose » prend un s ; « des vents » est déjà au pluriel et ne change pas. On écrit « roses des vents ».'),
     // Palier 4 : saisie, pièges
     Z('a11-ave-401', 4, T, 'Deux', 'arc-en-ciel', 'arcs-en-ciel', 'enjambent la cascade de la jungle.', 'Seul « arc » prend un s : il y a deux arcs, mais un seul ciel. On écrit « arcs-en-ciel ».'),
     Z('a11-ave-402', 4, T, 'Dans la grotte, les deux ourses veillent sur leurs', 'nouveau-né', 'nouveau-nés', '.', 'Ici, « nouveau » veut dire « nouvellement » et ne change pas. Seul « né » prend un s : des nouveau-nés.'),
@@ -177,7 +177,7 @@
     V('a12-ave-203', 2, T, 'Dans la jungle, nous', 'avancer', 'avançons', 'lentement entre les lianes.', 'Avec « nous », le verbe finit par -ons. Pour garder le son « s », le c prend une cédille : avançons.'),
     E('a12-ave-204', 2, T, 'Ma cousine Jade est', 'descendre', 'descendue', 'la première dans la grotte.', 'Avec « être », le participe s\'accorde avec le sujet « ma cousine Jade », féminin singulier : descendue.'),
     H('a12-ave-205', 2, T, 'Les grimpeurs ont', 'atteindre', 'atteint', 'le sommet en fin de matinée.', 'Avec « avoir », pas d\'accord avec le sujet. Ils ont atteint quoi ? « Le sommet », placé après : atteint.'),
-    K('a12-ave-206', 2, T, 'Au campement, les tentes', 'kaki', 'kaki', 'se cachent entre les arbres.', '« Kaki » est une couleur qui vient d\'un nom : elle ne change pas, même avec « les tentes » au pluriel.'),
+    K('a12-ave-206', 2, T, 'Au campement, les tentes', 'kaki', 'kaki', 'se cachent entre les arbres.', '« Kaki » est une couleur qui ne change jamais, comme orange ou marron : même avec « les tentes » au pluriel, on écrit kaki.'),
     N('a12-ave-207', 2, T, 'Le radeau parcourt', '80', 'quatre-vingts', 'kilomètres sur le fleuve.', '« Vingt » est multiplié par quatre et finit le nombre : il prend un s, quatre-vingts.'),
     W('a12-ave-208', 2, T, 'Notre expédition dans la jungle dure', 'tout', 'tout', 'l\'été.', '« Tout » est devant « l\'été », un nom masculin singulier : il reste « tout », sans e ni s.'),
     S('a12-ave-209', 2, T, 'Les mouettes se sont', 'poser', 'posées', 'sur le mât du radeau.', 'Verbe en « se » : le participe s\'accorde avec le sujet « les mouettes », féminin pluriel, posées.'),

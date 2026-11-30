@@ -135,7 +135,7 @@
     A('c11-cui-202', 2, T, 'Sur le comptoir, voici des croissants encore', 'fumer', 'fumants', 'et dorés.', '« Fumants » décrit les croissants, comme « dorés » : c\'est un adjectif, accordé au masculin pluriel.'),
     A('c11-cui-203', 2, T, 'Les marchands,', 'crier', 'criant', 'le prix des melons, attirent les clients.', '« Criant » est suivi d\'un complément (le prix des melons) : c\'est un participe présent, invariable.'),
     A('c11-cui-204', 2, T, 'Ce gâteau au chocolat est', 'fondre', 'fondant', 'à l\'intérieur.', '« Fondant » décrit le gâteau : c\'est un adjectif, accordé avec « ce gâteau », au masculin singulier.'),
-    A('c11-cui-205', 2, T, 'En', 'mélanger', 'mélangeant', 'doucement, tu obtiendras une pâte bien lisse.', 'Après « en », c\'est un gérondif, invariable. On garde le e après le g pour le son [ʒ] : en mélangeant.'),
+    A('c11-cui-205', 2, T, 'En', 'mélanger', 'mélangeant', 'doucement, tu obtiendras une pâte bien lisse.', 'Après « en », c\'est un gérondif, invariable. On garde le e après le g pour qu\'il se prononce « j » : en mélangeant.'),
     A('c11-cui-206', 2, T, 'Les clientes,', 'attendre', 'attendant', 'leur tour, regardent les pâtisseries.', '« Attendant » est suivi d\'un complément (leur tour) : c\'est un participe présent, qui ne s\'accorde pas.'),
     A('c11-cui-207', 2, T, 'Ma sœur a préparé une citronnade', 'pétiller', 'pétillante', 'pour le pique-nique.', '« Pétillante » décrit la citronnade : c\'est un adjectif, accordé au féminin singulier avec -ante.'),
     A('c11-cui-208', 2, T, 'Nous avons dégusté des frites bien', 'croustiller', 'croustillantes', 'avec de la mayonnaise.', '« Croustillantes » décrit les frites : c\'est un adjectif, accordé au féminin pluriel avec -antes.'),
@@ -171,7 +171,7 @@
     // Palier 1 : QCM, toutes les cartes
     P('c12-cui-101', 1, T, 'En ce moment, les marchands', 'installer', 'installent', 'leurs étals sur la place du village.', '« En ce moment » indique le présent. « Les marchands », c\'est « ils » : un verbe en -er se termine par -ent.', ['installaient', 'installeront', 'installe']),
     I('c12-cui-102', 1, T, 'Autrefois, ma grand-mère', 'cuire', 'cuisait', 'son pain dans un four à bois.', '« Autrefois » indique une habitude passée : c\'est l\'imparfait. « Cuire » fait « cuis- » et -ait avec « elle ».', ['cuit', 'cuira', 'cuisais']),
-    F('c12-cui-103', 1, T, 'Demain, quand tu viendras, nous', 'préparer', 'préparerons', 'des rouleaux de printemps.', '« Demain » et « quand tu viendras » indiquent le futur. On garde l\'infinitif et on ajoute -ons : nous préparerons.', ['préparons', 'préparerions', 'prépareront']),
+    F('c12-cui-103', 1, T, 'Demain, quand tu viendras, nous', 'préparer', 'préparerons', 'des rouleaux de printemps.', '« Demain » et « quand tu viendras » indiquent le futur. On garde l\'infinitif et on ajoute -ons : nous préparerons.', ['préparions', 'préparerions', 'prépareront']),
     E('c12-cui-104', 1, T, 'Ce soir, nous allons', 'griller', 'griller', 'des épis de maïs au barbecue.', 'Après le verbe « aller », le second verbe reste à l\'infinitif. Remplace par « vendre » : nous allons vendre, donc -er.', ['grillé', 'grillions', 'grillez']),
     C('c12-cui-105', 1, T, 'Hier soir, mon oncle a', 'servir', 'servi', 'un délicieux gratin dauphinois.', '« Hier soir » et l\'auxiliaire « a » : passé composé. Le participe de « servir » finit par -i, sans accord : servi.', ['servit', 'servie', 'servir']),
     D('c12-cui-106', 1, T, 'Si nous avions un jardin, nous', 'cultiver', 'cultiverions', 'nos propres tomates.', '« Si nous avions » appelle le conditionnel. On garde l\'infinitif et on ajoute -ions : nous cultiverions.', ['cultiverons', 'cultivons', 'cultiveraient']),
@@ -188,7 +188,7 @@
     C('c12-cui-205', 2, T, 'Ce matin, nous avons', 'ouvrir', 'ouvert', 'une grenade pour la première fois.', 'Après « nous avons », c\'est le participe passé. « Ouvrir » fait « ouvert », avec -ert, sans accord.'),
     D('c12-cui-206', 2, T, 'À ta place, j\'', 'ajouter', 'ajouterais', 'un peu de miel dans ce yaourt.', '« À ta place » donne un conseil : c\'est le conditionnel. Avec « je », la terminaison est -rais : j\'ajouterais.'),
     O('c12-cui-207', 2, T, '', 'prendre', 'Prenons', 'le panier : nous allons au marché ensemble !', '« Nous allons » montre qu\'on parle à son groupe : impératif avec « nous ». « Prendre » fait prenons, avec -ons.'),
-    S('c12-cui-208', 2, T, 'Ce jour-là, les enfants', 'cueillir', 'cueillirent', 'trois paniers de framboises.', '« Ce jour-là » raconte une action terminée : passé simple. « Cueillir » fait -irent avec « ils » : cueillirent.'),
+    S('c12-cui-208', 2, T, 'Ce jour-là, les enfants', 'cueillir', 'cueillirent', 'trois paniers de framboises et les rapportèrent à la maison.', '« Ce jour-là » et « rapportèrent » racontent des actions terminées : passé simple. « Cueillir » fait -irent avec « ils » : cueillirent.'),
     E('c12-cui-209', 2, T, 'Mon père aime', 'cuisiner', 'cuisiner', 'le dimanche matin.', 'Après le verbe « aimer », le second verbe reste à l\'infinitif. Remplace par « vendre » : il aime vendre, donc -er.'),
     U('c12-cui-210', 2, T, 'Il faut que nous', 'acheter', 'achetions', 'des œufs pour la pâte à crêpes.', 'Après « il faut que », c\'est le subjonctif. Avec « nous », -ions, et pas d\'accent grave : que nous achetions.'),
 
@@ -205,7 +205,7 @@
     P('c12-cui-310', 3, T, 'Depuis que nous habitons ici, nous', 'aller', 'allons', 'chaque samedi au marché bio.', '« Depuis que nous habitons » : l\'habitude dure encore, c\'est le présent. « Aller » est irrégulier : nous allons.'),
 
     // Palier 4 : saisie, pièges
-    S('c12-cui-401', 4, T, 'Ce jour-là, le jeune pâtissier', 'venir', 'vint', 'présenter son gâteau au concours.', '« Ce jour-là » raconte une action terminée : passé simple. « Venir » fait -int avec « il » : il vint.'),
+    S('c12-cui-401', 4, T, 'Ce jour-là, le jeune pâtissier', 'venir', 'vint', 'présenter son gâteau au concours et le gagna.', '« Ce jour-là » et « gagna » racontent des actions terminées : passé simple. « Venir » fait -int avec « il » : il vint.'),
     D('c12-cui-402', 4, T, 'Si j\'avais plus de temps, j\'', 'apprendre', 'apprendrais', 'à faire du pain.', '« Si j\'avais » appelle le conditionnel. Avec « je », la terminaison est -rais, avec un s : j\'apprendrais.'),
     F('c12-cui-403', 4, T, 'Demain, c\'est promis, je', 'cuisiner', 'cuisinerai', 'des pâtes pour toute la famille.', '« Demain, c\'est promis » : futur certain. Avec « je », la terminaison est -rai, sans s : je cuisinerai.'),
     O('c12-cui-404', 4, T, '', 'aller', 'Vas', '-y doucement avec le sel, s\'il te plaît !', 'Devant « y », on ajoute un s à « va » pour faire la liaison : vas-y. Sans « y », on écrit « va ».'),

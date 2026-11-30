@@ -95,7 +95,7 @@
     // Palier 4 : saisie, pièges de la carte
     R('a10-spo-401', 4, T, 'Après l\'entraînement, la nageuse s\'est', 'sécher', 'séché', 'les cheveux.', 'Elle a séché quoi ? « les cheveux », placés après le verbe : pas d\'accord, on écrit « séché ».'),
     R('a10-spo-402', 4, T, 'Les deux capitaines se sont', 'serrer', 'serré', 'la main avant le match.', 'Ils ont serré quoi ? « la main », placée après le verbe : le participe ne s\'accorde pas, « serré ».'),
-    R('a10-spo-403', 4, T, 'Après le match, les joueuses se sont', 'parler', 'parlé', 'longuement.', 'On parle À quelqu\'un : « se » veut dire « à elles », ce n\'est pas ce qu\'on parle. Pas d\'accord : « parlé ».'),
+    R('a10-spo-403', 4, T, 'Après le match, les joueuses se sont', 'parler', 'parlé', 'longuement.', 'On parle À quelqu\'un : « se » veut dire « l\'une à l\'autre ». Le participe ne s\'accorde donc pas : « parlé ».'),
     R('a10-spo-404', 4, T, 'Sur le podium, les championnes se sont', 'sourire', 'souri', 'avec joie.', 'On sourit À quelqu\'un : « se » veut dire « l\'une à l\'autre ». Le participe ne s\'accorde pas : « souri ».'),
     R('a10-spo-405', 4, T, 'Les skieuses se sont', 'rendre', 'rendu', 'compte que la neige était parfaite.', 'Elles ont rendu quoi ? « compte », placé après le verbe : pas d\'accord, on écrit « se sont rendu compte ».'),
     R('a10-spo-406', 4, T, 'Les relayeuses se sont', 'succéder', 'succédé', 'sur la piste sans perdre de temps.', 'On succède À quelqu\'un : « se » veut dire « l\'une à l\'autre ». Pas d\'accord : « succédé ».'),
@@ -175,7 +175,7 @@
     V('a12-spo-103', 1, T, 'Chaque samedi, les cyclistes du club', 'rouler', 'roulent', 'jusqu\'au lac.', 'Qui est-ce qui roule ? « Les cyclistes », au pluriel, c\'est « ils » : le verbe prend -ent, ils roulent.', ['roule', 'roules', 'rouler']),
     E('a12-spo-104', 1, T, 'Les gymnastes Inès et Zoé sont', 'monter', 'montées', 'sur le podium en souriant.', 'Avec « être », le participe s\'accorde avec le sujet « Inès et Zoé », deux filles : on ajoute -es.', ['monté', 'montés', 'monter']),
     H('a12-spo-105', 1, T, 'L\'équipe de football a', 'gagner', 'gagné', 'la coupe de la région.', 'Avec « avoir », on ne regarde pas le sujet. Elle a gagné quoi ? « la coupe », placée après : pas d\'accord.', ['gagnée', 'gagnés', 'gagner']),
-    K('a12-spo-106', 1, T, 'Les judokas confirmés portent des ceintures', 'marron', 'marron', 'très solides.', '« Marron » est une couleur qui vient d\'un nom, le fruit du marronnier : elle ne change jamais.', ['marrons', 'marronnes', 'marronne']),
+    K('a12-spo-106', 1, T, 'Les judokas confirmés portent des ceintures', 'marron', 'marron', 'très solides.', '« Marron » est une couleur qui vient d\'un nom, le marron, un fruit d\'automne : elle ne change jamais.', ['marrons', 'marronnes', 'marronne']),
     N('a12-spo-107', 1, T, 'Le gymnase du collège peut accueillir', '200', 'deux cents', 'spectateurs.', '« Cent » est multiplié par deux et termine le nombre : il prend un s, deux cents.', ['deux cent', 'deux-cent', 'deux cens']),
     TM('a12-spo-108', 1, T, 'Les grimpeuses ont escaladé', 'tout', 'toutes', 'les voies du mur.', '« Tout » est devant « les voies », un nom féminin pluriel : il s\'accorde avec lui, « toutes ».', ['tout', 'tous', 'toute']),
     PR('a12-spo-109', 1, T, 'Avant la mêlée, les rugbymen se sont', 'regrouper', 'regroupés', 'autour du capitaine.', 'Le participe de « se regrouper » s\'accorde avec le sujet « les rugbymen », masculin pluriel : un s.', ['regroupé', 'regroupées', 'regrouper']),

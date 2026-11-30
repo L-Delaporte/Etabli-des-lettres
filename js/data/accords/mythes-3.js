@@ -106,7 +106,7 @@
     // Palier 4 (saisie) : les pièges de la carte
     R('a10-myt-401', 4, T, 'Avant de tisser, Athéna s\'est', 'laver', 'lavé', 'les mains dans une source.', 'Elle a lavé quoi ? « les mains », placé après le verbe : le participe ne s\'accorde pas, lavé.'),
     R('a10-myt-402', 4, T, 'Les jumeaux Apollon et Artémis se sont', 'sourire', 'souri', 'en voyant leur mère Léto.', 'On sourit À quelqu\'un : « se » ne répond pas à la question « qui ? ». Pas d\'accord, souri.'),
-    R('a10-myt-403', 4, T, 'Ulysse et Nausicaa se sont', 'parler', 'parlé', 'sur la plage de l\'île des Phéaciens.', 'On parle À quelqu\'un : « se » n\'est pas ce qu\'on parle. Le participe ne s\'accorde pas, parlé.'),
+    R('a10-myt-403', 4, T, 'Ulysse et Nausicaa se sont', 'parler', 'parlé', 'sur la plage de l\'île des Phéaciens.', 'On parle À quelqu\'un : « se » veut dire « l\'un à l\'autre ». Il ne répond pas à « qui ? » : pas d\'accord, parlé.'),
     R('a10-myt-404', 4, T, 'Sur la scène, les neuf Muses se sont', 'succéder', 'succédé', 'pour chanter les exploits des héros.', 'On succède À quelqu\'un : « se » ne répond pas à « qui ? ». Le participe ne s\'accorde pas, succédé.'),
     R('a10-myt-405', 4, T, 'La déesse Freya s\'est', 'mettre', 'mis', 'autour du cou le collier Brísingamen.', 'Elle a mis quoi ? « le collier », placé après le verbe : le participe ne s\'accorde pas, mis.'),
     R('a10-myt-406', 4, T, 'La lyre qu\'Hermès s\'est', 'fabriquer', 'fabriquée', 'est faite d\'une carapace de tortue.', 'Il a fabriqué quoi ? « que », mis pour « la lyre », placé avant : le participe s\'accorde, fabriquée.'),

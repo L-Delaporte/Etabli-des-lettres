@@ -101,7 +101,7 @@
     J('c10-ave-306', 3, T, 'Je voudrais que Zoé', 'découvrir', 'découvre', 'la grotte aux cristaux avec nous.', 'Après « je voudrais que », on met le subjonctif. Avec « elle », « découvrir » prend -e : qu\'elle découvre.'),
     J('c10-ave-307', 3, T, 'Il faut que les campeurs', 'rentrer', 'rentrent', 'au camp avant la nuit.', 'Après « il faut que », c\'est le subjonctif. Avec « ils », un verbe en -er prend la terminaison -ent : qu\'ils rentrent.'),
     J('c10-ave-308', 3, T, 'Il faut que l\'équipe', 'finir', 'finisse', 'la carte avant de quitter l\'île.', 'Après « il faut que », on met le subjonctif. « L\'équipe » = elle : qu\'elle finisse, avec -iss- et un e final.'),
-    J('c10-ave-309', 3, T, 'Pour que tu', 'voir', 'voies', 'les flamants roses, nous irons jusqu\'au lac.', '« Pour que » exprime un but : subjonctif. « Voir » fait « que tu voies » : un i après le y du radical, et -es.'),
+    J('c10-ave-309', 3, T, 'Pour que tu', 'voir', 'voies', 'les flamants roses, nous irons jusqu\'au lac.', '« Pour que » exprime un but : subjonctif. « Voir » fait « que tu voies » : le radical voi-, puis un e muet et le s de « tu ».'),
     J('c10-ave-310', 3, T, 'Il faut que le cuisinier du camp', 'servir', 'serve', 'la soupe avant la veillée.', 'Après « il faut que », c\'est le subjonctif. « Servir » perd le i : qu\'il serve, avec un e final.'),
 
     // Palier 4 : saisie, « nous », « vous », « bien que », « avant que »
@@ -160,7 +160,7 @@
     A('c11-ave-403', 4, T, 'Nous avions tout préparé le soir', 'précéder', 'précédant', 'le grand départ.', 'Le soir précède le départ : action suivie d\'un complément. Participe présent en -ant : précédant, invariable.'),
     A('c11-ave-404', 4, T, 'Comme la semaine', 'précéder', 'précédente', ', nous campons au bord du lac.', 'Le mot décrit la semaine : c\'est l\'adjectif, qui s\'écrit -ent. Au féminin, il prend un e : précédente.'),
     A('c11-ave-405', 4, T, 'Le guide a donné des arguments', 'convaincre', 'convaincants', 'pour passer par la crête.', 'Le mot décrit les arguments : c\'est l\'adjectif, écrit avec -c- : convaincants, au masculin pluriel.'),
-    A('c11-ave-406', 4, T, 'Les explorateurs,', 'convaincre', 'convainquant', 'le capitaine de rester, ont pu visiter l\'île.', 'Action suivie d\'un complément : c\'est le participe présent, écrit avec -qu- : convainquant, invariable.'),
+    A('c11-ave-406', 4, T, 'Les explorateurs,', 'convaincre', 'convainquant', 'le capitaine de faire escale, ont pu visiter l\'île.', 'Action suivie d\'un complément : c\'est le participe présent, écrit avec -qu- : convainquant, invariable.'),
     A('c11-ave-407', 4, T, 'Les deux grottes,', 'communiquer', 'communiquant', 'par un étroit couloir, forment un labyrinthe.', 'Le mot est suivi d\'un complément : participe présent, avec -qu- comme le verbe : communiquant, invariable.'),
     A('c11-ave-408', 4, T, 'Le refuge possède deux chambres', 'communiquer', 'communicantes', 'pour les familles.', 'Le mot décrit les chambres : c\'est l\'adjectif, écrit avec un c : communicantes, accordé au féminin pluriel.'),
     A('c11-ave-409', 4, T, 'En', 'naviguer', 'naviguant', 'entre les îles, nous avons aperçu des dauphins.', 'Après « en », c\'est un gérondif : le participe présent garde le u du verbe : naviguant. L\'adjectif s\'écrit « navigant ».'),

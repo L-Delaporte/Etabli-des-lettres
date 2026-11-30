@@ -93,7 +93,7 @@
     R('a10-oce-303', 3, T, 'Les mouettes se sont', 'endormir', 'endormies', 'sur le toit du phare.', 'Le sujet « les mouettes » est féminin pluriel : le participe « endormi » prend -es, endormies.'),
     R('a10-oce-304', 3, T, 'Les filles, vous vous êtes', 'inscrire', 'inscrites', 'au stage de voile ?', 'On parle aux filles : « vous » est féminin pluriel, donc « inscrit » prend -es, vous vous êtes inscrites.'),
     R('a10-oce-305', 3, T, 'Les crabes se sont', 'enfouir', 'enfouis', 'dans le sable mouillé.', 'Le sujet « les crabes » est masculin pluriel : le participe « enfoui » prend un s, enfouis.'),
-    R('a10-oce-306', 3, T, 'Mon grand-père et moi, nous nous sommes', 'souvenir', 'souvenus', 'de notre première plongée.', '« Nous », c\'est mon grand-père et moi : un groupe avec un garçon s\'accorde au masculin pluriel, souvenus.'),
+    R('a10-oce-306', 3, T, 'Mon grand-père et moi, nous nous sommes', 'souvenir', 'souvenus', 'de notre première plongée.', '« Nous », c\'est mon grand-père et moi : dès qu\'il y a un masculin dans le groupe, on accorde au masculin pluriel, souvenus.'),
     R('a10-oce-307', 3, T, 'La lune s\'est', 'refléter', 'reflétée', 'dans l\'eau calme du port.', 'Le sujet « la lune » est féminin singulier : le participe du verbe « se refléter » prend un e.'),
     R('a10-oce-308', 3, T, 'Les navigatrices se sont', 'rendre', 'rendues', 'au phare à pied.', 'Le sujet « les navigatrices » est féminin pluriel : le participe « rendu » prend -es, rendues.'),
     R('a10-oce-309', 3, T, 'Les deux bateaux se sont', 'croiser', 'croisés', 'à l\'entrée du port.', 'Chaque bateau a croisé l\'autre : on accorde avec le sujet « les deux bateaux », masculin pluriel.'),
@@ -108,7 +108,7 @@
     R('a10-oce-407', 4, T, 'Les dauphins se sont', 'répondre', 'répondu', 'par des sifflements.', 'On répond À quelqu\'un : « se » ne répond pas à « quoi ? », donc le participe « répondu » ne s\'accorde pas.'),
     R('a10-oce-408', 4, T, 'Elles se sont', 'brosser', 'brossé', 'les dents avant la sortie en bateau.', 'Elles ont brossé quoi ? « Les dents », placées après le verbe : le participe ne s\'accorde pas.'),
     R('a10-oce-409', 4, T, 'Les deux amies se sont', 'écrire', 'écrit', 'chaque semaine pendant la croisière.', 'On écrit À quelqu\'un : « se » ne répond pas à « quoi ? », donc « écrit » ne s\'accorde pas.'),
-    R('a10-oce-410', 4, T, 'Les dauphins se sont', 'plaire', 'plu', 'dans cette baie tranquille.', 'On plaît À quelqu\'un : « se » ne répond pas à « quoi ? », donc le participe « plu » ne s\'accorde jamais.')
+    R('a10-oce-410', 4, T, 'Les dauphins se sont', 'plaire', 'plu', 'dans cette baie tranquille.', '« Se plaire » vient de « plaire À quelqu\'un » : « se » ne répond pas à « quoi ? », donc « plu » ne s\'accorde jamais.')
   ]);
 
   LettresBank.add('acc-11', [
@@ -122,7 +122,7 @@
     M('a11-oce-107', 1, T, 'Ma grand-mère collectionne les', 'timbre-poste', 'timbres-poste', 'qui montrent des phares.', 'Ce sont des timbres pour la poste : seul « timbre » prend un s, et « poste » reste au singulier.', ['timbre-postes', 'timbres-postes', 'timbre-poste']),
     M('a11-oce-108', 1, T, 'Mes deux', 'grand-père', 'grands-pères', 'étaient marins pêcheurs.', '« Grand » est un adjectif et « père » un nom : les deux prennent un s après « mes deux », grands-pères.', ['grand-pères', 'grands-père', 'grand-père']),
     M('a11-oce-109', 1, T, 'Dans la baie, les', 'étoile de mer', 'étoiles de mer', 's\'accrochent aux rochers.', 'Seul le nom « étoile » prend un s : il y a plusieurs étoiles, mais une seule mer.', ['étoiles de mers', 'étoile de mers', 'étoile de mer']),
-    M('a11-oce-110', 1, T, 'Ce musée expose des', 'chef-d\'œuvre', 'chefs-d\'œuvre', 'de peintres de marine.', 'Seul « chef » prend un s : ce sont des chefs d\'une œuvre chacun, donc on écrit des chefs-d\'œuvre.', ['chef-d\'œuvres', 'chefs-d\'œuvres', 'chef-d\'œuvre']),
+    M('a11-oce-110', 1, T, 'Ce musée expose des', 'chef-d\'œuvre', 'chefs-d\'œuvre', 'de peintres de marine.', 'Seul « chef » prend un s : chaque chef-d\'œuvre est une seule œuvre, donc « œuvre » reste au singulier.', ['chef-d\'œuvres', 'chefs-d\'œuvres', 'chef-d\'œuvre']),
     // Palier 2 : saisie, nom + nom, nom + adjectif, adjectif + nom
     M('a11-oce-201', 2, T, 'Mes deux', 'belle-sœur', 'belles-sœurs', 'tiennent un club de plongée.', '« Belle » est un adjectif et « sœur » un nom : les deux prennent un s après « mes deux », belles-sœurs.'),
     M('a11-oce-202', 2, T, 'Les', 'coffre-fort', 'coffres-forts', 'des anciens navires gardaient les cartes marines.', '« Coffre » est un nom et « fort » un adjectif : les deux prennent un s après « les », coffres-forts.'),
@@ -148,7 +148,7 @@
     // Palier 4 : saisie, pièges
     M('a11-oce-401', 4, T, 'La baie compte plusieurs', 'presqu\'île', 'presqu\'îles', 'couvertes de pins.', '« Presque » ne change pas ; seul le nom « île » prend un s après « plusieurs » : des presqu\'îles.', { variants: ['presqu\'iles'] }),
     M('a11-oce-402', 4, T, 'Les', 'concombre de mer', 'concombres de mer', 'nettoient le sable du fond.', 'Seul le nom « concombre » prend un s : il y a plusieurs concombres, mais toujours une seule mer.'),
-    M('a11-oce-403', 4, T, 'Les vieux', 'loup de mer', 'loups de mer', 'racontent leurs voyages au port.', 'Seul « loup » prend un s après « les vieux » : « de mer » dit d\'où ils viennent et ne change pas.'),
+    M('a11-oce-403', 4, T, 'Les vieux', 'loup de mer', 'loups de mer', 'racontent leurs voyages au port.', 'Seul « loup » prend un s après « les vieux » : il y a plusieurs loups de mer, mais toujours une seule mer.'),
     M('a11-oce-404', 4, T, 'Les', 'poisson-papillon', 'poissons-papillons', 'vivent souvent par deux sur le récif.', '« Poisson » et « papillon » sont deux noms : les deux prennent un s après « les », poissons-papillons.'),
     M('a11-oce-405', 4, T, 'Sur la jetée, les', 'porte-voix', 'porte-voix', 'des moniteurs appellent les enfants.', '« Porte » est un verbe qui ne change pas, et « voix » finit déjà par x : le mot reste porte-voix.'),
     M('a11-oce-406', 4, T, 'Les', 'avant-port', 'avant-ports', 'des grandes villes accueillent beaucoup de bateaux.', '« Avant » est un petit mot qui ne change jamais ; seul le nom « port » prend un s : des avant-ports.'),

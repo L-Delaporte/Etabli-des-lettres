@@ -52,13 +52,13 @@
     SS('h9-voy-407', 4, T, 'Venise compte plus de', 'cent', 'ponts : on ne s\'en lasse pas !', 'On compte les ponts : plus de 100. C\'est un nombre, on écrit « cent ». Le « s\'en » plus loin est un verbe.'),
     SS('h9-voy-408', 4, T, 'Ma valise est lourde, mais mon grand frère', 's\'en', 'charge sans râler.', 'Avec « je », on dirait « je m\'en charge » : c\'est le verbe « se charger de ». On écrit donc « s\'en ».'),
     DD('h9-voy-409', 4, T, 'Dans le wagon-restaurant, les crêpes sentent bon : j\'ai hâte', 'd\'en', 'goûter une.', 'Le verbe « goûter » suit : « hâte de goûter une de ces crêpes ». On écrit « d\'en », pas « dans ».'),
-    DD('h9-voy-410', 4, T, 'Le petit garçon sourit dans le train : il lui manque une', 'dent', 'de devant.', 'Il manque « une dent » : c\'est un nom, avec « une » devant. Le « dans » du début indique un lieu.')
+    DD('h9-voy-410', 4, T, 'Le petit garçon sourit dans le train : il lui manque une', 'dent', 'de devant.', 'Il manque « une dent » : c\'est un nom, avec « une » devant. Le « dans » plus haut indique un lieu.')
   ]);
 
   LettresBank.add('homo-10', [
     // Palier 1 : QCM mes / mais / met / mets
     MM('h10-voy-101', 1, T, 'Je range', 'mes', 'billets de train et mon passeport dans ma pochette.', 'Au singulier, on dirait « mon billet », comme « mon passeport » : ce sont les miens. On écrit « mes ».'),
-    MM('h10-voy-102', 1, T, 'Pour la randonnée, j\'emporte', 'mes', 'jumelles et ma gourde.', 'Ce sont les miennes : on dirait « ma jumelle » comme « ma gourde ». Le mot est devant un nom : « mes ».'),
+    MM('h10-voy-102', 1, T, 'Pour la randonnée, j\'emporte', 'mes', 'jumelles et ma gourde.', 'Ce sont les jumelles à moi, comme « ma gourde » : ce sont les miennes. Devant ce nom au pluriel, on écrit « mes ».'),
     MM('h10-voy-103', 1, T, 'Au retour, je montre', 'mes', 'photos de Lisbonne à toute la classe.', 'Ce sont les miennes : au singulier, on dirait « ma photo ». Devant un nom au pluriel, on écrit « mes ».'),
     MM('h10-voy-104', 1, T, 'Le chemin est raide,', 'mais', 'la vue sur le lac est magnifique.', 'On peut dire « pourtant la vue est magnifique » : les deux idées s\'opposent. On écrit donc « mais ».'),
     MM('h10-voy-105', 1, T, 'Paris est une très grande ville,', 'mais', 'le métro permet d\'aller partout.', 'On peut dire « pourtant le métro permet d\'aller partout » : ça marche. On écrit donc « mais ».'),
@@ -89,7 +89,7 @@
     PR('h10-voy-306', 3, T, 'Le Mont-Saint-Michel se dresse', 'près', 'de la côte normande.', 'Le Mont n\'est pas préparé, il est proche de la côte : « près de ». On écrit donc « près ».'),
     PR('h10-voy-307', 3, T, 'Le guide est', 'prêt', 'à nous raconter l\'histoire de la ville.', 'Le guide est préparé : « prêt à ». Au féminin, on dirait « la guide est prête ». On écrit « prêt ».'),
     PR('h10-voy-308', 3, T, 'Ma valise est', 'prête', 'depuis hier soir !', 'La valise est préparée : c\'est « prêt », au féminin car on dit « une valise ». On écrit « prête ».'),
-    PR('h10-voy-309', 3, T, 'Nous sommes', 'prêts', 'pour la longue marche dans les dunes du désert.', 'Nous sommes préparés : on peut dire « prêt ». Nous sommes plusieurs, on ajoute un s : « prêts ».'),
+    PR('h10-voy-309', 3, T, 'Papa et moi, nous sommes', 'prêts', 'pour la longue marche dans les dunes du désert.', 'Papa et moi sommes préparés : c\'est « prêt ». Nous sommes deux et papa est un homme : on écrit « prêts », avec un s.'),
     PR('h10-voy-310', 3, T, 'La station de ski se trouve', 'près', 'du petit village.', 'La station n\'est pas préparée, elle est proche du village : « près de ». Ce mot reste toujours pareil.'),
 
     // Palier 4 : pièges
@@ -97,7 +97,7 @@
     MM('h10-voy-402', 4, T, 'Mon père met la carte dans la boîte à gants,', 'mais', 'il connaît la route par cœur.', '« met » est déjà écrit. Pour le trou, on peut dire « pourtant il connaît la route » : on écrit « mais ».'),
     PR('h10-voy-403', 4, T, 'Le bus est', 'prêt', 'à partir, et l\'arrêt est tout près.', 'Le bus est préparé à partir : « prêt à ». Le « près » de la fin veut dire « pas loin ». On écrit « prêt ».'),
     PR('h10-voy-404', 4, T, 'Ma cousine, qui adore les longs voyages en train, est toujours', 'prête', 'à repartir.', 'Le mot est loin de « ma cousine », mais c\'est elle qui est préparée : « prêt à », au féminin. On écrit « prête ».'),
-    MM('h10-voy-405', 4, T, 'Tu peux prendre', 'mes', 'jumelles, mais rends-les-moi avant la descente.', 'Ce sont les miennes : on dirait « ma jumelle ». Le « mais » de la suite veut dire « pourtant ». On écrit « mes ».'),
+    MM('h10-voy-405', 4, T, 'Tu peux prendre', 'mes', 'jumelles, mais rends-les-moi avant la descente.', 'Ce sont les jumelles à moi, les miennes. Le « mais » de la suite veut dire « pourtant ». On écrit « mes ».'),
     PR('h10-voy-406', 4, T, 'Après une bonne nuit à l\'hôtel, mes grands-parents sont', 'prêts', 'à visiter Florence.', 'Mes grands-parents sont préparés : « prêt à ». Ils sont deux, on met un s : on écrit « prêts ».'),
     PR('h10-voy-407', 4, T, 'Près du quai, le train de nuit est', 'prêt', 'à partir pour Vienne.', '« Près du quai » indique le lieu. Le train, lui, est préparé : « prêt à ». On écrit donc « prêt ».'),
     MM('h10-voy-408', 4, T, 'La quenelle est un', 'mets', 'que l\'on goûte souvent à Lyon.', 'Ici, le mot est un nom : « un mets » est un plat. Il garde son s, même au singulier : on écrit « mets ».'),
@@ -112,7 +112,7 @@
     QU('h11-voy-103', 1, T, 'Mon oncle adore prendre l\'avion,', 'quoique', 'les vols soient souvent longs.', 'On peut dire « bien que les vols soient longs » : ça marche. On écrit donc « quoique » en un mot.'),
     QU('h11-voy-104', 1, T, 'Ce petit village corse reste calme,', 'quoique', 'les touristes y viennent en été.', 'On peut remplacer par « bien que les touristes y viennent » : le sens reste le même. C\'est « quoique ».'),
     QU('h11-voy-105', 1, T, 'La gare de Strasbourg a l\'air moderne,', 'quoique', 'son bâtiment soit très ancien.', 'On peut dire « bien que son bâtiment soit ancien » : ça marche. On écrit « quoique » en un seul mot.'),
-    QU('h11-voy-106', 1, T, '', 'Quoi que', 'tu choisisses, ce voyage en Italie sera génial.', 'On ne peut pas dire « bien que tu choisisses » ici : cela veut dire « n\'importe quoi ». En deux mots !'),
+    QU('h11-voy-106', 1, T, '', 'Quoi que', 'tu choisisses, ce voyage en Italie sera génial.', 'Cela veut dire « peu importe ce que tu choisisses ». « Bien que » ne marche pas ici : on écrit en deux mots.'),
     QU('h11-voy-107', 1, T, '', 'Quoi que', 'nous visitions à Rome, tout nous émerveille.', 'Cela veut dire « n\'importe quelle chose que nous visitions ». « Bien que » ne marche pas : en deux mots.'),
     QU('h11-voy-108', 1, T, 'Le guide reste souriant,', 'quoi que', 'les touristes lui demandent.', 'Cela veut dire « n\'importe quelle chose que les touristes demandent ». « Bien que » n\'a pas de sens : deux mots.'),
     QU('h11-voy-109', 1, T, '', 'Quoi que', 'tu mettes dans ta valise, n\'oublie pas ton passeport.', 'Cela veut dire « n\'importe quelle chose que tu mettes ». On ne peut pas dire « bien que » : en deux mots.'),
@@ -208,7 +208,7 @@
     // Palier 4
     ZL('h12-voy-401', 4, T, 'Cette jolie valise rouge, papa', 'l\'a', 'achetée à Istanbul.', 'On peut dire « papa l\'avait achetée » : c\'est le verbe avoir, avec « l\' » devant. On écrit « l\'a ».'),
     ZR('h12-voy-402', 4, T, 'Les guides aiment les touristes curieux : ils', 'leur', 'montrent des coins secrets.', 'Devant le verbe « montrent », on peut dire « ils lui montrent » : « leur » ne prend alors jamais de s.'),
-    ZT('h12-voy-403', 4, T, 'La randonneuse', 's\'est', 'arrêtée pour admirer le glacier.', 'Avec « je », on dirait « je me suis arrêté » : c\'est le verbe « s\'arrêter ». On écrit donc « s\'est ».'),
+    ZT('h12-voy-403', 4, T, 'La randonneuse', 's\'est', 'arrêtée pour admirer le glacier.', 'Avec « je », on dirait « je me suis arrêtée » : c\'est le verbe « s\'arrêter ». On écrit donc « s\'est ».'),
     ZQ('h12-voy-404', 4, T, '', 'Quant', 'à moi, je préfère les trains de nuit.', '« Lorsque à moi » ne marche pas. Le mot est suivi de « à » : on écrit « quant », avec un t.'),
     ZP('h12-voy-405', 4, T, 'Pour aller à Bruxelles, prenons', 'plutôt', 'le train que la voiture.', 'Cela veut dire « de préférence le train ». « plus tard le train » n\'a pas de sens : on écrit « plutôt ».'),
     ZY('h12-voy-406', 4, T, 'Ma tante adore le Portugal : je sais', 'qu\'elle', 'y retourne chaque été.', 'On peut dire « je sais qu\'il y retourne » : ça marche, c\'est « que » + « elle ». On écrit « qu\'elle ».'),

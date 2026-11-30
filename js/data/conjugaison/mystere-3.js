@@ -44,7 +44,7 @@
     Q('c9-mys-310', 3, T, 'Quand la cloche du collège sonna, les élèves', B, 'étaient', 'rentrés en classe avec leur trouvaille.', 'Ils sont rentrés avant la sonnerie : plus-que-parfait. « Rentrer » prend ici être : avec « les élèves », étaient.'),
 
     // Palier 4 : saisie, pièges (verbes en « se », sujet éloigné, disparaître avec avoir)
-    Q('c9-mys-401', 4, T, 'En ouvrant la malle, nous avons compris que l\'objet disparu', B, 'était', 'resté caché sous la doublure.', 'L\'objet est resté caché avant notre découverte : plus-que-parfait. « Rester » prend être : il était, resté.'),
+    Q('c9-mys-401', 4, T, 'En ouvrant la malle, nous avons compris que l\'objet disparu', B, 'était', 'resté caché sous la doublure.', 'L\'objet est resté caché avant notre découverte : plus-que-parfait. « Rester » prend être : avec « l\'objet » (il), était resté.'),
     Q('c9-mys-402', 4, T, 'Ce soir-là, les deux amies s\'aperçurent qu\'elles s\'', B, 'étaient', 'trompées de piste la veille.', '« Se tromper » est un verbe en « se » : il prend être. À l\'imparfait avec « elles » : s\'étaient, et trompées s\'accorde.'),
     Q('c9-mys-403', 4, T, 'Quand le jeu a commencé, vous vous', B, 'étiez', 'déjà cachés derrière la haie.', '« Se cacher » est un verbe en « se » : il prend être. Avec « vous », l\'imparfait est étiez : vous vous étiez cachés.'),
     Q('c9-mys-404', 4, T, 'Quand elle atteignit le phare, l\'équipe des jeunes enquêteurs', B, 'avait', 'déjà traversé toute la plage.', 'Le sujet est « l\'équipe », au singulier, pas « enquêteurs ». « Traverser » prend avoir : l\'équipe avait traversé.'),
@@ -65,7 +65,7 @@
     J('c10-mys-105', 1, T, 'Il faut que tu', 'savoir', 'saches', 'lire ce code secret avant ce soir.', 'Après « il faut que », subjonctif. « Savoir » devient « sach- » : avec « tu », la terminaison est -es, saches.', ['sais', 'sauras', 'sache']),
     J('c10-mys-106', 1, T, 'Le détective attend que les témoins', 'venir', 'viennent', 'raconter ce qu\'ils ont vu.', '« Attendre que » demande le subjonctif. « Venir » devient « vienn- » : avec « les témoins » (ils), viennent.', ['venaient', 'viendront', 'vienne']),
     J('c10-mys-107', 1, T, 'Il faut que Léo', 'finir', 'finisse', 'la grille de mots codés avant le goûter.', 'Après « il faut que », subjonctif. « Finir » prend -iss- puis -e : que Léo finisse.', ['finit', 'finira', 'finissent']),
-    J('c10-mys-108', 1, T, 'Je souhaite que tu', 'avoir', 'aies', 'la chance de trouver le trésor caché.', '« Souhaiter que » exprime un souhait : subjonctif. « Avoir » est irrégulier : que tu aies, avec -ies.', ['as', 'auras', 'ait']),
+    J('c10-mys-108', 1, T, 'Je souhaite que tu', 'avoir', 'aies', 'la chance de trouver le trésor caché.', '« Souhaiter que » exprime un souhait : subjonctif. « Avoir » est irrégulier : que tu aies, avec ai puis la terminaison -es.', ['as', 'auras', 'ait']),
     J('c10-mys-109', 1, T, 'Pour ouvrir la porte secrète, il faut que tu', 'tourner', 'tournes', 'la clé deux fois.', 'Après « il faut que », subjonctif. Pour un verbe en -er, avec « tu », la terminaison est -es : que tu tournes.', ['tourneras', 'tournais', 'tourne']),
     J('c10-mys-110', 1, T, 'Il faut que les enquêtrices', 'prendre', 'prennent', 'leurs carnets avant de partir.', 'Après « il faut que », subjonctif. « Prendre » devient « prenn- » : avec « les enquêtrices » (elles), prennent.', ['prendront', 'prenaient', 'prenne']),
 
@@ -96,7 +96,7 @@
     // Palier 4 : saisie, « nous » et « vous », « bien que », « avant que »
     J('c10-mys-401', 4, T, 'Il faut que nous', 'être', 'soyons', 'discrets pour ne pas gâcher la surprise.', 'Après « il faut que », subjonctif. « Être » est irrégulier : que nous soyons, sans i après le y.'),
     J('c10-mys-402', 4, T, 'Avant que vous', 'partir', 'partiez', 'sur la piste, vérifiez vos boussoles.', '« Avant que » demande le subjonctif. Avec « vous », la terminaison est -iez : que vous partiez.'),
-    J('c10-mys-403', 4, T, 'Bien que nous', 'lire', 'lisions', 'le message trois fois, son sens reste un mystère.', '« Bien que » demande le subjonctif. « Lire » devient « lis- » : avec « nous », la terminaison est -ions, lisions.'),
+    J('c10-mys-403', 4, T, 'Bien que nous', 'lire', 'lisions', 'et relisions le message, son sens reste un mystère.', '« Bien que » demande le subjonctif. « Lire » devient « lis- » : avec « nous », la terminaison est -ions, lisions.'),
     J('c10-mys-404', 4, T, 'Il faut que vous', 'voir', 'voyiez', 'ces empreintes de près avec la loupe.', 'Après « il faut que », subjonctif. « Voir » fait « voy- » avec « vous », puis -iez : que vous voyiez, avec y et i.'),
     J('c10-mys-405', 4, T, 'Le professeur veut que vous', 'étudier', 'étudiiez', 'le vieux plan du collège.', '« Vouloir que » demande le subjonctif. Radical « étudi- » et terminaison -iez : deux i se suivent, étudiiez.'),
     J('c10-mys-406', 4, T, 'Avant que nous', 'revenir', 'revenions', 'au club, cachez bien le dernier indice.', '« Avant que » demande le subjonctif. Avec « nous », « revenir » garde « reven- » et prend -ions : revenions.'),
@@ -140,7 +140,7 @@
     A('c11-mys-306', 3, T, 'Une carte aux couleurs', 'éclater', 'éclatantes', 'était cachée sous le plancher.', 'Le mot décrit « les couleurs » : c\'est un adjectif, accordé au féminin pluriel avec couleurs, éclatantes.'),
     A('c11-mys-307', 3, T, 'Les filles du club,', 'espérer', 'espérant', 'trouver un nouvel indice, fouillent la bibliothèque.', 'Le mot est suivi d\'un complément (« trouver un indice ») : participe présent, invariable, espérant.'),
     A('c11-mys-308', 3, T, 'Des lanternes', 'clignoter', 'clignotantes', 'balisent le parcours du jeu de piste.', 'Le mot décrit une qualité des « lanternes » : c\'est un adjectif, accordé au féminin pluriel, clignotantes.'),
-    A('c11-mys-309', 3, T, 'En', 'comparer', 'comparant', 'les deux empreintes, Lucas a compris le mystère.', 'Après « en », participe présent : il ne change jamais. On écrit -ant à la place de -ons : comparant.'),
+    A('c11-mys-309', 3, T, 'En', 'comparer', 'comparant', 'les deux empreintes, Lucas a compris le mystère.', 'Après « en », participe présent : il ne change jamais. On part de « nous comparons » et on remplace -ons par -ant : comparant.'),
     A('c11-mys-310', 3, T, 'Mes cousines sont des enquêtrices très', 'exiger', 'exigeantes', 'avec les indices.', '« Très » montre une qualité : adjectif, accordé avec « enquêtrices ». On garde le e après le g : exigeantes.'),
 
     // Palier 4 : saisie, les paires qui changent d'orthographe
@@ -176,7 +176,7 @@
     F('c12-mys-103', 1, T, 'Demain, quand tu arriveras, je te', 'montrer', 'montrerai', 'la carte au trésor.', '« Demain » et « quand tu arriveras » annoncent le futur. Avec « je », c\'est -rai, sans s : je montrerai.', ['montrerais', 'montre', 'montreras']),
     E('c12-mys-104', 1, T, 'Pour', 'décoder', 'décoder', 'ce message, Zoé utilise une grille.', 'Après la préposition « pour », le verbe reste à l\'infinitif. Remplace par « vendre » : on écrit -er, décoder.', ['décodé', 'décodait', 'décodez']),
     C('c12-mys-105', 1, T, 'Hier, Malo a', 'découvrir', 'découvert', 'une trappe sous le tapis du salon.', '« Hier » et l\'auxiliaire « a » forment le passé composé. Au féminin on dit « découverte » : le participe est découvert.', ['découvri', 'découvrit', 'découvrir']),
-    D('c12-mys-106', 1, T, 'Si j\'avais une loupe magique, je', 'lire', 'lirais', 'les messages invisibles.', '« Si j\'avais » appelle le conditionnel. Avec « je », l\'infinitif « lir- » prend -ais : je lirais.', ['lirai', 'lis', 'lirait']),
+    D('c12-mys-106', 1, T, 'Si j\'avais une loupe magique, je', 'lire', 'lirais', 'les messages invisibles.', '« Si j\'avais » appelle le conditionnel. « Lire » perd son e final, puis prend -ais avec « je » : je lirais.', ['lirai', 'lis', 'lirait']),
     O('c12-mys-107', 1, T, '', 'prendre', 'Prends', 'ta lampe et suis-moi au grenier !', 'On parle à une personne (« ta lampe ») : impératif avec « tu ». « Prendre » n\'est pas en -er : il garde son s, prends.', ['Prend', 'Prendre', 'Prendras']),
     S('c12-mys-108', 1, T, 'Soudain, l\'enquêtrice', 'ouvrir', 'ouvrit', 'la boîte et poussa un cri de joie.', '« Soudain » et « poussa » racontent une action brève : passé simple. « Ouvrir » fait -it avec « elle » : ouvrit.', ['ouvrait', 'ouvre', 'ouvrira']),
     Q2('c12-mys-109', 1, T, 'Le matin du rallye, Inès découvrit que son frère', 'être ou avoir', 'avait', 'emprunté sa boussole la veille.', '« La veille » : l\'emprunt précède la découverte, c\'est le plus-que-parfait. « Emprunter » prend avoir : avait.', ['était', 'étais', 'avaient']),
@@ -191,7 +191,7 @@
     C('c12-mys-206', 2, T, 'Ce matin, les enquêtrices sont', 'venir', 'venues', 'au club avec une surprise.', '« Sont » forme le passé composé avec être : le participe s\'accorde avec « les enquêtrices », au féminin pluriel.'),
     D('c12-mys-207', 2, T, 'Si nous trouvions la bonne clé, nous', 'ouvrir', 'ouvririons', 'enfin le vieux coffre.', '« Si nous trouvions » appelle le conditionnel. Infinitif « ouvrir » et terminaison -ions : nous ouvririons.'),
     O('c12-mys-208', 2, T, 'Les enfants,', 'regarder', 'regardez', 'bien ces traces avec vos loupes !', 'On parle à plusieurs enfants (« vos loupes ») : impératif avec « vous », sans sujet : regardez, en -ez.'),
-    S('c12-mys-209', 2, T, 'Ce jour-là, les deux amis', 'trouver', 'trouvèrent', 'une clé dorée au fond de la fontaine.', '« Ce jour-là » raconte une action terminée : passé simple. Verbe en -er avec « ils » : -èrent, trouvèrent.'),
+    S('c12-mys-209', 2, T, 'Ce jour-là, les deux amis', 'trouver', 'trouvèrent', 'une clé dorée au fond de la fontaine et la montrèrent au club.', '« Ce jour-là » et « montrèrent » : passé simple. Verbe en -er avec « ils » : -èrent, trouvèrent.'),
     J2('c12-mys-210', 2, T, 'Pour que tu', 'comprendre', 'comprennes', 'le code, je vais te donner un indice.', '« Pour que » exprime un but : subjonctif. « Comprendre » devient « comprenn- » : avec « tu », comprennes.'),
 
     // Palier 3 : saisie
@@ -203,7 +203,7 @@
     E('c12-mys-306', 3, T, 'Vous', 'cacher', 'cachez', 'le message, puis vous effacez vos traces.', '« Vous effacez » est au présent : « vous » demande la terminaison -ez. Comme « vous prenez » : cachez.'),
     D('c12-mys-307', 3, T, 'À ta place, je', 'demander', 'demanderais', 'conseil à la bibliothécaire.', '« À ta place » imagine une situation : conditionnel. Avec « je », l\'infinitif prend -ais : demanderais.'),
     O('c12-mys-308', 3, T, '', 'être', 'Soyez', 'attentifs, les enfants : l\'indice est tout près !', 'On parle à plusieurs enfants (« attentifs ») : impératif avec « vous ». « Être » est irrégulier : soyez.'),
-    S('c12-mys-309', 3, T, 'Tout à coup, nous', 'entendre', 'entendîmes', 'une petite clochette dans le jardin.', '« Tout à coup » annonce une action brève : passé simple. Avec « nous », « entendre » prend -îmes, avec un accent.'),
+    S('c12-mys-309', 3, T, 'Tout à coup, nous', 'entendre', 'entendîmes', 'une petite clochette et courûmes au jardin.', '« Tout à coup » et « courûmes » : passé simple. Avec « nous », « entendre » prend -îmes, avec un accent.'),
     C('c12-mys-310', 3, T, 'Hier, mes cousins ont', 'peindre', 'peint', 'des flèches pour le jeu de piste.', '« Hier » et « ont » forment le passé composé. Au féminin on dit « peinte » : le participe est peint, en -int.'),
 
     // Palier 4 : saisie, pièges

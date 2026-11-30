@@ -62,7 +62,7 @@
     MM('h10-inv-103', 1, T, 'Pour la fête de la science, je montre', 'mes', 'dessins de machines volantes.', 'Au singulier, on dirait « mon dessin » : ce sont les miens. Devant ce nom au pluriel, c\'est « mes ».'),
     MM('h10-inv-104', 1, T, 'Le premier ordinateur était énorme,', 'mais', 'il calculait moins vite qu\'un téléphone d\'aujourd\'hui.', 'On peut dire « pourtant il calculait moins vite » : énorme et moins rapide s\'opposent. On écrit « mais ».'),
     MM('h10-inv-105', 1, T, 'Le prototype est un peu lent,', 'mais', 'il marche très bien.', 'On peut dire « il est lent, pourtant il marche très bien » : les deux idées s\'opposent. C\'est « mais ».'),
-    MM('h10-inv-106', 1, T, 'En 1890, l\'avion Éole de Clément Ader a décollé,', 'mais', 'à une vingtaine de centimètres du sol seulement.', 'On peut dire « pourtant à vingt centimètres du sol seulement » : les deux idées s\'opposent. On écrit « mais ».'),
+    MM('h10-inv-106', 1, T, 'En 1890, l\'avion Éole de Clément Ader a décollé,', 'mais', 'il n\'a volé qu\'à une vingtaine de centimètres du sol.', 'On peut dire « pourtant il n\'a volé qu\'à vingt centimètres du sol » : les deux idées s\'opposent. On écrit « mais ».'),
     MM('h10-inv-107', 1, T, 'Chaque matin, l\'imprimeur', 'met', 'de l\'encre sur ses lettres en métal.', 'On peut dire « l\'imprimeur mettait de l\'encre » : c\'est le verbe mettre avec « il ». On écrit « met ».'),
     MM('h10-inv-108', 1, T, 'La chimiste', 'met', 'ses lunettes de protection avant l\'expérience.', 'On peut dire « la chimiste mettait ses lunettes » : c\'est le verbe mettre avec « elle », donc « met ».'),
     MM('h10-inv-109', 1, T, 'Je', 'mets', 'des piles neuves dans la télécommande.', 'On peut dire « je mettais des piles neuves » : c\'est le verbe mettre. Avec « je », on écrit « mets ».'),
@@ -88,7 +88,7 @@
     MM('h10-inv-305', 3, T, 'La première photo de Niépce est floue,', 'mais', 'elle est très précieuse.', 'On peut dire « pourtant elle est très précieuse » : floue et précieuse s\'opposent ici. On écrit « mais ».'),
     PR('h10-inv-306', 3, T, 'Mon école est', 'près', 'd\'un musée des sciences.', 'L\'école n\'est pas préparée, elle est proche du musée : c\'est « près de ». Ce mot ne change jamais.'),
     PR('h10-inv-307', 3, T, 'La montgolfière en papier est', 'prête', 'à s\'envoler.', 'La montgolfière est préparée : c\'est « prêt à », accordé au féminin. On écrit donc « prête ».'),
-    PR('h10-inv-308', 3, T, 'Les élèves sont', 'prêts', 'à imprimer leur journal de classe.', 'Les élèves sont préparés : c\'est « prêt à ». Ils sont plusieurs, on écrit donc « prêts ».'),
+    PR('h10-inv-308', 3, T, 'Les garçons de la classe sont', 'prêts', 'à imprimer leur journal.', 'Les garçons sont préparés : c\'est « prêt à ». Ils sont plusieurs, au masculin : on écrit donc « prêts ».'),
     PR('h10-inv-309', 3, T, 'Assieds-toi', 'près', 'de l\'établi pour voir le menuisier travailler.', 'Tu dois être proche de l\'établi, pas préparé : c\'est « près de ». Ce mot ne change jamais.'),
     PR('h10-inv-310', 3, T, 'Le four a sonné : le gâteau du goûter est', 'prêt', '.', 'Le gâteau est préparé : on dirait « la tarte est prête ». Au masculin singulier, on écrit « prêt ».'),
 
@@ -113,10 +113,10 @@
     QU('h11-inv-104', 1, T, 'Mon frère adore l\'atelier,', 'quoique', 'le bruit des machines soit fort.', 'On peut dire « bien que le bruit des machines soit fort » : ça marche, c\'est « quoique » en un mot.'),
     QU('h11-inv-105', 1, T, 'Notre imprimante 3D travaille vite,', 'quoique', 'ses pièces soient très précises.', 'On peut dire « bien que ses pièces soient très précises » : ça marche, on écrit « quoique » en un mot.'),
     QU('h11-inv-106', 1, T, '', 'Quoi que', 'tu construises, garde tes plans dans un cahier.', 'Cela veut dire « n\'importe quelle chose que tu construises ». « Bien que » ne marche pas : en deux mots.'),
-    QU('h11-inv-107', 1, T, 'L\'inventeur note dans son carnet', 'quoi que', 'son prototype fasse.', 'Il note n\'importe quelle chose que fait le prototype. « Bien que » n\'a pas de sens ici : en deux mots.'),
+    QU('h11-inv-107', 1, T, 'L\'inventeur reste calme,', 'quoi que', 'son prototype fasse.', 'Il reste calme, peu importe la chose que fait le prototype. « Bien que » n\'a pas de sens ici : en deux mots.'),
     QU('h11-inv-108', 1, T, '', 'Quoi que', 'les élèves inventent, le jury les félicite.', 'Cela veut dire « n\'importe quelle chose que les élèves inventent ». « Bien que » ne marche pas : en deux mots.'),
-    QU('h11-inv-109', 1, T, 'Ce robot cuisinier prépare', 'quoi que', 'tu choisisses dans le menu.', 'Le robot prépare n\'importe quelle chose que tu choisis. « Bien que » ne marche pas ici : en deux mots.'),
-    QU('h11-inv-110', 1, T, 'Le petit robot dessine', 'quoi que', 'tu lui montres sur l\'écran.', 'Cela veut dire « n\'importe quelle chose que tu lui montres ». « Bien que » n\'a pas de sens : en deux mots.'),
+    QU('h11-inv-109', 1, T, 'Ce robot cuisinier fait toujours un bon plat,', 'quoi que', 'tu lui demandes.', 'Cela veut dire « n\'importe quelle chose que tu lui demandes ». « Bien que » ne marche pas ici : en deux mots.'),
+    QU('h11-inv-110', 1, T, '', 'Quoi que', 'tu lui montres sur l\'écran, le petit robot sait le dessiner.', 'Cela veut dire « n\'importe quelle chose que tu lui montres ». « Bien que » n\'a pas de sens : en deux mots.'),
 
     // Palier 2 : saisie quelque / quelques / quel que / quelle que
     QL('h11-inv-201', 2, T, 'Il ne reste aujourd\'hui que', 'quelques', 'dizaines de Bibles imprimées par Gutenberg.', 'Devant le nom « dizaines », au pluriel, on écrit « quelques » en un mot, avec un s : un petit nombre.'),
@@ -203,7 +203,7 @@
     ZR('h12-inv-307', 3, T, 'Les élèves ont demandé à l\'inventrice de', 'leur', 'expliquer sa machine.', 'Devant le verbe « expliquer », on peut dire « de lui expliquer » : c\'est « leur », sans s.'),
     ZT('h12-inv-308', 3, T, 'Le petit robot', 's\'est', 'arrêté devant la porte.', 'Avec « je », on dirait « je me suis arrêté » : c\'est le verbe « s\'arrêter ». On écrit donc « s\'est ».'),
     ZQ('h12-inv-309', 3, T, '', 'Quant', 'à Marie Curie, elle a reçu deux prix Nobel.', 'Le mot est suivi de « à » : « quant à Marie Curie ». On ne peut pas dire « lorsque à » : c\'est « quant ».'),
-    ZK('h12-inv-310', 3, T, 'Le savant range', 'ses', 'éprouvettes et son microscope.', 'Au singulier, on dirait « son éprouvette », comme « son microscope » : ce sont les siennes. C\'est « ses ».'),
+    ZK('h12-inv-310', 3, T, 'Le savant verse de l\'eau colorée dans', 'ces', 'éprouvettes-ci, puis dans celles-là.', 'On montre les éprouvettes du doigt : « ces éprouvettes-ci ». Au singulier, on dirait « cette éprouvette ». C\'est « ces ».'),
 
     // Palier 4
     ZU('h12-inv-401', 4, T, 'La maison', 'où', 'Louis Pasteur est né, à Dole, est aujourd\'hui un musée.', 'On ne peut pas dire « ou bien Louis Pasteur est né » : le mot indique le lieu. On écrit « où », avec un accent.'),

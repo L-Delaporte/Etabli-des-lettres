@@ -57,9 +57,9 @@
     M('a9-esp-401', 4, T, 'Dans le ciel du soir, la comète et la Lune semblent', 'tout', 'toutes', 'proches l\'une de l\'autre.', '« Tout » veut dire « très » devant « proches » : la comète et la Lune sont féminines et « proches » commence par une consonne, donc « toutes ».'),
     M('a9-esp-402', 4, T, 'Une heure avant l\'éclipse, la classe est', 'tout', 'tout', 'excitée.', '« Tout » veut dire « très » devant « excitée », un féminin qui commence par une voyelle : il reste « tout ».'),
     M('a9-esp-403', 4, T, 'Mon télescope et celui de Léa sont les', 'même', 'mêmes', '.', '« Les mêmes » veut dire « pareils » et remplace le nom « télescopes », au pluriel : « même » prend donc un s.'),
-    M('a9-esp-404', 4, T, 'Les trois garçons du club sont', 'tout', 'tous', 'autour du télescope.', '« Tous » remplace ici « les trois garçons », masculin pluriel : on écrit « tous », comme dans « ils sont tous là ».'),
+    M('a9-esp-404', 4, T, 'Les trois garçons du club sont', 'tout', 'tous', 'venus à la nuit des étoiles.', '« Tous » remplace ici « les trois garçons », masculin pluriel : on écrit « tous », comme dans « ils sont tous là ».'),
     M('a9-esp-405', 4, T, 'Pour la nuit des étoiles,', 'tout', 'tout', 'le monde apporte une couverture.', '« Tout » est devant « le monde », masculin singulier : même si on parle de beaucoup de gens, on écrit « tout ».'),
-    M('a9-esp-406', 4, T, 'Les ingénieurs utilisent les', 'même', 'mêmes', 'fusées plusieurs fois : elles reviennent se poser.', 'Ici, « même » veut dire « pareil » et se place devant le nom « fusées », au pluriel : il prend un s.'),
+    M('a9-esp-406', 4, T, 'Certains ingénieurs utilisent les', 'même', 'mêmes', 'fusées plusieurs fois : elles reviennent se poser.', 'Ici, « même » veut dire « pareil » et se place devant le nom « fusées », au pluriel : il prend un s.'),
     M('a9-esp-407', 4, T, 'Ma tante a une', 'tout', 'toute', 'nouvelle lunette pour observer Saturne.', '« Tout » veut dire « très » devant « nouvelle », un féminin qui commence par une consonne : il devient « toute ».'),
     M('a9-esp-408', 4, T, 'Le guide parle à', 'tout', 'tous', 'ceux qui veulent regarder dans le télescope.', '« Tout » est devant « ceux », un petit mot masculin pluriel : il s\'accorde avec lui et devient « tous ».'),
     M('a9-esp-409', 4, T, 'Les deux sœurs astronautes ont la', 'même', 'même', 'passion pour les étoiles.', '« Même » s\'accorde avec le nom « passion », au singulier, et non avec « les deux sœurs » : pas de s.'),
@@ -112,7 +112,7 @@
     R('a10-esp-406', 4, T, 'Les astronomes Inès et Zoé se sont', 'écrire', 'écrit', 'de longues lettres sur leurs découvertes.', 'Elles ont écrit quoi ? « de longues lettres », placé après le verbe : pas d\'accord, écrit.'),
     R('a10-esp-407', 4, T, 'Les deux équipes se sont', 'envoyer', 'envoyé', 'des photos de la comète.', 'Elles ont envoyé quoi ? « des photos », placé après le verbe : le participe ne s\'accorde pas, envoyé.'),
     R('a10-esp-408', 4, T, 'Ce soir-là, ma sœur s\'est', 'rendre', 'rendu', 'compte que la Lune était pleine.', 'Dans « se rendre compte », le mot « compte » suit le verbe : le participe ne s\'accorde pas, rendu.'),
-    R('a10-esp-409', 4, T, 'Les deux astronautes, Anna et Sara, se sont', 'laver', 'lavées', 'avec des serviettes humides.', 'Elles ont lavé qui ? elles-mêmes, représentées par « se », placé avant : on accorde au féminin pluriel, lavées.'),
+    R('a10-esp-409', 4, T, 'Les deux astronautes, Anna et Sara, se sont', 'laver', 'lavées', 'avec des serviettes humides.', 'Elles ont lavé qui ? Elles-mêmes, représentées par « se », placé avant : on accorde au féminin pluriel, lavées.'),
     R('a10-esp-410', 4, T, 'Ce matin-là, deux fusées se sont', 'succéder', 'succédé', 'sur le pas de tir.', 'On succède À quelque chose : « se » veut dire « l\'une à l\'autre ». Le participe ne s\'accorde pas, succédé.')
   ]);
 
@@ -162,13 +162,13 @@
     W('a11-esp-406', 4, T, 'Les astronautes rêvent de faire pousser des', 'chou-fleur', 'choux-fleurs', 'sur Mars.', 'Ce sont des choux qui sont aussi des fleurs : les deux noms s\'accordent, et « chou » prend un x.'),
     W('a11-esp-407', 4, T, 'Une longue sortie dans l\'espace fatigue les', 'avant-bras', 'avant-bras', 'des astronautes.', '« Avant » ne change jamais, et « bras » finit déjà par un s au singulier : des avant-bras.'),
     W('a11-esp-408', 4, T, 'Mes deux', 'grand-oncle', 'grands-oncles', 'sont astronomes amateurs.', '« Grand » est un adjectif et « oncle » un nom : les deux prennent un s après « mes deux ».'),
-    W('a11-esp-409', 4, T, 'Les', 'faire-part', 'faire-part', 'annoncent la conférence de l\'astronaute.', '« Faire-part » est fait du verbe « faire » et du mot « part » : il ne change jamais, des faire-part.'),
+    W('a11-esp-409', 4, T, 'Les', 'faire-part', 'faire-part', 'annoncent la conférence de l\'astronaute.', '« Faire » est un verbe qui ne change pas, et « part » ne se compte pas ici : des faire-part. On admet aussi faire-parts.', { variants: ['faire-parts'] }),
     W('a11-esp-410', 4, T, 'Autrefois, les capsules Apollo étaient repêchées par des', 'porte-avions', 'porte-avions', 'au milieu de l\'océan.', '« Porte-avions » finit déjà par un s au singulier, car il porte plusieurs avions : un porte-avions, des porte-avions.')
   ]);
 
   LettresBank.add('acc-12', [
     // Palier 1 : QCM, toutes les cartes
-    P('a12-esp-101', 1, T, 'Les anneaux de Saturne sont faits de milliards de', 'morceau', 'morceaux', 'de glace.', '« Des milliards de » annoncent le pluriel, et les noms en -eau prennent un x : un morceau, des morceaux.', ['morceau', 'morceaus', 'morceauxs']),
+    P('a12-esp-101', 1, T, 'Les anneaux de Saturne sont faits de milliards de', 'morceau', 'morceaux', 'de glace.', '« Milliards de » annonce beaucoup de morceaux, donc le pluriel, et les noms en -eau prennent un x : un morceau, des morceaux.', ['morceau', 'morceaus', 'morceauxs']),
     A('a12-esp-102', 1, T, 'Uranus est une planète très', 'froid', 'froide', 'et très penchée sur le côté.', 'L\'adjectif parle de « une planète », féminin singulier : on ajoute un e, froide.', ['froid', 'froids', 'froides']),
     V('a12-esp-103', 1, T, 'Chaque soir, mes parents et moi', 'regarder', 'regardons', 'la Lune depuis le balcon.', 'Le sujet « mes parents et moi » veut dire « nous » : au présent, le verbe prend -ons, nous regardons.', ['regardent', 'regarde', 'regardez']),
     E('a12-esp-104', 1, T, 'Les sondes jumelles sont', 'partir', 'parties', 'vers les confins du système solaire.', 'Avec « être », le participe s\'accorde avec le sujet « les sondes jumelles », féminin pluriel : parties.', ['partis', 'partie', 'partir']),
@@ -206,7 +206,7 @@
     // Palier 4 : saisie, pièges mélangés
     H('a12-esp-401', 4, T, 'Ces photos de Jupiter, la sonde Juno les a', 'prendre', 'prises', 'en passant tout près de la planète.', 'La sonde a pris quoi ? « les », mis pour « ces photos », placé avant « a » : on accorde au féminin pluriel.'),
     V('a12-esp-402', 4, T, 'Dans le ciel d\'été', 'briller', 'brillent', 'trois étoiles qui forment un grand triangle.', 'Qui est-ce qui brille ? « trois étoiles », placé après le verbe : sujet pluriel, donc -ent, elles brillent.'),
-    A('a12-esp-403', 4, T, 'Sur les photos, la nébuleuse et le nuage de gaz semblent', 'lumineux', 'lumineux', '.', 'Un nom féminin et un nom masculin ensemble : masculin pluriel. « Lumineux » finit déjà par x et ne change pas.'),
+    A('a12-esp-403', 4, T, 'Sur les photos, la nébuleuse et l\'amas d\'étoiles semblent', 'lumineux', 'lumineux', '.', 'Un nom féminin et un nom masculin ensemble : masculin pluriel. « Lumineux » finit déjà par x et ne change pas.'),
     K('a12-esp-404', 4, T, 'Les deux combinaisons ont des bandes', 'bleu clair', 'bleu clair', 'sur les manches.', '« Bleu clair » est une couleur faite de deux mots : elle ne s\'accorde pas avec « des bandes ».'),
     N('a12-esp-405', 4, T, 'Les astronomes ont déjà repéré plus de', '5 800', 'cinq mille huit cents', 'planètes autour d\'autres étoiles.', '« Mille » ne prend jamais de s. « Cent », multiplié par huit et à la fin du nombre, prend un s.'),
     Z('a12-esp-406', 4, T, 'Après des mois de travail, la fusée est', 'tout', 'toute', 'prête pour le décollage.', '« Tout » veut dire « très » devant « prête », un féminin qui commence par une consonne : il devient « toute ».'),

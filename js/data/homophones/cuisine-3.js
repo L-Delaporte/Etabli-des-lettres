@@ -44,7 +44,7 @@
 
     // Palier 4 : saisie, pièges
     SN('h9-cui-401', 4, T, 'Notre chef adore le safran et', 's\'en', 'sert sans compter dans sa paella.', 'Avec « je », on dirait « je m\'en sers » : « s\'en » devient « m\'en ». Le « sans » qui suit est le contraire de « avec ».'),
-    SN('h9-cui-402', 4, T, 'Mon frère s\'en va au marché', 'sans', 'sa liste de courses.', 'Le contraire serait « avec sa liste » : on écrit « sans ». Plus tôt, « s\'en va » donnerait « je m\'en vais ».'),
+    SN('h9-cui-402', 4, T, 'Mon frère s\'en va au marché', 'sans', 'sa liste de courses.', 'Le contraire serait « avec sa liste » : on écrit « sans ». Au début, « s\'en va » donnerait « je m\'en vais ».'),
     SN('h9-cui-403', 4, T, 'L\'odeur du gâteau au citron, Lucas la', 'sent', 'depuis le jardin.', 'On peut dire « Lucas la sentait depuis le jardin » : c\'est le verbe sentir, même si « la » sépare le sujet « Lucas » du verbe.'),
     SN('h9-cui-404', 4, T, 'La boulangère compte les croissants : il y en a', 'cent', ', pas un de moins !', 'On compte les croissants : il y en a 100. Le « en » est déjà écrit avant : ici, c\'est le nombre « cent ».'),
     DN('h9-cui-405', 4, T, 'Dans le placard, il y a des biscuits, et Noé a hâte', 'd\'en', 'goûter un.', 'On peut dire « hâte de goûter un de ces biscuits » : « d\'en » est suivi du verbe « goûter ». Le premier mot, lui, est « dans ».'),
@@ -97,7 +97,7 @@
     MM('h10-cui-402', 4, T, 'Mais où as-tu rangé', 'mes', 'moules à muffins ?', 'On peut dire « mon moule à muffins » : les moules sont les miens. Le « Mais » du début, lui, est déjà écrit.'),
     MM('h10-cui-403', 4, T, 'La paella est un', 'mets', 'très célèbre en Espagne.', 'Ici, « un mets » est un nom qui veut dire « un plat » : il prend toujours un s, même au singulier.'),
     MM('h10-cui-404', 4, T, 'Papa, qui adore les épices,', 'met', 'du cumin dans la soupe.', 'Le sujet « Papa » est loin, mais on peut dire « Papa mettait du cumin » : c\'est le verbe mettre. On écrit « met ».'),
-    MM('h10-cui-405', 4, T, 'Les cerises, Inès les', 'met', 'dans un bol, mais pas les noyaux.', 'On peut dire « Inès les mettait dans un bol » : c\'est le verbe mettre, avec « elle ». On écrit « met ».'),
+    MM('h10-cui-405', 4, T, 'Les cerises, Inès les', 'met', 'dans un bol, mais elle en garde une pour Papa.', 'On peut dire « Inès les mettait dans un bol » : c\'est le verbe mettre, avec « elle ». On écrit « met ».'),
     PR('h10-cui-406', 4, T, 'Prête à partir, Lucie attend son frère', 'près', 'de la porte du marché.', 'Lucie attend pas loin de la porte : c\'est « près de ». Le « Prête à » du début, lui, veut dire « préparée ».'),
     PR('h10-cui-407', 4, T, 'Le plat de lasagnes, posé près de l\'évier, est', 'prêt', 'à être enfourné.', 'Le plat est préparé à cuire : au féminin, on dirait « la tarte est prête ». C\'est « prêt à ».'),
     PR('h10-cui-408', 4, T, 'Les bocaux de confiture, alignés sur l\'étagère, sont', 'prêts', 'pour la vente.', 'Les bocaux sont préparés : c\'est « prêt », au masculin pluriel comme « les bocaux ». On écrit « prêts ».'),
@@ -109,7 +109,7 @@
     // Palier 1 : QCM quoique / quoi que
     QO('h11-cui-101', 1, T, '', 'Quoique', 'la recette soit longue, nous la préparons avec plaisir.', 'On peut dire « bien que la recette soit longue » : le sens reste le même. On écrit « quoique » en un seul mot.'),
     QO('h11-cui-102', 1, T, 'Le marché reste animé,', 'quoique', 'la pluie tombe depuis le matin.', 'On peut dire « bien que la pluie tombe » : « bien que » marche, on écrit « quoique » en un seul mot.'),
-    QO('h11-cui-103', 1, T, 'Ces chips de légumes sont croustillantes,', 'quoique', 'très peu salées.', 'On peut dire « bien que très peu salées » : le sens reste le même. On écrit « quoique » en un mot.'),
+    QO('h11-cui-103', 1, T, 'Ces chips de légumes sont savoureuses,', 'quoique', 'très peu salées.', 'On peut dire « bien que très peu salées » : le sens reste le même. On écrit « quoique » en un mot.'),
     QO('h11-cui-104', 1, T, 'Mon petit frère adore les épinards,', 'quoique', 'ce soit rare à son âge.', 'On peut dire « bien que ce soit rare à son âge » : « bien que » marche. On écrit « quoique » en un seul mot.'),
     QO('h11-cui-105', 1, T, '', 'Quoique', 'nous soyons pressés, nous prenons le temps de goûter le pain.', 'On peut dire « bien que nous soyons pressés » : le sens reste le même. On écrit « quoique » en un seul mot.'),
     QO('h11-cui-106', 1, T, '', 'Quoi que', 'tu rapportes du marché, nous en ferons une bonne soupe.', 'Le sens est « quelle que soit la chose que tu rapportes » : « bien que tu rapportes » ne veut rien dire ici. En deux mots !'),
@@ -137,7 +137,7 @@
     QO('h11-cui-304', 3, T, 'Mon frère dit toujours merci,', 'quoi que', 'nous lui servions.', 'Le sens est « quelle que soit la chose que nous lui servons » : « bien que » ne veut rien dire ici. On écrit « quoi que ».'),
     QO('h11-cui-305', 3, T, 'Ce gâteau aux carottes est moelleux,', 'quoique', 'sans beurre.', 'On peut dire « bien que sans beurre » : le sens reste le même. On écrit « quoique » en un seul mot.'),
     QL('h11-cui-306', 3, T, 'Nous goûtons', 'quelques', 'fromages de chèvre au marché couvert.', 'Devant le nom pluriel « fromages », il veut dire « un petit nombre de » : on écrit « quelques » en un mot, avec un s.'),
-    QL('h11-cui-307', 3, T, 'Le potager donne', 'quelque', 'chose de bon à chaque saison.', '« quelque chose » s\'écrit en un mot devant « chose », sans s et sans le verbe « être » : on écrit « quelque ».'),
+    QL('h11-cui-307', 3, T, 'Le potager donne', 'quelque', 'chose de bon à chaque saison.', 'Devant le nom « chose », sans le verbe « être » : on écrit « quelque » en un seul mot et sans s, comme dans « quelque chose ».'),
     QL('h11-cui-308', 3, T, 'Ce plat est délicieux,', 'quel que', 'soit le pays d\'où vient la recette.', 'Devant « soit », on écrit en deux mots et on accorde avec « le pays », masculin singulier : « quel que ».'),
     QL('h11-cui-309', 3, T, '', 'Quelle que', 'soit la couleur des poivrons, ils sont bons en salade.', 'Devant « soit », en deux mots, accordé avec « la couleur », un nom féminin singulier : « quelle que ».'),
     QL('h11-cui-310', 3, T, 'Le pâtissier ajoute', 'quelques', 'noisettes grillées sur la crème.', 'Devant le nom pluriel « noisettes », il veut dire « un petit nombre de » : on écrit « quelques », en un mot.'),

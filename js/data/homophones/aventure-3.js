@@ -40,7 +40,7 @@
     DA('h9-ave-307', 3, T, 'Ce sentier est magnifique : nous rêvions', 'd\'en', 'faire le tour depuis longtemps.', 'On peut dire « rêver de faire le tour de cela » : un verbe suit, « faire ». C\'est « de » + « en », donc « d\'en ».'),
     DA('h9-ave-308', 3, T, 'Sur la plage, Jade a trouvé une', 'dent', 'de requin polie par les vagues.', '« Une dent » est un nom : c\'est la dent d\'un requin. On l\'écrit avec un t, comme « dentiste ».'),
     DA('h9-ave-309', 3, T, '', 'Dans', 'une heure, nous atteindrons le col.', '« Dans une heure » dit dans combien de temps on arrivera au col. On écrit « dans ».'),
-    DA('h9-ave-310', 3, T, 'Notre gourde est presque vide : il est temps', 'd\'en', 'remplir une autre à la source.', 'On peut dire « temps de remplir une autre de ces gourdes » : un verbe suit. C\'est « d\'en ».'),
+    DA('h9-ave-310', 3, T, 'Les myrtilles sont mûres : il est temps', 'd\'en', 'cueillir un plein panier.', 'On peut dire « temps de cueillir un panier de ces myrtilles » : un verbe suit, « cueillir ». C\'est « d\'en ».'),
 
     // Palier 4 : pièges
     SA('h9-ave-401', 4, T, 'Le renard a vu nos tentes, et il', 's\'en', 'éloigne sans se presser.', '« Sans » est déjà écrit. Pour le trou, on dirait « je m\'en éloigne » : c\'est « s\'en ».'),
@@ -115,12 +115,12 @@
     QO('h11-ave-106', 1, T, '', 'Quoi que', 'tu trouves dans la grotte, montre-le-moi.', 'Cela veut dire « quelle que soit la chose que tu trouves ». « Bien que tu trouves » n\'a pas de sens : deux mots.'),
     QO('h11-ave-107', 1, T, '', 'Quoi que', 'dise la carte, suivons d\'abord la rivière.', 'Cela veut dire « quelle que soit la chose que dise la carte » : on écrit « quoi que », en deux mots.'),
     QO('h11-ave-108', 1, T, 'Le guide sourit,', 'quoi que', 'nous lui demandions.', 'Cela veut dire « quelle que soit la chose que nous lui demandions » : on écrit « quoi que » en deux mots.'),
-    QO('h11-ave-109', 1, T, '', 'Quoi que', 'tu emportes dans ton sac, n\'oublie pas la gourde.', '« Quelle que soit la chose que tu emportes » : le verbe « emportes » n\'a pas de complément. C\'est « quoi que ».'),
+    QO('h11-ave-109', 1, T, '', 'Quoi que', 'tu emportes dans ton sac, n\'oublie pas la gourde.', 'Cela veut dire « quelle que soit la chose que tu emportes ». « Bien que tu emportes » n\'a pas de sens : deux mots.'),
     QO('h11-ave-110', 1, T, 'Nous serons heureux,', 'quoi que', 'nous découvrions au bout du chemin.', 'Cela veut dire « quelle que soit la chose que nous découvrions » : on écrit « quoi que », en deux mots.'),
 
     // Palier 2 : saisie quelque / quelques / quel que / quelle que
-    QL('h11-ave-201', 2, T, 'Le chien a flairé', 'quelque', 'chose sous le sable.', '« Quelque chose » s\'écrit en un mot, sans s : ce n\'est pas devant le verbe « soit ».'),
-    QL('h11-ave-202', 2, T, 'Le trésor est caché', 'quelque', 'part dans la jungle.', '« Quelque part » veut dire « à un endroit ». Il n\'y a pas de verbe « soit » après : un seul mot, sans s.'),
+    QL('h11-ave-201', 2, T, 'Le chien a flairé', 'quelque', 'chose sous le sable.', 'Dans « quelque chose », « quelque » s\'écrit en un mot et sans s, car il n\'est pas suivi du verbe « soit ».'),
+    QL('h11-ave-202', 2, T, 'Le trésor est caché', 'quelque', 'part dans la jungle.', '« Quelque part » veut dire « à un endroit ». Pas de verbe « soit » après : « quelque » s\'écrit en un seul mot, sans s.'),
     QL('h11-ave-203', 2, T, 'Nous resterons au campement', 'quelque', 'temps avant de repartir.', '« Quelque temps » veut dire « un certain temps ». Devant un nom au singulier, on écrit « quelque », sans s.'),
     QL('h11-ave-204', 2, T, 'Il reste', 'quelques', 'biscuits au fond du sac.', '« Biscuits » est au pluriel, et cela veut dire « un petit nombre » : on écrit « quelques », avec un s.'),
     QL('h11-ave-205', 2, T, 'Dans', 'quelques', 'minutes, le soleil se lèvera sur la montagne.', '« Minutes » est au pluriel : il y en a un petit nombre. Devant un nom pluriel, c\'est « quelques ».'),
@@ -134,11 +134,11 @@
     QO('h11-ave-301', 3, T, 'Ce pont de lianes est solide,', 'quoique', 'très ancien.', 'On peut dire « bien que très ancien » : le test marche. On écrit « quoique » en un seul mot.'),
     QO('h11-ave-302', 3, T, '', 'Quoi que', 'nous trouvions dans le coffre, nous le partagerons.', 'Cela veut dire « quelle que soit la chose que nous trouvions » : on écrit « quoi que » en deux mots.'),
     QO('h11-ave-303', 3, T, 'Les enfants rient,', 'quoique', 'la pluie mouille leurs tentes.', 'On peut dire « bien que la pluie mouille leurs tentes » : ça marche, c\'est « quoique », en un mot.'),
-    QO('h11-ave-304', 3, T, 'Garde ton calme,', 'quoi que', 'tu voies dans la jungle.', '« Quelle que soit la chose que tu voies » : le verbe « voies » n\'a pas de complément, c\'est « quoi que ».'),
+    QO('h11-ave-304', 3, T, 'Garde ton calme,', 'quoi que', 'tu voies dans la jungle.', 'Cela veut dire « quelle que soit la chose que tu voies ». « Bien que tu voies » n\'a pas de sens : on écrit « quoi que ».'),
     QO('h11-ave-305', 3, T, '', 'Quoique', 'la boussole soit vieille, elle indique bien le nord.', 'On peut dire « bien que la boussole soit vieille » : le test marche. On écrit « quoique » en un mot.'),
     QL('h11-ave-306', 3, T, 'Le guide a allumé', 'quelques', 'lanternes autour du campement.', '« Lanternes » est au pluriel : un petit nombre de lanternes. On écrit « quelques », avec un s.'),
     QL('h11-ave-307', 3, T, '', 'Quel que', 'soit le trésor, nous le montrerons au musée.', 'Devant « soit », deux mots. « Le trésor » est masculin singulier : on écrit « quel que », sans e.'),
-    QL('h11-ave-308', 3, T, 'J\'ai vu', 'quelque', 'chose briller au fond de la rivière.', '« Quelque chose » s\'écrit toujours en un mot, sans s. Il n\'y a pas de verbe « soit » ensuite.'),
+    QL('h11-ave-308', 3, T, 'J\'ai vu', 'quelque', 'chose briller au fond de la rivière.', 'Dans « quelque chose », « quelque » s\'écrit toujours en un mot, sans s. Il n\'y a pas de verbe « soit » ensuite.'),
     QL('h11-ave-309', 3, T, 'Nous irons jusqu\'à la grotte,', 'quelle que', 'soit la distance.', '« Soit » suit, donc deux mots. « La distance » est féminin singulier : on accorde, « quelle que ».'),
     QL('h11-ave-310', 3, T, 'Après', 'quelques', 'heures de marche, nous voyons enfin la mer.', '« Heures » est au pluriel : un petit nombre d\'heures. Devant un nom pluriel, on écrit « quelques ».'),
 
@@ -151,7 +151,7 @@
     QL('h11-ave-406', 4, T, 'Cette grotte, quoique sombre, cache', 'quelques', 'cristaux qui brillent.', '« Cristaux » est au pluriel : un petit nombre de cristaux. Le « quoique » d\'avant n\'y change rien : « quelques ».'),
     QL('h11-ave-407', 4, T, 'Le capitaine, quoique fatigué, garde le cap,', 'quel que', 'soit le vent.', '« Soit » suit, donc deux mots, et « le vent » est masculin singulier : « quel que ». « Quoique » est déjà écrit.'),
     QO('h11-ave-408', 4, T, 'Les explorateurs avancent,', 'quoi que', 'leur réserve la forêt.', 'Cela veut dire « quelle que soit la chose que la forêt leur réserve » : on écrit « quoi que », en deux mots.'),
-    QL('h11-ave-409', 4, T, 'Nous dormirons à la belle étoile', 'quelque', 'part entre les deux montagnes.', '« Quelque part » veut dire « à un endroit » : un seul mot, sans s. Il n\'y a pas de verbe « soit ».'),
+    QL('h11-ave-409', 4, T, 'Nous dormirons à la belle étoile', 'quelque', 'part entre les deux montagnes.', '« Quelque part » veut dire « à un endroit ». Il n\'y a pas de « soit » : « quelque » s\'écrit en un mot, sans s.'),
     QO('h11-ave-410', 4, T, 'Le petit radeau, que nous avons construit nous-mêmes, flotte très bien,', 'quoique', 'les vagues soient hautes.', 'Le mot est loin du début. On peut dire « bien que les vagues soient hautes » : on écrit « quoique » en un mot.')
   ]);
 

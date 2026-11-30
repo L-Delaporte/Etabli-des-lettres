@@ -33,7 +33,7 @@
     // Palier 3 : saisie, 5 sans / s'en / sent / cent puis 5 dans / d'en / dent
     SS('h9-esp-301', 3, T, 'Le robot roule sur Mars', 'sans', 'conducteur à bord.', 'Le contraire serait « avec un conducteur » : ce n\'est pas un verbe. On écrit donc « sans ».'),
     SS('h9-esp-302', 3, T, 'La sonde repère un astéroïde et', 's\'en', 'approche doucement.', 'Avec « je », on dirait « je m\'en approche » : c\'est le verbe « s\'approcher ». On écrit donc « s\'en ».'),
-    SS('h9-esp-303', 3, T, 'Le chef de mission', 'sent', 'que tout est prêt pour le départ.', 'On peut dire « le chef de mission sentait que tout est prêt » : c\'est le verbe sentir, donc « sent ».'),
+    SS('h9-esp-303', 3, T, 'Le chef de mission', 'sent', 'que tout est prêt pour le départ.', 'On peut dire « le chef de mission sentait que tout était prêt » : c\'est le verbe sentir, donc « sent ».'),
     SS('h9-esp-304', 3, T, 'Ce soir, nous avons compté près de', 'cent', 'étoiles filantes.', 'On compte les étoiles filantes : près de 100. C\'est le nombre, on écrit « cent ».'),
     SS('h9-esp-305', 3, T, 'On ne peut pas respirer sur la Lune', 'sans', 'scaphandre.', 'On peut dire le contraire : « avec un scaphandre ». Le mot n\'est pas un verbe : on écrit « sans ».'),
     DD('h9-esp-306', 3, T, 'Le télescope est rangé', 'dans', 'une grande caisse en bois.', '« dans » dit où est rangé le télescope : à l\'intérieur de la caisse. Aucun verbe ne suit : c\'est « dans ».'),
@@ -59,7 +59,7 @@
     // Palier 1 : QCM mes / mais / met / mets
     MM('h10-esp-101', 1, T, 'J\'ai rangé', 'mes', 'cartes du ciel et mon télescope.', 'Au singulier, on dirait « ma carte » : ce sont les miennes. Devant ce nom au pluriel, on écrit « mes ».'),
     MM('h10-esp-102', 1, T, '', 'Mes', 'parents m\'emmènent à l\'observatoire samedi.', 'Au singulier, on dirait « mon père » : ce sont les miens. Devant un nom au pluriel, on écrit « mes ».'),
-    MM('h10-esp-103', 1, T, 'Avec', 'mes', 'jumelles, je vois les cratères de la Lune.', 'On dirait « ma paire de jumelles » : ce sont les miennes. Devant un nom au pluriel, c\'est « mes ».'),
+    MM('h10-esp-103', 1, T, 'Avec', 'mes', 'jumelles, je vois les cratères de la Lune.', 'Les jumelles sont à moi, ce sont les miennes, comme « ma lunette ». Devant ce nom au pluriel, c\'est « mes ».'),
     MM('h10-esp-104', 1, T, 'La fusée est prête,', 'mais', 'le vent est trop fort pour décoller.', 'On peut dire « la fusée est prête, pourtant le vent est trop fort » : deux idées s\'opposent, c\'est « mais ».'),
     MM('h10-esp-105', 1, T, 'Vénus est très brillante,', 'mais', 'on ne la voit jamais en pleine nuit.', 'On peut dire « pourtant on ne la voit jamais » : les deux idées s\'opposent. On écrit donc « mais ».'),
     MM('h10-esp-106', 1, T, 'Le Soleil paraît petit,', 'mais', 'il est bien plus grand que la Terre.', 'On peut dire « pourtant il est bien plus grand » : petit et grand s\'opposent. On écrit « mais ».'),
@@ -95,12 +95,12 @@
     // Palier 4 : pièges
     MM('h10-esp-401', 4, T, 'Je', 'mets', 'mes lunettes, mais je ne vois pas encore Saturne.', 'Trois sosies ! Ici, on peut dire « je mettais mes lunettes » : c\'est le verbe mettre, avec « je » : « mets ».'),
     MM('h10-esp-402', 4, T, 'Je mets', 'mes', 'gants, mais il fait encore froid sous les étoiles.', 'Trois sosies ! Ici, on dirait « mon gant » : ce sont les miens. Devant ce nom au pluriel, c\'est « mes ».'),
-    MM('h10-esp-403', 4, T, 'Le ciel est noir,', 'mais', 'je mets mes lunettes pour lire la carte des étoiles.', 'Trois sosies ! Ici, on peut dire « pourtant je mets mes lunettes » : c\'est le mot qui oppose, « mais ».'),
+    MM('h10-esp-403', 4, T, 'Il est tard,', 'mais', 'je mets mes bottes pour aller voir les étoiles filantes.', 'Trois sosies ! Ici, on peut dire « il est tard, pourtant je mets mes bottes » : deux idées s\'opposent, « mais ».'),
     MM('h10-esp-404', 4, T, 'L\'astronaute, après avoir vérifié chaque bouton de son tableau de bord,', 'met', 'son casque.', 'Le verbe est loin de « l\'astronaute » : on peut dire « l\'astronaute mettait son casque ». C\'est « met ».'),
     PR('h10-esp-405', 4, T, 'Les enfants sont assis tout près du télescope : ils sont', 'prêts', 'à observer.', '« tout près » veut dire proche. Mais ici, ils sont préparés : « prêt à », au pluriel. On écrit « prêts ».'),
     PR('h10-esp-406', 4, T, 'Prête à décoller, la fusée attend tout', 'près', 'de la tour de lancement.', 'La fusée est « prête », préparée. Mais ici, elle est proche de la tour : c\'est « près de », sans accord.'),
     PR('h10-esp-407', 4, T, 'Ma cousine, qui adore les planètes et les étoiles, est', 'prête', 'pour la nuit d\'observation.', 'Le mot est loin de « ma cousine », mais c\'est elle qui est préparée. Au féminin, on écrit « prête ».'),
-    PR('h10-esp-408', 4, T, 'Vues de la Terre, ces deux étoiles semblent', 'près', 'l\'une de l\'autre.', 'Les étoiles ne sont pas préparées : elles semblent proches l\'une de l\'autre. C\'est « près », qui ne change pas.'),
+    PR('h10-esp-408', 4, T, 'Vues de la Terre, ces deux étoiles brillent tout', 'près', 'l\'une de l\'autre.', 'Les étoiles ne sont pas préparées : elles sont proches l\'une de l\'autre. C\'est « près », qui ne change pas.'),
     MM('h10-esp-409', 4, T, 'Mes jumelles sont prêtes,', 'mais', 'les nuages cachent encore les étoiles.', '« Mes jumelles » montre ce qui est à moi. Ici, on peut dire « pourtant les nuages cachent » : c\'est « mais ».'),
     PR('h10-esp-410', 4, T, 'Près de la fusée, les astronautes sont', 'prêts', 'pour le décollage.', '« Près de » dit où ils sont. Mais ici, les astronautes sont préparés : au pluriel, on écrit « prêts ».')
   ]);
@@ -108,7 +108,7 @@
   LettresBank.add('homo-11', [
     // Palier 1 : QCM quoique / quoi que
     QU('h11-esp-101', 1, T, 'Nous voyons la Lune,', 'quoique', 'le ciel soit un peu nuageux.', 'On peut dire « bien que le ciel soit nuageux » : ça marche, on écrit donc « quoique » en un seul mot.'),
-    QU('h11-esp-102', 1, T, 'La Lune brille beaucoup,', 'quoique', 'sa lumière vienne du Soleil.', 'On peut dire « bien que sa lumière vienne du Soleil » : ça marche, c\'est « quoique » en un mot.'),
+    QU('h11-esp-102', 1, T, 'La Lune brille beaucoup,', 'quoique', 'sa lumière ne soit qu\'un reflet du Soleil.', 'On peut dire « bien que sa lumière ne soit qu\'un reflet » : ça marche, c\'est « quoique » en un mot.'),
     QU('h11-esp-103', 1, T, '', 'Quoique', 'la station spatiale soit loin, on la voit à l\'œil nu.', 'On peut dire « bien que la station soit loin » : ça marche, on écrit « quoique » en un seul mot.'),
     QU('h11-esp-104', 1, T, 'Le télescope est lourd,', 'quoique', 'mon père le porte facilement.', 'On peut dire « bien que mon père le porte facilement » : ça marche, c\'est « quoique » en un mot.'),
     QU('h11-esp-105', 1, T, 'Mon frère reste dehors,', 'quoique', 'la nuit soit fraîche.', 'On peut dire « bien que la nuit soit fraîche » : ça marche, on écrit donc « quoique » en un mot.'),
@@ -146,7 +146,7 @@
     QL('h11-esp-401', 4, T, 'Quoique la nuit soit froide, nous resterons dehors', 'quel que', 'soit le vent.', 'Devant « soit », on écrit en deux mots, accordé avec « le vent », masculin singulier : « quel que ».'),
     QL('h11-esp-402', 4, T, '', 'Quelques', 'étoiles brillent, quoique le ciel soit voilé.', 'Devant le nom « étoiles », au pluriel, on écrit « quelques » en un mot. « Soit » arrive plus loin, après « quoique ».'),
     QU('h11-esp-403', 4, T, 'Quelle que soit la saison, on voit des étoiles,', 'quoique', 'les nuits d\'été soient plus courtes.', 'On peut dire « bien que les nuits d\'été soient plus courtes » : ça marche, c\'est « quoique » en un mot.'),
-    QU('h11-esp-404', 4, T, '', 'Quoi que', 'te racontent les astronomes du club, vérifie dans ton livre.', 'Cela veut dire « n\'importe quelle chose que te racontent les astronomes ». « Bien que » ne marche pas : en deux mots.'),
+    QU('h11-esp-404', 4, T, '', 'Quoi que', 'te racontent les astronomes du club, note-le dans ton carnet.', 'Cela veut dire « n\'importe quelle chose que te racontent les astronomes ». « Bien que » ne marche pas : en deux mots.'),
     QU('h11-esp-405', 4, T, 'Les quelques nuages du soir disparaissent,', 'quoique', 'le vent soit faible.', 'On peut dire « bien que le vent soit faible » : ça marche. Comme « quelques », on écrit « quoique » en un mot.'),
     QL('h11-esp-406', 4, T, 'Mon cousin observe le ciel chaque nuit,', 'quelle que', 'soit l\'heure.', 'Devant « soit », on écrit en deux mots, accordé avec « l\'heure », un nom féminin singulier : « quelle que ».'),
     QL('h11-esp-407', 4, T, 'Les astronautes, après leur long voyage autour de la Terre, se reposent', 'quelques', 'jours.', 'Le mot est loin du début, mais il est devant le nom « jours », au pluriel : on écrit « quelques ».'),
@@ -182,7 +182,7 @@
     ZV('h12-esp-110', 1, T, 'Ce soir, nous voyons', 'peu', 'de nuages : parfait pour observer !', 'Cela veut dire « pas beaucoup de nuages » : « nous voyons pouvait » n\'a pas de sens. On écrit « peu ».'),
 
     // Palier 2
-    ZK('h12-esp-201', 2, T, 'L\'astronaute montre', 'ses', 'photos et son carnet de bord.', 'Au singulier, on dirait « sa photo », comme « son carnet » : ce sont les siennes. On écrit donc « ses ».'),
+    ZK('h12-esp-201', 2, T, 'L\'astronaute montre', 'ses', 'propres photos de la Terre à la classe.', 'Au singulier, on dirait « sa propre photo » : ce sont les siennes, à lui. On écrit donc « ses ».'),
     ZT('h12-esp-202', 2, T, 'La sonde', 's\'est', 'approchée de la comète.', 'Avec « je », on dirait « je me suis approché » : c\'est le verbe « s\'approcher ». On écrit « s\'est ».'),
     ZQ('h12-esp-203', 2, T, '', 'Quand', 'la nuit tombe, les étoiles apparaissent une à une.', 'On peut dire « lorsque la nuit tombe » : ça marche, cela parle du moment. On écrit « quand », avec un d.'),
     ZY('h12-esp-204', 2, T, '', 'Quelle', 'magnifique comète dans le ciel de ce soir !', 'On s\'exclame sur « comète », un nom féminin singulier. On ne peut pas dire « qu\'il comète » : c\'est « quelle ».'),
@@ -215,6 +215,6 @@
     ZH('h12-esp-407', 4, T, 'Mon frère veut devenir astronaute,', 'quel que', 'soit le travail à faire.', 'Devant « soit », on écrit en deux mots, accordé avec « le travail », masculin singulier : « quel que ».'),
     ZM('h12-esp-408', 4, T, 'Le vaisseau fait le tour de la Lune, puis', 's\'en', 'éloigne pour rentrer.', 'Avec « je », on dirait « je m\'en éloigne » : c\'est le verbe « s\'éloigner ». On écrit donc « s\'en ».'),
     ZD('h12-esp-409', 4, T, 'Il est facile de voir la Lune, mais il est plus difficile', 'd\'en', 'photographier les cratères.', 'On peut dire « difficile de photographier les cratères de la Lune » : « de » + « en », devant un verbe.'),
-    ZB('h12-esp-410', 4, T, 'Tu', 'mets', 'mes jumelles, mais tu me les rends après l\'éclipse.', 'Trois sosies ! Ici, on peut dire « tu mettais mes jumelles » : c\'est le verbe mettre, avec « tu » : « mets ».')
+    ZB('h12-esp-410', 4, T, 'Tu', 'mets', 'mes jumelles dans ton sac, mais tu me les rendras après l\'éclipse.', 'Trois sosies ! Ici, on peut dire « tu mettais mes jumelles » : c\'est le verbe mettre, avec « tu » : « mets ».')
   ]);
 })();

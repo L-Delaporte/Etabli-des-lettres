@@ -23,7 +23,7 @@
     DN('h9-spo-202', 2, T, 'La finale du tournoi de judo aura lieu', 'dans', 'deux semaines.', 'Le mot indique dans combien de temps aura lieu la finale. Il n\'est pas suivi d\'un verbe : c\'est « dans ».'),
     DN('h9-spo-203', 2, T, '', 'Dans', 'le vestiaire, chaque joueuse range son maillot.', 'On dit où les joueuses rangent leur maillot : à l\'intérieur du vestiaire. On écrit « dans ».'),
     DN('h9-spo-204', 2, T, 'Au coup de sifflet, le nageur plonge', 'dans', 'le grand bassin.', 'On dit où plonge le nageur : à l\'intérieur du bassin. Aucun verbe ne suit le mot : c\'est « dans ».'),
-    DN('h9-spo-205', 2, T, 'Les médailles brillent tant que les gymnastes rêvent', 'd\'en', 'gagner une.', 'On peut dire « rêvent de gagner une de ces médailles » : « d\'en » est suivi du verbe « gagner ». On écrit « d\'en ».'),
+    DN('h9-spo-205', 2, T, 'Les médailles brillent si fort que les gymnastes rêvent', 'd\'en', 'gagner une.', 'On peut dire « rêvent de gagner une de ces médailles » : « d\'en » est suivi du verbe « gagner ». On écrit « d\'en ».'),
     DN('h9-spo-206', 2, T, 'Tom adore le ski : il ne se lasse jamais', 'd\'en', 'faire.', 'On peut dire « il ne se lasse jamais de faire du ski » : « d\'en » est suivi du verbe « faire ». C\'est « d\'en ».'),
     DN('h9-spo-207', 2, T, 'Le club a reçu de nouveaux ballons, et l\'entraîneur vient', 'd\'en', 'gonfler trois.', 'On peut dire « vient de gonfler trois de ces ballons » : « d\'en » est suivi du verbe « gonfler ». On écrit « d\'en ».'),
     DN('h9-spo-208', 2, T, 'Les pommes du goûter sont pour l\'équipe : chacun a le droit', 'd\'en', 'prendre une.', 'On peut dire « le droit de prendre une de ces pommes » : « d\'en » est suivi du verbe « prendre ». C\'est « d\'en ».'),
@@ -51,8 +51,8 @@
     SN('h9-spo-406', 4, T, 'Le basketteur a déjà marqué plus de', 'cent', 'paniers sans jamais s\'en lasser.', 'On compte les paniers : plus de 100. C\'est le nombre « cent », même si « sans » et « s\'en » suivent.'),
     DN('h9-spo-407', 4, T, 'Dans son sac, la nageuse a trois bonnets ; elle vient', 'd\'en', 'prêter un à son amie.', 'On peut dire « elle vient de prêter un de ces bonnets » : « d\'en » est suivi du verbe « prêter ». On écrit « d\'en ».'),
     SN('h9-spo-408', 4, T, 'La grimpeuse serre une prise', 'sans', 'trembler, puis s\'en sert pour monter.', 'Elle serre la prise et ne tremble pas : « sans » veut dire « en ne… pas ». Plus loin, « s\'en sert » est le verbe.'),
-    SN('h9-spo-409', 4, T, 'Le ballon file vers les tribunes, et un supporter', 's\'en', 'saisit sans hésiter.', 'Avec « je », on dirait « je m\'en saisis » : « s\'en » devient « m\'en ». Le « sans » qui suit veut dire « pas avec ».'),
-    DN('h9-spo-410', 4, T, 'Le petit skieur sent bouger une', 'dent', 'de lait dans sa bouche.', 'On peut dire « une dent de lait » : c\'est un nom. Le « dans » qui suit dit où elle est : le trou, c\'est « dent ».')
+    SN('h9-spo-409', 4, T, 'Le ballon file vers les tribunes, et un supporter', 's\'en', 'saisit sans hésiter.', 'Avec « je », on dirait « je m\'en saisis » : « s\'en » devient « m\'en ». Le « sans » qui suit veut dire « en ne… pas ».'),
+    DN('h9-spo-410', 4, T, 'Le petit skieur sent bouger une', 'dent', 'de lait dans sa bouche.', 'On peut dire « une dent de lait » : c\'est un nom. Le « dans » qui suit dit où elle est. Le mot à trouver est donc « dent ».')
   ]);
 
   LettresBank.add('homo-10', [
@@ -109,7 +109,7 @@
     // Palier 1 : QCM quoique / quoi que
     QO('h11-spo-101', 1, T, '', 'Quoique', 'la piste soit glacée, les skieurs descendent avec prudence.', 'On peut dire « bien que la piste soit glacée » : le sens reste le même. On écrit « quoique » en un seul mot.'),
     QO('h11-spo-102', 1, T, 'Le club s\'entraîne dehors,', 'quoique', 'le vent souffle fort.', 'On peut dire « bien que le vent souffle fort » : ça marche, on écrit « quoique » en un seul mot.'),
-    QO('h11-spo-103', 1, T, 'Hugo adore le judo,', 'quoique', 'Hugo soit le plus jeune du cours.', 'On peut dire « bien que Hugo soit le plus jeune » : « bien que » marche, on écrit « quoique » en un seul mot.'),
+    QO('h11-spo-103', 1, T, 'Hugo adore le judo,', 'quoique', 'le cours soit difficile.', 'On peut dire « bien que le cours soit difficile » : « bien que » marche, on écrit « quoique » en un seul mot.'),
     QO('h11-spo-104', 1, T, 'Notre équipe joue bien,', 'quoique', 'deux joueurs soient absents.', 'On peut dire « bien que deux joueurs soient absents » : le sens reste le même. On écrit « quoique » en un mot.'),
     QO('h11-spo-105', 1, T, 'La nageuse sourit,', 'quoique', 'l\'eau du bassin soit un peu froide.', 'On peut dire « bien que l\'eau soit un peu froide » : « bien que » marche, c\'est « quoique » en un seul mot.'),
     QO('h11-spo-106', 1, T, '', 'Quoi que', 'tu choisisses, le basket ou le vélo, tu vas t\'amuser.', 'Le sens est « quelle que soit la chose que tu choisis » : « bien que tu choisisses » ne veut rien dire ici. En deux mots !'),
@@ -214,7 +214,7 @@
     LA('h12-spo-406', 4, T, 'La raquette ? Ma sœur', 'l\'a', 'laissée là, près du filet.', 'On peut dire « ma sœur l\'avait laissée » : c\'est « l\' » + avoir. On écrit « l\'a », et plus loin « là » est un lieu.'),
     ZPT('h12-spo-407', 4, T, 'Pour son âge, ce coureur est', 'plutôt', 'rapide.', 'On ne peut pas dire « plus tard rapide » : le mot veut dire « assez ». On écrit « plutôt » en un seul mot.'),
     ZQQ('h12-spo-408', 4, T, 'En été, le cycliste ne roule', 'qu\'en', 'montagne.', 'C\'est « ne… que » + « en » : il roule seulement en montagne. « Lorsque » ne marche pas : on écrit « qu\'en ».'),
-    ZNY('h12-spo-409', 4, T, 'Le jour de la course, il n\'y a', 'ni', 'vent ni pluie.', 'On refuse deux choses : ni vent, ni pluie. On ne peut pas ajouter « là » ici : on écrit « ni ».'),
+    ZNY('h12-spo-409', 4, T, 'Le jour de la course, il n\'y a', 'ni', 'vent ni pluie.', 'Il n\'y a pas de vent et pas de pluie : « ni… ni » relie deux choses absentes. « Là » ne marche pas ici : on écrit « ni ».'),
     ZQO('h12-spo-410', 4, T, '', 'Quoi que', 'disent les autres, je crois en notre équipe.', 'Le sens est « quelle que soit la chose que disent les autres » : « bien que » ne marche pas. En deux mots !')
   ]);
 })();

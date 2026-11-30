@@ -86,7 +86,7 @@
     R('a10-inv-303', 3, T, 'Les étudiantes qui se sont', 'présenter', 'présentées', 'au concours ont gagné un prix.', '« Qui » remplace « les étudiantes », féminin pluriel : le participe s\'accorde avec elles, présentées.'),
     R('a10-inv-304', 3, T, 'Dans l\'atelier, les petites roues dentées se sont', 'mettre', 'mises', 'à grincer.', 'Le sujet « les petites roues dentées » est féminin pluriel : le participe « mis » devient « mises ».'),
     R('a10-inv-305', 3, T, 'Ada Lovelace s\'est', 'passionner', 'passionnée', 'très tôt pour les mathématiques.', 'Le sujet « Ada Lovelace » est féminin singulier : le participe s\'accorde et prend un e, passionnée.'),
-    R('a10-inv-306', 3, T, 'Le 17 décembre 1903, les frères Wright se sont', 'envoler', 'envolés', 'à bord de leur avion.', 'Le sujet « les frères Wright » est masculin pluriel : le participe s\'accorde et prend un s, envolés.'),
+    R('a10-inv-306', 3, T, 'Le 17 décembre 1903, les frères Wright se sont', 'envoler', 'envolés', 'tour à tour à bord de leur avion.', 'Le sujet « les frères Wright » est masculin pluriel : le participe s\'accorde et prend un s, envolés.'),
     R('a10-inv-307', 3, T, 'Nous, les filles de l\'équipe, nous nous sommes', 'entraîner', 'entraînées', 'pour la course de robots.', '« Nous » désigne « les filles de l\'équipe », féminin pluriel : le participe prend -es, entraînées.'),
     R('a10-inv-308', 3, T, 'Les métiers à tisser de Jacquard se sont', 'répandre', 'répandus', 'dans les ateliers de Lyon.', 'Le sujet est « les métiers à tisser », masculin pluriel : le participe « répandu » prend un s.'),
     R('a10-inv-309', 3, T, 'Louis Braille s\'est', 'inspirer', 'inspiré', 'd\'une écriture de nuit pour créer son alphabet.', 'Le sujet « Louis Braille » est masculin singulier : le participe reste « inspiré », sans e ni s.'),
@@ -127,7 +127,7 @@
     Z('a11-inv-206', 2, T, 'Les', 'garde-boue', 'garde-boue', 'de mon vélo protègent mon pantalon.', '« Garde » est ici un verbe qui ne change pas ; ils gardent de la boue : garde-boue reste tel quel.', { variants: ['garde-boues'] }),
     Z('a11-inv-207', 2, T, 'Mes deux', 'grand-père', 'grands-pères', 'collectionnent les vieilles radios.', '« Grand » est un adjectif et « père » un nom : les deux prennent un s au pluriel, grands-pères.'),
     Z('a11-inv-208', 2, T, 'Ce coffret contient des', 'casse-tête', 'casse-tête', 'en bois et en métal.', '« Casse » est un verbe et ne change pas ; on se casse la tête : casse-tête reste tel quel.', { variants: ['casse-têtes'] }),
-    Z('a11-inv-209', 2, T, 'Les', 'pare-brise', 'pare-brise', 'des voitures sont en verre feuilleté.', '« Pare » est un verbe et ne change pas ; ils parent la brise : pare-brise reste tel quel.', { variants: ['pare-brises'] }),
+    Z('a11-inv-209', 2, T, 'Les', 'pare-brise', 'pare-brise', 'des voitures sont en verre feuilleté.', '« Pare » est un verbe et ne change pas ; ils protègent du vent : pare-brise reste tel quel.', { variants: ['pare-brises'] }),
     Z('a11-inv-210', 2, T, 'Les', 'avion-cargo', 'avions-cargos', 'transportent des satellites jusqu\'aux bases de lancement.', '« Avion » et « cargo » sont deux noms : chacun prend la marque du pluriel, avions-cargos.'),
 
     // Palier 3 : saisie, petit mot + nom, nom + complément
@@ -138,7 +138,7 @@
     Z('a11-inv-305', 3, T, 'Le salon présente des', 'porte-monnaie', 'porte-monnaie', 'qui se rechargent au soleil.', '« Porte » est un verbe qui ne change pas ; ils portent la monnaie : porte-monnaie reste tel quel.', { variants: ['porte-monnaies', 'portemonnaies'] }),
     Z('a11-inv-306', 3, T, 'Les', 'wagon-restaurant', 'wagons-restaurants', 'de l\'Orient-Express étaient célèbres.', '« Wagon » et « restaurant » sont deux noms : chacun prend un s au pluriel, wagons-restaurants.'),
     Z('a11-inv-307', 3, T, 'Ces', 'garde-manger', 'garde-manger', 'gardaient la nourriture au frais avant les réfrigérateurs.', '« Garde » est un verbe qui ne change pas, et « manger » aussi : garde-manger reste tel quel.', { variants: ['garde-mangers'] }),
-    Z('a11-inv-308', 3, T, 'Les', 'abat-jour', 'abat-jour', 'adoucissent la lumière des ampoules.', '« Abat » est un verbe qui ne change pas ; ils abattent le jour : abat-jour reste tel quel.', { variants: ['abat-jours'] }),
+    Z('a11-inv-308', 3, T, 'Les', 'abat-jour', 'abat-jour', 'adoucissent la lumière des ampoules.', '« Abat » est un verbe qui ne change pas ; ils rabattent la lumière : abat-jour reste tel quel.', { variants: ['abat-jours'] }),
     Z('a11-inv-309', 3, T, 'Les', 'bateau-mouche', 'bateaux-mouches', 'doivent leur nom à un quartier de Lyon.', '« Bateau » et « mouche » sont deux noms : les deux varient, et « bateau » prend un x.'),
     Z('a11-inv-310', 3, T, 'Les ingénieurs étudient le vol des', 'oiseau-mouche', 'oiseaux-mouches', 'pour créer de petits drones.', '« Oiseau » et « mouche » sont deux noms : les deux varient, et « oiseau » prend un x.'),
 
@@ -208,7 +208,7 @@
     // Palier 4 : saisie, pièges mélangés
     H('a12-inv-401', 4, T, 'Les automates que Jacques de Vaucanson a', 'construire', 'construits', 'émerveillaient les visiteurs.', 'Il a construit quoi ? « que », c\'est-à-dire « les automates », placé avant : accord au masculin pluriel.'),
     V('a12-inv-402', 4, T, 'Dans les ateliers de l\'imprimerie', 'travailler', 'travaillent', 'des typographes très habiles.', 'Le sujet est placé après le verbe : qui travaille ? « des typographes », au pluriel, donc -ent.'),
-    N('a12-inv-403', 4, T, 'La Bible de Gutenberg compte environ', '1 280', 'mille deux cent quatre-vingts', 'pages.', '« Cent » est suivi d\'autres nombres, pas de s ; « vingt » est multiplié et termine le nombre : -s.'),
+    N('a12-inv-403', 4, T, 'La Bible de Gutenberg compte environ', '1 280', 'mille deux cent quatre-vingts', 'pages.', '« Cent » est suivi d\'autres nombres, pas de s ; « vingt » est multiplié et termine le nombre : -s.', { variants: ['douze cent quatre-vingts', 'douze-cent-quatre-vingts'] }),
     M2('a12-inv-404', 4, T, 'L\'inventrice est', 'tout', 'toute', 'surprise par le succès de sa machine.', '« Surprise » est féminin et commence par une consonne : devant lui, « tout » (très) devient « toute ».'),
     R2('a12-inv-405', 4, T, 'Les deux savantes se sont', 'poser', 'posé', 'beaucoup de questions.', 'Elles ont posé quoi ? « beaucoup de questions », placé après le verbe : le participe ne s\'accorde pas.'),
     Z2('a12-inv-406', 4, T, 'Mes deux', 'grand-oncle', 'grands-oncles', 'réparaient des horloges.', '« Grand » est un adjectif et « oncle » un nom : les deux prennent un s au pluriel, grands-oncles.'),

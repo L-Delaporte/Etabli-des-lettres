@@ -19,10 +19,10 @@
 
   LettresBank.add('conj-9', [
     // Palier 1 : QCM, l'auxiliaire à l'imparfait
-    Q('c9-spo-101', 1, T, 'Quand je suis arrivé au stade, le match', B, 'avait', 'déjà commencé.', '« Quand je suis arrivé » : le match a commencé avant, c\'est le plus-que-parfait. « Commencer » prend avoir, à l\'imparfait : il avait.', ['était', 'étais', 'avais']),
+    Q('c9-spo-101', 1, T, 'Quand je suis arrivé au stade, l\'arbitre', B, 'avait', 'déjà sifflé le coup d\'envoi.', '« Quand je suis arrivé » : l\'arbitre a sifflé avant, c\'est le plus-que-parfait. « Siffler » prend avoir, à l\'imparfait : il avait.', ['était', 'étais', 'avais']),
     Q('c9-spo-102', 1, T, 'Lorsque nous sommes entrés dans la piscine, les nageurs', B, 'étaient', 'déjà partis pour leur relais.', 'Les nageurs sont partis avant notre arrivée : plus-que-parfait. « Partir » est un verbe de mouvement : être, à l\'imparfait, ils étaient.', ['avaient', 'avais', 'était']),
     Q('c9-spo-103', 1, T, 'Ton vélo roulait bien, car la veille, tu', B, 'avais', 'gonflé ses pneus.', '« La veille » : tu as gonflé les pneus avant, c\'est le plus-que-parfait. « Gonfler » prend avoir, à l\'imparfait : tu avais.', ['étais', 'était', 'avait']),
-    Q('c9-spo-104', 1, T, 'Quand l\'entraîneur est arrivé, nous', B, 'avions', 'déjà enfilé nos kimonos de judo.', '« Quand l\'entraîneur est arrivé » : nous nous étions habillés avant. « Enfiler » prend avoir, à l\'imparfait : nous avions.', ['étions', 'étais', 'aviez']),
+    Q('c9-spo-104', 1, T, 'Quand l\'entraîneur est arrivé, nous', B, 'avions', 'déjà enfilé nos kimonos de judo.', '« Quand l\'entraîneur est arrivé » : nous avons enfilé nos kimonos avant. « Enfiler » prend avoir, à l\'imparfait : nous avions.', ['étions', 'étais', 'aviez']),
     Q('c9-spo-105', 1, T, 'Ma sœur était fière : la semaine précédente, elle', B, 'avait', 'gagné sa première médaille de natation.', '« La semaine précédente » : action faite avant un autre moment passé, c\'est le plus-que-parfait. « Gagner » prend avoir : elle avait.', ['était', 'étais', 'avaient']),
     Q('c9-spo-106', 1, T, 'Quand nous avons rejoint le sommet, les skieuses', B, 'étaient', 'arrivées depuis dix minutes.', 'Les skieuses sont arrivées avant nous : plus-que-parfait. « Arriver » est un verbe de mouvement : être, à l\'imparfait, elles étaient.', ['avaient', 'avais', 'étions']),
     Q('c9-spo-107', 1, T, 'Tu étais essoufflé, car tu', B, 'avais', 'couru trois kilomètres sans pause.', 'Tu as couru avant d\'être essoufflé : c\'est le plus-que-parfait. « Courir » prend avoir, à l\'imparfait avec « tu » : tu avais.', ['étais', 'était', 'avait']),
@@ -38,7 +38,7 @@
     Q('c9-spo-205', 2, T, 'Quand le soleil s\'est couché, les cyclistes', B, 'étaient', 'déjà rentrés de leur longue balade.', '« Déjà » montre que les cyclistes sont rentrés avant le coucher du soleil. « Rentrer » prend être : ils étaient rentrés.'),
     Q('c9-spo-206', 2, T, 'Tu skiais facilement sur la piste rouge, car tu', B, 'avais', 'pris des cours l\'hiver précédent.', '« L\'hiver précédent » : les cours ont eu lieu avant, c\'est le plus-que-parfait. « Prendre » prend avoir : tu avais pris.'),
     Q('c9-spo-207', 2, T, 'Quand les joueurs sont entrés, les supporters', B, 'avaient', 'déjà déployé une immense banderole.', 'La banderole était là avant l\'entrée des joueurs : plus-que-parfait. « Déployer » prend avoir, avec « ils » : avaient.'),
-    Q('c9-spo-208', 2, T, 'Après la course, Lina a raconté qu\'elle', B, 'était', 'montée sur le podium pour la première fois.', 'Lina est montée sur le podium avant de le raconter : plus-que-parfait. « Monter » sans complément prend être : elle était.'),
+    Q('c9-spo-208', 2, T, 'Après la course, Lina a raconté qu\'elle', B, 'était', 'montée sur le podium pour la première fois.', 'Lina est montée sur le podium avant de le raconter : plus-que-parfait. « Monter » sans complément direct prend être : elle était.'),
     Q('c9-spo-209', 2, T, 'Je connaissais bien le parcours, car j\'y', B, 'étais', 'venu courir l\'année précédente.', '« L\'année précédente » : action passée avant une autre, c\'est le plus-que-parfait. « Venir » prend être : j\'étais venu.'),
     Q('c9-spo-210', 2, T, 'Quand l\'arbitre a sifflé la mi-temps, nous', B, 'étions', 'restés concentrés pendant toute la première période.', 'Nous sommes restés concentrés avant le coup de sifflet : plus-que-parfait. « Rester » prend être : nous étions restés.'),
 
@@ -46,7 +46,7 @@
     Q('c9-spo-301', 3, T, 'Quand le match a commencé, les joueuses s\'', B, 'étaient', 'échauffées pendant vingt minutes.', 'Les verbes en « se » prennent toujours être : elles s\'étaient échauffées, avant le début du match. Imparfait avec « elles » : -aient.'),
     Q('c9-spo-302', 3, T, 'Le jour du marathon, je me sentais prêt, car je m\'', B, 'étais', 'entraîné pendant six mois.', '« S\'entraîner » est un verbe en « se » : il prend être. L\'entraînement a eu lieu avant le marathon : je m\'étais entraîné.'),
     Q('c9-spo-303', 3, T, 'Les judokas, qui', B, 'avaient', 'salué leur professeur, attendaient le début du combat.', 'Le salut a eu lieu avant l\'attente : plus-que-parfait. « Qui » remplace « les judokas » : « saluer » prend avoir, ils avaient.'),
-    Q('c9-spo-304', 3, T, 'Lorsque leurs parents sont arrivés à la gare, Inès et Chloé', B, 'étaient', 'déjà descendues du train.', 'Elles sont descendues avant l\'arrivée des parents. « Descendre » sans complément prend être : elles étaient descendues.'),
+    Q('c9-spo-304', 3, T, 'Lorsque leurs parents sont arrivés à la gare, Inès et Chloé', B, 'étaient', 'déjà descendues du train.', 'Elles sont descendues avant l\'arrivée des parents. « Descendre » sans complément direct prend être : elles étaient descendues.'),
     Q('c9-spo-305', 3, T, 'Toute l\'équipe souriait : quelques minutes plus tôt, nous', B, 'avions', 'gagné la finale.', '« Quelques minutes plus tôt » : action passée avant une autre, c\'est le plus-que-parfait. « Gagner » prend avoir : nous avions.'),
     Q('c9-spo-306', 3, T, 'Vous étiez épuisés mais heureux : vous', B, 'aviez', 'grimpé jusqu\'au sommet de la voie.', 'Vous avez grimpé avant d\'être épuisés : plus-que-parfait. « Grimper » prend avoir, à l\'imparfait avec « vous » : aviez.'),
     Q('c9-spo-307', 3, T, 'Le vélo de Hugo roulait sans bruit, car son père', B, 'avait', 'nettoyé la chaîne la veille.', '« La veille » : le nettoyage a eu lieu avant, c\'est le plus-que-parfait. Le sujet est « son père » : il avait nettoyé.'),
@@ -57,7 +57,7 @@
     // Palier 4 : saisie, pièges sur le choix de l'auxiliaire
     Q('c9-spo-401', 4, T, 'Quand nous sommes arrivés, le gardien', B, 'avait', 'déjà sorti les ballons du filet.', '« Sortir » suivi d\'un complément (les ballons) prend avoir : il avait sorti. L\'action a eu lieu avant notre arrivée.'),
     Q('c9-spo-402', 4, T, 'Quand la nuit est tombée, les grimpeurs', B, 'avaient', 'descendu leurs cordes au pied de la falaise.', '« Descendre » suivi d\'un complément (leurs cordes) prend avoir, sans accord : ils avaient descendu, avant la nuit.'),
-    Q('c9-spo-403', 4, T, 'Lorsque le directeur du club est arrivé, Manon et Zoé', B, 'étaient', 'descendues du mur d\'escalade.', '« Descendre » sans complément prend être, et le participe s\'accorde : elles étaient descendues, avant l\'arrivée du directeur.'),
+    Q('c9-spo-403', 4, T, 'Lorsque le directeur du club est arrivé, Manon et Zoé', B, 'étaient', 'descendues du mur d\'escalade.', '« Descendre » sans complément direct prend être, et le participe s\'accorde : elles étaient descendues, avant le directeur.'),
     Q('c9-spo-404', 4, T, 'Avant la compétition, nous nous', B, 'étions', 'promis de rester calmes, et nous avons réussi.', '« Se promettre » est un verbe en « se » : être. La promesse précède la réussite : nous nous étions promis.'),
     Q('c9-spo-405', 4, T, 'Quand la saison s\'est terminée, les nageurs de mon club', B, 'avaient', 'battu trois records régionaux.', 'Le sujet est « les nageurs », loin du verbe : avec « ils », avaient. Les records ont été battus avant la fin de la saison.'),
     Q('c9-spo-406', 4, T, 'Ma cousine est arrivée en avance au stade, car elle', B, 'était', 'passée par le raccourci du parc.', '« Passer par » sans complément direct prend être : elle était passée. Elle est passée par le parc avant d\'arriver.'),
@@ -100,7 +100,7 @@
     J('c10-spo-305', 3, T, 'Je voudrais que tu', 'faire', 'fasses', 'partie de notre équipe de football.', 'Après « je voudrais que », on emploie le subjonctif. « Faire » devient « fass- » : que tu fasses, avec -es.'),
     J('c10-spo-306', 3, T, 'Il faut que vous', 'tenir', 'teniez', 'la corde à deux mains pendant l\'escalade.', 'Après « il faut que », c\'est le subjonctif. Avec « vous », le radical est « ten- », puis -iez : que vous teniez.'),
     J('c10-spo-307', 3, T, 'Il est temps que les skieurs', 'revenir', 'reviennent', 'au chalet pour le goûter.', 'Après « il est temps que », on emploie le subjonctif. « Revenir » fait « revienn- » : qu\'ils reviennent.'),
-    J('c10-spo-308', 3, T, 'Le maître nageur veut que nous', 'nager', 'nagions', 'le long de la ligne d\'eau.', 'Après « veut que », c\'est le subjonctif. Avec « nous », -ions, sans e après le g : que nous nagions.'),
+    J('c10-spo-308', 3, T, 'Le maître-nageur veut que nous', 'nager', 'nagions', 'le long de la ligne d\'eau.', 'Après « veut que », c\'est le subjonctif. Avec « nous », -ions, sans e après le g : que nous nagions.'),
     J('c10-spo-309', 3, T, 'Il faut que l\'arbitre', 'connaître', 'connaisse', 'les règles du basket par cœur.', 'Après « il faut que », on emploie le subjonctif. « Connaître » fait « connaiss- » : qu\'il connaisse, avec -e.'),
     J('c10-spo-310', 3, T, 'Mes parents veulent que j\'', 'apprendre', 'apprenne', 'le ski de fond cet hiver.', 'Après « veulent que », c\'est le subjonctif. « Apprendre » fait « apprenn- » : que j\'apprenne, avec -e.'),
 
@@ -202,7 +202,7 @@
     C('c12-spo-307', 3, T, 'Hier après-midi, les skieuses sont', 'descendre', 'descendues', 'jusqu\'au village.', 'Avec l\'auxiliaire être, le participe s\'accorde avec le sujet : « les skieuses », féminin pluriel, donc -ues.'),
     N('c12-spo-308', 3, T, 'Nous avons fait une randonnée à vélo', 'épuiser', 'épuisante', 'mais magnifique.', '« Épuisante » décrit la randonnée, comme « magnifique » : c\'est un adjectif, accordé au féminin singulier.'),
     E('c12-spo-309', 3, T, 'Au basket, vous', 'dribbler', 'dribblez', 'beaucoup mieux depuis la rentrée.', 'Avec « vous », au présent, c\'est -ez. Remplace par « vous prenez » : ça marche, donc dribblez.'),
-    O('c12-spo-310', 3, T, '', 'être', 'Soyez', 'attentifs aux consignes du maître nageur, les enfants !', 'On parle aux enfants : impératif avec « vous ». « Être » est irrégulier : sois, soyons, soyez.'),
+    O('c12-spo-310', 3, T, '', 'être', 'Soyez', 'attentifs aux consignes du maître-nageur, les enfants !', 'On parle aux enfants : impératif avec « vous ». « Être » est irrégulier : sois, soyons, soyez.'),
 
     // Palier 4 : saisie, pièges
     U('c12-spo-401', 4, T, 'Bien que nous', 'être', 'soyons', 'fatigués, nous finirons la course.', 'Après « bien que », c\'est le subjonctif. « Être » avec « nous » : que nous soyons, avec un y et sans i.'),

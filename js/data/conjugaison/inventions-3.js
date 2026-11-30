@@ -40,14 +40,14 @@
     Q('c9-inv-207', 2, T, 'Quand Thomas Edison a présenté son phonographe en 1877, il', B, 'avait', 'déjà déposé de nombreux brevets.', 'Les brevets sont déposés avant 1877 : plus-que-parfait. « Déposer » prend avoir, à l\'imparfait avec « il » : il avait.'),
     Q('c9-inv-208', 2, T, 'Quand tu as rejoint le club, nous', B, 'étions', 'déjà partis au concours de robots.', 'Nous sommes partis avant que tu arrives : plus-que-parfait. « Partir » est un verbe de mouvement : être, nous étions.'),
     Q('c9-inv-209', 2, T, 'Quand les visiteurs ont applaudi, la petite voiture solaire', B, 'avait', 'déjà parcouru toute la piste.', 'La voiture a roulé avant les applaudissements : plus-que-parfait. « Parcourir » prend avoir, avec « elle » : elle avait.'),
-    Q('c9-inv-210', 2, T, 'Quand mes cousines sont arrivées au salon, elles', B, 'avaient', 'déjà lu un livre sur les robots.', 'La lecture a eu lieu avant la fête : plus-que-parfait. « Lire » prend avoir, à l\'imparfait avec « elles » : avaient.'),
+    Q('c9-inv-210', 2, T, 'Quand mes cousines sont arrivées au salon, elles', B, 'avaient', 'déjà lu un livre sur les robots.', 'La lecture a eu lieu avant l\'arrivée au salon : plus-que-parfait. « Lire » prend avoir, à l\'imparfait avec « elles » : avaient.'),
 
     // Palier 3 : saisie, faits historiques et verbes en « se »
     Q('c9-inv-301', 3, T, 'Quand Gutenberg a imprimé sa Bible, vers 1455, il', B, 'avait', 'mis au point des caractères mobiles en métal.', 'Les caractères mobiles existent avant la Bible : c\'est le plus-que-parfait. « Mettre » prend avoir : il avait mis.'),
     Q('c9-inv-302', 3, T, 'Lorsque la conférence a commencé, les deux inventrices s\'', B, 'étaient', 'déjà installées au premier rang.', '« S\'installer » est un verbe en « se » : il prend être. Elles se sont installées avant la conférence : elles s\'étaient.'),
     Q('c9-inv-303', 3, T, 'Quand le jury est passé devant notre stand, nous nous', B, 'étions', 'déjà préparés à expliquer notre machine.', '« Se préparer » est un verbe en « se » : il prend être. Avec « nous », l\'imparfait fait « nous nous étions ».'),
     Q('c9-inv-304', 3, T, 'Le robot brillait à l\'exposition, car la veille, Léa et toi', B, 'aviez', 'peint sa carrosserie.', '« La veille » montre une action faite avant : plus-que-parfait. « Léa et toi », c\'est « vous », et « peindre » prend avoir : aviez.'),
-    Q('c9-inv-305', 3, T, 'Quand Louis Braille a publié sa méthode en 1829, il', B, 'avait', 'commencé à l\'inventer dès l\'âge de quinze ans.', 'L\'invention a commencé avant la publication de 1829 : plus-que-parfait. « Commencer » prend avoir : il avait.'),
+    Q('c9-inv-305', 3, T, 'Quand Louis Braille a publié sa méthode en 1829, il', B, 'avait', 'commencé à l\'inventer dès l\'âge de douze ans.', 'L\'invention a commencé avant la publication de 1829 : plus-que-parfait. « Commencer » prend avoir : il avait.'),
     Q('c9-inv-306', 3, T, 'Quand la sonnerie a retenti, les robots de la classe', B, 'étaient', 'tous revenus à leur base.', 'Les robots sont revenus avant la sonnerie : plus-que-parfait. « Revenir » est un verbe de mouvement : ils étaient revenus.'),
     Q('c9-inv-307', 3, T, 'Quand le soleil s\'est levé, les ingénieurs', B, 'étaient', 'déjà repartis tester le prototype.', 'Les ingénieurs sont repartis avant le lever du soleil : plus-que-parfait. « Repartir » prend être, comme « partir ».'),
     Q('c9-inv-308', 3, T, 'Quand les frères Lumière ont montré leur cinématographe en 1895, ils', B, 'avaient', 'déjà tourné leur premier film.', 'Le film est tourné avant la séance publique : plus-que-parfait. « Tourner » prend avoir, avec « ils » : ils avaient.'),
@@ -206,14 +206,14 @@
 
     // Palier 4 : saisie, pièges
     U('c12-inv-401', 4, T, 'Bien que vous', 'faire', 'fassiez', 'beaucoup d\'essais, restez patients.', 'Après « bien que », c\'est le subjonctif. « Faire » devient « fass- », et avec « vous », -iez : que vous fassiez.'),
-    R('c12-inv-402', 4, T, 'Quand le gardien a ouvert la salle, les élèves s\'', B, 'étaient', 'déjà rassemblés autour de la machine à vapeur.', '« Se rassembler » est un verbe en « se » : il prend être. Ils se sont réunis avant l\'ouverture : ils s\'étaient.'),
+    R('c12-inv-402', 4, T, 'Quand le gardien a ouvert la salle, les élèves s\'', B, 'étaient', 'déjà rassemblés autour de la machine à vapeur.', '« Se rassembler » est un verbe en « se » : il prend être. Ils se sont rassemblés avant l\'ouverture : ils s\'étaient.'),
     S('c12-inv-403', 4, T, 'Ce jour-là, l\'inventeur', 'tenir', 'tint', 'sa promesse : il présenta enfin son robot.', '« Ce jour-là » et « présenta » : récit au passé simple. « Tenir » fait -int avec « il » : il tint.'),
     D('c12-inv-404', 4, T, 'Si nous avions plus de temps, nous', 'améliorer', 'améliorerions', 'notre prototype.', '« Si nous avions » appelle le conditionnel. On garde l\'infinitif et on ajoute -ions : nous améliorerions.'),
     F('c12-inv-405', 4, T, 'Demain matin, c\'est promis, j\'', 'envoyer', 'enverrai', 'les plans de la machine au concours.', '« Demain matin, c\'est promis » : futur certain. « Envoyer » fait « enverr- », et avec « je », -rai sans s.'),
     O('c12-inv-406', 4, T, '', 'aller', 'Vas', '-y, Hugo : l\'atelier de l\'inventeur est ouvert !', 'Devant « y », on ajoute un s à « va » pour faire la liaison : vas-y. Sans « y », on écrit « va ».'),
     N('c12-inv-407', 4, T, 'Les éoliennes,', 'produire', 'produisant', 'de l\'électricité, tournent au moindre souffle.', '« Produisant » est suivi d\'un complément (de l\'électricité) : participe présent invariable. « Produire » fait « produis- ».'),
     I('c12-inv-408', 4, T, 'Quand nous étions petits, nous', 'étudier', 'étudiions', 'les étoiles avec la lunette de papi.', '« Quand nous étions petits » : habitude passée, imparfait. Radical « étudi- » + -ions : deux i dans étudiions.'),
-    C('c12-inv-409', 4, T, 'Ce week-end, ma cousine a', 'peindre', 'peint', 'son robot en vert.', '« Hier » et l\'auxiliaire « a » : passé composé. Au féminin on dit « peinte » : on entend le t, donc peint.'),
+    C('c12-inv-409', 4, T, 'Ce week-end, ma cousine a', 'peindre', 'peint', 'son robot en vert.', '« Ce week-end » et l\'auxiliaire « a » : passé composé. Au féminin on dit « peinte » : on entend le t, donc peint.'),
     P('c12-inv-410', 4, T, 'En ce moment, l\'ingénieure', 'appeler', 'appelle', 'son équipe pour le dernier test.', '« En ce moment » indique le présent. « Appeler » double le l devant un e muet : elle appelle.')
   ]);
 })();
