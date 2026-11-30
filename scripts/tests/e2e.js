@@ -186,6 +186,24 @@ const nextQ = `document.querySelector('.ex-actions .btn').click(), true`;
     await ev(`document.querySelector('.overlay .btn.primary').click(), true`);
   });
 
+  await step('Carnet : un clic sur une ligne lance l\'entraînement', async () => {
+    await ev(`LettresStorage.update(d => { d.gaps['homo.son-sont'] = { n: 1, days: ['2026-11-28'], last: 0 }; return d; }), true`);
+    await ev(`location.hash = '#/carnet'`); await sleep(100);
+    await ev(`LettresApp.route(), true`); // l'ancre est peut-être déjà #/carnet : on redessine
+    await waitFor('!!document.querySelector("a.gap[href=\\"#/entrainement/homo.son-sont\\"]")');
+    await ev(`document.querySelector('a.gap[href="#/entrainement/homo.son-sont"]').click(), true`);
+    await waitFor('LettresEngine.state && LettresEngine.state.mode === "quest" && LettresEngine.state.practice && !!document.querySelector(".choice, .answer-input")');
+    for (let i = 0; i < 6; i++) {
+      await ev(answer(true));
+      await waitFor('!!document.querySelector(".ex-actions .btn")');
+      await ev(nextQ);
+      await sleep(80);
+    }
+    await waitFor('/Point travaillé/.test(document.querySelector(".overlay") ? document.querySelector(".overlay").textContent : "")');
+    if (await ev(`!!LettresStorage.load().gaps['homo.son-sont']`)) throw new Error('ligne toujours présente');
+    await ev(`document.querySelector('.overlay .btn.primary').click(), true`);
+  });
+
   await step('Réglages, astuces, route', async () => {
     for (const r of ['#/reglages', '#/astuces', '#/rayon/homophones', '#/']) { await ev(`location.hash = '${r}'`); await sleep(150); }
     await shot('06-route-accueil');

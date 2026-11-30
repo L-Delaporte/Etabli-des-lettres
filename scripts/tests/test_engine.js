@@ -153,6 +153,24 @@ const wrong = E => {
   check(S.load().quests.done === 1, 'quête comptée');
 }
 
+// 5 bis. Entraînement depuis le carnet : dès la première faute, efface la ligne sans bonus de quête
+{
+  const { E, S } = fresh();
+  E.startTerre('homo-1');
+  while (E.state.item.astuce !== 'a-a') { right(E); E.next(); }
+  wrong(E);
+  check(!E.questAvailable(S.load().gaps['homo.a-a']), 'une seule faute : pas encore de quête');
+  E.startQuest('homo.a-a', true);
+  check(E.state.practice && E.state.queue.length === 6, 'entraînement de 6 phrases');
+  const before = S.load().user.trophies;
+  let done = null, earned = 0;
+  for (let i = 0; i < 6; i++) { const r = right(E); earned += r.trophies; done = r.done || done; E.next(); }
+  check(done && done.passed && done.practice && done.trophies === 0, 'entraînement réussi, sans bonus de quête');
+  check(S.load().user.trophies === before + earned, 'seuls les trophées des réponses comptent');
+  check(!S.load().gaps['homo.a-a'], 'la ligne du carnet est effacée');
+  check(S.load().quests.done === 0, 'un entraînement ne compte pas comme une quête');
+}
+
 // 6. Cartes astuces : bronze, puis argent et or par des réussites sur des jours différents
 {
   const { E, S, setDay } = fresh();

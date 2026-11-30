@@ -503,11 +503,15 @@ window.LettresEngine = {
     }));
     return all;
   },
-  startQuest(tag) {
+  /**
+   * Quête (lacune installée, bonus de trophées) ou entraînement (ouvert dès la première faute,
+   * depuis le carnet) : la même série de phrases ; réussie, elle efface la ligne du carnet.
+   */
+  startQuest(tag, practice) {
     const all = this.questItems(tag);
     const liked = this.shuffle(this.themed(all));
     const queue = liked.concat(this.shuffle(all.filter(it => !liked.includes(it)))).slice(0, this.QUEST.SIZE);
-    this.newState('quest', { tag, queue });
+    this.newState('quest', { tag, queue, practice: !!practice });
     return this.next();
   },
   finishQuest() {
@@ -515,16 +519,17 @@ window.LettresEngine = {
     const good = s.results.filter(r => r.ok).length;
     const passed = good >= Math.min(this.QUEST.PASS, s.queue.length);
     const rayon = this.rayonOfState(s);
+    const bonus = passed && !s.practice ? this.TROPHIES.QUEST : 0;
     if (passed) {
       window.LettresStorage.update(d => {
         delete d.gaps[s.tag];
-        d.quests.done++;
-        d.user.trophies += this.TROPHIES.QUEST;
-        if (rayon) d.routes[rayon] = (d.routes[rayon] || 0) + this.TROPHIES.QUEST;
+        if (!s.practice) d.quests.done++;
+        d.user.trophies += bonus;
+        if (rayon) d.routes[rayon] = (d.routes[rayon] || 0) + bonus;
         return d;
       });
     }
-    return { kind: 'quest', passed, good, total: s.queue.length, trophies: passed ? this.TROPHIES.QUEST : 0 };
+    return { kind: 'quest', practice: !!s.practice, passed, good, total: s.queue.length, trophies: bonus };
   },
 
   // ---------------------------------------------------------------------------------------------

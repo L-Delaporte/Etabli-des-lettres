@@ -173,15 +173,17 @@
       const tx = window.LETTRES_TAXONOMY[tag];
       const fam = window.LETTRES_FAMILIES[tx.family];
       const open = E.questAvailable(g);
-      return h('div', { class: 'card gap' },
+      // Toute la carte mène à l'entraînement ; la quête (bonus de trophées) quand la lacune est installée
+      return h('a', { class: 'card gap', href: open ? `#/quete/${tag}` : `#/entrainement/${tag}`,
+        'aria-label': `${tx.label} : ${open ? 'faire la quête' : 's\'entraîner'}` },
         h('span', { class: 'bar fam-' + fam.color }),
         h('div', {},
           h('b', { text: tx.label }),
           h('span', { class: 'muted small', text: `${plural(g.n, 'faute')} · ${plural(g.days.length, 'jour')} · ${fam.label}` }),
           h('div', { class: 'row' },
             open
-              ? h('a', { class: 'btn sm dark', href: `#/quete/${tag}`, text: `Quête · ${E.QUEST.SIZE} phrases` })
-              : h('span', { class: 'muted small', text: 'À surveiller : la quête s\'ouvre après 3 fautes sur 2 jours.' }))));
+              ? h('span', { class: 'btn sm dark', text: `Quête · ${E.QUEST.SIZE} phrases · +${E.TROPHIES.QUEST} 🏆` })
+              : h('span', { class: 'btn sm', text: `S'entraîner · ${E.QUEST.SIZE} phrases` }))));
     });
   }
   function renderHome() {
@@ -322,6 +324,7 @@
   // ---------------------------------------------------------------------------------------------
   const SERIES = {
     quest: { eyebrow: 'Quête de remédiation', rule: () => `${E.QUEST.PASS} bonnes réponses effacent la lacune` },
+    practice: { eyebrow: 'Entraînement', rule: () => `${E.QUEST.PASS} bonnes réponses effacent ce point du carnet` },
     gardien: { eyebrow: 'Le gardien de la terre', rule: () => `${E.GARDIEN.PASS} bonnes réponses sur ${E.GARDIEN.SIZE} pour ouvrir le coffre` },
     placement: { eyebrow: 'Test express', rule: () => `une série de ${E.PLACEMENT.PER_TIER} sans faute = une étoile` }
   };
@@ -332,11 +335,12 @@
       const title = s.mode === 'quest' ? window.LETTRES_TAXONOMY[s.tag].label : tf.name;
       // Pendant le défi, c'est le gardien qui s'affiche ; pendant le test express, la terre
       const pic = s.mode === 'gardien' && tf.gardien ? tf.gardien.img : (tf && tf.img) || null;
+      const kind = s.practice ? 'practice' : s.mode;
       return h('div', { class: 'terre-banner' },
         pic ? h('img', { src: `${pic}-mini.webp`, alt: '', width: '64', height: '64' }) : null,
-        h('div', {}, h('div', { class: 'eyebrow', text: s.mode === 'gardien' && tf.gardien ? `${SERIES[s.mode].eyebrow} · ${tf.gardien.name}` : SERIES[s.mode].eyebrow }),
+        h('div', {}, h('div', { class: 'eyebrow', text: s.mode === 'gardien' && tf.gardien ? `${SERIES[kind].eyebrow} · ${tf.gardien.name}` : SERIES[kind].eyebrow }),
           h('h2', { text: title }),
-          h('span', { class: 'muted small', text: `Question ${Math.min(s.results.length + 1, s.queue.length)} sur ${s.queue.length} · ${SERIES[s.mode].rule()}` })));
+          h('span', { class: 'muted small', text: `Question ${Math.min(s.results.length + 1, s.queue.length)} sur ${s.queue.length} · ${SERIES[kind].rule()}` })));
     }
     const f = E.findTerre(s.terreId);
     const st = E.terreStatus(s.terreId);
@@ -488,9 +492,9 @@
     if (q.kind === 'quest') {
       icon = q.passed ? '🏅' : '💪';
       if (q.passed) pic = bigPicture('img/objets/trophee-mini.webp');
-      title = q.passed ? 'Lacune effacée !' : 'Encore un petit effort';
-      text = q.passed ? `${q.good} bonnes réponses sur ${q.total} : ce point disparaît de ton carnet. +${q.trophies} 🏆`
-        : `${q.good} bonnes réponses sur ${q.total}. Relis la carte astuce et retente la quête quand tu veux.`;
+      title = q.passed ? (q.practice ? 'Point travaillé !' : 'Lacune effacée !') : 'Encore un petit effort';
+      text = q.passed ? `${q.good} bonnes réponses sur ${q.total} : ce point disparaît de ton carnet.${q.trophies ? ` +${q.trophies} 🏆` : ''}`
+        : `${q.good} bonnes réponses sur ${q.total}. Relis la carte astuce et réessaie quand tu veux.`;
       back = '#/carnet'; backLabel = 'Retour au carnet';
     } else if (q.kind === 'gardien') {
       icon = q.passed ? '🎁' : '🛡️';
@@ -784,7 +788,7 @@
     setScreen('carnet',
       h('div', { class: 'eyebrow', text: 'Carnet de lacunes' }),
       h('h2', { text: 'Mes points à travailler' }),
-      h('p', { class: 'muted', text: 'Toutes tes erreurs sont classées ici, quel que soit le rayon où tu les as faites. Après 3 fautes du même type sur 2 jours différents (ou 5 le même jour), une quête de remédiation s\'ouvre : 5 bonnes réponses sur 6 effacent la ligne.' }),
+      h('p', { class: 'muted', text: 'Toutes tes erreurs sont classées ici, quel que soit le rayon où tu les as faites. Clique sur une ligne pour t\'entraîner : 5 bonnes réponses sur 6 l\'effacent. Après 3 fautes du même type sur 2 jours différents (ou 5 le même jour), l\'entraînement devient une quête qui rapporte des trophées en plus.' }),
       h('div', { class: 'gaps' }, gapCards()),
       h('p', { class: 'note', text: `Quêtes réussies : ${S.load().quests.done}` }));
   }
@@ -902,17 +906,17 @@
     const st = E.state;
     // Les phrases d'une terre (ou d'une route, pour une quête) se chargent à la demande
     const need = ['terre', 'test', 'gardien'].includes(name) ? E.missingFor([arg])
-      : name === 'quete' ? E.missingForTag(decodeURIComponent(arg || '')) : [];
+      : name === 'quete' || name === 'entrainement' ? E.missingForTag(decodeURIComponent(arg || '')) : [];
     if (need.length) {
-      setScreen(name === 'quete' ? 'carnet' : 'route', h('div', { class: 'card empty', role: 'status', text: 'Chargement des phrases…' }));
+      setScreen(name === 'quete' || name === 'entrainement' ? 'carnet' : 'route', h('div', { class: 'card empty', role: 'status', text: 'Chargement des phrases…' }));
       const hash = location.hash;
       window.LettresBank.loadFiles(need).then(() => { if (location.hash === hash) route(); },
         () => setScreen('route', h('div', { class: 'card empty' }, 'Impossible de charger cette terre. Vérifie ta connexion, puis ', h('a', { href: hash, text: 'réessaie', onclick: ev => { ev.preventDefault(); route(); } }), '.')));
       return;
     }
     // Reprise d'une série en cours (on peut quitter l'écran et revenir) : la question suivante est jouable
-    const resume = (mode, key, val) => {
-      if (!st || st.mode !== mode || st[key] !== val || st.done) return false;
+    const resume = (mode, key, val, practice) => {
+      if (!st || st.mode !== mode || st[key] !== val || st.done || (mode === 'quest' && !!st.practice !== !!practice)) return false;
       if (st.answered) E.next();
       renderExercise();
       return true;
@@ -941,6 +945,13 @@
       if (!resume('quest', 'tag', tag)) {
         if (!window.LETTRES_TAXONOMY[tag] || !E.questItems(tag).length || !E.questAvailable(S.load().gaps[tag])) { location.hash = '#/carnet'; return; }
         E.startQuest(tag);
+        renderExercise();
+      }
+    } else if (name === 'entrainement') {
+      const tag = decodeURIComponent(arg || '');
+      if (!resume('quest', 'tag', tag, true)) {
+        if (!window.LETTRES_TAXONOMY[tag] || !E.questItems(tag).length || !S.load().gaps[tag]) { location.hash = '#/carnet'; return; }
+        E.startQuest(tag, true);
         renderExercise();
       }
     } else if (name === 'dictees') { stopAudio(); renderDictees(); }
