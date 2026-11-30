@@ -7,7 +7,7 @@
  *
  * NE PAS éditer à la main la liste ci-dessous ni CACHE_NAME : lancer `node scripts/build_versions.js`.
  */
-const CACHE_NAME = 'etabli-lettres-96dbbdd7a3';
+const CACHE_NAME = 'etabli-lettres-d5122920b8';
 const RUNTIME_CACHE = 'etabli-lettres-ressources';
 
 // @precache-start
@@ -27,16 +27,16 @@ const PRECACHE_URLS = [
   './js/data/manifest.js?v=c896cf81e9',
   './js/data/bank_homo1.js?v=1fab9ffd4b',
   './js/data/bank_homo2.js?v=21ef99eeff',
-  './js/data/dictees/espace.js?v=dbb96f4447',
-  './js/data/dictees/animaux.js?v=d68552dd4b',
-  './js/data/dictees/sport.js?v=b95d873d1b',
-  './js/data/dictees/oceans.js?v=3a47950570',
-  './js/data/dictees/aventure.js?v=d91cc857ad',
-  './js/data/dictees/mystere.js?v=d0cf4228a7',
-  './js/data/dictees/mythes.js?v=a4eae56e39',
-  './js/data/dictees/cuisine.js?v=affc0a9096',
-  './js/data/dictees/voyages.js?v=681878a282',
-  './js/data/dictees/inventions.js?v=d1a437d72a',
+  './js/data/dictees/espace.js?v=9efc37b819',
+  './js/data/dictees/animaux.js?v=b9520863ce',
+  './js/data/dictees/sport.js?v=b17962e75b',
+  './js/data/dictees/oceans.js?v=6b76ea617a',
+  './js/data/dictees/aventure.js?v=de68cf5647',
+  './js/data/dictees/mystere.js?v=d281a0a0ab',
+  './js/data/dictees/mythes.js?v=0127c52c29',
+  './js/data/dictees/cuisine.js?v=873182751f',
+  './js/data/dictees/voyages.js?v=f6ac88eb36',
+  './js/data/dictees/inventions.js?v=da5a257ba7',
   './js/dictee.js?v=9e58bc0aca',
   './js/storage.js?v=535b31dddb',
   './js/engine.js?v=282737ceae',

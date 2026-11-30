@@ -77,28 +77,25 @@ check(tagsOf('Il regarde le paysage.', 'Il regarde le péizage.')[0] === 'dict.u
 // Copie vide : rien de juste, sans planter
 check(D.correct(SRC, '').wordsOk === 0, 'copie vide');
 
-// Contenu des dictées
+// Contenu des dictées : forme (scripts/tests/check_dictees.js) et salles complètes
 {
+  const { problems } = require('./check_dictees');
+  const E = W.LettresEngine;
   const all = W.LETTRES_DICTEES || [];
-  const interests = new Set(W.LETTRES_INTERESTS.map(i => i.id));
   const ids = new Set();
   all.forEach(d => {
-    check(/^d-[a-z]{3}-\d{2}$/.test(d.id) && !ids.has(d.id), `${d.id} : identifiant`);
+    check(!ids.has(d.id), `${d.id} : identifiant en double`);
     ids.add(d.id);
-    check(interests.has(d.theme), `${d.id} : thème`);
-    check([1, 2, 3].includes(d.level), `${d.id} : niveau`);
-    const { plain } = D.parse(d.text);
-    check(!/[{}|]/.test(plain), `${d.id} : annotation mal fermée`);
-    const words = D.tokenize(plain).filter(t => !/^[.,;:!?…]$/.test(t)).length; // « à » compte aussi
-    const range = { 1: [20, 45], 2: [40, 70], 3: [65, 110] }[d.level];
-    check(words >= range[0] && words <= range[1], `${d.id} : ${words} mots pour le niveau ${d.level}`);
-    [...D.parse(d.text).tags.values()].forEach(t => check(W.LETTRES_TAXONOMY[t] || D.CAUSES[t], `${d.id} : étiquette inconnue ${t}`));
-    check(D.correct(d.text, plain).entries.every(e => e.ok), `${d.id} : la copie du texte lui-même doit être juste`);
+    const p = problems(W, d);
+    check(!p.length, `${d.id} : ${p.join(' ; ')}`);
   });
-  interests.forEach(th => [1, 2, 3].forEach(l => {
-    const k = all.filter(d => d.theme === th && d.level === l).length;
-    if (all.length) check(k >= 2, `dictées : thème ${th}, niveau ${l} : ${k} dictée(s) (minimum 2)`);
-  }));
+  W.LETTRES_INTERESTS.forEach(th => {
+    for (let t = 1; t <= 12; t++) {
+      const list = all.filter(d => d.theme === th.id && E.dicteeTerre(d) === t);
+      check(list.filter(d => !d.defi).length === 3 && list.filter(d => d.defi).length === 1,
+        `dictées : thème ${th.id}, salle ${t} : 3 dictées et 1 défi attendus (${list.length})`);
+    }
+  });
 }
 
 console.log(`✔ Dictées : ${n} vérifications.`);
