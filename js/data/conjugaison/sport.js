@@ -8,8 +8,8 @@
 
   LettresBank.add('conj-1', [
     // Palier 1 : QCM, verbes en -er
-    P('c1-spo-101', 1, T, 'Au stade, nous', 'commencer', 'commençons', 'toujours par trois tours de piste.', 'Au présent avec « nous », la terminaison est -ons ; on ajoute une cédille pour garder le son [s] : nous commençons.', ['commencons', 'commençont', 'commence']),
-    P('c1-spo-102', 1, T, 'Chaque dimanche, après le match, nous', 'manger', 'mangeons', 'des pâtes avec toute l\'équipe.', 'Avec « nous », le présent prend -ons ; on garde le e après le g pour le son [ʒ] : nous mangeons.', ['mangons', 'mangeont', 'mange']),
+    P('c1-spo-101', 1, T, 'Au stade, nous', 'tourner', 'tournons', 'trois fois autour de la piste.', 'Au présent avec « nous », les verbes en -er se terminent par -ons : nous tournons.', ['tournont', 'tournez', 'tourne']),
+    P('c1-spo-102', 1, T, 'Après le match, nous', 'fêter', 'fêtons', 'la victoire avec toute l\'équipe.', 'Au présent avec « nous », les verbes en -er se terminent par -ons : nous fêtons.', ['fêtont', 'fêtez', 'fête']),
     P('c1-spo-103', 1, T, 'Le samedi, je', 'nager', 'nage', 'à la piscine avec mon cousin.', '« Le samedi » montre une habitude : c\'est le présent. Avec « je », les verbes en -er se terminent par -e.', ['nages', 'nagent', 'nagez']),
     P('c1-spo-104', 1, T, 'Sur le terrain, tu', 'passer', 'passes', 'toujours le ballon à ton coéquipier.', 'Au présent avec « tu », les verbes en -er prennent toujours un s à la fin : tu passes.', ['passe', 'passent', 'passez']),
     P('c1-spo-105', 1, T, 'À la dernière minute, l\'arbitre', 'siffler', 'siffle', 'la fin du match.', 'Le sujet est « l\'arbitre », c\'est « il » : au présent, les verbes en -er se terminent par -e.', ['siffles', 'sifflent', 'sifflé']),
@@ -98,7 +98,7 @@
     I('c2-spo-402', 4, T, 'Autrefois, dans ce vieux stade,', 'jouer', 'jouaient', 'les meilleures équipes du pays.', 'Le sujet est après le verbe : qui jouait ? Les meilleures équipes. Avec ce pluriel, -aient.'),
     I('c2-spo-403', 4, T, 'Quand vous étiez petits, ta sœur et toi', 'aller', 'alliez', 'à la patinoire tous les dimanches.', '« Ta sœur et toi », c\'est « vous » : à l\'imparfait, la terminaison est -iez, vous alliez.'),
     I('c2-spo-404', 4, T, 'Autrefois, les joueurs du club de mon grand-père s\'', 'entraîner', 'entraînaient', 'sur un terrain de terre battue.', 'Le sujet est « les joueurs », pas « mon grand-père » : à l\'imparfait, avec « ils », -aient.'),
-    I('c2-spo-405', 4, T, 'Il y a longtemps, chaque hiver, nous', 'descendre', 'descendions', 'la piste en luge.', '« Chaque hiver, il y a longtemps » montre une habitude passée : imparfait, -ions avec « nous ».'),
+    I('c2-spo-405', 4, T, 'Il y a longtemps, chaque hiver, nous', 'rire', 'riions', 'aux éclats en descendant la piste en luge.', 'Habitude passée : imparfait. On part de « nous rions » : radical ri-, puis -ions. Piège : cela fait deux i, nous riions.'),
     I('c2-spo-406', 4, T, 'Quand j\'étais petit, chaque mercredi, ma mère m\'', 'emmener', 'emmenait', 'au cours de natation.', 'Le sujet est « ma mère », pas « je » : pour cette habitude passée, l\'imparfait prend -ait.'),
     I('c2-spo-407', 4, T, 'À cette époque, vous nous', 'battre', 'battiez', 'souvent au ping-pong.', 'Le sujet est « vous » ; « nous » n\'est qu\'un complément : à l\'imparfait, la terminaison est -iez.'),
     I('c2-spo-408', 4, T, 'Chaque été, il y a longtemps, nous vous', 'attendre', 'attendions', 'à l\'arrivée de la course.', 'Le sujet est « nous » ; « vous » n\'est qu\'un complément : à l\'imparfait, la terminaison est -ions.'),
@@ -147,12 +147,12 @@
     F('c3-spo-401', 4, T, 'Demain, quand l\'échauffement sera fini, je', 'sauter', 'sauterai', 'dans le bac à sable du saut en longueur.', '« Quand l\'échauffement sera fini » : futur certain. Avec « je », c\'est -rai, sans s ; -rais serait le conditionnel.'),
     F('c3-spo-402', 4, T, 'Quand je serai grande, je', 'devenir', 'deviendrai', 'arbitre de football.', '« Quand je serai grande » annonce le futur : « devenir » fait « deviendr- », puis -ai sans s.'),
     F('c3-spo-403', 4, T, 'L\'année prochaine, quand nous irons au lac, j\'', 'apprendre', 'apprendrai', 'le ski nautique.', '« Quand nous irons au lac » annonce un futur certain : le e de « apprendre » tombe, puis -ai sans s.'),
-    F('c3-spo-404', 4, T, 'Dans dix ans, j\'', 'entraîner', 'entraînerai', 'ma propre équipe de basket.', '« Dans dix ans » annonce le futur : avec « je », on ajoute -ai à l\'infinitif, sans s à la fin.'),
+    F('c3-spo-404', 4, T, 'Dans dix ans, quand je serai entraîneuse, j\'', 'appeler', 'appellerai', 'chaque joueuse par son prénom.', '« Quand je serai » annonce le futur. Piège : au futur, « appeler » double le l, j\'appellerai, avec -ai sans s.'),
     F('c3-spo-405', 4, T, 'Bientôt, les joueuses de l\'équipe de ma cousine', 'porter', 'porteront', 'un nouveau maillot vert, qu\'elles recevront demain.', '« Qu\'elles recevront demain » montre le futur. Le sujet est « les joueuses », pas « ma cousine » : avec « elles », -ont.'),
     F('c3-spo-406', 4, T, 'Quand vous viendrez à la piscine demain, nous vous', 'montrer', 'montrerons', 'nos plus beaux plongeons.', '« Quand vous viendrez » annonce le futur. Le sujet est « nous » ; « vous » n\'est qu\'un complément : -ons.'),
     F('c3-spo-407', 4, T, 'Quand vous aurez dix ans, la saison prochaine, vous nous', 'rejoindre', 'rejoindrez', 'dans l\'équipe de handball.', '« Quand vous aurez dix ans » annonce le futur. Le sujet est « vous » : le e de « rejoindre » tombe, puis -ez.'),
     F('c3-spo-408', 4, T, 'Demain matin, quand le jour se lèvera, au sommet de la falaise,', 'arriver', 'arriveront', 'les deux grimpeuses.', 'Le sujet est après le verbe : qui arrivera ? Les deux grimpeuses. « Se lèvera » annonce le futur : -ont.'),
-    F('c3-spo-409', 4, T, 'L\'été prochain, quand je serai dans les Alpes, j\'', 'escalader', 'escaladerai', 'ma première vraie montagne.', '« Quand je serai dans les Alpes » : futur certain. Avec « je », c\'est -rai, sans le s du conditionnel.'),
+    F('c3-spo-409', 4, T, 'L\'été prochain, quand je serai dans les Alpes, j\'', 'acheter', 'achèterai', 'une vraie corde d\'escalade.', '« Quand je serai dans les Alpes » annonce le futur. Piège : « acheter » prend un accent grave au futur, j\'achèterai, et -ai sans s.'),
     F('c3-spo-410', 4, T, 'Quand tu seras grand, toi et tes amis', 'organiser', 'organiserez', 'un grand tournoi de rugby.', '« Toi et tes amis », c\'est « vous » : au futur, on ajoute -ez à l\'infinitif, vous organiserez.')
   ]);
 
@@ -182,27 +182,27 @@
     E('c4-spo-210', 2, T, 'Nous partons au gymnase pour', 'jouer', 'jouer', 'au badminton.', 'Après la préposition « pour », le verbe reste à l\'infinitif : on dirait « vendre », donc -er.'),
 
     // Palier 3 : saisie, -er, -é ou -ez
-    E('c4-spo-301', 3, T, 'En ce moment, vous', 'plonger', 'plongez', 'du tremplin avec élégance.', '« En ce moment » et le sujet « vous » : présent. On dirait « vous prenez », donc vous plongez.'),
-    E('c4-spo-302', 3, T, 'Le skieur a', 'dévaler', 'dévalé', 'la piste noire sans tomber.', 'Après « a » (le verbe avoir), c\'est le participe passé : on dirait « vendu », donc -é.'),
-    E('c4-spo-303', 3, T, 'Au judo, on apprend d\'abord à', 'tomber', 'tomber', 'en douceur sur le tapis.', 'Après la préposition « à », le verbe reste à l\'infinitif : on dirait « vendre », donc -er.'),
-    E('c4-spo-304', 3, T, 'En ce moment, vous', 'pédaler', 'pédalez', 'très vite dans la montée.', 'Avec « vous » au présent, c\'est -ez : on dirait « vous prenez », donc vous pédalez.'),
-    E('c4-spo-305', 3, T, 'Mon frère a', 'participer', 'participé', 'à son premier tournoi de tennis.', 'Après « a » (le verbe avoir), c\'est le participe passé : on dirait « il a vendu », donc -é.'),
+    E('c4-spo-301', 3, T, 'Au bord du bassin, vous les', 'encourager', 'encouragez', 'à chaque longueur.', '« Les » s\'intercale entre le sujet « vous » et le verbe : on dirait « vous les prenez », donc -ez.'),
+    E('c4-spo-302', 3, T, 'Le skieur a très vite', 'dévaler', 'dévalé', 'la piste noire sans tomber.', '« Très vite » s\'intercale, mais le verbe dépend de « a » (avoir) : on dirait « il a très vite vendu », donc -é.'),
+    E('c4-spo-303', 3, T, 'Au judo, on apprend d\'abord à bien', 'tomber', 'tomber', 'en douceur sur le tapis.', '« Bien » s\'intercale, mais le verbe dépend de la préposition « à » : on dirait « à bien vendre », donc -er.'),
+    E('c4-spo-304', 3, T, 'Dans la montée, vous ne', 'pédaler', 'pédalez', 'jamais trop vite : vous gardez des forces.', '« Ne » s\'intercale ; le sujet est « vous » et « vous gardez » est au présent : on dirait « vous ne prenez », donc -ez.'),
+    E('c4-spo-305', 3, T, 'Mon frère a enfin', 'participer', 'participé', 'à son premier tournoi de tennis.', '« Enfin » s\'intercale, mais le verbe dépend de « a » (avoir) : on dirait « il a enfin vendu », donc -é.'),
     E('c4-spo-306', 3, T, 'Avant le match, vous', 'écouter', 'écoutez', 'les conseils de l\'entraîneur, qui vous parle calmement.', 'Le sujet est « vous » et « qui vous parle » est au présent : on dirait « vous prenez », donc -ez.'),
-    E('c4-spo-307', 3, T, 'Nous voulons', 'améliorer', 'améliorer', 'notre record au relais.', 'Après « voulons » (le verbe vouloir), le second verbe reste à l\'infinitif : on dirait « vendre », -er.'),
-    E('c4-spo-308', 3, T, 'Le public a', 'acclamer', 'acclamé', 'la championne de natation.', 'Après « a » (le verbe avoir), c\'est le participe passé : on dirait « vendu », donc -é.'),
+    E('c4-spo-307', 3, T, 'Cette saison, nous voulons vraiment', 'améliorer', 'améliorer', 'notre record au relais.', '« Vraiment » s\'intercale, mais le verbe dépend de « voulons » : on dirait « nous voulons vraiment vendre », donc -er.'),
+    E('c4-spo-308', 3, T, 'Le public a longuement', 'acclamer', 'acclamé', 'la championne de natation.', '« Longuement » s\'intercale, mais le verbe dépend de « a » (avoir) : on dirait « il a longuement vendu », donc -é.'),
     E('c4-spo-309', 3, T, 'Après chaque match, vous', 'féliciter', 'félicitez', 'l\'équipe adverse : c\'est une belle règle du sport.', 'Le sujet est « vous » et « c\'est » montre le présent : on dirait « vous prenez », donc vous félicitez.'),
-    E('c4-spo-310', 3, T, 'Avec la corde, la grimpeuse peut', 'monter', 'monter', 'jusqu\'au sommet du mur.', 'Après « peut » (le verbe pouvoir), le second verbe reste à l\'infinitif : on dirait « vendre », -er.'),
+    E('c4-spo-310', 3, T, 'Avec la corde, la grimpeuse peut facilement', 'monter', 'monter', 'jusqu\'au sommet du mur.', '« Facilement » s\'intercale, mais le verbe dépend de « peut » (pouvoir) : on dirait « elle peut facilement vendre », -er.'),
 
     // Palier 4 : saisie, les quatre formes et des pièges
     E('c4-spo-401', 4, T, 'Avant la course, il faut bien s\'', 'échauffer', 'échauffer', 'pendant dix minutes.', 'Après « il faut », le verbe reste à l\'infinitif : on dirait « il faut vendre », donc -er.'),
     E('c4-spo-402', 4, T, 'Le nageur a parcouru vingt-cinq mètres sous l\'eau sans', 'remonter', 'remonter', 'à la surface.', 'Après la préposition « sans », le verbe reste à l\'infinitif : on dirait « sans vendre », donc -er.'),
-    E('c4-spo-403', 4, T, 'Autrefois, les footballeurs', 'jouer', 'jouaient', 'avec des chaussures montantes.', '« Autrefois » annonce l\'imparfait : on dirait « vendaient ». Avec « ils », c\'est -aient.'),
+    E('c4-spo-403', 4, T, 'Autrefois, chaque dimanche, notre grand-père nous', 'emmener', 'emmenait', 'voir les matchs de rugby.', 'Piège : « nous » est un complément, le sujet est « notre grand-père ». Habitude passée : on dirait « il nous vendait », donc -ait.'),
     E('c4-spo-404', 4, T, 'Vous aimez', 'pratiquer', 'pratiquer', 'le ski de fond en famille.', 'Piège : « aimez » est déjà conjugué avec « vous » ; le second verbe reste à l\'infinitif, -er.'),
     E('c4-spo-405', 4, T, 'Vous avez', 'gagner', 'gagné', 'la médaille d\'or du relais.', 'Piège : le sujet est « vous », mais après « avez » (avoir), c\'est le participe passé : « vendu », -é.'),
     E('c4-spo-406', 4, T, 'Pour ne jamais', 'lâcher', 'lâcher', 'la corde, le grimpeur serre les mains très fort.', 'La préposition « pour » est un peu loin, mais elle commande le verbe : on dirait « vendre », -er.'),
-    E('c4-spo-407', 4, T, 'Quand j\'étais petit, chaque samedi, je', 'patiner', 'patinais', 'avec mon père.', 'Une habitude passée se dit à l\'imparfait : on dirait « je vendais ». Avec « je », c\'est -ais.'),
+    E('c4-spo-407', 4, T, 'Ce cours de judo, je vous l\'ai', 'conseiller', 'conseillé', 'parce qu\'il est vraiment génial.', 'Piège : « vous » est un complément, pas le sujet ; le verbe dépend de « ai » (avoir) : on dirait « je vous l\'ai vendu », donc -é.'),
     E('c4-spo-408', 4, T, 'Le lundi, vous', 'entraîner', 'entraînez', 'les plus jeunes joueurs du club, qui vous adorent.', 'Le sujet est « vous » et « qui vous adorent » est au présent : on dirait « vous prenez », donc -ez.'),
     E('c4-spo-409', 4, T, 'L\'entraîneuse nous a demandé de', 'ramasser', 'ramasser', 'tous les plots après la séance.', 'Après la préposition « de », le verbe reste à l\'infinitif, même si « a demandé » vient juste avant.'),
-    E('c4-spo-410', 4, T, 'À la fin du match, les deux équipes ont', 'échanger', 'échangé', 'des poignées de main.', 'Après « ont » (le verbe avoir), c\'est le participe passé : on dirait « elles ont vendu », -é.')
+    E('c4-spo-410', 4, T, 'Pendant une heure, le coach nous a fait', 'travailler', 'travailler', 'les passes en mouvement.', 'Piège : après « a », le participe est « fait » ; le verbe suivant dépend de « faire » : on dirait « faire vendre », donc -er.')
   ]);
 })();

@@ -22,13 +22,13 @@
     // Palier 2 : saisie, s régulier, -eau, -eu, -au → x, et les exceptions pneus, landaus
     P('a1-voy-201', 2, T, 'Devant le siège de l\'ONU, à New York, flottent les', 'drapeau', 'drapeaux', 'de nombreux pays.', 'Après « les », le nom est au pluriel ; les noms en -eau prennent un x : des drapeaux.'),
     P('a1-voy-202', 2, T, 'Avant la balade à vélo aux Pays-Bas, on gonfle les', 'pneu', 'pneus', '.', 'Après « les », le nom est au pluriel ; « pneu » fait exception aux noms en -eu et prend un s.'),
-    P('a1-voy-203', 2, T, 'En Thaïlande, les', 'temple', 'temples', 'brillent sous le soleil.', 'Après « les », il y a plusieurs temples : le nom est au pluriel et prend un s.'),
+    P('a1-voy-203', 2, T, 'En Thaïlande, les toits dorés des anciens', 'temple', 'temples', 'bouddhistes brillent sous le soleil.', 'Après « des anciens », il y a plusieurs temples : le nom est au pluriel et prend un s.'),
     P('a1-voy-204', 2, T, 'À Amsterdam, des milliers de', 'vélo', 'vélos', 'roulent sur les pistes cyclables.', 'Après « des milliers de », il y a beaucoup de vélos : le nom est au pluriel et prend un s.'),
     P('a1-voy-205', 2, T, 'Les', 'joyau', 'joyaux', 'de la couronne britannique brillent à la tour de Londres.', 'Après « les », le nom est au pluriel ; les noms en -au prennent un x : des joyaux.'),
     P('a1-voy-206', 2, T, 'Dans les jardins de Vienne, des parents poussent des', 'landau', 'landaus', 'sous les arbres.', 'Après « des », le nom est au pluriel ; « landau » fait exception aux noms en -au et prend un s.'),
     P('a1-voy-207', 2, T, 'Au Japon, on visite de nombreux', 'lieu', 'lieux', 'sacrés, comme les temples de Kyoto.', 'Après « de nombreux », le nom est au pluriel ; les noms en -eu prennent un x : des lieux.'),
     P('a1-voy-208', 2, T, 'Les', 'tableau', 'tableaux', 'du musée du Louvre attirent des visiteurs du monde entier.', 'Après « les », le nom est au pluriel ; les noms en -eau prennent un x : des tableaux.'),
-    P('a1-voy-209', 2, T, 'À l\'aéroport, les', 'avion', 'avions', 'décollent les uns après les autres.', 'Après « les », il y a plusieurs avions : le nom est au pluriel et prend un s.'),
+    P('a1-voy-209', 2, T, 'Dans la baie d\'Halong, au Vietnam, de nombreuses', 'jonque', 'jonques', 'aux voiles rouges glissent entre les rochers.', 'Après « de nombreuses », il y a plusieurs jonques :le nom est au pluriel et prend un s.'),
     P('a1-voy-210', 2, T, 'Dans le désert de Gobi, en Mongolie, des', 'chameau', 'chameaux', 'portent les bagages des voyageurs.', 'Après « des », le nom est au pluriel ; les noms en -eau prennent un x : des chameaux.'),
 
     // Palier 3 : saisie, -al, -ail, -ou, noms invariables
@@ -44,14 +44,14 @@
     P('a1-voy-310', 3, T, 'En Australie, on croise souvent des', 'kangourou', 'kangourous', 'au bord des routes.', 'Après « des », le nom est au pluriel ; « kangourou » n\'est pas l\'un des sept noms en -ou à x : il prend un s.'),
 
     // Palier 4 : saisie, pièges (nombres, petit mot éloigné, œil, chaque, aucun)
-    P('a1-voy-401', 4, T, 'Notre voyage en Écosse dure plusieurs', 'semaine', 'semaines', '.', 'Après « plusieurs », il y a plus d\'une semaine : le nom est au pluriel et prend un s.'),
-    P('a1-voy-402', 4, T, 'Quelques', 'nuage', 'nuages', 'flottent au-dessus du mont Blanc.', 'Après « quelques », il y a plusieurs nuages : le nom est au pluriel et prend un s.'),
+    P('a1-voy-401', 4, T, 'Notre voyage en Écosse dure un peu plus de deux', 'semaine', 'semaines', '.', 'Le « un » de « un peu plus de » ne compte pas : c\'est « deux » qui commande, le nom est au pluriel, semaines.'),
+    P('a1-voy-402', 4, T, 'Chaque été, plus d\'un', 'alpiniste', 'alpiniste', 'rêve de gravir le mont Blanc.', 'Piège : « plus d\'un » parle de plusieurs personnes, mais le nom suit « un » et reste au singulier, plus d\'un alpiniste.'),
     P('a1-voy-403', 4, T, 'Dans le port, nous admirons les très vieux', 'voilier', 'voiliers', 'de bois.', 'Le petit mot « les » est un peu loin, mais il commande : le nom est au pluriel, des voiliers.'),
     P('a1-voy-404', 4, T, 'Devant les aurores boréales de Norvège, les enfants ouvrent grand les', 'œil', 'yeux', '.', 'Après « les », le nom est au pluriel ; « œil » a un pluriel très spécial, qui ne lui ressemble pas : des yeux.'),
     P('a1-voy-405', 4, T, 'Dans ce village du Portugal, chaque', 'maison', 'maison', 'a des carreaux bleus sur sa façade.', 'Après « chaque », on parle des maisons une par une : le nom reste au singulier, sans s.'),
     P('a1-voy-406', 4, T, 'Dans le parc de Yellowstone, aucun', 'geyser', 'geyser', 'ne ressemble à un autre.', 'Après « aucun », on ne parle d\'aucun geyser en particulier : le nom reste au singulier, sans s.'),
     P('a1-voy-407', 4, T, 'Nous rapportons de Grèce de très jolis', 'souvenir', 'souvenirs', '.', 'L\'adjectif « jolis » est au pluriel : il y a plusieurs souvenirs, le nom prend un s (« de » remplace « des » devant un adjectif).'),
-    P('a1-voy-408', 4, T, 'Sous les ponts de Paris passent deux', 'péniche', 'péniches', '.', 'Après « deux », il y a plusieurs péniches : le nom est au pluriel et prend un s.'),
+    P('a1-voy-408', 4, T, 'Sous le pont Neuf, à Paris, passent une ou deux', 'péniche', 'péniches', 'à chaque heure.', 'Avec « une ou deux », on peut en compter deux : le nom se met au pluriel, une ou deux péniches.'),
     P('a1-voy-409', 4, T, 'À Avignon, les deux grands', 'festival', 'festivals', 'de théâtre de juillet attirent beaucoup de voyageurs.', 'Après « les deux grands », le nom est au pluriel ; « festival » fait exception aux noms en -al : un s.'),
     P('a1-voy-410', 4, T, 'Les plus hauts', 'sommet', 'sommets', 'de l\'Himalaya gardent de la neige en plein été.', 'Le petit mot « les », un peu loin devant « plus hauts », commande : le nom est au pluriel, des sommets.')
   ]);
@@ -100,9 +100,9 @@
     A('a2-voy-404', 4, T, 'Les fontaines de la place Navona, à Rome, sont', 'célèbre', 'célèbres', 'dans le monde entier.', 'L\'adjectif est loin, mais il parle de « les fontaines » (féminin pluriel) : on ajoute un s.'),
     A('a2-voy-405', 4, T, 'La cathédrale Notre-Dame de Paris, au bord de la Seine, est', 'imposant', 'imposante', '.', 'L\'adjectif est loin, mais il parle de « la cathédrale » (féminin singulier) : on ajoute un e, imposante.'),
     A('a2-voy-406', 4, T, 'En Arménie, nous visitons de', 'vieux', 'vieilles', 'églises de pierre.', 'L\'adjectif est avant le nom « églises » (féminin pluriel) : « vieux » devient « vieilles ».'),
-    A('a2-voy-407', 4, T, 'Le train des Andes traverse de', 'haut', 'hautes', 'montagnes au Pérou.', 'L\'adjectif est avant le nom « montagnes » (féminin pluriel) : on ajoute un e et un s, hautes.'),
+    A('a2-voy-407', 4, T, 'À Amsterdam, nous louons des vélos', 'orange', 'orange', 'pour la journée.', 'Piège : « orange » est d\'abord le nom d\'un fruit ; employé pour une couleur, il reste invariable, des vélos orange.'),
     A('a2-voy-408', 4, T, 'Mon frère et ma sœur sont', 'impatient', 'impatients', 'de monter dans l\'avion.', 'L\'adjectif parle de « mon frère et ma sœur » : un masculin et un féminin, donc masculin pluriel.'),
-    A('a2-voy-409', 4, T, 'Dans l\'entrée, le sac et la valise sont très', 'lourd', 'lourds', '.', 'L\'attribut parle de « le sac et la valise » : un masculin et un féminin, donc masculin pluriel.'),
+    A('a2-voy-409', 4, T, 'La traversée en bateau jusqu\'en Corse dure six heures et', 'demi', 'demie', '.', 'Placé après le nom, « demi » s\'accorde en genre seulement avec « heures » (féminin) : six heures et demie, sans s.'),
     A('a2-voy-410', 4, T, 'Le Brésil et l\'Argentine sont', 'voisin', 'voisins', '.', 'L\'adjectif parle de « le Brésil et l\'Argentine » : un masculin et un féminin, donc masculin pluriel.')
   ]);
 
@@ -121,14 +121,14 @@
 
     // Palier 2 : saisie, verbes en -er avec tous les sujets
     V('a3-voy-201', 2, T, 'J\'', 'emporter', 'emporte', 'un guide sur l\'Écosse dans mon sac.', 'Le sujet est « je » (j\') : le verbe en -er se termine par -e, j\'emporte.'),
-    V('a3-voy-202', 2, T, 'Tu', 'parler', 'parles', 'un peu italien avec le serveur ?', 'Le sujet est « tu » : le verbe prend un s à la fin, tu parles.'),
+    V('a3-voy-202', 2, T, 'Avec le serveur de Florence, tu ne', 'parler', 'parles', 'pas encore italien.', '« ne » s\'intercale entre le sujet et le verbe : le sujet reste « tu », le verbe prend un s, tu parles.'),
     V('a3-voy-203', 2, T, 'Les guides', 'expliquer', 'expliquent', 'l\'histoire du Colisée aux visiteurs.', '« Les guides » est au pluriel : le verbe prend -ent, ils expliquent.'),
     V('a3-voy-204', 2, T, 'Elle', 'dessiner', 'dessine', 'les toits de Paris dans son carnet de voyage.', 'Le sujet est « elle », au singulier : le verbe en -er finit par -e, elle dessine.'),
     V('a3-voy-205', 2, T, 'On', 'déguster', 'déguste', 'des pâtes fraîches à Bologne.', 'Le sujet est « on », qui se conjugue comme « il » : le verbe finit par -e, on déguste.'),
     V('a3-voy-206', 2, T, 'Nous', 'longer', 'longeons', 'la côte en voilier jusqu\'à Nice.', 'Le sujet est « nous » : le verbe finit par -ons, et on garde le e après le g, nous longeons.'),
     V('a3-voy-207', 2, T, 'Vous', 'écouter', 'écoutez', 'le guide dans un temple de Kyoto.', 'Le sujet est « vous » : le verbe se termine par -ez, vous écoutez.'),
-    V('a3-voy-208', 2, T, 'Ils', 'camper', 'campent', 'près d\'un lac en Finlande.', 'Le sujet est « ils », au pluriel : le verbe prend -ent, ils campent.'),
-    V('a3-voy-209', 2, T, 'Elles', 'danser', 'dansent', 'la samba au carnaval de Rio.', 'Le sujet est « elles », au pluriel : le verbe prend -ent, elles dansent.'),
+    V('a3-voy-208', 2, T, 'Chaque été, mes cousins d\'Helsinki', 'camper', 'campent', 'au bord d\'un lac.', 'Le sujet est « mes cousins », que « d\'Helsinki » complète : il est au pluriel, ils campent.'),
+    V('a3-voy-209', 2, T, 'Au carnaval de Rio, les écoles de samba', 'défiler', 'défilent', 'toute la nuit.', 'Le sujet est « les écoles » (de samba), au pluriel : le verbe prend -ent, elles défilent.'),
     V('a3-voy-210', 2, T, 'Le capitaine', 'saluer', 'salue', 'les passagers sur le pont du bateau.', '« Le capitaine » est au singulier, comme « il » : le verbe finit par -e, il salue.'),
 
     // Palier 3 : saisie, verbes fréquents des 2e et 3e groupes
@@ -162,7 +162,7 @@
     C('a4-voy-102', 1, T, 'Sur la Côte d\'Azur, nous nageons dans une eau', 'clair', 'claire', '.', 'L\'adjectif parle de « une eau » (féminin singulier) : on ajoute un e, claire.', ['clair', 'clairs', 'claires']),
     C('a4-voy-103', 1, T, 'Les gondoliers de Venise', 'ramer', 'rament', 'debout à l\'arrière de la gondole.', '« Les gondoliers » est au pluriel, comme « ils » : le verbe prend -ent, ils rament.', ['rame', 'rames', 'ramer']),
     C('a4-voy-104', 1, T, 'Sur la Seine, plusieurs', 'bateau', 'bateaux', 'promènent les touristes au pied de la tour Eiffel.', 'Après « plusieurs », le nom est au pluriel ; les noms en -eau prennent un x : des bateaux.', ['bateaus', 'bateau', 'bateauxs']),
-    C('a4-voy-105', 1, T, 'Les falaises de Douvres, en Angleterre, sont', 'blanc', 'blanches', '.', 'L\'adjectif parle de « les falaises » (féminin pluriel) : « blanc » devient « blanches ».', ['blanc', 'blancs', 'blanche']),
+    C('a4-voy-105', 1, T, 'Les falaises d\'Étretat sont très', 'haut', 'hautes', '.', 'L\'adjectif parle de « les falaises » (féminin pluriel) : on ajoute un e et un s, hautes.', ['haut', 'hauts', 'haute']),
     C('a4-voy-106', 1, T, 'Chaque matin, le car', 'emmener', 'emmène', 'le groupe vers un nouveau village.', '« Le car » est au singulier, comme « il » : le verbe finit par -e, il emmène.', ['emmènes', 'emmènent', 'emmener']),
     C('a4-voy-107', 1, T, 'Ma mère glisse un', 'billet', 'billet', 'de train dans sa poche.', 'Après « un », il n\'y a qu\'un seul billet : le nom reste au singulier, sans s.', ['billets', 'billetent', 'billetx']),
     C('a4-voy-108', 1, T, 'Les volcans d\'Hawaï sont encore', 'actif', 'actifs', '.', 'L\'adjectif parle de « les volcans » (masculin pluriel) : on ajoute un s, actifs.', ['actif', 'active', 'actives']),
@@ -198,11 +198,11 @@
     C('a4-voy-402', 4, T, 'Chaque', 'voyageur', 'voyageur', 'reçoit un plan de la ville.', 'Après « chaque », on parle des voyageurs un par un : le nom reste au singulier, sans s.'),
     C('a4-voy-403', 4, T, 'Chaque wagon du train', 'porter', 'porte', 'un numéro.', 'Avec « chaque wagon », le sujet est au singulier : le verbe finit par -e, il porte.'),
     C('a4-voy-404', 4, T, 'Le palais et la cathédrale de Séville sont très', 'ancien', 'anciens', '.', 'L\'adjectif parle de « le palais et la cathédrale » : un masculin et un féminin, donc masculin pluriel.'),
-    C('a4-voy-405', 4, T, 'Au marché de Naples, nous achetons de grosses tomates', 'rouge', 'rouges', '.', 'L\'adjectif parle de « tomates » (féminin pluriel), comme « grosses » : on ajoute un s, rouges.'),
+    C('a4-voy-405', 4, T, 'Au marché de Naples, nous achetons un cageot de tomates bien', 'mûr', 'mûres', '.', 'Le sens décide : ce qui est mûr, ce sont les tomates, pas le cageot. Féminin pluriel : mûres.'),
     C('a4-voy-406', 4, T, 'Les guides, malgré la pluie,', 'continuer', 'continuent', 'la visite.', 'Le sujet est « les guides », loin du verbe : il est au pluriel, donc le verbe prend -ent.'),
     C('a4-voy-407', 4, T, 'Voici le phare qui', 'guider', 'guide', 'les bateaux vers le port.', '« qui » remplace « le phare », au singulier : le verbe finit par -e, il guide.'),
     C('a4-voy-408', 4, T, 'Ces beaux paysages, nous les', 'photographier', 'photographions', 'du haut de la colline.', '« les » est devant le verbe, mais le sujet est « nous » : le verbe finit par -ons.'),
-    C('a4-voy-409', 4, T, 'Nous offrons à Mamie deux', 'éventail', 'éventails', 'espagnols.', 'Après « deux », le nom est au pluriel ; « éventail » suit la règle des noms en -ail : il prend un s.'),
+    C('a4-voy-409', 4, T, 'Dans les gares d\'Europe, la plupart des voyageurs', 'préférer', 'préfèrent', 'le train de jour.', '« La plupart des voyageurs » désigne plusieurs personnes : le verbe est au pluriel, ils préfèrent, avec un è.'),
     C('a4-voy-410', 4, T, 'Les très', 'beau', 'beaux', 'jardins de Kyoto invitent au calme.', 'L\'adjectif est avant « jardins » (masculin pluriel), après « les très » : « beau » prend un x.')
   ]);
 })();

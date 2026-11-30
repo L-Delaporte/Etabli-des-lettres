@@ -45,14 +45,14 @@
 
     // Palier 4 : saisie, auxiliaire être (accord avec le sujet) et pièges
     C('c5-oce-401', 4, T, 'Hier soir, les tortues marines sont', 'revenir', 'revenues', 'pondre sur la plage.', 'Avec « être », le participe s\'accorde avec le sujet : « les tortues » est féminin pluriel, donc -ues.'),
-    C('c5-oce-402', 4, T, 'Ce matin, Léa est', 'partir', 'partie', 'en bateau avec son oncle.', 'Avec « être », le participe s\'accorde avec le sujet : « Léa » est féminin singulier, on ajoute -e : partie.'),
-    C('c5-oce-403', 4, T, 'L\'été dernier, mes cousins sont', 'aller', 'allés', 'voir les phares de Bretagne.', 'Avec « être », le participe s\'accorde avec « mes cousins », masculin pluriel : on ajoute -s à allé.'),
-    C('c5-oce-404', 4, T, 'Après la plongée, la monitrice est', 'remonter', 'remontée', 'lentement à la surface.', 'Avec « être », le participe s\'accorde avec « la monitrice », féminin singulier : remonté prend un -e.'),
-    C('c5-oce-405', 4, T, 'Dimanche, les baleines sont', 'arriver', 'arrivées', 'dans la baie au lever du soleil.', 'Avec « être », accord avec « les baleines », féminin pluriel : on ajoute -es au participe arrivé.'),
+    C('c5-oce-402', 4, T, 'Ce matin, Léa et son petit frère sont', 'partir', 'partis', 'en bateau avec leur oncle.', 'Avec « être », accord avec le sujet. Un nom féminin et un nom masculin ensemble donnent un masculin pluriel : partis.'),
+    C('c5-oce-403', 4, T, 'L\'été dernier, mes cousines, avec leur grand chien noir, sont', 'aller', 'allées', 'voir les phares de Bretagne.', 'Avec « être », accord avec le sujet. Ce n\'est pas « chien » : qui est allé ? « mes cousines », féminin pluriel : allées.'),
+    C('c5-oce-404', 4, T, 'Après une longue plongée près de l\'épave, la monitrice du club est', 'remonter', 'remontée', 'lentement à la surface.', 'Avec « être », accord avec le sujet. Ce n\'est pas « club » : qui est remonté ? « la monitrice », féminin singulier : remontée.'),
+    C('c5-oce-405', 4, T, 'Dimanche, la mère baleine et son baleineau sont', 'arriver', 'arrivés', 'dans la baie au lever du soleil.', 'Avec « être », accord avec le sujet. Un nom féminin et un nom masculin ensemble donnent un masculin pluriel : arrivés.'),
     C('c5-oce-406', 4, T, 'Ce matin, le petit dauphin est', 'venir', 'venu', 'jouer près de notre bateau.', 'Avec « être », le participe s\'accorde avec le sujet. « Le petit dauphin » est masculin singulier : venu, sans -e.'),
     C('c5-oce-407', 4, T, 'Hier, deux exploratrices sont', 'descendre', 'descendues', 'au fond de la mer dans un petit sous-marin.', 'Avec « être », accord avec « deux exploratrices », féminin pluriel : descendu prend -es.'),
     C('c5-oce-408', 4, T, 'Hier soir, notre bateau a', 'rejoindre', 'rejoint', 'le port avant la marée basse.', 'Avec « avoir », pas d\'accord avec le sujet. « Rejoindre » fait rejoint, en -int, comme « peint ».'),
-    C('c5-oce-409', 4, T, 'Ce midi, mes sœurs sont', 'rentrer', 'rentrées', 'de la plage avec un seau de coquillages.', 'Avec « être », le participe s\'accorde avec « mes sœurs », féminin pluriel : on ajoute -es à rentré.'),
+    C('c5-oce-409', 4, T, 'Lou et Inès, vous êtes', 'rentrer', 'rentrées', 'de la plage avec un seau plein de coquillages !', 'Avec « être », accord avec le sujet « vous ». Ici, « vous » désigne Lou et Inès, deux filles : féminin pluriel, rentrées.'),
     C('c5-oce-410', 4, T, 'L\'an dernier, la ville a', 'construire', 'construit', 'un nouveau phare au bout de la jetée.', 'Avec « avoir », pas d\'accord avec le sujet. Au féminin, « construite » fait entendre le t : construit.')
   ]);
 
@@ -94,12 +94,12 @@
     D('c6-oce-310', 3, T, 'Si les baleines entraient dans le port demain, toute la ville', 'accourir', 'accourrait', 'pour les voir.', 'Après « si + imparfait », conditionnel. Comme « courir », « accourir » prend deux r : elle accourrait.'),
 
     // Palier 4 : saisie, pièges -rai (futur) ou -rais (conditionnel) avec je
-    D('c6-oce-401', 4, T, 'Quand la marée sera basse, je', 'chercher', 'chercherai', 'des crabes sous les rochers.', '« Quand la marée sera basse » est au futur : c\'est prévu, donc futur. Avec « je », le futur finit par -rai, sans s.'),
+    D('c6-oce-401', 4, T, 'S\'il fait beau demain matin, je', 'chercher', 'chercherai', 'des crabes sous les rochers.', 'Piège : « si » suivi du présent (« s\'il fait ») annonce une action probable : futur. Avec « je », -rai, sans s.'),
     D('c6-oce-402', 4, T, 'Si j\'avais des jumelles, j\'', 'apercevoir', 'apercevrais', 'les baleines au large.', '« Si j\'avais » est à l\'imparfait : c\'est imaginé, donc conditionnel. Avec « je », la terminaison est -rais.'),
     D('c6-oce-403', 4, T, 'Demain, c\'est promis, je', 'nettoyer', 'nettoierai', 'le pont du bateau avec toi.', '« Demain, c\'est promis » : l\'action est certaine, donc futur. Le y devient i, et « je » prend -rai, sans s.'),
-    D('c6-oce-404', 4, T, 'Si la mer était moins froide aujourd\'hui, je me', 'baigner', 'baignerais', 'encore une heure.', '« Si la mer était » (imparfait) imagine autre chose : conditionnel. Avec « je », la terminaison est -rais.'),
-    D('c6-oce-405', 4, T, 'Dès que nous arriverons au phare, je', 'monter', 'monterai', 'les marches jusqu\'à la lampe.', '« Dès que nous arriverons » est au futur : c\'est sûr, donc futur. Avec « je », la terminaison est -rai, sans s.'),
-    D('c6-oce-406', 4, T, 'Si je pouvais respirer sous l\'eau, j\'', 'explorer', 'explorerais', 'les récifs de corail sans masque.', '« Si je pouvais » est à l\'imparfait : c\'est un rêve, donc conditionnel. Avec « je », on écrit -rais.'),
+    D('c6-oce-404', 4, T, 'Petit, je savais déjà qu\'un jour je', 'voir', 'verrais', 'une baleine bleue de mes propres yeux.', 'Après un verbe au passé (« je savais »), l\'avenir vu du passé se met au conditionnel. « Voir » fait verr- : je verrais.'),
+    D('c6-oce-405', 4, T, 'Hier, j\'ai promis au gardien que je', 'monter', 'monterais', 'avec lui les marches jusqu\'à la lampe.', 'Piège : après « j\'ai promis » (passé), l\'avenir vu du passé se met au conditionnel. Avec « je », -rais.'),
+    D('c6-oce-406', 4, T, 'Si le brouillard se lève avant ce soir, je', 'distinguer', 'distinguerai', 'enfin la côte depuis le pont.', 'Piège : « si » suivi du présent (« se lève ») annonce une action probable : futur. Avec « je », -rai, sans s.'),
     D('c6-oce-407', 4, T, 'L\'été prochain, quand j\'aurai dix ans, j\'', 'apprendre', 'apprendrai', 'à plonger avec une bouteille.', '« Quand j\'aurai dix ans » est au futur : c\'est certain, donc futur. Avec « je », la terminaison est -rai.'),
     D('c6-oce-408', 4, T, 'Si un jour je trouvais une perle dans une huître, je l\'', 'offrir', 'offrirais', 'à ma mère.', '« Si un jour je trouvais » (imparfait) imagine une situation : conditionnel. Avec « je », -rais, avec un s.'),
     D('c6-oce-409', 4, T, 'Demain matin, quand le bateau partira, je', 'saluer', 'saluerai', 'le gardien du phare.', '« Quand le bateau partira » est au futur : c\'est prévu, donc futur. Avec « je », on garde le e : saluerai.'),
@@ -150,10 +150,10 @@
     O('c7-oce-404', 4, T, '', 'offrir', 'Offre', 'ce joli coquillage à ta grand-mère, Ilan.', 'Piège : « offrir » se conjugue comme un verbe en -er (tu offres). À l\'impératif avec « tu », pas de s : offre.'),
     O('c7-oce-405', 4, T, 'Des coquillages ? Il y en a plein :', 'ramasser', 'ramasses', '-en quelques-uns pour ta collection !', 'Devant « en », le verbe en -er prend un s pour la liaison : ramasses-en. Sans « en », on écrit « ramasse ».'),
     O('c7-oce-406', 4, T, '', 'vouloir', 'Veuillez', 'attacher vos gilets avant le départ du bateau.', 'Formule polie avec « vous » (« vos gilets ») : l\'impératif de « vouloir » est veuillez, très irrégulier.'),
-    O('c7-oce-407', 4, T, 'Après la plongée,', 'rincer', 'rincez', 'vos masques à l\'eau douce, les amis.', 'On parle aux amis (« vos masques ») : impératif avec « vous ». La terminaison est -ez, sans sujet devant.'),
+    O('c7-oce-407', 4, T, '', 'aller', 'Va', 'y chercher ton seau, Malo : la marée l\'a emporté près des rochers.', 'Piège : ici, « y » va avec « chercher », pas avec « va » : pas de trait d\'union, donc pas de s ajouté : va.'),
     O('c7-oce-408', 4, T, '', 'apprendre', 'Apprenons', 'le nom de chaque coquillage de notre collection.', '« Notre collection » : impératif avec « nous ». « Apprendre » fait comme « prendre » : apprenons, un seul n.'),
     O('c7-oce-409', 4, T, 'Ne', 'toucher', 'touche', 'pas le corail, Romy : il est très fragile.', 'Même avec « ne… pas », l\'impératif garde sa forme. On parle à Romy : avec « tu », verbe en -er sans s.'),
-    O('c7-oce-410', 4, T, '', 'courir', 'Cours', 'chercher maman, Jules : un dauphin joue près du bord !', 'On parle à Jules : impératif avec « tu ». « Courir » fait cours, avec un s, comme « tu cours ».')
+    O('c7-oce-410', 4, T, 'Ne', 'craindre', 'crains', 'rien, Jules : ce petit bernard-l\'ermite ne pince pas.', 'On parle à Jules : impératif avec « tu ». « Craindre » fait crains, comme « peindre » fait peins : -ains, avec un s.')
   ]);
 
   LettresBank.add('conj-8', [
@@ -196,13 +196,13 @@
     // Palier 4 : saisie, venir, tenir, être, avoir et faire
     S('c8-oce-401', 4, T, 'Soudain, un jeune dauphin', 'venir', 'vint', 'nager tout près de nos kayaks.', '« Soudain » : action brève, passé simple. « Venir » avec « il » fait vint, en -int, sans e.'),
     S('c8-oce-402', 4, T, 'Alors les marins', 'tenir', 'tinrent', 'fermement la barre et franchirent la grande vague.', '« Franchirent » est au passé simple, ce verbe aussi. « Tenir » avec « ils » fait tinrent, comme « vinrent ».'),
-    S('c8-oce-403', 4, T, 'En 1960, Jacques Piccard et Don Walsh', 'descendre', 'descendirent', 'pour la première fois au fond de la fosse des Mariannes.', '« En 1960 » : un exploit terminé, raconté au passé simple. « Descendre » avec « ils » : descend- et -irent.'),
+    S('c8-oce-403', 4, T, 'En 1960, Jacques Piccard et Don Walsh', 'atteindre', 'atteignirent', 'pour la première fois le fond de la fosse des Mariannes.', '« En 1960 » : un exploit terminé, passé simple. « Atteindre » prend le radical atteign- : ils atteignirent.'),
     S('c8-oce-404', 4, T, 'Tout à coup, il y', 'avoir', 'eut', 'un grand plouf : une baleine venait de sauter !', '« Tout à coup » : action soudaine, passé simple. « Avoir » avec « il » fait eut : il y eut.'),
-    S('c8-oce-405', 4, T, 'Ce jour-là, les enfants', 'faire', 'firent', 'une sortie en mer et virent des phoques.', '« Ce jour-là » et « virent » : passé simple. « Faire » avec « ils » fait firent, en -irent.'),
+    S('c8-oce-405', 4, T, 'Alors, du fond de la baie,', 'venir', 'vinrent', 'trois phoques curieux qui entourèrent notre barque.', 'Piège : le sujet est placé après le verbe. Qui vint ? « trois phoques » (ils), pas « la baie » : vinrent.'),
     S('c8-oce-406', 4, T, 'Ce jour-là, ma tante', 'devenir', 'devint', 'capitaine d\'un grand voilier et fit la fête avec son équipage.', '« Ce jour-là » et « fit » : passé simple. « Devenir » fait comme « venir » : elle devint, en -int.'),
     S('c8-oce-407', 4, T, 'Alors nous', 'faire', 'fîmes', 'le tour de l\'île en bateau.', '« Alors » annonce une action terminée : passé simple. « Faire » avec « nous » fait fîmes, avec un î.'),
     S('c8-oce-408', 4, T, 'Ce matin-là, les baleines', 'revenir', 'revinrent', 'dans la baie pour la première fois de l\'année.', '« Ce matin-là » : action terminée, passé simple. « Revenir » fait comme « venir » : elles revinrent.'),
     S('c8-oce-409', 4, T, 'Le vieux marin', 'retenir', 'retint', 'son souffle quand la baleine passa sous la barque.', '« Quand la baleine passa » est au passé simple, ce verbe aussi. « Retenir » fait comme « tenir » : il retint.'),
-    S('c8-oce-410', 4, T, 'Ce jour-là, les deux explorateurs', 'avoir', 'eurent', 'la joie de filmer un calmar géant.', '« Ce jour-là » : action terminée, passé simple. « Avoir » avec « ils » fait eurent, en -urent.')
+    S('c8-oce-410', 4, T, 'Ce matin-là, le capitaine et sa fille', 'être', 'furent', 'les premiers à apercevoir les bélugas.', 'Deux sujets reliés par « et » font un pluriel (ils). « Être » au passé simple est très irrégulier : ils furent.')
   ]);
 })();

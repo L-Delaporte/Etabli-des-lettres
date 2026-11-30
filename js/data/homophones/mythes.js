@@ -18,25 +18,25 @@
     A('h1-myt-108', 1, T, 'Comme Hercule, tu', 'as', 'beaucoup de courage !'),
     A('h1-myt-109', 1, T, '', 'Ah', '! Voilà enfin le château du roi Arthur.'),
     // Palier 2 : et / est / es / ai (QCM)
-    E('h1-myt-201', 2, T, 'Le phénix', 'est', 'un oiseau qui renaît de ses cendres.'),
+    E('h1-myt-201', 2, T, 'Le phénix, cet oiseau aux plumes flamboyantes,', 'est', 'capable de renaître de ses cendres.'),
     E('h1-myt-202', 2, T, 'Le palais des dieux grecs', 'est', 'perché au sommet de l\'Olympe.'),
     E('h1-myt-203', 2, T, 'Pour les anciens Égyptiens, Râ', 'est', 'le dieu du Soleil.'),
     E('h1-myt-204', 2, T, 'Le trident de Poséidon', 'est', 'une grande fourche à trois dents.'),
-    E('h1-myt-205', 2, T, 'Castor', 'et', 'Pollux sont des jumeaux inséparables.'),
+    E('h1-myt-205', 2, T, 'Le valeureux Castor', 'et', 'son frère Pollux sont des jumeaux inséparables.'),
     E('h1-myt-206', 2, T, 'La licorne a une corne torsadée', 'et', 'un pelage d\'un blanc éclatant.'),
-    E('h1-myt-207', 2, T, 'Les Muses chantent', 'et', 'dansent sur le mont Parnasse.'),
+    E('h1-myt-207', 2, T, 'Les neuf Muses chantent avec grâce', 'et', 'dansent sur les pentes du mont Parnasse.'),
     E('h1-myt-208', 2, T, 'Avec ton casque doré, tu', 'es', 'un vrai héros de légende.'),
-    E('h1-myt-209', 2, T, 'J\'', 'ai', 'lu l\'histoire du cheval de Troie.'),
+    E('h1-myt-209', 2, T, 'Hier soir, j\'', 'ai', 'lu l\'histoire du cheval de Troie, la ruse d\'Ulysse.'),
     // Palier 3 : a / à et et / est mélangés (saisie)
     A('h1-myt-301', 3, T, 'Hermès porte des ailes', 'à', 'ses sandales et à son casque.'),
-    E('h1-myt-302', 3, T, 'Pégase', 'est', 'un cheval blanc muni de grandes ailes.'),
-    A('h1-myt-303', 3, T, 'Le géant Atlas', 'a', 'porté le ciel sur ses épaules.'),
+    E('h1-myt-302', 3, T, 'Pégase, le fidèle compagnon de Bellérophon,', 'est', 'un cheval blanc muni de grandes ailes.'),
+    A('h1-myt-303', 3, T, 'Le Titan Atlas, d\'une force colossale,', 'a', 'longtemps porté la voûte céleste sur ses épaules.'),
     E('h1-myt-304', 3, T, 'Odin a un seul œil', 'et', 'deux corbeaux qui lui rapportent les nouvelles.'),
-    A('h1-myt-305', 3, T, 'Ariane', 'a', 'aidé Thésée à sortir du labyrinthe.'),
+    A('h1-myt-305', 3, T, 'Ariane, la fille du roi Minos,', 'a', 'aidé Thésée à sortir du labyrinthe.'),
     E('h1-myt-306', 3, T, 'Le Sphinx pose une énigme', 'et', 'attend la bonne réponse.'),
     A('h1-myt-307', 3, T, 'Tu', 'as', 'dessiné un griffon avec un corps de lion et des ailes d\'aigle.'),
     E('h1-myt-308', 3, T, 'Dans ma quête, j\'', 'ai', 'traversé sept mers et sept montagnes.'),
-    E('h1-myt-309', 3, T, 'Poséidon', 'est', 'le dieu des mers et des océans.'),
+    E('h1-myt-309', 3, T, 'Poséidon, que les Romains appelaient Neptune,', 'est', 'le dieu des mers et des océans.'),
     // Palier 4 : pièges (saisie)
     A('h1-myt-401', 4, T, 'Hercule', 'a', 'à accomplir douze travaux très difficiles.'),
     A('h1-myt-402', 4, T, 'Le jeune héros a', 'à', 'franchir trois épreuves avant l\'aube.'),
@@ -44,7 +44,7 @@
     A('h1-myt-404', 4, T, '', 'À', 'Rome, la déesse Athéna s\'appelait Minerve.'),
     A('h1-myt-405', 4, T, 'Le centaure est', 'à', 'la fois homme et cheval.'),
     E('h1-myt-406', 4, T, 'Le dieu Janus a deux visages : l\'un regarde le passé', 'et', 'l\'autre l\'avenir.'),
-    E('h1-myt-407', 4, T, 'Jason', 'est', 'allé chercher la toison d\'or.'),
+    E('h1-myt-407', 4, T, 'Avec ses compagnons, Jason', 'est', 'allé chercher la toison d\'or jusqu\'en Colchide.'),
     A('h1-myt-408', 4, T, 'Qui', 'a', 'dompté le cheval ailé Pégase ?'),
     E('h1-myt-409', 4, T, 'Toi qui', 'es', 'si curieux, écoute la légende du roi Arthur.')
   ]);
@@ -61,35 +61,35 @@
     O('h2-myt-108', 1, T, 'Les Égyptiens', 'ont', 'construit des temples pour leurs dieux.'),
     O('h2-myt-109', 1, T, 'Les dieux de l\'Olympe', 'ont', 'chacun un pouvoir particulier.'),
     // Palier 2 : son / sont (saisie)
-    S('h2-myt-201', 2, T, 'Pénélope travaille à', 'son', 'métier à tisser chaque jour.'),
+    S('h2-myt-201', 2, T, 'Chaque nuit, Pénélope défait en secret la toile tissée sur', 'son', 'métier pendant la journée.'),
     S('h2-myt-202', 2, T, 'Les pommes d\'or du jardin des Hespérides', 'sont', 'gardées par un dragon.'),
     S('h2-myt-203', 2, T, 'Héphaïstos fabrique des merveilles dans', 'son', 'atelier sous un volcan.'),
     S('h2-myt-204', 2, T, 'Les lutins des légendes irlandaises', 'sont', 'malicieux et pleins d\'humour.'),
     S('h2-myt-205', 2, T, 'La déesse Freyja voyage dans', 'son', 'char tiré par deux chats.'),
-    S('h2-myt-206', 2, T, 'Les héros grecs', 'sont', 'souvent aidés par une divinité.'),
+    S('h2-myt-206', 2, T, 'Les héros grecs, d\'Achille à Persée,', 'sont', 'souvent aidés par une divinité.'),
     S('h2-myt-207', 2, T, 'Chaque chevalier de la Table ronde a', 'son', 'siège autour du roi Arthur.'),
-    S('h2-myt-208', 2, T, 'Les Cyclopes', 'sont', 'des géants qui n\'ont qu\'un œil.'),
-    S('h2-myt-209', 2, T, 'Le phénix déploie', 'son', 'plumage de feu.'),
+    S('h2-myt-208', 2, T, 'Les Cyclopes, forgerons de la foudre de Zeus,', 'sont', 'des géants qui n\'ont qu\'un œil.'),
+    S('h2-myt-209', 2, T, 'Le phénix déploie lentement', 'son', 'plumage aux reflets de feu.'),
     // Palier 3 : on / ont (saisie)
     O('h2-myt-301', 3, T, 'En Grèce,', 'on', 'célébrait des jeux en l\'honneur de Zeus à Olympie.'),
-    O('h2-myt-302', 3, T, 'Les sculpteurs', 'ont', 'souvent représenté Poséidon avec un trident.'),
-    O('h2-myt-303', 3, T, 'Les Celtes', 'ont', 'imaginé de nombreuses fées et des enchanteurs.'),
+    O('h2-myt-302', 3, T, 'Les sculpteurs de l\'Antiquité', 'ont', 'souvent représenté Poséidon avec un trident.'),
+    O('h2-myt-303', 3, T, 'Les Celtes, grands conteurs,', 'ont', 'imaginé de nombreuses fées et des enchanteurs.'),
     O('h2-myt-304', 3, T, 'Grâce au fil d\'Ariane,', 'on', 'peut retrouver la sortie du labyrinthe.'),
     O('h2-myt-305', 3, T, 'Dans les légendes chinoises,', 'on', 'voit souvent des dragons porter bonheur.'),
-    O('h2-myt-306', 3, T, 'Les Argonautes', 'ont', 'navigué jusqu\'en Colchide.'),
+    O('h2-myt-306', 3, T, 'Les Argonautes, menés par Jason,', 'ont', 'navigué jusqu\'en Colchide, au bord de la mer Noire.'),
     O('h2-myt-307', 3, T, 'Quand', 'on', 'lit l\'Odyssée, on découvre mille aventures.'),
-    O('h2-myt-308', 3, T, 'Les Romains', 'ont', 'donné le nom de Neptune au dieu des mers.'),
+    O('h2-myt-308', 3, T, 'Les Romains, grands admirateurs des Grecs,', 'ont', 'donné le nom de Neptune au dieu des mers.'),
     O('h2-myt-309', 3, T, 'Hercule et Thésée', 'ont', 'accompli des exploits extraordinaires.'),
     // Palier 4 : pièges (saisie)
     S('h2-myt-401', 4, T, 'Les dragons', 'sont', '-ils cracheurs de feu dans toutes les légendes ?'),
     O('h2-myt-402', 4, T, '', 'Ont', '-ils déjà vu un phénix renaître ?'),
     S('h2-myt-403', 4, T, 'Hermès et Iris', 'sont', 'allés porter un message aux humains.'),
-    S('h2-myt-404', 4, T, 'Arthur retire', 'son', 'épée de la pierre et devient roi.'),
+    S('h2-myt-404', 4, T, 'Dans quelle île lointaine', 'sont', 'arrivés les compagnons d\'Ulysse ?'),
     S('h2-myt-405', 4, T, 'Ulysse raconte', 'son', 'incroyable aventure au roi des Phéaciens.'),
     O('h2-myt-406', 4, T, 'À Delphes,', 'on', 'a bâti un grand temple pour Apollon.'),
     O('h2-myt-407', 4, T, 'Mes amis et moi,', 'on', 'adore les légendes des chevaliers.'),
     O('h2-myt-408', 4, T, 'Mon grand-père dit qu\'', 'on', 'peut voir Pégase dans les étoiles.'),
-    O('h2-myt-409', 4, T, 'Les dieux nordiques', 'ont', 'un arc-en-ciel pour pont : le Bifröst.')
+    O('h2-myt-409', 4, T, 'Les dieux nordiques, dit-on,', 'ont', 'un arc-en-ciel pour pont : le Bifröst.')
   ]);
 
   LettresBank.add('homo-3', [
@@ -107,7 +107,7 @@
     // Palier 2 : ou / où (saisie)
     U('h3-myt-201', 2, T, 'Thésée doit choisir : aller à gauche', 'ou', 'à droite dans le labyrinthe.'),
     U('h3-myt-202', 2, T, 'Veux-tu lire la légende de Thor', 'ou', 'celle d\'Odin ?'),
-    U('h3-myt-203', 2, T, 'Voici la grotte', 'où', 'Hermès est né.'),
+    U('h3-myt-203', 2, T, 'Voici la grotte du mont Cyllène,', 'où', 'la nymphe Maïa a donné naissance à Hermès.'),
     U('h3-myt-204', 2, T, 'Jason arrive en Colchide,', 'où', 'l\'attend un trésor fabuleux.'),
     U('h3-myt-205', 2, T, 'Avalon est une île magique', 'où', 'poussent des pommes merveilleuses.'),
     U('h3-myt-206', 2, T, 'Un griffon', 'ou', 'une licorne : laquelle préfères-tu ?'),
@@ -118,12 +118,12 @@
     // Palier 3 : ce / se (saisie)
     C('h3-myt-301', 3, T, 'Dans les légendes, Zeus', 'se', 'transforme souvent en animal.'),
     C('h3-myt-302', 3, T, 'Le sage centaure Chiron', 'se', 'charge d\'éduquer les jeunes héros.'),
-    C('h3-myt-303', 3, T, '', 'Ce', 'navire rapide porte le nom d\'Argo.'),
-    C('h3-myt-304', 3, T, 'Les dieux de l\'Olympe', 'se', 'réunissent autour d\'un grand banquet.'),
+    C('h3-myt-303', 3, T, '', 'Ce', 'navire rapide, construit avec l\'aide d\'Athéna, porte le nom d\'Argo.'),
+    C('h3-myt-304', 3, T, 'Les dieux de l\'Olympe, invités par Zeus,', 'se', 'réunissent autour d\'un grand banquet.'),
     C('h3-myt-305', 3, T, 'Le scribe égyptien recopie', 'ce', 'papyrus consacré au dieu Thot.'),
     C('h3-myt-306', 3, T, 'Quand le phénix vieillit, il', 'se', 'construit un nid de plantes parfumées.'),
     C('h3-myt-307', 3, T, 'Sous', 'ce', 'grand chêne, les druides célébraient la nature.'),
-    C('h3-myt-308', 3, T, 'Les elfes de la forêt', 'se', 'cachent derrière les arbres.'),
+    C('h3-myt-308', 3, T, 'Les elfes de la forêt, discrets et rapides,', 'se', 'cachent derrière les arbres au moindre bruit.'),
     C('h3-myt-309', 3, T, 'Dans', 'ce', 'récit nordique, un frêne géant relie tous les mondes.'),
     C('h3-myt-310', 3, T, 'Le dieu Loki', 'se', 'déguise sans cesse pour jouer des tours.'),
     // Palier 4 : pièges (saisie)
@@ -133,9 +133,9 @@
     C('h3-myt-404', 4, T, '', 'Ce', 'que raconte cette légende est incroyable.'),
     C('h3-myt-405', 4, T, 'Les Grecs écoutaient avec attention', 'ce', 'que disait la Pythie.'),
     U('h3-myt-406', 4, T, 'À l\'époque', 'où', 'les dieux vivaient sur l\'Olympe, les humains leur offraient des fruits.'),
-    C('h3-myt-407', 4, T, 'Les Argonautes rament fort pour', 'se', 'rapprocher de la côte.'),
-    U('h3-myt-408', 4, T, 'D\'après toi, Hercule est-il un dieu', 'ou', 'un héros ?'),
-    C('h3-myt-409', 4, T, 'Le sage conseille au jeune héros de', 'se', 'préparer avant la quête.'),
+    C('h3-myt-407', 4, T, '', 'Ce', 'sont les Argonautes qui ont rapporté la toison d\'or en Grèce.'),
+    U('h3-myt-408', 4, T, 'Le jeune héros se demande d\'', 'où', 'vient la voix mystérieuse qui chante dans la grotte.'),
+    C('h3-myt-409', 4, T, 'Le Sphinx ne', 'se', 'lasse jamais de poser des énigmes aux voyageurs.'),
     C('h3-myt-410', 4, T, 'Le roi Midas aimait tout', 'ce', 'qui brillait.')
   ]);
 
@@ -150,12 +150,12 @@
     L('h4-myt-107', 1, T, 'Ulysse accoste', 'là', 'où vivent les Phéaciens.'),
     L('h4-myt-108', 1, T, 'Regarde', 'là', '-haut : c\'est Pégase qui vole !'),
     L('h4-myt-109', 1, T, 'Le Graal se trouve-t-il', 'là', ', dans ce château ?'),
-    L('h4-myt-110', 1, T, 'Après une si longue marche, le héros se sent', 'las', 'et s\'endort sous un olivier.'),
+    L('h4-myt-110', 1, T, 'Après sa longue marche, le héros est', 'las', '.'),
     // Palier 2 : la / l'a / là (saisie)
     L('h4-myt-201', 2, T, 'La lampe magique ? Aladdin', 'la', 'frotte et un génie apparaît.'),
     L('h4-myt-202', 2, T, 'Le casque d\'invisibilité ? Persée', 'l\'a', 'reçu pour sa mission.'),
     L('h4-myt-203', 2, T, 'Les fées dansent', 'là', ', près de la cascade.'),
-    L('h4-myt-204', 2, T, 'La déesse Héra admire', 'la', 'beauté du paon.'),
+    L('h4-myt-204', 2, T, 'Sur l\'Olympe, la déesse Héra admire', 'la', 'beauté des plumes de son paon.'),
     L('h4-myt-205', 2, T, 'Ce long poème ? Homère', 'l\'a', 'composé il y a très longtemps.'),
     L('h4-myt-206', 2, T, 'Thétis vit dans', 'la', 'mer avec ses sœurs, les Néréides.'),
     L('h4-myt-207', 2, T, 'Le sage Chiron habite', 'là', ', dans une grotte du mont Pélion.'),
@@ -168,21 +168,21 @@
     R('h4-myt-303', 3, T, 'Quand les voyageurs ont soif, les nymphes', 'leur', 'offrent de l\'eau fraîche.'),
     R('h4-myt-304', 3, T, 'Les enfants adorent les légendes : je', 'leur', 'raconte celle de Pégase chaque soir.'),
     R('h4-myt-305', 3, T, 'Les dragons chinois déploient', 'leurs', 'longues moustaches dans le vent.'),
-    R('h4-myt-306', 3, T, 'Les Grecs offraient des fruits à', 'leurs', 'dieux.'),
+    R('h4-myt-306', 3, T, 'Pour obtenir de bonnes récoltes, les Grecs offraient des fruits et du miel à', 'leurs', 'dieux.'),
     R('h4-myt-307', 3, T, 'Les fées celtes cachent', 'leurs', 'trésors au fond des bois.'),
     R('h4-myt-308', 3, T, 'Les habitants d\'Athènes honorent', 'leur', 'protectrice, la déesse Athéna.', 'Devant un nom au singulier (une seule protectrice), « leur » ne prend pas de s.'),
     R('h4-myt-309', 3, T, 'Les dieux grecs tiennent', 'leur', 'assemblée au sommet de l\'Olympe.', 'Devant un nom au singulier (une seule assemblée), « leur » ne prend pas de s.'),
     R('h4-myt-310', 3, T, 'Les chevaliers de la Table ronde poursuivent', 'leur', 'quête du Graal.', 'Devant un nom au singulier (une seule quête), « leur » ne prend pas de s.'),
     // Palier 4 : pièges, la / l'a / là et leur / leurs mélangés (saisie)
     L('h4-myt-401', 4, T, 'Thésée voit Ariane et', 'la', 'remercie pour son aide.'),
-    L('h4-myt-402', 4, T, 'Le labyrinthe ? Dédale', 'l\'a', 'construit pour le roi Minos.'),
+    L('h4-myt-402', 4, T, 'La flûte de roseau ? Le dieu Pan', 'l\'a', 'inventée au bord d\'une rivière.'),
     L('h4-myt-403', 4, T, 'L\'enchanteur Merlin vivait', 'là', '-bas, dans la forêt de Brocéliande.'),
     R('h4-myt-404', 4, T, 'Les voyageurs étaient perdus ; Hermès', 'leur', 'a montré le chemin.'),
-    L('h4-myt-405', 4, T, 'Le message ? La déesse Iris', 'l\'a', 'porté le long de l\'arc-en-ciel.'),
+    L('h4-myt-405', 4, T, 'Ce message, la déesse Iris, messagère des dieux,', 'l\'a', 'porté le long de l\'arc-en-ciel.'),
     L('h4-myt-406', 4, T, 'La princesse Psyché ? Éros', 'la', 'regarde avec tendresse.'),
-    R('h4-myt-407', 4, T, 'Les dieux nordiques sont fiers de', 'leurs', 'trésors forgés par les nains.'),
+    R('h4-myt-407', 4, T, 'Les dieux nordiques admirent les trésors des nains, qui les', 'leur', 'offrent volontiers.', 'Devant un verbe, « leur » est un pronom (il veut dire « à eux ») : il ne prend jamais de s, même après « les ».'),
     R('h4-myt-408', 4, T, 'Les héros arrivent : Athéna', 'leur', 'offre des boucliers brillants.'),
     R('h4-myt-409', 4, T, 'Les jumeaux Castor et Pollux brillent côte à côte dans', 'leur', 'constellation.', 'Devant un nom au singulier (une seule constellation), « leur » ne prend pas de s.'),
-    L('h4-myt-410', 4, T, 'La toison d\'or est suspendue', 'là', ', sur la branche d\'un chêne.')
+    L('h4-myt-410', 4, T, 'La toison d\'or ? Jason la découvre', 'là', ', suspendue à la branche d\'un chêne.')
   ]);
 })();

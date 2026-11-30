@@ -19,9 +19,9 @@
     P('a1-oce-109', 1, T, 'Ces', 'canal', 'canaux', 'relient le port à la mer.', 'Après « ces », le nom est au pluriel : « canal » devient « canaux » (-al donne -aux).', ['canals', 'canal', 'canauxs']),
     P('a1-oce-110', 1, T, 'Les', 'oiseau', 'oiseaux', 'marins suivent le bateau de pêche.', 'Après « les », le nom est au pluriel : les mots en -eau prennent un x, des oiseaux.', ['oiseaus', 'oiseau', 'oiseauxs']),
     // Palier 2 : saisie, s régulier, -eau / -eu / -au en x, exceptions pneus, bleus, landaus
-    P('a1-oce-201', 2, T, 'Le soir, les', 'pêcheur', 'pêcheurs', 'rentrent au port.', 'Après « les », le nom est au pluriel : on ajoute un s, les pêcheurs.'),
+    P('a1-oce-201', 2, T, 'Le soir, les vieux', 'pêcheur', 'pêcheurs', 'du village rentrent au port.', 'Après « les vieux », le nom est au pluriel : on ajoute un s, les pêcheurs.'),
     P('a1-oce-202', 2, T, 'Des', 'tuyau', 'tuyaux', 'amènent l\'eau de mer dans l\'aquarium.', 'Après « des », le nom est au pluriel : les mots en -au prennent un x, des tuyaux.'),
-    P('a1-oce-203', 2, T, 'Les enfants sautent dans les', 'vague', 'vagues', 'en riant.', 'Après « les », le nom est au pluriel : on ajoute un s, même si on ne l\'entend pas.'),
+    P('a1-oce-203', 2, T, 'Les enfants sautent en riant dans les grosses', 'vague', 'vagues', 'de l\'océan.', 'Après « les grosses », le nom est au pluriel : on ajoute un s, même si on ne l\'entend pas.'),
     P('a1-oce-204', 2, T, 'Sur la plage, mes amis inventent des', 'jeu', 'jeux', 'dans le sable.', 'Après « des », le nom est au pluriel : les mots en -eu prennent un x, des jeux.'),
     P('a1-oce-205', 2, T, 'On vérifie les', 'pneu', 'pneus', 'de la remorque avant d\'aller au port.', 'Après « les », le nom est au pluriel : « pneu » prend un s et non un x, c\'est une exception.'),
     P('a1-oce-206', 2, T, 'Pour peindre la mer, l\'artiste mélange des', 'bleu', 'bleus', 'très différents.', 'Après « des », le nom est au pluriel : « bleu » prend un s et non un x, c\'est une exception.'),
@@ -41,9 +41,9 @@
     P('a1-oce-309', 3, T, 'Les vacanciers adorent les', 'bal', 'bals', 'du port en juillet.', 'Après « les », le nom est au pluriel : « bal » fait exception et prend un s, des bals.'),
     P('a1-oce-310', 3, T, 'Les', 'prix', 'prix', 'du concours de châteaux de sable récompensent trois équipes.', 'Après « les », le nom est au pluriel, mais « prix » finit déjà par un x : il ne change pas.'),
     // Palier 4 : saisie, pièges (nombres, petit mot éloigné, œil, chaque, aucun)
-    P('a1-oce-401', 4, T, 'Trois', 'phoque', 'phoques', 'se reposent sur le rocher.', 'Après « trois », il y en a plusieurs : le nom prend un s, trois phoques.'),
-    P('a1-oce-402', 4, T, 'Plusieurs', 'voilier', 'voiliers', 'quittent le port au lever du soleil.', 'Après « plusieurs », le nom est toujours au pluriel : on ajoute un s, plusieurs voiliers.'),
-    P('a1-oce-403', 4, T, 'On aperçoit quelques', 'méduse', 'méduses', 'transparentes près du ponton.', 'Après « quelques », il y en a plusieurs : le nom prend un s, quelques méduses.'),
+    P('a1-oce-401', 4, T, 'Vingt et un', 'phoque', 'phoques', 'se prélassent sur les rochers de la baie.', 'Malgré le « un » de « vingt et un », il y a vingt et un animaux : le nom est au pluriel, phoques.'),
+    P('a1-oce-402', 4, T, 'Plus d\'un', 'voilier', 'voilier', 'a trouvé refuge dans cette crique tranquille.', 'Après « plus d\'un », le nom reste au singulier, même si l\'on parle de plusieurs bateaux : plus d\'un voilier.'),
+    P('a1-oce-403', 4, T, 'Le plongeur photographie l\'une des plus grandes', 'méduse', 'méduses', 'de la baie.', '« L\'une des » veut dire « une parmi plusieurs » : le nom désigne tout le groupe, il est au pluriel, l\'une des méduses.'),
     P('a1-oce-404', 4, T, 'Les très vieux', 'bateau', 'bateaux', 'du musée maritime attirent les visiteurs.', 'Le petit mot « les » est loin, mais il commande : le nom est au pluriel, des bateaux avec un x.'),
     P('a1-oce-405', 4, T, 'La pieuvre observe le plongeur de ses grands', 'œil', 'yeux', 'curieux.', 'Après « ses », le nom est au pluriel : « œil » change complètement et devient « yeux ».'),
     P('a1-oce-406', 4, T, 'Chaque', 'marée', 'marée', 'apporte de nouveaux coquillages sur le sable.', 'Après « chaque », le nom reste au singulier, même s\'il y a beaucoup de marées dans l\'année.'),
@@ -89,13 +89,13 @@
     A('a2-oce-310', 3, T, 'Le capitaine déplie une', 'vieux', 'vieille', 'carte des courants.', 'L\'adjectif parle de « une carte » (féminin singulier) : « vieux » devient « vieille ».'),
     // Palier 4 : saisie, pièges (attribut, adjectif loin ou avant le nom, masculin + féminin)
     A('a2-oce-401', 4, T, 'Les filles du club de voile semblent', 'content', 'contentes', 'après la régate.', '« Sembler » relie l\'adjectif au sujet « les filles » (féminin pluriel) : on ajoute un e et un s.'),
-    A('a2-oce-402', 4, T, 'Au soleil, la mer devient', 'vert', 'verte', 'près des rochers.', '« Devenir » relie l\'adjectif au sujet « la mer » (féminin singulier) : on ajoute un e, verte.'),
-    A('a2-oce-403', 4, T, 'Les eaux du lagon sont', 'chaud', 'chaudes', 'en été.', '« Être » relie l\'adjectif au sujet « les eaux » (féminin pluriel) : on ajoute un e et un s.'),
+    A('a2-oce-402', 4, T, 'Au large, on aperçoit des bouées', 'orange', 'orange', 'qui signalent les filets.', '« Orange » est d\'abord le nom d\'un fruit : employé comme couleur, il reste invariable, des bouées orange.'),
+    A('a2-oce-403', 4, T, 'Le lagon offre des eaux', 'bleu', 'bleu', 'clair d\'une grande beauté.', 'Quand la couleur est précisée par un autre mot (« bleu clair »), l\'adjectif de couleur reste invariable : des eaux bleu clair.'),
     A('a2-oce-404', 4, T, 'Les algues de la baie, souples et', 'long', 'longues', ', ondulent dans le courant.', 'L\'adjectif est loin, mais il parle de « les algues » (féminin pluriel) : « long » devient « longues ».'),
     A('a2-oce-405', 4, T, 'Nous admirons de', 'beau', 'beaux', 'dauphins près du bateau.', 'L\'adjectif est placé avant le nom « dauphins » (masculin pluriel) : « beau » devient « beaux ».'),
     A('a2-oce-406', 4, T, 'Le phoque et la loutre sont', 'joueur', 'joueurs', 'dans l\'eau.', 'Un nom masculin (« le phoque ») et un nom féminin (« la loutre ») : l\'adjectif va au masculin pluriel.'),
     A('a2-oce-407', 4, T, 'Le ciel et la mer sont', 'bleu', 'bleus', 'aujourd\'hui.', 'Avec « le ciel » (masculin) et « la mer » (féminin), l\'adjectif se met au masculin pluriel : bleus.'),
-    A('a2-oce-408', 4, T, 'Au coucher du soleil, les vagues deviennent', 'calme', 'calmes', 'et le port s\'endort.', '« Devenir » relie l\'adjectif au sujet « les vagues » (pluriel) : « calme » finit par e, on ajoute un s.'),
+    A('a2-oce-408', 4, T, 'Les voiles et les bouées du port sont', 'neuf', 'neuves', 'cette saison.', 'Les deux noms, « les voiles » et « les bouées », sont féminins : l\'adjectif va au féminin pluriel, et « neuf » devient « neuves ».'),
     A('a2-oce-409', 4, T, 'La pieuvre, qui change de couleur en un instant, est très', 'malin', 'maligne', '.', 'L\'adjectif est loin, mais il parle de « la pieuvre » (féminin singulier) : « malin » devient « maligne ».'),
     A('a2-oce-410', 4, T, 'Les', 'premier', 'premières', 'étoiles s\'allument au-dessus du phare.', 'L\'adjectif est placé avant le nom « étoiles » (féminin pluriel) : « premier » devient « premières ».')
   ]);
@@ -113,14 +113,14 @@
     V('a3-oce-109', 1, T, 'Les vagues', 'caresser', 'caressent', 'doucement le sable.', 'Le sujet « les vagues » est au pluriel, comme « elles » : le verbe prend -ent.', ['caresse', 'caresses', 'caresser']),
     V('a3-oce-110', 1, T, 'Le gardien', 'allumer', 'allume', 'la lanterne du phare.', 'Le sujet « le gardien » est au singulier, comme « il » : le verbe finit par -e.', ['allumes', 'allument', 'allumer']),
     // Palier 2 : saisie, verbes en -er avec tous les sujets
-    V('a3-oce-201', 2, T, 'Je', 'nager', 'nage', 'jusqu\'à la bouée rouge.', 'Avec le sujet « je », le verbe en -er finit par -e, sans s : je nage.'),
+    V('a3-oce-201', 2, T, 'Je ne', 'nager', 'nage', 'jamais au-delà de la bouée rouge.', 'Avec le sujet « je », le verbe en -er finit par -e, sans s, même avec « ne » au milieu : je ne nage jamais.'),
     V('a3-oce-202', 2, T, 'Tu', 'admirer', 'admires', 'les couleurs du récif de corail.', 'Avec le sujet « tu », le verbe prend un s à la fin : tu admires.'),
-    V('a3-oce-203', 2, T, 'Elle', 'porter', 'porte', 'un masque et un tuba.', 'Avec le sujet « elle », le verbe en -er finit par -e, sans s : elle porte.'),
+    V('a3-oce-203', 2, T, 'Pour observer le récif, la plongeuse', 'porter', 'porte', 'un masque et un tuba.', 'Le sujet « la plongeuse » est au singulier, comme « elle » : le verbe finit par -e, elle porte.'),
     V('a3-oce-204', 2, T, 'On', 'pêcher', 'pêche', 'des crevettes à marée basse.', 'Le sujet « on » se conjugue comme « il » : le verbe finit par -e, on pêche.'),
     V('a3-oce-205', 2, T, 'Nous', 'longer', 'longeons', 'la côte en kayak.', 'Avec le sujet « nous », le verbe prend -ons, et on garde le e après le g : nous longeons.'),
     V('a3-oce-206', 2, T, 'Vous', 'explorer', 'explorez', 'les grottes sous-marines de la baie.', 'Avec le sujet « vous », le verbe se termine par -ez : vous explorez.'),
-    V('a3-oce-207', 2, T, 'Ils', 'hisser', 'hissent', 'la grande voile du bateau.', 'Avec le sujet « ils », le verbe prend -ent, même si on ne l\'entend pas : ils hissent.'),
-    V('a3-oce-208', 2, T, 'Elles', 'compter', 'comptent', 'les étoiles de mer dans la flaque.', 'Avec le sujet « elles », le verbe prend -ent, même si on ne l\'entend pas : elles comptent.'),
+    V('a3-oce-207', 2, T, 'Au départ de la course, les marins', 'hisser', 'hissent', 'la grande voile du bateau.', 'Le sujet « les marins » est au pluriel, comme « ils » : le verbe prend -ent, même si on ne l\'entend pas.'),
+    V('a3-oce-208', 2, T, 'Dans la flaque, les deux sœurs', 'compter', 'comptent', 'les étoiles de mer.', 'Le sujet « les deux sœurs » est au pluriel, comme « elles » : le verbe prend -ent, même si on ne l\'entend pas.'),
     V('a3-oce-209', 2, T, 'La marée', 'monter', 'monte', 'très vite dans la baie.', 'Le sujet « la marée » est au singulier, comme « elle » : le verbe finit par -e.'),
     V('a3-oce-210', 2, T, 'Les océanographes', 'étudier', 'étudient', 'les courants de l\'Atlantique.', 'Le sujet « les océanographes » est au pluriel, comme « ils » : le verbe prend -ent.'),
     // Palier 3 : saisie, verbes fréquents des 2e et 3e groupes
@@ -157,7 +157,7 @@
     C('a4-oce-106', 1, T, 'Les pêcheurs vendent des moules', 'noir', 'noires', 'sur le quai.', 'L\'adjectif parle de « des moules » (féminin pluriel) : on ajoute un e et un s, noires.', ['noir', 'noire', 'noirs']),
     C('a4-oce-107', 1, T, 'Tu', 'remplir', 'remplis', 'ton seau d\'eau de mer.', 'Avec le sujet « tu », le verbe « remplir » se termine par un s : tu remplis.', ['remplit', 'remplissent', 'remplir']),
     C('a4-oce-108', 1, T, 'Chaque', 'bateau', 'bateau', 'a son numéro sur la coque.', 'Après « chaque », le nom reste au singulier : on écrit « chaque bateau », sans x.', ['bateaux', 'bateaus', 'bateauxs']),
-    C('a4-oce-109', 1, T, 'Les plages de la baie', 'être', 'sont', 'idéales pour pique-niquer.', 'Le sujet « les plages de la baie » est au pluriel : le verbe « être » devient « sont ».', ['est', 'es', 'être']),
+    C('a4-oce-109', 1, T, 'Les plages', 'être', 'sont', 'idéales pour pique-niquer.', 'Le sujet « les plages » est au pluriel, comme « elles » : le verbe « être » devient « sont ».', ['est', 'es', 'être']),
     C('a4-oce-110', 1, T, 'Le plongeur suit un poisson', 'violet', 'violet', 'entre les rochers.', 'L\'adjectif parle de « un poisson » (masculin singulier) : il reste tel quel, sans e ni s.', ['violette', 'violets', 'violettes']),
     // Palier 2 : saisie, groupes nominaux complets
     C('a4-oce-201', 2, T, 'Les', 'poisson', 'poissons', 'multicolores nagent entre les coraux.', 'Après « les », le nom est au pluriel, comme l\'adjectif « multicolores » : on écrit « poissons ».'),
@@ -190,7 +190,7 @@
     C('a4-oce-406', 4, T, 'Chaque année, les baleines passent ici, et les océanographes les', 'compter', 'comptent', 'avec soin.', '« Les » n\'est pas le sujet : qui est-ce qui compte ? « les océanographes », au pluriel, donc -ent.'),
     C('a4-oce-407', 4, T, 'Le phare et la cabane du gardien sont', 'blanc', 'blancs', 'comme la neige.', 'Avec « le phare » (masculin) et « la cabane » (féminin), l\'adjectif se met au masculin pluriel : blancs.'),
     C('a4-oce-408', 4, T, 'Près du phare', 'passer', 'passe', 'un énorme paquebot blanc.', 'Le sujet est après le verbe : qui est-ce qui passe ? « un énorme paquebot », au singulier, donc -e.'),
-    C('a4-oce-409', 4, T, 'La lagune offre une eau', 'chaud', 'chaude', ', claire et peu profonde.', 'Les adjectifs parlent tous de « une eau » (féminin singulier) : on ajoute un e, chaude.'),
+    C('a4-oce-409', 4, T, 'Les mouettes, que le vent rend', 'joueur', 'joueuses', ', tournoient au-dessus du port.', 'L\'adjectif se rapporte à « que », qui remplace « les mouettes » (féminin pluriel) : « joueur » devient « joueuses ».'),
     C('a4-oce-410', 4, T, 'Le capitaine, avec ses deux matelots,', 'préparer', 'prépare', 'le voilier pour la course.', 'Le sujet est « le capitaine », au singulier ; « avec ses deux matelots » n\'en fait pas partie : -e.')
   ]);
 })();

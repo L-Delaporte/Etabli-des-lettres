@@ -16,12 +16,12 @@
     M('a9-spo-107', 1, T, 'Les grimpeurs utilisent la', 'même', 'même', 'corde pour monter au sommet.', '« Même » veut dire « pareil » et parle de « la corde », au singulier : il reste « même », sans s.', ['mêmes', 'mème', 'mêmme']),
     M('a9-spo-108', 1, T, 'Nous avons skié', 'tout', 'tout', 'le week-end dans les Alpes.', '« Tout » est devant « le week-end », un nom masculin singulier : il reste « tout », sans e ni s.', ['toute', 'tous', 'toutes']),
     M('a9-spo-109', 1, T, '', 'même', 'Même', 'les parents ont couru avec les enfants à la fête du club.', 'Ici, « même » veut dire « aussi » : les parents aussi ont couru. Dans ce sens, il ne change jamais.', ['Mêmes', 'Mème', 'Mêmme']),
-    M('a9-spo-110', 1, T, 'La joueuse de tennis est', 'tout', 'tout', 'émue en recevant sa coupe.', '« Tout » veut dire « très » devant « émue », un féminin qui commence par une voyelle : il reste « tout ».', ['toute', 'tous', 'toutes']),
+    M('a9-spo-110', 1, T, 'Les nageurs ont gagné', 'tout', 'tous', 'leurs matchs cette année.', '« Tout » est devant « leurs matchs », un nom masculin pluriel : il s\'accorde avec lui et s\'écrit « tous ».', ['tout', 'toute', 'toutes']),
 
     // Palier 2 : saisie, tout devant un nom, même au sens de « pareil »
     M('a9-spo-201', 2, T, 'Le gardien a arrêté', 'tout', 'tous', 'les tirs pendant le match.', '« Tout » est devant « les tirs », un nom masculin pluriel : il s\'accorde et s\'écrit « tous ».'),
     M('a9-spo-202', 2, T, 'À la piscine,', 'tout', 'toutes', 'les nageuses portent un bonnet de bain.', '« Tout » est devant « les nageuses », un nom féminin pluriel : il s\'accorde avec lui et devient « toutes ».'),
-    M('a9-spo-203', 2, T, 'Mon frère et moi avons le', 'même', 'même', 'vélo rouge.', '« Même » veut dire « pareil » et parle du « vélo », au singulier : il reste « même », sans s.'),
+    M('a9-spo-203', 2, T, 'Pour la course du dimanche, mon frère et moi avons le', 'même', 'même', 'vélo rouge.', '« Même » veut dire « pareil » et parle du « vélo », au singulier : il reste « même », sans s.'),
     M('a9-spo-204', 2, T, 'Les coureurs suivent les', 'même', 'mêmes', 'règles que l\'année dernière.', '« Même » veut dire « pareil » et parle des « règles », au pluriel : il prend un s, « les mêmes ».'),
     M('a9-spo-205', 2, T, 'Les supporters ont chanté pendant', 'tout', 'tout', 'le match de football.', '« Tout » est devant « le match », un nom masculin singulier : il reste « tout », sans e ni s.'),
     M('a9-spo-206', 2, T, 'La petite patineuse a glissé', 'tout', 'toute', 'seule sur la glace.', 'Devant « seule », un féminin qui commence par une consonne, « tout » prend la marque du féminin : « toute seule ».'),
@@ -31,26 +31,26 @@
     M('a9-spo-210', 2, T, 'Les deux skieurs ont choisi les', 'même', 'mêmes', 'gants pour la descente.', '« Même » veut dire « pareil » et parle des « gants », au pluriel : il prend un s, « les mêmes ».'),
 
     // Palier 3 : saisie, phrases plus longues, tout devant un adjectif
-    M('a9-spo-301', 3, T, 'Les gymnastes du club sont venues de', 'tout', 'toute', 'la région pour la compétition.', '« Tout » est devant « la région », un nom féminin singulier : il prend un e, « toute ».'),
+    M('a9-spo-301', 3, T, 'Les gymnastes, qui préparent ensemble le championnat, ont répété leur enchaînement', 'tout', 'toute', 'la soirée.', '« Tout » ne parle pas des gymnastes mais du nom qui le suit, « la soirée », féminin singulier : il prend un e, « toute ».'),
     M('a9-spo-302', 3, T, 'Lina est', 'tout', 'tout', 'heureuse d\'avoir fini sa première course de dix kilomètres.', '« Heureuse » commence par un h muet, comme une voyelle : « tout », qui veut dire « très », ne change pas.'),
-    M('a9-spo-303', 3, T, 'Les cyclistes ont roulé', 'tout', 'toute', 'la matinée sur des routes de montagne.', '« Tout » est devant « la matinée », un nom féminin singulier : il s\'accorde et devient « toute ».'),
-    M('a9-spo-304', 3, T, 'Le moniteur de ski félicite', 'tout', 'tous', 'ses jeunes skieurs en bas de la piste.', '« Tout » est devant « ses jeunes skieurs », un nom masculin pluriel : il s\'accorde et s\'écrit « tous ».'),
+    M('a9-spo-303', 3, T, 'Malgré la chaleur, les cyclistes de l\'équipe ont gravi', 'tout', 'tous', 'les cols des Pyrénées sans faiblir.', '« Tout » s\'accorde avec le nom qui le suit, « les cols », masculin pluriel, et non avec « l\'équipe » : « tous ».'),
+    M('a9-spo-304', 3, T, 'En bas de la piste, le moniteur félicite chaleureusement', 'tout', 'tous', 'ses petits skieurs, fiers de leur première descente.', '« Ses petits » se glisse entre « tout » et le nom : il s\'accorde quand même avec « skieurs », masculin pluriel, « tous ».'),
     M('a9-spo-305', 3, T, 'Ma sœur adore le judo, et moi, j\'aime le', 'même', 'même', 'sport qu\'elle.', '« Même » veut dire « pareil » et parle du « sport », au singulier : il reste « même », sans s.'),
     M('a9-spo-306', 3, T, 'La basketteuse est', 'tout', 'toute', 'fière après son panier à trois points.', 'Devant « fière », un féminin qui commence par une consonne, « tout » (qui veut dire « très ») devient « toute ».'),
-    M('a9-spo-307', 3, T, 'Mes amies et moi aimons les', 'même', 'mêmes', 'joueurs de basket.', '« Même » veut dire « pareil » et parle des « joueurs », au pluriel : il prend un s, « les mêmes ».'),
-    M('a9-spo-308', 3, T, 'En été, il y a des matchs de football presque', 'tout', 'tous', 'les jours.', '« Tout » est devant « les jours », un nom masculin pluriel : il s\'accorde avec lui et s\'écrit « tous ».'),
-    M('a9-spo-309', 3, T, 'La championne a remercié', 'tout', 'toutes', 'les entraîneuses de son club.', '« Tout » est devant « les entraîneuses », un nom féminin pluriel : il prend la marque du féminin pluriel, « toutes ».'),
-    M('a9-spo-310', 3, T, 'Le vélo de Théo est', 'tout', 'tout', 'neuf et brille au soleil.', 'Devant l\'adjectif « neuf », « tout » veut dire « très ». Il parle du vélo, masculin singulier : « tout ».'),
+    M('a9-spo-307', 3, T, 'Depuis l\'école primaire, ma meilleure amie et moi admirons les', 'même', 'mêmes', 'grandes championnes de handball.', '« Même » veut dire « pareil » et parle des « championnes », placées après lui, au pluriel : il prend un s, « les mêmes ».'),
+    M('a9-spo-308', 3, T, 'En été, des matchs de football se disputent presque', 'tout', 'tous', 'les soirs au stade municipal.', '« Tout » est devant « les soirs », un nom masculin pluriel : il s\'accorde avec lui et s\'écrit « tous ».'),
+    M('a9-spo-309', 3, T, 'Émue aux larmes, la championne a remercié', 'tout', 'toutes', 'les entraîneuses qui l\'ont accompagnée.', '« Tout » ne parle pas de la championne mais des « entraîneuses », féminin pluriel : il devient « toutes ».'),
+    M('a9-spo-310', 3, T, 'Le vélo de course que Théo a reçu pour son anniversaire est', 'tout', 'tout', 'neuf et étincelant.', 'Devant l\'adjectif « neuf », « tout » veut dire « très ». Il parle du vélo, masculin singulier : il reste « tout ».'),
 
     // Palier 4 : saisie, pièges (voyelle ou consonne, l\' qui cache le genre, tous pronom, même « aussi »)
     M('a9-spo-401', 4, T, 'Arrivée en haut de la voie, la grimpeuse est', 'tout', 'tout', 'émerveillée par la vue.', '« Émerveillée » est féminin mais commence par une voyelle : « tout », qui veut dire « très », ne change pas.'),
     M('a9-spo-402', 4, T, 'Les skieuses arrivent', 'tout', 'toutes', 'souriantes en bas de la piste.', 'Devant « souriantes », féminin pluriel qui commence par une consonne, « tout » s\'accorde : « toutes ».'),
     M('a9-spo-403', 4, T, 'Sur le grand plongeoir, ma petite sœur reste', 'tout', 'toute', 'calme.', '« Calme » parle de ma sœur (féminin) et commence par une consonne : « tout » prend un e, « toute calme ».'),
-    M('a9-spo-404', 4, T, 'Ces jumelles font du judo et ont les', 'même', 'mêmes', 'ceintures orange.', '« Même » veut dire « pareil » et parle des « ceintures », au pluriel : il s\'accorde, « les mêmes ».'),
-    M('a9-spo-405', 4, T, '', 'même', 'Même', 'sous la pluie, les coureurs gardent le sourire.', 'Ici, « même » veut dire « aussi » ou « malgré » : il ne parle d\'aucun nom et ne change jamais.'),
-    M('a9-spo-406', 4, T, 'Le soir de la finale, le stade était', 'tout', 'tout', 'illuminé.', 'Devant « illuminé », un adjectif masculin singulier qui parle du stade, « tout » veut dire « très » : « tout ».'),
+    M('a9-spo-404', 4, T, '', 'même', 'Même', 'les champions les plus expérimentés ressentent parfois le trac avant une finale.', 'Il est suivi d\'un nom pluriel, mais « même » veut dire ici « aussi » : même les champions ont le trac. C\'est un adverbe, il ne change pas.'),
+    M('a9-spo-405', 4, T, 'Après la victoire, les supporters ont découvert une', 'tout', 'tout', 'autre ambiance dans le stade.', 'Ici, « tout autre » veut dire « complètement différente » : « tout » est un adverbe qui renforce « autre », il ne change pas.'),
+    M('a9-spo-406', 4, T, 'Après le sprint final, la coureuse était', 'tout', 'toute', 'haletante, mais radieuse.', 'Le h de « haletante » est aspiré : il compte comme une consonne. « Tout » prend donc la marque du féminin, « toute ».'),
     M('a9-spo-407', 4, T, 'Les joueurs de l\'équipe sont', 'tout', 'tous', 'venus voir le match de leur ami.', 'Ici, « tous » remplace « les joueurs » : tous les joueurs sont venus. Il prend la marque du masculin pluriel.'),
-    M('a9-spo-408', 4, T, 'Dans ce club, garçons et filles suivent les', 'même', 'mêmes', 'entraînements.', '« Même » veut dire « pareil » et parle des « entraînements », au pluriel : il prend un s, « les mêmes ».'),
+    M('a9-spo-408', 4, T, 'Pour fêter le titre,', 'tout', 'toute', 'l\'équipe a chanté dans les vestiaires.', 'L\'apostrophe cache le genre : on dit « une équipe », un nom féminin singulier. « Tout » s\'accorde donc : « toute l\'équipe ».'),
     M('a9-spo-409', 4, T, 'Les footballeuses de l\'équipe sont', 'tout', 'toutes', 'prêtes pour la finale.', 'Devant « prêtes », féminin pluriel qui commence par une consonne, « tout » s\'accorde avec les footballeuses : « toutes ».'),
     M('a9-spo-410', 4, T, 'Ma tante a fait du ski', 'tout', 'tout', 'l\'hiver dans les Pyrénées.', 'L\'apostrophe cache le genre : on dit « un hiver », un nom masculin singulier. « Tout » ne change donc pas.')
   ]);
@@ -89,7 +89,7 @@
     R('a10-spo-306', 3, T, 'Mes amies et moi, nous nous sommes', 'inscrire', 'inscrites', 'au tournoi de tennis.', '« Nous », ce sont « mes amies et moi », un groupe de filles : le participe se met au féminin pluriel, « inscrites ».'),
     R('a10-spo-307', 3, T, 'Lucas et toi, vous vous êtes', 'entraîner', 'entraînés', 'sur la piste d\'athlétisme.', '« Vous », c\'est « Lucas et toi » : avec un garçon dans le groupe, le participe va au masculin pluriel.'),
     R('a10-spo-308', 3, T, 'Les grimpeuses se sont', 'aider', 'aidées', 'pour franchir le passage difficile.', 'Elles ont aidé qui ? l\'une l\'autre, « se », placé avant : le participe s\'accorde au féminin pluriel.'),
-    R('a10-spo-309', 3, T, 'Sur le tatami, les judokas Tom et Noé se sont', 'féliciter', 'félicités', 'en souriant.', 'Tom et Noé sont deux garçons : le participe s\'accorde avec ce sujet masculin pluriel, « félicités ».'),
+    R('a10-spo-309', 3, T, 'Tom et Noé, les deux judokas qui venaient de s\'affronter en finale, se sont', 'féliciter', 'félicités', 'en souriant.', 'Ils ont félicité qui ? l\'un l\'autre, « se », placé avant : le participe s\'accorde avec Tom et Noé, masculin pluriel.'),
     R('a10-spo-310', 3, T, 'La nageuse s\'est', 'apercevoir', 'aperçue', 'qu\'elle avait battu son record.', 'Le sujet « la nageuse » est féminin singulier : le participe prend un e, « aperçue », avec une cédille.'),
 
     // Palier 4 : saisie, pièges de la carte
@@ -143,15 +143,15 @@
     D('a11-spo-310', 3, T, 'Ce collectionneur garde des', 'timbre-poste', 'timbres-poste', 'sur les Jeux olympiques.', 'Ce sont des timbres pour la poste : seul « timbre » prend un s, « poste » reste au singulier.'),
 
     // Palier 4 : saisie, pièges
-    D('a11-spo-401', 4, T, 'L\'entraînement de natation dure deux', 'demi-heure', 'demi-heures', 'avec une pause au milieu.', 'Placé devant le nom avec un trait d\'union, « demi » ne change pas, même au pluriel. Seul « heure » prend un s.'),
-    D('a11-spo-402', 4, T, 'Ces deux', 'ex-championne', 'ex-championnes', 'entraînent maintenant les jeunes du club.', '« Ex », qui veut dire « ancienne », est un petit mot qui ne change jamais : seul « championne » prend un s.'),
-    D('a11-spo-403', 4, T, 'Au filet, la joueuse de tennis a réussi trois', 'demi-volée', 'demi-volées', 'parfaites.', '« Demi » placé devant le nom reste invariable : seul le nom « volée » prend la marque du pluriel.'),
+    D('a11-spo-401', 4, T, 'Le capitaine fête la naissance de ses jumeaux : deux', 'nouveau-né', 'nouveau-nés', 'en pleine forme.', 'Ici, « nouveau » veut dire « nouvellement » (nés depuis peu) : c\'est un adverbe, il ne change pas. Seul « né » prend un s.'),
+    D('a11-spo-402', 4, T, 'Au volley, on réceptionne le service en tendant les deux', 'avant-bras', 'avant-bras', 'devant soi.', '« Avant » est un petit mot qui ne change jamais, et « bras » finit déjà par un s au singulier : rien ne bouge.'),
+    D('a11-spo-403', 4, T, 'Le tournoi de judo a offert plusieurs', 'face-à-face', 'face-à-face', 'très serrés.', 'C\'est une expression toute faite, « face à face » : le nom composé ne prend pas de s, ni sur « face » ni ailleurs.'),
     D('a11-spo-404', 4, T, 'Cette semaine, l\'équipe a fait deux', 'aller-retour', 'allers-retours', 'en car jusqu\'au stade.', 'Ici, « aller » et « retour » sont deux noms (un aller, un retour) : les deux prennent un s.'),
     D('a11-spo-405', 4, T, 'Ses deux', 'arrière-grand-père', 'arrière-grands-pères', 'étaient de grands skieurs.', '« Arrière » est un petit mot qui ne change pas, mais « grand » (adjectif) et « père » (nom) prennent un s.'),
     D('a11-spo-406', 4, T, 'Pendant le marathon, les coureurs passent au pied des', 'gratte-ciel', 'gratte-ciel', 'de la ville.', 'Les immeubles grattent LE ciel, il n\'y en a qu\'un : « gratte » est un verbe et « ciel » reste au singulier.', { variants: ['gratte-ciels'] }),
-    D('a11-spo-407', 4, T, 'Les vestiaires de la piscine sont dans les deux', 'sous-sol', 'sous-sols', 'du bâtiment.', '« Sous » est un petit mot qui ne change jamais : seul le nom « sol » prend la marque du pluriel.'),
-    D('a11-spo-408', 4, T, 'Dans les tribunes, les grands-parents applaudissent leurs', 'petit-enfant', 'petits-enfants', 'sur le terrain.', '« Petit » est un adjectif et « enfant » un nom : les deux prennent un s, « petits-enfants ».'),
-    D('a11-spo-409', 4, T, 'Aux Jeux paralympiques, les athlètes', 'non-voyant', 'non-voyants', 'courent avec un guide.', '« Non » est un petit mot qui ne change jamais : seul « voyant » prend la marque du pluriel.'),
+    D('a11-spo-407', 4, T, 'Dans le vestiaire de la piscine, les nageuses se partagent deux', 'sèche-cheveux', 'sèche-cheveux', 'muraux.', '« Sèche » est un verbe, il ne change pas, et un sèche-cheveux sèche déjà les cheveux : le x est là dès le singulier.'),
+    D('a11-spo-408', 4, T, 'Les deux buts de la finale, marqués de loin, étaient de vrais', 'chef-d\'œuvre', 'chefs-d\'œuvre', '.', 'Chacun est le chef d\'une œuvre : seul « chef » prend un s, « d\'œuvre » ne change pas. On écrit des chefs-d\'œuvre.', { variants: ['chefs-d\'oeuvre'] }),
+    D('a11-spo-409', 4, T, 'Sous la pluie, les pilotes de karting ont fait plusieurs', 'tête-à-queue', 'tête-à-queue', 'sans gravité.', 'C\'est une expression toute faite, « tête à queue » : le nom composé ne change pas au pluriel, aucun mot ne prend de s.'),
     D('a11-spo-410', 4, T, 'Les plongeurs sautent des', 'plate-forme', 'plates-formes', 'de dix mètres de haut.', '« Plate » est un adjectif et « forme » un nom : les deux prennent un s. On peut aussi écrire « plateformes ».', { variants: ['plateformes'] })
   ]);
 
@@ -175,7 +175,7 @@
     V('a12-spo-103', 1, T, 'Chaque samedi, les cyclistes du club', 'rouler', 'roulent', 'jusqu\'au lac.', 'Qui est-ce qui roule ? « Les cyclistes », au pluriel, c\'est « ils » : le verbe prend -ent, ils roulent.', ['roule', 'roules', 'rouler']),
     E('a12-spo-104', 1, T, 'Les gymnastes Inès et Zoé sont', 'monter', 'montées', 'sur le podium en souriant.', 'Avec « être », le participe s\'accorde avec le sujet « Inès et Zoé », deux filles : on ajoute -es.', ['monté', 'montés', 'monter']),
     H('a12-spo-105', 1, T, 'L\'équipe de football a', 'gagner', 'gagné', 'la coupe de la région.', 'Avec « avoir », on ne regarde pas le sujet. Elle a gagné quoi ? « la coupe », placée après : pas d\'accord.', ['gagnée', 'gagnés', 'gagner']),
-    K('a12-spo-106', 1, T, 'Les judokas confirmés portent des ceintures', 'marron', 'marron', 'très solides.', '« Marron » est une couleur qui vient d\'un nom, le marron, un fruit d\'automne : elle ne change jamais.', ['marrons', 'marronnes', 'marronne']),
+    K('a12-spo-106', 1, T, 'Les basketteurs portent des maillots', 'vert', 'verts', 'et des shorts noirs.', '« Vert » est une couleur simple qui parle des « maillots », masculin pluriel : elle prend un s, « verts ».', ['vert', 'verte', 'vertes']),
     N('a12-spo-107', 1, T, 'Le gymnase du collège peut accueillir', '200', 'deux cents', 'spectateurs.', '« Cent » est multiplié par deux et termine le nombre : il prend un s, deux cents.', ['deux cent', 'deux-cent', 'deux cens']),
     TM('a12-spo-108', 1, T, 'Les grimpeuses ont escaladé', 'tout', 'toutes', 'les voies du mur.', '« Tout » est devant « les voies », un nom féminin pluriel : il s\'accorde avec lui, « toutes ».', ['tout', 'tous', 'toute']),
     PR('a12-spo-109', 1, T, 'Avant la mêlée, les rugbymen se sont', 'regrouper', 'regroupés', 'autour du capitaine.', 'Le participe de « se regrouper » s\'accorde avec le sujet « les rugbymen », masculin pluriel : un s.', ['regroupé', 'regroupées', 'regrouper']),
@@ -202,7 +202,7 @@
     E('a12-spo-306', 3, T, 'Mes amis et moi, nous sommes', 'arriver', 'arrivés', 'les premiers au gymnase.', '« Nous », c\'est « mes amis et moi », un groupe avec des garçons : le participe va au masculin pluriel.'),
     A('a12-spo-307', 3, T, 'Sur le podium, les deux championnes semblent', 'heureux', 'heureuses', '.', 'L\'adjectif parle des « championnes », féminin pluriel : « heureux » devient « heureuse », puis prend un s.'),
     C('a12-spo-308', 3, T, 'La foule des supporters', 'applaudir', 'applaudit', 'les coureurs à l\'arrivée.', 'Le chef du sujet est « la foule », au singulier : « applaudir » se conjugue comme « elle applaudit ».'),
-    TM('a12-spo-309', 3, T, 'Le petit skieur est', 'tout', 'tout', 'joyeux en bas de la piste.', 'Devant l\'adjectif « joyeux », « tout » veut dire « très ». Il parle d\'un garçon : il reste « tout ».'),
+    TM('a12-spo-309', 3, T, 'Réunies autour de leur capitaine, les joueuses de l\'équipe sont', 'tout', 'toutes', 'fières de leur saison.', '« Tout » veut dire « très » devant « fières », féminin pluriel qui commence par une consonne : il s\'accorde, « toutes ».'),
     PR('a12-spo-310', 3, T, 'Les deux grimpeuses se sont', 'encourager', 'encouragées', 'pendant toute la montée.', 'Elles ont encouragé qui ? l\'une l\'autre, « se », placé avant : accord au féminin pluriel.'),
 
     // Palier 4 : saisie, pièges mélangés
@@ -212,7 +212,7 @@
     N('a12-spo-404', 4, T, 'Le grand stade de la ville peut accueillir', '80 000', 'quatre-vingt mille', 'supporters.', '« Vingt » est suivi de « mille » : il ne termine pas le nombre et ne prend pas de s. « Mille » ne change jamais.'),
     K('a12-spo-405', 4, T, 'Pour le tournoi de printemps, les joueuses portent des chaussettes', 'rose', 'roses', '.', '« Rose » vient d\'une fleur, mais c\'est une exception : elle s\'accorde avec « les chaussettes », au pluriel.'),
     A('a12-spo-406', 4, T, 'Un nageur et une nageuse semblent', 'content', 'contents', 'de leur temps.', 'Un nom masculin et un nom féminin ensemble : l\'adjectif se met au masculin pluriel, « contents ».'),
-    MC('a12-spo-407', 4, T, 'Nos nageurs s\'entraînent trois', 'après-midi', 'après-midi', 'par semaine.', '« Après » est un petit mot qui ne change pas, et il n\'y a qu\'un midi : on écrit « trois après-midi ».', { variants: ['après-midis'] }),
+    MC('a12-spo-407', 4, T, 'Les jours de match, les supporters garent leurs', 'deux-roues', 'deux-roues', 'devant le stade.', 'Un deux-roues a déjà deux roues : le s est là dès le singulier, et « deux » ne change pas. Rien ne bouge au pluriel.'),
     C('a12-spo-408', 4, T, 'Chaque joueuse de l\'équipe', 'recevoir', 'reçoit', 'une médaille dorée.', 'Le sujet commence par « chaque » : il est au singulier. « Recevoir » se conjugue comme « elle reçoit ».'),
     TM('a12-spo-409', 4, T, 'Après la descente, la skieuse était', 'tout', 'tout', 'étonnée de sa victoire.', '« Étonnée » est féminin mais commence par une voyelle : « tout », qui veut dire « très », ne change pas.'),
     E('a12-spo-410', 4, T, 'Léa, Zoé et Hugo sont', 'devenir', 'devenus', 'champions de relais.', 'Le sujet mêle deux filles et un garçon : avec « être », le participe va au masculin pluriel, « devenus ».')

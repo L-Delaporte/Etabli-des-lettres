@@ -262,6 +262,14 @@ window.LETTRES_LIVRES = [
       pitch: 'Renart le goupil joue des tours à Ysengrin le loup, à Chantecler le coq et même au roi Noble le lion. Ce goupil a eu tant de succès que son nom a remplacé le mot « goupil ».' },
     { id: 'yvain', titre: 'Yvain ou le Chevalier au lion', auteur: 'Chrétien de Troyes', annee: 'vers 1177', date: 1177, pays: 'France', age: 12, niveau: 'ambitieux', heures: 4, genres: ['aventure', 'mythes'], droits: 'public', couleur: 6, emoji: '🦁',
       pitch: 'Un chevalier de la Table ronde part à l\'aventure, sauve un lion qui devient son fidèle compagnon et apprend ce que veut dire tenir parole. Un roman de chevalerie du Moyen Âge.' },
+    { id: 'perceval', titre: 'Perceval ou le Conte du Graal', auteur: 'Chrétien de Troyes', annee: 'vers 1181', date: 1181, pays: 'France', age: 12, niveau: 'ambitieux', heures: 5, genres: ['aventure', 'mythes'], droits: 'public', couleur: 3, emoji: '🏆',
+      pitch: 'Un jeune garçon élevé au fond des bois découvre des chevaliers et rêve de les rejoindre. De maladresses en apprentissages, il arrive au château du mystérieux Graal. Le premier récit de la quête du Graal.' },
+    { id: 'erec-enide', titre: 'Érec et Énide', auteur: 'Chrétien de Troyes', annee: 'vers 1170', date: 1170, pays: 'France', age: 15, niveau: 'ambitieux', heures: 4, genres: ['aventure', 'mythes'], droits: 'public', couleur: 8, emoji: '💍',
+      pitch: 'Le chevalier Érec et Énide, son épouse, partent ensemble sur les routes et apprennent à se faire confiance. Le plus ancien roman de la Table ronde en français, plein de tournois et de cours royales.' },
+    { id: 'lancelot', titre: 'Lancelot ou le Chevalier de la charrette', auteur: 'Chrétien de Troyes', annee: 'vers 1177', date: 1178, pays: 'France', age: 15, niveau: 'ambitieux', heures: 4, genres: ['aventure', 'mythes'], droits: 'public', couleur: 1, emoji: '🌉',
+      pitch: 'La reine Guenièvre a été enlevée. Pour la délivrer, Lancelot accepte tout, même de monter dans une charrette, puis de franchir un pont aussi tranchant qu\'une épée. Le roman qui a fait de Lancelot le plus célèbre des chevaliers.' },
+    { id: 'cliges', titre: 'Cligès', auteur: 'Chrétien de Troyes', annee: 'vers 1176', date: 1176, pays: 'France', age: 15, niveau: 'ambitieux', heures: 4, genres: ['aventure', 'mythes'], droits: 'public', couleur: 5, emoji: '🗼',
+      pitch: 'De Constantinople à la cour du roi Arthur, le jeune Cligès, neveu de l\'empereur, aime la belle Fénice. Ruses, tournois et tour secrète : un roman d\'aventure et d\'amour entre l\'Orient et la Bretagne.' },
     { id: 'contes-perrault', titre: 'Contes', auteur: 'Charles Perrault', annee: '1697', pays: 'France', age: 8, niveau: 'facile', heures: 2, genres: ['contes'], droits: 'public', couleur: 2, emoji: '🐈‍⬛',
       pitch: 'Cendrillon, le Chat botté, la Belle au bois dormant, Riquet à la houppe : les contes tels qu\'on les racontait à la cour de Louis XIV, chacun suivi de sa morale en vers.' },
     { id: 'belle-bete', titre: 'La Belle et la Bête', auteur: 'Jeanne-Marie Leprince de Beaumont', annee: '1756', pays: 'France', age: 8, niveau: 'facile', heures: 1, genres: ['contes'], droits: 'public', couleur: 7, emoji: '🌹',
@@ -472,4 +480,14 @@ window.LETTRES_LIVRES = [
     { id: 'livre-the', titre: 'Le Livre du thé', auteur: 'Okakura Kakuzō', annee: '1906', pays: 'Japon', age: 16, niveau: 'intermediaire', heures: 2, genres: ['voyages', 'nature'], droits: 'public', couleur: 5, emoji: '🍵',
       pitch: 'À travers la cérémonie du thé, un penseur japonais explique aux lecteurs d\'Occident l\'art de la simplicité, des fleurs et de l\'instant. Un petit livre élégant sur la beauté du quotidien.' }
   ]);
+})();
+
+// Couvertures illustrées (lot 1 du 30/11, toutes à refaire plus tard ou à remplacer par les vraies couvertures).
+// Ces livres n'ont pas d'image : leur couverture générée contenait un faux texte lisible. Ils gardent la couverture dessinée.
+(function () {
+  const SANS_IMAGE = ['botchan', 'charlie-chocolaterie', 'contes-irlande', 'memoires-ane', 'importance-constant',
+    'livre-the', 'histoires-naturelles', 'mariage-figaro', 'contes-grimm'];
+  window.LETTRES_LIVRES.forEach(function (b) {
+    if (!b.img && SANS_IMAGE.indexOf(b.id) < 0) b.img = 'img/livres/' + b.id;
+  });
 })();

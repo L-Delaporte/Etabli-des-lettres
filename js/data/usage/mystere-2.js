@@ -27,7 +27,7 @@
     S('u5-mys-205', 2, T, 'Les enquêteurs forment un', '…ercle', 'cercle', 'autour de l\'empreinte.', 'Devant le e, le c chante « s » : un cercle. C\'est un mot à mémoriser, comme « cerise » et « cerf ».'),
     S('u5-mys-206', 2, T, 'Le chat se cache derrière le', 'bui…on', 'buisson', 'du jardin.', 'On entend « s » entre deux voyelles (ui et on) : il faut ss. Avec un seul s, on lirait « buizon ».'),
     S('u5-mys-207', 2, T, 'Nous', 'commen…ons', 'commençons', 'l\'enquête dès le lever du jour.', 'Devant le o, le c ferait « k ». La cédille garde le son « s » de commencer : nous commençons.'),
-    S('u5-mys-208', 2, T, 'Une', 'ro…e', 'rose', 'séchée est glissée entre les pages du livre.', 'Entre deux voyelles, un seul s chante « z » : une rose. Avec deux s, on lirait « rosse ».'),
+    S('u5-mys-208', 2, T, 'Une grappe de', 'gro…eilles', 'groseilles', 'a disparu du panier posé sur la table du marché.', 'On entend « z » entre deux voyelles (o et ei) : un seul s suffit, des groseilles. Avec deux s, on lirait « grosseilles ».'),
     S('u5-mys-209', 2, T, 'La', 'pelou…e', 'pelouse', 'garde l\'empreinte d\'une grosse botte.', 'On entend « z » entre deux voyelles (ou et e) : un seul s suffit. Avec ss, on lirait « pelousse ».'),
     S('u5-mys-210', 2, T, 'La', 'boi…on', 'boisson', 'préférée du détective est le chocolat chaud.', 'On entend « s » entre deux voyelles (oi et on) : il faut ss. Avec un seul s, on lirait « boizon ».'),
 
@@ -38,9 +38,9 @@
     S('u5-mys-304', 3, T, 'Le', 'magi…ien', 'magicien', 'a fait disparaître le foulard rouge.', 'Devant le i, le c chante « s » : magicien. Pense à « magie » et à « magicienne », de la même famille.'),
     S('u5-mys-305', 3, T, 'L\'enquêteur doit vérifier une', 'adre…e', 'adresse', 'rue des Lilas.', 'On entend « s » entre deux voyelles (e et e) : il faut ss. Avec un seul s, on lirait « adreze ».'),
     S('u5-mys-306', 3, T, 'Il règne un grand', 'silen…e', 'silence', 'pendant que Tom tape le code.', 'Devant le e, le c chante déjà « s » : le silence. Pense à « silencieux », qui garde aussi le c.'),
-    S('u5-mys-307', 3, T, 'Mila range ses loupes dans sa', 'vali…e', 'valise', 'avant le jeu de piste.', 'On entend « z » entre deux voyelles (i et e) : un seul s suffit. Avec deux s, on lirait « valisse ».'),
+    S('u5-mys-307', 3, T, 'La détective a un petit', 'soup…on', 'soupçon', ': et si le chat avait emporté la clé ?', 'Devant le o, le c ferait « k ». La cédille lui garde le son « s », même après le p : un soupçon. Pense à « soupçonner ».'),
     S('u5-mys-308', 3, T, 'Le détective', 'aper…oit', 'aperçoit', 'une plume bleue sur le tapis.', 'Devant le o, le c ferait « k ». La cédille garde le son « s » d\'apercevoir : il aperçoit.'),
-    S('u5-mys-309', 3, T, 'Le gardien du', 'mu…ée', 'musée', 'cherche une petite statue égarée.', 'On entend « z » entre deux voyelles (u et é) : un seul s suffit. Avec deux s, on lirait « mussée ».'),
+    S('u5-mys-309', 3, T, 'Après une courte', 'hé…itation', 'hésitation', ', Noé tourne la vieille poignée du grenier.', 'On entend « z » entre deux voyelles (é et i) : un seul s suffit. Pense au verbe « hésiter ».'),
     S('u5-mys-310', 3, T, 'Les enfants mènent une enquête', 'pa…ionnante', 'passionnante', '.', 'On entend « s » entre deux voyelles (a et i) : il faut ss. Pense à « passion », qui a aussi deux s.'),
 
     // Palier 4 : pièges (dessert / désert, cousin / coussin, un seul s après une consonne)
@@ -49,10 +49,10 @@
     S('u5-mys-403', 4, T, 'L\'enquêteur', 'pen…e', 'pense', 'avoir trouvé la bonne solution.', 'Piège ! Après le n, un seul s suffit pour faire « s » : il pense. On ne double le s qu\'entre deux voyelles.'),
     S('u5-mys-404', 4, T, 'Le détective donne un', 'con…eil', 'conseil', 'aux jeunes enquêteurs.', 'Piège ! Après le n, un seul s fait déjà « s » : un conseil. Doubler le s serait une faute.'),
     S('u5-mys-405', 4, T, 'Les enquêteurs', 'avan…ent', 'avancent', 'sans bruit dans le couloir.', 'Piège ! Devant le e, le c chante déjà « s » : ils avancent. La cédille ne sert que devant a, o, u : nous avançons.'),
-    S('u5-mys-406', 4, T, 'Un', 'gla…on', 'glaçon', 'flotte encore dans le verre : le jus vient d\'être servi.', 'Piège ! Devant le o, le c ferait « k ». La cédille lui garde le son « s », comme dans « glace ».'),
+    S('u5-mys-406', 4, T, 'Chaque lundi, nous', 're…evons', 'recevons', 'une nouvelle énigme glissée sous la porte du club.', 'Piège ! Devant le e, le c chante déjà « s » : nous recevons, sans cédille. Elle n\'apparaît que devant a, o, u : je reçois, nous avons reçu.'),
     S('u5-mys-407', 4, T, 'Sur le plateau du jeu, le pion avance d\'une', 'ca…e', 'case', '.', 'Piège ! On entend « z » : un seul s, une case. Avec deux s, on lirait « casse », un autre mot.'),
     S('u5-mys-408', 4, T, 'Nous', 'effa…ons', 'effaçons', 'le tableau après avoir trouvé le code.', 'Piège ! Devant le o, le c ferait « k ». La cédille garde le son « s » d\'effacer : nous effaçons.'),
-    S('u5-mys-409', 4, T, 'Le message est écrit à l\'encre de', '…itron', 'citron', ': il apparaît à la chaleur.', 'Piège ! Devant le i, le son « s » s\'écrit ici c : le citron. Pense à « citronnade », qui garde le c.'),
+    S('u5-mys-409', 4, T, 'Sous le', 'para…ol', 'parasol', 'rayé de la plage, Lina découvre un message enroulé.', 'Piège ! Entre deux voyelles, un seul s chante d\'habitude « z ». Mais parasol est formé de « para » et de « sol » (le soleil) : le s garde le son « s ».'),
     S('u5-mys-410', 4, T, 'Les enfants', 'pou…ent', 'poussent', 'la vieille porte du grenier.', 'Piège ! On entend « s » entre deux voyelles (ou et e) : il faut ss. Pense à « pousser ».')
   ]);
 
@@ -90,11 +90,11 @@
     G('u6-mys-306', 3, T, 'La', 'man…oire', 'mangeoire', 'des oiseaux cache un petit papier plié.', 'Pour garder un g doux devant le o, on glisse un e : une mangeoire. Pense à « manger ».'),
     G('u6-mys-307', 3, T, 'Un brin de', 'mu…et', 'muguet', 'est glissé dans l\'enveloppe.', 'Pour garder un g dur devant le e, on ajoute un u : le muguet. Sans lui, on lirait « mujet ».'),
     G('u6-mys-308', 3, T, 'Les détectives', 'diri…aient', 'dirigeaient', 'les recherches dans le parc.', 'Pour garder un g doux devant le a, on glisse un e : ils dirigeaient. Pense à « diriger ».'),
-    G('u6-mys-309', 3, T, 'Une', 'va…e', 'vague', 'a déposé une bouteille sur la plage.', 'Pour garder un g dur devant le e, on ajoute un u : une vague. Sans lui, on lirait « vaje ».'),
+    G('u6-mys-309', 3, T, 'Le témoin sirote une', 'oran…ade', 'orangeade', 'fraîche en racontant ce qu\'il a vu sur la place.', 'Pour garder le g doux d\'« orange » devant le a, on glisse un e : une orangeade. Sans lui, on lirait « orangade ».'),
     G('u6-mys-310', 3, T, 'Un vieux', 'bou…oir', 'bougeoir', 'éclaire le plan du grenier.', 'Pour garder un g doux devant le o, on glisse un e : un bougeoir. Pense à « bougie ».'),
 
     // Palier 4 : pièges (u muet mais indispensable, e glissé, g déjà dur ou déjà doux)
-    G('u6-mys-401', 4, T, 'Nous', 'chan…ons', 'changeons', 'de cachette chaque matin.', 'Piège ! Pour garder le g doux de changer devant le o, il faut glisser un e : nous changeons.'),
+    G('u6-mys-401', 4, T, 'Un', '…ai', 'geai', 'aux ailes tachetées de bleu observe les enquêteurs depuis la branche du chêne.', 'Piège ! Devant le a, le g serait dur, comme dans « gai ». On glisse un e pour garder le son « j » : un geai, l\'oiseau.'),
     G('u6-mys-402', 4, T, 'Après la longue enquête, Paul est', 'fati…é', 'fatigué', 'mais très heureux.', 'Piège ! On n\'entend pas le u, mais sans lui le g serait doux devant é : fatigué, comme « fatigue ».'),
     G('u6-mys-403', 4, T, 'Les enquêteurs', 'distin…ent', 'distinguent', 'une lumière au fond du jardin.', 'Piège ! Le u ne s\'entend pas, mais il garde le g dur devant le e : ils distinguent.'),
     G('u6-mys-404', 4, T, 'Le', 'lé…ume', 'légume', 'disparu de la soupe était une carotte.', 'Piège ! Devant le u, le g est déjà dur : un légume. Ajouter un autre u serait une faute.'),
@@ -103,7 +103,7 @@
     G('u6-mys-407', 4, T, 'Dans la poche de son', '…ilet', 'gilet', ', Malo trouve un code.', 'Piège ! Devant le i, le g est déjà doux comme un j : un gilet. On n\'écrit ni j ni gu.'),
     G('u6-mys-408', 4, T, 'Les', '…irlandes', 'guirlandes', 'du sapin cachent une petite enveloppe.', 'Piège ! On entend un g dur devant le i : il faut gu. Sans le u, on lirait « jirlandes ».'),
     G('u6-mys-409', 4, T, 'L\'équipe', 'navi…e', 'navigue', 'sur l\'étang pour retrouver le bateau perdu.', 'Piège ! Le u ne s\'entend pas, mais il garde le g dur devant le e : elle navigue.'),
-    G('u6-mys-410', 4, T, 'Un petit papier est attaché à un', 'bour…on', 'bourgeon', 'du pommier.', 'Piège ! Pour garder un g doux devant le o, on glisse un e : un bourgeon. Sans lui, on lirait « bourgon ».')
+    G('u6-mys-410', 4, T, 'Une', 'ai…ille', 'aiguille', 'de pin, piquée dans le cachet de cire, sert de signal secret.', 'Piège ! Ici, le u se prononce : ai-gu-ille. On écrit quand même gu devant le i pour garder le g dur, comme dans guitare.')
   ]);
 
   LettresBank.add('us-7', [
@@ -137,15 +137,15 @@
     H('u7-mys-303', 3, T, 'Le', 's…mbole', 'symbole', 'dessiné sur la porte montre le chemin.', 'Ici, le son « i » s\'écrit y : un symbole. Pense à « symbolique », de la même famille, qui garde le y.'),
     H('u7-mys-304', 3, T, 'Un', 'tro…ée', 'trophée', 'doré a disparu de la vitrine du club.', 'Le ph se prononce « f » : un trophée. C\'est un mot savant venu du grec, à mémoriser avec son ph.'),
     H('u7-mys-305', 3, T, 'La', 'p…ramide', 'pyramide', 'de cartes cache un petit papier.', 'Ici, le son « i » s\'écrit y : une pyramide. C\'est un mot savant, à mémoriser avec son y.'),
-    H('u7-mys-306', 3, T, 'L\'', '…umidité', 'humidité', 'a effacé une partie du message.', 'Le h du début ne se prononce pas, mais il s\'écrit : l\'humidité. Pense à « humide ».'),
+    H('u7-mys-306', 3, T, 'Dans le grenier poussiéreux, l\'', 'atmos…ère', 'atmosphère', 'devient soudain étrange et silencieuse.', 'Le ph se prononce « f » : atmosphère. C\'est un mot savant venu du grec, qui contient « sphère ».'),
     H('u7-mys-307', 3, T, 'L\'', 'or…ographe', 'orthographe', 'du message codé est pleine de fautes exprès.', 'Le th se prononce « t » : orthographe. C\'est un mot savant venu du grec, à mémoriser avec son th.'),
     H('u7-mys-308', 3, T, 'Dans le bocal, les enfants découvrent une', '…rysalide', 'chrysalide', 'de papillon.', 'Ici, ch se prononce « k » : une chrysalide. C\'est un mot savant, à mémoriser comme « chorale ».'),
     H('u7-mys-309', 3, T, 'Le', 'ma…ématicien', 'mathématicien', 'résout l\'énigme des nombres.', 'Le th se prononce « t » : mathématicien. Pense à « mathématiques », de la même famille.'),
-    H('u7-mys-310', 3, T, 'Un', 'dau…in', 'dauphin', 'en plastique flotte dans la piscine du club.', 'Le ph se prononce « f » : un dauphin. C\'est un mot à mémoriser avec son ph.'),
+    H('u7-mys-310', 3, T, 'La tache d\'encre n\'est pas une', 'catastro…e', 'catastrophe', ': elle dessine la forme d\'une clé !', 'Le ph se prononce « f » : catastrophe. C\'est un mot savant venu du grec, à mémoriser avec son ph.'),
 
     // Palier 4 : pièges (ch qui ne fait pas « k », h muet ou aspiré, y et th cachés)
     H('u7-mys-401', 4, T, 'Le', '…ocolat', 'chocolat', 'a disparu du placard : qui est le gourmand ?', 'Piège ! Ici, ch se prononce « ch », pas « k » : le chocolat. Ce n\'est pas un mot savant.'),
-    H('u7-mys-402', 4, T, 'En', '…iver', 'hiver', ', les traces de pas restent bien visibles dans la neige.', 'Piège ! Le h du début ne s\'entend pas, mais il s\'écrit : en hiver. Pense à « hivernal ».'),
+    H('u7-mys-402', 4, T, 'Le', '…œur', 'chœur', 'de l\'école chante pendant que les détectives fouillent les coulisses.', 'Piège ! On parle des chanteurs : le chœur, avec un ch qui se prononce « k », comme dans chorale. Le cœur, sans h, bat dans la poitrine.'),
     H('u7-mys-403', 4, T, 'Les', '…érissons', 'hérissons', 'du jardin ont caché les pommes tombées.', 'Piège ! Le h ne s\'entend pas, mais il empêche la liaison : les hérissons. C\'est un h aspiré.'),
     H('u7-mys-404', 4, T, 'Avec son', 'r…ume', 'rhume', ', le chien renifle moins bien les indices.', 'Piège ! Le h après le r ne s\'entend pas, mais il s\'écrit : un rhume. C\'est un mot à mémoriser.'),
     H('u7-mys-405', 4, T, 'Le détective a une', 'te…nique', 'technique', 'secrète pour retrouver les objets perdus.', 'Piège ! Ici, ch se prononce « k » : technique. Pense à « technicien », de la même famille.'),
@@ -195,9 +195,9 @@
 
     // Palier 4 : pièges (noms courants en -ssion, -sion après r, -tion à ne pas confondre)
     N('u8-mys-401', 4, T, 'Ce portrait aux yeux malins donne une drôle d\'', 'impre…', 'impression', '.', 'Piège ! Impression fait partie des noms courants en -ssion. Pense à « impressionnant », qui garde ss.'),
-    N('u8-mys-402', 4, T, 'Les enfants ont une vraie', 'pa…', 'passion', 'pour les jeux de piste.', 'Piège ! Passion fait partie des noms courants en -ssion. Pense à « passionnant », qui garde ss.'),
+    N('u8-mys-402', 4, T, 'Dans la salle, la', 'ten…', 'tension', 'monte au moment d\'ouvrir le coffre.', 'Piège ! On pense à attention, mais la tension s\'écrit -sion, comme la pension. À mémoriser.'),
     N('u8-mys-403', 4, T, 'La nouvelle', 'ver…', 'version', 'du code est plus facile à lire.', 'Piège ! Après le r, on trouve aussi -sion : une version. Retiens-la avec « excursion ».'),
-    N('u8-mys-404', 4, T, 'Une', 'divi…', 'division', 'permet de trouver le dernier chiffre du code.', 'Piège ! On entend « zion » : c\'est -sion avec un seul s. Pense au verbe « diviser ».'),
+    N('u8-mys-404', 4, T, 'Sa', 'compréhen…', 'compréhension', 'rapide du code secret impressionne toute l\'équipe.', 'Piège ! Après le n, on trouve parfois -sion : la compréhension, comme la tension. Pense à « compréhensible », qui garde le s.'),
     N('u8-mys-405', 4, T, 'L\'enquêtrice a une bonne', 'intui…', 'intuition', ': le chat est dans l\'armoire !', 'Piège ! On entend « sion », mais intuition finit par -tion, la fin la plus fréquente. Pense à « intuitif ».'),
     N('u8-mys-406', 4, T, 'Zoé a l\'', 'inten…', 'intention', 'de résoudre l\'énigme avant midi.', 'Piège ! On pourrait écrire -sion, mais intention s\'écrit -tion, comme attention. Pense à « intentionnel ».'),
     N('u8-mys-407', 4, T, 'Les jumeaux portent le même pull : quelle', 'confu…', 'confusion', '!', 'Piège ! On entend « zion » : c\'est -sion avec un seul s. Pense au verbe « confondre » et à « confus ».'),

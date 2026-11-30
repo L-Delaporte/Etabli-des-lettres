@@ -63,7 +63,7 @@
     O('u9-oce-406', 4, T, 'Le', 'cabill…', 'cabillaud', 'est un poisson des mers froides.', 'Piège ! « Cabillaud » finit par -aud, avec un d muet, comme « chaud ». C\'est un mot à mémoriser.'),
     O('u9-oce-407', 4, T, 'Le', 'cachal…', 'cachalot', 'plonge très profond pour chercher sa nourriture.', 'Piège ! Ce grand animal n\'est pas en -eau : « cachalot » finit par -ot, avec un t muet. À mémoriser.'),
     O('u9-oce-408', 4, T, 'Le', 'turb…', 'turbot', 'est un poisson plat qui vit sur le sable.', 'Piège ! Comme « cachalot », le « turbot » finit par -ot, avec un t muet. C\'est un mot à mémoriser.'),
-    O('u9-oce-409', 4, T, 'Cette', 'z…ne', 'zone', 'de la plage est réservée aux tortues.', 'Piège ! Au milieu d\'un mot, on trouve surtout o : une zone, une tomate. Ici, pas de au ni de eau.'),
+    O('u9-oce-409', 4, T, 'Au large, les', '…x', 'eaux', 'du lagon prennent une couleur bleu sombre.', 'Piège ! L\'eau est un nom féminin, et pourtant ce nom finit par -eau, comme la peau. Au pluriel : des eaux, avec un x.'),
     O('u9-oce-410', 4, T, 'Les', 'matel…s', 'matelots', 'hissent la grande voile.', 'Piège ! Un « matelot » finit par -ot, pas par -eau. Son pluriel prend donc un s et non un x.')
   ]);
 
@@ -112,8 +112,8 @@
     A('u10-oce-405', 4, T, 'Un', 'chèvref…', 'chèvrefeuille', 'fleurit au pied du phare.', 'Piège ! On dit « un chèvrefeuille », mais la fin est longue : ce nom est fait avec « feuille ».'),
     A('u10-oce-406', 4, T, 'Un', 'vi…', 'vieil', 'albatros plane au-dessus des vagues.', 'Piège ! Devant un nom masculin qui commence par une voyelle, on dit « vieil », avec la fin courte.'),
     A('u10-oce-407', 4, T, 'Lina lit un', 'rec…', 'recueil', 'de contes de la mer.', 'Piège ! Après c, on écrit -ueil, pour garder le son « k ». On dit « un recueil », fin courte.'),
-    A('u10-oce-408', 4, T, 'Le gardien s\'arrête sur le', 's…', 'seuil', 'du phare.', 'On dit « le seuil » : c\'est un nom masculin, donc la fin est courte. On écrit -euil, sans e.'),
-    A('u10-oce-409', 4, T, 'Lina s\'', 'agen…', 'agenouille', 'pour observer un crabe.', 'C\'est le verbe « s\'agenouiller » : pour les verbes, la forme est toujours longue, -ouille.'),
+    A('u10-oce-408', 4, T, 'Le vieux pêcheur montre sa plus belle prise avec', 'org…', 'orgueil', '.', 'Piège ! Après g, on écrit -ueil et non -euil, pour garder le son dur du g, comme après c dans « accueil ».'),
+    A('u10-oce-409', 4, T, 'Avant la plongée, le moniteur nous', 'cons…', 'conseille', 'de rester groupés.', 'Piège ! On connaît le nom « un conseil », fin courte. Mais ici, c\'est le verbe « conseiller » : il conseille, forme longue.'),
     A('u10-oce-410', 4, T, 'Au port, le matelot', 'ravit…', 'ravitaille', 'le bateau en eau douce.', 'Piège ! Ce n\'est pas un nom : c\'est le verbe « ravitailler ». Pour les verbes, on écrit -aille.')
   ]);
 
@@ -128,7 +128,7 @@
     I('u11-oce-107', 1, T, 'Ce gros coquillage est', 'tr…', 'trop', 'lourd pour Malo.', '« Trop » est un mot invariable : il finit par un p muet, comme « beaucoup ». Retiens-le par cœur.', ['tro', 'trot', 'trôt']),
     I('u11-oce-108', 1, T, 'Les tortues marines vivent très', 'longte…', 'longtemps', '.', '« Longtemps » est un mot invariable : il garde le mot « temps », avec son p et son s muets.', ['longtemp', 'longtems', 'longtant']),
     I('u11-oce-109', 1, T, 'Mamie habite près du port', 'depui…', 'depuis', 'cinquante ans.', '« Depuis » est un mot invariable : il finit par un s muet, comme « toujours » et « jamais ».', ['depui', 'depuit', 'depuie']),
-    I('u11-oce-110', 1, T, 'Le bateau quitte d\'abord le port, et il file', 'ensuit…', 'ensuite', 'vers l\'île.', '« Ensuite » est un mot invariable : il finit par un e, qu\'on n\'entend pas. Retiens-le par cœur.', ['ensuit', 'ensuitte', 'ensuites']),
+    I('u11-oce-110', 1, T, 'D\'abord on plonge,', 'ensuit…', 'ensuite', 'on remonte au bateau.', '« Ensuite » est un mot invariable : il finit par un e, qu\'on n\'entend pas. Retiens-le par cœur.', ['ensuit', 'ensuitte', 'ensuites']),
 
     // Palier 2 : saisie, d'autres invariables de la carte et de même niveau
     I('u11-oce-201', 2, T, 'La mer monte, et', 'maintenan…', 'maintenant', 'la plage est toute petite.', '« Maintenant » est un mot invariable : il finit par un t muet, comme « souvent » et « pendant ».'),
@@ -175,7 +175,7 @@
     Mb('u12-oce-104', 1, T, 'L\'', 'a…poule', 'ampoule', 'du phare éclaire très loin.', 'Regarde la lettre qui suit : c\'est un p. Devant m, b ou p, on écrit m au lieu de n : une ampoule.', ['anpoule', 'enpoule', 'empoule']),
     Ss('u12-oce-105', 1, T, 'Le capitaine regarde sa', 'bou…ole', 'boussole', 'pour trouver le nord.', 'Entre deux voyelles, on entend « s » : il faut deux s. Avec un seul s, on lirait « bouzole ».', ['bousole', 'bouçole', 'boucole']),
     Gu('u12-oce-106', 1, T, 'Les enfants marchent sur la', 'di…e', 'digue', 'du port.', 'Devant e, le g devient doux. Pour garder le son dur de « digue », on ajoute un u : gu, comme une bague.', ['dige', 'digge', 'dighe']),
-    Sa('u12-oce-107', 1, T, 'Les plongeurs découvrent une', 'am…ore', 'amphore', 'au fond de l\'eau.', 'Le mot « amphore » vient du grec ancien : le son « f » s\'y écrit ph, comme dans « phare ».', ['amfore', 'amffore', 'amfaure']),
+    Sa('u12-oce-107', 1, T, 'Un', 'dau…in', 'dauphin', 'saute hors de l\'eau.', 'Le mot « dauphin » vient du grec ancien : le son « f » s\'y écrit ph, comme dans « phare ».', ['daufin', 'dauffin', 'dôphin']),
     Ti('u12-oce-108', 1, T, 'Lina adore les cours de', 'nata…', 'natation', '.', 'La fin la plus fréquente est -tion : la natation, la récréation. Le t s\'y prononce « s ».', ['natassion', 'natasion', 'natacion']),
     Ea('u12-oce-109', 1, T, 'Un grand', 'vaiss…', 'vaisseau', 'traverse l\'océan.', 'Un vaisseau est un nom masculin qui finit par le son « o » : on l\'écrit -eau, comme un bateau.', ['vaissau', 'vaisso', 'vaissot']),
     Ai('u12-oce-110', 1, T, 'Le marin enfile un', 'chand…', 'chandail', 'de laine.', 'On dit « un chandail » : avec « un », la fin est courte. On écrit -ail, sans e, comme un travail.', ['chandaille', 'chandaile', 'chandaye']),
@@ -193,14 +193,14 @@
     In('u12-oce-210', 2, T, 'Le dauphin plonge,', 'pui…', 'puis', 'il saute très haut.', '« Puis » est un mot invariable : il finit par un s muet, comme « depuis ». Il ne change jamais.'),
 
     // Palier 3 : saisie, mélange des cartes
-    Mu('u12-oce-301', 3, T, 'Ce galet est tout', 'ron…', 'rond', 'et tout lisse.', 'Au féminin, on dit « ronde » : on y entend le d. Le mot « rond » finit donc par un d muet.'),
+    Mu('u12-oce-301', 3, T, 'Le plongeur remonte lentement du', 'fon…', 'fond', 'de l\'océan.', 'Pense à « profonde » et à la « profondeur » : on y entend le d. Le mot « fond » finit donc par un d muet.'),
     Ac('u12-oce-302', 3, T, 'Le moniteur prépare le', 'mat…riel', 'matériel', 'de plongée.', 'Coupe en syllabes : ma-té-riel. Le e finit la syllabe et se dit « é » : il prend un accent aigu.'),
-    Mb('u12-oce-303', 3, T, 'Pour la balade en mer, il faut', 'e…porter', 'emporter', 'un pull.', 'La lettre qui suit est un p : devant m, b ou p, on écrit m au lieu de n. On écrit « emporter ».'),
+    Mb('u12-oce-303', 3, T, 'Le capitaine attend la fin de la', 'te…pête', 'tempête', 'pour quitter le port.', 'La lettre qui suit est un p : devant m, b ou p, on écrit m au lieu de n. On écrit « tempête ».'),
     Ss('u12-oce-304', 3, T, 'Depuis le bateau, Lina', 'aper…oit', 'aperçoit', 'une baleine.', 'Devant o, le c fait « k ». Pour qu\'il fasse le son « s », on lui met une cédille : il aperçoit.'),
     Gu('u12-oce-305', 3, T, 'Le petit bateau', 'tan…e', 'tangue', 'sur les vagues.', 'Devant e, le g devient doux. Pour garder le son dur de « tangue », on ajoute un u : gu.'),
     Sa('u12-oce-306', 3, T, 'Un', '…élicoptère', 'hélicoptère', 'survole la plage.', 'C\'est un mot savant venu du grec, qui commence par un h muet : l\'hélice, l\'hélicoptère.'),
     Ti('u12-oce-307', 3, T, 'Le scaphandre est une belle', 'inven…', 'invention', '.', 'Pense au verbe « inventer » : il contient un t. On écrit donc -tion : une invention.'),
-    Ea('u12-oce-308', 3, T, 'La mouette se pose sur un', 'pot…', 'poteau', 'du port.', 'Un poteau est un nom masculin qui finit par le son « o » : on l\'écrit -eau, comme un bateau.'),
+    Ea('u12-oce-308', 3, T, 'Au large, un', 'ép…lard', 'épaulard', ', l\'autre nom de l\'orque, chasse avec sa famille.', 'Pense à l\'« épaule » : ce mot de la même famille garde son au au milieu. L\'épaulard est un autre nom de l\'orque.'),
     Ai('u12-oce-309', 3, T, 'Une haute', 'mur…', 'muraille', 'entoure le vieux port.', 'On dit « une muraille » : avec « une », la fin est longue. On écrit -aille, avec un e.'),
     In('u12-oce-310', 3, T, 'Le dauphin nage', 'ver…', 'vers', 'le bateau.', '« Vers » est un mot invariable : il finit par un s muet. Ne le confonds pas avec la couleur, vert.'),
 
@@ -209,11 +209,11 @@
     Do('u12-oce-402', 4, T, 'La cloche du port', 'so…e', 'sonne', 'midi.', 'Piège ! Le verbe « sonner » double le n, alors que « sonore », de la même famille, n\'en a qu\'un.'),
     Ac('u12-oce-403', 4, T, 'Le gardien monte l\'', '…scalier', 'escalier', 'du phare.', 'Piège ! Coupe en syllabes : es-ca-lier. Le e est suivi d\'un s dans la même syllabe : pas d\'accent.'),
     Mb('u12-oce-404', 4, T, 'Au', 'pri…temps', 'printemps', ', les macareux reviennent sur l\'île.', 'Piège ! La lettre qui suit est un t, pas m, b ou p : on écrit donc n. Au printemps, comme un enfant.'),
-    Ss('u12-oce-405', 4, T, 'Le pêcheur accroche un appât à l\'', 'hame…on', 'hameçon', '.', 'Piège ! Devant o, le c fait « k » : pour entendre « s », il faut une cédille. On écrit un hameçon.'),
-    Gu('u12-oce-406', 4, T, 'Les enfants glissent sur l\'eau dans une', 'piro…e', 'pirogue', '.', 'Piège ! On n\'entend pas le u, mais sans lui on lirait « piroje ». On écrit -gue, comme une bague.'),
+    Ss('u12-oce-405', 4, T, 'Depuis la jetée, nous', 'lan…ons', 'lançons', 'nos lignes le plus loin possible.', 'Piège ! Le verbe « lancer » garde le son « s » partout : devant o, le c prend une cédille. Nous lançons, mais vous lancez.'),
+    Gu('u12-oce-406', 4, T, 'Le personnel', 'navi…ant', 'navigant', 'du paquebot accueille les passagers.', 'Piège ! On écrit « en naviguant » avec un u, mais l\'adjectif « navigant » n\'en a pas : devant a, le g reste dur sans u.'),
     Ti('u12-oce-407', 4, T, 'Le navigateur trace sa route avec', 'préci…', 'précision', '.', 'Piège ! On entend « zion » : c\'est -sion avec un seul s, comme une décision. On écrit « précision ».'),
     Ea('u12-oce-408', 4, T, 'Deux', 'land…s', 'landaus', 'roulent sur la promenade du port.', 'Piège ! Les mots en -au font leur pluriel en x, sauf « landau » et « sarrau » : des landaus.'),
-    Ai('u12-oce-409', 4, T, 'Le cuisinier du bateau ajoute du', 'fen…', 'fenouil', 'au poisson.', 'On dit « du fenouil », « le fenouil » : c\'est un nom masculin, donc la fin est courte, -ouil.'),
+    Ai('u12-oce-409', 4, T, 'Le voilier', 'appar…', 'appareille', 'à l\'aube pour rejoindre l\'île.', 'Piège ! On pense au nom « un appareil », mais ici c\'est le verbe « appareiller », quitter le port : il appareille, forme longue.'),
     In('u12-oce-410', 4, T, 'L\'eau est fraîche,', 'pourtan…', 'pourtant', 'les enfants se baignent.', 'Piège ! « Pourtant » est fait avec « tant » : il garde son t muet et ne prend jamais de s.')
   ]);
 })();

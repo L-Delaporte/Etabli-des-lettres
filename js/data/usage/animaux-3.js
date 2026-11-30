@@ -43,26 +43,26 @@
 
     // Palier 3 : saisie, féminin et famille pour choisir
     O('u9-ani-301', 3, T, 'Le', 'souric…', 'souriceau', 'se blottit contre sa maman souris.', 'Le petit de la souris est un nom masculin en -eau, comme le lionceau et le chevreau.'),
-    O('u9-ani-302', 3, T, 'Le soigneur donne un', 'morc…', 'morceau', 'de viande au tigre.', 'Morceau est un nom masculin en -eau. Au pluriel, on écrira des morceaux, avec un x.'),
+    O('u9-ani-302', 3, T, 'Dans les eaux glacées de l\'Arctique, le', 'balein…', 'baleineau', 'nage collé au flanc de sa mère.', 'Le petit de la baleine est un nom masculin en -eau, comme le lionceau. Ne te laisse pas tromper par « la baleine », qui est féminine.'),
     O('u9-ani-303', 3, T, 'Le serin est un petit oiseau', 'j…ne', 'jaune', 'qui chante joliment.', 'Au milieu du mot, on écrit au : jaune, comme une sauce. Pense à « jaunir », qui garde aussi au.'),
     O('u9-ani-304', 3, T, 'Le lézard aime les pierres', 'ch…des', 'chaudes', 'du soleil.', 'La carte le dit : chaud → chaude, avec au. Les pierres sont chaudes : au, puis la marque du pluriel.'),
     O('u9-ani-305', 3, T, 'Le singe grimpe tout en', 'h…t', 'haut', 'du palmier.', 'Pense au féminin : haut → haute, avec au. On garde aussi le h du début et le t muet de la fin.'),
     O('u9-ani-306', 3, T, 'Le', 'mul…t', 'mulot', 'grignote des graines dans le champ de blé.', 'Le son « o » s\'écrit ici avec un simple o, suivi d\'un t muet, comme dans un escargot.'),
-    O('u9-ani-307', 3, T, 'Les poussins courent', '…tour', 'autour', 'de la poule.', 'Autour commence par au, comme une autruche et un automne. C\'est un mot à mémoriser.'),
+    O('u9-ani-307', 3, T, 'En tendant le cou, la girafe peut atteindre une', 'h…teur', 'hauteur', 'de plus de cinq mètres.', 'Pense à la famille : haut → hauteur. On garde le h du début et le au de « haut ».'),
     O('u9-ani-308', 3, T, 'Le paon fait la roue : il est très', 'b…', 'beau', '.', 'Pense au féminin « belle » et à « beauté » : on écrit beau avec eau, comme un bateau.'),
-    O('u9-ani-309', 3, T, 'Le', 'cr…codile', 'crocodile', 'se repose au bord du fleuve.', 'Au milieu des mots, le son « o » s\'écrit le plus souvent avec un simple o : un crocodile.'),
+    O('u9-ani-309', 3, T, 'Au moindre bruit, le chevreuil sursaute et s\'enfuit au', 'gal…p', 'galop', 'dans le sous-bois.', 'Pense au verbe « galoper » : on y voit un simple o, puis le p qui reste muet à la fin du nom. Au galop s\'écrit donc avec o et p.'),
     O('u9-ani-310', 3, T, 'Le lapin fait un grand', 's…t', 'saut', 'par-dessus la barrière.', 'Pense au verbe « sauter » : on y voit au. Le saut s\'écrit donc avec au et un t muet.'),
 
     // Palier 4 : pièges, exceptions et pluriels
     O('u9-ani-401', 4, T, 'Les', 'chev…x', 'chevaux', 'galopent ensemble dans la prairie.', 'Piège ! Ce n\'est pas -eau : chevaux est le pluriel de cheval. Comme les mots en -au, il prend un x.'),
     O('u9-ani-402', 4, T, 'L\'éléphant a une', 'p…', 'peau', 'épaisse et grise.', 'Piège ! Un nom féminin ne finit jamais en -eau, sauf « l\'eau » et « la peau ». C\'est l\'exception de la carte.'),
     O('u9-ani-403', 4, T, 'Le soigneur nettoie les', 'tuy…x', 'tuyaux', 'de l\'aquarium des tortues.', 'Piège ! Tuyau finit par -au, pas par -eau. Au pluriel, il prend un x lui aussi : des tuyaux.'),
-    O('u9-ani-404', 4, T, 'Un petit oiseau se pose sur le', 'd…s', 'dos', 'de l\'hippopotame.', 'Piège ! Dos s\'écrit avec un simple o et un s muet. Pense à « dossier » et à « adosser ».'),
-    O('u9-ani-405', 4, T, 'Le renard tourne à', 'g…che', 'gauche', 'au bout du chemin.', 'Piège ! Rien ne t\'aide à l\'oreille : gauche s\'écrit avec au. C\'est un mot à mémoriser, comme jaune.'),
+    O('u9-ani-404', 4, T, 'Le palefrenier remplit un', 's…', 'seau', 'd\'eau fraîche pour le cheval assoiffé.', 'Piège ! Plusieurs mots se prononcent « so » : le saut (de sauter), sot (de sotte). Ici, c\'est le récipient : un seau, avec eau.'),
+    O('u9-ani-405', 4, T, 'Sans pattes, l\'orvet a l\'air d\'un serpent, mais c\'est un', 'f…', 'faux', 'serpent : c\'est un lézard.', 'Piège ! Faux finit par aux même au singulier. Pense au féminin « fausse » : on y retrouve au.'),
     O('u9-ani-406', 4, T, 'Ce chiot est tout', 'nouv…', 'nouveau', 'dans la maison.', 'Piège ! Pense au féminin « nouvelle » : comme beau et belle, nouveau finit par -eau.'),
-    O('u9-ani-407', 4, T, 'Le chamois grimpe sur les', 'r…chers', 'rochers', 'de la montagne.', 'Piège ! Pas de au ici : rocher s\'écrit avec un simple o, comme « roche », de la même famille.'),
+    O('u9-ani-407', 4, T, 'À la ferme, le coq chante', 't…t', 'tôt', 'le matin, bien avant que les vaches se réveillent.', 'Piège ! Tôt ne prend ni au ni eau : un simple o coiffé d\'un accent circonflexe, puis un t muet, comme bientôt.'),
     O('u9-ani-408', 4, T, 'L\'', '…rque', 'orque', 'est un grand dauphin noir et blanc.', 'Piège ! On pourrait croire à au, mais orque commence par un simple o, comme un orage.'),
-    O('u9-ani-409', 4, T, 'Le petit du lapin s\'appelle un', 'laper…', 'lapereau', '.', 'Piège ! Le petit du lapin est un nom masculin en -eau, comme le lionceau et le souriceau.'),
+    O('u9-ani-409', 4, T, 'Le gros matou s\'est installé dans le', 'land…', 'landau', 'du bébé pour faire la sieste.', 'Piège ! Landau est un nom masculin, et pourtant il finit par -au, sans e. Au pluriel, il prend un s et non un x : des landaus.'),
     O('u9-ani-410', 4, T, 'Le gorille est un animal très', 'cost…d', 'costaud', '.', 'Piège ! Costaud s\'écrit avec au et un d muet. Pense au féminin « costaude », où le d s\'entend.')
   ]);
 
@@ -101,18 +101,18 @@
     L('u10-ani-307', 3, T, 'L\'herbe haute', 'chatou…', 'chatouille', 'le museau du poney.', 'C\'est le verbe chatouiller : pour les verbes, c\'est toujours la forme longue, -ouille.'),
     L('u10-ani-308', 3, T, 'Le vétérinaire donne un', 'cons…', 'conseil', 'pour bien nourrir le chiot.', 'On dit « un conseil » : avec « un », la fin est courte, -eil. « Il conseille », c\'est le verbe.'),
     L('u10-ani-309', 3, T, 'L\'', 'épouvant…', 'épouvantail', 'éloigne les oiseaux du champ de blé.', 'On dit « un épouvantail » : avec « un », la fin est courte, -ail, comme un éventail.'),
-    L('u10-ani-310', 3, T, 'Le poisson-clown nage près du', 'cor…', 'corail', 'de la mer chaude.', 'On dit « le corail », un nom masculin : la fin est courte, -ail, comme un travail.'),
+    L('u10-ani-310', 3, T, 'Dans la ruche, les abeilles ouvrières', 'trava…ent', 'travaillent', 'sans relâche du matin au soir.', 'C\'est le verbe travailler : pour les verbes, c\'est la forme longue, -aille, même si le nom « le travail » est court. Puis vient la fin -ent du pluriel.'),
 
     // Palier 4 : pièges, exceptions de la carte
     L('u10-ani-401', 4, T, 'Le fermier range ses billets dans son', 'portefe…', 'portefeuille', 'avant le marché aux bestiaux.', 'Piège ! On dit « un portefeuille », et pourtant la fin est longue : c\'est une exception de la carte.'),
     L('u10-ani-402', 4, T, 'Le refuge pour chiens réserve un bel', 'acc…', 'accueil', 'aux visiteurs.', 'Piège ! Après c, on écrit -ueil et non -euil, pour garder le son « k » : l\'accueil.'),
     L('u10-ani-403', 4, T, 'Ce', 'recu…', 'recueil', 'de poèmes parle des oiseaux du jardin.', 'Piège ! Après c, on écrit -ueil : un recueil, comme l\'accueil. Ainsi, le c garde le son « k ».'),
     L('u10-ani-404', 4, T, 'Le jeune poulain se', 'débrou…', 'débrouille', 'déjà tout seul.', 'Piège ! Débrouille n\'est pas un nom ici : c\'est le verbe se débrouiller. Pour les verbes, c\'est toujours la forme longue, -ouille.'),
-    L('u10-ani-405', 4, T, 'Le lapin grignote une branche de', 'fen…', 'fenouil', '.', 'Piège ! On dit « le fenouil », un nom masculin : la fin est courte, -ouil, sans e à la fin.'),
-    L('u10-ani-406', 4, T, 'Avec sa roue bleue et verte, ce paon est une vraie', 'merve…', 'merveille', '.', 'Piège ! On dit « une merveille » : un nom féminin, donc la fin est longue, -eille.'),
-    L('u10-ani-407', 4, T, 'Le soigneur mesure la', 'ta…', 'taille', 'du bébé girafe.', 'Piège ! On dit « la taille » : c\'est un nom féminin, donc la fin est longue, -aille, comme la paille.'),
-    L('u10-ani-408', 4, T, 'Mon chien a gagné une', 'méda…', 'médaille', 'au concours.', 'Piège ! On dit « une médaille » : un nom féminin, donc c\'est la fin longue, -aille.'),
-    L('u10-ani-409', 4, T, 'La photographe règle son', 'appar…', 'appareil', 'pour photographier le lion.', 'Piège ! On dit « un appareil », un nom masculin : la fin est courte, -eil, comme un réveil.'),
+    L('u10-ani-405', 4, T, 'Le caméléon peut faire tourner chaque', 'œ…', 'œil', 'dans une direction différente.', 'Piège ! On dit « un œil », un nom masculin : la fin est courte, et après œ on écrit seulement -il, sans e ni u. Au pluriel : des yeux.'),
+    L('u10-ani-406', 4, T, 'Le soir, un papillon de nuit butine les fleurs parfumées du', 'chèvrefe…', 'chèvrefeuille', '.', 'Piège ! On dit « le chèvrefeuille », un nom masculin, et pourtant la fin est longue : comme portefeuille, il est formé sur le mot « feuille ».'),
+    L('u10-ani-407', 4, T, 'Le castor', 'trava…', 'travaille', 'toute la nuit : son travail, c\'est de bâtir un barrage.', 'Piège ! Ici, c\'est le verbe travailler, donc la forme longue, -aille. Plus loin, le nom « le travail » garde la fin courte.'),
+    L('u10-ani-408', 4, T, 'Le coq se pavane dans la basse-cour, plein d\'', 'org…', 'orgueil', '.', 'Piège ! Après g, on écrit -ueil et non -euil, pour garder le son « g » dur : l\'orgueil, comme l\'accueil après c.'),
+    L('u10-ani-409', 4, T, 'Repu après son repas, le vieux lion', 'somme…', 'sommeille', 'paisiblement à l\'ombre.', 'Piège ! Ce n\'est pas le nom « le sommeil » : c\'est le verbe sommeiller, donc la forme longue, -eille.'),
     L('u10-ani-410', 4, T, 'Les deux chatons ont un pelage', 'pare…', 'pareil', '.', 'Piège ! « Pelage » est masculin : la fin est courte, pareil. Au féminin, on écrirait pareille.')
   ]);
 
@@ -147,11 +147,11 @@
     I('u11-ani-303', 3, T, 'Les moutons broutent', 'partou…', 'partout', 'dans la prairie.', 'Partout finit par un t muet, comme le mot « tout ». C\'est un mot invariable.'),
     I('u11-ani-304', 3, T, 'Le printemps arrive : la marmotte va', 'bient…', 'bientôt', 'se réveiller.', 'Bientôt finit par ôt, avec un accent circonflexe, comme le mot « tôt ». C\'est un mot invariable.'),
     I('u11-ani-305', 3, T, 'Le soigneur caresse', 'douc…ment', 'doucement', 'le bébé koala.', 'Doucement vient de « douce », au féminin : on garde le e avant -ment. C\'est un mot invariable.'),
-    I('u11-ani-306', 3, T, 'Le chien fait la sieste', 'sou…', 'sous', 'la table.', 'Sous finit par un s muet. Ne le confonds pas avec « un sou », une pièce. C\'est un mot invariable.'),
+    I('u11-ani-306', 3, T, 'Depuis que le renard rôde, les poules rentrent', 'désormai…', 'désormais', 'au poulailler avant la nuit.', 'Désormais finit par un s muet, comme jamais. C\'est un mot invariable qui veut dire « à partir de maintenant ».'),
     I('u11-ani-307', 3, T, 'Le hérisson sort', 'quelquefoi…', 'quelquefois', 'pendant la journée.', 'Quelquefois s\'écrit en un seul mot et finit par un s, comme le mot « fois ». C\'est un mot invariable.'),
     I('u11-ani-308', 3, T, 'Il pleut : les poules restent', 'dedan…', 'dedans', 'tout l\'après-midi.', 'Dedans finit par un s muet, comme « dans ». C\'est un mot invariable, le contraire de dehors.'),
-    I('u11-ani-309', 3, T, 'La chouette chasse', 'surtou…', 'surtout', 'la nuit.', 'Surtout finit par un t muet, comme « tout » et partout. C\'est un mot invariable.'),
-    I('u11-ani-310', 3, T, 'Le phoque plonge,', 'pui…', 'puis', 'il remonte respirer.', 'Puis finit par un s muet, comme depuis. C\'est un mot invariable qui veut dire « ensuite ».'),
+    I('u11-ani-309', 3, T, 'Le paresseux se déplace très lentement dans les arbres ; il nage', 'cependan…', 'cependant', 'plutôt bien.', 'Cependant finit par un t muet, comme pendant, qu\'il contient. C\'est un mot invariable qui veut dire « pourtant ».'),
+    I('u11-ani-310', 3, T, 'Dans la savane, la lionne part chasser', 'tandi…', 'tandis', 'que le lion surveille le territoire.', 'Tandis finit par un s, qu\'on n\'entend pas toujours. Il va avec « que » : tandis que. C\'est un mot invariable.'),
 
     // Palier 4 : pièges, lettres muettes et e cachés
     I('u11-ani-401', 4, T, 'Le soigneur parle', 'gent…ment', 'gentiment', 'au petit éléphant.', 'Piège ! Gentiment n\'a pas de e avant -ment, même si l\'on dit « gentille ». C\'est un mot à retenir.'),
@@ -161,8 +161,8 @@
     I('u11-ani-405', 4, T, 'Le troupeau a fini l\'herbe : il part brouter', 'ailleur…', 'ailleurs', '.', 'Piège ! Ailleurs finit toujours par un s, même quand on parle d\'un seul endroit. C\'est un mot invariable.'),
     I('u11-ani-406', 4, T, 'Le chat a', 'moin…', 'moins', 'de dents que le chien.', 'Piège ! Moins finit toujours par un s muet, même au singulier. C\'est un mot invariable.'),
     I('u11-ani-407', 4, T, 'Ce poisson rouge nage', 'mieu…', 'mieux', 'depuis que l\'eau est propre.', 'Piège ! Mieux finit par un x, comme le mot « deux ». C\'est un mot invariable qui ne change jamais.'),
-    I('u11-ani-408', 4, T, 'Le chien attend son petit maître', 'devan…', 'devant', 'l\'école.', 'Piège ! Devant finit par un t muet, comme avant. C\'est un mot invariable, le contraire de derrière.'),
-    I('u11-ani-409', 4, T, 'Le lionceau est petit,', 'pourtan…', 'pourtant', 'il rugit déjà fort.', 'Piège ! Pourtant finit par un t muet, comme pendant. C\'est un mot invariable à retenir.'),
+    I('u11-ani-408', 4, T, 'Le chiot remue la queue', 'quan…', 'quand', 'il entend la voix de son maître.', 'Piège ! Dans « quand il », on entend un « t », mais quand finit par un d. Ne le confonds pas avec « quant à ».'),
+    I('u11-ani-409', 4, T, 'Ce perroquet bavard répète', 'volontier…', 'volontiers', 'les mots qu\'il entend.', 'Piège ! Volontiers finit toujours par un s, même si on ne l\'entend pas et qu\'il n\'y a aucun pluriel.'),
     I('u11-ani-410', 4, T, 'Le vieux chat dort', 'parfoi…', 'parfois', 'dans le panier du chien.', 'Piège ! Parfois finit toujours par un s, comme le mot « fois » et comme autrefois. C\'est un mot invariable.')
   ]);
 
@@ -171,11 +171,11 @@
     XM('u12-ani-101', 1, T, 'Le petit lapin', 'blan…', 'blanc', 'dort au fond de son clapier, roulé en boule.', 'Au féminin, on dit « blanche » : on entend le son du c. Le mot « blanc » garde donc un c muet.', ['blan', 'blanq', 'blans']),
     XD('u12-ani-102', 1, T, 'Debout sur un rocher, la', 'marmo…e', 'marmotte', 'siffle pour prévenir toute sa famille.', 'Marmotte prend deux t, comme une chouette ou une carotte. Rien ne l\'indique à l\'oreille : c\'est un mot à mémoriser.', ['marmote', 'marmothe', 'marmoette']),
     XA('u12-ani-103', 1, T, 'Le guépard est un', 'f…lin', 'félin', 'très rapide qui vit dans la savane africaine.', 'Coupe en syllabes : fé-lin. Le e finit la syllabe et se prononce « é » : il prend un accent aigu.', ['felin', 'fèlin', 'fêlin']),
-    XB('u12-ani-104', 1, T, 'Le', 'ca…pagnol', 'campagnol', 'fait son nid sous les herbes hautes de la prairie.', 'Devant p, on écrit m au lieu de n : campagnol, comme campagne. Les lèvres se ferment pour dire p.', ['canpagnol', 'cenpagnol', 'cammpagnol']),
+    XB('u12-ani-104', 1, T, 'La vache broute l\'herbe à la', 'ca…pagne', 'campagne', '.', 'Devant p, on écrit m au lieu de n : campagne. Les lèvres se ferment pour dire p.', ['canpagne', 'cenpagne', 'cammpagne']),
     XS('u12-ani-105', 1, T, 'La couleuvre a une peau', 'li…e', 'lisse', 'et brillante qui glisse entre les herbes.', 'Pour entendre « s » entre deux voyelles, on double le s : lisse. Avec un seul s, on lirait « lize ».', ['lise', 'lice', 'lisce']),
     XG('u12-ani-106', 1, T, 'La chèvre est très', 'a…ile', 'agile', ': elle saute de rocher en rocher sans tomber.', 'Devant i, le g est doux comme un j : agile. Il n\'a besoin ni d\'un e ni d\'un u.', ['ajile', 'aguile', 'agille']),
     XH('u12-ani-107', 1, T, 'L\'', '…ippopotame', 'hippopotame', 'passe ses journées dans l\'eau pour garder la peau fraîche.', 'Hippopotame est un mot savant grec : il commence par un h muet, comme l\'hippocampe, de la même famille.', ['ippopotame', 'yppopotame', 'hhippopotame']),
-    XT('u12-ani-108', 1, T, 'En butinant, l\'abeille aide à la', 'pollinisa…ion', 'pollinisation', 'des fleurs du verger.', 'Pense au verbe « polliniser » : -tion est la fin la plus fréquente, et le t s\'y prononce « s ».', ['pollinisasion', 'pollinisassion', 'pollinisacion']),
+    XT('u12-ani-108', 1, T, 'Le chaton traverse la cour avec', 'atten…ion', 'attention', '.', '-tion est la fin la plus fréquente : attention, comme une addition. Le t s\'y prononce « s ».', ['attension', 'attenssion', 'attencion']),
     XO('u12-ani-109', 1, T, 'Le petit de l\'éléphant s\'appelle un', 'éléphant…', 'éléphanteau', ', et il reste longtemps près de sa mère.', 'Le petit de l\'éléphant est un nom masculin en -eau, comme le lionceau et l\'agneau.', ['éléphantau', 'éléphanto', 'éléphantot']),
     XL('u12-ani-110', 1, T, 'Le chaton dort dans une', 'corbe…', 'corbeille', 'en osier, près de la cheminée.', 'On dit « une corbeille » : avec « une », la fin est longue, -eille, comme une abeille.', ['corbeil', 'corbeile', 'corbeye']),
 
@@ -196,9 +196,9 @@
     XI('u12-ani-302', 3, T, 'Le chat a très faim,', 'alor…', 'alors', 'il miaule devant sa gamelle vide.', 'Alors finit par un s muet. C\'est un mot invariable : il ne change jamais.'),
     XM('u12-ani-303', 3, T, 'L\'éléphant d\'Afrique est un animal très', 'lour…', 'lourd', ', mais il marche sans bruit.', 'Au féminin, on dit « lourde » : on entend le d. Au masculin, « lourd » garde donc un d muet.'),
     XD('u12-ani-304', 3, T, 'Avec beaucoup de patience, la soigneuse', 'a…rivoise', 'apprivoise', 'un jeune renard.', 'Au début du mot, ap- double souvent la consonne : apprivoiser, comme apporter.'),
-    XA('u12-ani-305', 3, T, 'Le', 'p…lican', 'pélican', 'garde les poissons dans la grande poche de son bec.', 'Coupe en syllabes : pé-li-can. Le e finit la syllabe et se prononce « é » : il prend un accent aigu.'),
+    XA('u12-ani-305', 3, T, 'Attirée par le sucre, une', 'gu…pe', 'guêpe', 'tourne autour du pot de confiture.', 'L\'accent circonflexe de guêpe rappelle un s disparu : en latin, on disait « vespa ».'),
     XB('u12-ani-306', 3, T, 'Dans la boue du sentier, on voit l\'', 'e…preinte', 'empreinte', 'd\'un sanglier.', 'Devant p, on écrit m au lieu de n : empreinte, comme emporter. Les lèvres se ferment pour dire p.'),
-    XS('u12-ani-307', 3, T, 'Après la pluie, les merles cherchent des vers sur la', 'pelou…e', 'pelouse', '.', 'Entre deux voyelles, un seul s chante « z » : une pelouse, comme une rose.'),
+    XS('u12-ani-307', 3, T, 'Le chien', 'aper…oit', 'aperçoit', 'un écureuil au fond du jardin et se met à aboyer.', 'Devant o, un c ferait « k » : on ajoute une cédille pour entendre « s ». Il aperçoit, comme un garçon.'),
     XG('u12-ani-308', 3, T, 'Même au milieu de la foule, le chien', 'distin…e', 'distingue', 'l\'odeur de son maître.', 'Pour garder un g dur devant e, on ajoute un u : il distingue, comme une bague.'),
     XH('u12-ani-309', 3, T, 'Avec ses mains et son visage, le chimpanzé ressemble beaucoup à l\'', '…omme', 'homme', '.', 'Pense à « humain » : comme lui, homme commence par un h qui ne se prononce pas.'),
     XT('u12-ani-310', 3, T, 'Devant la souris, le chat a une', 'réac…ion', 'réaction', 'très rapide.', 'Pense à « réactif », de la même famille : on y voit le t. On écrit donc réaction.'),
@@ -211,7 +211,7 @@
     XD('u12-ani-405', 4, T, 'Dans le désert, la', 'chame…e', 'chamelle', 'donne son lait aux enfants des nomades.', 'Piège ! La femelle du chameau est la chamelle, avec deux l, comme belle et gazelle.'),
     XA('u12-ani-406', 4, T, 'La', 'p…rruche', 'perruche', 'bleue chante dans sa cage.', 'Piège ! Pas d\'accent sur un e suivi de deux consonnes : per-ruche. On entend « è », mais on écrit e.'),
     XB('u12-ani-407', 4, T, 'En jouant, les chatons', 'e…mêlent', 'emmêlent', 'toute la pelote de laine.', 'Piège ! Devant m aussi, on écrit m : emmêler, comme emmener. On entend « an », puis un m.'),
-    XS('u12-ani-408', 4, T, 'Notre classe fait une', 'vi…ite', 'visite', 'à la ferme des chèvres.', 'Piège ! On entend « z » entre deux voyelles : un seul s suffit pour visite, comme pour une rose.'),
+    XS('u12-ani-408', 4, T, 'Immobile dans l\'eau, le héron guette le', 'poi…on', 'poisson', 'qui passe entre ses pattes.', 'Piège ! Avec un seul s, on lirait « poison », un tout autre mot. Pour entendre « s » entre deux voyelles, on double le s : poisson.'),
     XG('u12-ani-409', 4, T, 'Le', 'g…ai', 'geai', 'cache des glands dans la forêt pour l\'hiver.', 'Piège ! Le geai garde un e après le g pour faire le son « j » devant a, comme dans un pigeon.'),
     XT('u12-ani-410', 4, T, 'Le dresseur répète ses gestes avec patience pour faciliter la', 'compréhen…ion', 'compréhension', 'du jeune chien.', 'Piège ! Pense à « compréhensible », de la même famille : on y voit un s. On écrit donc compréhension, avec -sion.')
   ]);

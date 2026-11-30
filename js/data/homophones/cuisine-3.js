@@ -33,10 +33,10 @@
     // Palier 3 : saisie, 5 sans / s'en, 5 dans / d'en
     SN('h9-cui-301', 3, T, 'Le pâtissier sort les choux du four et', 's\'en', 'va les garnir de crème.', 'Avec « je », on dirait « je m\'en vais les garnir » : « s\'en » devient « m\'en ». C\'est le verbe « s\'en aller », donc « s\'en ».'),
     SN('h9-cui-302', 3, T, 'Ma sœur mange sa soupe de potiron', 'sans', 'en laisser une goutte.', 'Elle mange et ne laisse rien : « sans » veut dire « en ne… pas ». Avec « je », il ne devient pas « m\'en » : c\'est « sans ».'),
-    SN('h9-cui-303', 3, T, 'Au marché, le primeur', 'sent', 'chaque melon pour choisir le plus mûr.', 'On peut dire « le primeur sentait chaque melon » : c\'est le verbe sentir. On écrit « sent ».'),
-    SN('h9-cui-304', 3, T, 'Il y a exactement', 'cent', 'cerises dans le panier de Jade.', 'On compte les cerises : il y en a 100. C\'est un nombre, on écrit « cent ».'),
+    SN('h9-cui-303', 3, T, 'Avant de choisir un melon, le primeur en', 'sent', 'longuement la queue pour juger s\'il est mûr.', 'On peut dire « le primeur en sentait la queue » : c\'est le verbe sentir. Le « en » placé avant ne forme pas « s\'en » : on écrit « sent ».'),
+    SN('h9-cui-304', 3, T, 'Pour les confitures de la semaine, les commis ont dénoyauté pas moins de', 'cent', 'abricots.', 'On compte les abricots : il y en a 100, même si le nombre arrive en fin de phrase. C\'est le nombre « cent ».'),
     SN('h9-cui-305', 3, T, 'Ce taboulé est si bon que Malik', 's\'en', 'ressert une assiette.', 'Avec « je », on dirait « je m\'en ressers une assiette » : « s\'en » devient « m\'en ». On écrit donc « s\'en ».'),
-    DN('h9-cui-306', 3, T, 'Le riz cuit doucement', 'dans', 'une grande casserole.', 'On dit où cuit le riz : à l\'intérieur de la casserole. Aucun verbe ne suit le mot : on écrit « dans ».'),
+    DN('h9-cui-306', 3, T, 'Après avoir mijoté trois heures, le bœuf bourguignon repose', 'dans', 'sa lourde cocotte en fonte.', 'On dit où repose le bœuf : à l\'intérieur de la cocotte. Le mot est suivi d\'un nom, pas d\'un verbe : on écrit « dans ».'),
     DN('h9-cui-307', 3, T, 'Ces clémentines sont délicieuses, et Zoé vient', 'd\'en', 'éplucher trois.', 'On peut dire « vient d\'éplucher trois de ces clémentines » : « d\'en » est suivi du verbe « éplucher ». C\'est « d\'en ».'),
     DN('h9-cui-308', 3, T, 'Le boulanger enfourne les baguettes : elles seront prêtes', 'dans', 'un quart d\'heure.', 'Le mot dit dans combien de temps les baguettes seront prêtes. Il n\'est pas suivi d\'un verbe : c\'est « dans ».'),
     DN('h9-cui-309', 3, T, 'Ce pain est un peu dur sous la', 'dent', ', mais il est savoureux.', '« Sous la dent » : on parle de la dent qui croque le pain. C\'est un nom, on peut dire « une dent ».'),
@@ -50,7 +50,7 @@
     DN('h9-cui-405', 4, T, 'Dans le placard, il y a des biscuits, et Noé a hâte', 'd\'en', 'goûter un.', 'On peut dire « hâte de goûter un de ces biscuits » : « d\'en » est suivi du verbe « goûter ». Le premier mot, lui, est « dans ».'),
     DN('h9-cui-406', 4, T, 'Les cèpes sont rares : le cuisinier, ravi d\'en avoir trouvé, les met', 'dans', 'son panier.', 'On dit où il met les cèpes : à l\'intérieur du panier. « d\'en avoir trouvé » est déjà écrit, ici c\'est « dans ».'),
     DN('h9-cui-407', 4, T, 'Avant', 'd\'en', 'servir aux invités, le chef goûte toujours sa soupe.', 'On peut dire « avant de servir de cette soupe » : « d\'en » est suivi du verbe « servir ». On écrit « d\'en ».'),
-    DN('h9-cui-408', 4, T, 'Attention à ta', 'dent', 'qui bouge : coupe la pomme en petits morceaux !', 'On parle de la dent qui bouge dans la bouche : c\'est un nom, on peut dire « une dent ». On écrit « dent ».'),
+    DN('h9-cui-408', 4, T, 'Ce critique gastronomique a la', 'dent', 'dure, mais il a adoré notre tarte aux mirabelles.', '« Avoir la dent dure » veut dire « critiquer sévèrement » : dans cette expression, c\'est bien le nom « une dent ». On écrit « dent ».'),
     SN('h9-cui-409', 4, T, 'Ce gâteau sent si bon qu\'Adam', 's\'en', 'coupe une grosse part.', 'Avec « je », on dirait « je m\'en coupe une part » : « s\'en » devient « m\'en ». Le « sent » du début, lui, est le verbe sentir.'),
     DN('h9-cui-410', 4, T, 'Il y a', 'dans', 'ce couscous des pois chiches, des carottes et des navets.', 'On dit où sont les légumes : dans le couscous. Le mot n\'est pas suivi d\'un verbe : on écrit « dans ».')
   ]);
@@ -82,15 +82,15 @@
 
     // Palier 3 : saisie, 5 mes / mais, 5 près / prêt
     MM('h10-cui-301', 3, T, 'Je partage la pizza avec', 'mes', 'cousins et ma tante.', 'On peut dire « mon cousin » : les cousins sont les miens, comme « ma tante ». On écrit « mes ».'),
-    MM('h10-cui-302', 3, T, 'Le riz au lait est simple à faire,', 'mais', 'il cuit longtemps.', 'On peut dire « pourtant il cuit longtemps » : simple et long, les idées s\'opposent. On écrit « mais ».'),
-    MM('h10-cui-303', 3, T, 'Le maraîcher', 'met', 'les radis en bottes sur son étal.', 'On peut dire « le maraîcher mettait les radis » : c\'est le verbe mettre, avec « il ». On écrit « met ».'),
-    MM('h10-cui-304', 3, T, 'Je', 'mets', 'les gaufres sur une grille pour les faire refroidir.', 'On peut dire « je mettais les gaufres » : c\'est le verbe mettre. Avec « je », on écrit « mets ».'),
+    MM('h10-cui-302', 3, T, 'Le riz au lait ne demande que trois ingrédients,', 'mais', 'il exige une cuisson lente et beaucoup de patience.', 'On peut dire « pourtant il exige une cuisson lente » : peu d\'ingrédients, mais beaucoup de patience, les idées s\'opposent. On écrit « mais ».'),
+    MM('h10-cui-303', 3, T, 'Sur son étal, le maraîcher', 'met', 'en valeur ses radis, liés en petites bottes.', 'On peut dire « le maraîcher mettait en valeur ses radis » : c\'est le verbe mettre (« mettre en valeur »), avec « il ». On écrit « met ».'),
+    MM('h10-cui-304', 3, T, 'Dès qu\'elles sortent du gaufrier, je', 'mets', 'les gaufres à refroidir sur une grille.', 'Le sujet « je » est séparé du début de la phrase, mais on peut dire « je mettais les gaufres » : c\'est le verbe mettre. Avec « je », on écrit « mets ».'),
     MM('h10-cui-305', 3, T, 'Le pain est encore chaud,', 'mais', 'Lina en coupe déjà une tranche.', 'On peut dire « pourtant Lina en coupe déjà une tranche » : « pourtant » marche, on écrit « mais ».'),
-    PR('h10-cui-306', 3, T, 'Le marchand de fruits installe son stand', 'près', 'de la boulangerie.', 'Le stand n\'est pas loin de la boulangerie : c\'est « près de ». On ne peut pas dire « prête » ici.'),
-    PR('h10-cui-307', 3, T, 'Le couscous est', 'prêt', 'et il sent très bon.', 'Le couscous est préparé : au féminin, on dirait « la semoule est prête ». On écrit « prêt ».'),
+    PR('h10-cui-306', 3, T, 'Chaque jeudi, le marchand de fruits installe son stand tout', 'près', 'de la boulangerie, à l\'ombre des platanes.', 'Le stand n\'est pas loin de la boulangerie : c\'est « près de », qui ne change jamais. Un stand ne peut pas être « préparé » ici.'),
+    PR('h10-cui-307', 3, T, 'Après une longue cuisson à la vapeur, le couscous est enfin', 'prêt', 'à être servi.', 'Le couscous est préparé à être servi : au féminin, on dirait « la semoule est prête ». C\'est « prêt à ».'),
     PR('h10-cui-308', 3, T, 'Ma tante est', 'prête', 'à nous apprendre la recette des crêpes.', 'Ma tante est préparée à nous apprendre : c\'est « prêt à », au féminin. On écrit « prête ».'),
     PR('h10-cui-309', 3, T, 'Les cookies sont', 'prêts', ', il reste à les laisser refroidir.', 'Les cookies sont préparés : c\'est « prêt », au masculin pluriel comme « les cookies ». On écrit « prêts ».'),
-    PR('h10-cui-310', 3, T, 'Le bol de fraises est posé', 'près', 'de la crème chantilly.', 'Le bol n\'est pas loin de la crème : c\'est « près de », qui ne change jamais. On ne dirait pas « prête ».'),
+    PR('h10-cui-310', 3, T, 'Le bol de fraises, posé tout', 'près', 'de la crème chantilly, attire les gourmands.', 'Le bol n\'est pas loin de la crème : c\'est « près de », qui ne change jamais. On ne dirait pas « posé prêt de la crème ».'),
 
     // Palier 4 : saisie, pièges
     MM('h10-cui-401', 4, T, 'Je mets mon tablier,', 'mais', 'je ne trouve plus le fouet.', 'On peut dire « pourtant je ne trouve plus le fouet » : c\'est « mais ». Le « mets » du début est le verbe mettre.'),
@@ -102,7 +102,7 @@
     PR('h10-cui-407', 4, T, 'Le plat de lasagnes, posé près de l\'évier, est', 'prêt', 'à être enfourné.', 'Le plat est préparé à cuire : au féminin, on dirait « la tarte est prête ». C\'est « prêt à ».'),
     PR('h10-cui-408', 4, T, 'Les bocaux de confiture, alignés sur l\'étagère, sont', 'prêts', 'pour la vente.', 'Les bocaux sont préparés : c\'est « prêt », au masculin pluriel comme « les bocaux ». On écrit « prêts ».'),
     PR('h10-cui-409', 4, T, 'La pâte, qui repose depuis une heure, est enfin', 'prête', '.', 'La pâte est préparée : « prête » marche, et « pâte » est un nom féminin. On écrit « prête ».'),
-    PR('h10-cui-410', 4, T, 'Le jardin de Mamie est si', 'près', 'de chez nous que nous y cueillons nos tomates.', 'Le jardin n\'est pas loin de chez nous : c\'est « près de ». Un jardin ne peut pas être « préparé » ici.')
+    PR('h10-cui-410', 4, T, 'Le lait est', 'près', 'de déborder : vite, baisse le feu !', '« Près de » suivi d\'un verbe veut dire « sur le point de » : le lait va déborder. « Prêt », lui, se construit avec « à » (prêt à servir). On écrit « près ».')
   ]);
 
   LettresBank.add('homo-11', [
@@ -131,27 +131,27 @@
     QL('h11-cui-210', 2, T, '', 'Quelle que', 'soit la recette, il faut bien se laver les mains.', 'Devant « soit », en deux mots, accordé avec « la recette », un nom féminin singulier : « quelle que ».'),
 
     // Palier 3 : saisie, 5 quoique / quoi que, 5 quelque / quel que
-    QO('h11-cui-301', 3, T, 'Le pain de campagne est bon,', 'quoique', 'sa croûte soit un peu dure.', 'On peut dire « bien que sa croûte soit un peu dure » : le sens reste le même. On écrit « quoique » en un mot.'),
-    QO('h11-cui-302', 3, T, '', 'Quoi que', 'Mamie prépare, ses petits-enfants se régalent.', 'Le sens est « quelle que soit la chose que Mamie prépare » : « bien que » ne marche pas. En deux mots !'),
-    QO('h11-cui-303', 3, T, 'Nous pique-niquons au parc,', 'quoique', 'le ciel soit un peu gris.', 'On peut dire « bien que le ciel soit un peu gris » : « bien que » marche, on écrit « quoique » en un seul mot.'),
+    QO('h11-cui-301', 3, T, 'Le pain de campagne reste savoureux,', 'quoique', 'sa croûte, un peu trop cuite, soit dure à trancher.', 'On peut dire « bien que sa croûte soit dure à trancher » : le sens reste le même malgré les mots intercalés. On écrit « quoique » en un mot.'),
+    QO('h11-cui-302', 3, T, 'Ses petits-enfants se régalent,', 'quoi que', 'Mamie leur mitonne le dimanche.', '« Mitonner », c\'est cuisiner avec soin. Le sens est « quelle que soit la chose que Mamie leur mitonne » : « bien que » ne marche pas. En deux mots !'),
+    QO('h11-cui-303', 3, T, 'Nous pique-niquons au bord du lac,', 'quoique', 'le ciel, chargé de gros nuages, reste menaçant.', 'On peut dire « bien que le ciel reste menaçant » : le sujet et son verbe sont séparés, mais « bien que » marche. On écrit « quoique » en un seul mot.'),
     QO('h11-cui-304', 3, T, 'Mon frère dit toujours merci,', 'quoi que', 'nous lui servions.', 'Le sens est « quelle que soit la chose que nous lui servons » : « bien que » ne veut rien dire ici. On écrit « quoi que ».'),
     QO('h11-cui-305', 3, T, 'Ce gâteau aux carottes est moelleux,', 'quoique', 'sans beurre.', 'On peut dire « bien que sans beurre » : le sens reste le même. On écrit « quoique » en un seul mot.'),
-    QL('h11-cui-306', 3, T, 'Nous goûtons', 'quelques', 'fromages de chèvre au marché couvert.', 'Devant le nom pluriel « fromages », il veut dire « un petit nombre de » : on écrit « quelques » en un mot, avec un s.'),
+    QL('h11-cui-306', 3, T, 'Au marché couvert, nous goûtons', 'quelques', 'délicieux petits fromages de chèvre.', 'Deux adjectifs s\'intercalent, mais le mot accompagne le nom pluriel « fromages » et veut dire « un petit nombre de » : on écrit « quelques », avec un s.'),
     QL('h11-cui-307', 3, T, 'Le potager donne', 'quelque', 'chose de bon à chaque saison.', 'Devant le nom « chose », sans le verbe « être » : on écrit « quelque » en un seul mot et sans s, comme dans « quelque chose ».'),
     QL('h11-cui-308', 3, T, 'Ce plat est délicieux,', 'quel que', 'soit le pays d\'où vient la recette.', 'Devant « soit », on écrit en deux mots et on accorde avec « le pays », masculin singulier : « quel que ».'),
     QL('h11-cui-309', 3, T, '', 'Quelle que', 'soit la couleur des poivrons, ils sont bons en salade.', 'Devant « soit », en deux mots, accordé avec « la couleur », un nom féminin singulier : « quelle que ».'),
-    QL('h11-cui-310', 3, T, 'Le pâtissier ajoute', 'quelques', 'noisettes grillées sur la crème.', 'Devant le nom pluriel « noisettes », il veut dire « un petit nombre de » : on écrit « quelques », en un mot.'),
+    QL('h11-cui-310', 3, T, 'Le pâtissier parsème la crème de', 'quelques', 'éclats de noisettes grillées.', 'Le mot accompagne le nom pluriel « éclats » et veut dire « un petit nombre de » : on écrit « quelques », en un mot, avec un s.'),
 
     // Palier 4 : saisie, pièges
     QL('h11-cui-401', 4, T, 'Quels que soient tes goûts, tu trouveras', 'quelques', 'recettes pour toi dans ce livre.', '« Quels que soient » est déjà écrit. Ici, pas de « soit » : devant le nom pluriel « recettes », on écrit « quelques ».'),
     QL('h11-cui-402', 4, T, 'Il reste quelques crêpes et,', 'quelle que', 'soit leur garniture, elles sont délicieuses.', 'Devant « soit », en deux mots, accordé avec « leur garniture », féminin singulier : « quelle que ».'),
     QO('h11-cui-403', 4, T, 'Quoi que dise le livre, Mamie fait sa pâte à sa façon,', 'quoique', 'la recette soit très précise.', '« Quoi que dise le livre » est déjà écrit. Ici, on peut dire « bien que la recette soit précise » : c\'est « quoique ».'),
-    QO('h11-cui-404', 4, T, '', 'Quoi que', 'vous trouviez au marché, nous le cuisinerons ce soir.', 'Le sens est « quelle que soit la chose que vous trouvez » : « bien que vous trouviez » ne marche pas. En deux mots !'),
+    QO('h11-cui-404', 4, T, 'Si tu as besoin de', 'quoi que', 'ce soit pour ta recette, demande à Mamie.', '« Quoi que ce soit » veut dire « n\'importe quelle chose » : « bien que ce soit » ne veut rien dire ici. Cette expression s\'écrit toujours en deux mots.'),
     QL('h11-cui-405', 4, T, 'Le chef ajoute quelque chose de sucré,', 'quel que', 'soit le plat.', '« quelque chose » est déjà écrit. Ici, devant « soit », en deux mots, accordé avec « le plat » : « quel que ».'),
-    QL('h11-cui-406', 4, T, 'Le marché a lieu chaque samedi,', 'quelle que', 'soit la météo.', 'Devant « soit », en deux mots, accordé avec « la météo », un nom féminin singulier : on écrit « quelle que ».'),
+    QL('h11-cui-406', 4, T, 'Ce matin, la boulangerie a vendu', 'quelque', 'deux cents croissants.', 'Devant un nombre, « quelque » veut dire « environ » : il ne se rapporte pas à « croissants » et reste invariable, sans s. Piège : on n\'écrit pas « quelques ».'),
     QL('h11-cui-407', 4, T, 'Le pâtissier, malgré sa longue journée, prépare encore', 'quelques', 'tartelettes.', 'Le nom pluriel « tartelettes » est juste après, sans « soit » : on écrit « quelques » en un mot, avec un s.'),
-    QO('h11-cui-408', 4, T, 'Les cuisiniers chantent en travaillant,', 'quoique', 'la cuisine soit très chaude.', 'On peut dire « bien que la cuisine soit très chaude » : le sens reste le même. On écrit « quoique » en un mot.'),
-    QO('h11-cui-409', 4, T, '', 'Quoi que', 'le menu propose, mes amis et moi partageons tout.', 'Le sens est « quelle que soit la chose que le menu propose » : « bien que » ne marche pas. On écrit « quoi que ».'),
+    QO('h11-cui-408', 4, T, '', 'Quoique', 'préparée en un quart d\'heure, cette ratatouille a le goût des longues cuissons d\'été.', 'Le verbe est sous-entendu : « bien qu\'elle soit préparée en un quart d\'heure ». « Bien que » marche, on écrit « quoique » en un mot.'),
+    QO('h11-cui-409', 4, T, '', 'Quoi que', 'puisse en penser le chef, Lou ajoute une pointe de piment.', 'Le sujet « le chef » est placé après le verbe. Le sens est « quelle que soit la chose que le chef puisse en penser » : « bien que » ne marche pas. En deux mots !'),
     QL('h11-cui-410', 4, T, 'La sauce est', 'quelque', 'peu épicée, mais les enfants l\'adorent.', '« quelque peu » veut dire « un peu » : pas de « soit » ni de nom pluriel, on écrit « quelque » en un mot, sans s.')
   ]);
 
@@ -195,12 +195,12 @@
 
     // Palier 3
     ZQO('h12-cui-301', 3, T, '', 'Quoique', 'la cuisine soit petite, nous y préparons de grands repas.', 'On peut dire « bien que la cuisine soit petite » : le sens reste le même. On écrit « quoique » en un mot.'),
-    ZQL('h12-cui-302', 3, T, 'Je fais revenir', 'quelques', 'champignons avec du persil.', 'Devant le nom pluriel « champignons », il veut dire « un petit nombre de » : on écrit « quelques », avec un s.'),
-    AA('h12-cui-303', 3, T, 'Le gâteau', 'a', 'bien gonflé dans le four.', 'On peut dire « le gâteau avait bien gonflé » : c\'est le verbe avoir. On écrit « a », sans accent.'),
+    ZQL('h12-cui-302', 3, T, 'Je fais revenir à feu vif', 'quelques', 'champignons des bois avec une gousse d\'ail.', 'Le mot accompagne le nom pluriel « champignons » et veut dire « un petit nombre de » : on écrit « quelques », avec un s.'),
+    AA('h12-cui-303', 3, T, 'La pâte à brioche, oubliée près du radiateur,', 'a', 'doublé de volume en une heure.', 'Le sujet « la pâte » est loin, mais on peut dire « la pâte avait doublé de volume » : c\'est le verbe avoir. On écrit « a », sans accent.'),
     ZCE('h12-cui-304', 3, T, 'Le pâtissier', 's\'est', 'levé à quatre heures pour faire les croissants.', 'Avec « je », on dirait « je me suis levé » : c\'est le verbe « se lever ». On écrit « s\'est ».'),
     ON('h12-cui-305', 3, T, 'Au Japon,', 'on', 'mange souvent le riz avec des baguettes.', 'On ne peut pas dire « avaient mange » : ce n\'est pas le verbe avoir. « on » veut dire « les gens », comme « il ».'),
     LE('h12-cui-306', 3, T, 'Les pâtissiers sortent', 'leurs', 'plateaux de macarons du four.', 'Le nom « plateaux » est au pluriel : chacun a plusieurs plateaux. On écrit « leurs », avec un s.'),
-    ZTT('h12-cui-307', 3, T, '', 'Tous', 'les dimanches, nous allons au marché du village.', 'Le nom qui suit est « les dimanches », masculin pluriel : on écrit « tous ».'),
+    ZTT('h12-cui-307', 3, T, 'Les cuisiniers se sont', 'tous', 'réunis autour du chef pour goûter la sauce.', 'Aucun nom ne suit : le mot reprend « les cuisiniers », masculin pluriel, et on entend le s final. On écrit « tous ».'),
     ZQQ('h12-cui-308', 3, T, '', 'Quant', 'aux fraises, nous les mangerons au dessert.', 'On ne peut pas dire « lorsque aux fraises » : on veut dire « pour ce qui est des fraises ». On écrit « quant », comme dans « quant à ».'),
     ZNY('h12-cui-309', 3, T, 'Ce gâteau n\'a', 'ni', 'œufs ni beurre, et il est délicieux.', 'On ne peut pas ajouter « là » ici : on dit qu\'il n\'a pas d\'œufs et pas de beurre. On écrit « ni », comme le second.'),
     ZMM('h12-cui-310', 3, T, 'Le gratin est brûlant,', 'mais', 'tout le monde a hâte d\'y goûter.', 'On peut dire « pourtant tout le monde a hâte d\'y goûter » : « pourtant » marche, on écrit « mais ».'),
@@ -209,7 +209,7 @@
     AA('h12-cui-401', 4, T, 'Le pâtissier', 'a', 'à décorer cent gâteaux avant midi.', 'On peut dire « le pâtissier avait à décorer » : c\'est le verbe avoir. Le « à » qui suit ne passe pas à l\'imparfait.'),
     EE('h12-cui-402', 4, T, 'Le chef goûte la sauce', 'et', 'il est content : elle est parfaite.', 'On ne peut pas dire « la sauce était il est content » : le mot relie deux idées. On écrit « et ».'),
     SO('h12-cui-403', 4, T, 'Les croissants que la boulangère vient de cuire', 'sont', 'encore chauds.', 'Le sujet « les croissants » est loin, mais on peut dire « les croissants étaient encore chauds ». On écrit « sont ».'),
-    ZCS('h12-cui-404', 4, T, 'Le boulanger range', 'ses', 'pelles à pain et son tablier.', 'Au singulier, on dirait « sa pelle et son tablier » : ce sont les siennes, à lui. On écrit « ses ».'),
+    ZCS('h12-cui-404', 4, T, 'Chaque matin, avant l\'aube, le boulanger allume son four et façonne', 'ses', 'pâtons un par un.', 'Les pâtons sont les morceaux de pâte à pain. Au singulier, on dirait « son pâton » : ce sont les siens, à lui, on ne les montre pas du doigt. On écrit « ses ».'),
     ZCE('h12-cui-405', 4, T, 'Ce cuisinier sait faire des sushis :', 'c\'est', 'sa spécialité.', 'On peut dire « cela est sa spécialité » : c\'est « c\'est ». Le « sait » du début vient du verbe savoir.'),
     ZPT('h12-cui-406', 4, T, 'Je prendrais', 'plutôt', 'une tarte aux pommes qu\'une tarte au citron.', 'On ne peut pas dire « plus tard une tarte » : on veut dire « de préférence ». On écrit « plutôt », en un mot.'),
     ZQE('h12-cui-407', 4, T, 'Cette soupe est si bonne', 'qu\'elle', 'a disparu en dix minutes.', 'Pour un plat masculin, on dirait « si bon qu\'il a disparu » : « qu\'il » marche, donc c\'est « qu\'elle ».'),

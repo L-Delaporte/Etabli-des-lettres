@@ -20,25 +20,25 @@
 
     // Palier 2 : QCM et / est / es / ai
     E('h1-esp-201', 2, T, 'La planète Mars', 'est', 'couverte d\'une poussière rouge.'),
-    E('h1-esp-202', 2, T, 'Jupiter', 'est', 'la plus grande planète du système solaire.'),
+    E('h1-esp-202', 2, T, 'Jupiter, la géante du système solaire,', 'est', 'assez vaste pour contenir plus de mille Terres.'),
     E('h1-esp-203', 2, T, 'Le ciel', 'est', 'si clair qu\'on distingue des milliers d\'étoiles.'),
     E('h1-esp-204', 2, T, 'Les astronautes mangent', 'et', 'dorment attachés dans la station.'),
     E('h1-esp-205', 2, T, 'Avec mes jumelles, je vois la Lune', 'et', 'ses cratères.'),
     E('h1-esp-206', 2, T, 'La comète brille', 'et', 'traîne derrière elle une longue queue.'),
-    E('h1-esp-207', 2, T, 'Tu', 'es', 'prête pour la soirée d\'observation ?'),
-    E('h1-esp-208', 2, T, 'J\'', 'ai', 'construit une maquette de fusée avec mon père.'),
-    E('h1-esp-209', 2, T, 'Ce soir, la Lune', 'est', 'pleine et toute ronde.'),
+    E('h1-esp-207', 2, T, 'Avec ta lampe rouge et ta couverture, tu', 'es', 'prête pour la soirée d\'observation.'),
+    E('h1-esp-208', 2, T, 'Pendant les vacances, j\'', 'ai', 'construit une maquette de fusée en carton avec mon père.'),
+    E('h1-esp-209', 2, T, 'Ce soir, la Lune, encore basse sur l\'horizon,', 'est', 'pleine et toute orangée.'),
 
     // Palier 3 : saisie, a / à et et / est mélangés
-    A('h1-esp-301', 3, T, 'Le télescope spatial', 'a', 'découvert une galaxie très lointaine.'),
-    A('h1-esp-302', 3, T, 'L\'équipage s\'entraîne', 'à', 'sortir dans l\'espace.'),
-    E('h1-esp-303', 3, T, 'La planète Saturne', 'est', 'entourée d\'anneaux de glace.'),
-    E('h1-esp-304', 3, T, 'Le Soleil', 'est', 'une étoile parmi des milliards d\'autres.'),
-    E('h1-esp-305', 3, T, 'Le ciel devient sombre', 'et', 'les premières étoiles apparaissent.'),
-    A('h1-esp-306', 3, T, 'Les élèves posent des questions', 'à', 'la spationaute venue en classe.'),
+    A('h1-esp-301', 3, T, 'Le télescope spatial, lancé il y a plusieurs années,', 'a', 'découvert une galaxie très lointaine.'),
+    A('h1-esp-302', 3, T, 'Dans une immense piscine, l\'équipage s\'entraîne longuement', 'à', 'se déplacer comme dans l\'espace.'),
+    E('h1-esp-303', 3, T, 'Entourée d\'anneaux de glace et de poussière, la planète Saturne', 'est', 'visible à l\'œil nu par une nuit claire.'),
+    E('h1-esp-304', 3, T, 'Le Soleil, qui nous paraît si gros,', 'est', 'en réalité une étoile de taille moyenne.'),
+    E('h1-esp-305', 3, T, 'Le ciel, d\'abord orangé, devient peu à peu violet', 'et', 'les premières étoiles apparaissent.'),
+    A('h1-esp-306', 3, T, 'Les élèves ont préparé des questions', 'à', 'poser à la spationaute venue en classe.'),
     A('h1-esp-307', 3, T, 'Grâce à la carte du ciel, tu', 'as', 'trouvé Vénus du premier coup.'),
-    E('h1-esp-308', 3, T, 'Hier soir, j\'', 'ai', 'compté sept étoiles filantes.'),
-    E('h1-esp-309', 3, T, 'La capsule', 'est', 'revenue sur Terre avec trois astronautes.'),
+    E('h1-esp-308', 3, T, 'Hier soir, allongé dans l\'herbe du jardin, j\'', 'ai', 'compté sept étoiles filantes.'),
+    E('h1-esp-309', 3, T, 'Après six mois passés en orbite, la capsule', 'est', 'revenue sur Terre avec ses trois astronautes.'),
 
     // Palier 4 : pièges
     A('h1-esp-401', 4, T, 'Le commandant a', 'à', 'vérifier chaque bouton avant le départ.'),
@@ -47,7 +47,7 @@
     A('h1-esp-404', 4, T, 'Cette mission est', 'à', 'la fois longue et passionnante.'),
     E('h1-esp-405', 4, T, 'Elle a regardé la comète', 'et', 'elle a fait un vœu.'),
     A('h1-esp-406', 4, T, 'Il y', 'a', 'des milliards d\'étoiles dans notre galaxie.'),
-    E('h1-esp-407', 4, T, 'Mon cousin', 'est', 'astronome à l\'observatoire du pic du Midi.'),
+    E('h1-esp-407', 4, T, 'La Lune n\'', 'est', 'pas une étoile : elle renvoie seulement la lumière du Soleil.', 'Même coupé par « ne… pas », c\'est le verbe être : « la Lune n\'était pas une étoile ».'),
     A('h1-esp-408', 4, T, 'Notre club d\'astronomie', 'a', 'à sa disposition un grand télescope.'),
     E('h1-esp-409', 4, T, 'Tu', 'es', 'déjà allé au planétarium ?')
   ]);
@@ -65,7 +65,7 @@
     S('h2-esp-109', 1, T, 'Ma tante prépare', 'son', 'appareil photo pour filmer l\'éclipse.'),
 
     // Palier 2 : saisie son / sont
-    S('h2-esp-201', 2, T, 'Les satellites', 'sont', 'utiles pour prévoir la météo.'),
+    S('h2-esp-201', 2, T, 'Les satellites qui tournent autour de la Terre', 'sont', 'utiles pour prévoir la météo.'),
     S('h2-esp-202', 2, T, 'La spationaute salue', 'son', 'instructeur avant le départ.'),
     S('h2-esp-203', 2, T, 'Vénus et Mars', 'sont', 'les voisines de la Terre.'),
     S('h2-esp-204', 2, T, 'Mon petit frère a collé des étoiles qui brillent au-dessus de', 'son', 'lit.'),
@@ -76,20 +76,20 @@
     S('h2-esp-209', 2, T, 'Les combinaisons spatiales', 'sont', 'blanches pour renvoyer la lumière du Soleil.'),
 
     // Palier 3 : saisie on / ont
-    O('h2-esp-301', 3, T, 'Les ingénieurs', 'ont', 'testé le moteur de la fusée.'),
+    O('h2-esp-301', 3, T, 'Avant le lancement, les ingénieurs de l\'agence spatiale', 'ont', 'testé chaque moteur de la fusée.'),
     O('h2-esp-302', 3, T, 'Avec un télescope,', 'on', 'peut voir les lunes de Jupiter.'),
     O('h2-esp-303', 3, T, 'Dans la station spatiale,', 'on', 'dort dans un sac accroché au mur.'),
-    O('h2-esp-304', 3, T, 'Les élèves', 'ont', 'fabriqué une fusée à eau.'),
+    O('h2-esp-304', 3, T, 'Pour la fête de l\'école, les élèves de CM2', 'ont', 'fabriqué une fusée à eau.'),
     O('h2-esp-305', 3, T, 'Quand le ciel est dégagé,', 'on', 'aperçoit parfois la station spatiale.'),
     O('h2-esp-306', 3, T, 'Armstrong et Aldrin', 'ont', 'rapporté des roches lunaires.'),
     O('h2-esp-307', 3, T, 'En apesanteur,', 'on', 'flotte comme un ballon.'),
-    O('h2-esp-308', 3, T, 'Mes cousines', 'ont', 'vu une éclipse de Lune l\'an dernier.'),
+    O('h2-esp-308', 3, T, 'Mes cousines, qui habitent en Bretagne,', 'ont', 'vu une éclipse de Lune l\'an dernier.'),
     O('h2-esp-309', 3, T, 'Au planétarium,', 'on', 'se croit vraiment sous les étoiles.'),
 
     // Palier 4 : pièges
     S('h2-esp-401', 4, T, 'Les astronautes', 'sont', '-ils déjà arrivés à la station ?'),
     O('h2-esp-402', 4, T, '', 'Ont', '-ils vu les anneaux de Saturne ?'),
-    S('h2-esp-403', 4, T, 'Ils', 'sont', 'allés à Toulouse visiter une salle de contrôle.'),
+    S('h2-esp-403', 4, T, 'Partis de Paris très tôt, les techniciens', 'sont', 'arrivés à Kourou juste à temps pour le lancement.'),
     S('h2-esp-404', 4, T, 'Chaque soir, Léa cherche', 'son', 'étoile préférée dans le ciel.'),
     O('h2-esp-405', 4, T, 'Grâce au télescope,', 'on', 'a pu voir les cratères de la Lune.'),
     O('h2-esp-406', 4, T, 'Ma sœur et moi,', 'on', 'connaît le nom de toutes les planètes.'),
@@ -124,12 +124,12 @@
     U('h3-esp-210', 2, T, 'Tu peux dessiner Saturne', 'ou', 'Neptune pour ton exposé.'),
 
     // Palier 3 : saisie ce / se
-    C('h3-esp-301', 3, T, 'Les deux astronautes', 'se', 'parlent par radio.'),
+    C('h3-esp-301', 3, T, 'Pendant la sortie dans l\'espace, les deux astronautes', 'se', 'parlent sans cesse par radio.'),
     C('h3-esp-302', 3, T, 'Pendant', 'ce', 'voyage, l\'équipage fera des expériences.'),
-    C('h3-esp-303', 3, T, 'Le ciel', 'se', 'remplit d\'étoiles quand la nuit tombe.'),
+    C('h3-esp-303', 3, T, 'Quand la nuit tombe sur le désert, le ciel', 'se', 'remplit peu à peu d\'étoiles.'),
     C('h3-esp-304', 3, T, '', 'Ce', 'matin, nous avons vu la Lune en plein jour.'),
-    C('h3-esp-305', 3, T, 'Dans l\'espace, les astronautes', 'se', 'lavent sans douche.'),
-    C('h3-esp-306', 3, T, 'Mon père m\'a offert', 'ce', 'livre sur les planètes.'),
+    C('h3-esp-305', 3, T, 'Dans l\'espace, faute de douche, les astronautes', 'se', 'lavent avec une serviette humide.'),
+    C('h3-esp-306', 3, T, 'Pour mon anniversaire, mon père m\'a offert', 'ce', 'gros livre illustré sur les planètes.'),
     C('h3-esp-307', 3, T, 'Les comètes', 'se', 'réchauffent en approchant du Soleil.'),
     C('h3-esp-308', 3, T, 'Tu vois', 'ce', 'point rouge ? Il s\'agit de la planète Mars.'),
     C('h3-esp-309', 3, T, 'La spationaute', 'se', 'filme en train de faire des pirouettes.'),
@@ -142,8 +142,8 @@
     C('h3-esp-404', 4, T, 'Raconte-moi', 'ce', 'que tu as vu au télescope.'),
     C('h3-esp-405', 4, T, 'L\'astronome explique', 'ce', 'qui fait briller les étoiles.'),
     U('h3-esp-406', 4, T, 'Le jour', 'où', 'la fusée décollera, toute l\'école suivra le direct.'),
-    C('h3-esp-407', 4, T, 'Après la mission, les astronautes ont hâte de', 'se', 'reposer.'),
-    C('h3-esp-408', 4, T, 'Note bien', 'ce', 'que dit l\'animatrice du planétarium.'),
+    C('h3-esp-407', 4, T, 'Regarde ces points brillants qui ne scintillent presque pas :', 'ce', 'sont des planètes, pas des étoiles.', 'Devant le verbe être, « ce » veut dire « cela » : « ce sont des planètes ». Le test « me » ne marche pas (« me sont des planètes » n\'a pas de sens).'),
+    C('h3-esp-408', 4, T, 'Avant leur départ, les astronautes', 'se', 'sont entraînés pendant des années.', 'Ici « se » va avec le verbe s\'entraîner : « je me suis entraîné ». Ne confonds pas avec « ce sont ».'),
     U('h3-esp-409', 4, T, '', 'Où', 'les astronautes dorment-ils dans la station ?'),
     C('h3-esp-410', 4, T, 'Le petit robot sait', 'se', 'diriger tout seul sur Mars.')
   ]);
@@ -158,7 +158,7 @@
     L('h4-esp-106', 1, T, 'L\'étoile polaire est', 'là', ', tout au bout de la Petite Ourse.'),
     L('h4-esp-107', 1, T, 'Le planétarium ? Il se trouve', 'là', ', derrière le musée.'),
     L('h4-esp-108', 1, T, 'Pose ta lampe rouge', 'là', ', sur la table d\'observation.'),
-    L('h4-esp-109', 1, T, 'Après six mois dans la station, le commandant se sent un peu', 'las', 'mais très fier.'),
+    L('h4-esp-109', 1, T, 'Après la mission, le pilote est', 'las', 'mais heureux.'),
     L('h4-esp-110', 1, T, 'On doit', 'la', 'couleur rouge de Mars à la rouille de son sol.'),
 
     // Palier 2 : saisie la / l'a / là
@@ -179,7 +179,7 @@
     R('h4-esp-303', 3, T, 'Mes amis adorent les étoiles, alors je', 'leur', 'prête mon télescope.'),
     R('h4-esp-304', 3, T, 'Quand les ingénieurs ont fini, la directrice', 'leur', 'dit bravo.'),
     R('h4-esp-305', 3, T, 'Les astronautes vérifient', 'leurs', 'gants avant de sortir.'),
-    R('h4-esp-306', 3, T, 'Les astronomes notent', 'leurs', 'observations dans un carnet.'),
+    R('h4-esp-306', 3, T, 'Chaque nuit, les astronomes de l\'observatoire notent soigneusement', 'leurs', 'observations dans un carnet.'),
     R('h4-esp-307', 3, T, 'Les enfants éteignent', 'leurs', 'lampes pour admirer la pluie d\'étoiles filantes.'),
     R('h4-esp-308', 3, T, 'Les deux sondes ont terminé', 'leur', 'mission avec succès.', 'Devant un nom au singulier (une seule mission), « leur » ne prend pas de s.'),
     R('h4-esp-309', 3, T, 'Les élèves du club présentent', 'leur', 'fusée à eau.', 'Devant un nom au singulier (une seule fusée), « leur » ne prend pas de s.'),
@@ -193,8 +193,8 @@
     R('h4-esp-405', 4, T, 'Mes cousins adorent l\'espace : je', 'leur', 'ai donné mes posters de planètes.'),
     L('h4-esp-406', 4, T, 'Cette constellation, on', 'la', 'voit seulement en hiver.'),
     L('h4-esp-407', 4, T, 'Le premier pas sur la Lune ? Neil Armstrong', 'l\'a', 'fait en 1969.'),
-    R('h4-esp-408', 4, T, 'Les deux astronomes comparent', 'leurs', 'photos de la nébuleuse.'),
-    R('h4-esp-409', 4, T, 'Les élèves posent des questions, et la scientifique', 'leur', 'répond avec le sourire.'),
+    R('h4-esp-408', 4, T, 'Les deux astronomes comparent', 'leurs', 'plus belles photos de la nébuleuse.', 'Le nom « photos » est un peu plus loin, mais il est au pluriel : « leurs » prend un s.'),
+    R('h4-esp-409', 4, T, 'Malgré la panne, les deux astronautes ont gardé', 'leur', 'calme et réparé le moteur.', 'Chaque astronaute n\'a qu\'un calme : devant ce nom au singulier, « leur » ne prend pas de s.'),
     L('h4-esp-410', 4, T, 'La salle de contrôle ? C\'est', 'là', 'que l\'on suit la mission jour et nuit.')
   ]);
 })();

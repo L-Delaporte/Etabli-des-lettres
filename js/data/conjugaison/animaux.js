@@ -52,7 +52,7 @@
     P('c1-ani-406', 4, T, 'Chaque soir, les gardiens du parc', 'envoyer', 'envoient', 'un rapport sur les loups qu\'ils surveillent.', '« Qu\'ils surveillent » est au présent. « Envoyer » change le y en i devant un e muet : ils envoient.'),
     P('c1-ani-407', 4, T, 'Pour la fête de la ferme, vous', 'faire', 'faites', 'une démonstration de tonte, et le public vous regarde.', '« Le public vous regarde » est au présent. Attention, « faire » ne suit pas la règle : avec « vous », on écrit « vous faites ».'),
     P('c1-ani-408', 4, T, 'Vous', 'dire', 'dites', 'que le paresseux descend de son arbre une fois par semaine ?', 'Comme « faire », « dire » est un piège : avec « vous », le présent fait « vous dites », jamais « disez ».'),
-    P('c1-ani-409', 4, T, 'En automne, les grues cendrées', 'aller', 'vont', 'passer l\'hiver dans le Sud.', 'Aller est très irrégulier : avec « les grues » (elles), le présent fait « elles vont ».'),
+    P('c1-ani-409', 4, T, 'Chaque automne, les grues cendrées que nous observons', 'aller', 'vont', 'passer l\'hiver en Espagne.', 'Le sujet de « aller » est « les grues », pas « nous », placé juste avant : avec « elles », aller fait « elles vont ».'),
     P('c1-ani-410', 4, T, 'Regarde, maman : je', 'pouvoir', 'peux', 'porter le lapin du voisin dans mes bras !', '« Regarde » montre que c\'est maintenant : présent. Avec « je », « pouvoir » s\'écrit « je peux », avec un x à la fin.')
   ]);
 
@@ -66,7 +66,7 @@
     I('c2-ani-106', 1, T, 'À cette époque, vous', 'visiter', 'visitiez', 'le parc animalier chaque dimanche.', 'Avec « à cette époque » et « chaque dimanche », c\'est une habitude passée : avec « vous », on écrit -iez.', ['visitaient', 'visitez', 'visiterez']),
     I('c2-ani-107', 1, T, 'Jadis, les bergers', 'guider', 'guidaient', 'les troupeaux vers les alpages en été.', '« Jadis » veut dire « autrefois » : c\'est une habitude passée, à l\'imparfait. Avec « les bergers », on écrit -aient.', ['guidait', 'guident', 'guideront']),
     I('c2-ani-108', 1, T, 'Quand il était petit, mon frère', 'imiter', 'imitait', 'le cri du hibou pour faire rire la famille.', '« Quand il était petit » annonce une habitude passée : c\'est l\'imparfait. Avec « mon frère » (il), on écrit -ait.', ['imitais', 'imite', 'imitera']),
-    I('c2-ani-109', 1, T, 'Chaque été, il y a longtemps, mes grands-parents', 'élever', 'élevaient', 'des abeilles au fond du jardin.', 'Une habitude passée (« chaque été, il y a longtemps ») demande l\'imparfait. Avec un sujet pluriel : -aient.', ['élevait', 'élèvent', 'élèveront']),
+    I('c2-ani-109', 1, T, 'Autrefois, mes grands-parents', 'élever', 'élevaient', 'des abeilles au fond du jardin.', '« Autrefois » montre une habitude passée : c\'est l\'imparfait. Avec « mes grands-parents » (ils), on écrit -aient.', ['élevait', 'élèvent', 'élèveront']),
     I('c2-ani-110', 1, T, 'À cette époque, la jument du fermier', 'tirer', 'tirait', 'la charrette du marché.', 'Avec « à cette époque », on décrit une habitude passée : c\'est l\'imparfait. Avec « la jument » (elle) : -ait.', ['tiraient', 'tire', 'tirera']),
 
     // Palier 2 : saisie, 2e et 3e groupes
@@ -170,38 +170,38 @@
     E('c4-ani-110', 1, T, 'Ce printemps, la cigogne a', 'couver', 'couvé', 'ses œufs pendant un mois.', 'Après l\'auxiliaire « avoir » (« a »), on met le participe passé : on dirait « a vendu », donc -é.', ['couver', 'couvait', 'couvez']),
 
     // Palier 2 : saisie, -er contre -é
-    E('c4-ani-201', 2, T, 'Nous allons', 'baigner', 'baigner', 'le chien dans le jardin.', 'Après « allons », le second verbe reste à l\'infinitif : on dirait « allons vendre », donc -er.'),
-    E('c4-ani-202', 2, T, 'Hier, Lucas a', 'brosser', 'brossé', 'la crinière de sa jument.', 'Après l\'auxiliaire « avoir » (« a »), c\'est le participe passé : on dirait « a vendu », donc -é.'),
-    E('c4-ani-203', 2, T, 'Le hérisson doit', 'trouver', 'trouver', 'un abri sec avant l\'hiver.', 'Après « doit », le second verbe reste à l\'infinitif : on dirait « doit vendre », donc -er.'),
+    E('c4-ani-201', 2, T, 'Cet après-midi, nous allons enfin', 'baigner', 'baigner', 'le chien, qui adore l\'eau.', '« Enfin » s\'intercale, mais c\'est « allons » qui commande : on dirait « nous allons enfin vendre », donc -er.'),
+    E('c4-ani-202', 2, T, 'Hier soir, Lucas a longuement', 'brosser', 'brossé', 'la crinière de sa jument.', '« Longuement » s\'intercale après l\'auxiliaire « avoir » (« a ») : on dirait « a longuement vendu », donc -é.'),
+    E('c4-ani-203', 2, T, 'Avant les premiers froids, le hérisson doit vite', 'trouver', 'trouver', 'un abri sec sous les feuilles.', '« Vite » s\'intercale, mais après « doit », le verbe reste à l\'infinitif : on dirait « doit vite vendre », donc -er.'),
     E('c4-ani-204', 2, T, 'Les soigneurs ont', 'préparer', 'préparé', 'des fruits pour les singes.', 'Après l\'auxiliaire « avoir » (« ont »), on écrit le participe passé : on dirait « ont vendu », donc -é.'),
-    E('c4-ani-205', 2, T, 'Mon chat adore', 'grimper', 'grimper', 'en haut de l\'armoire.', 'Après « adore », le second verbe reste à l\'infinitif : on dirait « adore vendre », donc -er.'),
+    E('c4-ani-205', 2, T, 'Le soir, mon chat adore', 'grimper', 'grimper', 'tout en haut de l\'armoire pour surveiller la maison.', 'Après « adore », le second verbe reste à l\'infinitif : on dirait « adore vendre », donc -er.'),
     E('c4-ani-206', 2, T, 'Ce matin, j\'ai', 'repérer', 'repéré', 'un pic vert dans le verger.', 'Après « ai », l\'auxiliaire « avoir », on écrit le participe passé : on dirait « j\'ai vendu », donc -é.'),
     E('c4-ani-207', 2, T, 'Le castor commence à', 'ronger', 'ronger', 'le tronc du bouleau.', 'Après la préposition « à », le verbe reste à l\'infinitif : on dirait « commence à vendre », donc -er.'),
     E('c4-ani-208', 2, T, 'L\'été dernier, nous avons', 'compter', 'compté', 'les chauves-souris du clocher.', 'Après « avons », l\'auxiliaire « avoir », c\'est le participe passé : on dirait « nous avons vendu », donc -é.'),
-    E('c4-ani-209', 2, T, 'Les marmottes peuvent', 'hiberner', 'hiberner', 'pendant près de six mois.', 'Après « peuvent », le second verbe reste à l\'infinitif : on dirait « peuvent vendre », donc -er.'),
+    E('c4-ani-209', 2, T, 'Dans leur terrier, les marmottes peuvent', 'hiberner', 'hiberner', 'pendant près de six mois.', 'Après « peuvent », le second verbe reste à l\'infinitif : on dirait « peuvent vendre », donc -er.'),
     E('c4-ani-210', 2, T, 'Tu as', 'photographier', 'photographié', 'un martin-pêcheur au bord de la rivière.', 'Après « as », l\'auxiliaire « avoir », on écrit le participe passé : on dirait « tu as vendu », donc -é.'),
 
     // Palier 3 : saisie, -er, -é ou -ez
-    E('c4-ani-301', 3, T, 'En ce moment, vous', 'rentrer', 'rentrez', 'les moutons à la bergerie.', 'Avec « vous », au présent, on dirait « vous prenez » : la terminaison est -ez, vous rentrez.'),
-    E('c4-ani-302', 3, T, 'Le fermier a', 'réparer', 'réparé', 'la clôture du poulailler.', 'Après l\'auxiliaire « avoir » (« a »), on écrit le participe passé : on dirait « a vendu », donc -é.'),
-    E('c4-ani-303', 3, T, 'Il faut', 'changer', 'changer', 'l\'eau des oiseaux chaque jour.', 'Après « il faut », le verbe reste à l\'infinitif : on dirait « il faut vendre », donc -er.'),
-    E('c4-ani-304', 3, T, 'Maintenant, vous', 'écouter', 'écoutez', 'le chant du rossignol dans la haie.', '« Maintenant » et « vous » montrent le présent : on dirait « vous prenez », la terminaison est -ez.'),
+    E('c4-ani-301', 3, T, 'Le soir venu, le chien et vous', 'rentrer', 'rentrez', 'les moutons à la bergerie.', '« Le chien et vous », c\'est « vous » : au présent, on dirait « vous prenez », donc -ez, vous rentrez.'),
+    E('c4-ani-302', 3, T, 'Après le passage du renard, le fermier a soigneusement', 'réparer', 'réparé', 'la clôture du poulailler.', '« Soigneusement » sépare l\'auxiliaire « a » du verbe : on dirait « a soigneusement vendu », donc -é.'),
+    E('c4-ani-303', 3, T, 'Pour garder les perruches en bonne santé, il faudra chaque matin', 'changer', 'changer', 'l\'eau de leur abreuvoir.', '« Chaque matin » s\'intercale, mais « il faudra » commande le verbe : on dirait « il faudra chaque matin vendre », donc -er.'),
+    E('c4-ani-304', 3, T, 'Assis sans bruit sous le vieux chêne, vous', 'écouter', 'écoutez', 'le rossignol qui chante dans la haie.', 'Le sujet est « vous » et « qui chante » est au présent : on dirait « vous prenez », la terminaison est -ez.'),
     E('c4-ani-305', 3, T, 'Avez-vous', 'remarquer', 'remarqué', 'les traces du blaireau dans la neige ?', 'Dans « avez-vous », on reconnaît l\'auxiliaire « avoir » : on dirait « avez-vous vendu », donc -é.'),
     E('c4-ani-306', 3, T, 'Vous savez', 'imiter', 'imiter', 'le cri du coucou !', 'Le verbe conjugué est « savez » ; le second verbe reste à l\'infinitif : on dirait « vous savez vendre », donc -er.'),
-    E('c4-ani-307', 3, T, 'Nous avons', 'aménager', 'aménagé', 'une mare pour les tritons.', 'Après « avons », l\'auxiliaire « avoir », on écrit le participe passé : on dirait « avons vendu », donc -é.'),
+    E('c4-ani-307', 3, T, 'Avec l\'aide du garde, nous avons enfin', 'aménager', 'aménagé', 'une mare où les tritons pourront pondre.', '« Enfin » sépare l\'auxiliaire « avons » du verbe : on dirait « nous avons enfin vendu », donc -é.'),
     E('c4-ani-308', 3, T, 'En ce moment, avec vos jumelles, vous', 'guetter', 'guettez', 'les vautours au-dessus des falaises.', 'Le sujet est « vous » et l\'action se passe maintenant : on dirait « vous prenez », la terminaison est -ez.'),
     E('c4-ani-309', 3, T, 'Sans', 'déranger', 'déranger', 'les faons, nous marchons sur la pointe des pieds.', 'Après la préposition « sans », le verbe reste à l\'infinitif : on dirait « sans vendre », donc -er.'),
-    E('c4-ani-310', 3, T, 'La soigneuse a', 'installer', 'installé', 'un hamac pour les orangs-outans.', 'Après l\'auxiliaire « avoir » (« a »), c\'est le participe passé : on dirait « a vendu », donc -é.'),
+    E('c4-ani-310', 3, T, 'Pour les orangs-outans, qui aiment se balancer, la soigneuse a', 'installer', 'installé', 'un grand hamac de cordes.', 'Malgré l\'infinitif « se balancer » plus tôt, ce verbe suit l\'auxiliaire « a » : on dirait « a vendu », donc -é.'),
 
     // Palier 4 : saisie, les quatre formes, avec des pièges
-    E('c4-ani-401', 4, T, 'Autrefois, le vieux berger', 'raconter', 'racontait', 'des légendes de la montagne aux enfants.', '« Autrefois » montre une habitude passée : on dirait « vendait ». Avec « il », on écrit -ait.'),
+    E('c4-ani-401', 4, T, 'Autrefois, chaque soir, le vieux berger nous', 'raconter', 'racontait', 'des légendes de la montagne.', '« Nous » n\'est pas le sujet, c\'est « le berger » : habitude passée, on dirait « il nous vendait », donc -ait.'),
     E('c4-ani-402', 4, T, 'Vous allez', 'adorer', 'adorer', 'les bébés pandas du zoo !', 'Le verbe conjugué est « allez » ; le second reste à l\'infinitif : on dirait « vous allez vendre », donc -er.'),
-    E('c4-ani-403', 4, T, 'Il ne faut pas', 'toucher', 'toucher', 'les faons qui dorment dans les herbes hautes.', 'Après « il faut », le verbe reste à l\'infinitif : on dirait « il ne faut pas vendre », donc -er.'),
+    E('c4-ani-403', 4, T, 'Pour ne pas réveiller les faons, les promeneurs ont dû', 'contourner', 'contourner', 'les hautes herbes du pré.', 'Piège : après « ont », le participe est « dû » ; le verbe suivant reste à l\'infinitif : on dirait « ont dû vendre », donc -er.'),
     E('c4-ani-404', 4, T, 'Le soigneur se lève très tôt pour bien', 'préparer', 'préparer', 'le repas des éléphants.', 'La préposition « pour » est un peu plus loin, mais elle commande le verbe : on dirait « pour bien vendre », donc -er.'),
-    E('c4-ani-405', 4, T, 'Quand j\'étais petit, mon père', 'élever', 'élevait', 'des chèvres dans la montagne.', '« Quand j\'étais petit » montre un passé qui durait : on dirait « vendait ». Avec « il », on écrit -ait.'),
-    E('c4-ani-406', 4, T, 'Aujourd\'hui, vous', 'présenter', 'présentez', 'votre exposé sur les hiboux, et la classe vous écoute.', 'Avec « vous », au présent (« la classe vous écoute »), on dirait « vous prenez » : la terminaison est -ez.'),
-    E('c4-ani-407', 4, T, 'Les hirondelles ont', 'regagner', 'regagné', 'l\'Afrique pour l\'hiver.', 'Après l\'auxiliaire « avoir » (« ont »), c\'est le participe passé : on dirait « ont vendu », donc -é.'),
-    E('c4-ani-408', 4, T, 'Autrefois, les ânes', 'porter', 'portaient', 'le lait jusqu\'au village.', '« Autrefois » montre une habitude passée : on dirait « vendaient ». Avec « les ânes » (ils), on écrit -aient.'),
+    E('c4-ani-405', 4, T, 'Quand j\'étais petit, mon père, qui adorait la montagne,', 'élever', 'élevait', 'des chèvres dans un chalet.', 'Le sujet « mon père » est loin du verbe, mais c\'est un passé qui durait : on dirait « il vendait », donc -ait.'),
+    E('c4-ani-406', 4, T, 'Aujourd\'hui, c\'est vous qui', 'présenter', 'présentez', 'l\'exposé sur les hiboux, et la classe vous écoute.', 'Le sujet « qui » remplace « vous » : au présent (« la classe vous écoute »), on dirait « vous prenez », donc -ez.'),
+    E('c4-ani-407', 4, T, 'Les hirondelles, que nous admirions tout l\'été, ont déjà', 'regagner', 'regagné', 'l\'Afrique pour l\'hiver.', 'Malgré « admirions » et « déjà », le verbe suit l\'auxiliaire « ont » : on dirait « ont déjà vendu », donc -é.'),
+    E('c4-ani-408', 4, T, 'Autrefois, les sacs de farine, c\'était l\'âne du meunier qui les', 'porter', 'portait', 'jusqu\'au village.', 'Piège : « les » est le complément. Le sujet est « qui », mis pour « l\'âne », au singulier : on dirait « il vendait », donc -ait.'),
     E('c4-ani-409', 4, T, 'Tu as envie de', 'promener', 'promener', 'le chien de la voisine ?', 'Ici, c\'est la préposition « de » qui commande, pas « as » : on dirait « envie de vendre », donc -er.'),
     E('c4-ani-410', 4, T, 'Vous avez', 'récompenser', 'récompensé', 'le chien avec une friandise.', 'Le sujet est « vous », mais « avez » est l\'auxiliaire « avoir » : on dirait « vous avez vendu », donc -é.')
   ]);

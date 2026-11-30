@@ -41,16 +41,16 @@
     P('a1-cui-309', 3, T, 'L\'odeur des brioches chaudes chatouille nos', 'nez', 'nez', '.', 'Après « nos », le nom est au pluriel, mais « nez » finit par un z : il ne change pas.'),
     P('a1-cui-310', 3, T, 'Dans le potager, les', 'caillou', 'cailloux', 'gênent les racines des radis.', 'Après « les », le nom est au pluriel, et « caillou » est un des sept noms en -ou qui prennent un x : « cailloux ».'),
     // Palier 4 : saisie, pièges (nombres, petit mot éloigné, œil, chaque, aucun)
-    P('a1-cui-401', 4, T, 'Pour ce gâteau, il faut trois', 'œuf', 'œufs', 'et un peu de farine.', '« Trois » annonce plusieurs œufs : le nom se met au pluriel avec un s, « œufs ».'),
-    P('a1-cui-402', 4, T, 'Plusieurs', 'cuisinier', 'cuisiniers', 'travaillent ensemble pour le repas de fête.', '« Plusieurs » annonce un pluriel : on écrit « cuisiniers » avec un s.'),
-    P('a1-cui-403', 4, T, 'Le marchand pose quelques', 'citron', 'citrons', 'dans mon panier.', '« Quelques » veut dire « un petit nombre de » : le nom est au pluriel, « citrons ».'),
+    P('a1-cui-401', 4, T, 'Le chef remplit un grand saladier de', 'cerise', 'cerises', 'à ras bord.', 'Il n\'y a qu\'un saladier, mais il contient beaucoup de cerises, qui se comptent : après « de », le nom se met au pluriel, « cerises ».'),
+    P('a1-cui-402', 4, T, 'Ces tartes aux mirabelles sont de vrais', 'régal', 'régals', 'pour les gourmands.', 'Après « de vrais », le nom est au pluriel, mais « régal » fait exception parmi les noms en -al : il prend un s, « régals ».'),
+    P('a1-cui-403', 4, T, 'Le boulanger verse un kilo de', 'farine', 'farine', 'dans le grand pétrin.', 'On parle d\'« un kilo », mais la farine ne se compte pas grain par grain : après « de », le nom reste au singulier.'),
     P('a1-cui-404', 4, T, 'Grand-père range les très anciens', 'livre', 'livres', 'de recettes de sa mère.', 'Le petit mot « les » est un peu loin du nom, mais c\'est lui qui commande : « livres » prend un s.'),
     P('a1-cui-405', 4, T, 'Les', 'œil', 'yeux', 'des enfants brillent devant le gâteau d\'anniversaire.', 'Après « les », le nom est au pluriel, et « œil » change complètement : il devient « yeux ».'),
-    P('a1-cui-406', 4, T, 'Le pâtissier décore chaque', 'macaron', 'macaron', 'avec soin.', 'Après « chaque », le nom reste toujours au singulier : « macaron » s\'écrit sans s.'),
+    P('a1-cui-406', 4, T, 'Le pâtissier décore chacun des', 'macaron', 'macarons', 'avec une feuille d\'or.', '« Chacun » est au singulier, mais le petit mot « des » annonce plusieurs macarons : le nom prend un s, « macarons ».'),
     P('a1-cui-407', 4, T, 'Aucun', 'noyau', 'noyau', 'ne reste dans cette confiture d\'abricots.', 'Après « aucun », le nom reste au singulier : « noyau » ne prend pas de x ici.'),
-    P('a1-cui-408', 4, T, 'Mon gâteau d\'anniversaire porte dix', 'bougie', 'bougies', 'colorées.', '« Dix » annonce plusieurs bougies : le nom se met au pluriel avec un s, « bougies ».'),
+    P('a1-cui-408', 4, T, 'Le maraîcher empile ses', 'chou-fleur', 'choux-fleurs', 'sur l\'étal.', 'Après « ses », le nom est au pluriel. Dans ce nom composé, « chou » et « fleur » sont deux noms : les deux s\'accordent, « choux-fleurs ».'),
     P('a1-cui-409', 4, T, 'Ces énormes et magnifiques', 'potiron', 'potirons', 'décorent le marché d\'automne.', 'Le petit mot « ces » est séparé du nom par deux adjectifs, mais il commande : « potirons » prend un s.'),
-    P('a1-cui-410', 4, T, 'Cette recette de crêpes demande deux', 'cuillère', 'cuillères', 'de sucre.', '« Deux » annonce un pluriel : le nom prend un s, « cuillères ».')
+    P('a1-cui-410', 4, T, 'Pour la purée, Papa épluche un sac entier de', 'pomme', 'pommes', 'de terre.', 'Il n\'y a qu\'un sac, mais il contient beaucoup de pommes de terre : « pomme » se met au pluriel, et « de terre » ne change pas.')
   ]);
 
   LettresBank.add('acc-2', [
@@ -90,13 +90,13 @@
     // Palier 4 : saisie, pièges (attribut, éloignement, avant le nom, masculin + féminin)
     A('a2-cui-401', 4, T, 'Ces tartes aux fraises sont', 'délicieux', 'délicieuses', '.', 'Après « sont », l\'adjectif parle de « ces tartes » (féminin pluriel) : on écrit « délicieuses ».'),
     A('a2-cui-402', 4, T, 'La pâte à crêpes semble', 'épais', 'épaisse', 'ce matin.', 'Après « semble », l\'adjectif parle de « la pâte » (féminin singulier) : on écrit « épaisse ».'),
-    A('a2-cui-403', 4, T, 'Ces petites tomates du potager deviennent', 'rouge', 'rouges', 'au soleil.', 'Après « deviennent », l\'adjectif parle de « ces petites tomates » (féminin pluriel) : on ajoute un s.'),
+    A('a2-cui-403', 4, T, 'Pour Halloween, Maman a choisi des serviettes', 'orange', 'orange', 'assorties aux citrouilles.', '« Orange » est d\'abord le nom d\'un fruit : employé comme adjectif de couleur, il reste invariable, « des serviettes orange ».'),
     A('a2-cui-404', 4, T, 'Le chef achète des tomates et des poivrons', 'mûr', 'mûrs', '.', 'L\'adjectif parle des tomates (féminin) et des poivrons (masculin) : il se met au masculin pluriel, « mûrs ».'),
     A('a2-cui-405', 4, T, 'La farine et le sucre sont', 'prêt', 'prêts', 'pour la recette.', '« La farine » (féminin) et « le sucre » (masculin) vont ensemble : l\'adjectif est au masculin pluriel, « prêts ».'),
     A('a2-cui-406', 4, T, 'Le pâtissier présente une', 'beau', 'belle', 'pièce montée.', 'L\'adjectif est placé avant « une pièce » (féminin singulier) : « beau » devient « belle ».'),
     A('a2-cui-407', 4, T, 'Une', 'bon', 'bonne', 'odeur de pain grillé remplit la cuisine.', 'L\'adjectif est placé avant « odeur », un nom féminin singulier (« une ») : on écrit « bonne ».'),
     A('a2-cui-408', 4, T, 'Encore', 'chaud', 'chaudes', ', les madeleines sortent du four.', 'L\'adjectif parle de « les madeleines », placées plus loin (féminin pluriel) : on écrit « chaudes ».'),
-    A('a2-cui-409', 4, T, 'Les cuisinières du grand restaurant semblent', 'joyeux', 'joyeuses', 'ce soir.', 'Après « semblent », l\'adjectif parle de « les cuisinières » (féminin pluriel) : on écrit « joyeuses ».'),
+    A('a2-cui-409', 4, T, 'Pour sa ratatouille, le chef coupe des poivrons', 'vert', 'vert', 'foncé.', 'Quand la couleur est précisée par un autre mot (« foncé »), l\'adjectif de couleur reste invariable : des poivrons vert foncé.'),
     A('a2-cui-410', 4, T, 'Le chef et la pâtissière sont très', 'fier', 'fiers', 'de ce menu.', '« Le chef » (masculin) et « la pâtissière » (féminin) vont ensemble : l\'adjectif est au masculin pluriel, « fiers ».')
   ]);
 
@@ -143,7 +143,7 @@
     V('a3-cui-406', 4, T, 'Ces radis, je les', 'laver', 'lave', 'avant de les croquer.', '« Les » n\'est pas le sujet ; le sujet est « je » : le verbe se termine par -e, je lave.'),
     V('a3-cui-407', 4, T, 'J\'aime les boulangers qui', 'cuire', 'cuisent', 'le pain au feu de bois.', '« Qui » remplace « les boulangers », au pluriel : le verbe cuire devient « cuisent ».'),
     V('a3-cui-408', 4, T, 'Voici la marchande qui', 'vendre', 'vend', 'les meilleures olives du marché.', '« Qui » remplace « la marchande », au singulier : le verbe vendre devient « vend ».'),
-    V('a3-cui-409', 4, T, 'Inès et Lucas', 'éplucher', 'épluchent', 'les carottes pour la soupe.', 'Il y a deux sujets, « Inès et Lucas » : cela fait « ils », donc le verbe prend -ent.'),
+    V('a3-cui-409', 4, T, 'Ce soir, c\'est toi qui', 'préparer', 'prépares', 'le dessert.', '« Qui » remplace « toi » : le verbe se conjugue comme avec « tu », tu prépares.'),
     V('a3-cui-410', 4, T, 'Le sel et le poivre', 'relever', 'relèvent', 'le goût du plat.', 'Deux sujets, « le sel et le poivre », cela fait « ils » : on écrit « relèvent », avec un accent grave.')
   ]);
 
@@ -183,10 +183,10 @@
     C('a4-cui-310', 3, T, 'Les tartines de confiture de fraise', 'faire', 'font', 'le bonheur des enfants au goûter.', 'Le chef du sujet est « les tartines », au pluriel : le verbe faire devient « font ».'),
     // Palier 4 : saisie, pièges mélangés
     C('a4-cui-401', 4, T, 'Au fond du jardin', 'pousser', 'poussent', 'des pieds de tomates.', 'Le sujet « des pieds de tomates » est placé après le verbe, et il est au pluriel : on écrit « poussent ».'),
-    C('a4-cui-402', 4, T, 'Chaque', 'recette', 'recette', 'de ce livre vient d\'un pays différent.', 'Après « chaque », le nom reste toujours au singulier : « recette » s\'écrit sans s.'),
+    C('a4-cui-402', 4, T, 'Aucune des', 'recette', 'recettes', 'de ce livre ne demande de four.', '« Aucune » est au singulier, mais le petit mot « des » annonce plusieurs recettes : le nom prend un s, « recettes ».'),
     C('a4-cui-403', 4, T, 'Chaque cuisinier de l\'équipe', 'porter', 'porte', 'une toque blanche.', 'Le sujet commence par « chaque cuisinier », au singulier : le verbe se termine par -e, il porte.'),
     C('a4-cui-404', 4, T, 'Le pain et la brioche sont encore', 'chaud', 'chauds', '.', '« Le pain » (masculin) et « la brioche » (féminin) vont ensemble : l\'adjectif est au masculin pluriel.'),
-    C('a4-cui-405', 4, T, 'Le chef sert des nouilles', 'long', 'longues', 'et fines.', 'L\'adjectif parle de « des nouilles » (féminin pluriel) : « long » devient « longues ».'),
+    C('a4-cui-405', 4, T, 'La plupart des invités', 'reprendre', 'reprennent', 'du gâteau au chocolat.', 'Après « la plupart des », le verbe s\'accorde avec le nom qui suit, « invités », au pluriel : ils reprennent.'),
     C('a4-cui-406', 4, T, 'Mon frère et moi', 'préparer', 'préparons', 'le petit déjeuner du dimanche.', '« Mon frère et moi », cela fait « nous » : le verbe se termine par -ons, nous préparons.'),
     C('a4-cui-407', 4, T, 'Ces gâteaux, les invités les', 'dévorer', 'dévorent', 'en quelques minutes.', 'Le dernier « les » n\'est pas le sujet ; le sujet est « les invités », au pluriel : ils dévorent.'),
     C('a4-cui-408', 4, T, 'Les crêpes que', 'préparer', 'prépare', 'Papa sont délicieuses.', 'Le sujet de ce verbe est « Papa », placé juste après : il est au singulier, Papa prépare.'),

@@ -47,7 +47,7 @@
     M('u1-voy-401', 4, T, 'Le', 'pri…', 'prix', 'du billet est affiché sur l\'écran de la gare.', 'Piège ! Aucun mot de la famille ne t\'aide : « prix » finit par un x muet, comme « la paix ». À mémoriser.'),
     M('u1-voy-402', 4, T, 'Nous visitons la vieille ville à', 'pie…', 'pied', ', sans prendre le bus.', 'Piège ! « Piéton » n\'a pas de d, mais « pied » finit par un d muet. C\'est un mot à mémoriser.'),
     M('u1-voy-403', 4, T, 'Au café de la gare, je bois un', 'siro…', 'sirop', 'de menthe bien frais.', 'Piège ! « Siroter » a un t, mais « sirop » finit par un p muet. C\'est un mot à mémoriser.'),
-    M('u1-voy-404', 4, T, 'Dans le wagon-restaurant, je commande un', 'ju…', 'jus', 'd\'orange.', 'Piège ! « Juteux » a un t, mais « jus » finit par un s muet. C\'est un mot à mémoriser.'),
+    M('u1-voy-404', 4, T, 'Dans le wagon-restaurant, je commande un grand verre de', 'ju…', 'jus', 'd\'orange pressée.', 'Piège ! « Juteux » a un t, mais « jus » finit par un s muet. C\'est un mot à mémoriser.'),
     M('u1-voy-405', 4, T, 'Le', 'parcour…', 'parcours', 'de notre marche longe la rivière.', 'Piège ! « Parcourir » ne le montre pas, mais « parcours » finit par un s muet, même au singulier.'),
     M('u1-voy-406', 4, T, 'Notre logement se trouve sur un grand', 'boulevar…', 'boulevard', 'plein de cafés.', 'Piège ! Aucun mot de la famille ne t\'aide : « boulevard » finit par un d muet, comme « regard ».'),
     M('u1-voy-407', 4, T, 'À l\'aéroport, on vérifie le', 'poi…', 'poids', 'de chaque valise.', 'Piège ! « Poids » finit par deux lettres muettes, d et s, même au singulier. C\'est un mot à mémoriser.'),
@@ -90,7 +90,7 @@
     D('u2-voy-306', 3, T, 'Avant le décollage, il faut', 'a…acher', 'attacher', 'sa ceinture.', 'Au début du mot, at- double souvent le t : attacher, comme attendre et atterrir.'),
     D('u2-voy-307', 3, T, 'La', 'patro…e', 'patronne', 'du petit hôtel nous accueille avec un sourire.', 'Pense au masculin « patron » : au féminin, on double le n, comme bon → bonne.'),
     D('u2-voy-308', 3, T, 'Sur le toit du phare, la', 'giroue…e', 'girouette', 'tourne avec le vent.', 'Pour la fin -ette, on double le t : une girouette, comme une mouette.'),
-    D('u2-voy-309', 3, T, 'Dans la gare, une petite musique', 'so…e', 'sonne', 'avant chaque annonce.', 'On double le n : la musique sonne, comme « bonne ». Attention, « sonore » n\'en prend qu\'un.'),
+    D('u2-voy-309', 3, T, 'Pour voyager toute l\'année en train, maman prend un', 'abo…ement', 'abonnement', 'mensuel.', 'Pense au verbe « s\'abonner » : on double le n, comme dans « donner ». Mais le début ab- ne prend qu\'un b.'),
     D('u2-voy-310', 3, T, 'Une grande', 'a…iche', 'affiche', 'montre les horaires des trains.', 'Au début du mot, af- double souvent le f, comme ef- et of- : une affiche, comme une affaire.'),
 
     // Palier 4 : pièges, les mots qui ne doublent pas (ou pas comme leur famille)
@@ -99,7 +99,7 @@
     D('u2-voy-403', 4, T, 'Dans cette', 'zo…e', 'zone', 'de l\'aéroport, on récupère les bagages.', 'Piège ! Ce n\'est pas la fin -onne : « zone » n\'a qu\'un n, comme « téléphone ».'),
     D('u2-voy-404', 4, T, 'Au musée de Tokyo, une', 'interprè…e', 'interprète', 'traduit les explications du guide.', 'Piège ! Avec l\'accent grave sur le è, pas besoin de doubler : « interprète » n\'a qu\'un t.'),
     D('u2-voy-405', 4, T, 'Au marché, un artisan vend un masque', 'a…ricain', 'africain', 'sculpté.', 'Piège ! Contrairement à « affiche », « africain » ne prend qu\'un f, comme « Afrique ». À mémoriser.'),
-    D('u2-voy-406', 4, T, 'Ce grand pont de Sydney est construit en', 'a…ier', 'acier', '.', 'Piège ! Malgré son début en ac-, « acier » ne prend qu\'un c. C\'est un mot à mémoriser.'),
+    D('u2-voy-406', 4, T, 'Ce grand pont de Sydney, en forme d\'arc, est construit en', 'a…ier', 'acier', '.', 'Piège ! Malgré son début en ac-, « acier » ne prend qu\'un c. C\'est un mot à mémoriser.'),
     D('u2-voy-407', 4, T, 'Depuis le train, nous avons un bel', 'a…erçu', 'aperçu', 'des champs de lavande.', 'Piège ! Comme « apercevoir », « aperçu » ne prend qu\'un p, malgré son début en ap-.'),
     D('u2-voy-408', 4, T, 'À Murano, près de Venise, nous visitons l\'', 'a…elier', 'atelier', 'd\'un souffleur de verre.', 'Piège ! « Atelier » commence comme « attacher », mais ne prend qu\'un t. C\'est un mot à mémoriser.'),
     D('u2-voy-409', 4, T, 'À Kyoto, nous dormons dans une maison', 'japo…aise', 'japonaise', 'traditionnelle.', 'Piège ! Ce n\'est pas la fin -onne : on garde le n unique de « Japon », comme dans « japonais ».'),
@@ -140,7 +140,7 @@
     A('u3-voy-306', 3, T, 'Pendant la classe verte, les', '…lèves', 'élèves', 'découvrent la montagne.', 'Coupe : é-lè-ves. Le premier e finit sa syllabe et se dit « é » : accent aigu. Le second est un è.'),
     A('u3-voy-307', 3, T, 'Sur la lande, la', 'bruy…re', 'bruyère', 'fleurit en violet.', 'Coupe : bru-yè-re. Devant la syllabe « re » avec un e muet, on écrit è, comme dans « fougère ».'),
     A('u3-voy-308', 3, T, 'Ce grand', 'b…timent', 'bâtiment', 'de verre abrite la gare.', 'Le â de « bâtiment » remplace un ancien s : il vient d\'un vieux verbe, « bastir », devenu « bâtir ».'),
-    A('u3-voy-309', 3, T, 'Notre', 's…jour', 'séjour', 'à la montagne dure une semaine.', 'Coupe : sé-jour. Le e finit la syllabe et se dit « é » : il prend un accent aigu.'),
+    A('u3-voy-309', 3, T, 'Notre petit train longe la', 'c…te', 'côte', 'rocheuse de la Bretagne, face à l\'océan.', 'Le ô remplace un ancien s : on écrivait « coste ». Pense à « accoster », s\'approcher de la côte, ou à l\'anglais « coast ».'),
     A('u3-voy-310', 3, T, 'Ce vieux moulin nous sert de point de', 'rep…re', 'repère', 'pendant la marche.', 'Coupe : re-pè-re. Devant la syllabe « re » avec un e muet, on écrit è. Le premier e, muet, n\'a pas d\'accent.'),
 
     // Palier 4 : pièges, les e sans accent
@@ -148,11 +148,11 @@
     A('u3-voy-402', 4, T, 'Un long', '…scalier', 'escalier', 'mène en haut du phare.', 'Piège ! Coupe : es-ca-lier. Le e est suivi du s dans la même syllabe : pas d\'accent.'),
     A('u3-voy-403', 4, T, 'Ce soir, nous dormons dans une', 'aub…rge', 'auberge', 'de montagne.', 'Piège ! Coupe : au-ber-ge. Le e est suivi du r, prononcé dans sa syllabe : pas d\'accent.'),
     A('u3-voy-404', 4, T, 'Pour aller à Londres, le train passe dans un', 'tunn…l', 'tunnel', 'sous la mer.', 'Piège ! Le e est suivi du l, prononcé dans la même syllabe : « tun-nel » n\'a pas d\'accent.'),
-    A('u3-voy-405', 4, T, 'Notre avion fait une', '…scale', 'escale', 'à Madrid.', 'Piège ! Coupe : es-ca-le. Le e est suivi du s dans la même syllabe : pas d\'accent, comme « escalier ».'),
-    A('u3-voy-406', 4, T, 'Ce', 'ch…min', 'chemin', 'de terre mène au lac.', 'Piège ! Dans « che-min », le e ne se dit ni « é » ni « è » : c\'est un e muet, sans accent.'),
+    A('u3-voy-405', 4, T, 'Avant d\'arriver à Lisbonne, notre avion fait une courte', '…scale', 'escale', 'à Madrid.', 'Piège ! Coupe : es-ca-le. Le e est suivi du s dans la même syllabe : pas d\'accent, comme « escalier ».'),
+    A('u3-voy-406', 4, T, 'Après la pluie, ce', 'ch…min', 'chemin', 'de terre bordé de genêts mène tout droit au lac.', 'Piège ! Dans « che-min », le e ne se dit ni « é » ni « è » : c\'est un e muet, sans accent.'),
     A('u3-voy-407', 4, T, 'Nous déjeunons sur la', 't…rrasse', 'terrasse', 'd\'un café.', 'Piège ! Le e est suivi de deux r : pas d\'accent, même si on entend « è », comme dans « terre ».'),
-    A('u3-voy-408', 4, T, 'Au sommet, il fait frais : je mets ma', 'v…ste', 'veste', '.', 'Piège ! Coupe : ves-te. Le e est suivi du s, prononcé dans la même syllabe : pas d\'accent.'),
-    A('u3-voy-409', 4, T, 'Le lundi, ce petit musée est', 'f…rmé', 'fermé', '.', 'Piège ! Coupe : fer-mé. Le premier e est suivi du r dans sa syllabe : pas d\'accent. Seul le dernier a un é.'),
+    A('u3-voy-408', 4, T, 'Au sommet, le vent se lève et il fait frais : je sors vite ma', 'v…ste', 'veste', 'de mon sac.', 'Piège ! Coupe : ves-te. Le e est suivi du s, prononcé dans la même syllabe : pas d\'accent.'),
+    A('u3-voy-409', 4, T, 'Le lundi, ce petit musée de la marine est', 'f…rmé', 'fermé', ', mais son jardin reste ouvert aux promeneurs.', 'Piège ! Coupe : fer-mé. Le premier e est suivi du r dans sa syllabe : pas d\'accent. Seul le dernier a un é.'),
     A('u3-voy-410', 4, T, 'Dans l\'avion, l\'', 'hôt…sse', 'hôtesse', 'nous sert un plateau-repas.', 'Piège ! Le e est suivi de deux s : pas d\'accent. Seul le ô porte un chapeau, comme dans « hôtel ».')
   ]);
 
@@ -187,7 +187,7 @@
     B('u4-voy-303', 3, T, 'À Barcelone, nous montons au stade', 'oly…pique', 'olympique', 'sur la colline.', 'Devant le p, on écrit m au lieu de n : olympique, comme l\'Olympe. Le y fait ici le son « i ».'),
     B('u4-voy-304', 3, T, 'Sur l\'autoroute des vacances, nous roulons au pas dans un', 'e…bouteillage', 'embouteillage', '.', 'Devant le b, on écrit m au lieu de n : un embouteillage, comme embarquer.'),
     B('u4-voy-305', 3, T, 'Le Grand Canyon est un paysage', 'i…pressionnant', 'impressionnant', '.', 'Devant le p, on écrit m au début : im-pres-sion-nant. À la fin, devant le t, on garde le n.'),
-    B('u4-voy-306', 3, T, 'Mon grand frère', 'co…prend', 'comprend', 'un peu l\'espagnol.', 'Devant le p, on écrit m au lieu de n : il comprend, comme il compte.'),
+    B('u4-voy-306', 3, T, 'Dans ce palais de Vienne, nous découvrons la vie de l\'', 'i…pératrice', 'impératrice', 'Sissi.', 'Devant le p, on écrit m au lieu de n : une impératrice, comme un empereur et un empire.'),
     B('u4-voy-307', 3, T, 'À la montagne, nous admirons le grand', 'tre…plin', 'tremplin', 'de saut à ski.', 'Devant le p, on écrit m : trem-plin. À la fin, « plin » garde son n, car il finit le mot.'),
     B('u4-voy-308', 3, T, 'Sur la promenade, une dame se protège du soleil sous une', 'o…brelle', 'ombrelle', 'fleurie.', 'Devant le b, on écrit m au lieu de n : une ombrelle, comme l\'ombre qu\'elle donne.'),
     B('u4-voy-309', 3, T, 'Au marché, le vendeur', 'e…balle', 'emballe', 'mes souvenirs dans du papier.', 'Devant le b, on écrit m au lieu de n : il emballe, comme il embarque.'),
@@ -199,8 +199,8 @@
     B('u4-voy-403', 4, T, 'Au loin, nous apercevons un sommet', 'e…eigé', 'enneigé', '.', 'Piège ! Devant le n, on écrit n : en-nei-gé, avec deux n, comme dans « neige ». Le m va devant m, b, p.'),
     B('u4-voy-404', 4, T, 'Sur la place, d\'', 'i…ombrables', 'innombrables', 'pigeons picorent des miettes.', 'Piège ! Au début, devant le n, on écrit n : in-nom-bra-bles. Puis, devant le b, c\'est un m.'),
     B('u4-voy-405', 4, T, 'Le', 'co…trôleur', 'contrôleur', 'vérifie les billets dans le train.', 'Piège ! Devant le t, on écrit n : un contrôleur. Le m ne va que devant m, b et p.'),
-    B('u4-voy-406', 4, T, 'Nous montons doucement la', 'pe…te', 'pente', 'qui mène au col.', 'Piège ! Devant le t, on écrit n, pas m : une pente. Le m ne va que devant m, b et p.'),
-    B('u4-voy-407', 4, T, 'Un jour, je ferai le tour du', 'mo…de', 'monde', 'en bateau.', 'Piège ! Devant le d, on écrit n : le monde. Le m ne va que devant m, b et p.'),
+    B('u4-voy-406', 4, T, 'Chargés de nos sacs, nous montons doucement la', 'pe…te', 'pente', 'qui serpente jusqu\'au col.', 'Piège ! Devant le t, on écrit n, pas m : une pente. Le m ne va que devant m, b et p.'),
+    B('u4-voy-407', 4, T, 'Un jour, à bord d\'un grand voilier, je ferai le tour du', 'mo…de', 'monde', 'en suivant les vents.', 'Piège ! Devant le d, on écrit n : le monde. Le m ne va que devant m, b et p.'),
     B('u4-voy-408', 4, T, 'De Rome, Léa', 'e…voie', 'envoie', 'une carte postale à son grand-père.', 'Piège ! Devant le v, on écrit n : elle envoie. Le m ne va que devant m, b et p.'),
     B('u4-voy-409', 4, T, 'Le soir de la fête, des centaines de', 'la…ternes', 'lanternes', 'illuminent la rivière.', 'Piège ! Devant le t, on écrit n : des lanternes. Le m ne va que devant m, b et p.'),
     B('u4-voy-410', 4, T, 'Nous déjeunons sur un balcon', 'e…soleillé', 'ensoleillé', 'face au lac.', 'Piège ! Devant le s, on écrit n : en-so-leil-lé. Le m ne va que devant m, b et p.')

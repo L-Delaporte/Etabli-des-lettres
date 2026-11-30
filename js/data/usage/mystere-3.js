@@ -24,7 +24,7 @@
     O('u9-mys-103', 1, T, 'Deux petites pattes dépassent sous le', 'rid…', 'rideau', ': le chaton est retrouvé !', 'Rideau est un nom masculin qui finit par le son « o » : on écrit -eau, comme pour un cadeau.', ['ridau', 'rido', 'ridot']),
     O('u9-mys-104', 1, T, 'Un souterrain relie le vieux', 'chât…', 'château', 'au jardin du village.', 'Château est un nom masculin : le son « o » de la fin s\'écrit -eau, comme dans « bateau ».', ['châtau', 'châto', 'châtot']),
     O('u9-mys-105', 1, T, 'Une tache de', 's…ce', 'sauce', 'tomate sur la nappe désigne le gourmand.', 'Au milieu d\'un mot, le son « o » s\'écrit o ou au. Ici, c\'est au : une sauce. Retiens : s-au-ce.', ['soce', 'seauce', 'sôce']),
-    O('u9-mys-106', 1, T, 'La sonnette du', 'vél…', 'vélo', 'de Jade avait disparu : elle était au fond de son sac.', 'Vélo finit par un simple o, sans lettre muette, comme « moto ». C\'est un mot à mémoriser : v-é-l-o.', ['vélau', 'véleau', 'vélot']),
+    O('u9-mys-106', 1, T, 'Le', 'vél…', 'vélo', 'disparu était caché derrière la haie.', 'Vélo finit par un simple o, sans lettre muette, comme « moto ». C\'est un mot à mémoriser : v-é-l-o.', ['vélau', 'véleau', 'vélot']),
     O('u9-mys-107', 1, T, 'Un', 'cad…', 'cadeau', 'sans étiquette attend sous le sapin : qui l\'a déposé ?', 'Cadeau est un nom masculin qui finit par le son « o » : on écrit -eau, comme un rideau.', ['cadau', 'cado', 'cadot']),
     O('u9-mys-108', 1, T, 'La clé du grenier était cachée dans le', 'pian…', 'piano', 'du salon.', 'Piano finit par un simple o, comme vélo. Pense à « pianiste » : aucune lettre muette ne s\'ajoute après le o.', ['pianau', 'pianeau', 'pianot']),
     O('u9-mys-109', 1, T, 'Une plume bleue prouve qu\'un', 'ois…', 'oiseau', 'a visité le grenier.', 'Oiseau est un nom masculin qui finit par le son « o » : on écrit -eau. Au pluriel : des oiseaux.', ['oisau', 'oiso', 'oisot']),
@@ -45,14 +45,14 @@
     // Palier 3 : saisie, mots plus longs, au au début, o sans lettre muette
     O('u9-mys-301', 3, T, 'Ce', 'morc…', 'morceau', 'de papier déchiré complète le message secret.', 'Morceau est un nom masculin qui finit par le son « o » : il s\'écrit -eau. Au pluriel : des morceaux.'),
     O('u9-mys-302', 3, T, 'Avec un', 'pinc…', 'pinceau', 'et de la poudre, Inès fait apparaître une empreinte.', 'Pinceau est un nom masculin qui finit par « o » : on écrit -eau. Le c, devant e, chante « s ».'),
-    O('u9-mys-303', 3, T, 'Pour résoudre cette énigme, il faut faire travailler son', 'cerv…', 'cerveau', '.', 'Cerveau est un nom masculin qui finit par le son « o » : on écrit -eau, comme un chapeau. Au pluriel : des cerveaux.'),
+    O('u9-mys-303', 3, T, 'Un', 'écrit…', 'écriteau', 'accroché à la grille annonce l\'ouverture du jeu de piste.', 'Un écriteau, c\'est un petit panneau où l\'on a écrit quelque chose. Nom masculin en « o » : -eau, comme panneau.'),
     O('u9-mys-304', 3, T, 'Les', 'cis…x', 'ciseaux', 'de la couturière étaient rangés dans le pot de fleurs.', 'Ciseaux finit par -eau, comme oiseau, avec le x du pluriel : on dit « une paire de ciseaux ».'),
     O('u9-mys-305', 3, T, 'L\'', '…teur', 'auteur', 'du message mystérieux signe chaque fois d\'une petite lune.', 'Auteur commence par au, comme automne ou aussi. C\'est un mot à mémoriser : au-teur.'),
     O('u9-mys-306', 3, T, 'Chaque', '…tomne', 'automne', ', l\'école organise un grand jeu de piste en forêt.', 'Automne commence par au, comme auteur. Attention aussi à son m muet : au-tom-ne. À mémoriser.'),
     O('u9-mys-307', 3, T, 'Une bague oubliée brille au bord du', 'lavab…', 'lavabo', '.', 'Lavabo finit par un simple o, comme vélo ou domino. Aucune lettre muette à la fin : à mémoriser.'),
     O('u9-mys-308', 3, T, 'Le petit', 'rob…', 'robot', 'du club roule tout seul sous le canapé.', 'Ici, le son « o » s\'écrit o, suivi d\'un t muet. Pense à « robotique » : on y entend le t.'),
     O('u9-mys-309', 3, T, 'Une trace de', 'ch…ssure', 'chaussure', 'à crampons traverse la pelouse.', 'Chaussure s\'écrit avec au, comme toute sa famille : chausser, chaussette, chausson.'),
-    O('u9-mys-310', 3, T, 'Dans le bocal, le', 'niv…', 'niveau', 'de l\'eau a baissé : qui a bu ?', 'Niveau est un nom masculin qui finit par le son « o » : on écrit -eau, comme pour bureau.'),
+    O('u9-mys-310', 3, T, 'Au moindre craquement du plancher, le chat endormi fait un', 'soubres…', 'soubresaut', '.', 'Un soubresaut est un brusque sursaut. On y retrouve « saut » : le son « o » s\'écrit au, suivi d\'un t muet.'),
 
     // Palier 4 : saisie, pièges (nom féminin, -au, pluriels, lettre muette)
     O('u9-mys-401', 4, T, 'Qui a laissé une', 'p…', 'peau', 'de banane sur le bureau du directeur ?', 'Piège ! Un nom féminin ne finit jamais en -eau, sauf « l\'eau » et « la peau ». On écrit donc -eau.'),
@@ -60,7 +60,7 @@
     O('u9-mys-403', 4, T, 'Un', 'noy…', 'noyau', 'de cerise sur le tapis : le gourmand est passé par là.', 'Piège ! Noyau finit par -au, sans e, comme tuyau. Au pluriel, il prend un x : des noyaux.'),
     O('u9-mys-404', 4, T, 'Au musée, les', 'joy…x', 'joyaux', 'de la reine ont retrouvé leur vitrine.', 'Piège ! Un joyau finit par -au, sans e, comme un tuyau. Au pluriel, il prend un x : des joyaux.'),
     O('u9-mys-405', 4, T, 'Les bébés dorment dans deux', 'land…s', 'landaus', 'tandis que leurs parents cherchent les indices.', 'Piège ! Les mots en -au prennent un x au pluriel, sauf landau et sarrau : on écrit des landaus.'),
-    O('u9-mys-406', 4, T, 'Le code du coffre commence par un', 'zér…', 'zéro', '.', 'Piège ! Zéro finit par un simple o, sans lettre muette, comme numéro. C\'est un mot à mémoriser.'),
+    O('u9-mys-406', 4, T, 'Une petite tache de', 'sir…', 'sirop', 'de menthe sur le carnet trahit le gourmand de la bande.', 'Piège ! Sirop finit par un p muet. Pense au verbe « siroter » : on y entend le p.'),
     O('u9-mys-407', 4, T, 'Des traces de sabots : deux', 'chev…x', 'chevaux', 'sont passés par ce chemin.', 'Piège ! Un cheval, des chevaux : le pluriel de -al s\'écrit -aux, sans e. Ce n\'est pas -eaux.'),
     O('u9-mys-408', 4, T, 'La boussole est rangée tout en', 'h…t', 'haut', 'de l\'armoire.', 'Cherche le féminin : « haute ». On y entend le t, et le son « o » s\'écrit au. Donc : haut.'),
     O('u9-mys-409', 4, T, 'D\'un', 's…t', 'saut', ', le chat quitte l\'étagère et fait tomber la loupe.', 'Pense au verbe « sauter » : on y voit au et on y entend le t. Ne confonds pas avec « un seau ».'),
@@ -77,7 +77,7 @@
     L('u10-mys-106', 1, T, 'Chercher des indices est un', 'trav…', 'travail', 'de patience.', 'Avec « un », la fin est courte : un travail, avec -ail. Le verbe, lui, s\'écrit « il travaille ».', ['travaille', 'travaile', 'travai']),
     L('u10-mys-107', 1, T, 'Au bord de la mare, une', 'gren…', 'grenouille', 'saute sur l\'indice numéro trois.', 'Avec « une », la fin est longue : une grenouille, avec -ouille. Le e final marque le féminin.', ['grenouil', 'grenouile', 'grenoulle']),
     L('u10-mys-108', 1, T, 'Quelqu\'un a caché le', 'rév…', 'réveil', 'de papa dans le panier du chien.', 'Avec « le », c\'est un nom masculin : la fin est courte, un réveil, sans e à la fin.', ['réveille', 'réveile', 'révei']),
-    L('u10-mys-109', 1, T, 'L\'enquêtrice colle son', 'or…', 'oreille', 'contre la porte du placard.', 'On dit « une oreille » : nom féminin, donc fin longue, -eille. « Son » est là à cause de la voyelle.', ['oreil', 'oreile', 'oraille']),
+    L('u10-mys-109', 1, T, 'Le lapin dresse une', 'or…', 'oreille', 'au moindre bruit.', 'Avec « une », la fin est longue : une oreille, avec -eille, comme une abeille.', ['oreil', 'oreile', 'oraille']),
     L('u10-mys-110', 1, T, 'L\'équipe gagnante reçoit une', 'méd…', 'médaille', 'en chocolat.', 'Avec « une », la fin est longue : une médaille, avec -aille. Le e final marque le féminin.', ['médail', 'médaile', 'médaye']),
 
     // Palier 2 : saisie, noms courants
@@ -112,7 +112,7 @@
     L('u10-mys-405', 4, T, 'Une', 'vi…', 'vieille', 'malle pleine de costumes attend au grenier.', 'Piège ! Vieille est un adjectif au féminin : il prend la fin longue -eille. Devant une voyelle : un vieil ami.'),
     L('u10-mys-406', 4, T, 'Cette empreinte est', 'pare…', 'pareille', 'à celle de la porte.', 'Piège ! Pareille s\'accorde avec « empreinte », un nom féminin : fin longue, -eille. Au masculin : pareil.'),
     L('u10-mys-407', 4, T, 'L\'inspectrice', 'cons…', 'conseille', 'aux enfants de bien observer le sol.', 'Piège ! Ici, c\'est un verbe : elle conseille, forme longue. Le nom, lui, est court : un conseil.'),
-    L('u10-mys-408', 4, T, 'Une plume oubliée', 'chatou…', 'chatouille', 'le nez de l\'enquêteur caché.', 'C\'est un verbe : la plume chatouille. Les verbes prennent toujours la forme longue, -ouille.'),
+    L('u10-mys-408', 4, T, 'Le petit frère montre avec', 'org…', 'orgueil', 'la clé qu\'il a enfin dénichée.', 'Piège ! Après g, on écrit -ueil et non -euil, pour garder le g dur : l\'orgueil, comme l\'accueil après c.'),
     L('u10-mys-409', 4, T, 'Le lapin disparu grignotait du', 'fen…', 'fenouil', 'au fond du potager.', 'Piège ! On dit « le fenouil » : nom masculin, donc fin courte, -ouil, sans e. C\'est un légume.'),
     L('u10-mys-410', 4, T, 'Le tour du magicien', 'émerv…', 'émerveille', 'toute la salle.', 'Piège ! C\'est un verbe : le tour émerveille. Forme longue, -eille, comme le nom « une merveille ».')
   ]);
@@ -123,7 +123,7 @@
     I('u11-mys-102', 1, T, 'Le détective ne quitte', 'jam…', 'jamais', 'son carnet de notes.', 'Jamais finit par -ais, avec un s muet. Range-le avec toujours et depuis : il ne change pas.', ['jamai', 'jamait', 'jamés']),
     I('u11-mys-103', 1, T, 'Ce coffre contient', 'beauc…', 'beaucoup', 'de vieilles cartes et une seule clé.', 'Beaucoup commence comme « beau » et finit par un p muet, comme trop. Il ne change jamais.', ['beaucou', 'beaucoud', 'beaucout']),
     I('u11-mys-104', 1, T, 'Les enfants cherchent', 'longtem…', 'longtemps', 'avant de trouver la bonne porte.', 'Longtemps est fait de « long » et de « temps » : il garde le p et le s muets de « temps ».', ['longtemp', 'longtems', 'longtemt']),
-    I('u11-mys-105', 1, T, 'Un seul faux billet se cache', 'parm…', 'parmi', 'les vrais du jeu de société.', 'Piège de la carte : parmi n\'a jamais de s, alors que jamais et toujours en ont un.', ['parmis', 'parmit', 'parmie']),
+    I('u11-mys-105', 1, T, 'Le grenier est', 'tr…', 'très', 'sombre : prends ta lampe !', 'Très finit par -ès, avec un accent grave et un s muet. Ce mot invariable ne change jamais.', ['trè', 'trés', 'trèt']),
     I('u11-mys-106', 1, T, 'Le perroquet répète le même mot', 'depui…', 'depuis', 'ce matin : est-ce un indice ?', 'Depuis finit par un s muet, comme « puis », qu\'on voit dedans. Range-le avec toujours et jamais.', ['depui', 'depuit', 'depuie']),
     I('u11-mys-107', 1, T, 'Lis le message, et', 'ensui…', 'ensuite', 'plie-le pour voir le dessin caché.', 'Ensuite finit par -te, comme « suite » : en-suite, ce qui vient après. Il ne change jamais.', ['ensuit', 'ensuitte', 'ensuites']),
     I('u11-mys-108', 1, T, 'Personne ne parle', 'pend…', 'pendant', 'que Malo compose le code.', 'Pendant finit par un t muet, comme souvent et maintenant, les mots invariables en t.', ['pendan', 'pendent', 'pandant']),
@@ -159,7 +159,7 @@
     I('u11-mys-402', 4, T, 'Les meilleurs enquêteurs se trompent', 'quelquef…', 'quelquefois', ', et ils en rient.', 'Quelquefois s\'écrit en un seul mot et garde le s de « fois », comme parfois et autrefois.'),
     I('u11-mys-403', 4, T, 'La porte est fermée ;', 'cepend…', 'cependant', ', le volet est resté ouvert.', 'Cependant finit par un t muet. On y voit « pendant » : ce-pendant. Il ne change jamais.'),
     I('u11-mys-404', 4, T, 'Le gâteau a disparu ;', 'pourt…', 'pourtant', ', personne n\'est entré dans la cuisine.', 'Pourtant finit par -ant avec un t muet. On y voit « tant » : pour-tant. Il ne change jamais.'),
-    I('u11-mys-405', 4, T, 'Le chien flaire le gant et file', 'aussit…', 'aussitôt', 'vers le jardin.', 'Aussitôt est fait de « aussi » et de « tôt » : il garde l\'accent circonflexe et le t muet de « tôt ».'),
+    I('u11-mys-405', 4, T, 'Le chien flaire le gant et file', 'aussit…', 'aussitôt', 'vers le jardin.', 'Piège ! Aussitôt, « tout de suite », s\'écrit en un mot. En deux mots, « aussi tôt » s\'oppose à « aussi tard ».'),
     I('u11-mys-406', 4, T, 'Cette énigme est coriace : il faut réfléchir', 'davant…', 'davantage', '.', 'Piège ! Davantage, qui veut dire « plus », s\'écrit en un seul mot, sans apostrophe et sans s.'),
     I('u11-mys-407', 4, T, 'L\'énigme est difficile ;', 'néanmo…', 'néanmoins', ', Jade ne se décourage pas.', 'Piège ! Néanmoins garde son n devant le m, et finit par le s de « moins ». À mémoriser.'),
     I('u11-mys-408', 4, T, 'Le gardien prête', 'volonti…', 'volontiers', 'sa lampe aux jeunes enquêteurs.', 'Volontiers, qui veut dire « avec plaisir », finit par -ers : le r et le s y sont muets. À mémoriser.'),
@@ -171,7 +171,7 @@
     // Palier 1 : QCM, une carte par question
     Mu('u12-mys-101', 1, T, 'Un chat', 'gri…', 'gris', 'dort sur le dossier de l\'enquête.', 'Au féminin, on dit « grise » : on entend le s. Le mot « gris » finit donc par un s muet.', ['grit', 'grie', 'gri']),
     Do('u12-mys-102', 1, T, 'L\'inspecteur cherche ses', 'lune…es', 'lunettes', ': elles sont sur son front !', 'La fin -ette double le t : des lunettes, comme une cachette. On entend « è » devant les deux t.', ['lunetes', 'lunètes', 'lunnetes']),
-    Ac('u12-mys-103', 1, T, 'Pour la', 'f…te', 'fête', 'de l\'école, les parents préparent un grand jeu de piste.', 'L\'accent circonflexe remplace un ancien s, qu\'on retrouve dans « festin » et « festival ».', ['fète', 'féte', 'fete']),
+    Ac('u12-mys-103', 1, T, 'Pour la', 'f…te', 'fête', 'de l\'école, on prépare un jeu de piste.', 'L\'accent circonflexe remplace un ancien s, qu\'on retrouve dans « festin » et « festival ».', ['fète', 'féte', 'fete']),
     Mb('u12-mys-104', 1, T, 'Avec sa', 'la…pe', 'lampe', 'de poche, Noé éclaire le fond du placard.', 'Devant le p, on écrit m au lieu de n : une lampe, comme une pompe. Les lèvres se ferment.', ['lanpe', 'lammpe', 'lenpe']),
     Ss('u12-mys-105', 1, T, 'Le petit', 'gar…on', 'garçon', 'a retrouvé la bille perdue dans sa propre poche.', 'Devant o, le c a besoin d\'une cédille pour faire « s » : un garçon, comme un glaçon.', ['garcon', 'garsson', 'garson']),
     Gu('u12-mys-106', 1, T, 'Sur le chemin, une', 'mar…erite', 'marguerite', 'est posée à chaque croisement.', 'Devant e, il faut un u pour garder le g dur : mar-gue-rite. Sans lui, on lirait « marjerite ».', ['margerite', 'margeurite', 'marjuerite']),
@@ -195,7 +195,7 @@
     // Palier 3 : saisie, mots plus longs
     Mu('u12-mys-301', 3, T, 'Il faut trois chiffres pour ouvrir le', 'cadena…', 'cadenas', 'de la malle.', 'Pense au verbe « cadenasser » : on y entend le s. Le mot « cadenas » finit donc par un s muet.'),
     Ac('u12-mys-302', 3, T, 'Un rayon de lune passe par la', 'fen…tre', 'fenêtre', 'et éclaire la cachette.', 'Fenêtre porte un accent circonflexe sur le e, comme tête et fête. C\'est un mot à mémoriser.'),
-    Mb('u12-mys-303', 3, T, 'L\'', 'o…bre', 'ombre', 'qui bouge sur le mur est celle du chat.', 'Devant le b, on écrit m au lieu de n : une ombre, comme un nombre. Les lèvres se ferment.'),
+    Mb('u12-mys-303', 3, T, 'Une petite', 'e…barcation', 'embarcation', 'attend les enquêteurs au bord de l\'étang brumeux.', 'Devant le b, on écrit m au lieu de n : em-barcation, comme « embarquer ». Les lèvres se ferment.'),
     Ss('u12-mys-304', 3, T, 'Un rébus est peint sur la', 'fa…ade', 'façade', 'du musée.', 'Devant a, le c a besoin d\'une cédille pour faire « s » : la façade. Pense à « face ».'),
     Gu('u12-mys-305', 3, T, 'L\'objet mystère figure à la page dix du', 'catalo…e', 'catalogue', '.', 'Devant e, il faut un u pour garder le g dur : un catalogue. Sans lui, on lirait « cataloje ».'),
     Sa('u12-mys-306', 3, T, 'Le deuxième', 'paragra…e', 'paragraphe', 'de la lettre contient un mot écrit à l\'envers.', 'Paragraphe vient du grec : le son « f » s\'y écrit ph, comme dans orthographe et géographie.'),

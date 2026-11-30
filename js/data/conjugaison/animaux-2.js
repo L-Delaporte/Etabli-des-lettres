@@ -45,13 +45,13 @@
 
     // Palier 4 : saisie, accords avec être, participes en -ert, -int, -u
     C('c5-ani-401', 4, T, 'Au mois de mars, les hirondelles sont', 'revenir', 'revenues', 'sous le toit de notre grange.', 'Avec être, le participe s\'accorde avec le sujet : « les hirondelles » est féminin pluriel, donc revenues, en -ues.'),
-    C('c5-ani-402', 4, T, 'Ce soir, le soigneur a', 'couvrir', 'couvert', 'la cage des perruches d\'un drap pour la nuit.', 'Après l\'auxiliaire « a », c\'est le participe passé. « Couvrir » se conjugue comme « ouvrir » : couvert, en -ert.'),
+    C('c5-ani-402', 4, T, 'Les marmottes du vallon, après un long hiver sous la neige, sont', 'sortir', 'sorties', 'de leur terrier.', 'Le sujet est loin de « sont » : ce sont « les marmottes », féminin pluriel. Avec être, on accorde : sorties.'),
     C('c5-ani-403', 4, T, 'Hier, mes cousines ont', 'peindre', 'peint', 'une immense girafe sur une feuille.', 'Avec avoir, le participe ne s\'accorde pas avec le sujet « mes cousines ». « Peinte » au féminin : on écrit peint.'),
-    C('c5-ani-404', 4, T, 'Hier, le jeune renard est', 'sortir', 'sorti', 'du terrier pour la première fois.', 'Avec être, le participe s\'accorde avec le sujet. « Le jeune renard » est masculin singulier : sorti, sans e ni s.'),
-    C('c5-ani-405', 4, T, 'La semaine dernière, nous avons', 'apprendre', 'appris', 'le nom de vingt oiseaux de la forêt.', 'Après « avons », c\'est le participe passé. Au féminin, « apprise » fait entendre le s : le participe est appris.'),
+    C('c5-ani-404', 4, T, 'Par la lucarne de la grange est', 'entrer', 'entrée', 'sans bruit une chouette effraie.', 'Le sujet est placé après le verbe : c\'est « une chouette effraie », féminin singulier. Avec être, on accorde : entrée.'),
+    C('c5-ani-405', 4, T, 'Ce matin, la fermière a', 'sortir', 'sorti', 'les vaches de l\'étable.', 'Ici, « sortir » a un complément (les vaches) et prend avoir : pas d\'accord avec « la fermière », on écrit sorti.'),
     C('c5-ani-406', 4, T, 'Hier, les oies sauvages sont', 'partir', 'parties', 'vers le sud en formant un grand V dans le ciel.', 'Avec être, le participe s\'accorde avec le sujet : « les oies sauvages » est féminin pluriel, donc parties.'),
-    C('c5-ani-407', 4, T, 'Hier, au refuge, vous avez', 'recevoir', 'reçu', 'trois chatons à adopter.', 'Après « avez », c\'est le participe passé « reçu », en -u. La cédille garde le son [s] devant le u.'),
-    C('c5-ani-408', 4, T, 'Ce matin, Hugo a', 'offrir', 'offert', 'une mangeoire en bois à sa grand-mère.', '« Ce matin » et l\'auxiliaire « a » forment le passé composé. « Offrir » se conjugue comme « ouvrir » : offert.'),
+    C('c5-ani-407', 4, T, 'Ce matin, les bénévoles du refuge, toutes ravies, ont', 'recevoir', 'reçu', 'trois chatons à adopter.', 'Avec avoir, pas d\'accord avec le sujet, même féminin pluriel : reçu. La cédille garde le son [s] devant le u.'),
+    C('c5-ani-408', 4, T, 'Les oies sauvages que nous attendions sont enfin', 'arriver', 'arrivées', 'au bord de l\'étang.', 'Le sujet de « sont » est « les oies sauvages », pas « nous » : féminin pluriel avec être, donc arrivées.'),
     C('c5-ani-409', 4, T, 'Ce soir, la fermière a', 'éteindre', 'éteint', 'la lampe de l\'étable pour la nuit.', 'Avec avoir, pas d\'accord avec « la fermière ». Au féminin, « éteinte » fait entendre le t : le participe est éteint.'),
     C('c5-ani-410', 4, T, 'Hier, Paul et Léa sont', 'venir', 'venus', 'à la ferme pour voir les agneaux.', 'Avec être, le participe s\'accorde avec le sujet. Un garçon et une fille ensemble, c\'est le masculin pluriel : venus.')
   ]);
@@ -95,15 +95,15 @@
 
     // Palier 4 : saisie, pièges -rai (futur) ou -rais (conditionnel) avec « je »
     D('c6-ani-401', 4, T, 'Quand tu viendras à la ferme, je te', 'présenter', 'présenterai', 'mes trois lapins nains.', '« Quand tu viendras » est au futur : c\'est sûr, donc futur aussi. Avec « je », le futur finit par -rai, sans s.'),
-    D('c6-ani-402', 4, T, 'Si j\'avais une ruche, je', 'récolter', 'récolterais', 'mon propre miel.', '« Si j\'avais » est à l\'imparfait : c\'est imaginé, donc conditionnel. Avec « je », la terminaison est -rais.'),
+    D('c6-ani-402', 4, T, 'Je', 'récolter', 'récolterais', 'mon propre miel si j\'avais une ruche au fond du jardin.', 'La condition « si j\'avais » vient après le verbe : c\'est imaginé, donc conditionnel. Avec « je » : -rais.'),
     D('c6-ani-403', 4, T, 'Demain, c\'est promis, je', 'nettoyer', 'nettoierai', 'la cage, et mon hamster sera content.', '« Demain, c\'est promis » et « sera » annoncent un futur certain. Le y devient i, et « je » prend -rai : nettoierai.'),
-    D('c6-ani-404', 4, T, 'Si je vivais au bord de la mer, je', 'regarder', 'regarderais', 'les phoques sur la plage.', '« Si je vivais » est à l\'imparfait : la suite est au conditionnel. Avec « je », la terminaison est -rais, avec un s.'),
+    D('c6-ani-404', 4, T, 'Hier, j\'ai promis au soigneur que je', 'revenir', 'reviendrais', 'nourrir les phoques.', 'La phrase est au passé (« j\'ai promis ») : le futur vu du passé se met au conditionnel, je reviendrais, avec un s.'),
     D('c6-ani-405', 4, T, 'Lorsque je serai soigneur, je', 'laver', 'laverai', 'les éléphants chaque matin.', '« Lorsque je serai » est au futur : c\'est un projet certain. Futur avec « je » : -rai, sans s, je laverai.'),
-    D('c6-ani-406', 4, T, 'Si je trouvais un oisillon tombé du nid, je l\'', 'apporter', 'apporterais', 'au centre de soins.', '« Si je trouvais » est à l\'imparfait : c\'est imaginé, donc conditionnel. Avec « je », la terminaison est -rais.'),
+    D('c6-ani-406', 4, T, 'Si demain je trouvais un oisillon tombé du nid, je l\'', 'apporter', 'apporterais', 'aussitôt au centre de soins.', '« Demain » fait penser au futur, mais « si je trouvais » est à l\'imparfait : c\'est imaginé, donc conditionnel, -rais.'),
     D('c6-ani-407', 4, T, 'Dès que les cigognes reviendront, j\'', 'aller', 'irai', 'les observer au bord du marais.', '« Dès que les cigognes reviendront » est au futur : c\'est sûr. Futur d\'« aller » avec « je » : irai, sans s.'),
     D('c6-ani-408', 4, T, 'Si j\'étais un castor, je', 'construire', 'construirais', 'une hutte au milieu de la rivière.', '« Si j\'étais » est à l\'imparfait : conditionnel. Infinitif sans son e, puis -rais : je construirais.'),
     D('c6-ani-409', 4, T, 'L\'été prochain, quand nous serons en Camargue, je', 'photographier', 'photographierai', 'les chevaux blancs.', '« L\'été prochain » et « quand nous serons » annoncent un futur certain. Avec « je », le futur finit par -rai.'),
-    D('c6-ani-410', 4, T, 'Si je savais imiter les oiseaux, je', 'parler', 'parlerais', 'avec les mésanges du jardin.', '« Si je savais » est à l\'imparfait : c\'est imaginé, donc conditionnel. Avec « je », la terminaison est -rais.')
+    D('c6-ani-410', 4, T, 'Je', 'vouloir', 'voudrais', 'bien caresser votre chien, madame : est-ce possible ?', 'Pas de « si » ici : c\'est une demande polie, qui se met au conditionnel. « Vouloir » a le radical voudr- : je voudrais.')
   ]);
 
   LettresBank.add('conj-7', [
@@ -140,7 +140,7 @@
     O('c7-ani-306', 3, T, '', 'être', 'Soyez', 'gentils avec les poneys, les enfants.', 'On parle aux enfants : impératif avec « vous ». « Être » fait soyez, sans i après le y.'),
     O('c7-ani-307', 3, T, '', 'dire', 'Dis', 'bonjour au perroquet, Lou, il va te répondre !', 'On parle à Lou : impératif avec « tu ». « Dire » n\'est pas en -er : il garde son s, dis.'),
     O('c7-ani-308', 3, T, '', 'avoir', 'Aie', 'toujours de l\'eau fraîche pour ton lapin, Tom.', 'On parle à Tom (« ton lapin ») : impératif avec « tu ». « Avoir » est irrégulier : aie, sans s.'),
-    O('c7-ani-309', 3, T, 'Pour voir le blaireau ce soir,', 'attendre', 'attendez', 'sans bouger près du terrier, les amis.', 'On parle à plusieurs amis : impératif avec « vous ». « Attendre » prend -ez : attendez.'),
+    O('c7-ani-309', 3, T, '', 'savoir', 'Sachez', 'que le hérisson mange des limaces, les enfants : c\'est l\'ami du jardinier !', 'On parle aux enfants : impératif avec « vous ». « Savoir » est irrégulier : sachez, et non « savez ».'),
     O('c7-ani-310', 3, T, '', 'faire', 'Faisons', 'ensemble un hôtel à insectes pour le jardin.', '« Ensemble » : on s\'inclut dans le groupe. Impératif de « faire » avec « nous » : faisons.'),
 
     // Palier 4 : saisie, pièges : vas-y, donnes-en, prends-en, -vrir, -ir comme -er, appeler, jeter
@@ -152,7 +152,7 @@
     O('c7-ani-406', 4, T, '', 'jeter', 'Jette', 'des graines aux poules, Zoé, elles ont faim !', 'On parle à Zoé : impératif avec « tu ». « Jeter » double son t devant le e muet : jette, sans s.'),
     O('c7-ani-407', 4, T, '', 'cueillir', 'Cueille', 'du trèfle pour les lapins, Arthur.', 'Impératif avec « tu ». « Cueillir » se conjugue comme un verbe en -er (tu cueilles) : pas de s, cueille.'),
     O('c7-ani-408', 4, T, '', 'acheter', 'Achetons', 'ensemble un nichoir pour les mésanges du jardin.', '« Ensemble » : impératif avec « nous ». Pas d\'accent grave ici : la syllabe -tons n\'a pas de e muet, achetons.'),
-    O('c7-ani-409', 4, T, '', 'envoyer', 'Envoyez', 'vos photos d\'oiseaux au concours du parc naturel, les enfants.', 'On parle aux enfants (« vos photos ») : impératif avec « vous ». Devant -ez, le y reste : envoyez.'),
+    O('c7-ani-409', 4, T, '', 'vouloir', 'Veuillez', 'ne pas donner de pain aux canards du parc, s\'il vous plaît.', 'Demande polie avec « vous ». « Vouloir » a un impératif particulier, tiré de « veuill- » : veuillez, et non « voulez ».'),
     O('c7-ani-410', 4, T, 'Il reste du foin dans la grange :', 'prendre', 'prends', '-en une botte pour les chevaux, Hugo.', 'Impératif avec « tu » : « prendre » a déjà un s, prends. Devant « en », on garde ce s : prends-en.')
   ]);
 
@@ -194,13 +194,13 @@
     S('c8-ani-310', 3, T, 'Soudain, les biches', 'disparaître', 'disparurent', 'dans les hautes fougères.', '« Soudain » annonce une action brève : passé simple. « Disparaître » avec « elles » fait disparurent.'),
 
     // Palier 4 : saisie, venir, tenir, être, avoir, faire
-    S('c8-ani-401', 4, T, 'Ce jour-là, le vétérinaire', 'venir', 'vint', 'examiner les nouveaux agneaux.', '« Ce jour-là » : action terminée, passé simple. « Venir » avec « il » fait vint, en -int.'),
+    S('c8-ani-401', 4, T, 'Au petit matin, dans la paille de l\'étable,', 'naître', 'naquit', 'un veau tout tacheté.', 'Le sujet « un veau » est placé après le verbe. « Naître » est très irrégulier au passé simple : il naquit.'),
     S('c8-ani-402', 4, T, 'Tout à coup, les hirondelles', 'revenir', 'revinrent', 'et se posèrent sur le fil.', '« Se posèrent » est au passé simple, ce verbe aussi. « Revenir » est comme « venir » : elles revinrent.'),
     S('c8-ani-403', 4, T, 'Alors la petite fille', 'tenir', 'tint', 'le lapin contre elle et le caressa.', '« Alors » et « caressa » montrent le passé simple. « Tenir » avec « elle » fait tint, comme « vint ».'),
-    S('c8-ani-404', 4, T, 'Ce printemps-là, la chatte', 'avoir', 'eut', 'cinq chatons tout ronds.', '« Ce printemps-là » : un moment précis et terminé, passé simple. « Avoir » avec « elle » fait eut.'),
+    S('c8-ani-404', 4, T, 'Ce printemps-là, la chatte de la ferme, cachée au fond du grenier,', 'avoir', 'eut', 'cinq chatons tout ronds.', 'Le sujet « la chatte » est loin du verbe. « Avoir » au passé simple avec « elle » fait eut, sans accent circonflexe.'),
     S('c8-ani-405', 4, T, 'Soudain, nous', 'être', 'fûmes', 'entourés de papillons multicolores.', '« Soudain » annonce une action brève : passé simple. « Être » avec « nous » fait fûmes, avec un û.'),
-    S('c8-ani-406', 4, T, 'Ce jour-là, les castors', 'faire', 'firent', 'un barrage solide sur la rivière.', '« Ce jour-là » annonce une action terminée : passé simple. « Faire » avec « ils » fait firent, en -irent.'),
-    S('c8-ani-407', 4, T, 'Alors je', 'faire', 'fis', 'un dessin du martin-pêcheur posé sur sa branche.', '« Alors » lance une action du récit : passé simple. « Faire » avec « je » fait fis, en -is.'),
+    S('c8-ani-406', 4, T, 'Ce jour-là, les castors, à force de patience,', 'construire', 'construisirent', 'un barrage solide sur la rivière.', '« Construire » prend le radical construis- au passé simple : avec « ils », construisirent, en -irent.'),
+    S('c8-ani-407', 4, T, 'Ce soir-là, j\'', 'accueillir', 'accueillis', 'un hérisson blessé dans un carton garni de paille.', 'Au présent, « accueillir » ressemble à un verbe en -er (j\'accueille), mais au passé simple il fait -is : j\'accueillis.'),
     S('c8-ani-408', 4, T, 'Tout à coup, les élèves', 'avoir', 'eurent', 'une surprise : un hérisson traversait la cour.', '« Tout à coup » annonce une action brève : passé simple. « Avoir » avec « ils » fait eurent, en -urent.'),
     S('c8-ani-409', 4, T, 'Ce matin-là, le soigneur', 'être', 'fut', 'ravi : le bébé girafe tenait debout.', '« Ce matin-là » : un moment précis et terminé, passé simple. « Être » avec « il » fait fut, en -ut.', { variants: ['était'] }),
     S('c8-ani-410', 4, T, 'Ce jour-là, les randonneurs', 'parvenir', 'parvinrent', 'jusqu\'au lac des flamants roses.', '« Ce jour-là » : action terminée, passé simple. « Parvenir » est comme « venir » : ils parvinrent.')

@@ -35,13 +35,13 @@
     S('u5-esp-301', 3, T, 'La', 'distan…e', 'distance', 'entre la Terre et la Lune est immense.', 'Devant le e, le c fait « s » : la distance. Les noms en -ance s\'écrivent souvent avec c, comme la chance.'),
     S('u5-esp-302', 3, T, 'Ce télescope a été', 'con…u', 'conçu', 'pour voir des galaxies lointaines.', 'Devant le u, le c ferait « k ». La cédille garde le son « s » : conçu, comme reçu.'),
     S('u5-esp-303', 3, T, 'Ce matin, nous', 'commen…ons', 'commençons', 'notre carnet d\'observation du ciel.', 'Devant le o, le c ferait « k ». La cédille garde le son « s » de commencer : nous commençons.'),
-    S('u5-esp-304', 3, T, 'Une', 'gro…e', 'grosse', 'comète passe près du Soleil.', 'Entre o et e, il faut ss pour entendre « s ». Avec un seul s, on lirait « groze ».'),
-    S('u5-esp-305', 3, T, 'L\'astronaute répare la station avec sa', 'trou…e', 'trousse', 'à outils.', 'Entre ou et e, on double le s pour entendre « s ». Un seul s ferait « trouze ».'),
-    S('u5-esp-306', 3, T, 'Le', 'ti…u', 'tissu', 'de la combinaison protège du froid.', 'Entre i et u, il faut deux s pour entendre « s ». Avec un seul s, on lirait « tizu ».'),
-    S('u5-esp-307', 3, T, 'Dans la fusée, les astronautes restent', 'a…is', 'assis', 'pendant le décollage.', 'Entre a et i, on double le s pour entendre « s » : assis. Le s de la fin, lui, ne se prononce pas.'),
+    S('u5-esp-304', 3, T, 'Loin derrière Neptune, les astronomes ont repéré une comète d\'une taille', 'colo…ale', 'colossale', '.', 'Entre o et a, il faut ss pour entendre « s » : colossale, comme un colosse. Avec un seul s, on lirait « colozale ».'),
+    S('u5-esp-305', 3, T, 'Pour réparer la station, l\'astronaute emporte tout le matériel', 'néce…aire', 'nécessaire', '.', 'Deux sons « s » à combiner : le premier s\'écrit c devant le e, le second ss entre e et ai : nécessaire.'),
+    S('u5-esp-306', 3, T, 'Avant chaque sortie, l\'astronaute vérifie que sa', 'combinai…on', 'combinaison', 'est bien étanche.', 'Entre ai et o, un seul s chante « z » : combinaison, comme la maison. Avec ss, on lirait « combinaisson ».'),
+    S('u5-esp-307', 3, T, 'Pendant toute la nuit, les techniciens remplissent les', 'ré…ervoirs', 'réservoirs', 'de la fusée.', 'Entre é et e, un seul s chante « z » : un réservoir, comme une réserve. Avec ss, on entendrait « s ».'),
     S('u5-esp-308', 3, T, 'La lumière de cette étoile est très', 'inten…e', 'intense', '.', 'Après une consonne (ici n), un seul s suffit pour faire « s » : intense, comme une danse.'),
     S('u5-esp-309', 3, T, 'Le pilote suit un calcul', 'pré…is', 'précis', 'pour se poser sur la Lune.', 'Devant le i, le c chante « s » sans cédille : précis. Au féminin, on garde le c : précise.'),
-    S('u5-esp-310', 3, T, 'Les astronautes rangent leurs', 'boi…ons', 'boissons', 'dans de petites poches.', 'Entre oi et o, il faut ss pour entendre « s ». Avec un seul s, on lirait « boizon ».'),
+    S('u5-esp-310', 3, T, 'Sur Mars, une tempête de sable', 'effa…ait', 'effaçait', 'peu à peu les traces du robot.', 'Devant le a, le c ferait « k ». La cédille garde le son « s » du verbe effacer : elle effaçait.'),
 
     // Palier 4 : pièges (désert / dessert, base / basse, un seul s après une consonne)
     S('u5-esp-401', 4, T, 'Mars ressemble à un grand', 'dé…ert', 'désert', 'rouge et sec.', 'Piège ! Ici, on entend « z » : un désert, sans eau. Avec ss, le « dessert » se mange à la fin du repas.'),
@@ -49,10 +49,10 @@
     S('u5-esp-403', 4, T, 'La station tourne sur une orbite', 'ba…e', 'basse', 'autour de la Terre.', 'Piège ! On entend « s » : une orbite basse, avec ss. Avec un seul s, on lirait « base ».'),
     S('u5-esp-404', 4, T, 'Pour mieux voir, nous', 'ob…ervons', 'observons', 'Jupiter avec des jumelles.', 'Piège ! Après la consonne b, un seul s suffit pour faire « s » : observer. On ne double pas le s.'),
     S('u5-esp-405', 4, T, 'Chaque', 'per…onne', 'personne', 'du club regarde la pluie d\'étoiles filantes.', 'Piège ! Après le r, un seul s suffit pour faire « s » : personne. On ne double le s qu\'entre deux voyelles.'),
-    S('u5-esp-406', 4, T, 'La', 'fa…ade', 'façade', 'de l\'observatoire brille sous la Lune.', 'Piège ! Devant le a, le c ferait « k » : « facade ». La cédille lui garde le son « s ».'),
+    S('u5-esp-406', 4, T, 'Cette nuit-là, au-dessus des montagnes enneigées, nous', 'aper…ûmes', 'aperçûmes', 'une étoile filante.', 'Piège ! Même dans ce passé simple rare, le verbe apercevoir garde son son « s » : devant le û, il faut la cédille, nous aperçûmes.'),
     S('u5-esp-407', 4, T, 'Le retour des astronautes est une belle', 'réu…ite', 'réussite', '.', 'Piège ! Entre u et i, il faut ss pour entendre « s ». Pense à « réussir », qui a déjà deux s.'),
-    S('u5-esp-408', 4, T, 'Les étoiles semblent', 'dan…er', 'danser', 'dans le ciel d\'été.', 'Piège ! Après le n, un seul s fait déjà « s » : danser. Doubler le s serait une faute.'),
-    S('u5-esp-409', 4, T, 'Ce soir, le', '…iel', 'ciel', 'est si clair qu\'on voit la Voie lactée.', 'Piège ! Devant le i, le son « s » s\'écrit ici c : le ciel. Pense à « céleste », qui commence aussi par c.'),
+    S('u5-esp-408', 4, T, 'En', 'ape…anteur', 'apesanteur', ', les gouttes d\'eau flottent comme de petites billes.', 'Piège ! Malgré le a- du début, on entend « z » entre e et a : un seul s, apesanteur, comme pesanteur.'),
+    S('u5-esp-409', 4, T, 'Une forme de vie minuscule sur Mars ? Pour certains savants, c\'est', 'vrai…emblable', 'vraisemblable', '.', 'Piège ! Entre deux voyelles, on entend pourtant « s » : le mot est formé de vrai + semblable et garde le s unique de « semblable ».'),
     S('u5-esp-410', 4, T, 'Les savants', 'pla…ent', 'placent', 'le télescope tout en haut de la montagne.', 'Piège ! Devant le e, le c chante déjà « s » : ils placent. La cédille ne sert que devant a, o, u : nous plaçons.')
   ]);
 
@@ -84,26 +84,26 @@
     // Palier 3 : saisie, e ou u à glisser
     G('u6-esp-301', 3, T, 'Une', '…irlande', 'guirlande', 'd\'étoiles brille au-dessus de l\'observatoire.', 'Le u garde le g dur devant le i : une guirlande. Sans lui, on lirait « jirlande ».'),
     G('u6-esp-302', 3, T, 'Le Soleil se couche : le ciel devient', 'oran…e', 'orange', '.', 'Devant le e, le g est doux comme un j : orange. Pense à « orangé », qui garde le g.'),
-    G('u6-esp-303', 3, T, 'L\'astronaute boit dans sa', '…ourde', 'gourde', 'avant la sortie.', 'Devant le o, le g est dur : une gourde. Le u n\'est utile que devant e ou i.'),
+    G('u6-esp-303', 3, T, 'Sur sa carte, le pilote note la latitude et la', 'lon…itude', 'longitude', 'du point d\'atterrissage.', 'Devant le i, le g est doux comme un j : longitude. On écrit g, et non j, comme dans « gigantesque ».'),
     G('u6-esp-304', 3, T, 'Depuis la cabine, nous', 'diri…ons', 'dirigeons', 'la fusée vers la Lune.', 'Pour garder le g doux devant le o, on glisse un e : nous dirigeons, comme nous mangeons.'),
     G('u6-esp-305', 3, T, 'Hier, l\'astronaute', 'ran…ait', 'rangeait', 'ses outils dans un tiroir.', 'Devant le a, on glisse un e pour garder le g doux : il rangeait, du verbe ranger.'),
     G('u6-esp-306', 3, T, 'La sonde', 'plon…ait', 'plongeait', 'doucement vers Jupiter.', 'Pour garder le son « j » devant le a, on ajoute un e : elle plongeait, du verbe plonger.'),
-    G('u6-esp-307', 3, T, 'La fusée prend un', 'vira…e', 'virage', 'au-dessus de l\'océan.', 'Devant le e, le g chante « j » : un virage. Pense aux autres noms en -age, comme un nuage.'),
-    G('u6-esp-308', 3, T, 'Le ballon-sonde', '…onfle', 'gonfle', 'en montant dans le ciel.', 'Devant le o, le g est dur : il gonfle. Le u n\'est utile que devant e ou i.'),
+    G('u6-esp-307', 3, T, 'Pendant les longs mois de la mission, les astronautes', 'parta…aient', 'partageaient', 'tous leurs repas.', 'Devant le a, on glisse un e pour garder le g doux : ils partageaient, du verbe partager.'),
+    G('u6-esp-308', 3, T, 'Dans la station, une machine fabrique l\'', 'oxy…ène', 'oxygène', 'que respirent les astronautes.', 'Devant le è, le g est doux comme un j : l\'oxygène. Ce son s\'écrit g, et non j, dans ce mot savant.'),
     G('u6-esp-309', 3, T, 'L\'astronaute, un peu', 'fati…é', 'fatigué', ', s\'endort dans son sac de couchage.', 'Sans u, on lirait « fatijé ». Le u garde le g dur devant le é : fatigué.'),
-    G('u6-esp-310', 3, T, 'La Lune se lève à', '…auche', 'gauche', 'du clocher.', 'Devant le a, le g est dur : à gauche. On n\'ajoute pas de u devant a, o ou u.'),
+    G('u6-esp-310', 3, T, 'Soudain, une comète à la longue chevelure', 'sur…issait', 'surgissait', 'derrière la Lune.', 'Devant le i, le g est doux comme un j : elle surgissait, du verbe surgir. Aucun e n\'est à glisser devant i.'),
 
     // Palier 4 : pièges (u muet mais indispensable, e glissé, g déjà dur)
     G('u6-esp-401', 4, T, 'Pour la mission, les astronautes préparent leurs', 'baga…es', 'bagages', '.', 'Piège ! Le premier g est dur devant a, le second doux devant e : des bagages. Aucun u n\'est utile.'),
     G('u6-esp-402', 4, T, 'Nous', 'chan…ons', 'changeons', 'de place pour mieux voir la Lune.', 'Piège ! Devant le o, il faut un e pour garder le g doux : nous changeons. Sinon, on lirait « changon ».'),
     G('u6-esp-403', 4, T, 'La', 'navi…ation', 'navigation', 'de la fusée est réglée par ordinateur.', 'Piège ! Devant le a, le g est dur sans u : navigation. Le u de « naviguer » disparaît ici.'),
-    G('u6-esp-404', 4, T, 'Une', 'fi…ure', 'figure', 'géante se dessine avec les étoiles.', 'Piège ! Devant le u, le g est déjà dur : une figure. On n\'ajoute pas un deuxième u.'),
+    G('u6-esp-404', 4, T, 'Près de l\'aimant de la cabine, l\'', 'ai…ille', 'aiguille', 'de la boussole s\'affole.', 'Piège ! Dans aiguille, le u se prononce (ai-gu-ille) : il garde le g dur devant le i et s\'écrit, même s\'il semble se fondre dans le son.'),
     G('u6-esp-405', 4, T, 'Une fusée', 'ar…entée', 'argentée', 'brille au soleil.', 'Piège ! On entend « j », mais devant le e, c\'est un g : argentée, comme l\'argent.'),
     G('u6-esp-406', 4, T, 'Les savants découvrent une planète', 'étran…e', 'étrange', '.', 'Piège ! Devant le e, le son « j » s\'écrit g : étrange. Pense à « étrangeté », qui garde le g.'),
     G('u6-esp-407', 4, T, 'Dans la station, rien ne', 'bou…ait', 'bougeait', 'pendant la nuit.', 'Piège ! Devant le a, on glisse un e pour garder le son « j » : il bougeait, du verbe bouger.'),
-    G('u6-esp-408', 4, T, 'La fusée', '…rimpe', 'grimpe', 'tout droit vers le ciel.', 'Piège ! Devant le r, le g est dur, comme devant a, o et u : elle grimpe. Le u ne sert à rien ici.'),
+    G('u6-esp-408', 4, T, 'Comme les marins d\'autrefois, nous', 'navi…ons', 'naviguons', 'en nous repérant aux étoiles.', 'Piège ! Devant le o, le g serait dur même sans u, mais le verbe naviguer garde son u à toutes ses formes : nous naviguons. Le nom navigation, lui, n\'en a pas.'),
     G('u6-esp-409', 4, T, 'Le pilote porte une', 'ba…e', 'bague', 'en forme d\'étoile.', 'Piège ! On n\'entend pas le u, mais il est indispensable : sans lui, on lirait « baje ».'),
-    G('u6-esp-410', 4, T, 'Sur la Lune, l\'astronaute se sent très', 'lé…er', 'léger', '.', 'Piège ! Devant le e, le g chante « j » : léger. Pense à « légèreté », qui garde aussi le g.')
+    G('u6-esp-410', 4, T, 'L\'entraînement des futurs astronautes, avec ses longues séances de course, est très', 'fati…ant', 'fatigant', '.', 'Piège ! L\'adjectif s\'écrit sans u : un entraînement fatigant. Avec un u, « fatiguant » est une forme du verbe : en se fatiguant.')
   ]);
 
   LettresBank.add('us-7', [
@@ -136,10 +136,10 @@
     H('u7-esp-302', 3, T, 'Cette sortie dans l\'espace est un exploit', 'te…nique', 'technique', '.', 'Le ch se prononce « k » : technique. Pense à « technologie », de la même famille.'),
     H('u7-esp-303', 3, T, 'Les savants proposent une', 'h…pothèse', 'hypothèse', 'sur l\'origine de la Lune.', 'Le son « i » s\'écrit y, et le h du début ne s\'entend pas : hypothèse. C\'est un mot savant venu du grec.'),
     H('u7-esp-304', 3, T, 'Les astronomes nomment certaines étoiles avec l\'', 'al…abet', 'alphabet', 'grec.', 'Le ph se prononce « f » : alphabet. Ce mot vient des deux premières lettres grecques, alpha et bêta.'),
-    H('u7-esp-305', 3, T, 'Un jour, la Lune aura peut-être des', '…abitants', 'habitants', '.', 'Le h du début ne se prononce pas : des habitants. Pense à « habiter » et à « habitation ».'),
+    H('u7-esp-305', 3, T, 'Pendant les longues missions, un', 'ps…chologue', 'psychologue', 'aide les astronautes à garder le moral.', 'Le son « i » s\'écrit y, et ch se prononce « k » : psychologue. Pense à « psychologie », de la même famille.'),
     H('u7-esp-306', 3, T, 'Nous étudions la', 'géogra…ie', 'géographie', 'de Mars, avec ses volcans et ses vallées.', 'Le ph se prononce « f » : géographie. Pense à « géographe », de la même famille, qui garde le ph.'),
     H('u7-esp-307', 3, T, 'Chaque planète tourne autour du Soleil à son propre', 'r…thme', 'rythme', '.', 'Le y fait « i » et le th fait « t » : rythme. Pense à « rythmique », de la même famille.'),
-    H('u7-esp-308', 3, T, 'Le', '…ème', 'thème', 'de notre exposition est la conquête de l\'espace.', 'Le th se prononce « t » : un thème. C\'est un mot savant, comme thermomètre, à mémoriser.'),
+    H('u7-esp-308', 3, T, 'Vue depuis la Lune, la Terre ressemble à une', 's…ère', 'sphère', 'bleue suspendue dans le noir.', 'Le ph se prononce « f » : une sphère. On le retrouve à la fin d\'atmosphère, de la même famille.'),
     H('u7-esp-309', 3, T, 'Les trous noirs gardent encore bien des', 'm…stères', 'mystères', '.', 'Le son « i » s\'écrit y : un mystère. Pense à « mystérieux », qui garde aussi le y.'),
     H('u7-esp-310', 3, T, 'La', '…ysique', 'physique', 'explique pourquoi les planètes tournent.', 'Le ph se prononce « f » : la physique. Pense à « physicien », le savant qui l\'étudie.'),
 
@@ -151,7 +151,7 @@
     H('u7-esp-405', 4, T, 'Les élèves écoutent l\'astronome dans un grand', 'am…ithéâtre', 'amphithéâtre', '.', 'Piège ! Deux lettres savantes : ph se prononce « f » et th « t ». Amphithéâtre se termine comme théâtre.'),
     H('u7-esp-406', 4, T, 'L\'', '…ôtesse', 'hôtesse', 'nous accueille au planétarium.', 'Piège ! Le h du début ne s\'entend pas : l\'hôtesse. Il s\'écrit, comme dans « hôtel », de la même famille.'),
     H('u7-esp-407', 4, T, 'Pour les Grecs anciens, au début du monde, tout était un grand', '…aos', 'chaos', '.', 'Piège ! Ici, ch se prononce « k » : le chaos. Pense à « chaotique », de la même famille.'),
-    H('u7-esp-408', 4, T, 'Chaque jour, l\'astronaute fait de la', 'g…mnastique', 'gymnastique', '.', 'Piège ! Le son « i » s\'écrit y : gymnastique. Pense à « gymnase », de la même famille.'),
+    H('u7-esp-408', 4, T, 'Dans la station, où chaque goutte d\'eau est recyclée, l\'', '…giène', 'hygiène', 'demande beaucoup de soin.', 'Piège ! Deux lettres savantes au début : un h qu\'on n\'entend pas et un y qui fait « i » : l\'hygiène.'),
     H('u7-esp-409', 4, T, 'Les savants ont une', 'mé…ode', 'méthode', 'pour peser les planètes.', 'Piège ! On entend « t », mais on écrit th : une méthode. C\'est un mot savant à mémoriser.'),
     H('u7-esp-410', 4, T, 'Les astronautes rentrent sur Terre en', 'triom…e', 'triomphe', '.', 'Piège ! On entend « f », mais on écrit ph : un triomphe. Pense à « triompher », de la même famille.')
   ]);
@@ -185,12 +185,12 @@
     N('u8-esp-301', 3, T, 'Le Soleil brille grâce à la', 'fu…', 'fusion', 'de minuscules atomes.', 'On entend « zion » : c\'est -sion avec un seul s. Pense au verbe « fusionner ».'),
     N('u8-esp-302', 3, T, 'La fusée avance grâce à la', 'propul…', 'propulsion', 'de ses moteurs.', 'Après le l, on écrit -sion : propulsion. Pense au verbe « propulser », avec un seul s.'),
     N('u8-esp-303', 3, T, 'C\'est une', 'occa…', 'occasion', 'unique de voir passer la comète.', 'On entend « zion » : c\'est -sion avec un seul s. Pense à « occasionnel », qui garde un seul s.'),
-    N('u8-esp-304', 3, T, 'La', 'révolu…', 'révolution', 'de la Terre autour du Soleil dure un an.', '-tion est la fin la plus fréquente : révolution. Ici, le t se prononce « s ».'),
+    N('u8-esp-304', 3, T, 'Une supernova est l\'', 'explo…', 'explosion', 'gigantesque d\'une étoile en fin de vie.', 'On entend « zion » : c\'est -sion avec un seul s. Pense au verbe « exploser », qui s\'écrit aussi avec un seul s.'),
     N('u8-esp-305', 3, T, 'Une', 'érup…', 'éruption', 'de volcan a lieu sur Io, une lune de Jupiter.', '-tion est la fin la plus courante : éruption. Pense à « éruptif », qui garde le t.'),
-    N('u8-esp-306', 3, T, 'L\'astronaute nous raconte ses', 'émo…s', 'émotions', 'devant la Terre.', '-tion est la fin la plus fréquente : émotion. Au pluriel, on ajoute un s : des émotions.'),
+    N('u8-esp-306', 3, T, 'Après des années de mesures, les chercheurs tirent une', 'conclu…', 'conclusion', 'prudente sur l\'eau de Mars.', 'On entend « zion » : c\'est -sion avec un seul s. Pense à « inclusion », qui se termine de la même façon.'),
     N('u8-esp-307', 3, T, 'La station reçoit une nouvelle', 'ver…', 'version', 'de son logiciel.', 'Après le r, on trouve -sion : une version, comme une excursion.'),
     N('u8-esp-308', 3, T, 'Le centre de contrôle assure la', 'transmi…', 'transmission', 'des images.', 'Le verbe est « transmettre » : avec les verbes en -mettre, on écrit -ssion : transmission.'),
-    N('u8-esp-309', 3, T, 'La', 'conversa…', 'conversation', 'entre les astronautes est joyeuse.', '-tion est la fin la plus fréquente : conversation. Le t s\'y prononce « s », comme dans station.'),
+    N('u8-esp-309', 3, T, 'Grâce à leur', 'suspen…', 'suspension', 'souple, les roues du robot franchissent les cailloux martiens.', 'Pense au verbe « suspendre » : aucun t ne s\'y entend. On écrit -sion : suspension, comme « suspensif ».'),
     N('u8-esp-310', 3, T, 'Sur la Lune, les astronautes font une', 'démonstra…', 'démonstration', 'de saut en hauteur.', 'Pense au mot « démonstrateur » : il contient un t. On écrit donc -tion : démonstration.'),
 
     // Palier 4 : pièges (noms en -ssion à retenir, verbes en -mettre, -sion après r)
@@ -198,11 +198,11 @@
     N('u8-esp-402', 4, T, 'Le décollage laisse une forte', 'impre…', 'impression', 'aux élèves.', 'Piège ! C\'est un nom courant en -ssion : impression. Pense au verbe « impressionner », avec ss.'),
     N('u8-esp-403', 4, T, 'Près de l\'horizon, la Lune paraît plus grosse : c\'est une', 'illu…', 'illusion', '.', 'Piège ! On entend « zion » : c\'est donc -sion, avec un seul s. Pense à « illusionniste ».'),
     N('u8-esp-404', 4, T, 'L\'', 'admi…', 'admission', 'à l\'école des astronautes demande beaucoup de travail.', 'Piège ! Le verbe « admettre » contient un t, mais c\'est un verbe en -mettre : on écrit donc -ssion.'),
-    N('u8-esp-405', 4, T, 'Mon frère a une', 'collec…', 'collection', 'de photos de planètes.', 'Piège ! Pense à « collecte » : il y a un t, donc -tion. On n\'écrit ni -xion ni -ksion.'),
+    N('u8-esp-405', 4, T, 'Ce schéma en couleurs facilite la', 'compréhen…', 'compréhension', 'des phases de la Lune.', 'Piège ! Après le n, on pourrait attendre -tion comme dans invention, mais on écrit -sion : compréhension, comme « compréhensible ».'),
     N('u8-esp-406', 4, T, 'Pour Léa, astronaute est une', 'profe…', 'profession', 'passionnante.', 'Piège ! On entend « sion » : profession s\'écrit avec ss, comme « professeur », de la même famille.'),
-    N('u8-esp-407', 4, T, 'L\'', 'accéléra…', 'accélération', 'colle les astronautes à leur siège.', 'Piège ! Ce mot est long, mais sa fin est la plus courante : -tion. Pense à « accélérateur », avec un t.'),
+    N('u8-esp-407', 4, T, 'Cette année-là, une', 'succe…', 'succession', 'd\'éclipses a ravi les astronomes amateurs.', 'Piège ! On entend « sion » après le e : succession s\'écrit avec ss, comme « successeur », de la même famille.'),
     N('u8-esp-408', 4, T, 'Avant le départ, nous faisons une', 'révi…', 'révision', 'de tout le matériel.', 'Piège ! On entend « zion » : c\'est -sion avec un seul s. Pense au verbe « réviser ».'),
     N('u8-esp-409', 4, T, 'Sur le visage de l\'astronaute, on lit une', 'expre…', 'expression', 'de joie.', 'Piège ! Expression s\'écrit avec ss, comme impression. Pense à « expressif », de la même famille.'),
-    N('u8-esp-410', 4, T, 'Les astronautes sont en parfaite', 'condi…', 'condition', 'pour partir.', 'Piège ! On pourrait hésiter avec -ssion, mais condition finit par -tion, la fin la plus fréquente.')
+    N('u8-esp-410', 4, T, 'Portée par ses puissants moteurs, l\'', 'ascen…', 'ascension', 'de la fusée ne dure que quelques minutes.', 'Piège ! Après le n, on écrit ici -sion : ascension, comme « ascenseur », qui garde le s. Rien à voir avec attention ou invention.')
   ]);
 })();

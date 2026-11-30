@@ -34,14 +34,14 @@
     // Palier 3 : saisie, tous les cas mêlés
     S('u5-inv-301', 3, T, 'Après vingt essais, l\'ingénieure finit par', 'réu…ir', 'réussir', 'son expérience.', 'On entend « s » entre deux voyelles : il faut deux s. Réussite, même famille, toujours avec ss.'),
     S('u5-inv-302', 3, T, 'Le robot nettoie toute la', 'surfa…e', 'surface', 'du panneau solaire.', 'Le c fait « s » devant e, i, y : une surface. Devant le e final, le c n\'a pas besoin de cédille.'),
-    S('u5-inv-303', 3, T, 'Ce robot', 'ma…on', 'maçon', 'pose les briques une par une.', 'Devant le o, le c prend une cédille pour faire « s » : un maçon. Sans elle, on lirait « makon ».'),
+    S('u5-inv-303', 3, T, 'Au bout de son long fil, ce drone de pêche descend un', 'hame…on', 'hameçon', 'sans abîmer le poisson.', 'Devant le o, le c prend une cédille pour faire « s » : un hameçon. Sans elle, on lirait « hamekon ».'),
     S('u5-inv-304', 3, T, 'Ce jouet saute très haut grâce à un', 're…ort', 'ressort', 'caché.', 'On entend « s » entre deux voyelles : il faut deux s. Avec un seul s, on lirait « rezor ».'),
-    S('u5-inv-305', 3, T, 'Le phonographe d\'Edison pouvait rejouer de la', 'mu…ique', 'musique', '.', 'On entend « z » entre deux voyelles : un seul s suffit. Musicien, musical, même famille.'),
+    S('u5-inv-305', 3, T, 'Devant un obstacle imprévu, le robot n\'', 'hé…ite', 'hésite', 'jamais longtemps avant de changer de route.', 'On entend « z » entre deux voyelles : un seul s suffit. Hésitation, même famille, avec le même s.'),
     S('u5-inv-306', 3, T, 'À l\'usine, les robots', 'a…emblent', 'assemblent', 'les pièces des voitures.', 'On entend « s » entre deux voyelles : on double le s. Avec un seul s, on lirait « a-zemblent ».'),
     S('u5-inv-307', 3, T, 'Douglas Engelbart a inventé la', 'sou…is', 'souris', 'de l\'ordinateur.', 'On entend « z » entre deux voyelles : un seul s, comme dans « une rose ». Avec deux s, on dirait « sous-ri ».'),
-    S('u5-inv-308', 3, T, 'Le papier d\'aluminium est une feuille très', 'min…e', 'mince', '.', 'Le c fait « s » devant e, i, y : mince. Après une consonne, un c suffit, sans cédille devant le e.'),
+    S('u5-inv-308', 3, T, 'Malgré sa très faible', 'épai…eur', 'épaisseur', ', le papier d\'aluminium résiste bien à la chaleur du four.', 'On entend « s » entre deux voyelles : il faut deux s. Épais, épaisse, même famille. Avec un seul s, on lirait « épè-zeur ».'),
     S('u5-inv-309', 3, T, 'Sur l\'écran, on voit déjà un', 'aper…u', 'aperçu', 'du prototype.', 'Devant le u, le c prend une cédille pour faire « s » : un aperçu, comme un reçu.'),
-    S('u5-inv-310', 3, T, 'Avec le compas, Inès trace un', '…ercle', 'cercle', 'parfait.', 'Le c fait « s » devant e, i, y : un cercle. C\'est un mot à mémoriser, comme une cerise.'),
+    S('u5-inv-310', 3, T, 'Grâce au microscope, Inès distingue chaque', '…ellule', 'cellule', 'de la feuille d\'érable.', 'Le c fait « s » devant e, i, y : une cellule. Rien ne permet de deviner le c du début : c\'est un mot à mémoriser.'),
 
     // Palier 4 : pièges, une lettre de plus et le mot change de sens
     S('u5-inv-401', 4, T, 'L\'aéroglisseur flotte sur un', 'cou…in', 'coussin', 'd\'air.', 'On entend « s » : il faut deux s. Avec un seul s, on écrirait « cousin », un membre de la famille.'),
@@ -51,9 +51,9 @@
     S('u5-inv-405', 4, T, 'La machine tourne sur une', 'ba…e', 'base', 'solide en acier.', 'On entend « z » : un seul s. Avec deux s, on écrirait « basse », le contraire de haute.'),
     S('u5-inv-406', 4, T, 'Ce robot a été', 'con…u', 'conçu', 'par une équipe d\'élèves.', 'Devant le u, le c prend une cédille pour faire « s » : conçu. Sans elle, on lirait « conku ».'),
     S('u5-inv-407', 4, T, 'Nous', 'commen…ons', 'commençons', 'le montage du prototype.', 'Devant le o, le c prend une cédille pour garder le son « s » : nous commençons. Devant le e de « commencer », pas besoin de cédille.'),
-    S('u5-inv-408', 4, T, 'Le robot aspirateur avale toute la', 'pou…ière', 'poussière', 'du salon.', 'On entend « s » : il faut deux s, comme dans « pousser ». Avec un seul s, on lirait « pou-zière ».'),
-    S('u5-inv-409', 4, T, 'Nous', 'pla…ons', 'plaçons', 'les capteurs sous le robot.', 'Devant le o, le c prend une cédille pour faire « s » : nous plaçons. Pense à « une place ».'),
-    S('u5-inv-410', 4, T, 'Le caoutchouc sert à', 'i…oler', 'isoler', 'les fils électriques.', 'On entend « z » entre deux voyelles : un seul s suffit. Isolant, isolé, même famille.')
+    S('u5-inv-408', 4, T, 'Ce bateau-robot compte les', 'poi…ons', 'poissons', 'de la rivière sans jamais les déranger.', 'On entend « s » : il faut deux s. Avec un seul s, on écrirait « poisons », un tout autre mot.'),
+    S('u5-inv-409', 4, T, 'En 1957, une fusée soviétique', 'lan…a', 'lança', 'Spoutnik, le premier satellite artificiel.', 'Devant le a, le c prend une cédille pour garder le son « s » : elle lança. Au présent, « elle lance » n\'en a pas besoin, car le c est devant un e.'),
+    S('u5-inv-410', 4, T, 'Dans la boîte à outils du robot, chaque vis a sa propre', 'ca…e', 'case', '.', 'On entend « z » : un seul s. Avec deux s, on écrirait « casse », du verbe casser.')
   ]);
 
   LettresBank.add('us-6', [
@@ -61,10 +61,10 @@
     G('u6-inv-101', 1, T, 'La première voiture électrique sort du', 'gara…e', 'garage', '.', 'À la fin du mot, devant le e, le g est doux comme un j : un garage, comme un fromage.', ['garague', 'garaje', 'garagee']),
     G('u6-inv-102', 1, T, 'Avant l\'ampoule, on s\'éclairait à la', 'bou…ie', 'bougie', '.', 'Devant le i, le g est doux comme un j : une bougie, comme la girafe. Un simple g suffit.', ['bouguie', 'boujie', 'bougeie']),
     G('u6-inv-103', 1, T, 'La', '…itare', 'guitare', 'électrique est apparue dans les années 1930.', 'Devant le i, le g devient doux. Pour garder un g dur, on ajoute un u : une guitare, comme un guidon.', ['gitare', 'geitare', 'jitare']),
-    G('u6-inv-104', 1, T, 'Nous', 'voya…ons', 'voyageons', 'dans un train à grande vitesse.', 'Pour garder un g doux devant le o, on glisse un e : nous voyageons, comme nous mangeons.', ['voyagons', 'voyaguons', 'voyajons']),
+    G('u6-inv-104', 1, T, 'Le drone filme la', 'pla…e', 'plage', 'depuis le ciel.', 'À la fin du mot, devant le e, le g est doux comme un j : une plage, comme un garage.', ['plague', 'plaje', 'plagee']),
     G('u6-inv-105', 1, T, 'La locomotive tire un long', 'wa…on', 'wagon', 'rempli de charbon.', 'Devant le o, le g est dur sans aide : un wagon, comme un gâteau. On l\'écrit avec un simple g.', ['wagueon', 'wageon', 'wajon']),
     G('u6-inv-106', 1, T, 'L\'appareil photo garde chaque', 'ima…e', 'image', 'dans sa mémoire.', 'À la fin du mot, devant le e, le g est doux comme un j : une image. Imaginer, même famille.', ['imague', 'imaje', 'imagee']),
-    G('u6-inv-107', 1, T, 'Le', '…yroscope', 'gyroscope', 'aide le drone à garder son équilibre.', 'Devant le y, le g est doux comme un j, comme devant e ou i : un gyroscope. Un simple g suffit.', ['guyroscope', 'jyroscope', 'geyroscope']),
+    G('u6-inv-107', 1, T, 'Le cycliste porte un', '…ilet', 'gilet', 'qui brille la nuit.', 'Devant le i, le g est doux comme un j : un gilet, comme la girafe. Un simple g suffit.', ['guilet', 'jilet', 'geilet']),
     G('u6-inv-108', 1, T, 'Ce robot traducteur parle plus d\'une', 'lan…e', 'langue', '.', 'Pour garder un g dur devant le e, on ajoute un u : une langue, comme une bague. Le u ne s\'entend pas.', ['lange', 'lanje', 'langee']),
     G('u6-inv-109', 1, T, 'Le chimiste verse une seule', '…outte', 'goutte', 'dans le tube.', 'Devant le o, le g est dur sans aide : une goutte, comme un gâteau. Un simple g suffit.', ['guoutte', 'geoutte', 'joutte']),
     G('u6-inv-110', 1, T, 'Le crayon d\'Hymen Lipman avait une', '…omme', 'gomme', 'au bout, dès 1858.', 'Devant le o, le g est dur : une gomme, comme un gâteau. On l\'écrit avec un simple g.', ['guomme', 'geomme', 'jomme']),
@@ -88,10 +88,10 @@
     G('u6-inv-304', 3, T, 'Le', 'catalo…e', 'catalogue', 'présente les nouvelles machines.', 'Pour garder un g dur devant le e, on ajoute un u : un catalogue. Sans lui, on lirait « catalo-je ».'),
     G('u6-inv-305', 3, T, 'Ce voyant a des couleurs', 'chan…antes', 'changeantes', '.', 'Pour garder un g doux devant le a, on glisse un e : changeantes. Pense au verbe « changer ».'),
     G('u6-inv-306', 3, T, 'Au laboratoire, nous', 'mélan…ons', 'mélangeons', 'deux liquides colorés.', 'Pour garder un g doux devant le o, on glisse un e : nous mélangeons, comme nous mangeons.'),
-    G('u6-inv-307', 3, T, 'Un robot', '…ide', 'guide', 'les visiteurs dans le musée.', 'Devant le i, le g serait doux. Pour qu\'il reste dur, on ajoute un u : un guide, comme une guitare.'),
+    G('u6-inv-307', 3, T, 'Toute la nuit, la caméra du laboratoire', '…ette', 'guette', 'le moindre mouvement.', 'Devant le e, le g serait doux. Pour qu\'il reste dur, on ajoute un u : elle guette, comme une guêpe.'),
     G('u6-inv-308', 3, T, 'Le', 'diri…able', 'dirigeable', 'd\'Henri Giffard a volé en 1852.', 'Pour garder un g doux devant le a, on glisse un e : un dirigeable. Pense au verbe « diriger ».'),
     G('u6-inv-309', 3, T, 'Le laser mesure la', 'lon…eur', 'longueur', 'de la pièce au millimètre.', 'Pour garder un g dur devant le e, on ajoute un u : la longueur. Pense à « longue », avec le même u.'),
-    G('u6-inv-310', 3, T, 'Cette', 'ba…e', 'bague', 'connectée compte les pas.', 'Pour garder un g dur devant le e, on ajoute un u : une bague. Sans lui, on lirait « baje ».'),
+    G('u6-inv-310', 3, T, 'Pour éviter les troncs, le petit drone', 'zigza…e', 'zigzague', 'habilement entre les arbres.', 'Pour garder un g dur devant le e, on ajoute un u : il zigzague. Sans lui, on lirait « zigzaje ».'),
 
     // Palier 4 : pièges, le u muet et le e glissé
     G('u6-inv-401', 4, T, 'Ce robot est assez', 'intelli…ent', 'intelligent', 'pour trier les déchets.', 'Devant le e, le g est doux comme un j : intelligent. Ici, pas de u, sinon on lirait « gu ».'),
@@ -100,10 +100,10 @@
     G('u6-inv-404', 4, T, 'Autrefois, la bougie était posée sur un', 'bou…oir', 'bougeoir', 'en cuivre.', 'Pour garder un g doux devant le o, on glisse un e : un bougeoir. Pense au mot « bougie ».'),
     G('u6-inv-405', 4, T, 'Ce minuscule drone ressemble à une', '…êpe', 'guêpe', '.', 'Devant le ê, il faut un u pour garder le g dur : une guêpe. Sans lui, on lirait « jêpe ».'),
     G('u6-inv-406', 4, T, 'Le chantier a besoin d\'une grue', '…igantesque', 'gigantesque', '.', 'Devant le i, le g est doux comme un j : gigantesque. Pense à « géant » : le même son, un simple g.'),
-    G('u6-inv-407', 4, T, 'Le robot cueilleur détache une', 'fi…e', 'figue', 'mûre.', 'Pour garder un g dur devant le e, on ajoute un u : une figue. Sans lui, on lirait « fije ».'),
+    G('u6-inv-407', 4, T, 'Ce montage, long et', 'fati…ant', 'fatigant', ', n\'a pas découragé les jeunes inventeurs.', 'L\'adjectif s\'écrit fatigant, sans u : devant le a, le g est déjà dur. Seul le participe « en fatiguant » garde le u du verbe.'),
     G('u6-inv-408', 4, T, 'L\'inventeur est très', 'exi…ant', 'exigeant', 'avec ses prototypes.', 'Pour garder un g doux devant le a, on glisse un e : exigeant. Pense au verbe « exiger ».'),
     G('u6-inv-409', 4, T, 'Ce robot apprend un nouveau', 'lan…age', 'langage', 'de programmation.', 'Devant le a, le g est dur sans aide : un langage. Attention, pas de u comme dans « langue ».'),
-    G('u6-inv-410', 4, T, 'L\'énergie de chaque', 'va…e', 'vague', 'fait tourner une turbine.', 'Pour garder un g dur devant le e, on ajoute un u : une vague. Le u est muet, mais il est indispensable.')
+    G('u6-inv-410', 4, T, 'Le premier bateau à vapeur', 'tan…ait', 'tanguait', 'sur les vagues, mais son moteur tenait bon.', 'Le verbe tanguer garde son u à toutes les formes : il tanguait. Devant le a, le g serait pourtant dur sans lui, c\'est le piège.')
   ]);
 
   LettresBank.add('us-7', [
@@ -112,8 +112,8 @@
     V('u7-inv-102', 1, T, 'Le', '…ermomètre', 'thermomètre', 'mesure la température de l\'eau.', 'Le son « t » s\'écrit th dans ce mot savant venu du grec. Pense à « thermique », de la même famille.', ['termomètre', 'ttermomètre', 'hermomètre']),
     V('u7-inv-103', 1, T, 'L\'', '…élicoptère', 'hélicoptère', 'décolle tout droit vers le ciel.', 'Le h du début ne se prononce pas : l\'hélicoptère. Pense à « hélice », le mot de la même famille.', ['élicoptère', 'hhélicoptère', 'yélicoptère']),
     V('u7-inv-104', 1, T, 'La', 'te…nologie', 'technologie', 'change notre façon de vivre.', 'Dans ce mot savant, ch se prononce « k » : technologie. Pense à « technique », de la même famille.', ['tecnologie', 'teknologie', 'tecqnologie']),
-    V('u7-inv-105', 1, T, 'Cette voiture', '…bride', 'hybride', 'roule à l\'essence et à l\'électricité.', 'Hybride est un mot savant : il commence par un h muet, et le son « i » s\'écrit y. C\'est un mot à mémoriser.', ['ibride', 'hibride', 'ybride']),
-    V('u7-inv-106', 1, T, 'Les fusées brûlent souvent de l\'', '…drogène', 'hydrogène', 'liquide.', 'Hydro veut dire « eau » en grec : on écrit h muet puis y. Pense à « hydravion », de la même famille.', ['idrogène', 'ydrogène', 'hidrogène']),
+    V('u7-inv-105', 1, T, 'Ce robot joue dans une pièce de', '…éâtre', 'théâtre', '.', 'Le son « t » s\'écrit th dans ce mot venu du grec : le théâtre. C\'est un mot à mémoriser.', ['téâtre', 'tthéâtre', 'héâtre']),
+    V('u7-inv-106', 1, T, 'Ce', 'télé…one', 'téléphone', 'portable tient dans la poche.', 'Phone veut dire « voix » en grec : le son « f » s\'écrit ph, comme dans microphone.', ['téléfone', 'téléffone', 'téléhone']),
     V('u7-inv-107', 1, T, 'Ce moteur a quatre', 'c…lindres', 'cylindres', 'en acier.', 'Le son « i » s\'écrit ici y : un cylindre. Pense à « cylindrique », le mot de la même famille.', ['cilindres', 'cuilindres', 'ceilindres']),
     V('u7-inv-108', 1, T, 'La', 'd…namo', 'dynamo', 'du vélo allume le phare quand on pédale.', 'Dynamo vient du grec : le son « i » s\'écrit y. Pense à « dynamique », de la même famille.', ['dinamo', 'deinamo', 'dhinamo']),
     V('u7-inv-109', 1, T, 'Le', 'micro…one', 'microphone', 'enregistre la voix de la chanteuse.', 'Phone veut dire « voix » en grec : le son « f » s\'écrit ph, comme dans téléphone.', ['microfone', 'microffone', 'microhone']),
@@ -140,7 +140,7 @@
     V('u7-inv-306', 3, T, 'Albert Einstein a présenté la', '…éorie', 'théorie', 'de la relativité.', 'Le son « t » s\'écrit th dans ce mot savant : une théorie. Pense à « théorique », même famille.'),
     V('u7-inv-307', 3, T, 'Les pare-chocs des vieilles voitures étaient en', 'c…rome', 'chrome', 'brillant.', 'Dans ce mot savant, ch se prononce « k » : le chrome. Pense à « chromé », de la même famille.'),
     V('u7-inv-308', 3, T, 'Ce ballon météo est gonflé à l\'', '…élium', 'hélium', '.', 'Le h du début ne se prononce pas : l\'hélium. Ce mot vient du grec hélios, le soleil. À retenir.'),
-    V('u7-inv-309', 3, T, 'Ce robot sous-marin nage comme un', 'dau…in', 'dauphin', '.', 'Le son « f » s\'écrit ph au milieu de ce mot : un dauphin. C\'est un mot à mémoriser.'),
+    V('u7-inv-309', 3, T, 'Ce véhicule', 'am…ibie', 'amphibie', 'roule sur la route, puis navigue sur le lac.', 'Amphibie vient du grec : le son « f » s\'écrit ph. Il veut dire « qui vit des deux côtés », sur terre et dans l\'eau.'),
     V('u7-inv-310', 3, T, 'À l\'imprimerie, la', 't…pographie', 'typographie', 'choisit la forme des lettres.', 'Le son « i » s\'écrit y : typographie. Pense à « type », et au ph de graphie, qui veut dire « écrire ».'),
 
     // Palier 4 : pièges, mots savants moins fréquents
@@ -183,15 +183,15 @@
 
     // Palier 3 : saisie, mots plus longs
     N('u8-inv-301', 3, T, 'L\'inventeur fait une', 'démonstra…ion', 'démonstration', 'devant la classe.', 'Cherche le verbe : démontrer donne démonstration. Les mots en -ation s\'écrivent avec -tion.'),
-    N('u8-inv-302', 3, T, 'Les élèves découvrent la', 'programma…ion', 'programmation', 'avec un petit robot.', 'Cherche le verbe : programmer donne programmation. Les mots en -ation s\'écrivent avec -tion.'),
-    N('u8-inv-303', 3, T, 'Un oiseau a donné son', 'inspira…ion', 'inspiration', 'à l\'inventeur de l\'avion.', 'Cherche le verbe : inspirer donne inspiration. Les mots en -ation s\'écrivent avec -tion.'),
+    N('u8-inv-302', 3, T, 'Grâce à la', 'compre…ion', 'compression', 'de l\'air, ce moteur gagne en puissance.', 'Pense au verbe « compresser », avec deux s : on écrit la compression, avec -ssion.'),
+    N('u8-inv-303', 3, T, 'Le panneau noir chauffe l\'eau par', 'absorp…ion', 'absorption', 'de la lumière du soleil.', 'Absorber donne absorption : le b devient p, puis on écrit -tion. C\'est un mot à retenir.'),
     N('u8-inv-304', 3, T, 'Cette imprimante fabrique des objets en trois', 'dimen…ions', 'dimensions', '.', 'Dimension est un mot à retenir : on entend « sion » et on écrit -sion, avec un seul s.'),
     N('u8-inv-305', 3, T, 'La machine découpe le bois avec', 'préci…ion', 'précision', '.', 'On entend « zion » : c\'est -sion avec un seul s. Pense à « précise », avec le même s.'),
     N('u8-inv-306', 3, T, 'La', 'propul…ion', 'propulsion', 'de la fusée vient de ses moteurs.', 'Après le l, on écrit -sion avec un seul s : la propulsion. Pense à « propulseur », avec le même s.'),
     N('u8-inv-307', 3, T, 'Les ingénieurs ont une longue', 'discu…ion', 'discussion', 'sur le prototype.', 'Discussion fait partie des noms très courants en -ssion, malgré le t de « discuter » : retiens-le.'),
-    N('u8-inv-308', 3, T, 'Ce téléphone pliable est une vraie', 'innova…ion', 'innovation', '.', 'Cherche le verbe : innover donne innovation. Les mots en -ation s\'écrivent avec -tion.'),
+    N('u8-inv-308', 3, T, 'Cette rallonge permet l\'', 'exten…ion', 'extension', 'du câble jusqu\'au fond de l\'atelier.', 'Après le n, on écrit ici -sion : une extension. Pense à « extensible », avec le même s.'),
     N('u8-inv-309', 3, T, 'Dans cette usine, la', 'produc…ion', 'production', 'de vélos double chaque année.', 'Pense à « producteur » ou « productif », avec un t : on écrit la production, avec -tion.'),
-    N('u8-inv-310', 3, T, 'Le public regarde le robot danseur avec', 'admira…ion', 'admiration', '.', 'Cherche le verbe : admirer donne admiration. Les mots en -ation s\'écrivent avec -tion.'),
+    N('u8-inv-310', 3, T, 'Après son', 'admi…ion', 'admission', 'à l\'école d\'ingénieurs, Lina construit son premier drone.', 'Avec les verbes en -mettre, c\'est -ssion : admettre donne admission, comme permettre donne permission.'),
 
     // Palier 4 : pièges, la fin entendue ne suffit pas
     N('u8-inv-401', 4, T, 'La', 'suspen…ion', 'suspension', 'du vélo rend la route plus douce.', 'Suspension est un mot à retenir : -sion avec un seul s, comme une dimension. Pense au verbe « suspendre ».'),
@@ -199,10 +199,10 @@
     N('u8-inv-403', 4, T, 'L\'imprimerie a permis la', 'diffu…ion', 'diffusion', 'rapide des livres.', 'On entend « zion » : c\'est -sion avec un seul s. Pense au verbe « diffuser », avec le même s.'),
     N('u8-inv-404', 4, T, 'Ce casque de réalité virtuelle offre une', 'immer…ion', 'immersion', 'totale.', 'Immersion est un mot à retenir : on écrit -sion avec un seul s, comme une version ou une excursion.'),
     N('u8-inv-405', 4, T, 'Les savants suivent la', 'progre…ion', 'progression', 'du robot dans le tunnel.', 'Pense à « progresser », avec deux s : on écrit la progression, avec -ssion.'),
-    N('u8-inv-406', 4, T, 'La mathématicienne écrit une', 'équa…ion', 'équation', 'au tableau.', 'Les mots en -ation s\'écrivent avec -tion : une équation, comme une opération ou une multiplication.'),
+    N('u8-inv-406', 4, T, 'La', 'ten…ion', 'tension', 'de cette petite pile est faible, donc sans danger.', 'Après le n, les deux fins existent : la tension, mais l\'attention. Tension s\'écrit -sion, comme le « tensiomètre », qui la mesure.'),
     N('u8-inv-407', 4, T, 'Dans le four, la', 'fu…ion', 'fusion', 'du métal demande une forte chaleur.', 'On entend « zion » : c\'est -sion avec un seul s. Pense au verbe « fusionner », avec le même s.'),
     N('u8-inv-408', 4, T, 'Sur le chantier, le marteau-piqueur fonctionne par', 'percu…ion', 'percussion', '.', 'Percussion est un mot à retenir : on entend « s » et on écrit deux s, comme dans discussion.'),
     N('u8-inv-409', 4, T, 'L\'aimant crée une force d\'', 'attrac…ion', 'attraction', 'sur le fer.', 'Pense à « attractif », avec un t : on écrit une attraction, avec -tion après le c.'),
-    N('u8-inv-410', 4, T, 'L\'inventeur suit son', 'intui…ion', 'intuition', 'et réussit son prototype.', 'Pense à « intuitif », avec un t : on écrit une intuition, avec -tion.')
+    N('u8-inv-410', 4, T, 'Ce ballon gonflé à l\'hélium réussit son', 'ascen…ion', 'ascension', 'jusqu\'à trois mille mètres.', 'Ascension s\'écrit -sion après le n, avec sc au milieu : un mot à retenir. Pense à « ascenseur », de la même famille.')
   ]);
 })();

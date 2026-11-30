@@ -42,24 +42,24 @@
     DD('h9-myt-210', 2, T, 'Le dieu Hâpy vit', 'dans', 'une grotte, près des sources du Nil.', 'Le mot indique un lieu : à l\'intérieur d\'une grotte. Il est suivi d\'un nom, pas d\'un verbe : c\'est « dans ».'),
 
     // Palier 3 : saisie, 5 sans / s'en / sent / cent puis 5 dans / d'en / dent
-    SS('h9-myt-301', 3, T, 'La chouette d\'Athéna vole la nuit', 'sans', 'faire de bruit.', 'Le contraire serait « en faisant du bruit » : le mot veut dire « pas de ». Avec « je », « m\'en » ne va pas : « sans ».'),
-    SS('h9-myt-302', 3, T, 'Le phénix déploie ses ailes de feu et il', 's\'en', 'va vers le soleil.', 'Avec « je », on dirait « je m\'en vais » : c\'est le verbe « s\'en aller », donc « s\'en ».'),
+    SS('h9-myt-301', 3, T, 'La chouette d\'Athéna traverse la nuit', 'sans', 'en troubler le silence.', '« En » est déjà écrit : le mot qui manque veut dire « pas de », la chouette ne fait aucun bruit. Le contraire serait « en le troublant » : on écrit « sans ».'),
+    SS('h9-myt-302', 3, T, 'Thor aime tant son marteau Mjöllnir qu\'il ne', 's\'en', 'sépare jamais.', 'Le « ne » s\'intercale, mais avec « je », on dirait « je ne m\'en sépare jamais » : c\'est le verbe « se séparer », donc « s\'en ».'),
     SS('h9-myt-303', 3, T, 'Au printemps, Perséphone se', 'sent', 'heureuse de retrouver sa mère.', 'On peut dire « elle se sentait heureuse » : c\'est le verbe « se sentir », donc « sent ».'),
-    SS('h9-myt-304', 3, T, 'Selon le poète Hésiode, Briarée, Cottos et Gyès ont chacun', 'cent', 'bras.', 'Il s\'agit du nombre 100 : chacun de ces géants a 100 bras. On écrit « cent », comme le nombre.'),
+    SS('h9-myt-304', 3, T, 'Selon Hésiode, le monstre Typhon, que Zeus finit par vaincre, portait', 'cent', 'têtes de serpent sur ses épaules.', 'Le nom « Typhon » est loin du trou, mais le mot compte les têtes : 100 têtes. C\'est le nombre, on écrit « cent ».'),
     SS('h9-myt-305', 3, T, '', 'Sans', 'ses sandales ailées, Hermès ne pourrait pas voler si vite.', 'Le contraire est « avec ses sandales » : le mot veut dire « s\'il n\'avait pas ». On écrit « sans ».'),
-    DD('h9-myt-306', 3, T, 'L\'écureuil Ratatosk court', 'dans', 'les branches du frêne Yggdrasil.', 'Le mot indique un lieu : l\'écureuil court au milieu des branches. Il est suivi d\'un nom : c\'est « dans ».'),
+    DD('h9-myt-306', 3, T, 'La barque de Râ traverse le monde de la nuit et,', 'dans', 'quelques heures, elle ramènera le soleil.', 'Ici, le mot ne montre pas un lieu mais un moment : « dans quelques heures », comme « dans une heure ». Il est suivi d\'un nom, pas d\'un verbe : « dans ».'),
     DD('h9-myt-307', 3, T, 'Les Muses connaissent mille chansons et ne se lassent jamais', 'd\'en', 'chanter.', 'On peut dire « de chanter de ces chansons » : c\'est « de » + « en », suivi du verbe « chanter ». On écrit « d\'en ».'),
     DD('h9-myt-308', 3, T, 'La corne torsadée de la licorne ressemble beaucoup à la', 'dent', 'du narval.', 'Le narval a une longue dent en spirale : c\'est un nom, « une dent ». Ce n\'est ni un lieu ni « de cela ».'),
-    DD('h9-myt-309', 3, T, '', 'Dans', 'son atelier, Héphaïstos fabrique des bijoux pour les déesses.', 'Le mot indique un lieu : à l\'intérieur de l\'atelier. Il est suivi d\'un nom, pas d\'un verbe : c\'est « dans ».'),
+    DD('h9-myt-309', 3, T, 'C\'est', 'dans', 'les profondeurs de la mer que Poséidon garde ses chevaux aux crinières d\'or.', 'La phrase est tournée à l\'envers (« c\'est… que »), mais le mot indique un lieu : au fond de la mer. Il est suivi d\'un nom : « dans ».'),
     DD('h9-myt-310', 3, T, 'La jeune Hébé verse le nectar aux dieux, qui sont ravis', 'd\'en', 'boire une coupe.', 'On peut dire « ravis de boire de cela », du nectar : c\'est « de » + « en », devant le verbe « boire ».'),
 
     // Palier 4 : pièges
-    SS('h9-myt-401', 4, T, 'Le messager Hermès', 's\'en', 'va sans bruit sur ses sandales ailées.', 'Avec « je », on dirait « je m\'en vais » : c\'est « s\'en ». Plus loin, « sans bruit » est le contraire de « avec du bruit ».'),
-    SS('h9-myt-402', 4, T, 'Freyja s\'en va sur son char tiré par des chats, mais jamais', 'sans', 'son collier.', '« S\'en va » vient de « s\'en aller ». Ici, le contraire est « avec son collier » : on écrit « sans ».'),
-    DD('h9-myt-403', 4, T, '', 'Dans', 'la grande salle d\'Asgard, les dieux racontent des histoires et rient sans arrêt.', 'Le mot indique un lieu, à l\'intérieur de la salle : « dans ». Plus loin, « sans arrêt » veut dire « tout le temps ».'),
-    DD('h9-myt-404', 4, T, 'Les pommes d\'Idunn sont rangées dans un coffret, et les dieux sont contents', 'd\'en', 'croquer.', '« Dans un coffret » indique un lieu. Ici, on peut dire « contents de croquer de ces pommes » : c\'est « d\'en ».'),
+    SS('h9-myt-401', 4, T, 'Charmé par la lyre d\'Orphée, le chien Cerbère s\'endormit sans', 's\'en', 'rendre compte.', '« Sans » est déjà écrit : on ne le répète pas. Le mot qui manque va avec le verbe « se rendre compte » : avec « je », « sans m\'en rendre compte ». C\'est « s\'en ».'),
+    SS('h9-myt-402', 4, T, 'Freyja ne quitte jamais son palais', 'sans', 'emporter son collier d\'or.', 'Le mot est devant un verbe, comme souvent « s\'en », mais « je ne quitte jamais mon palais m\'en emporter » ne veut rien dire. Le mot veut dire « pas de » : elle part toujours avec son collier, c\'est « sans ».'),
+    DD('h9-myt-403', 4, T, 'La Méduse ? Persée est fier', 'd\'en', 'avoir triomphé grâce au bouclier d\'Athéna.', 'Le verbe qui suit est « avoir », moins visible. On peut dire « fier d\'avoir triomphé de cela », de la Méduse : c\'est « de » + « en », donc « d\'en ».'),
+    DD('h9-myt-404', 4, T, 'Le géant Hrungnir avait une', 'dent', 'contre Thor : il voulait l\'affronter en duel.', '« Avoir une dent contre quelqu\'un » veut dire « lui en vouloir ». C\'est une expression avec le nom « dent » : ni un lieu, ni « de cela ».'),
     SS('h9-myt-405', 4, T, 'Avec son manteau de plumes de faucon, Freyja vole sans peine et se', 'sent', 'légère.', '« Sans peine » veut dire « pas de peine ». Ici, on dirait « elle se sentait légère » : c\'est le verbe sentir, donc « sent ».'),
-    SS('h9-myt-406', 4, T, 'Argos veillait sans dormir tout à fait : ce géant avait', 'cent', 'yeux !', '« Sans dormir » veut dire « pas de sommeil ». Ici, c\'est le nombre 100 : le géant avait 100 yeux. On écrit « cent ».'),
+    SS('h9-myt-406', 4, T, 'L\'histoire d\'Argos, le géant qui veillait sur Io, se trouve page deux', 'cent', 'de mon livre de mythes.', 'C\'est le nombre, mais il sert ici à numéroter la page (la deux-centième) : « cent » ne prend alors pas de s, même après « deux ».'),
     DD('h9-myt-407', 4, T, 'Dans les légendes, quand le petit Freyr a eu sa première', 'dent', ', les dieux lui ont offert Alfheim.', '« Dans les légendes » indique un lieu. Ici, c\'est un nom : sa première dent, comme une dent de lait.'),
     DD('h9-myt-408', 4, T, 'Le mont Cyllène ? Hermès est toujours heureux', 'd\'en', 'parler, car il est né dans une de ses grottes.', 'On peut dire « heureux de parler de cela », du mont : c\'est « d\'en ». Plus loin, « dans une grotte » indique un lieu.'),
     SS('h9-myt-409', 4, T, 'Le chat de la déesse Bastet sent l\'odeur du poisson et il', 's\'en', 'approche à pas de velours.', '« Sent » vient du verbe sentir. Ici, avec « je », on dirait « je m\'en approche » : c\'est « s\'en ».'),
@@ -76,7 +76,7 @@
     MM('h10-myt-106', 1, T, 'Pour voyager, Hermès', 'met', 'son casque ailé et ses sandales.', 'On peut dire « Hermès mettait son casque » : c\'est le verbe mettre avec « il », donc « met ».'),
     MM('h10-myt-107', 1, T, 'La jeune déesse Hébé', 'met', 'du nectar dans la coupe de chaque dieu.', 'On peut dire « Hébé mettait du nectar » : c\'est le verbe mettre avec « elle », on écrit « met ».'),
     MM('h10-myt-108', 1, T, 'Pour jouer Athéna au théâtre, je', 'mets', 'un casque et je prends une chouette en peluche.', 'On peut dire « je mettais un casque » : c\'est le verbe mettre avec « je », donc « mets ».'),
-    MM('h10-myt-109', 1, T, 'L\'ambroisie est le', 'mets', 'préféré des dieux de l\'Olympe.', 'Ici, « mets » est un nom : un plat. L\'ambroisie est la nourriture des dieux. On écrit « mets », avec un s.'),
+    MM('h10-myt-109', 1, T, 'Je range', 'mes', 'livres sur les dieux grecs.', 'Ce sont les miens : au singulier, on dirait « mon livre ». Devant un nom pluriel, on écrit « mes ».'),
     MM('h10-myt-110', 1, T, 'Tu', 'mets', 'une plume de faucon sur ton dessin du dieu Horus.', 'On peut dire « tu mettais une plume » : c\'est le verbe mettre avec « tu », on écrit « mets ».'),
 
     // Palier 2 : saisie près / prêt / prête / prêts
@@ -92,25 +92,25 @@
     PR('h10-myt-210', 2, T, 'Selon les Vikings, le pont Bifröst commence', 'près', 'de la maison du dieu Heimdall.', 'Le pont commence tout proche de la maison : « prêt de la maison » n\'a pas de sens. Avec « de », c\'est « près ».'),
 
     // Palier 3 : saisie, 5 mes / mais / met / mets puis 5 près / prêt
-    MM('h10-myt-301', 3, T, 'Le centaure Chiron a le corps d\'un cheval,', 'mais', 'il est très savant.', 'On peut dire « pourtant il est très savant » : le mot oppose deux idées. On écrit « mais ».'),
-    MM('h10-myt-302', 3, T, 'Ce soir, je raconte à', 'mes', 'parents l\'histoire de Thor et de son marteau.', 'Ce sont les miens : au singulier, on dirait « mon parent ». Devant un nom pluriel, on écrit « mes ».'),
+    MM('h10-myt-301', 3, T, 'Le centaure Chiron a le corps d\'un cheval,', 'mais', 'c\'est lui, le plus sage des centaures, qui a instruit Achille et Asclépios.', 'La suite est longue et coupée, mais on peut dire « pourtant c\'est lui qui a instruit Achille » : le mot oppose deux idées. On écrit « mais ».'),
+    MM('h10-myt-302', 3, T, 'Ce soir, je raconte à', 'mes', 'deux petits cousins l\'histoire de Thor et de son marteau.', 'Deux mots s\'intercalent avant le nom, mais ce sont bien les miens : au singulier, « mon petit cousin ». Devant un nom pluriel, on écrit « mes ».'),
     MM('h10-myt-303', 3, T, 'La déesse Isis', 'met', 'son fils Horus à l\'abri dans les roseaux.', 'On peut dire « Isis mettait son fils à l\'abri » : c\'est le verbe mettre avec « elle », donc « met ».'),
-    MM('h10-myt-304', 3, T, 'Quand je joue au dieu Thor, je', 'mets', 'une cape rouge et je prends un marteau en carton.', 'On peut dire « je mettais une cape » : c\'est le verbe mettre avec « je », on écrit « mets ».'),
-    MM('h10-myt-305', 3, T, 'Les dieux grecs vivent sur l\'Olympe,', 'mais', 'ils visitent souvent la Terre.', 'On peut dire « pourtant ils visitent souvent la Terre » : ça marche, on écrit donc « mais ».'),
-    PR('h10-myt-306', 3, T, 'Le chat sacré de la déesse Bastet dort', 'près', 'du feu.', 'Le chat dort tout proche du feu : « prêt du feu » n\'a pas de sens. Le mot est suivi de « du », donc « près ».'),
+    MM('h10-myt-304', 3, T, 'Ce casque d\'Hermès en carton, je le', 'mets', 'avant chaque spectacle.', 'Le pronom « le » s\'intercale entre « je » et le verbe. On peut dire « je le mettais » : c\'est le verbe mettre avec « je », on écrit « mets ».'),
+    MM('h10-myt-305', 3, T, 'Ulysse aurait pu rester chez la nymphe Calypso et devenir immortel,', 'mais', 'il a préféré rentrer à Ithaque.', 'La phrase est longue, mais on peut dire « pourtant il a préféré rentrer » : le mot oppose deux idées. On écrit « mais ».'),
+    PR('h10-myt-306', 3, T, 'La Pythie rendait ses oracles à Delphes, tout', 'près', 'd\'une source sacrée.', '« Tout » s\'intercale, mais le mot veut dire « pas loin » et il est suivi de « de » : « prête d\'une source » n\'a pas de sens. C\'est « près ».'),
     PR('h10-myt-307', 3, T, 'Après son long voyage, Ulysse est enfin', 'prêt', 'à rentrer chez lui, à Ithaque.', 'Ulysse est préparé : une héroïne serait « prête à rentrer ». Le mot est suivi de « à », donc « prêt ».'),
-    PR('h10-myt-308', 3, T, 'La sage déesse Athéna est', 'prête', 'à aider les héros.', 'Athéna est préparée, et c\'est une déesse : au féminin, on écrit « prête », avec un e.'),
+    PR('h10-myt-308', 3, T, 'Toujours', 'prête', 'à aider Ulysse, Athéna prend souvent l\'apparence d\'un vieil ami.', 'Le mot est placé avant le nom qu\'il accompagne : il faut lire jusqu\'à « Athéna ». Elle est préparée, et c\'est une déesse : « prête », avec un e.'),
     PR('h10-myt-309', 3, T, 'Sur leur navire Argo, les Argonautes sont', 'prêts', 'à partir avec Jason.', 'Les Argonautes sont préparés : c\'est masculin pluriel. On écrit « prêts », avec un s.'),
-    PR('h10-myt-310', 3, T, 'Les nymphes des eaux vivent', 'près', 'des sources et des rivières.', 'Les nymphes vivent tout proche des sources : « prêtes des sources » n\'a pas de sens. C\'est « près ».'),
+    PR('h10-myt-310', 3, T, 'Les nymphes des eaux, que les Grecs appelaient naïades, vivent', 'près', 'des sources et des rivières.', 'Le sujet « nymphes » est au pluriel, mais le mot ne s\'accorde pas : il veut dire « pas loin » et il est suivi de « des ». C\'est « près ».'),
 
     // Palier 4 : pièges
     MM('h10-myt-401', 4, T, 'Je mets', 'mes', 'sandales, mais elles n\'ont pas d\'ailes comme celles d\'Hermès !', '« Je mets » vient de mettre, et « mais » veut dire « pourtant ». Ici, ce sont les miennes : « mes ».'),
-    MM('h10-myt-402', 4, T, 'Hermès met ses sandales,', 'mais', 'il oublie son casque ailé.', '« Met » vient du verbe mettre. Ici, on peut dire « pourtant il oublie son casque » : on écrit « mais ».'),
+    MM('h10-myt-402', 4, T, 'Thot n\'est pas seulement le dieu de l\'écriture,', 'mais', 'aussi celui de la Lune.', 'Ici, « pourtant » sonne mal, mais le mot relie deux idées : « pas seulement…, mais aussi… ». Pas de nom pluriel après, pas de verbe mettre : c\'est « mais ».'),
     PR('h10-myt-403', 4, T, 'Prêt à partir, Hermès attend', 'près', 'de la porte de l\'Olympe.', '« Prêt à partir » veut dire préparé. Ici, on ne peut pas dire « prête de la porte » : c\'est « près de », pas loin.'),
     PR('h10-myt-404', 4, T, 'Assise près de son métier à tisser, Athéna est', 'prête', 'à créer une belle étoffe.', '« Près de son métier » veut dire pas loin. Ici, Athéna est préparée : au féminin, c\'est « prête ».'),
     MM('h10-myt-405', 4, T, 'Le dieu Héphaïstos, qui travaille près de son feu chaque jour,', 'met', 'un bijou dans un coffret d\'or.', 'Le mot est loin d\'« Héphaïstos », mais on peut dire « il mettait un bijou » : c\'est le verbe mettre, donc « met ».'),
     PR('h10-myt-406', 4, T, 'Mes amis et moi, nous sommes', 'prêts', 'pour la pièce sur Pégase.', '« Mes » veut dire « les miens ». Ici, nous sommes préparés, et le groupe est au pluriel : on écrit « prêts ».'),
-    MM('h10-myt-407', 4, T, 'Je mets ma cape de Thor,', 'mais', 'mon marteau est resté à la maison.', '« Je mets » vient de mettre. Ici, on peut dire « pourtant mon marteau est resté » : on écrit « mais ».'),
+    MM('h10-myt-407', 4, T, 'Selon les Grecs, l\'ambroisie était un', 'mets', 'si délicieux qu\'il rendait les dieux immortels.', 'Après « un », c\'est un nom : un plat, une nourriture. Ce nom s\'écrit toujours « mets », avec un s, même au singulier.'),
     PR('h10-myt-408', 4, T, 'Le dieu Horus, que les Égyptiens dessinent avec une tête de faucon, vole', 'près', 'du soleil.', 'Le mot est loin d\'« Horus », mais il veut dire « pas loin » et il est suivi de « du ». On écrit « près ».'),
     MM('h10-myt-409', 4, T, 'Mais oui, je', 'mets', 'mes ailes en papier pour jouer Pégase !', '« Mais » et « mes » sont déjà là. Ici, on dirait « je mettais » : c\'est le verbe mettre avec « je », donc « mets ».'),
     PR('h10-myt-410', 4, T, 'Ses deux chats sont tout près : Freyja est', 'prête', 'à partir sur son char.', '« Tout près » veut dire pas loin. Ici, Freyja est préparée : au féminin, on écrit « prête ».')
@@ -142,27 +142,27 @@
     QL('h11-myt-210', 2, T, 'Le dieu Pan joue', 'quelques', 'notes sur sa flûte.', '« Notes » est au pluriel : le mot veut dire « un petit nombre de notes ». On écrit « quelques », avec un s.'),
 
     // Palier 3 : saisie, 5 quoique / quoi que puis 5 quelque / quel que
-    QO('h11-myt-301', 3, T, '', 'Quoique', 'Hermès soit très occupé, il prend le temps de jouer de la lyre.', 'On peut dire « bien qu\'Hermès soit très occupé » : ça marche, on écrit « quoique » en un seul mot.'),
-    QO('h11-myt-302', 3, T, '', 'Quoi que', 'tu fasses, le dieu Bès veillera sur ta maison.', 'On ne peut pas dire « bien que tu fasses » seul : on veut dire « peu importe ce que tu fais ». En deux mots.'),
+    QO('h11-myt-301', 3, T, 'Pégase,', 'quoique', 'sauvage, se laisse dompter par Bellérophon grâce à une bride d\'or.', 'Il n\'y a pas de verbe après le mot, mais on peut dire « bien que sauvage » : Pégase est sauvage et se laisse pourtant dompter. En un mot, « quoique ».'),
+    QO('h11-myt-302', 3, T, '', 'Quoi que', 'puissent tenter les géants, le dieu Heimdall veille sur le pont Bifröst.', 'Le sujet « les géants » est placé après le verbe. « Bien que puissent tenter les géants » ne veut rien dire : on veut dire « peu importe ce qu\'ils tentent ». En deux mots.'),
     QO('h11-myt-303', 3, T, 'Le centaure Chiron est très sage,', 'quoique', 'son corps soit à moitié celui d\'un cheval.', 'On peut dire « bien que son corps soit à moitié cheval » : le test marche, c\'est « quoique » en un mot.'),
     QO('h11-myt-304', 3, T, 'Les nains forgent des merveilles,', 'quoi que', 'leur commandent les dieux.', '« Bien que leur commandent les dieux » ne veut rien dire : on veut dire « peu importe ce qu\'ils commandent ».'),
-    QO('h11-myt-305', 3, T, 'Pégase est très doux,', 'quoique', 'son galop soit puissant.', 'On peut dire « bien que son galop soit puissant » : ça marche, on écrit « quoique » en un seul mot.'),
-    QL('h11-myt-306', 3, T, 'Hermès a', 'quelque', 'chose d\'important à dire à Zeus.', '« Quelque chose » s\'écrit sans s : le nom « chose » est au singulier et il n\'y a pas de verbe « être » après.'),
-    QL('h11-myt-307', 3, T, 'Sur ce vase grec, on voit', 'quelques', 'Muses qui jouent de la lyre.', '« Muses » est au pluriel : le mot veut dire « un petit nombre de Muses ». On écrit « quelques », avec un s.'),
+    QO('h11-myt-305', 3, T, '', 'Quoique', 'Ulysse ait perdu tous ses compagnons en mer, il finit par revoir Ithaque.', 'Le verbe est au passé (« ait perdu »), mais on peut dire « bien qu\'Ulysse ait perdu ses compagnons » : ça marche, on écrit « quoique » en un mot.'),
+    QL('h11-myt-306', 3, T, 'Le petit Hermès, toujours', 'quelque', 'peu farceur, a caché les vaches d\'Apollon.', '« Quelque peu » veut dire « un peu » : devant le mot « peu », « quelque » ne prend jamais de s. Pas de verbe « être » ici, donc en un mot.'),
+    QL('h11-myt-307', 3, T, 'Sur ce vase grec, on voit', 'quelques', 'belles et joyeuses Muses jouer de la lyre.', 'Deux adjectifs s\'intercalent, mais le nom est « Muses », au pluriel : un petit nombre de Muses. On écrit « quelques », avec un s.'),
     QL('h11-myt-308', 3, T, 'Selon la légende, le phénix renaît toujours,', 'quel que', 'soit le siècle.', 'Devant « soit », on écrit en deux mots. « Le siècle » est masculin singulier : on écrit « quel que ».'),
     QL('h11-myt-309', 3, T, '', 'Quelle que', 'soit la question, le dieu Thot connaît la réponse.', 'Devant « soit », on écrit en deux mots. « La question » est féminin singulier : on écrit « quelle que ».'),
-    QL('h11-myt-310', 3, T, 'La déesse Idunn offre', 'quelques', 'pommes aux dieux pour qu\'ils restent jeunes.', '« Pommes » est au pluriel : le mot veut dire « un petit nombre de pommes ». On écrit « quelques ».'),
+    QL('h11-myt-310', 3, T, 'Pour rester jeunes, les dieux d\'Asgard croquent chaque jour', 'quelques', 'petites pommes dorées.', '« Petites » s\'intercale, mais le nom est « pommes », au pluriel : un petit nombre de pommes. On écrit « quelques », avec un s.'),
 
     // Palier 4 : pièges
     QO('h11-myt-401', 4, T, 'Quoique Thor soit fort, il écoute Odin,', 'quoi que', 'celui-ci lui demande.', '« Quoique Thor soit fort » veut dire « bien que ». Ici, on veut dire « peu importe ce qu\'il demande » : en deux mots.'),
-    QL('h11-myt-402', 4, T, 'Quel que soit le vent, Pégase vole', 'quelques', 'heures sans se poser.', '« Quel que soit » est en deux mots devant « soit ». Ici, « heures » est au pluriel : on écrit « quelques ».'),
-    QO('h11-myt-403', 4, T, 'Hâpy apporte quelque chose de précieux à l\'Égypte,', 'quoique', 'personne ne le voie jamais.', 'Dans « quelque chose », « quelque » est en un mot. Ici, on peut dire « bien que personne ne le voie » : c\'est « quoique ».'),
+    QL('h11-myt-402', 4, T, 'Selon Homère, après la guerre de Troie, Ulysse a erré', 'quelque', 'dix ans avant de revoir Ithaque.', 'Piège : « ans » est au pluriel, mais devant un nombre, « quelque » veut dire « environ » (environ dix ans). Il ne change pas : « quelque », sans s.'),
+    QO('h11-myt-403', 4, T, '', 'Quoique', 'le dieu Pan fasse peur aux bergers, il aime jouer de la flûte pour eux.', '« Fasse » rappelle « quoi que tu fasses », mais ici le verbe a déjà son complément (« peur ») : on peut dire « bien que Pan fasse peur ». En un mot, « quoique ».'),
     QL('h11-myt-404', 4, T, 'Quoique le voyage soit long, Ulysse garde espoir,', 'quelle que', 'soit la distance.', '« Quoique » veut dire « bien que ». Ici, « la distance » est féminin singulier, devant « soit » : « quelle que ».'),
     QO('h11-myt-405', 4, T, 'Le dieu Râ éclaire la Terre,', 'quoique', 'quelques nuages cachent parfois le soleil.', 'On peut dire « bien que quelques nuages cachent le soleil » : c\'est « quoique ». « Quelques » va avec « nuages ».'),
     QL('h11-myt-406', 4, T, 'Avec quelques étoiles sur le corps, Nout couvre le ciel,', 'quel que', 'soit le moment de la nuit.', '« Quelques étoiles » est au pluriel. Ici, devant « soit », « le moment » est masculin singulier : « quel que ».'),
     QO('h11-myt-407', 4, T, 'Les nains, qui forgent de vrais trésors, réussissent toujours,', 'quoi que', 'Thor leur demande.', 'Le mot est loin des « nains » : on veut dire « peu importe ce que Thor demande ». En deux mots, « quoi que ».'),
-    QL('h11-myt-408', 4, T, 'Quel que soit son chemin, Hermès rapporte toujours', 'quelque', 'chose de beau de ses voyages.', '« Quel que soit » est en deux mots devant « soit ». Ici, dans « quelque chose », « quelque » s\'écrit en un mot, sans s.'),
-    QO('h11-myt-409', 4, T, '', 'Quoique', 'le phénix vive très longtemps, on n\'en voit jamais plus d\'un à la fois.', 'On peut dire « bien que le phénix vive très longtemps » : ça marche, on écrit « quoique » en un seul mot.'),
+    QL('h11-myt-408', 4, T, '', 'Quelle que', 'soit l\'épreuve, Héraclès ne renonce jamais.', 'Devant « soit », on écrit en deux mots et on accorde. L\'apostrophe cache le genre de « l\'épreuve » : on dit « une épreuve », c\'est féminin. Donc « quelle que ».'),
+    QO('h11-myt-409', 4, T, 'Le phénix brûle sur son nid de parfums,', 'quoique', 'rien ne puisse vraiment le détruire : il renaît de ses cendres.', '« Rien » fait penser à « quoi » (une chose), mais on peut dire « bien que rien ne puisse le détruire » : ça marche, c\'est « quoique » en un mot.'),
     QL('h11-myt-410', 4, T, 'Les nymphes, qui gardent les sources et les bois, offrent', 'quelques', 'fleurs aux voyageurs.', 'Le mot est loin des « nymphes », mais il va avec « fleurs », au pluriel : un petit nombre de fleurs, « quelques ».')
   ]);
 
@@ -192,15 +192,15 @@
     XA('h12-myt-210', 2, T, 'Dans les légendes, le dieu Thor', 'a', 'une barbe rousse.', 'On peut dire « Thor avait une barbe rousse » : c\'est le verbe avoir, donc « a », sans accent.'),
 
     // Palier 3 : saisie, toutes les terres
-    XQO('h12-myt-301', 3, T, '', 'Quoique', 'le pont Bifröst soit fragile, les dieux le traversent chaque jour.', 'On peut dire « bien que le pont soit fragile » : ça marche, on écrit « quoique » en un seul mot.'),
+    XQO('h12-myt-301', 3, T, '', 'Quoique', 'Loki joue sans cesse des tours aux dieux, Thor l\'emmène souvent dans ses voyages.', '« Joue des tours » pourrait faire penser à « quoi que », mais on peut dire « bien que Loki joue des tours » : ça marche, « quoique » en un mot.'),
     XQL('h12-myt-302', 3, T, 'Depuis son trône, Odin voit tout,', 'quel que', 'soit le monde.', 'Devant « soit », on écrit en deux mots. « Le monde » est masculin singulier : on écrit « quel que ».'),
     XCS('h12-myt-303', 3, T, 'Freyja caresse', 'ses', 'propres chats, ceux qui tirent son char.', 'On dirait « son propre chat », comme « son char » : les chats sont à Freyja, ce sont les siens. On écrit « ses ».'),
-    XE('h12-myt-304', 3, T, 'Isis', 'et', 'Osiris sont les parents du dieu Horus.', 'On ne peut pas dire « Isis était Osiris » : le mot relie deux noms. On écrit « et ».'),
+    XE('h12-myt-304', 3, T, 'Isis cherche Osiris dans toute l\'Égypte', 'et', 'finit par le retrouver.', 'Le mot est devant un verbe, mais « Isis était finit » ne veut rien dire. On peut dire « et puis finit par le retrouver » : il relie deux actions, c\'est « et ».'),
     XO('h12-myt-305', 3, T, 'Dans l\'Égypte ancienne,', 'on', 'écrivait sur des feuilles de papyrus.', 'On peut dire « il écrivait » : c\'est le pronom « on ». « Avaient écrivait » n\'a pas de sens.'),
     XR('h12-myt-306', 3, T, 'Les dieux aiment Idunn, car elle', 'leur', 'offre des pommes de jeunesse.', 'Devant le verbe « offre », on peut dire « elle lui offre » : ici, « leur » ne prend jamais de s.'),
     XL('h12-myt-307', 3, T, 'Le feu ? Prométhée', 'l\'a', 'offert aux humains.', 'On peut dire « Prométhée l\'avait offert » : c\'est « l\' » + le verbe avoir, donc « l\'a ».'),
     XCE('h12-myt-308', 3, T, 'Selon les Grecs, le phénix', 's\'est', 'posé sur le temple du Soleil, en Égypte.', 'Avec « je », on dirait « je me suis posé » : c\'est le verbe « se poser », donc « s\'est ».'),
-    XTT('h12-myt-309', 3, T, 'Le dieu Odin connaît', 'tous', 'les secrets des runes.', '« Les secrets » est un nom masculin pluriel : on écrit « tous les secrets », avec un s.'),
+    XTT('h12-myt-309', 3, T, 'Les dieux d\'Asgard sont', 'tous', 'venus au grand festin du géant Ægir.', 'Aucun nom ne suit le mot : il remplace « les dieux », plus haut dans la phrase. C\'est masculin pluriel : « tous ».'),
     XSS('h12-myt-310', 3, T, 'Ce collier d\'or plaît à Freyja, et elle', 's\'en', 'pare pour la fête.', 'Avec « je », on dirait « je m\'en pare » : c\'est le verbe « se parer », donc « s\'en ».'),
 
     // Palier 4 : saisie, pièges

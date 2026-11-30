@@ -52,8 +52,8 @@
     P('c1-inv-406', 4, T, 'En ce moment, à la fête de la science, vous', 'faire', 'faites', 'des bulles géantes avec du savon.', '« En ce moment » indique le présent. Piège : avec « vous », « faire » ne prend pas -ez. On écrit « vous faites ».'),
     P('c1-inv-407', 4, T, 'Pendant la démonstration, vous', 'dire', 'dites', 'à voix haute chaque étape, et nous vous écoutons.', '« Nous vous écoutons », au présent, montre le présent. Piège : avec « vous », on écrit « vous dites ».'),
     P('c1-inv-408', 4, T, 'En ce moment, au club, les enfants', 'faire', 'font', 'voler des avions en papier.', '« En ce moment » indique le présent. Avec « les enfants » (ils), « faire » devient « ils font ».'),
-    P('c1-inv-409', 4, T, 'Le samedi, pendant que je fais du judo, mes cousins', 'aller', 'vont', 'au musée des Arts et Métiers.', '« Pendant que je fais », au présent, montre le présent. Avec « mes cousins » (ils), « aller » devient « ils vont ».'),
-    P('c1-inv-410', 4, T, 'Regarde : grâce à cette loupe, je', 'pouvoir', 'peux', 'lire les plus petits chiffres de la montre.', '« Regarde » montre le présent. « Pouvoir » fait « je peux », avec un x à la fin, comme « tu peux ».')
+    P('c1-inv-409', 4, T, 'Le samedi, mes cousins, qui adorent les vieilles machines,', 'aller', 'vont', 'au musée des Arts et Métiers.', 'Le sujet « mes cousins » (ils) est séparé du verbe par « qui adorent… ». Au présent, « aller » fait « ils vont ».'),
+    P('c1-inv-410', 4, T, 'Ces engrenages minuscules, je', 'pouvoir', 'peux', 'enfin les compter grâce à la loupe de l\'horloger.', 'Piège : « ces engrenages » n\'est pas le sujet. Le sujet est « je » : au présent, « pouvoir » fait « je peux », avec un x.')
   ]);
 
   LettresBank.add('conj-2', [
@@ -145,7 +145,7 @@
 
     // Palier 4 : saisie, pièges (-rai ou -rais, sujet éloigné, nous et vous)
     F('c3-inv-401', 4, T, 'Demain, quand mon père aura l\'escabeau, je', 'remplacer', 'remplacerai', 'l\'ampoule du couloir.', '« Quand mon père aura l\'escabeau » annonce un futur certain : -rai sans s ; -rais serait le conditionnel.'),
-    F('c3-inv-402', 4, T, 'L\'an prochain, quand je serai au collège, je', 'participer', 'participerai', 'au concours de robotique.', '« Quand je serai au collège » annonce un futur certain. Avec « je », on écrit -rai, sans s à la fin.'),
+    F('c3-inv-402', 4, T, 'Si mon robot est prêt à temps, l\'an prochain, je', 'participer', 'participerai', 'au concours de robotique.', 'Piège : après « si » suivi du présent (« est »), on met le futur, pas le conditionnel : je participerai, en -rai sans s.'),
     F('c3-inv-403', 4, T, 'Quand je serai grand, je', 'devenir', 'deviendrai', 'ingénieur comme ma tante.', '« Quand je serai grand » : futur. « Devenir » fait « je deviendrai », en -rai sans s.'),
     F('c3-inv-404', 4, T, 'Bientôt, quand j\'aurai lu le manuel, je', 'savoir', 'saurai', 'programmer ce robot sans aide.', '« Quand j\'aurai lu » annonce le futur. « Savoir » fait « je saurai », en -rai sans s ; « saurais » serait le conditionnel.'),
     F('c3-inv-405', 4, T, 'Quand les parents viendront, les élèves de Mme Martin', 'exposer', 'exposeront', 'des inventions dans le hall.', 'Le sujet est « les élèves », pas « Mme Martin ». « Quand les parents viendront » annonce le futur : -ont.'),
@@ -153,7 +153,7 @@
     F('c3-inv-407', 4, T, 'Demain, quand la colle aura séché, Hugo et toi', 'monter', 'monterez', 'les roues du chariot.', '« Hugo et toi », c\'est « vous ». « Quand la colle aura séché » annonce le futur : vous monterez.'),
     F('c3-inv-408', 4, T, 'Dans dix ans, les robots de cette usine', 'fabriquer', 'fabriqueront', 'des vélos électriques.', 'Le sujet est « les robots » (ils), pas « cette usine ». « Dans dix ans » : futur en -ont.'),
     F('c3-inv-409', 4, T, 'Le mois prochain, quand l\'école fêtera la science, nous', 'recevoir', 'recevrons', 'la visite d\'une astronaute.', '« Quand l\'école fêtera la science » est au futur. « Recevoir » change de radical : nous recevrons.'),
-    F('c3-inv-410', 4, T, 'Demain, au laboratoire, quand la professeure le permettra, je', 'mélanger', 'mélangerai', 'deux liquides colorés.', '« Quand la professeure le permettra » annonce un futur certain. Avec « je », -rai sans s : je mélangerai.')
+    F('c3-inv-410', 4, T, 'Demain, au laboratoire, c\'est moi qui', 'mélanger', 'mélangerai', 'les deux liquides colorés, sous l\'œil de la professeure.', 'Piège : « qui » est mis pour « moi », donc le verbe se conjugue avec « je ». « Demain » : futur, je mélangerai.')
   ]);
 
   LettresBank.add('conj-4', [
@@ -170,39 +170,39 @@
     E('c4-inv-110', 1, T, 'Autrefois, les imprimeurs', 'travailler', 'travaillaient', 'debout toute la journée.', '« Autrefois » : habitude passée, imparfait. Avec « ils », on écrit -aient (remplace par « vendaient »).', ['travailler', 'travaillé', 'travaillez']),
 
     // Palier 2 : saisie, -er ou -é
-    E('c4-inv-201', 2, T, 'Au bout de la ligne, le robot doit', 'tourner', 'tourner', 'à gauche.', 'Après le verbe « devoir », le second verbe reste à l\'infinitif : remplace par « vendre », c\'est -er.'),
-    E('c4-inv-202', 2, T, 'Ce matin, la chercheuse a', 'observer', 'observé', 'des cellules au microscope.', 'Après « a » (verbe avoir), on met le participe passé : remplace par « vendu », c\'est -é.'),
-    E('c4-inv-203', 2, T, 'Avec notre robot trieur, nous avons', 'gagner', 'gagné', 'le prix du meilleur prototype.', 'Après « avons » (verbe avoir), on met le participe passé : remplace par « vendu », c\'est -é.'),
-    E('c4-inv-204', 2, T, 'Mon frère adore', 'dessiner', 'dessiner', 'des plans de fusées.', 'Après le verbe « adorer », le second verbe reste à l\'infinitif : remplace par « vendre », c\'est -er.'),
+    E('c4-inv-201', 2, T, 'Au bout de la ligne noire, le petit robot doit vite', 'tourner', 'tourner', 'à gauche pour éviter le mur.', 'Après « doit » (verbe devoir), même avec « vite » au milieu, le verbe reste à l\'infinitif : remplace par « vendre ».'),
+    E('c4-inv-202', 2, T, 'Ce matin, la chercheuse a longuement', 'observer', 'observé', 'des cellules au microscope.', '« Longuement » s\'intercale, mais « a » (verbe avoir) commande le verbe : participe passé, remplace par « vendu ».'),
+    E('c4-inv-203', 2, T, 'Avec notre robot trieur de déchets, nous avons enfin', 'gagner', 'gagné', 'le prix du meilleur prototype.', '« Enfin » s\'intercale, mais après « avons » (verbe avoir), on met le participe passé : remplace par « vendu ».'),
+    E('c4-inv-204', 2, T, 'Le soir, mon grand frère adore', 'dessiner', 'dessiner', 'des plans de fusées dans son carnet.', 'Après le verbe « adorer », le second verbe reste à l\'infinitif : remplace par « vendre », c\'est -er.'),
     E('c4-inv-205', 2, T, 'Vers 1455, Gutenberg a', 'imprimer', 'imprimé', 'une grande Bible avec des caractères mobiles.', 'Après « a » (verbe avoir), on met le participe passé : remplace par « vendu », c\'est -é.'),
-    E('c4-inv-206', 2, T, 'Il faut', 'brancher', 'brancher', 'le câble avant d\'allumer l\'écran.', 'Après « il faut », le verbe reste à l\'infinitif : remplace par « vendre », c\'est -er.'),
-    E('c4-inv-207', 2, T, 'Hier, tu as', 'nettoyer', 'nettoyé', 'toutes les éprouvettes du laboratoire.', 'Après « as » (verbe avoir), on met le participe passé : remplace par « vendu », c\'est -é.'),
+    E('c4-inv-206', 2, T, 'Avant d\'allumer l\'écran, il faut toujours', 'brancher', 'brancher', 'le câble de l\'ordinateur.', '« Toujours » s\'intercale, mais après « il faut », le verbe reste à l\'infinitif : remplace par « vendre ».'),
+    E('c4-inv-207', 2, T, 'Hier, tu as soigneusement', 'nettoyer', 'nettoyé', 'toutes les éprouvettes du laboratoire.', '« Soigneusement » s\'intercale, mais après « as » (verbe avoir), c\'est le participe passé : remplace par « vendu ».'),
     E('c4-inv-208', 2, T, 'Les ingénieurs vont', 'améliorer', 'améliorer', 'le moteur de la voiture électrique.', 'Après le verbe « aller » (ils vont), le second verbe reste à l\'infinitif : remplace par « vendre ».'),
     E('c4-inv-209', 2, T, 'En 1903, les frères Wright ont', 'piloter', 'piloté', 'le premier avion à moteur.', 'Après « ont » (verbe avoir), on met le participe passé : remplace par « vendu », c\'est -é.'),
-    E('c4-inv-210', 2, T, 'Je sais', 'fabriquer', 'fabriquer', 'une lampe avec une pile et un fil.', 'Après le verbe « savoir », le second verbe reste à l\'infinitif : remplace par « vendre », c\'est -er.'),
+    E('c4-inv-210', 2, T, 'Depuis la leçon de sciences, je sais', 'fabriquer', 'fabriquer', 'une lampe avec une pile et un fil.', 'Après le verbe « savoir », le second verbe reste à l\'infinitif : remplace par « vendre », c\'est -er.'),
 
     // Palier 3 : saisie, -er, -é ou -ez
-    E('c4-inv-301', 3, T, 'En ce moment, dans le laboratoire, vous', 'coller', 'collez', 'une étiquette sur chaque tube.', '« En ce moment » montre le présent. Avec « vous », le verbe prend -ez : remplace par « vous prenez » pour vérifier.'),
-    E('c4-inv-302', 3, T, 'En 1911, Marie Curie a', 'remporter', 'remporté', 'son second prix Nobel.', 'Après « a » (verbe avoir), on met le participe passé : remplace par « vendu », c\'est -é.'),
-    E('c4-inv-303', 3, T, 'Pour', 'économiser', 'économiser', 'l\'énergie, nous éteignons les lampes inutiles.', 'Après la préposition « pour », le verbe reste à l\'infinitif : remplace par « vendre », c\'est -er.'),
+    E('c4-inv-301', 3, T, 'Dans le laboratoire, Inès et vous', 'coller', 'collez', 'une étiquette sur chaque tube à essai.', '« Inès et vous », c\'est « vous » : au présent, le verbe prend -ez. Remplace par « vous prenez » pour vérifier.'),
+    E('c4-inv-302', 3, T, 'En 1911, Marie Curie a de nouveau', 'remporter', 'remporté', 'un prix Nobel, cette fois en chimie.', '« De nouveau » sépare « a » du verbe, mais avoir le commande : participe passé, remplace par « vendu », c\'est -é.'),
+    E('c4-inv-303', 3, T, 'Afin d\'', 'économiser', 'économiser', 'l\'énergie de l\'école, nous éteignons toutes les lampes inutiles.', 'Après « afin de » (ici « afin d\' »), le verbe reste à l\'infinitif : remplace par « vendre », c\'est -er.'),
     E('c4-inv-304', 3, T, 'Dans l\'atelier, vous', 'mesurer', 'mesurez', 'chaque planche pendant que je prépare la scie.', '« Pendant que je prépare » est au présent. Avec « vous », le verbe prend -ez : on dirait « vous prenez ».'),
-    E('c4-inv-305', 3, T, 'Jeudi, nous allons', 'visiter', 'visiter', 'un laboratoire de robotique.', 'Après le verbe « aller » (nous allons), le second verbe reste à l\'infinitif : remplace par « vendre ».'),
-    E('c4-inv-306', 3, T, 'Hier, les élèves ont', 'lancer', 'lancé', 'une fusée à eau très haut.', 'Après « ont » (verbe avoir), on met le participe passé : remplace par « vendu », c\'est -é.'),
+    E('c4-inv-305', 3, T, 'Jeudi, nous allons, avec toute la classe et nos correspondants,', 'visiter', 'visiter', 'un laboratoire de robotique.', 'Malgré le groupe intercalé, « allons » (verbe aller) commande le verbe : infinitif, remplace par « vendre ».'),
+    E('c4-inv-306', 3, T, 'Hier, les élèves du club ont, pour la première fois,', 'lancer', 'lancé', 'une fusée à eau au-dessus du préau.', '« Pour la première fois » sépare « ont » du verbe, mais après avoir, c\'est le participe passé : remplace par « vendu ».'),
     E('c4-inv-307', 3, T, 'Pour démarrer, vous pouvez', 'appuyer', 'appuyer', 'sur le bouton vert.', 'Piège : « vous » est le sujet de « pouvez ». Le second verbe reste à l\'infinitif : remplace par « vendre ».'),
     E('c4-inv-308', 3, T, 'Au club, vous', 'programmer', 'programmez', 'de petits robots avec des blocs, et ils bougent déjà.', '« Ils bougent déjà », au présent, montre le présent. Avec « vous », le verbe prend -ez : vous programmez.'),
-    E('c4-inv-309', 3, T, 'Ce matin, j\'ai', 'réparer', 'réparé', 'la roue de mon robot.', 'Après « ai » (verbe avoir), on met le participe passé : remplace par « vendu », c\'est -é.'),
-    E('c4-inv-310', 3, T, 'Cette machine sert à', 'trier', 'trier', 'les bouchons par couleur.', 'Après la préposition « à », le verbe reste à l\'infinitif : remplace par « vendre », c\'est -er.'),
+    E('c4-inv-309', 3, T, 'Le moteur de mon robot était en panne ; ce matin, je l\'ai', 'réparer', 'réparé', 'avec l\'aide de mon grand-père.', 'Dans « je l\'ai », « ai » est le verbe avoir : après lui, c\'est le participe passé. Remplace par « vendu », c\'est -é.'),
+    E('c4-inv-310', 3, T, 'Cette machine, inventée par des élèves ingénieurs, sert à', 'trier', 'trier', 'les bouchons par couleur.', '« Inventée » est un participe, mais le verbe à compléter suit la préposition « à » : infinitif, remplace par « vendre ».'),
 
     // Palier 4 : saisie, les quatre formes avec des pièges
-    E('c4-inv-401', 4, T, 'Avant chaque essai, il faut', 'vérifier', 'vérifier', 'les piles.', 'Après « il faut », le verbe reste à l\'infinitif : remplace par « vendre », c\'est -er.'),
-    E('c4-inv-402', 4, T, 'Grâce à ses capteurs, le robot avance sans', 'heurter', 'heurter', 'les meubles.', 'Après la préposition « sans », le verbe reste à l\'infinitif : remplace par « vendre », c\'est -er.'),
-    E('c4-inv-403', 4, T, 'Vous aimez', 'démonter', 'démonter', 'les vieux réveils.', 'Piège : « vous » est le sujet de « aimez ». Le second verbe reste à l\'infinitif : remplace par « vendre ».'),
-    E('c4-inv-404', 4, T, 'Autrefois, les ingénieurs', 'calculer', 'calculaient', 'avec une règle à calcul.', '« Autrefois » : habitude passée, imparfait. Avec « ils », on écrit -aient (remplace par « vendaient »).'),
+    E('c4-inv-401', 4, T, 'Avant chaque essai, l\'animatrice vous a fait', 'vérifier', 'vérifier', 'les piles du robot.', 'Piège : « vous » et « a » sont là, mais le verbe suit « fait » : il reste à l\'infinitif. On dirait « fait vendre ».'),
+    E('c4-inv-402', 4, T, 'Grâce aux capteurs que vous avez installés, le robot avance sans', 'heurter', 'heurter', 'les meubles.', 'Piège : « vous » est le sujet de « avez installés ». Après la préposition « sans », infinitif : remplace par « vendre ».'),
+    E('c4-inv-403', 4, T, 'Le dimanche, votre sœur et vous aimez', 'démonter', 'démonter', 'les vieux réveils pour comprendre leurs engrenages.', 'Piège : « votre sœur et vous » est le sujet de « aimez ». Le second verbe reste à l\'infinitif : remplace par « vendre ».'),
+    E('c4-inv-404', 4, T, 'Autrefois, à la NASA, les trajectoires des fusées, c\'est une équipe de mathématiciennes qui les', 'calculer', 'calculait', 'à la main.', 'Piège : « les » n\'est pas le sujet. « Qui » est mis pour « une équipe » (elle) : imparfait en -ait, comme « vendait ».'),
     E('c4-inv-405', 4, T, 'Les inventeurs que vous', 'admirer', 'admirez', 'aujourd\'hui ont beaucoup travaillé.', '« Aujourd\'hui » montre le présent. Le sujet de ce verbe est « vous » : il prend -ez. Remplace par « vous prenez ».'),
-    E('c4-inv-406', 4, T, 'En 1876, Alexander Graham Bell a', 'déposer', 'déposé', 'un brevet pour le téléphone.', 'Après « a » (verbe avoir), on met le participe passé : remplace par « vendu », c\'est -é.'),
+    E('c4-inv-406', 4, T, 'En 1876, le brevet du téléphone, c\'est Alexander Graham Bell qui l\'a', 'déposer', 'déposé', 'aux États-Unis.', 'Piège : dans « qui l\'a », « a » est le verbe avoir (pas « à ») : après lui, participe passé. Remplace par « vendu ».'),
     E('c4-inv-407', 4, T, 'Elle prend son carnet pour, dès le début de l\'expérience,', 'noter', 'noter', 'chaque résultat.', 'La préposition « pour » est éloignée, mais elle commande le verbe : infinitif, remplace par « vendre ».'),
-    E('c4-inv-408', 4, T, 'Autrefois, dans les usines, les ouvriers', 'surveiller', 'surveillaient', 'les machines à vapeur.', '« Autrefois » : habitude passée, imparfait. Avec « les ouvriers » (ils), on écrit -aient.'),
-    E('c4-inv-409', 4, T, 'Hier, au laboratoire, après la récréation, le professeur a', 'montrer', 'montré', 'le fonctionnement d\'une dynamo.', 'Le verbe avoir (« a ») est loin du début de la phrase. Après avoir, c\'est le participe passé : remplace par « vendu ».'),
-    E('c4-inv-410', 4, T, 'En ce moment, pendant l\'expérience, vous', 'porter', 'portez', 'des lunettes de protection.', '« En ce moment » montre le présent. Avec « vous », le verbe prend -ez : remplace par « vous prenez » pour vérifier.')
+    E('c4-inv-408', 4, T, 'Autrefois, la machine à vapeur que les ouvriers', 'surveiller', 'surveillaient', 'jour et nuit faisait tourner toute l\'usine.', 'Piège : le sujet de ce verbe n\'est pas « la machine » mais « les ouvriers » (ils) : imparfait en -aient.'),
+    E('c4-inv-409', 4, T, 'Hier, au laboratoire, le professeur nous a, avec une simple roue de vélo,', 'montrer', 'montré', 'comment marche une dynamo.', 'Piège : « nous » est complément et « a » est loin du verbe. Après avoir, participe passé : remplace par « vendu ».'),
+    E('c4-inv-410', 4, T, 'Pendant l\'expérience, c\'est vous qui', 'porter', 'portez', 'les lunettes de protection, et nous qui notons les résultats.', 'Piège : « qui » est mis pour « vous » : au présent, le verbe prend -ez. Remplace par « vous prenez » pour vérifier.')
   ]);
 })();

@@ -36,11 +36,11 @@
     E('a5-spo-302', 3, T, 'Avec mes coéquipiers, nous sommes', 'partir', 'partis', 'tôt pour le tournoi de basket.', '« Nous » réunit des coéquipiers, des garçons : avec « être », le participe se met au masculin pluriel, partis.'),
     E('a5-spo-303', 3, T, 'Les filles du club d\'escalade sont', 'descendre', 'descendues', 'du rocher avec prudence.', 'Le chef est « les filles », pas « le club » : féminin pluriel, le participe prend -es, descendues.'),
     E('a5-spo-304', 3, T, 'L\'équipe de football des cadets est', 'retourner', 'retournée', 'au stade pour fêter sa victoire.', 'Le chef est « l\'équipe », féminin singulier, pas « les cadets » : avec « être », on écrit retournée.'),
-    E('a5-spo-305', 3, T, 'Mes grands-parents sont', 'venir', 'venus', 'me voir nager au championnat.', 'Le sujet « mes grands-parents » est masculin pluriel : avec « être », le participe prend un s, venus.'),
+    E('a5-spo-305', 3, T, 'Les spectateurs, très nombreux ce soir, sont', 'venir', 'venus', 'encourager les joueuses.', 'Le sujet « les spectateurs » est séparé du verbe par « très nombreux ce soir » : masculin pluriel, venus.'),
     E('a5-spo-306', 3, T, 'Inès et Jade, vous êtes', 'arriver', 'arrivées', 'très vite en haut de la voie !', '« Vous », ce sont Inès et Jade, deux filles : avec « être », le participe se met au féminin pluriel, arrivées.'),
     E('a5-spo-307', 3, T, 'La médaille de bronze de ma sœur est', 'rester', 'restée', 'accrochée au mur de sa chambre.', 'Le chef est « la médaille », féminin singulier : avec « être », le participe prend un e, restée.'),
     E('a5-spo-308', 3, T, 'Les deux arbitres du match sont', 'sortir', 'sortis', 'les derniers du terrain.', '« Les derniers » montre que les arbitres sont des hommes : masculin pluriel, le participe prend un s, sortis.'),
-    E('a5-spo-309', 3, T, 'Au départ du marathon, les coureuses kényanes sont', 'partir', 'parties', 'très vite.', 'Qui est-ce qui est parti ? « Les coureuses kényanes », féminin pluriel : le participe prend -es, parties.'),
+    E('a5-spo-309', 3, T, 'Au départ du marathon, les coureuses venues du Kenya sont', 'partir', 'parties', 'très vite.', 'Qui est-ce qui est parti ? « Les coureuses », et non « le Kenya » : féminin pluriel, le participe s\'écrit parties.'),
     E('a5-spo-310', 3, T, 'Le gardien et le capitaine sont', 'monter', 'montés', 'ensemble sur le podium.', 'Le sujet « le gardien et le capitaine » est masculin pluriel : avec « être », le participe prend un s.'),
 
     // Palier 4 : saisie, pièges (sujet inversé, éloigné, masculin et féminin ensemble)
@@ -48,12 +48,12 @@
     E('a5-spo-402', 4, T, 'Ma sœur et mon frère sont', 'devenir', 'devenus', 'moniteurs de ski cet hiver.', 'Un nom féminin et un nom masculin ensemble : le participe se met au masculin pluriel, devenus.'),
     E('a5-spo-403', 4, T, 'Mes coéquipières et moi, nous sommes', 'retourner', 'retournées', 'fières au club après la finale.', '« Fières » montre que « nous » désigne un groupe de filles : avec « être », le participe s\'écrit retournées.'),
     E('a5-spo-404', 4, T, 'Les nageuses du relais, fatiguées mais heureuses, sont', 'sortir', 'sorties', 'du bassin en riant.', 'Le sujet « les nageuses » est loin du verbe, mais il commande : féminin pluriel, le participe s\'écrit sorties.'),
-    E('a5-spo-405', 4, T, 'Ces vélos de course sont', 'arriver', 'arrivés', 'hier au magasin du club.', 'Le chef est « ces vélos », pas « course » : masculin pluriel, le participe prend un s, arrivés.'),
+    E('a5-spo-405', 4, T, 'Le jeune skieur, comme ses deux sœurs, est', 'partir', 'parti', 'tôt vers les pistes.', '« Comme ses deux sœurs » est une simple comparaison : le verbe « est » se rapporte au seul « skieur », d\'où parti.'),
     E('a5-spo-406', 4, T, 'Les filles, à quelle heure êtes-vous', 'arriver', 'arrivées', 'au gymnase ce matin ?', '« Vous », ce sont « les filles », féminin pluriel : même dans une question, le participe s\'écrit arrivées.'),
     E('a5-spo-407', 4, T, 'La raquette de mes deux frères est', 'tomber', 'tombée', 'dans le filet.', 'Le chef est « la raquette », féminin singulier, et non « mes deux frères » : le participe s\'écrit tombée.'),
     E('a5-spo-408', 4, T, 'C\'est à Chamonix que sont', 'naître', 'nés', 'les premiers Jeux olympiques d\'hiver, en 1924.', 'Le sujet est après le verbe : « les premiers Jeux olympiques », masculin pluriel. Le participe de naître donne nés.'),
     E('a5-spo-409', 4, T, 'Le père et la fille sont', 'partir', 'partis', 'ensemble faire le tour du lac à vélo.', 'Un nom masculin et un nom féminin ensemble : le participe se met au masculin pluriel, partis.'),
-    E('a5-spo-410', 4, T, 'Sophie et moi, nous sommes', 'rester', 'restées', 'les dernières dans la piscine.', '« Nous », c\'est Sophie et moi, et « les dernières » montre que ce sont des filles : le participe s\'écrit restées.')
+    E('a5-spo-410', 4, T, 'Madame l\'entraîneuse, vous êtes', 'arriver', 'arrivée', 'bien tôt au gymnase ce matin !', 'Ce « vous » de politesse désigne une seule personne, une femme : le participe est au féminin singulier, arrivée.')
   ]);
 
   LettresBank.add('acc-6', [
@@ -95,15 +95,15 @@
 
     // Palier 4 : saisie, pièges
     H('a6-spo-401', 4, T, 'Quelle belle victoire vous avez', 'remporter', 'remportée', 'dimanche !', 'Vous avez remporté quoi ? « quelle belle victoire », placé avant le verbe : accord au féminin, remportée.'),
-    H('a6-spo-402', 4, T, 'Les photos que maman a', 'prendre', 'prises', 'pendant le tournoi sont affichées au club.', 'Maman a pris quoi ? « que », c\'est-à-dire « les photos », placé avant « a » : accord au féminin pluriel, prises.'),
-    H('a6-spo-403', 4, T, 'Les épreuves que les athlètes ont', 'préparer', 'préparées', 'pendant l\'hiver commencent demain.', 'Ils ont préparé quoi ? « que », c\'est-à-dire « les épreuves », placé avant : accord au féminin pluriel.'),
+    H('a6-spo-402', 4, T, 'Des médailles d\'or ? Cette nageuse en a', 'gagner', 'gagné', 'beaucoup.', 'Le petit mot « en » placé avant n\'entraîne pas d\'accord : le participe reste « gagné ».'),
+    H('a6-spo-403', 4, T, 'Les deux heures que la finale a', 'durer', 'duré', 'nous ont semblé bien courtes.', 'La finale a duré combien de temps, et non quoi : « que » indique une durée, donc pas d\'accord, duré.'),
     H('a6-spo-404', 4, T, 'Les deux buts que notre équipe a', 'marquer', 'marqués', 'nous donnent la victoire.', 'Le sujet est « notre équipe », mais l\'accord se fait avec « que », c\'est-à-dire « les deux buts » : marqués.'),
     H('a6-spo-405', 4, T, 'Ces chaussures de course, ma sœur les a', 'user', 'usées', 'en un seul été.', 'Elle a usé quoi ? « les », qui remplace « ces chaussures », placé avant : accord au féminin pluriel, usées.'),
     H('a6-spo-406', 4, T, 'Combien de médailles le nageur a-t-il', 'gagner', 'gagnées', 'pendant sa carrière ?', 'Il a gagné quoi ? « combien de médailles », placé avant le verbe : accord au féminin pluriel, gagnées.'),
-    H('a6-spo-407', 4, T, 'La nageuse que le public a', 'encourager', 'encouragée', 'a battu son record.', 'Le public a encouragé qui ? « que », c\'est-à-dire « la nageuse », placé avant : accord au féminin, encouragée.'),
-    H('a6-spo-408', 4, T, 'Les exercices que nous avons', 'faire', 'faits', 'à l\'entraînement étaient difficiles.', 'Nous avons fait quoi ? « que », c\'est-à-dire « les exercices », placé avant : accord au masculin pluriel.'),
+    H('a6-spo-407', 4, T, 'Ces exercices, l\'entraîneuse nous les a', 'faire', 'fait', 'répéter dix fois.', '« Fait » suivi d\'un infinitif ne s\'accorde jamais : « les » est ce qu\'on répète, pas ce qu\'on fait.'),
+    H('a6-spo-408', 4, T, 'Les photos qu\'a', 'prendre', 'prises', 'le photographe du club sont superbes.', 'Le sujet « le photographe » est placé après le verbe. Il a pris quoi ? « que », les photos, placé avant : prises.'),
     H('a6-spo-409', 4, T, 'Mes skis, je les ai', 'laisser', 'laissés', 'au pied des pistes.', 'J\'ai laissé quoi ? « les », qui remplace « mes skis », placé avant le verbe : accord au masculin pluriel.'),
-    H('a6-spo-410', 4, T, 'Les crampons que mon frère a', 'nettoyer', 'nettoyés', 'brillent comme des neufs.', 'Il a nettoyé quoi ? « que », c\'est-à-dire « les crampons », placé avant : accord au masculin pluriel.')
+    H('a6-spo-410', 4, T, 'La médaille d\'or, le jury l\'a enfin', 'remettre', 'remise', 'au jeune nageur.', 'Le jury a remis quoi ? « l\' », c\'est-à-dire « la médaille », placé avant. « Au jeune nageur » ne compte pas : remise.')
   ]);
 
   LettresBank.add('acc-7', [
@@ -137,8 +137,8 @@
     K('a7-spo-303', 3, T, 'Les supporters agitent des drapeaux', 'vert foncé', 'vert foncé', 'et blancs.', '« Vert foncé » est fait de deux mots : il reste invariable, alors que « blancs », couleur simple, s\'accorde.'),
     K('a7-spo-304', 3, T, 'La skieuse a des gants', 'mauve', 'mauves', 'assortis à son bonnet.', '« Mauve » vient d\'une fleur, mais il fait partie des couleurs qui s\'accordent : avec « des gants », il prend un s.'),
     K('a7-spo-305', 3, T, 'Dans les tribunes, les enfants agitent des écharpes', 'rouge vif', 'rouge vif', '.', '« Rouge vif » est une couleur faite de deux mots : elle ne s\'accorde pas avec « des écharpes ».'),
-    K('a7-spo-306', 3, T, 'Les ballons de basket sont le plus souvent', 'orange', 'orange', '.', '« Orange » vient du nom d\'un fruit : même après « sont », il ne s\'accorde pas avec « les ballons ».'),
-    K('a7-spo-307', 3, T, 'Mon cousin a reçu une ceinture', 'marron', 'marron', 'au club de judo.', '« Marron » est le nom d\'un fruit : cette couleur ne s\'accorde pas, même avec « une ceinture » au féminin.'),
+    K('a7-spo-306', 3, T, 'Les deux frères jumeaux du club de tennis ont les cheveux', 'châtain', 'châtains', '.', '« Châtain » est un adjectif de couleur, ce n\'est pas le nom du fruit (la châtaigne) : il s\'accorde, châtains.'),
+    K('a7-spo-307', 3, T, 'Pour la fête du club, les gymnastes ont noué des rubans', 'orangé', 'orangés', 'dans leurs cheveux.', '« Orangé » n\'est pas le nom du fruit, c\'est un adjectif : il s\'accorde avec « des rubans », orangés.'),
     K('a7-spo-308', 3, T, 'Les sièges du nouveau gymnase sont', 'gris perle', 'gris perle', 'et très confortables.', '« Gris perle » est une couleur faite de deux mots : elle reste invariable, même avec « les sièges ».'),
     K('a7-spo-309', 3, T, 'Les maillots des cyclistes ont de fines rayures', 'pourpre', 'pourpres', '.', '« Pourpre » fait partie des couleurs qui s\'accordent : avec « de fines rayures », au pluriel, il prend un s.'),
     K('a7-spo-310', 3, T, 'Après le sprint, les joues des coureuses deviennent', 'écarlate', 'écarlates', '.', '« Écarlate » fait partie des couleurs qui s\'accordent : avec « les joues », au pluriel, il prend un s.'),
@@ -149,9 +149,9 @@
     K('a7-spo-403', 4, T, 'Le maillot de bain et la serviette de Léo sont', 'bleu', 'bleus', '.', 'Un nom masculin et un nom féminin ensemble : la couleur simple « bleu » se met au masculin pluriel, bleus.'),
     K('a7-spo-404', 4, T, 'Les médailles du tournoi pendent à des rubans', 'émeraude', 'émeraude', 'et dorés.', '« Émeraude » est le nom d\'une pierre précieuse : elle ne s\'accorde pas, alors que « dorés » s\'accorde.'),
     K('a7-spo-405', 4, T, 'Les coureuses du relais portent des tenues', 'fauve', 'fauves', 'et noires.', '« Fauve » fait partie des couleurs qui s\'accordent : avec « des tenues », féminin pluriel, il prend un s.'),
-    K('a7-spo-406', 4, T, 'Les yeux du gardien de but sont', 'marron', 'marron', 'et rieurs.', '« Marron » vient du nom d\'un fruit : même après « sont », il ne s\'accorde pas avec « les yeux ».'),
+    K('a7-spo-406', 4, T, 'Les tenues de nos gymnastes sont', 'rose bonbon', 'rose bonbon', '.', 'Seul, « rose » s\'accorde. Mais « rose bonbon » est une couleur faite de deux mots : elle reste invariable.'),
     K('a7-spo-407', 4, T, 'Les nouvelles lunettes de ski de mon père sont', 'ocre', 'ocre', '.', '« Ocre » est le nom d\'une terre colorée : cette couleur reste invariable, même avec « les lunettes ».'),
-    K('a7-spo-408', 4, T, 'Sur la piste de slalom, les piquets sont', 'rouge', 'rouges', 'et bleus.', 'Chaque couleur simple s\'accorde avec « les piquets », masculin pluriel : rouges et bleus.'),
+    K('a7-spo-408', 4, T, 'La jeune skieuse fixe la piste de ses grands yeux', 'noisette', 'noisette', 'pleins de courage.', '« Noisette » est le nom d\'un fruit : invariable. Seuls rose, mauve, pourpre, fauve et écarlate font exception.'),
     K('a7-spo-409', 4, T, 'Les vestes des moniteurs de ski sont', 'bleu marine', 'bleu marine', '.', '« Bleu marine » est une couleur faite de deux mots : elle ne s\'accorde pas avec « les vestes ».'),
     K('a7-spo-410', 4, T, 'Après la course, les joues de mes sœurs semblent', 'rose', 'roses', 'de plaisir.', 'Après « semblent », la couleur parle de « les joues » : « rose » fait partie des couleurs qui s\'accordent.')
   ]);
@@ -186,7 +186,7 @@
     N('a8-spo-302', 3, T, 'Le Tour de France fait environ', '3 500', 'trois mille cinq cents', 'kilomètres.', '« Mille » ne prend jamais de s. « Cent », multiplié par cinq et à la fin du nombre, prend un s.'),
     N('a8-spo-303', 3, T, 'Cette saison, notre gardienne a arrêté', '280', 'deux cent quatre-vingts', 'tirs.', '« Cent » est suivi d\'un autre nombre : pas de s. « Vingt », multiplié par quatre et à la fin, prend un s.'),
     N('a8-spo-304', 3, T, 'Les premiers Jeux olympiques modernes ont eu lieu en', '1896', 'mille huit cent quatre-vingt-seize', '.', '« Mille » ne change pas, « cent » et « vingt » sont suivis d\'un autre nombre : aucun s.'),
-    N('a8-spo-305', 3, T, 'Le club a vendu', '700', 'sept cents', 'billets pour la finale.', '« Cent » est multiplié par sept et rien ne vient après lui : il prend un s, sept cents.'),
+    N('a8-spo-305', 3, T, 'En quelques minutes, le téléphérique monte de', '580', 'cinq cent quatre-vingts', 'mètres.', '« Cent » est suivi d\'un autre nombre : pas de s. « Vingt », multiplié par quatre et à la fin, prend un s.'),
     N('a8-spo-306', 3, T, 'La grande course de ski a réuni', '201', 'deux cent un', 'skieurs.', '« Cent » est multiplié par deux, mais il est suivi de « un » : il ne prend pas de s, deux cent un.'),
     N('a8-spo-307', 3, T, 'Le sommet du mont Blanc culmine à plus de', '4 800', 'quatre mille huit cents', 'mètres.', '« Mille » ne prend jamais de s. « Cent », multiplié par huit et à la fin du nombre, prend un s.'),
     N('a8-spo-308', 3, T, 'Pendant cette étape, le cycliste a pédalé', '180', 'cent quatre-vingts', 'kilomètres.', '« Vingt » est multiplié par quatre et termine le nombre : il prend un s. « Cent », seul, n\'en prend pas.'),
@@ -197,12 +197,12 @@
     N('a8-spo-401', 4, T, 'Les Jeux olympiques de Paris ont eu lieu en', '2024', 'deux mille vingt-quatre', '.', '« Mille » ne prend jamais de s, et on met un trait d\'union dans « vingt-quatre », plus petit que cent.'),
     N('a8-spo-402', 4, T, 'Pour la finale, le stade a accueilli', '80 400', 'quatre-vingt mille quatre cents', 'spectateurs.', '« Vingt » est suivi de « mille » : pas de s. « Cent », multiplié par quatre et à la fin, prend un s.'),
     N('a8-spo-403', 4, T, 'Notre club de judo a ouvert ses portes en', '1980', 'mille neuf cent quatre-vingts', '.', '« Cent » est suivi d\'un autre nombre : pas de s. « Vingt », multiplié par quatre et à la fin, prend un s.'),
-    N('a8-spo-404', 4, T, 'Un terrain de football mesure environ', '100', 'cent', 'mètres de long.', 'On n\'écrit jamais « un cent » : on dit simplement « cent », sans s, car il n\'est pas multiplié.'),
+    N('a8-spo-404', 4, T, 'Au départ du trail, Lucas porte le dossard numéro', '200', 'deux cent', '.', 'Ici, le nombre indique un rang (le deux-centième dossard) : « cent » ne prend pas de s, même multiplié.'),
     N('a8-spo-405', 4, T, 'Les coureurs de ce trail montent jusqu\'à', '2 280', 'deux mille deux cent quatre-vingts', 'mètres d\'altitude.', '« Mille » ne change pas, « cent » est suivi d\'un nombre : pas de s. « Vingt », multiplié et à la fin, prend un s.'),
-    N('a8-spo-406', 4, T, 'Le grand tournoi de printemps réunit', '1 600', 'mille six cents', 'jeunes judokas.', 'On n\'écrit pas « un » devant « mille ». « Cent », multiplié par six et à la fin du nombre, prend un s.'),
+    N('a8-spo-406', 4, T, 'Ce champion de tennis a brillé dans les années', '80', 'quatre-vingt', '.', 'Dans « les années quatre-vingt », le nombre désigne un rang, comme « la page quatre-vingt » : vingt ne prend pas de s.'),
     N('a8-spo-407', 4, T, 'Un semi-marathon fait un peu plus de', '21', 'vingt et un', 'kilomètres.', 'Dans « vingt et un », le petit mot « et » remplace le trait d\'union, et « vingt » ne prend pas de s.'),
-    N('a8-spo-408', 4, T, 'L\'arbitre siffle la fin du match de football après', '90', 'quatre-vingt-dix', 'minutes de jeu.', '« Vingt » est suivi de « dix » : il ne termine pas le nombre et ne prend donc pas de s, quatre-vingt-dix.'),
+    N('a8-spo-408', 4, T, 'Le jour de la grande course, la ville a accueilli', '300 000', 'trois cent mille', 'visiteurs.', '« Cent » est suivi de « mille » : il ne termine pas le nombre, donc pas de s. « Mille » ne change jamais.'),
     N('a8-spo-409', 4, T, 'Pendant les vacances, la patinoire a reçu', '4 080', 'quatre mille quatre-vingts', 'visiteurs.', '« Mille » ne prend jamais de s. « Vingt », multiplié par quatre et à la fin du nombre, prend un s.'),
-    N('a8-spo-410', 4, T, 'Notre ville a accueilli', '2 300', 'deux mille trois cents', 'cyclistes pour la grande randonnée.', '« Mille » reste toujours invariable. « Cent », multiplié par trois et à la fin du nombre, prend un s.')
+    N('a8-spo-410', 4, T, 'En une saison, le club a réussi', '1 280', 'mille deux cent quatre-vingts', 'paniers.', 'Pas de « un » devant « mille ». « Cent » est suivi d\'un nombre : pas de s. « Vingt », multiplié et à la fin, prend un s.')
   ]);
 })();

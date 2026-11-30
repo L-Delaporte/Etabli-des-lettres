@@ -11,9 +11,9 @@
     P('a1-ave-101', 1, T, 'Les', 'explorateur', 'explorateurs', 'déplient la carte sur un gros rocher plat.', 'Après « les », le nom est au pluriel : on ajoute un s à « explorateur ».', ['explorateur', 'explorateurx', 'explorateurent']),
     P('a1-ave-102', 1, T, 'Pour descendre la rivière, nous construisons deux', 'radeau', 'radeaux', 'en bambou.', 'Après « deux », le nom est au pluriel : « radeau » finit par -eau, il prend un x.', ['radeaus', 'radeau', 'radeauxs']),
     P('a1-ave-103', 1, T, 'Au campement, les enfants inventent des', 'jeu', 'jeux', 'avec des cailloux et des bâtons.', 'Après « des », le nom est au pluriel : « jeu » finit par -eu, il prend un x.', ['jeus', 'jeu', 'jeuxs']),
-    P('a1-ave-104', 1, T, 'Dans la plaine, nous croisons des', 'cheval', 'chevaux', 'sauvages qui galopent librement.', 'Après « des », le nom est au pluriel : « cheval » devient « chevaux », car -al donne -aux.', ['chevals', 'cheval', 'chevauxs']),
+    P('a1-ave-104', 1, T, 'Au ranch, nous brossons les', 'poney', 'poneys', 'du club.', 'Après « les », le nom est au pluriel : on ajoute un s à « poney ».', ['poney', 'poneyx', 'poneyent']),
     P('a1-ave-105', 1, T, 'Mes', 'boussole', 'boussoles', 'indiquent le nord sans jamais se tromper.', 'Après « mes », le nom est au pluriel : on ajoute un s à « boussole ».', ['boussole', 'boussolex', 'boussolent']),
-    P('a1-ave-106', 1, T, 'Avant le départ, chaque', 'randonneur', 'randonneur', 'remplit sa gourde à la source.', 'Après « chaque », le nom reste au singulier : « randonneur » ne prend pas de s.', ['randonneurs', 'randonneurx', 'randonneurent']),
+    P('a1-ave-106', 1, T, 'Les', 'randonneur', 'randonneurs', 'remplissent leur gourde à la source.', 'Après « les », le nom est au pluriel : on ajoute un s à « randonneur ».', ['randonneur', 'randonneurx', 'randonneurent']),
     P('a1-ave-107', 1, T, 'Au fond de la grotte, la guide nous montre un', 'trésor', 'trésor', 'caché sous les pierres.', 'Après « un », il n\'y en a qu\'un seul : le nom « trésor » reste au singulier, sans s.', ['trésors', 'trésorx', 'trésorent']),
     P('a1-ave-108', 1, T, 'Les', 'chameau', 'chameaux', 'traversent le désert en file indienne.', 'Après « les », le nom est au pluriel : « chameau » finit par -eau, il prend un x.', ['chameaus', 'chameau', 'chameauxs']),
     P('a1-ave-109', 1, T, 'Ces', 'sentier', 'sentiers', 'mènent au lac de montagne.', 'Après « ces », le nom est au pluriel : on ajoute un s à « sentier ».', ['sentier', 'sentierx', 'sentierent']),
@@ -41,15 +41,15 @@
     P('a1-ave-309', 3, T, 'Le jury du concours de cabanes remet trois', 'prix', 'prix', 'aux équipes.', 'Après « trois », le nom est au pluriel, mais « prix » finit déjà par un x : il reste pareil.'),
     P('a1-ave-310', 3, T, 'Après la longue randonnée, Hugo se frotte les', 'genou', 'genoux', 'au bord du lac.', '« Les » annonce un pluriel : « genou » fait partie des 7 mots en -ou qui prennent un x.'),
     // Palier 4 : saisie, pièges
-    P('a1-ave-401', 4, T, 'Plusieurs', 'grotte', 'grottes', 'de la région cachent des lacs souterrains.', 'Après « plusieurs », le nom est au pluriel : on ajoute un s à « grotte ».'),
-    P('a1-ave-402', 4, T, 'Quelques', 'nuage', 'nuages', 'passent au-dessus des dunes.', 'Après « quelques », le nom est au pluriel : on ajoute un s à « nuage ».'),
+    P('a1-ave-401', 4, T, 'Masque sur le nez, les plongeurs de l\'expédition admirent les', 'corail', 'coraux', 'aux mille couleurs du lagon.', '« Les » annonce un pluriel : « corail » fait partie des rares mots en -ail qui deviennent -aux, comme « travail » et « vitrail ».'),
+    P('a1-ave-402', 4, T, 'Dans la plaine australienne, nous apercevons deux', 'émeu', 'émeus', 'qui courent à toute vitesse.', 'Après « deux », le nom est au pluriel : « émeu » est une exception des mots en -eu, il prend un s, comme « pneu » et « bleu ».'),
     P('a1-ave-403', 4, T, 'Le guide traverse les très anciens', 'pont', 'ponts', 'de corde de la jungle.', 'Le petit mot « les » est un peu loin du nom, mais il commande : « pont » prend un s.'),
     P('a1-ave-404', 4, T, 'Dans le noir de la grotte, nos', 'œil', 'yeux', 's\'habituent peu à peu.', 'Après « nos », le nom est au pluriel : « œil » change complètement et devient « yeux ».'),
     P('a1-ave-405', 4, T, 'Avant de partir, chaque', 'exploratrice', 'exploratrice', 'vérifie sa lampe frontale.', 'Après « chaque », le nom reste au singulier, même si elles sont nombreuses : pas de s.'),
     P('a1-ave-406', 4, T, 'Ce matin, aucun', 'nuage', 'nuage', 'ne cache le sommet.', 'Après « aucun », le nom reste au singulier : « nuage » ne prend pas de s.'),
-    P('a1-ave-407', 4, T, 'La traversée de la jungle dure trois', 'jour', 'jours', 'entiers.', 'Après « trois », le nom est au pluriel : on ajoute un s à « jour ».'),
+    P('a1-ave-407', 4, T, 'À la nuit tombée, dans la savane, les', 'chacal', 'chacals', 'rôdent autour du campement endormi.', '« Les » annonce un pluriel : « chacal » fait exception aux mots en -al, il prend un s, comme « bal » et « festival ».'),
     P('a1-ave-408', 4, T, 'Sur la carte, Léa entoure les trois mystérieux', 'tunnel', 'tunnels', 'de la montagne.', 'Les petits mots « les trois » sont loin du nom, mais ils commandent : « tunnel » prend un s.'),
-    P('a1-ave-409', 4, T, 'Au bord du fleuve, quelques', 'animal', 'animaux', 'viennent boire tranquillement.', 'Après « quelques », le nom est au pluriel : « animal » finit par -al, il devient « animaux ».'),
+    P('a1-ave-409', 4, T, 'Au monastère perché sur la falaise, la lumière du matin traverse les', 'vitrail', 'vitraux', 'de la chapelle.', '« Les » annonce un pluriel : « vitrail » ne prend pas simplement un s comme « détail », il devient « vitraux ».'),
     P('a1-ave-410', 4, T, 'Chaque', 'matin', 'matin', ', la cheffe d\'expédition consulte la météo.', 'Après « chaque », le nom reste au singulier : « matin » ne prend pas de s.')
   ]);
 
@@ -89,7 +89,7 @@
     A('a2-ave-310', 3, T, 'Les explorateurs étudient les oiseaux', 'tropical', 'tropicaux', 'de la forêt.', '« Oiseaux » est masculin pluriel : « tropical » finit par -al, il devient « tropicaux ».'),
     // Palier 4 : saisie, pièges
     A('a2-ave-401', 4, T, 'Au sommet de la montagne, les deux sœurs sont', 'joyeux', 'joyeuses', '!', 'Après « sont », l\'adjectif parle des « deux sœurs », féminin pluriel : « joyeux » devient « joyeuses ».'),
-    A('a2-ave-402', 4, T, 'Du haut de la falaise, la rivière semble', 'petit', 'petite', 'et tranquille.', 'Après « semble », l\'adjectif parle de « la rivière », féminin singulier : on ajoute un e.'),
+    A('a2-ave-402', 4, T, 'Au bord du sentier, Hugo ramasse des châtaignes', 'marron', 'marron', 'et brillantes.', '« Marron » est aussi le nom d\'un fruit : employé comme couleur, il reste invariable, sans e ni s, même après « châtaignes ».'),
     A('a2-ave-403', 4, T, 'À la tombée de la nuit, les dunes du désert deviennent', 'froid', 'froides', '.', 'Après « deviennent », l\'adjectif parle des « dunes », féminin pluriel : on ajoute un e et un s.'),
     A('a2-ave-404', 4, T, 'Les traces dans la neige,', 'frais', 'fraîches', 'et nettes, mènent jusqu\'au refuge.', 'L\'adjectif parle des « traces » (féminin pluriel), pas de « neige » : « frais » devient « fraîches ».'),
     A('a2-ave-405', 4, T, 'Le trésor des pirates de l\'île, très', 'ancien', 'ancien', ', dort sous le sable.', 'L\'adjectif parle du « trésor » (masculin singulier), pas de « l\'île » ni des « pirates » : « ancien ».'),
@@ -97,7 +97,7 @@
     A('a2-ave-407', 4, T, 'Au loin, on aperçoit les', 'premier', 'premières', 'lueurs du campement.', 'L\'adjectif est avant « lueurs », féminin pluriel : « premier » devient « premières ».'),
     A('a2-ave-408', 4, T, 'Après l\'averse, le sentier et la piste sont', 'glissant', 'glissants', '.', 'Un nom masculin (« sentier ») et un nom féminin (« piste ») : l\'adjectif va au masculin pluriel.'),
     A('a2-ave-409', 4, T, 'Le guide et la cuisinière du camp semblent', 'content', 'contents', 'du voyage.', 'Un nom masculin (« guide ») et un nom féminin (« cuisinière ») : l\'adjectif va au masculin pluriel.'),
-    A('a2-ave-410', 4, T, 'L\'été prochain, nous préparons une', 'nouveau', 'nouvelle', 'expédition vers les glaciers.', 'L\'adjectif est placé avant « expédition », féminin singulier : « nouveau » devient « nouvelle ».')
+    A('a2-ave-410', 4, T, 'L\'été prochain, au pied du glacier, nous bâtirons un', 'nouveau', 'nouvel', 'abri en pierre.', '« Abri » est masculin singulier, mais il commence par une voyelle : devant lui, « nouveau » devient « nouvel ».')
   ]);
 
   LettresBank.add('acc-3', [
@@ -185,7 +185,7 @@
     C('a4-ave-401', 4, T, 'Sous les palmiers de l\'oasis se', 'reposer', 'reposent', 'les chameaux.', 'Le sujet est après le verbe : qui est-ce qui se repose ? « les chameaux », donc le verbe prend -ent.'),
     C('a4-ave-402', 4, T, 'Chaque', 'équipe', 'équipe', 'reçoit une carte et une boussole.', 'Après « chaque », le nom reste au singulier : « équipe » ne prend pas de s.'),
     C('a4-ave-403', 4, T, 'En hiver, le lac et la rivière de la vallée sont', 'froid', 'froids', '.', 'Un nom masculin (« lac ») et un nom féminin (« rivière ») : l\'adjectif va au masculin pluriel.'),
-    C('a4-ave-404', 4, T, 'Nous découvrons des grottes', 'profond', 'profondes', 'et humides.', 'Les deux adjectifs parlent de « grottes », féminin pluriel : « profond » prend un e et un s.'),
+    C('a4-ave-404', 4, T, 'Pour être bien visibles dans la brume, les guides portent des vestes', 'bleu', 'bleu', 'clair.', '« Bleu clair » est une couleur faite de deux mots : elle reste invariable, même après « vestes », féminin pluriel.'),
     C('a4-ave-405', 4, T, 'Les lanternes du campement, au bord du lac,', 'scintiller', 'scintillent', 'dans la nuit.', 'Qui est-ce qui scintille ? « les lanternes », au pluriel, même si le sujet est loin : -ent.'),
     C('a4-ave-406', 4, T, 'Le guide les', 'appeler', 'appelle', 'pour le départ.', 'Le sujet est « le guide », pas « les » : il appelle, avec deux l et un e.'),
     C('a4-ave-407', 4, T, 'Au village, Lina achète trois très jolis', 'bracelet', 'bracelets', 'en perles.', 'Le petit mot « trois » est loin du nom, mais il commande : « bracelet » prend un s.'),

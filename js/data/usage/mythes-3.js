@@ -22,8 +22,8 @@
     O('u9-myt-101', 1, T, 'Jason et les Argonautes naviguent sur un grand', 'bat…', 'bateau', 'nommé Argo.', 'C\'est un nom masculin qui finit par le son « o » : comme oiseau ou chapeau, il s\'écrit avec -eau.', ['bato', 'batau', 'bateaut']),
     O('u9-myt-102', 1, T, 'Le dieu Hermès porte un', 'chap…', 'chapeau', 'orné de deux petites ailes.', 'Pense à « chapelier », celui qui fait les chapeaux : la famille garde le e. On écrit donc -eau.', ['chapo', 'chapau', 'chapot']),
     O('u9-myt-103', 1, T, 'Le phénix est un', 'ois…', 'oiseau', 'de légende aux plumes rouge et or.', 'Un nom masculin qui finit par le son « o » s\'écrit très souvent -eau. Pense aussi à « oiselet ».', ['oisau', 'oiso', 'oiseaut']),
-    O('u9-myt-104', 1, T, 'Le dieu Éole offre à Ulysse un sac qui renferme les vents : quel', 'cad…', 'cadeau', 'étonnant !', 'Cadeau est un nom masculin qui finit par le son « o » : on l\'écrit -eau, comme un gâteau.', ['cado', 'cadau', 'cadot']),
-    O('u9-myt-105', 1, T, 'La déesse nordique Sif a de longs cheveux d\'or, d\'un', 'j…ne', 'jaune', 'éclatant.', 'Au milieu du mot, le son « o » s\'écrit ici au, comme dans « sauce ». Retiens : j-au-ne.', ['jone', 'jeaune', 'jône']),
+    O('u9-myt-104', 1, T, 'Le dieu Éole offre à Ulysse un', 'cad…', 'cadeau', 'étonnant.', 'Cadeau est un nom masculin qui finit par le son « o » : on l\'écrit -eau, comme un gâteau.', ['cado', 'cadau', 'cadot']),
+    O('u9-myt-105', 1, T, 'La déesse Sif a des cheveux d\'un', 'j…ne', 'jaune', 'éclatant.', 'Au milieu du mot, le son « o » s\'écrit ici au, comme dans « sauce ». Retiens : j-au-ne.', ['jone', 'jeaune', 'jône']),
     O('u9-myt-106', 1, T, 'Le dieu Râ traverse le ciel d\'Égypte, de l\'', '…be', 'aube', 'jusqu\'au soir.', 'Aube commence par au, comme automne ou autre. Ce petit mot est à mémoriser : au-be.', ['obe', 'eaube', 'haube']),
     O('u9-myt-107', 1, T, 'Le dieu Apollon garde un', 'troup…', 'troupeau', 'de belles vaches.', 'Troupeau est un nom masculin qui finit par le son « o » : on écrit -eau. Pense à « une troupe ».', ['troupo', 'troupau', 'troupot']),
     O('u9-myt-108', 1, T, 'Dans le jardin des Hespérides poussent des', 'p…mmes', 'pommes', 'd\'or.', 'Au milieu du mot, le son « o » s\'écrit souvent avec un simple o : pomme, comme pommier.', ['paummes', 'peaummes', 'pômmes']),
@@ -48,11 +48,11 @@
     O('u9-myt-303', 3, T, 'À peine sorti de son', 'berc…', 'berceau', ', le bébé Hermès invente la lyre.', 'Berceau est un nom masculin qui finit par le son « o » : on écrit -eau. Pense à « bercer ».'),
     O('u9-myt-304', 3, T, 'Le dieu Horus a la tête d\'un', 'f…con', 'faucon', '.', 'Au milieu du mot, le son « o » s\'écrit ici au : fau-con. C\'est un mot à mémoriser.'),
     O('u9-myt-305', 3, T, 'Aphrodite arrive sur le rivage, portée par un grand', 'c…quillage', 'coquillage', '.', 'Pense à « une coque » et à « une coquille » : toute la famille s\'écrit avec un simple o.'),
-    O('u9-myt-306', 3, T, 'Odin voyage souvent caché sous un grand', 'mant…', 'manteau', 'bleu.', 'Manteau est un nom masculin qui finit par le son « o » : on l\'écrit -eau, comme chapeau.'),
+    O('u9-myt-306', 3, T, 'Sous le volcan Etna, Héphaïstos fait fondre le bronze dans un énorme', 'ch…dron', 'chaudron', '.', 'Pense à « chaud » : un chaudron sert à faire chauffer. Comme dans « chaud », le son « o » s\'écrit au.'),
     O('u9-myt-307', 3, T, 'Dans les mythes nordiques, Asgard est le', 'roy…me', 'royaume', 'des dieux.', 'Au milieu du mot, le son « o » s\'écrit ici au : roy-au-me. C\'est un mot à mémoriser.'),
     O('u9-myt-308', 3, T, 'Le dieu égyptien Sobek a une tête de', 'cr…codile', 'crocodile', '.', 'Au milieu du mot, on écrit ici un simple o, deux fois de suite : cro-co-di-le.'),
     O('u9-myt-309', 3, T, 'Artémis protège chaque animal', 's…vage', 'sauvage', 'de la forêt.', 'Au milieu du mot, le son « o » s\'écrit ici au : sau-va-ge. C\'est un mot à mémoriser.'),
-    O('u9-myt-310', 3, T, 'Ulysse construit un', 'rad…', 'radeau', 'pour quitter l\'île de la nymphe Calypso.', 'Radeau est un nom masculin qui finit par le son « o » : on l\'écrit -eau, comme bateau.'),
+    O('u9-myt-310', 3, T, 'Déguisés en voyageurs, Zeus et Hermès frappent à toutes les portes du', 'ham…', 'hameau', 'avant d\'être accueillis par Baucis.', 'Un hameau est un tout petit village. C\'est un nom masculin qui finit par le son « o » : on écrit -eau, comme château.'),
 
     // Palier 4 : saisie, pièges (nom féminin, -au, -ot, pluriels en x)
     O('u9-myt-401', 4, T, 'Le dieu égyptien Amon est souvent peint avec la', 'p…', 'peau', 'bleue.', 'Piège ! Un nom féminin ne finit jamais en -eau, sauf l\'eau et la peau. On écrit donc « la peau ».'),
@@ -64,17 +64,17 @@
     O('u9-myt-407', 4, T, 'Aux jeux d\'Olympie, les athlètes lancent le', 'javel…', 'javelot', '.', 'Piège ! Ici, le son « o » final s\'écrit -ot, avec un t muet, comme dans « sabot ». Mot à mémoriser.'),
     O('u9-myt-408', 4, T, 'Quand Héraclès porte le ciel à sa place, le géant Atlas fait enfin une', 'p…se', 'pause', '.', 'Piège ! Une pause, c\'est un arrêt : elle s\'écrit avec au. La « pose », c\'est la façon de se tenir.'),
     O('u9-myt-409', 4, T, 'Face à la devinette du Sphinx, Œdipe fait', 'zér…', 'zéro', 'faute.', 'Piège ! Zéro finit par un simple o, pas par -eau, comme numéro ou vélo. C\'est un mot à mémoriser.'),
-    O('u9-myt-410', 4, T, 'Pour les Grecs,', '…cun', 'aucun', 'cheval ne vole aussi haut que Pégase.', 'Aucun commence par au, comme autre ou aussi. Ce petit mot très courant est à mémoriser : au-cun.')
+    O('u9-myt-410', 4, T, 'Rejeté par la mer sur l\'île des Phéaciens, Ulysse goûte enfin un long', 'rep…', 'repos', 'sous les oliviers.', 'Piège ! Repos est un nom masculin, mais il ne finit pas par -eau. Pense à « reposer » : un simple o, puis un s muet.')
   ]);
 
   LettresBank.add('us-10', [
     // Palier 1 : QCM, un ou une devant le nom
     L('u10-myt-101', 1, T, 'Le berger Aristée soigne une', 'ab…', 'abeille', 'tombée de la ruche.', 'Avec « une », la fin est longue : une abeille, avec -eille. Le e final marque le féminin.', ['abeil', 'abeile', 'abeye']),
-    L('u10-myt-102', 1, T, 'Déposé endormi sur son île, Ulysse a un', 'rév…', 'réveil', 'plein de surprises.', 'Avec « un », la fin est courte : un réveil, sans e final. C\'est un nom masculin.', ['réveille', 'réveile', 'révei']),
+    L('u10-myt-102', 1, T, 'Sur son île, Ulysse a un', 'rév…', 'réveil', 'plein de surprises.', 'Avec « un », la fin est courte : un réveil, sans e final. C\'est un nom masculin.', ['réveille', 'réveile', 'révei']),
     L('u10-myt-103', 1, T, 'Le coiffeur du roi Midas aperçoit une', 'or…', 'oreille', 'd\'âne sous son bonnet.', 'Avec « une », la fin est longue : une oreille, avec -eille, comme une abeille.', ['oreil', 'oreile', 'aureille']),
     L('u10-myt-104', 1, T, 'Héphaïstos fabrique un', 'faut…', 'fauteuil', 'd\'or pour sa mère Héra.', 'Avec « un », la fin est courte : un fauteuil, avec -euil, sans e final.', ['fauteuille', 'fauteil', 'fauteuile']),
     L('u10-myt-105', 1, T, 'Apollon choisit une', 'f…', 'feuille', 'de laurier pour sa couronne.', 'Avec « une », la fin est longue : une feuille, avec -euille. Le e final marque le féminin.', ['feuil', 'feille', 'feuile']),
-    L('u10-myt-106', 1, T, 'Aux jeux d\'Olympie, le vainqueur ne reçoit pas une', 'méd…', 'médaille', ', mais une couronne d\'olivier.', 'Avec « une », la fin est longue : une médaille, avec -aille. Le e final marque le féminin.', ['médail', 'médaile', 'médaye']),
+    L('u10-myt-106', 1, T, 'À Olympie, le vainqueur reçoit une couronne, pas une', 'méd…', 'médaille', '.', 'Avec « une », la fin est longue : une médaille, avec -aille. Le e final marque le féminin.', ['médail', 'médaile', 'médaye']),
     L('u10-myt-107', 1, T, 'Hypnos est le dieu grec du', 'somm…', 'sommeil', '.', 'On dit « le sommeil » : c\'est un nom masculin, donc la fin est courte, -eil, comme un réveil.', ['sommeille', 'someil', 'sommeile']),
     L('u10-myt-108', 1, T, 'La déesse égyptienne Héqet ressemble à une', 'gren…', 'grenouille', '.', 'Avec « une », la fin est longue : une grenouille, avec -ouille. Le e final marque le féminin.', ['grenouil', 'grenouile', 'grenoulle']),
     L('u10-myt-109', 1, T, 'Les visiteurs entrent dans le temple d\'Athéna par un haut', 'port…', 'portail', '.', 'Avec « un », la fin est courte : un portail, avec -ail, sans e final. Pense à « une porte ».', ['portaille', 'portaile', 'portai']),
@@ -102,7 +102,7 @@
     L('u10-myt-307', 3, T, 'Le dieu Pan protège le', 'bét…', 'bétail', 'dans les prés de la montagne.', 'Avec « le », c\'est un nom masculin : la fin est courte, -ail, comme un portail.'),
     L('u10-myt-308', 3, T, 'Prométhée cache une braise dans un', 'fen…', 'fenouil', 'creux pour l\'offrir aux humains.', 'Avec « un », la fin est courte : un fenouil, avec -ouil, sans e final. C\'est une plante à tige creuse.'),
     L('u10-myt-309', 3, T, 'Dans le bois sacré, un oiseau', 'gaz…', 'gazouille', 'pour saluer Artémis.', 'C\'est un verbe : l\'oiseau gazouille. Pour les verbes, c\'est toujours la fin longue : -ouille.'),
-    L('u10-myt-310', 3, T, 'Avec un', 'appar…', 'appareil', 'photo, Lina prend le temple d\'Athéna en image.', 'Avec « un », la fin est courte : un appareil, avec -eil, sans e final. Et ap- double le p.'),
+    L('u10-myt-310', 3, T, 'Chaque matin, sur l\'Olympe, Zeus réunit autour de lui un grand', 'cons…', 'conseil', 'des dieux.', 'Le mot « grand » s\'intercale, mais c\'est bien « un conseil » : nom masculin, fin courte -eil, sans e final.'),
 
     // Palier 4 : saisie, pièges (-ueil, portefeuille, verbes, adjectif)
     L('u10-myt-401', 4, T, 'Le roi Alcinoos réserve à Ulysse un', 'acc…', 'accueil', 'chaleureux.', 'Piège ! Après c, on écrit -ueil et pas -euil, pour garder le son « k » : un accueil, un recueil.'),
@@ -112,9 +112,9 @@
     L('u10-myt-405', 4, T, 'Athéna se déguise en', 'vi…', 'vieille', 'dame pour parler à Arachné.', 'Piège ! Vieille est un adjectif féminin, accordé avec « dame » : il prend la fin longue, -eille.'),
     L('u10-myt-406', 4, T, 'Dans son', 'portef…', 'portefeuille', ', Noé garde une image du cheval Pégase.', 'Piège ! C\'est un nom masculin, mais il garde la fin longue -euille, car il est fait du mot « feuille ».'),
     L('u10-myt-407', 4, T, 'Un archéologue', 'f…', 'fouille', 'le sol pour retrouver le temple d\'Apollon.', 'Piège ! C\'est un verbe : il fouille. Pour les verbes, c\'est toujours la fin longue : -ouille.'),
-    L('u10-myt-408', 4, T, 'Le vent Zéphyr', 'chat…', 'chatouille', 'doucement les fleurs du printemps.', 'C\'est un verbe : le vent chatouille. Les verbes prennent toujours la fin longue : -ouille.'),
+    L('u10-myt-408', 4, T, 'Nuit et jour, dans sa forge brûlante, Héphaïstos', 'trav…', 'travaille', 'le bronze des dieux.', 'Piège ! Le nom « un travail » a la fin courte, mais ici c\'est un verbe : il travaille, avec la fin longue -aille.'),
     L('u10-myt-409', 4, T, 'Grâce au fil d\'Ariane, Thésée se', 'débr…', 'débrouille', 'très bien dans le labyrinthe.', 'Piège ! C\'est un verbe : il se débrouille. Pour les verbes, on écrit toujours la fin longue : -ouille.'),
-    L('u10-myt-410', 4, T, 'La pluie envoyée par Zeus', 'm…', 'mouille', 'les champs de blé.', 'C\'est un verbe : la pluie mouille. Les verbes prennent toujours la fin longue, -ouille.')
+    L('u10-myt-410', 4, T, 'Au matin, la déesse Éos', 'rév…', 'réveille', 'les dieux encore plongés dans le sommeil.', 'Piège ! Le nom « un réveil » a la fin courte, mais ici c\'est un verbe : Éos réveille, avec la fin longue -eille.')
   ]);
 
   LettresBank.add('us-11', [
@@ -123,7 +123,7 @@
     I('u11-myt-102', 1, T, 'La lance du dieu Odin ne manque', 'jam…', 'jamais', 'sa cible.', 'Jamais est un mot invariable qui finit par -ais, avec un s muet. Range-le avec toujours et depuis.', ['jamai', 'jamait', 'jamés']),
     I('u11-myt-103', 1, T, 'Le centaure Chiron a', 'beauc…', 'beaucoup', 'd\'élèves célèbres.', 'Beaucoup commence comme « beau » et finit par un p muet, comme trop. Ce mot ne change jamais.', ['beaucou', 'beaucoud', 'beaucoups']),
     I('u11-myt-104', 1, T, 'Pénélope attend', 'longtem…', 'longtemps', 'le retour d\'Ulysse.', 'Longtemps est fait de « long » et de « temps » : il garde le p et le s muets de « temps ».', ['longtemp', 'longtems', 'longtant']),
-    I('u11-myt-105', 1, T, 'Athéna est la plus sage', 'parm…', 'parmi', 'les dieux grecs.', 'Piège ! Parmi n\'a jamais de s, alors que jamais et toujours en ont un. Il ne change jamais.', ['parmis', 'parmit', 'parmie']),
+    I('u11-myt-105', 1, T, 'Athéna est la plus sage', 'parm…', 'parmi', 'les dieux grecs.', 'Parmi finit par un i, sans s ni t. Ce petit mot invariable ne change jamais.', ['parmis', 'parmit', 'parmie']),
     I('u11-myt-106', 1, T, 'Les Grecs racontent ces mythes', 'depui…', 'depuis', 'près de trois mille ans.', 'Depuis est invariable et finit par un s muet, comme puis. Range-le avec toujours et jamais.', ['depui', 'depuit', 'depuix']),
     I('u11-myt-107', 1, T, 'Thésée déroule le fil d\'Ariane,', 'ensui…', 'ensuite', 'il le suit pour ressortir.', 'Ensuite est invariable et finit par -te, comme « suite ». Pense : en-suite, ce qui vient après.', ['ensuit', 'ensuitte', 'ensuis']),
     I('u11-myt-108', 1, T, 'Ulysse voyage', 'pend…', 'pendant', 'dix ans avant de revoir Ithaque.', 'Pendant finit par un t muet, comme souvent et maintenant. Ce mot invariable ne change jamais.', ['pendan', 'pendent', 'pendand']),
@@ -163,7 +163,7 @@
     I('u11-myt-406', 4, T, 'La déesse Freyja aime', 'aut…', 'autant', 'les chats que les bijoux.', 'Autant commence par au et finit par -ant avec un t muet. Ce mot invariable ne change jamais.'),
     I('u11-myt-407', 4, T, 'Les nymphes vivent tout', 'pr…', 'près', 'des rivières et des fontaines.', 'Piège ! Près, qui veut dire « pas loin », prend un accent grave et un s. Ne le confonds pas avec « prêt ».'),
     I('u11-myt-408', 4, T, 'Héraclès soulève le rocher', 's…', 'sans', 'le moindre effort.', 'Piège ! Sans, le contraire de « avec », s\'écrit -ans. Ne le confonds pas avec « sang » ni « cent ».'),
-    I('u11-myt-409', 4, T, 'La grande statue d\'Athéna se tenait', 'debo…', 'debout', 'dans le Parthénon.', 'Debout finit par un t muet, comme « bout ». Pense : de-bout. Ce mot ne change jamais.'),
+    I('u11-myt-409', 4, T, 'Avant de bâtir Rome, Romulus trace d\'', 'ab…', 'abord', 'un sillon tout autour de la future ville.', 'Piège ! D\'abord ne prend jamais de s, même s\'il finit par une consonne muette : c\'est un d, comme dans « bord ».'),
     I('u11-myt-410', 4, T, 'Sleipnir galope', 'tellem…', 'tellement', 'vite qu\'il dépasse le vent.', 'Tellement est un adverbe en -ment, fait sur « telle » avec deux l. Comme tous les adverbes, il est invariable.')
   ]);
 
@@ -178,7 +178,7 @@
     Sa('u12-myt-107', 1, T, 'La déesse égyptienne Taouret ressemble à un', '…ippopotame', 'hippopotame', '.', 'Ce mot vient du grec « hippos », le cheval : il commence par un h muet et prend deux p.', ['ippopotame', 'hipopotame', 'hypopotame']),
     Ti('u12-myt-108', 1, T, 'Pour les Égyptiens, l\'écriture est une', 'inven…', 'invention', 'du dieu Thot.', 'Pense au verbe « inventer » : il contient un t. Le nom s\'écrit donc avec -tion : invention.', ['invension', 'invenssion', 'invencion']),
     Ob('u12-myt-109', 1, T, 'Chiron est un', 'cent…re', 'centaure', 'sage, mi-homme, mi-cheval.', 'Au milieu du mot, le son « o » s\'écrit ici au : cen-tau-re. C\'est un mot à mémoriser.', ['centore', 'centeaure', 'santaure']),
-    Ai('u12-myt-110', 1, T, 'Sur la plage, Lina trouve une', 'bout…', 'bouteille', 'ornée d\'un dessin du dieu Poséidon.', 'Avec « une », la fin est longue : une bouteille, avec -eille, comme une abeille.', ['bouteil', 'bouteile', 'boutteille']),
+    Ai('u12-myt-110', 1, T, 'Sur la plage, Lina trouve une', 'bout…', 'bouteille', 'ornée d\'un dessin de Poséidon.', 'Avec « une », la fin est longue : une bouteille, avec -eille, comme une abeille.', ['bouteil', 'bouteile', 'boutteille']),
 
     // Palier 2 : saisie
     Mu('u12-myt-201', 2, T, 'Nettoyer les écuries d\'Augias en un jour est un bel', 'exploi…', 'exploit', 'd\'Héraclès.', 'Pense au verbe « exploiter » : on y entend le t. Le mot « exploit » finit donc par un t muet.'),
@@ -201,7 +201,7 @@
     Gu('u12-myt-306', 3, T, 'Chaque', 'villa…ois', 'villageois', 'apporte des fruits au temple de Déméter.', 'Devant o, il faut un e pour garder le g doux : villageois, comme un pigeon. Pense à « village ».'),
     Sa('u12-myt-307', 3, T, 'Chaque soir, la barque du dieu Râ descend derrière l\'', '…orizon', 'horizon', '.', 'Horizon commence par un h muet, qu\'on retrouve dans « horizontal ». C\'est un mot à mémoriser.'),
     Ti('u12-myt-308', 3, T, 'Chaque été, l\'', 'inonda…', 'inondation', 'du Nil, offerte par le dieu Hâpy, rend la terre fertile.', 'Pense à « inonder » : les noms en « -ation » s\'écrivent avec -tion, comme « natation ».'),
-    Ob('u12-myt-309', 3, T, 'Odin possède un', 'ann…', 'anneau', 'd\'or magique nommé Draupnir.', 'Anneau est un nom masculin qui finit par le son « o » : on écrit -eau. Pense à « annelé ».'),
+    Ob('u12-myt-309', 3, T, 'Après un terrible', 'n…frage', 'naufrage', ', Ulysse est rejeté seul sur le rivage des Phéaciens.', 'Au début du mot, le son « o » s\'écrit ici au : nau-fra-ge. Ce mot savant vient du latin « navis », le navire.'),
     In('u12-myt-310', 3, T, 'Le dieu Apollon aime', 'surt…', 'surtout', 'la musique et la poésie.', 'Surtout est fait de « sur » et de « tout » : il garde le t muet de « tout ». Il ne change jamais.'),
 
     // Palier 4 : saisie, pièges de toutes les cartes

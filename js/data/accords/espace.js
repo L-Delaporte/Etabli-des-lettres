@@ -44,13 +44,13 @@
     P('a1-esp-310', 3, T, 'Notre club d\'astronomie remporte deux', 'prix', 'prix', 'au concours de fusées à eau.', '« Deux » annonce le pluriel, mais « prix » finit déjà par un x : il ne change pas.'),
 
     // Palier 4 : saisie, pièges
-    P('a1-esp-401', 4, T, 'Trois', 'astronaute', 'astronautes', 'partagent la petite capsule pendant le voyage.', 'Un nombre comme « trois » annonce plusieurs astronautes : le nom prend un s.'),
-    P('a1-esp-402', 4, T, 'Quelques', 'nuage', 'nuages', 'cachent encore la Lune ce soir.', 'Le petit mot « quelques » annonce plusieurs nuages : le nom prend un s.'),
+    P('a1-esp-401', 4, T, 'Mercure est l\'une des', 'planète', 'planètes', 'les plus chaudes du système solaire.', '« Une » fait penser au singulier, mais « l\'une des » veut dire « une parmi plusieurs planètes » : le nom prend un s.'),
+    P('a1-esp-402', 4, T, 'Après l\'averse, au-dessus de la base de lancement, deux', 'arc-en-ciel', 'arcs-en-ciel', 'se dessinent.', '« Deux » annonce le pluriel, mais dans « arc-en-ciel », seul « arc » prend un s : il y a plusieurs arcs et un seul ciel.'),
     P('a1-esp-403', 4, T, 'Les très vieux', 'télescope', 'télescopes', 'du musée fonctionnent encore.', 'Le petit mot « les » est un peu loin, mais il commande toujours : le nom prend un s, des télescopes.'),
     P('a1-esp-404', 4, T, 'Pendant une éclipse, il faut protéger ses', 'œil', 'yeux', 'avec des lunettes spéciales.', '« Ses » annonce le pluriel, et « œil » change complètement : un œil, des yeux.'),
     P('a1-esp-405', 4, T, 'Avant le départ, chaque', 'astronaute', 'astronaute', 'reçoit une combinaison à sa taille.', 'Après « chaque », on parle des astronautes un par un : le nom reste au singulier, sans s.'),
     P('a1-esp-406', 4, T, 'Aucun', 'nuage', 'nuage', 'ne cache les étoiles cette nuit.', 'Après « aucun », on ne parle pas de plusieurs nuages : le nom reste au singulier, sans s.'),
-    P('a1-esp-407', 4, T, 'Plusieurs', 'sonde', 'sondes', 'explorent aujourd\'hui la planète Mars.', 'Le petit mot « plusieurs » annonce le pluriel : on ajoute un s à « sonde ».'),
+    P('a1-esp-407', 4, T, 'Vues de l\'espace, les villes illuminées ressemblent à de scintillants', 'bijou', 'bijoux', 'posés sur la Terre.', '« De scintillants » annonce le pluriel malgré l\'adjectif placé avant, et « bijou » est l\'un des sept noms en -ou qui prennent un x.'),
     P('a1-esp-408', 4, T, 'Les plus grands', 'observatoire', 'observatoires', 'du monde se trouvent souvent en haut des montagnes.', 'Le petit mot « les », placé avant « plus grands », commande le nom : on ajoute un s.'),
     P('a1-esp-409', 4, T, 'Des milliards de minuscules', 'morceau', 'morceaux', 'de glace forment les anneaux de Saturne.', '« Des milliards de » annonce le pluriel, et les noms en -eau prennent un x : des morceaux.'),
     P('a1-esp-410', 4, T, 'Combien de', 'planète', 'planètes', 'vois-tu ce soir dans le ciel ?', 'Les mots « combien de » annoncent qu\'on compte plusieurs planètes : le nom prend un s.')
@@ -95,7 +95,7 @@
 
     // Palier 4 : saisie, pièges
     A('a2-esp-401', 4, T, 'Depuis la Lune, la Terre semble', 'petit', 'petite', 'comme une bille.', 'Après « semble », l\'adjectif parle de « la Terre » (féminin singulier) : on ajoute un e, petite.'),
-    A('a2-esp-402', 4, T, 'Au lever du jour, les étoiles deviennent', 'invisible', 'invisibles', '.', 'Après « deviennent », l\'adjectif parle de « les étoiles » (féminin pluriel) : on ajoute un s.'),
+    A('a2-esp-402', 4, T, 'Prises de trop loin, les photos de la planète restent', 'flou', 'floues', '.', 'Ce sont « les photos » qui restent floues, pas « la planète » : l\'adjectif va au féminin pluriel, floues.'),
     A('a2-esp-403', 4, T, 'La nuit, la surface de Mars devient très', 'froid', 'froide', '.', 'Après « devient », l\'adjectif parle de « la surface » (féminin singulier) : on ajoute un e, froide.'),
     A('a2-esp-404', 4, T, 'Ces planètes, que l\'on voit à l\'œil nu, sont', 'lumineux', 'lumineuses', '.', 'L\'adjectif est loin, mais il parle de « ces planètes » (féminin pluriel) : lumineux devient lumineuses.'),
     A('a2-esp-405', 4, T, 'En Norvège, nous admirons de', 'beau', 'belles', 'aurores dans le ciel.', 'L\'adjectif, placé devant, parle de « aurores » (féminin pluriel) : beau devient belle, puis prend un s.'),
@@ -103,7 +103,7 @@
     A('a2-esp-407', 4, T, 'La Lune et le Soleil paraissent', 'rond', 'ronds', 'dans le ciel.', 'L\'adjectif parle d\'un nom féminin et d\'un nom masculin ensemble : il se met au masculin pluriel, ronds.'),
     A('a2-esp-408', 4, T, 'La montre et le carnet de l\'astronaute sont', 'neuf', 'neufs', 'pour la mission.', 'Les chefs sont « la montre » (féminin) et « le carnet » (masculin) : l\'attribut après « sont » va au masculin pluriel.'),
     A('a2-esp-409', 4, T, 'Les nuits d\'été sont', 'doux', 'douces', 'pour observer les étoiles.', 'Après « sont », l\'adjectif parle de « les nuits » (féminin pluriel) : doux devient douce, puis prend un s.'),
-    A('a2-esp-410', 4, T, 'Ce soir, la Lune et le ciel sont', 'clair', 'clairs', '.', '« La Lune » et « le ciel » : un féminin et un masculin ensemble, l\'adjectif va au masculin pluriel.')
+    A('a2-esp-410', 4, T, 'Dans le ciel d\'hiver, Bételgeuse et Aldébaran brillent comme deux points', 'orange', 'orange', '.', '« Orange » est d\'abord le nom d\'un fruit : cet adjectif de couleur reste invariable, deux points orange.')
   ]);
 
   LettresBank.add('acc-3', [

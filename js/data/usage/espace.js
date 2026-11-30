@@ -15,7 +15,7 @@
     M('u1-esp-105', 1, T, 'Pour aller sur Mars, les astronautes feront un très', 'lon…', 'long', 'voyage.', 'Au féminin, on dit « longue » : on entend le g. Le mot « long » finit donc par un g muet.', ['lont', 'lons', 'lon']),
     M('u1-esp-106', 1, T, 'L\'astronaute regarde la Terre par le hublot', 'ron…', 'rond', 'de la station spatiale.', 'Au féminin, on dit « ronde » : le d s\'entend. Donc « rond » s\'écrit avec un d muet à la fin.', ['ront', 'rons', 'ron']),
     M('u1-esp-107', 1, T, 'Au décollage, la fusée fait un', 'brui…', 'bruit', 'énorme.', 'Pense à « bruiter » ou à « bruitage » : on y entend le t. Le mot « bruit » finit donc par un t muet.', ['bruis', 'bruie', 'brui']),
-    M('u1-esp-108', 1, T, 'Cette', 'nui…', 'nuit', ', le ciel est rempli d\'étoiles brillantes.', 'Pense à « nuitée », une nuit passée quelque part : on y entend le t. « Nuit » finit par un t muet.', ['nuis', 'nuie', 'nui']),
+    M('u1-esp-108', 1, T, 'Jupiter est un très', 'gro…', 'gros', 'astre.', 'Au féminin, on dit « grosse » : on entend le s. Le mot « gros » garde donc un s muet à la fin.', ['grot', 'grop', 'gro']),
     M('u1-esp-109', 1, T, 'Sur la Lune, le sol est couvert d\'un sable', 'gri…', 'gris', 'et très fin.', 'Au féminin, on dit « grise » : on entend le s, qui chante « z ». « Gris » garde donc un s muet.', ['grit', 'grix', 'gri']),
     M('u1-esp-110', 1, T, 'Pour sortir de la station, l\'astronaute enfile un scaphandre', 'blan…', 'blanc', '.', 'Au féminin, on dit « blanche » : le c devient « ch ». Le mot « blanc » finit donc par un c muet.', ['blant', 'blanq', 'blan']),
 
@@ -47,13 +47,13 @@
     M('u1-esp-401', 4, T, 'Parmi toutes les planètes, Saturne est mon astre', 'favor…', 'favori', '.', 'Piège ! Le féminin « favorite » a un t, mais « favori » s\'écrit sans t. C\'est un mot à mémoriser.'),
     M('u1-esp-402', 4, T, 'Quand le Soleil s\'agite, les astronautes se mettent à l\'', 'abr…', 'abri', 'dans un module protégé.', 'Piège ! On dit « abriter », avec un t, mais « abri » n\'a pas de lettre muette à la fin. À mémoriser !'),
     M('u1-esp-403', 4, T, 'Le bras de la station attrape la capsule avec un', 'croche…', 'crochet', 'solide.', 'Pense au verbe « crocheter » : on y entend le t. Le mot « crochet » finit donc par un t muet, pas par un s.'),
-    M('u1-esp-404', 4, T, 'L\'astronaute porte une réserve d\'air sur le', 'do…', 'dos', '.', 'Pense à « dossier » ou à « dossard » : on y entend le s. Le mot « dos » finit donc par un s muet.'),
+    M('u1-esp-404', 4, T, 'Dans la station, une lourde caisse semble ne plus avoir aucun', 'poi…', 'poids', '.', 'Piège ! On pense à « peser », mais « poids » s\'écrit avec deux lettres muettes, un d et un s. C\'est un mot à mémoriser.'),
     M('u1-esp-405', 4, T, 'Notre galaxie n\'est qu\'une toute petite partie de l\'', 'univer…', 'univers', '.', 'Pense à « universel » : on y entend le s. Même au singulier, « univers » finit donc par un s muet.'),
     M('u1-esp-406', 4, T, 'L\'étoile Polaire montre toujours la direction du', 'nor…', 'nord', '.', 'Pense à « nordique » : le d s\'entend. Le mot « nord » s\'écrit donc avec un d muet, pas un t.'),
     M('u1-esp-407', 4, T, 'Avec ses dunes rouges, Mars ressemble à un immense', 'déser…', 'désert', '.', 'Pense à « désertique » : on y entend le t. Le mot « désert » finit donc par un t muet, pas par un s.'),
     M('u1-esp-408', 4, T, 'Au repas, les astronautes mangent un sachet de', 'ri…', 'riz', 'aux légumes.', 'Piège ! Pense à « rizière », le champ où pousse le riz : on y entend le z. « Riz » finit par un z muet.'),
-    M('u1-esp-409', 4, T, 'Pour passer d\'un module à l\'autre, on flotte dans un couloir', 'étroi…', 'étroit', '.', 'Au féminin, on dit « étroite » : le t s\'entend. Le mot « étroit » garde donc un t muet à la fin.'),
-    M('u1-esp-410', 4, T, 'Sur Mars, un petit', 'robo…', 'robot', 'roule et prend des photos du sol.', 'Pense à « robotique » : on y entend le t. Le mot « robot » finit donc par un t muet, pas par un d.')
+    M('u1-esp-409', 4, T, 'En apesanteur, le', 'cor…', 'corps', 'de l\'astronaute grandit de quelques centimètres.', 'Piège ! « Corporel » réveille le p, mais « corps » garde aussi un s muet, même au singulier : deux lettres muettes.'),
+    M('u1-esp-410', 4, T, 'Un minuscule', 'débri…', 'débris', 'a laissé une petite fissure sur un hublot de la station.', 'Piège ! Même au singulier, on écrit « un débris » avec un s. Pense à « briser », où le s s\'entend.')
   ]);
 
   LettresBank.add('us-2', [
@@ -95,13 +95,13 @@
 
     // Palier 4 : pièges, les mots qui ne doublent pas
     D('u2-esp-401', 4, T, 'Ce soir, la', 'comè…e', 'comète', 'traverse le ciel avec sa longue queue.', 'Piège ! Avec l\'accent grave sur le è, pas besoin de doubler : « comète » n\'a qu\'un t.'),
-    D('u2-esp-402', 4, T, 'Au-dessus de la station, une', 'étoi…e', 'étoile', 'brille plus fort que les autres.', 'Piège ! Ce n\'est pas la fin -elle : on entend « oi » avant le l, et « étoile » n\'a qu\'un l.'),
+    D('u2-esp-402', 4, T, 'En', 'a…esanteur', 'apesanteur', ', les astronautes et leurs outils flottent dans la cabine.', 'Piège ! « Apesanteur » ne prend qu\'un p : c\'est a-, qui veut dire « sans », collé à « pesanteur ».'),
     D('u2-esp-403', 4, T, 'Depuis la Lune, on peut', 'a…ercevoir', 'apercevoir', 'la Terre toute bleue.', 'Piège ! « Apercevoir » est une exception : il ne prend qu\'un p, malgré son début en ap-.'),
     D('u2-esp-404', 4, T, 'L\'', 'astro…ome', 'astronome', 'règle son télescope pour la nuit.', 'Piège ! Ce n\'est pas la fin -onne : on coupe « as-tro-nome » et on entend « nome », avec un seul n.'),
     D('u2-esp-405', 4, T, 'Jupiter est la plus grosse', 'planè…e', 'planète', 'du système solaire.', 'Piège ! Avec l\'accent grave sur le è, on n\'écrit qu\'un t : planète, comme comète.'),
     D('u2-esp-406', 4, T, 'C\'est un grand', 'ho…eur', 'honneur', 'de partir dans l\'espace.', 'Piège ! « Honneur » prend deux n, alors que « honorer » n\'en prend qu\'un. C\'est à mémoriser.'),
     D('u2-esp-407', 4, T, 'Depuis la station, l\'astronaute appelle sa famille au', 'télépho…e', 'téléphone', '.', 'Piège ! Ce n\'est pas la fin -onne : « téléphone » se termine par -phone, avec un seul n.'),
-    D('u2-esp-408', 4, T, 'Le', 'pilo…e', 'pilote', 'de la navette vérifie tous les écrans.', 'Piège ! « Pilote » ne double pas son t : il finit par -ote, comme « une note ».'),
+    D('u2-esp-408', 4, T, 'La date exacte du lancement reste encore', 'secrè…e', 'secrète', '.', 'Piège ! « Cadet » donne « cadette », mais « secret » donne « secrète » : un seul t, avec un accent grave.'),
     D('u2-esp-409', 4, T, 'Mon oncle travaille à l\'', 'a…adémie', 'académie', 'des sciences.', 'Piège ! « Académie » est une exception : un seul c, malgré son début en ac-. C\'est un mot à mémoriser.'),
     D('u2-esp-410', 4, T, 'La musique douce va', 'a…aiser', 'apaiser', 'les astronautes avant le décollage.', 'Piège ! « Apaiser » est une exception : un seul p, car on y entend « la paix ».')
   ]);
@@ -196,13 +196,13 @@
     // Palier 4 : pièges, les exceptions et le n devant les autres lettres
     B('u4-esp-401', 4, T, 'Dans sa poche, l\'astronaute garde un', 'bo…bon', 'bonbon', 'à la fraise.', 'Piège ! « Bonbon » est une exception : on garde le n devant le b. C\'est un mot à mémoriser.'),
     B('u4-esp-402', 4, T, 'Le voyage est long,', 'néa…moins', 'néanmoins', 'l\'équipage reste joyeux.', 'Piège ! « Néanmoins » est une exception : on garde le n devant le m. C\'est un mot à mémoriser.'),
-    B('u4-esp-403', 4, T, 'Tout le monde applaudit l\'', 'e…vol', 'envol', 'de la fusée.', 'Piège ! Ici, la lettre suivante est un v, pas m, b ou p : on écrit donc n, comme dans « un ange ».'),
+    B('u4-esp-403', 4, T, 'La Terre est protégée du vent solaire par son', 'cha…p', 'champ', 'magnétique.', 'Piège ! Le p final est muet, mais il est bien là : on écrit donc m devant lui, comme dans « champêtre ».'),
     B('u4-esp-404', 4, T, 'Orion est une', 'co…stellation', 'constellation', 'facile à trouver en hiver.', 'Piège ! Devant le s, on n\'écrit pas m : on garde le n, comme dans « ensemble ».'),
     B('u4-esp-405', 4, T, 'Le télescope est un', 'i…strument', 'instrument', 'qui permet de voir très loin.', 'Piège ! La lettre suivante est un s, pas m, b ou p : on écrit donc n, comme dans « constellation ».'),
-    B('u4-esp-406', 4, T, 'Les ingénieurs suivent la fusée depuis le', 'ce…tre', 'centre', 'de contrôle.', 'Piège ! La lettre suivante est un t, pas m, b ou p : on écrit donc n, comme dans « une montagne ».'),
+    B('u4-esp-406', 4, T, 'Près du pas de tir, le vacarme du décollage peut blesser les', 'ty…pans', 'tympans', '.', 'Piège ! Ici, le son « in » s\'écrit avec un y, mais la règle tient : devant le p, on écrit m.'),
     B('u4-esp-407', 4, T, 'Au', 'pri…temps', 'printemps', ', les nuits deviennent plus courtes.', 'Piège ! « Prin » est suivi d\'un t : on écrit n. Mais dans « temps », on écrit bien m devant le p.'),
-    B('u4-esp-408', 4, T, 'Les savants observent une planète', 'i…connue', 'inconnue', 'très loin d\'ici.', 'Piège ! La lettre suivante est un c, pas m, b ou p : on écrit donc n, comme dans « inviter ».'),
-    B('u4-esp-409', 4, T, 'Au planétarium, chaque', 'e…fant', 'enfant', 'reçoit une carte du ciel.', 'Piège ! Devant le f, on écrit n, pas m : un enfant. Le m ne va que devant m, b et p.'),
+    B('u4-esp-408', 4, T, 'Les batteries de la station', 'e…magasinent', 'emmagasinent', 'l\'énergie captée par les panneaux solaires.', 'Piège ! On entend « an-magasiner », mais devant le m on écrit em- : deux m, comme dans « emmener ».'),
+    B('u4-esp-409', 4, T, 'Le', 'sy…bole', 'symbole', 'de la planète Mars rappelle un bouclier et une lance.', 'Piège ! Ici, le son « in » s\'écrit avec un y, mais la règle tient : devant le b, on écrit m.'),
     B('u4-esp-410', 4, T, 'Le soir, nous aimons', 'co…templer', 'contempler', 'la Voie lactée.', 'Piège ! Devant le t, on écrit n : con-. Puis, dans la syllabe « tem », on écrit m devant le p.')
   ]);
 })();

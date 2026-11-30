@@ -25,15 +25,15 @@
     O('u9-ave-104', 1, T, 'Les marcheurs remplissent leurs gourdes dans un', 'ruiss…', 'ruisseau', 'bien frais.', 'Pense au verbe « ruisseler » : le e est déjà là. Ce nom masculin finit par -eau, comme un bateau.', ['ruisso', 'ruissau', 'ruissot']),
     O('u9-ave-105', 1, T, 'La carte au trésor est cachée sous un gros', 'r…cher', 'rocher', 'gris.', 'Pense à « la roche » : toute la famille s\'écrit avec un simple o, comme « une tomate ».', ['raucher', 'reaucher', 'rôcher']),
     O('u9-ave-106', 1, T, 'Au bout du sentier, on découvre un vieux', 'chât…', 'château', 'couvert de lierre.', 'Pense au « châtelain », le maître du château : le e est déjà là. Le nom masculin finit par -eau.', ['châto', 'châtau', 'châtot']),
-    O('u9-ave-107', 1, T, 'Dans la jungle, le guide nous montre un arbre à', 'caca…', 'cacao', '.', '« Cacao » finit par un o tout simple, comme « vélo ». C\'est avec lui qu\'on fabrique le chocolat : c-a-c-a-o.', ['cacau', 'cacaeau', 'cacaot']),
+    O('u9-ave-107', 1, T, 'Dans la jungle, un', 'ois…', 'oiseau', 'multicolore chante au-dessus des tentes.', 'Devant « oiseau », il y a « un » : c\'est un nom masculin. Le son « o » de la fin s\'écrit -eau, comme pour « un bateau ».', ['oiso', 'oisau', 'oisot']),
     O('u9-ave-108', 1, T, 'Sur le plan, la grotte se trouve à', 'g…che', 'gauche', 'de la cascade.', 'Au milieu du mot, le son « o » s\'écrit ici au, comme dans « une sauce ». Pense aussi au « gaucher ».', ['goche', 'geauche', 'gôche']),
-    O('u9-ave-109', 1, T, 'La barque glisse sans bruit entre les', 'ros…x', 'roseaux', 'de l\'étang.', 'Un seul s\'appelle « un roseau », nom masculin en -eau. Comme il y en a plusieurs, on ajoute un x : des roseaux.', ['rosaux', 'rosos', 'roseaus']),
+    O('u9-ave-109', 1, T, 'Pendant la pause, Tom partage un gros', 'morc…', 'morceau', 'de pain.', 'Pense au verbe « morceler », couper en morceaux : le e est déjà là. Ce nom masculin finit par -eau.', ['morco', 'morcau', 'morcot']),
     O('u9-ave-110', 1, T, 'Pour planter les piquets de la tente, Malo prend un', 'mart…', 'marteau', '.', 'Pense au verbe « marteler », frapper avec un marteau : le e est déjà là. Le nom finit par -eau.', ['marto', 'martau', 'martot']),
 
     // Palier 2 : saisie, mots fréquents
     O('u9-ave-201', 2, T, 'Un petit', 'bat…', 'bateau', 'attend les explorateurs au bord du fleuve.', 'Pense au « batelier », qui conduit un bateau : le e est déjà là. C\'est l\'exemple de la carte : -eau.'),
     O('u9-ave-202', 2, T, 'Avec son', 'cout…', 'couteau', ', le guide coupe une mangue en deux.', 'Pense à « la coutellerie », où l\'on fabrique les couteaux : le e est déjà là. Le nom finit par -eau.'),
-    O('u9-ave-203', 2, T, 'Le sac à dos de Lina pèse déjà huit', 'kil…s', 'kilos', '.', 'Le mot « kilo » finit par un simple o, comme « un vélo ». Au pluriel, il prend seulement un s.'),
+    O('u9-ave-203', 2, T, 'Au sommet, l\'alpiniste plante un petit', 'drap…', 'drapeau', 'rouge.', '« Un drapeau » est un nom masculin : le son « o » de la fin s\'écrit -eau, comme pour « un bateau ».'),
     O('u9-ave-204', 2, T, 'Dans la vallée, un berger garde son', 'troup…', 'troupeau', 'de moutons.', 'Pense à « la troupe » : un troupeau est une troupe d\'animaux. Ce nom masculin finit par -eau, comme un bateau.'),
     O('u9-ave-205', 2, T, 'La caravane compte douze', 'cham…x', 'chameaux', 'chargés de sacs.', 'Pense à « la chamelle » : le e est déjà là. Un chameau finit par -eau, et le pluriel prend un x.'),
     O('u9-ave-206', 2, T, 'Lina pose la pépite d\'or dans la', 'p…me', 'paume', 'de sa main.', '« La paume » de la main s\'écrit avec au, comme « une sauce ». Ne la confonds pas avec « une pomme », le fruit.'),
@@ -43,7 +43,7 @@
     O('u9-ave-210', 2, T, 'Les pièces d\'or sont rangées dans un vieux', 'tonn…', 'tonneau', 'en bois.', 'Pense au « tonnelier », qui fabrique les tonneaux : le e est déjà là. Le nom masculin finit par -eau.'),
 
     // Palier 3 : saisie, mots plus longs et « au » caché au milieu
-    O('u9-ave-301', 3, T, 'Au croisement, un', 'pot…', 'poteau', 'en bois indique le chemin du refuge.', 'Le poteau est « un » poteau : nom masculin. Le son « o » de la fin s\'écrit donc -eau, comme dans « un bateau ».'),
+    O('u9-ave-301', 3, T, 'Au croisement, des', 'écrit…x', 'écriteaux', 'en bois indiquent le chemin du refuge.', 'Un écriteau est un panneau où l\'on a écrit quelque chose : ce nom masculin finit par -eau. Au pluriel, il prend un x : des écriteaux.'),
     O('u9-ave-302', 3, T, 'Le guide traverse le désert sur une vieille', 'mot…', 'moto', 'rouge.', 'On dit « une moto » : un nom féminin ne finit presque jamais en -eau. Il s\'écrit avec un simple o, comme « photo ».'),
     O('u9-ave-303', 3, T, 'L\'alpiniste déroule un long', 'roul…', 'rouleau', 'de corde.', 'Pense au verbe « rouler » : un rouleau, c\'est une corde bien roulée. Ce nom masculin finit par -eau.'),
     O('u9-ave-304', 3, T, 'Après la traversée du torrent, Zoé fait sécher ses', 'ch…ssettes', 'chaussettes', 'au soleil.', 'On retrouve « au » dans toute la famille : chausser, une chaussure, des chaussettes. Le son « o » s\'y écrit au.'),
@@ -64,7 +64,7 @@
     O('u9-ave-407', 4, T, 'Après deux jours de marche, une journée de', 'rep…s', 'repos', 'fait du bien.', 'Piège ! Pense au verbe « se reposer » : on y entend le o et le s. « Repos » s\'écrit o, puis s muet.'),
     O('u9-ave-408', 4, T, 'Au refuge, on verse du', 'sir…p', 'sirop', 'de menthe dans les gourdes.', 'Piège ! Pense au verbe « siroter », boire à petites gorgées : le o est simple. « Sirop » finit par un p muet.'),
     O('u9-ave-409', 4, T, 'Tom remplit un', 's…', 'seau', 'à la rivière pour éteindre le feu de camp.', 'Piège ! Le « seau » qui porte l\'eau s\'écrit -eau, comme « eau ». Ne le confonds pas avec « un saut ».'),
-    O('u9-ave-410', 4, T, 'Dans la falaise, Inès découvre l\'empreinte d\'un', 'dinos…re', 'dinosaure', '.', 'Piège ! Ici, le son « o » est au milieu du mot et s\'écrit au, comme dans « une sauce » : un di-no-sau-re.')
+    O('u9-ave-410', 4, T, 'Au marché du village, deux mamans promènent leurs bébés dans des', 'land…', 'landaus', 'en osier.', 'Piège ! Les mots en -au prennent un x au pluriel (des tuyaux, des noyaux), mais « landau » fait exception : des landaus, avec un s.')
   ]);
 
   LettresBank.add('us-10', [
@@ -96,11 +96,11 @@
     L('u10-ave-301', 3, T, 'Avec sa loupe, Nora étudie chaque', 'dét…', 'détail', 'de la carte au trésor.', '« Chaque détail », « un détail » : c\'est un nom masculin. Sa fin est courte, -ail, comme celle d\'un travail.'),
     L('u10-ave-302', 3, T, 'Cette cascade cachée dans la jungle est une vraie', 'merv…', 'merveille', '.', 'Devant le mot, il y a « une vraie » : nom féminin, donc fin longue. Une merveille s\'écrit -eille.'),
     L('u10-ave-303', 3, T, 'Au retour de l\'expédition, la famille fête les', 'retrouv…s', 'retrouvailles', '.', 'C\'est un nom féminin : la fin est longue, -aille, comme une paille. Il s\'emploie toujours au pluriel.'),
-    L('u10-ave-304', 3, T, 'La plus jeune grimpeuse reçoit une', 'méd…', 'médaille', 'au sommet.', 'Elle reçoit « une » médaille : nom féminin, donc fin longue. On écrit -aille, avec deux l et un e final.'),
+    L('u10-ave-304', 3, T, 'Au sommet, la plus jeune grimpeuse brandit fièrement sa', 'méd…', 'médaille', 'd\'or.', 'Ici, ni « un » ni « une » devant le mot : remplace « sa » par un petit mot. On dit « une médaille » : nom féminin, donc fin longue, -aille.'),
     L('u10-ave-305', 3, T, 'Toute la soirée, le guide', 'v…', 'veille', 'sur le feu de camp.', 'Ici, « veille » dit ce que fait le guide : c\'est un verbe. La carte le dit : pour les verbes, la forme est longue.'),
     L('u10-ave-306', 3, T, 'Avant de traverser le désert, la caravane se', 'ravit…', 'ravitaille', 'en eau.', 'C\'est un verbe : elle se ravitaille. Pour les verbes, c\'est toujours la forme longue, -aille.'),
     L('u10-ave-307', 3, T, 'Au lever du soleil, un oiseau', 'gaz…', 'gazouille', 'au-dessus des tentes.', 'Que fait l\'oiseau ? Il gazouille : c\'est un verbe. Les verbes prennent toujours la forme longue, ici -ouille.'),
-    L('u10-ave-308', 3, T, 'Une fine', 'r…', 'rouille', 'orange recouvre le vieux coffre.', '« Une fine rouille » : avec « une », c\'est un nom féminin. La fin est longue, -ouille, comme pour une grenouille.'),
+    L('u10-ave-308', 3, T, 'Le vieux coffre du pirate est couvert de', 'r…', 'rouille', 'orange.', 'Ici, « de » ne dit rien : essaie avec un petit mot. On dit « la rouille », « une rouille » : nom féminin, donc fin longue, -ouille, comme une grenouille.'),
     L('u10-ave-309', 3, T, 'Au milieu du champ, un', 'épouvant…', 'épouvantail', 'porte le chapeau d\'un explorateur.', 'Devant le mot, il y a « un » : la fin est courte. Un épouvantail s\'écrit -ail, sans e, même s\'il est très long.'),
     L('u10-ave-310', 3, T, 'Lina', 'f…', 'fouille', 'son sac pour retrouver sa boussole.', 'C\'est un verbe : elle fouille. La carte le dit : pour les verbes, c\'est toujours la forme longue.'),
 
@@ -123,7 +123,7 @@
     I('u11-ave-102', 1, T, 'Un bon explorateur ne part', 'jam…', 'jamais', 'sans sa gourde.', '« Jamais » finit par -ais : le s ne s\'entend pas, mais il est toujours là. C\'est un mot en s de la carte.', ['jamai', 'jamait', 'jamès']),
     I('u11-ave-103', 1, T, 'Il y a', 'beauc…', 'beaucoup', 'de singes dans cette forêt.', 'Dans « beaucoup », on voit « beau » puis « coup » : il garde le p muet de « coup ». La carte le range avec « trop ».', ['beaucou', 'beaucout', 'beaucoud']),
     I('u11-ave-104', 1, T, 'Les enfants ont marché', 'longtem…', 'longtemps', 'avant de trouver la grotte.', 'Coupe le mot en deux : « long » et « temps ». Il garde toutes leurs lettres, même le p et le s qu\'on n\'entend pas.', ['longtemp', 'longtems', 'longtant']),
-    I('u11-ave-105', 1, T, 'Une pépite d\'or brille', 'parm…', 'parmi', 'les galets de la plage.', 'Attention, « parmi » s\'arrête au i ! La carte prévient : pas de s, alors que « jamais » et « toujours » en ont un.', ['parmis', 'parmit', 'parmie']),
+    I('u11-ave-105', 1, T, 'Le guide se lève', 'av…', 'avant', 'le soleil.', '« Avant » finit par -ant, avec un t muet, comme « pendant » et « maintenant ». C\'est un mot en t, il ne change jamais.', ['avan', 'avand', 'avans']),
     I('u11-ave-106', 1, T, 'Le radeau descend le fleuve', 'depui…', 'depuis', 'trois jours.', 'Dans « depuis », on retrouve le petit mot « puis » : il finit par un s muet. C\'est un mot en s de la carte.', ['depui', 'depuit', 'depuie']),
     I('u11-ave-107', 1, T, 'On monte la tente, et', 'ensui…', 'ensuite', 'on allume le feu de camp.', 'Dans « ensuite », on voit le mot « suite » : c\'est ce qui vient à la suite du reste. Il finit donc par -te.', ['ensuit', 'ensuitte', 'ensuie']),
     I('u11-ave-108', 1, T, 'Le guide raconte des légendes', 'pend…', 'pendant', 'la veillée.', '« Pendant » finit par -ant, avec un t qu\'on n\'entend pas. La carte le range avec « souvent », dans les mots en t.', ['pendan', 'pendent', 'pendans']),
@@ -148,7 +148,7 @@
     I('u11-ave-303', 3, T, 'Pour traverser la rivière, le guide choisit', 'plut…', 'plutôt', 'le radeau que le pont de lianes.', '« Plutôt », en un seul mot, veut dire « de préférence ». On y voit « tôt », avec son accent et son t muet.'),
     I('u11-ave-304', 3, T, 'Léa soulève la pierre plate : le coffre est caché', 'dessou…', 'dessous', '.', '« Dessous » contient le petit mot « sous » : il finit par un s muet. Et il prend deux s au milieu.'),
     I('u11-ave-305', 3, T, 'La grotte se cache', 'derri…', 'derrière', 'un rideau de lianes.', '« Derrière » prend deux r, puis -ière avec un accent grave, comme « rivière ». Il ne change jamais.'),
-    I('u11-ave-306', 3, T, 'Le guide marche', 'dev…', 'devant', 'pour ouvrir le chemin.', '« Devant », le contraire de « derrière », finit par un t muet, comme « avant ». Il ne prend jamais de s.'),
+    I('u11-ave-306', 3, T, 'Le sentier est long et raide ;', 'néanm…', 'néanmoins', ', personne ne se plaint.', '« Néanmoins » veut dire « pourtant ». Il prend un accent aigu sur le é, puis finit comme « moins », avec un s muet.'),
     I('u11-ave-307', 3, T, 'Un toucan vient', 'parf…', 'parfois', 'se poser près du campement.', '« Parfois » réunit « par » et « fois » : il garde le s muet du mot « fois », comme « autrefois ».'),
     I('u11-ave-308', 3, T, 'Cette fleur géante ne pousse nulle part', 'aill…', 'ailleurs', 'que dans cette jungle.', '« Ailleurs » veut dire « dans un autre endroit ». Il prend deux l et finit par un s muet, comme « toujours ».'),
     I('u11-ave-309', 3, T, 'Quand il fait beau, les explorateurs dorment', 'deh…', 'dehors', ', sous les étoiles.', '« Dehors » contient le mot « hors » : un h au milieu et un s muet à la fin. Pense : de-hors.'),
@@ -156,8 +156,8 @@
 
     // Palier 4 : saisie, pièges et mots qui se ressemblent
     I('u11-ave-401', 4, T, 'Grâce au nouveau pont, on traverse', 'désorm…', 'désormais', 'le torrent à pied sec.', 'On retrouve « mais » à la fin de « désormais », comme dans « jamais » : -ais, avec un s muet. Il veut dire « à partir de maintenant ».'),
-    I('u11-ave-402', 4, T, 'Le sentier est raide ;', 'cepend…', 'cependant', 'les enfants grimpent en chantant.', 'On retrouve « pendant » dans « cependant » : il finit lui aussi par -ant, avec un t muet.'),
-    I('u11-ave-403', 4, T, 'La carte est très ancienne ;', 'pourt…', 'pourtant', 'ses couleurs sont restées vives.', 'Coupe le mot en deux : « pour » et « tant ». Il garde le t muet de « tant » et ne prend jamais de s.'),
+    I('u11-ave-402', 4, T, 'Au fond du coffre, une bague en or brille', 'parm…', 'parmi', 'des dizaines de pièces anciennes.', 'Piège ! Même suivi d\'un pluriel, « parmi » ne prend jamais de s : il s\'arrête au i, alors que « jamais » et « toujours » en ont un.'),
+    I('u11-ave-403', 4, T, 'Pour éviter la chaleur, les marcheurs partent', 'plus t…', 'plus tôt', 'que la veille.', 'Piège ! Ici, c\'est le contraire de « plus tard » : on écrit en deux mots, « plus tôt ». « Plutôt », en un seul mot, veut dire « de préférence ».'),
     I('u11-ave-404', 4, T, 'Le guide siffle et la mule arrive', 'aussit…', 'aussitôt', '.', 'Coupe le mot en deux : « aussi » et « tôt ». Il garde le ô et le t muet de « tôt ». Il veut dire « tout de suite ».'),
     I('u11-ave-405', 4, T, 'Le berger partage', 'volonti…', 'volontiers', 'son fromage avec les marcheurs.', 'Piège ! « Volontiers » finit par -ers : le r et le s sont muets. Pense à « volontaire », où le r s\'entend.'),
     I('u11-ave-406', 4, T, 'Le campement est installé tout', 'pr…', 'près', 'de la cascade.', 'Piège ! Tout « près » de la cascade veut dire « pas loin » : accent grave et s muet. « Prêt » veut dire « préparé ».'),
@@ -175,7 +175,7 @@
     Mb('u12-ave-104', 1, T, 'Au village, un', 'ta…bour', 'tambour', 'annonce le retour des explorateurs.', 'Regarde la lettre qui suit : c\'est un b. Devant b, on écrit m au lieu de n : un tambour.', ['tanbour', 'tenbour', 'tembour']),
     Ss('u12-ave-105', 1, T, 'Le guide garde des pansements dans sa', 'trou…e', 'trousse', 'de secours.', 'Entre deux voyelles, il faut deux s pour entendre « s » : une trousse. Avec un seul, on lirait « trouze ».', ['trouse', 'trouze', 'trouçe']),
     Gu('u12-ave-106', 1, T, 'Les rameurs font glisser la', 'piro…e', 'pirogue', 'sur le fleuve.', 'Pour garder un g dur devant e, on ajoute un u : une pirogue, comme une bague. Sans lui, on lirait « piroje ».', ['piroge', 'piroghe', 'pirogeu']),
-    Sa('u12-ave-107', 1, T, 'Au coin du feu, la guide raconte l\'', '…istoire', 'histoire', 'd\'un radeau qui fit le tour du monde.', 'Le h du début ne se prononce pas, comme dans « l\'heure » et « l\'hiver ». Pense à « un historien ».', ['istoire', 'isthoire', 'ystoire']),
+    Sa('u12-ave-107', 1, T, 'Au coin du feu, la guide raconte une', '…istoire', 'histoire', 'de pirates.', 'Le h du début ne se prononce pas, comme dans « l\'heure » et « l\'hiver ». Pense à « un historien ».', ['istoire', 'isthoire', 'ystoire']),
     Ti('u12-ave-108', 1, T, 'L\'', 'explora…', 'exploration', 'de la grotte dure tout l\'après-midi.', '-tion est la fin la plus fréquente, comme dans « la natation ». Le t s\'y prononce « s » : exploration.', ['explorassion', 'explorasion', 'exploracion']),
     Ob('u12-ave-109', 1, T, 'L\'entrée de la grotte est cachée par un', 'rid…', 'rideau', 'de lianes.', 'Devant « rideau », il y a « un ». Ce nom masculin finit par -eau, comme beaucoup d\'autres : un bateau, un oiseau.', ['rido', 'ridau', 'ridot']),
     Ai('u12-ave-110', 1, T, 'Au bord du chemin, Lou goûte une', 'gros…', 'groseille', 'bien rouge.', 'On dit « une groseille » : nom féminin, donc fin longue. On écrit -eille, avec deux l et un e final.', ['groseil', 'groseile', 'grosaille']),
@@ -201,7 +201,7 @@
     Gu('u12-ave-306', 3, T, 'Un vieux', 'villa…ois', 'villageois', 'indique le chemin de la cascade.', 'Pour garder un g doux devant o, on glisse un e : un villageois, comme « un pigeon ».'),
     Sa('u12-ave-307', 3, T, 'Les galeries de la grotte forment un vrai', 'lab…rinthe', 'labyrinthe', '.', 'Ce mot vient du grec : il prend un y qui se dit « i », puis un th qui se dit « t ». À mémoriser.'),
     Ti('u12-ave-308', 3, T, 'Dans la neige, la', 'progre…', 'progression', 'du groupe est lente mais joyeuse.', 'Pense au verbe « progresser », avec deux s : le nom garde ces deux s. Une progression, comme la passion.'),
-    Ob('u12-ave-309', 3, T, 'Pour le jeu de piste, Zoé noue un', 'band…', 'bandeau', 'sur ses yeux.', 'Pense à « la bandelette » : le e est déjà là. Ce nom masculin finit par -eau, comme un bateau.'),
+    Ob('u12-ave-309', 3, T, 'Dans la neige, les', 'traîn…x', 'traîneaux', 'glissent derrière une meute de chiens.', 'Un traîneau est un nom masculin : le son « o » de la fin s\'écrit -eau. Comme ils sont plusieurs, on ajoute un x : des traîneaux.'),
     In('u12-ave-310', 3, T, 'Après l\'averse,', 'soud…', 'soudain', 'un arc-en-ciel apparaît au-dessus de la vallée.', '« Soudain » veut dire « tout à coup ». Il finit par -ain, comme « demain », sans e ni s quand il est invariable.'),
 
     // Palier 4 : saisie, pièges de toutes les cartes
@@ -211,7 +211,7 @@
     Mb('u12-ave-404', 4, T, 'Au', 'pri…temps', 'printemps', ', les cols de montagne s\'ouvrent de nouveau.', 'Piège ! Devant le t, on écrit n : prin-temps. Mais plus loin, devant le p, on écrit bien m, comme « temps ».'),
     Ss('u12-ave-405', 4, T, 'Une', 'sour…e', 'source', 'd\'eau claire jaillit entre les rochers.', 'Piège ! Après une consonne, le son « s » peut aussi s\'écrire c devant e : une source, comme une cerise.'),
     Gu('u12-ave-406', 4, T, 'Tout au long de la montée, le guide', 'encoura…ait', 'encourageait', 'les plus jeunes.', 'Piège ! Pour garder un g doux devant a, on glisse un e : il encourageait, comme « il nageait ».'),
-    Sa('u12-ave-407', 4, T, 'Au sommet, le', '…ermomètre', 'thermomètre', 'indique dix degrés.', 'Ce mot vient du grec : il commence par th, qui se dit « t ». Pense à « thermique » et à « thermal ».'),
+    Sa('u12-ave-407', 4, T, 'Autour du feu, les villageois dansent au', 'r…me', 'rythme', 'des tambours.', 'Piège ! Ce mot grec cache deux lettres savantes : un y qui se dit « i », puis un th qui se dit « t ». R-y-t-h-m-e.'),
     Ti('u12-ave-408', 4, T, 'Chaque conteur du village a sa', 'ver…', 'version', 'de la légende du trésor.', 'Piège ! Après r, la carte le dit, on trouve aussi -sion avec un seul s : une version, une excursion.'),
     Ai('u12-ave-409', 4, T, 'Le gardien du refuge nous', 'cons…', 'conseille', 'de partir avant le lever du soleil.', 'Piège ! Ici, c\'est le verbe : il conseille, forme longue. Le nom, lui, a la fin courte : un conseil.'),
     In('u12-ave-410', 4, T, 'Cette traversée en radeau était', 'vrai…', 'vraiment', 'magnifique.', 'Piège ! « Vraiment » vient de « vrai » : on ajoute -ment tout de suite, sans e entre les deux.')

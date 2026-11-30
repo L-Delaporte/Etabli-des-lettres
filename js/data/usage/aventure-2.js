@@ -39,8 +39,8 @@
     S('u5-ave-305', 3, T, 'Les enfants', 'rama…ent', 'ramassent', 'du bois sec pour le feu de camp.', 'Entre a et e, on entend « s » : il faut deux s. Pense au verbe « ramasser ».'),
     S('u5-ave-306', 3, T, 'Avant la nuit, nous', 'pla…ons', 'plaçons', 'les sacs à dos sous la tente.', 'Devant le o, le c ferait « k ». La cédille garde le son « s » du verbe placer : nous plaçons.'),
     S('u5-ave-307', 3, T, 'Les alpinistes', 'traver…ent', 'traversent', 'le glacier, encordés les uns aux autres.', 'Après une consonne (ici r), un seul s suffit pour faire « s » : ils traversent. On ne double pas le s.'),
-    S('u5-ave-308', 3, T, 'Au fond de la grotte, une', 'cai…e', 'caisse', 'en bois contient de vieilles cartes.', 'Entre ai et e, on entend « s » : il faut deux s. Avec un seul s, on lirait « caize ».'),
-    S('u5-ave-309', 3, T, 'Sur le radeau, chacun', 'pou…e', 'pousse', 'avec une longue perche.', 'Entre ou et e, on entend « s » : on double le s. Un seul s ferait « pouze ».'),
+    S('u5-ave-308', 3, T, 'Épuisés mais ravis, les explorateurs s\'', 'a…oient', 'assoient', 'enfin autour du feu de camp.', 'Entre a et oi, on entend « s » : il faut deux s, comme dans le verbe s\'asseoir. Un seul s ferait « azoient ».'),
+    S('u5-ave-309', 3, T, 'Derrière les dunes brûlantes, la caravane aperçoit enfin une', 'oa…is', 'oasis', 'verdoyante.', 'Entre a et i, un seul s chante « z » : une oasis. Le s final, lui, se prononce « s ».'),
     S('u5-ave-310', 3, T, 'La', 'gla…ière', 'glacière', 'garde l\'eau bien fraîche pendant la randonnée.', 'Devant le i, le c chante « s » sans cédille. Pense à « la glace », de la même famille, écrite avec un c.'),
 
     // Palier 4 : pièges (désert / dessert, base / basse, cousin / coussin, un seul s après une consonne)
@@ -49,11 +49,11 @@
     S('u5-ave-403', 4, T, 'Grâce à une', 'ru…e', 'ruse', 'astucieuse, Tom ouvre le vieux coffre.', 'Piège ! Ici, on entend « z » : une ruse, avec un seul s entre deux voyelles. Deux s donneraient « russe ».'),
     S('u5-ave-404', 4, T, 'En été, la rivière est', 'ba…e', 'basse', ': on la traverse à pied.', 'Piège ! On entend « s » : une rivière basse, avec ss. Avec un seul s, on lirait « base », un autre mot.'),
     S('u5-ave-405', 4, T, 'Le chien de l\'équipe s\'', 'élan…a', 'élança', 'vers la rivière en jappant de joie.', 'Piège ! Devant le a, le c ferait « k ». Il faut la cédille pour garder le son « s » d\'élancer : il s\'élança.'),
-    S('u5-ave-406', 4, T, 'Les sommets enneigés', 'dépa…ent', 'dépassent', 'les nuages.', 'Piège ! Entre a et e, on entend « s » : il faut deux s, comme dans « passer » et « dépasser ».'),
-    S('u5-ave-407', 4, T, 'Avec un', 'pin…eau', 'pinceau', ', Lina dégage un vieux vase de la terre.', 'Piège ! Devant le e, le c chante « s » : un pinceau. Pense au verbe « pincer », qui s\'écrit aussi avec un c.'),
-    S('u5-ave-408', 4, T, 'Les marins', 'hi…ent', 'hissent', 'la voile avant de quitter l\'île.', 'Piège ! Entre i et e, on entend « s » : il faut deux s. Avec un seul s, on lirait « hizent ».'),
-    S('u5-ave-409', 4, T, 'Le riz aux légumes du guide est', 'déli…ieux', 'délicieux', '.', 'Piège ! Devant le i, le c chante déjà « s » : délicieux. Pas de cédille ici, elle ne va que devant a, o, u.'),
-    S('u5-ave-410', 4, T, 'Une', 'mou…e', 'mousse', 'bien verte couvre les pierres de la grotte.', 'Piège ! On entend « s » entre ou et e : il faut deux s. Un seul s ferait « mouze ».')
+    S('u5-ave-406', 4, T, 'Sur la plage de l\'île, chacun plante son', 'para…ol', 'parasol', 'avant de déballer le pique-nique.', 'Piège ! On entend « s » entre deux voyelles, et pourtant un seul s : parasol est formé de « para » et de « sol » (le soleil). Le s reste celui de « sol ».'),
+    S('u5-ave-407', 4, T, 'Au bout de la vallée, un champ de', 'tourne…ols', 'tournesols', 'suit la course du soleil.', 'Piège ! Entre e et o, on entend « s » avec un seul s : tournesol est formé de « tourne » et de « sol » (le soleil). Le s reste celui de « sol ».'),
+    S('u5-ave-408', 4, T, 'Selon l\'archéologue, cette légende de cité engloutie est tout à fait', 'vrai…emblable', 'vraisemblable', '.', 'Piège ! Entre ai et e, on entend « s » avec un seul s : vraisemblable est formé de « vrai » et de « semblable ». Le s reste celui de « semblable ».'),
+    S('u5-ave-409', 4, T, 'Du haut du belvédère, nous avons enfin', 'aper…u', 'aperçu', 'les ruines du temple.', 'Piège ! Devant le u, le c ferait « k » : « apercu » se lirait « aperku ». La cédille garde le son « s » d\'apercevoir : aperçu.'),
+    S('u5-ave-410', 4, T, 'Les rameurs, qui', 'commen…aient', 'commençaient', 'à fatiguer, voient enfin la rive.', 'Piège ! Devant le a de la terminaison -aient, le c ferait « k ». Il faut la cédille de commencer : ils commençaient.')
   ]);
 
   LettresBank.add('us-6', [
@@ -100,10 +100,10 @@
     G('u6-ave-404', 4, T, 'La petite exploratrice est très', 'coura…euse', 'courageuse', 'sur le pont de cordes.', 'Piège ! Devant le e, le g est doux tout seul : courageuse. Un u rendrait le g dur : « couragueuse » serait faux.'),
     G('u6-ave-405', 4, T, 'Un', 'diri…able', 'dirigeable', 'survole lentement la jungle.', 'Piège ! Devant le a, le g serait dur. On garde le e pour entendre « j », comme dans diriger : un dirigeable.'),
     G('u6-ave-406', 4, T, 'Au loin, on', 'distin…e', 'distingue', 'déjà le sommet enneigé.', 'Piège ! Devant le e, le g serait doux. Le u garde le g dur : on distingue, comme on distinguait.'),
-    G('u6-ave-407', 4, T, 'Le pont est cassé : nous', 'chan…ons', 'changeons', 'de chemin.', 'Piège ! Devant le o, le g serait dur. On garde le e de changer pour entendre « j » : nous changeons.'),
-    G('u6-ave-408', 4, T, 'Une grande', 'fou…ère', 'fougère', 'cache l\'entrée de la grotte.', 'Piège ! Devant le è, le g est doux tout seul : une fougère. On n\'écrit pas de j ni de u.'),
+    G('u6-ave-407', 4, T, 'Perché dans le vieux chêne, un', '…ai', 'geai', 'bleu imite le cri des autres oiseaux.', 'Piège ! Devant ai, un g seul serait dur : on lirait « gai ». Le e, qu\'on n\'entend pas, garde le son « j » : un geai.'),
+    G('u6-ave-408', 4, T, 'Après trois heures de marche, la montée vers le refuge semble très', 'fati…ante', 'fatigante', '.', 'Piège ! Devant le a, le g est dur tout seul : l\'adjectif s\'écrit fatigant, fatigante. Seul le participe du verbe garde le u : en se fatiguant.'),
     G('u6-ave-409', 4, T, 'Les enfants sont', 'intri…és', 'intrigués', 'par les signes gravés sur la pierre.', 'Piège ! Devant le é, le g serait doux. Il faut un u pour garder le g dur : intrigués, comme intrigue.'),
-    G('u6-ave-410', 4, T, 'Sur le toit du refuge, la', '…irouette', 'girouette', 'tourne avec le vent.', 'Piège ! Le son « j » devant i s\'écrit ici avec g : une girouette. C\'est un mot à mémoriser.')
+    G('u6-ave-410', 4, T, 'C\'est en', 'navi…ant', 'naviguant', 'sur le fleuve que les enfants ont observé des dauphins roses.', 'Piège ! Ici, c\'est le verbe naviguer au participe : il garde le u de son radical, même devant le a. Seuls l\'adjectif et le nom s\'écrivent navigant.')
   ]);
 
   LettresBank.add('us-7', [
@@ -135,13 +135,13 @@
     H('u7-ave-301', 3, T, 'Sur la carte, chaque', 's…mbole', 'symbole', 'montre un trésor caché.', 'Le son « in » s\'écrit ici ym, avec le y venu du grec : un symbole. Pense à « symbolique ».'),
     H('u7-ave-302', 3, T, 'Une', 'ar…éologue', 'archéologue', 'dégage avec soin une poterie ancienne.', 'Dans ce mot savant, le ch se prononce « k » : archéologue. Pense à « archéologie », de la même famille.'),
     H('u7-ave-303', 3, T, 'Les enfants partent en randonnée avec', 'en…ousiasme', 'enthousiasme', '.', 'Le th se prononce « t » : l\'enthousiasme. Pense à « enthousiaste », de la même famille.'),
-    H('u7-ave-304', 3, T, 'Les', '…abitants', 'habitants', 'de l\'île offrent des fruits aux voyageurs.', 'Le h du début ne se prononce pas : les habitants. Pense au verbe « habiter », qui garde le h.'),
+    H('u7-ave-304', 3, T, 'Sous l\'eau transparente, les plongeurs admirent l\'', '…armonie', 'harmonie', 'des couleurs du récif.', 'Le h du début ne se prononce pas, mais il s\'écrit : l\'harmonie. Pense à « harmonieux », de la même famille, qui le garde.'),
     H('u7-ave-305', 3, T, 'Un', 'élé…ant', 'éléphant', 'se baigne joyeusement dans la rivière.', 'Le son « f » s\'écrit ph : un éléphant. C\'est un mot à mémoriser, venu du grec.'),
     H('u7-ave-306', 3, T, 'Les cabanes du', '…ameau', 'hameau', 'sont construites sur pilotis.', 'Le h du début s\'écrit, mais il empêche la liaison : le hameau, les / hameaux. À mémoriser.'),
     H('u7-ave-307', 3, T, 'La carte au trésor est dessinée sur un', 'pap…rus', 'papyrus', 'très ancien.', 'Le son « i » s\'écrit ici y, une lettre venue du grec : un papyrus. C\'est un mot à mémoriser.'),
     H('u7-ave-308', 3, T, 'Le guide nous montre la', 'te…nique', 'technique', 'pour monter la tente.', 'Dans ce mot savant, le ch se prononce « k » : la technique. Pense à « technicien », de la même famille.'),
     H('u7-ave-309', 3, T, 'La grenouille est un', 'am…ibien', 'amphibien', ': elle vit dans l\'eau et sur terre.', 'Le son « f » s\'écrit ph : un amphibien. C\'est un mot savant, venu du grec, à mémoriser.'),
-    H('u7-ave-310', 3, T, 'Sur la banquise, un', '…oque', 'phoque', 'salue les explorateurs du pôle Nord.', 'Le son « f » s\'écrit ph, deux lettres venues du grec : un phoque. C\'est un mot à mémoriser.'),
+    H('u7-ave-310', 3, T, 'Dans son carnet, Léa recopie avec soin l\'', 'al…abet', 'alphabet', 'gravé sur la stèle.', 'Le son « f » s\'écrit ph : l\'alphabet, dont le nom vient des lettres grecques alpha et bêta. Pense à « alphabétique ».'),
 
     // Palier 4 : pièges (ch qui fait « k », h qui empêche la liaison, lettres savantes au milieu du mot)
     H('u7-ave-401', 4, T, 'Le soir, un', 'or…estre', 'orchestre', 'de grenouilles chante près du campement.', 'Piège ! Dans ce mot savant, le ch se prononce « k » : un orchestre. Ce n\'est pas le ch de chocolat.'),
@@ -149,10 +149,10 @@
     H('u7-ave-403', 4, T, 'L\'équipe fait une', '…pothèse', 'hypothèse', 'sur l\'endroit du trésor.', 'Piège ! Deux lettres savantes au début : h muet et y qui fait « i ». Puis th fait « t » : hypothèse.'),
     H('u7-ave-404', 4, T, 'Un', 'r…inocéros', 'rhinocéros', 'boit tranquillement à la mare.', 'Piège ! Après le r, il y a un h qu\'on n\'entend pas : un rhinocéros. C\'est un mot savant à mémoriser.'),
     H('u7-ave-405', 4, T, 'Les rameurs pagaient en', 'r…thme', 'rythme', 'pour remonter le courant.', 'Piège ! Le son « i » s\'écrit y et le « t » s\'écrit th : rythme. Pense à « rythmique ».'),
-    H('u7-ave-406', 4, T, 'Cette grotte est haute comme une', 'ca…édrale', 'cathédrale', '.', 'Piège ! Le th se prononce « t » : une cathédrale. C\'est un mot à mémoriser, avec son h caché.'),
-    H('u7-ave-407', 4, T, 'L\'équipe rentre au village en', 'triom…e', 'triomphe', 'avec la carte retrouvée.', 'Piège ! Le son « f » s\'écrit ph : un triomphe. Pense à « triompher », de la même famille.'),
-    H('u7-ave-408', 4, T, 'À la', 'biblio…èque', 'bibliothèque', ', Lucas emprunte un atlas des volcans.', 'Piège ! Le th se prononce « t » : une bibliothèque. Retiens-le avec « bibliothécaire ».'),
-    H('u7-ave-409', 4, T, 'Un', 'sa…ir', 'saphir', 'bleu brille au fond du coffre.', 'Piège ! Le son « f » s\'écrit ph : un saphir. C\'est une pierre précieuse au nom savant, à mémoriser.'),
+    H('u7-ave-406', 4, T, 'Au pied de la falaise s\'étend un', '…aos', 'chaos', 'de rochers géants.', 'Piège ! Ce chaos, le grand désordre, s\'écrit avec un ch qui fait « k ». Ne le confonds pas avec le cahot, la secousse d\'une charrette sur un chemin.'),
+    H('u7-ave-407', 4, T, 'Acclamés par tout le village, les', '…éros', 'héros', 'de l\'expédition saluent la foule.', 'Piège ! Le h de héros s\'écrit et empêche la liaison : les / héros. Son féminin, héroïne, garde le h mais accepte la liaison : les héroïnes.'),
+    H('u7-ave-408', 4, T, 'Dans la brume du matin, on devine à peine la', 'sil…ouette', 'silhouette', 'du vieux phare.', 'Piège ! Un h muet se cache au milieu du mot : une silhouette. Ce nom vient d\'un ministre du roi Louis XV, Étienne de Silhouette.'),
+    H('u7-ave-409', 4, T, 'Les galeries souterraines de la grotte forment un véritable', 'lab…rinthe', 'labyrinthe', '.', 'Piège ! Deux lettres savantes se cachent dans ce mot grec : le y qui fait « i », puis le th qui fait « t » : un labyrinthe.'),
     H('u7-ave-410', 4, T, 'Autour du feu, les explorateurs chantent l\'', '…mne', 'hymne', 'de leur club.', 'Piège ! Deux lettres savantes au début : h muet et y qui fait « i » : l\'hymne. C\'est un mot à mémoriser.')
   ]);
 
@@ -196,13 +196,13 @@
     // Palier 4 : pièges (-ssion des noms courants, -sion après une consonne, -tion après n)
     N('u8-ave-401', 4, T, 'L\'', 'ascen…', 'ascension', 'du sommet commence avant l\'aube.', 'Piège ! On entend « sion » après le n, mais on écrit -sion, avec un seul s : l\'ascension. À mémoriser.'),
     N('u8-ave-402', 4, T, 'Le volcan fait une forte', 'impre…', 'impression', 'aux enfants.', 'Piège ! Impression fait partie des noms très courants en -ssion : retiens-le, comme passion.'),
-    N('u8-ave-403', 4, T, 'Une', 'discu…', 'discussion', 'joyeuse anime le repas du soir.', 'Piège ! Discussion fait partie des noms très courants en -ssion : retiens-le, avec discuter.'),
+    N('u8-ave-403', 4, T, 'Une', 'discu…', 'discussion', 'joyeuse anime le repas du soir.', 'Piège ! Le verbe discuter contient un t, et pourtant le nom s\'écrit -ssion : une discussion. C\'est un mot à retenir.'),
     N('u8-ave-404', 4, T, 'Explorateur est une', 'profe…', 'profession', 'passionnante.', 'Piège ! Profession fait partie des noms courants en -ssion : retiens-le, avec « professeur ».'),
-    N('u8-ave-405', 4, T, 'Au fond du lac, la', 'pre…', 'pression', 'de l\'eau est plus forte.', 'Piège ! Pression est un nom courant en -ssion : retiens-le, avec le verbe « presser ».'),
+    N('u8-ave-405', 4, T, 'Juste avant l\'ouverture du coffre, la', 'ten…', 'tension', 'monte dans toute l\'équipe.', 'Piège ! Après le n, -tion et -sion existent tous les deux : on écrit attention, mais tension, comme pension. Ce mot est à mémoriser.'),
     N('u8-ave-406', 4, T, 'Ce séjour est une vraie', 'immer…', 'immersion', 'dans la vie de la jungle.', 'Piège ! Ce mot finit par -sion avec un seul s, comme une excursion. C\'est un mot à mémoriser : une immersion.'),
     N('u8-ave-407', 4, T, 'Les savants surveillent l\'', 'érup…', 'éruption', 'du volcan depuis la colline.', 'Piège ! Après le p, on hésite, mais on écrit -tion, la fin la plus fréquente : une éruption, comme une invention.'),
     N('u8-ave-408', 4, T, 'Le guide parle aux animaux de la jungle avec douceur et', 'compa…', 'compassion', '.', 'Piège ! Compassion se termine comme passion, en -ssion : retiens-les ensemble.'),
-    N('u8-ave-409', 4, T, 'Dans le cratère, la lave en', 'fu…', 'fusion', 'brille comme du feu.', 'Piège ! On entend « zion » : c\'est -sion avec un seul s, comme une décision. Deux s feraient « fussion ».'),
+    N('u8-ave-409', 4, T, 'Pour occuper le singe qui vole les biscuits, Tom invente une habile', 'diver…', 'diversion', '.', 'Piège ! Le verbe divertir contient un t, et pourtant le nom s\'écrit -sion : une diversion. Après le r, on écrit souvent -sion : une excursion, une version.'),
     N('u8-ave-410', 4, T, 'Le guide explique son', 'inten…', 'intention', ': atteindre le lac avant midi.', 'Piège ! Après le n, on pourrait penser à -sion, mais on écrit -tion, comme attention.')
   ]);
 })();

@@ -41,7 +41,7 @@
     C('c5-inv-307', 3, T, 'Tu as', 'couvrir', 'couvert', 'ton prototype d\'une bâche pour le protéger de la pluie.', 'Après « tu as », on met le participe passé de « couvrir » : il finit par -ert, comme ouvert.'),
     C('c5-inv-308', 3, T, 'Ce matin, le robot a', 'atteindre', 'atteint', 'le bout du parcours sans tomber.', 'Après « a », c\'est le participe passé. Au féminin, « atteinte » fait entendre le t : atteint.'),
     C('c5-inv-309', 3, T, 'Hier, nous avons', 'faire', 'fait', 'une expérience avec un aimant et des trombones.', 'Après « nous avons », on met le participe passé de « faire ». Au féminin, « faite » fait entendre le t : fait.'),
-    C('c5-inv-310', 3, T, 'En 1829, Louis Braille a', 'publier', 'publié', 'sa méthode pour lire avec le bout des doigts.', '« En 1829 » et « a » forment le passé composé. « Publier » est un verbe en -er : le participe se termine par -é.'),
+    C('c5-inv-310', 3, T, 'En 1829, après des années de travail, le jeune Louis Braille a', 'concevoir', 'conçu', 'un alphabet que l\'on lit du bout des doigts.', '« A » est l\'auxiliaire : il faut le participe passé. « Concevoir » se conjugue comme « recevoir » : conçu, avec une cédille devant le u.'),
 
     // Palier 4 : saisie, pièges : accord avec être (verbes de mouvement), pas d'accord avec avoir
     C('c5-inv-401', 4, T, 'Hier, les deux inventrices sont', 'partir', 'parties', 'présenter un robot guide à Lyon.', 'Verbe de mouvement : auxiliaire être. Le participe s\'accorde avec « les deux inventrices », féminin pluriel : parties.'),
@@ -53,7 +53,7 @@
     C('c5-inv-407', 4, T, 'Hier, nous avons', 'résoudre', 'résolu', 'le problème du moteur trop bruyant.', 'Après « nous avons », le participe de « résoudre » est irrégulier : il se termine par -u, résolu.'),
     C('c5-inv-408', 4, T, 'En 1895, les frères Lumière ont', 'projeter', 'projeté', 'des films devant le public parisien.', 'Avec avoir, le participe ne s\'accorde pas avec le sujet, même au pluriel : les frères ont projeté, sans s.'),
     C('c5-inv-409', 4, T, 'Ce matin, les robots de l\'usine ont', 'conduire', 'conduit', 'les colis jusqu\'aux camions.', 'Avec avoir, pas d\'accord avec le sujet. Au féminin, « conduite » fait entendre le t : ils ont conduit.'),
-    C('c5-inv-410', 4, T, 'Hier soir, mes sœurs ont', 'finir', 'fini', 'un robot en carton.', 'Avec avoir, pas d\'accord avec « mes sœurs ». Au féminin, « finie » : rien ne s\'entend après le i, donc fini.')
+    C('c5-inv-410', 4, T, 'Après trois semaines d\'efforts, mes deux grandes sœurs ont', 'finir', 'fini', 'leur robot en carton recyclé.','Avec avoir, pas d\'accord avec « mes sœurs ». Au féminin, « finie » : rien ne s\'entend après le i, donc fini.')
   ]);
 
   LettresBank.add('conj-6', [
@@ -97,11 +97,11 @@
     D('c6-inv-401', 4, T, 'Demain, c\'est promis, je', 'réparer', 'réparerai', 'ton robot avant le goûter.', '« Demain, c\'est promis » annonce une action sûre : c\'est le futur. Avec « je », le futur finit par -rai, sans s.'),
     D('c6-inv-402', 4, T, 'Si j\'avais un tournevis plus fin, je', 'démonter', 'démonterais', 'cette vieille horloge.', '« Si j\'avais » est à l\'imparfait : c\'est imaginé, donc conditionnel. Avec « je », la terminaison est -rais.'),
     D('c6-inv-403', 4, T, 'Quand je serai grande, je', 'devenir', 'deviendrai', 'ingénieure en robotique.', '« Quand je serai grande » est au futur : l\'action est sûre, donc futur. Avec « je », la terminaison est -rai.'),
-    D('c6-inv-404', 4, T, 'Si je savais coder, je', 'programmer', 'programmerais', 'un robot qui arrose les plantes.', '« Si je savais » est à l\'imparfait : conditionnel. Avec « je », on écrit -rais, avec un s final.'),
+    D('c6-inv-404', 4, T, 'Je', 'programmer', 'programmerais', 'volontiers un robot qui arrose les plantes, si seulement je savais coder.', 'La condition « si je savais » vient après le verbe, mais elle est bien là : c\'est imaginé, donc conditionnel. Avec « je », -rais, avec un s.'),
     D('c6-inv-405', 4, T, 'L\'été prochain, quand le musée ouvrira, je', 'visiter', 'visiterai', 'la salle des machines.', '« L\'été prochain » et « ouvrira » indiquent le futur. Avec « je », le futur se termine par -rai, sans s.'),
     D('c6-inv-406', 4, T, 'Si je pouvais rencontrer Marie Curie, je lui', 'poser', 'poserais', 'mille questions sur son laboratoire.', '« Si je pouvais » est à l\'imparfait : la rencontre est imaginée, donc conditionnel. Avec « je », c\'est -rais.'),
     D('c6-inv-407', 4, T, 'Dès que la colle sera sèche, j\'', 'allumer', 'allumerai', 'la lampe de mon prototype.', '« Dès que la colle sera sèche » est au futur : l\'action est certaine, donc futur. Avec « je », c\'est -rai.'),
-    D('c6-inv-408', 4, T, 'Si j\'étais inventrice, j\'', 'imaginer', 'imaginerais', 'un cartable qui avance tout seul.', '« Si j\'étais » est à l\'imparfait : c\'est un rêve, donc conditionnel. Avec « je », la terminaison est -rais.'),
+    D('c6-inv-408', 4, T, 'Hier, j\'ai promis à Tom que je', 'vérifier', 'vérifierais', 'les branchements de son robot avant le concours.', 'Il n\'y a pas de « si » : « j\'ai promis » est au passé, et un futur vu depuis le passé se met au conditionnel. Avec « je », -rais.'),
     D('c6-inv-409', 4, T, 'Lundi prochain, à la fête de la science, j\'', 'expliquer', 'expliquerai', 'comment marche une ampoule, puis tu poseras tes questions.', '« Lundi prochain » et « tu poseras » sont au futur. Avec « je », le futur se termine par -rai, sans s.'),
     D('c6-inv-410', 4, T, 'Si je trouvais un vieux moteur, je', 'construire', 'construirais', 'un petit bateau électrique.', '« Si je trouvais » est à l\'imparfait : conditionnel. Avec « je », on ajoute -ais au radical construir- : construirais.')
   ]);
@@ -134,11 +134,11 @@
     // Palier 3 : saisie, être et avoir, verbes en -frir, et autres pièges
     O('c7-inv-301', 3, T, '', 'être', 'Sois', 'patient, Léo : le programme se charge.', 'Impératif d\'« être » avec « tu » : sois, avec un s. On parle à Léo, donc à une seule personne.'),
     O('c7-inv-302', 3, T, '', 'avoir', 'Ayez', 'confiance en vos idées, jeunes inventeurs !', 'Impératif d\'« avoir » avec « vous » : ayez, sans i. On parle aux jeunes inventeurs (« vos idées »).'),
-    O('c7-inv-303', 3, T, '', 'partir', 'Partons', 'tôt au musée des Arts et Métiers : nous verrons le fardier de Cugnot !', '« Nous verrons » montre que l\'ordre inclut celui qui parle : impératif avec « nous », terminaison -ons.'),
+    O('c7-inv-303', 3, T, '', 'savoir', 'Sache', 'que chaque grande invention a commencé par une simple idée, Lou.', 'On parle à Lou : impératif avec « tu ». « Savoir » est irrégulier : il ne reprend pas le présent (tu sais), c\'est sache, sans s.'),
     O('c7-inv-304', 3, T, '', 'offrir', 'Offre', 'ta lampe solaire à ton grand-père, Lina.', '« Offrir » se conjugue comme un verbe en -er (tu offres) : à l\'impératif avec « tu », pas de s, offre.'),
     O('c7-inv-305', 3, T, '', 'courir', 'Cours', 'chercher la perceuse dans l\'atelier, Max.', 'On parle à Max : impératif avec « tu ». « Courir » n\'est pas en -er, il garde son s : cours.'),
     O('c7-inv-306', 3, T, '', 'avoir', 'Aie', 'un peu de patience, Sam : la colle sèche.', 'Impératif d\'« avoir » avec « tu » : aie, sans s. C\'est une forme irrégulière à bien retenir.'),
-    O('c7-inv-307', 3, T, '', 'découvrir', 'Découvrez', 'les premières machines à vapeur dans cette salle du musée, mesdames et messieurs.', 'On s\'adresse aux visiteurs (« mesdames et messieurs ») : impératif avec « vous », terminaison -ez.'),
+    O('c7-inv-307', 3, T, '', 'découvrir', 'Découvre', 'les premières machines à vapeur dans cette salle du musée, Arthur.', 'On parle à Arthur : impératif avec « tu ». « Découvrir » se conjugue comme « ouvrir » (tu découvres) : pas de s, découvre.'),
     O('c7-inv-308', 3, T, '', 'appeler', 'Appelle', 'ta sœur, Emma : ton robot sait enfin marcher !', 'On parle à Emma : impératif avec « tu ». « Appeler » double le l devant un e muet, et n\'a pas de s : appelle.'),
     O('c7-inv-309', 3, T, '', 'tenir', 'Tiens', 'bien l\'échelle pendant que je change l\'ampoule, Noé.', 'On parle à Noé : impératif avec « tu ». « Tenir » n\'est pas en -er, il garde son s : tiens.'),
     O('c7-inv-310', 3, T, '', 'construire', 'Construisez', 'un pont en spaghettis assez solide pour porter un livre, les enfants.', 'On parle aux enfants : impératif avec « vous ». « Construire » prend le radical construis- : construisez.'),
@@ -151,7 +151,7 @@
     O('c7-inv-405', 4, T, 'Ce bras de robot manque de vis :', 'ajouter', 'ajoutes', '-en deux, Hugo !', 'Devant « en », un verbe en -er prend un s pour la liaison : ajoutes-en. Sans « en », on écrit « ajoute ».'),
     O('c7-inv-406', 4, T, '', 'être', 'Soyez', 'curieux et posez des questions aux inventeurs, les enfants !', 'On parle aux enfants, et « posez » est à la 2e personne du pluriel : impératif d\'« être », soyez.'),
     O('c7-inv-407', 4, T, 'Ton robot a fini son parcours :', 'éteindre', 'éteins', '-le pour économiser la batterie, Malo.', '« Éteindre » n\'est pas en -er : à l\'impératif avec « tu », il garde son s, comme au présent : éteins-le.'),
-    O('c7-inv-408', 4, T, '', 'vérifier', 'Vérifie', 'd\'abord les piles de ta lampe, Zoé, avant de la démonter.', 'On parle à Zoé : impératif avec « tu ». « Vérifier » est un verbe en -er, donc pas de s : vérifie.'),
+    O('c7-inv-408', 4, T, 'Les piles de ta lampe sont usées :', 'changer', 'change', '-les vite, Zoé !', 'Le s de liaison ne s\'ajoute que devant « en » et « y ». Devant « les », un verbe en -er reste sans s : change-les.'),
     O('c7-inv-409', 4, T, 'Ce robot sait balayer :', 'laisser', 'laissons', '-le nettoyer l\'atelier à notre place !', '« À notre place » : l\'ordre inclut celui qui parle. Impératif avec « nous », terminaison -ons : laissons-le.'),
     O('c7-inv-410', 4, T, 'Pour réussir ton robot,', 'suivre', 'suis', 'bien les étapes de la notice, Nathan.', 'Impératif de « suivre » avec « tu » : on reprend « tu suis » sans le sujet, avec son s.')
   ]);

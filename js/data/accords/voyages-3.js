@@ -26,7 +26,7 @@
     M('a9-voy-106', 1, T, 'Le guide connaît', 'tout', 'tous', 'les monuments de Rome.', '« Monuments » est un nom masculin pluriel : « tout » placé devant s\'accorde avec lui et devient « tous ».', ['tout', 'toute', 'toutes']),
     M('a9-voy-107', 1, T, 'Pendant', 'tout', 'tout', 'le voyage, Léo regarde le paysage par la fenêtre.', '« Voyage » est un nom masculin singulier : « tout » placé devant lui reste « tout », sans e ni s.', ['tous', 'toute', 'toutes']),
     M('a9-voy-108', 1, T, 'Au retour, nous prenons le', 'même', 'même', 'avion qu\'à l\'aller.', '« Même » veut dire « pareil » et accompagne « avion », au singulier : il reste « même », sans s.', ['mêmes', 'mème', 'meme']),
-    M('a9-voy-109', 1, T, 'Ma petite valise est', 'tout', 'toute', 'neuve.', 'Devant « neuve », féminin qui commence par une consonne, « tout » (qui veut dire « très ») devient « toute ».', ['tout', 'toutes', 'tous']),
+    M('a9-voy-109', 1, T, 'Nous avons voyagé', 'tout', 'toute', 'la journée en car.', '« Journée » est un nom féminin singulier : « tout » placé devant lui s\'accorde et devient « toute ».', ['tout', 'toutes', 'tous']),
     M('a9-voy-110', 1, T, 'Les deux randonneuses portent les', 'même', 'mêmes', 'chaussures de marche.', '« Même » veut dire « pareil » et accompagne « chaussures », au pluriel : il prend un s, les mêmes chaussures.', ['même', 'mème', 'mêmmes']),
 
     // Palier 2 : saisie, « tout » devant un nom et « même » au sens de « pareil » ou « aussi »
@@ -36,7 +36,7 @@
     M('a9-voy-204', 2, T, 'Ma sœur et moi avons acheté les', 'même', 'mêmes', 'cartes postales à Paris.', '« Même » veut dire « pareil » et accompagne « cartes postales », au pluriel : il prend un s, les mêmes cartes.'),
     M('a9-voy-205', 2, T, '', 'même', 'Même', 'les pigeons de la place Saint-Marc semblent habitués aux touristes.', 'Ici, « même » veut dire « aussi » : placé devant « les pigeons », il ne change pas, pas de s.'),
     M('a9-voy-206', 2, T, 'À la gare, des voyageurs de', 'tout', 'tous', 'les pays se croisent.', '« Pays » est ici un nom masculin pluriel (« les pays ») : « tout » placé devant devient « tous ».'),
-    M('a9-voy-207', 2, T, 'Le petit village de montagne est', 'tout', 'tout', 'calme en hiver.', 'Devant l\'adjectif « calme », « tout » veut dire « très » ; le village est masculin singulier, donc « tout ».'),
+    M('a9-voy-207', 2, T, 'Chaque hiver, le marché de Noël de Strasbourg attire des visiteurs de', 'tout', 'toute', 'l\'Europe.', '« Europe » est un nom féminin singulier : devant « l\'Europe », « tout » s\'accorde et devient « toute ».'),
     M('a9-voy-208', 2, T, 'Les deux trains partent à la', 'même', 'même', 'heure, sur deux quais voisins.', '« Même » veut dire « pareil » et accompagne « heure », au singulier : il reste « même », sans s.'),
     M('a9-voy-209', 2, T, 'Les touristes photographient', 'tout', 'toutes', 'les fontaines de Rome.', '« Fontaines » est un nom féminin pluriel : « tout » placé devant s\'accorde avec lui et devient « toutes ».'),
     M('a9-voy-210', 2, T, 'Ces deux sentiers offrent les', 'même', 'mêmes', 'paysages magnifiques.', '« Même » veut dire « pareil » et accompagne « paysages », au pluriel : il prend un s, les mêmes paysages.'),
@@ -50,7 +50,7 @@
     M('a9-voy-306', 3, T, 'En Islande, on se baigne dehors,', 'même', 'même', 'en hiver, dans des sources chaudes.', 'Ici, « même » veut dire « aussi » et porte sur « en hiver » : dans ce sens, il ne change jamais.'),
     M('a9-voy-307', 3, T, 'Au sommet, Lucie est', 'tout', 'toute', 'fière de sa longue marche.', 'Devant « fière », féminin qui commence par une consonne, « tout » (qui veut dire « très ») devient « toute ».'),
     M('a9-voy-308', 3, T, 'Ce soir, les randonneurs dorment', 'tout', 'tous', 'dans le même refuge.', 'Ici, « tous » remplace « les randonneurs », masculin pluriel : il prend la marque du pluriel, tous.'),
-    M('a9-voy-309', 3, T, 'Les jumelles ont choisi exactement les', 'même', 'mêmes', 'souvenirs au musée.', '« Même » veut dire « pareil » et accompagne « souvenirs », au pluriel : il prend un s, les mêmes souvenirs.'),
+    M('a9-voy-309', 3, T, 'Nos deux boussoles sont différentes, mais elles indiquent', 'tout', 'toutes', 'le nord.', 'Ici, « toutes » remplace « nos deux boussoles », féminin pluriel : il prend la marque du féminin pluriel.'),
     M('a9-voy-310', 3, T, '', 'tout', 'Toutes', 'ces montagnes enneigées se reflètent dans le lac.', '« Montagnes » est un nom féminin pluriel : « tout » placé devant « ces montagnes » devient « toutes ».'),
 
     // Palier 4 : saisie, pièges (voyelle, h muet, adjectif masculin pluriel, pronoms)
@@ -59,11 +59,11 @@
     M('a9-voy-403', 4, T, 'Les montagnes, les lacs,', 'même', 'même', 'les villages : tout est magnifique en Suisse.', 'Ici, « même » veut dire « aussi » : même devant un nom pluriel comme « les villages », il ne change pas.'),
     M('a9-voy-404', 4, T, 'Ma tante a fait le tour de l\'Europe', 'tout', 'toute', 'seule, en train.', 'Devant « seule », féminin qui commence par une consonne, « tout » (qui veut dire « très ») devient « toute ».'),
     M('a9-voy-405', 4, T, 'Ces cartes postales sont superbes : je les garde', 'tout', 'toutes', 'dans mon carnet.', 'Ici, « toutes » remplace « ces cartes postales », féminin pluriel : il prend la marque du féminin pluriel.'),
-    M('a9-voy-406', 4, T, 'Ce sont les', 'même', 'mêmes', 'voyageurs que nous avons croisés hier à la gare.', '« Même » veut dire « pareil » et accompagne « voyageurs », au pluriel : il prend un s, les mêmes voyageurs.'),
+    M('a9-voy-406', 4, T, 'Les habitants', 'même', 'mêmes', 'de Venise se perdent parfois dans ses ruelles.', 'Placé juste après le nom, « même » veut dire « eux-mêmes » : il s\'accorde avec « les habitants », mêmes.'),
     M('a9-voy-407', 4, T, 'Le car traverse des villages', 'tout', 'tout', 'petits et très colorés.', 'Devant l\'adjectif « petits », « tout » veut dire « très » : devant un masculin, il ne change pas, même au pluriel.'),
     M('a9-voy-408', 4, T, 'Ton sac à dos ressemble au mien : nous avons acheté les', 'même', 'mêmes', 'à Lyon.', '« Les mêmes » remplace « les sacs à dos », au pluriel : « même » veut dire « pareils » et prend un s.'),
     M('a9-voy-409', 4, T, '', 'tout', 'Tout', 'le long de la côte bretonne, on aperçoit des phares.', 'Devant « le long », nom masculin singulier, « tout » veut dire « sur toute la longueur » et reste « tout ».'),
-    M('a9-voy-410', 4, T, 'Les deux voyageuses ont pris le', 'même', 'même', 'train, mais pas les mêmes wagons.', '« Même » veut dire « pareil » et accompagne « train », au singulier : pas de s. Puis « les mêmes wagons » est au pluriel.')
+    M('a9-voy-410', 4, T, 'Vue du sommet, la ville paraît', 'tout', 'tout', 'autre : minuscule et silencieuse.', '« Tout autre » veut dire « complètement différente » : « tout » porte sur l\'adjectif « autre », voyelle, et ne change pas.')
   ]);
 
   LettresBank.add('acc-10', [
@@ -96,10 +96,10 @@
     R('a10-voy-302', 3, T, 'Julie, tu t\'es', 'habituer', 'habituée', 'très vite au décalage horaire !', '« Tu », c\'est Julie, féminin singulier : le participe de « s\'habituer » prend un e, habituée.'),
     R('a10-voy-303', 3, T, 'Les garçons, vous vous êtes', 'dépêcher', 'dépêchés', 'pour ne pas rater le bus.', '« Vous », ce sont « les garçons », masculin pluriel : le participe de « se dépêcher » prend un s.'),
     R('a10-voy-304', 3, T, 'Moi, Hugo, je me suis', 'balader', 'baladé', 'sur les quais de la Seine.', '« Je », c\'est Hugo, masculin singulier : le participe de « se balader » reste « baladé », sans e ni s.'),
-    R('a10-voy-305', 3, T, 'Dans le désert, les dunes se sont', 'colorer', 'colorées', 'de rose au coucher du soleil.', 'Le sujet « les dunes » est féminin pluriel : le participe de « se colorer » prend -es, colorées.'),
+    R('a10-voy-305', 3, T, 'Au coucher du soleil, la caravane de chameaux s\'est', 'arrêter', 'arrêtée', 'près d\'une oasis.', 'Le chef du sujet est « la caravane », féminin singulier (pas « chameaux ») : le participe prend un e, arrêtée.'),
     R('a10-voy-306', 3, T, 'Au bout du quai, la foule s\'est', 'écarter', 'écartée', 'pour laisser passer le train.', '« La foule » désigne beaucoup de gens, mais c\'est un nom féminin singulier : le participe prend seulement un e.'),
     R('a10-voy-307', 3, T, 'Après le long vol, les hôtesses de l\'air se sont', 'reposer', 'reposées', 'à l\'hôtel.', 'Le sujet « les hôtesses de l\'air » est féminin pluriel : le participe de « se reposer » prend -es.'),
-    R('a10-voy-308', 3, T, 'Vers midi, les nuages se sont', 'dissiper', 'dissipés', 'au-dessus du mont Blanc.', 'Le sujet « les nuages » est masculin pluriel : le participe de « se dissiper » prend un s, dissipés.'),
+    R('a10-voy-308', 3, T, 'Vers midi, les nuages qui cachaient la cime du mont Blanc se sont', 'dissiper', 'dissipés', 'enfin.', 'Le sujet est « les nuages », masculin pluriel, loin du verbe (pas « la cime ») : le participe prend un s, dissipés.'),
     R('a10-voy-309', 3, T, 'Paul et Emma se sont', 'retrouver', 'retrouvés', 'devant la gare de Lyon.', 'Le sujet « Paul et Emma » réunit un garçon et une fille : le participe se met au masculin pluriel.'),
     R('a10-voy-310', 3, T, 'Lucie et Chloé, vous vous êtes bien', 'équiper', 'équipées', 'pour la randonnée.', '« Vous », ce sont Lucie et Chloé, féminin pluriel : le participe de « s\'équiper » prend -es.'),
 
@@ -123,8 +123,8 @@
     K('a11-voy-103', 1, T, 'Le car passe trois', 'rond-point', 'ronds-points', 'avant d\'arriver au port.', 'Un adjectif, « rond », et un nom, « point » : les deux prennent un s, des ronds-points.', ['rond-points', 'ronds-point', 'rond-point']),
     K('a11-voy-104', 1, T, 'Les', 'cerf-volant', 'cerfs-volants', 'colorés dansent au-dessus de la plage de Berck.', 'Un nom, « cerf », et un adjectif, « volant » : les deux prennent un s, des cerfs-volants.', ['cerf-volants', 'cerfs-volant', 'cerf-volant']),
     K('a11-voy-105', 1, T, 'Au Costa Rica, on observe des', 'oiseau-mouche', 'oiseaux-mouches', 'près des fleurs.', 'Deux noms, « oiseau » et « mouche » : chacun prend la marque du pluriel, des oiseaux-mouches.', ['oiseau-mouches', 'oiseaux-mouche', 'oiseaus-mouches']),
-    K('a11-voy-106', 1, T, 'Après la pluie, deux', 'arc-en-ciel', 'arcs-en-ciel', 'apparaissent au-dessus des chutes du Niagara.', 'Il y a plusieurs arcs, mais un seul ciel : seul « arc » prend un s, des arcs-en-ciel.', ['arc-en-ciels', 'arcs-en-ciels', 'arc-en-ciel']),
-    K('a11-voy-107', 1, T, 'Nous avons fait trois', 'pique-nique', 'pique-niques', 'au bord des lacs suisses.', '« Pique » vient du verbe « piquer » et ne change pas ; seul le second mot prend un s : des pique-niques.', ['piques-niques', 'pique-nique', 'piques-nique']),
+    K('a11-voy-106', 1, T, 'Dans la grotte, des', 'chauve-souris', 'chauves-souris', 'dorment au plafond.', 'Un adjectif, « chauve », et un nom, « souris », qui finit déjà par s : seul « chauve » change, des chauves-souris.', ['chauve-souris', 'chauves-souri', 'chauve-sourie']),
+    K('a11-voy-107', 1, T, 'Sur la place, deux', 'café-restaurant', 'cafés-restaurants', 'accueillent les touristes.', 'Deux noms, « café » et « restaurant » : chacun prend la marque du pluriel, des cafés-restaurants.', ['café-restaurants', 'cafés-restaurant', 'café-restaurant']),
     K('a11-voy-108', 1, T, 'Ce long train possède deux', 'wagon-restaurant', 'wagons-restaurants', 'pour les repas.', 'Deux noms, « wagon » et « restaurant » : chacun prend un s, des wagons-restaurants.', ['wagon-restaurants', 'wagons-restaurant', 'wagon-restaurant']),
     K('a11-voy-109', 1, T, 'Mes deux', 'grand-père', 'grands-pères', 'adorent les voyages en train.', 'Un adjectif, « grand », et un nom, « père » : les deux prennent un s, des grands-pères.', ['grand-pères', 'grands-père', 'grand-père']),
     K('a11-voy-110', 1, T, 'Au sommet de la tour, deux', 'longue-vue', 'longues-vues', 'permettent d\'admirer la ville.', 'Un adjectif, « longue », et un nom, « vue » : les deux prennent un s, des longues-vues.', ['longue-vues', 'longues-vue', 'longue-vue']),
@@ -160,7 +160,7 @@
     K('a11-voy-404', 4, T, 'Sur le lac de Côme, des', 'hors-bord', 'hors-bord', 'filent sur l\'eau.', '« Hors » est un petit mot invariable et « bord » reste au singulier : des hors-bord. Depuis 1990, hors-bords aussi.', { variants: ['hors-bords'] }),
     K('a11-voy-405', 4, T, 'Les', 'lève-tôt', 'lève-tôt', 'du groupe admirent le lever du soleil sur Angkor.', '« Lève » est un verbe et « tôt » un mot qui ne change jamais : aucun des deux ne prend de s, des lève-tôt.'),
     K('a11-voy-406', 4, T, 'Dans les', 'arrière-boutique', 'arrière-boutiques', 'des souks, des artisans fabriquent des lanternes.', '« Arrière » veut dire « derrière » et ne change pas ; seul le nom « boutique » prend un s.'),
-    K('a11-voy-407', 4, T, 'Les deux', 'grand-oncle', 'grands-oncles', 'de Tom habitent au Portugal.', 'Un adjectif, « grand », et un nom, « oncle » : les deux prennent un s, des grands-oncles.'),
+    K('a11-voy-407', 4, T, 'Dans le train de nuit, les', 'nouveau-né', 'nouveau-nés', 'dorment dans les bras de leurs parents.', 'Ici, « nouveau » veut dire « nouvellement » : il ne change pas ; seul « né » prend un s, des nouveau-nés.'),
     K('a11-voy-408', 4, T, 'Chaque', 'wagon-lit', 'wagon-lit', 'de ce train possède quatre couchettes.', 'Après « chaque », on parle des wagons un par un : le nom composé reste au singulier, wagon-lit.'),
     K('a11-voy-409', 4, T, 'À Hanoï, des milliers de', 'deux-roues', 'deux-roues', 'circulent dans les rues.', 'Un « deux-roues » a déjà deux roues : le mot finit par s au singulier comme au pluriel, rien ne change.'),
     K('a11-voy-410', 4, T, 'Au Canada, les', 'chasse-neige', 'chasse-neige', 'dégagent les routes en hiver.', '« Chasse » est un verbe et « neige » reste au singulier : des chasse-neige. Depuis 1990, chasse-neiges aussi.', { variants: ['chasse-neiges'] })
@@ -184,7 +184,7 @@
     P12('a12-voy-202', 2, T, 'Sur la route du col, nous traversons trois', 'tunnel', 'tunnels', 'creusés dans la roche.', 'Après « trois », il y a plusieurs tunnels : le nom est au pluriel et prend un s.'),
     V12('a12-voy-203', 2, T, 'Toi, tu', 'préparer', 'prépares', 'ta valise la veille du départ.', 'Le sujet est « tu » : au présent, le verbe en -er prend -es, tu prépares.'),
     E12('a12-voy-204', 2, T, 'Mes deux sœurs sont', 'partir', 'parties', 'en Écosse pour les vacances.', 'Avec « être », le participe s\'accorde avec le sujet « mes deux sœurs », féminin pluriel : parties.'),
-    H12('a12-voy-205', 2, T, 'Les photos que nous avons', 'prendre', 'prises', 'à Rome sont superbes.', 'Nous avons pris quoi ? « que », mis pour « les photos », placé avant « avoir » : on accorde, prises.'),
+    H12('a12-voy-205', 2, T, 'Pendant les vacances, nous avons', 'prendre', 'pris', 'beaucoup de photos à Rome.', 'Avec « avoir », nous avons pris quoi ? « beaucoup de photos », placé après le verbe : pas d\'accord, pris.'),
     L12('a12-voy-206', 2, T, 'Les maisons basques ont souvent des volets', 'vert foncé', 'vert foncé', 'ou rouges.', '« Vert foncé » est une couleur faite de deux mots : elle ne change pas, même avec « des volets ».'),
     N12('a12-voy-207', 2, T, 'Ce train relie les deux villes en', '80', 'quatre-vingts', 'minutes.', '« Vingt » est multiplié par quatre et finit le nombre : il prend un s, quatre-vingts.'),
     M12('a12-voy-208', 2, T, '', 'tout', 'Toutes', 'les fenêtres du train donnent sur la mer.', '« Fenêtres » est un nom féminin pluriel : « tout » placé devant s\'accorde avec lui et devient « toutes ».'),
@@ -194,13 +194,13 @@
     // Palier 3 : saisie, phrases plus riches
     C12('a12-voy-301', 3, T, 'Le groupe de randonneurs', 'suivre', 'suit', 'le sentier jusqu\'au refuge.', 'Le chef du sujet est « le groupe », au singulier (pas « randonneurs ») : le verbe est au singulier, il suit.'),
     A12('a12-voy-302', 3, T, 'Les pyramides de Gizeh sont très', 'ancien', 'anciennes', ': elles ont environ 4 500 ans.', 'L\'adjectif parle de « les pyramides », féminin pluriel : ancien double son n au féminin, anciennes.'),
-    V12('a12-voy-303', 3, T, 'Dans ce petit port, les pêcheurs', 'vendre', 'vendent', 'des poissons aux touristes.', 'Le sujet « les pêcheurs » est au pluriel : au présent, le verbe prend -ent, ils vendent.'),
+    V12('a12-voy-303', 3, T, 'Dans ce petit port, les pêcheurs nous', 'vendre', 'vendent', 'leurs poissons du jour.', '« Nous » veut dire ici « à nous » : ce n\'est pas le sujet. Le sujet est « les pêcheurs », au pluriel : ils vendent.'),
     E12('a12-voy-304', 3, T, 'Nous, les filles de la chorale, nous sommes', 'aller', 'allées', 'chanter à Prague.', '« Nous », ce sont « les filles de la chorale », féminin pluriel : avec « être », on écrit allées.'),
     H12('a12-voy-305', 3, T, 'La lettre que Tom a', 'écrire', 'écrite', 'depuis Dakar est enfin arrivée.', 'Tom a écrit quoi ? « que », mis pour « la lettre », placé avant « avoir » : on accorde, écrite.'),
     L12('a12-voy-306', 3, T, 'Au Japon, on admire les fleurs', 'rose', 'roses', 'des cerisiers.', '« Rose » vient d\'une fleur, mais fait partie des couleurs qui s\'accordent : les fleurs roses.'),
     N12('a12-voy-307', 3, T, 'Notre voyage en train couvre', '1280', 'mille deux cent quatre-vingts', 'kilomètres.', '« Mille » ne change pas, « cent » est suivi d\'un nombre : pas de s ; « vingt » finit le nombre : quatre-vingts.', { variants: ['douze cent quatre-vingts', 'douze-cent-quatre-vingts'] }),
     M12('a12-voy-308', 3, T, '', 'même', 'Même', 'les voyageurs pressés s\'arrêtent pour écouter le pianiste de la gare.', 'Ici, « même » veut dire « aussi » : placé devant « les voyageurs », il ne change pas, pas de s.'),
-    R12('a12-voy-309', 3, T, 'Les deux familles se sont', 'rencontrer', 'rencontrées', 'dans le train pour Genève.', 'Le sujet « les deux familles » est féminin pluriel : le participe de « se rencontrer » prend -es.'),
+    R12('a12-voy-309', 3, T, 'Lina et moi, Sarah, nous nous sommes', 'perdre', 'perdues', 'dans le métro de Tokyo.', '« Nous », ce sont Lina et Sarah, deux filles, féminin pluriel : le participe de « se perdre » prend -es, perdues.'),
     K12('a12-voy-310', 3, T, 'Les', 'pont-levis', 'ponts-levis', 'des châteaux forts s\'abaissent devant les visiteurs.', '« Pont » prend un s ; « levis » finit déjà par s et ne change pas : des ponts-levis.'),
 
     // Palier 4 : saisie, pièges mélangés

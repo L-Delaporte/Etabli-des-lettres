@@ -31,16 +31,16 @@
     M('a9-mys-110', 1, T, 'Les enquêtrices posent les', 'même', 'mêmes', 'questions à chaque témoin.', '« Même » est devant le nom « questions » et veut dire « pareilles » : il s\'accorde au pluriel, mêmes.', ['même', 'mème', 'mèmes']),
 
     // Palier 2 : saisie, « tout » devant un nom, « même » pareil ou aussi
-    M('a9-mys-201', 2, T, 'Le grand jeu de piste dure', 'tout', 'tout', 'le week-end.', '« Tout » est devant « le week-end », masculin singulier : il ne change pas, tout le week-end.'),
-    M('a9-mys-202', 2, T, 'Le détective connaît', 'tout', 'toutes', 'les rues du vieux quartier.', '« Tout » est devant « les rues », féminin pluriel : il s\'accorde et devient « toutes ».'),
-    M('a9-mys-203', 2, T, 'Ce matin,', 'tout', 'tous', 'les indices tiennent dans une seule boîte.', '« Tout » est devant « les indices », masculin pluriel : il s\'accorde et s\'écrit « tous ».'),
-    M('a9-mys-204', 2, T, 'Mes deux amis lisent les', 'même', 'mêmes', 'romans policiers.', '« Même » veut dire « pareils » et accompagne le nom « romans », au pluriel : il prend un s, mêmes.'),
+    M('a9-mys-201', 2, T, 'Le grand jeu de piste organisé par le club dure', 'tout', 'tout', 'ce long week-end de printemps.', '« Tout » est devant « ce long week-end », masculin singulier : il ne change pas, tout ce week-end.'),
+    M('a9-mys-202', 2, T, 'Après des années d\'enquête, le vieux détective connaît', 'tout', 'toutes', 'ces ruelles du port.', '« Tout » est devant « ces ruelles », féminin pluriel : il s\'accorde avec ce nom et devient « toutes ».'),
+    M('a9-mys-203', 2, T, 'Ce matin, l\'inspectrice range', 'tout', 'tous', 'ses précieux indices dans une seule boîte.', '« Tout » est devant « ses précieux indices » : l\'adjectif s\'intercale, mais le nom « indices » est masculin pluriel, donc « tous ».'),
+    M('a9-mys-204', 2, T, 'Depuis l\'été dernier, mes deux amies dévorent les', 'même', 'mêmes', 'romans policiers.', '« Même » veut dire « pareils » et accompagne le nom « romans », au pluriel : il prend un s, mêmes.'),
     M('a9-mys-205', 2, T, '', 'même', 'Même', 'le chien du voisin flaire la piste.', 'Ici, « même » veut dire « aussi » (le chien aussi flaire la piste) : il ne s\'accorde pas.'),
-    M('a9-mys-206', 2, T, 'Les lettres du code sont cachées sur', 'tout', 'toutes', 'les pages du carnet.', '« Tout » est devant « les pages », féminin pluriel : il prend la marque du féminin pluriel, toutes.'),
+    M('a9-mys-206', 2, T, 'Les lettres du code secret se cachent sur', 'tout', 'toutes', 'les pages jaunies du vieil almanach.', '« Tout » est devant « les pages », féminin pluriel : il prend la marque du féminin pluriel, toutes.'),
     M('a9-mys-207', 2, T, 'Mila et Hugo ont trouvé le', 'même', 'même', 'indice, chacun de son côté.', '« Même » veut dire « pareil » et parle d\'un seul indice, « le même indice » : il reste au singulier.'),
-    M('a9-mys-208', 2, T, 'La lanterne du phare clignote', 'tout', 'toute', 'la nuit pour guider les bateaux.', '« Tout » est devant « la nuit », féminin singulier : il prend un e et devient « toute ».'),
+    M('a9-mys-208', 2, T, 'Pour guider les bateaux, la lanterne du vieux phare clignote', 'tout', 'toute', 'cette nuit d\'orage.', '« Tout » est devant « cette nuit », féminin singulier : il prend un e et devient « toute ».'),
     M('a9-mys-209', 2, T, 'Pour cette énigme, Zoé sort', 'tout', 'tous', 'ses carnets de notes.', '« Tout » est devant « ses carnets », masculin pluriel : il s\'accorde et s\'écrit « tous ».'),
-    M('a9-mys-210', 2, T, 'Les deux détectives ont toujours les', 'même', 'mêmes', 'idées.', '« Même » veut dire « pareilles » et accompagne le nom « idées », au pluriel : on écrit « mêmes ».'),
+    M('a9-mys-210', 2, T, 'Les deux détectives, amis depuis l\'enfance, ont souvent les', 'même', 'mêmes', 'idées.', '« Même » veut dire « pareilles » et accompagne le nom « idées », au pluriel : on écrit « mêmes ».'),
 
     // Palier 3 : saisie, « tout » devant un adjectif (très), et « même »
     M('a9-mys-301', 3, T, 'Le détective a trouvé un', 'tout', 'tout', 'petit bouton sous le tapis.', 'Devant l\'adjectif « petit », « tout » veut dire « très » : il ne change pas, un tout petit bouton.'),
@@ -48,8 +48,8 @@
     M('a9-mys-303', 3, T, 'Louise est', 'tout', 'tout', 'étonnée par la solution de l\'énigme.', 'Devant « étonnée », féminin qui commence par une voyelle, « tout » veut dire « très » et ne change pas.'),
     M('a9-mys-304', 3, T, 'Pour son anniversaire, Noé reçoit une loupe', 'tout', 'toute', 'neuve.', '« Tout » veut dire « très » devant « neuve », féminin qui commence par une consonne : il devient « toute ».'),
     M('a9-mys-305', 3, T, 'Le message secret est écrit en', 'tout', 'toutes', 'petites lettres.', '« Tout » veut dire « très » devant « petites », féminin pluriel commençant par une consonne : il devient « toutes ».'),
-    M('a9-mys-306', 3, T, 'Les deux sœurs posent la', 'même', 'même', 'question au gardien du musée.', '« Même » veut dire « pareille » et parle de « la question », au singulier : il ne prend pas de s.'),
-    M('a9-mys-307', 3, T, 'Le jeu de piste réunit les', 'même', 'mêmes', 'équipes que l\'an dernier.', '« Même » veut dire « pareilles » et accompagne le nom « équipes », au pluriel : il s\'accorde, mêmes.'),
+    M('a9-mys-306', 3, T, 'Dans les deux carnets, le détective retrouve les', 'même', 'mêmes', 'curieux dessins à l\'encre bleue.', '« Même » veut dire « pareils » : l\'adjectif « curieux » s\'intercale, mais « même » accompagne le nom « dessins », au pluriel.'),
+    M('a9-mys-307', 3, T, 'Dans la serre, les vitres', 'tout', 'tout', 'embuées cachent un message écrit au doigt.', 'Devant « embuées », féminin pluriel qui commence par une voyelle, « tout » veut dire « très » : il ne change pas.'),
     M('a9-mys-308', 3, T, 'Le vieux plan du trésor est', 'tout', 'tout', 'froissé, mais encore lisible.', 'Devant l\'adjectif « froissé », masculin, « tout » veut dire « très » : il ne change pas.'),
     M('a9-mys-309', 3, T, 'Zoé est', 'tout', 'tout', 'heureuse d\'avoir trouvé le code.', '« Heureuse » commence par un h muet, comme par une voyelle : « tout », qui veut dire « très », ne change pas.'),
     M('a9-mys-310', 3, T, '', 'même', 'Même', 'les plus grands détectives cherchent parfois longtemps.', 'Ici, « même » veut dire « aussi » : il ne change pas, même devant « les plus grands détectives ».'),
@@ -62,8 +62,8 @@
     M('a9-mys-405', 4, T, 'Les jumeaux cherchent', 'tout', 'tous', 'les deux la clé du grenier.', '« Tous les deux » parle des jumeaux, masculin pluriel : « tout » s\'accorde et s\'écrit « tous ».'),
     M('a9-mys-406', 4, T, 'Sur la vitre, Inès repère de', 'tout', 'tout', 'petits points de peinture.', 'Devant l\'adjectif masculin « petits », « tout » veut dire « très » : il ne change pas, même au pluriel.'),
     M('a9-mys-407', 4, T, 'Les deux équipes arrivent en', 'même', 'même', 'temps au dernier indice.', 'Dans « en même temps », « même » accompagne le nom « temps », au singulier : il ne prend pas de s.'),
-    M('a9-mys-408', 4, T, 'Ces', 'même', 'mêmes', 'traces de pas mènent toutes au potager.', '« Même » est devant le nom « traces », au pluriel, et veut dire « pareilles » : il s\'accorde, mêmes.'),
-    M('a9-mys-409', 4, T, '', 'tout', 'Toute', 'la classe applaudit le détective du jour.', '« Tout » est devant « la classe », féminin singulier : il prend un e, et une majuscule en début de phrase.'),
+    M('a9-mys-408', 4, T, 'Les jumelles ont dessiné la carte au trésor', 'elle-même', 'elles-mêmes', ', sans aucune aide.', '« Même », relié par un trait d\'union au pronom « elles », au pluriel, s\'accorde avec lui : elles-mêmes.'),
+    M('a9-mys-409', 4, T, 'Après un été d\'enquêtes au grand air, Lou et Inès reviennent', 'tout', 'toutes', 'hâlées.', 'Piège : « hâlées » (bronzées) commence par un h aspiré, traité comme une consonne : « tout » (très) s\'accorde, toutes.'),
     M('a9-mys-410', 4, T, 'Applaudies par la classe, les deux enquêtrices deviennent', 'tout', 'toutes', 'roses.', 'Devant « roses », féminin pluriel qui commence par une consonne, « tout » (très) s\'accorde : toutes roses.')
   ]);
 
@@ -82,13 +82,13 @@
 
     // Palier 2 : saisie, accord avec le sujet
     R('a10-mys-201', 2, T, 'Hier soir, Inès s\'est', 'coucher', 'couchée', 'en rêvant de codes secrets.', 'Le sujet « Inès » est une fille, féminin singulier : le participe s\'accorde et prend un e, couchée.'),
-    R('a10-mys-202', 2, T, 'Mes cousins se sont', 'tromper', 'trompés', 'de chemin pendant le jeu de piste.', 'Le sujet « mes cousins » est masculin pluriel : le participe s\'accorde avec lui et prend un s, trompés.'),
+    R('a10-mys-202', 2, T, 'Mes cousins de la campagne se sont', 'tromper', 'trompés', 'de chemin pendant le jeu de piste.', 'Le chef du sujet est « mes cousins », masculin pluriel ; « de la campagne » ne compte pas : trompés.'),
     R('a10-mys-203', 2, T, 'La chatte du voisin s\'est', 'glisser', 'glissée', 'sous le buffet de la cuisine.', 'Le chef du sujet est « la chatte », féminin singulier : le participe s\'accorde et prend un e, glissée.'),
     R('a10-mys-204', 2, T, 'Les garçons du club se sont', 'approcher', 'approchés', 'sans bruit de la vitrine.', 'Le chef du sujet est « les garçons », masculin pluriel : le participe s\'accorde et prend un s, approchés.'),
     R('a10-mys-205', 2, T, 'Sous la pluie, le message codé s\'est', 'effacer', 'effacé', 'à moitié.', 'Le chef du sujet est « le message », masculin singulier : le participe s\'écrit « effacé », sans e ni s.'),
     R('a10-mys-206', 2, T, 'Les deux amies se sont', 'asseoir', 'assises', 'au fond de la bibliothèque.', 'Le sujet « les deux amies » est féminin pluriel : le participe de « s\'asseoir » devient « assises ».'),
     R('a10-mys-207', 2, T, 'Mamie s\'est', 'souvenir', 'souvenue', 'de la cachette de ses vieilles lettres.', 'Le sujet « Mamie » est féminin singulier : le participe de « se souvenir » prend un e, souvenue.'),
-    R('a10-mys-208', 2, T, 'Les indices se sont', 'accumuler', 'accumulés', 'sur le bureau de l\'inspectrice.', 'Le sujet « les indices » est masculin pluriel : le participe s\'accorde avec lui et prend un s, accumulés.'),
+    R('a10-mys-208', 2, T, 'Sur le bureau de l\'inspectrice, les indices se sont', 'accumuler', 'accumulés', 'peu à peu.', 'Le sujet est « les indices », masculin pluriel, et non « l\'inspectrice » : le participe prend un s, accumulés.'),
     R('a10-mys-209', 2, T, 'Toute l\'équipe s\'est', 'réunir', 'réunie', 'autour de la carte au trésor.', 'Le chef du sujet est « l\'équipe », féminin singulier : le participe de « réunir » prend un e, réunie.'),
     R('a10-mys-210', 2, T, 'Les lampes de poche se sont', 'allumer', 'allumées', 'd\'un coup dans le grenier.', 'Le chef du sujet est « les lampes », féminin pluriel : le participe s\'accorde et prend -es, allumées.'),
 
@@ -100,7 +100,7 @@
     R('a10-mys-305', 3, T, 'Les pages du vieil album se sont', 'décoller', 'décollées', 'une à une.', 'Le chef du sujet est « les pages », féminin pluriel, et non « album » : le participe prend -es.'),
     R('a10-mys-306', 3, T, 'Les filles qui se sont', 'déguiser', 'déguisées', 'en détectives ont gagné le concours.', '« Qui » remplace « les filles », féminin pluriel : le participe s\'accorde avec ce sujet, déguisées.'),
     R('a10-mys-307', 3, T, 'La bande des petits enquêteurs s\'est', 'disperser', 'dispersée', 'dans tout le jardin.', 'Le chef du sujet est « la bande », féminin singulier, pas « enquêteurs » : le participe prend un e.'),
-    R('a10-mys-308', 3, T, 'Elles se sont', 'rendre', 'rendues', 'au musée pour observer le tableau.', 'Le sujet « elles » est féminin pluriel : le participe de « se rendre » (aller) s\'accorde, rendues.'),
+    R('a10-mys-308', 3, T, 'Quand l\'inspectrice est entrée, les filles du club se sont', 'taire', 'tues', 'pour l\'écouter.', 'Le sujet « les filles du club » est féminin pluriel. Le participe de « se taire » est « tu » : il devient « tues ».'),
     R('a10-mys-309', 3, T, 'Les deux chiens du détective se sont', 'endormir', 'endormis', 'près de la cheminée.', 'Le chef du sujet est « les chiens », masculin pluriel : le participe de « s\'endormir » prend un s.'),
     R('a10-mys-310', 3, T, 'Nos deux voisines se sont', 'apercevoir', 'aperçues', 'de la disparition du vase bleu.', 'Le sujet « nos deux voisines » est féminin pluriel : le participe de « s\'apercevoir » devient « aperçues ».'),
 
@@ -123,8 +123,8 @@
     W('a11-mys-102', 1, T, 'Dans le ciel du parc flottent des', 'cerf-volant', 'cerfs-volants', 'aux couleurs vives.', 'Un nom, « cerf », et un adjectif, « volant » : les deux mots prennent un s, des cerfs-volants.', ['cerf-volants', 'cerfs-volant', 'cerf-volant']),
     W('a11-mys-103', 1, T, 'Le musée de la mer expose deux', 'sous-marin', 'sous-marins', 'miniatures.', '« Sous » est un petit mot qui ne change jamais ; seul « marin » prend un s, des sous-marins.', ['sous-marin', 'sous-marines', 'sou-marins']),
     W('a11-mys-104', 1, T, 'Le vieux château cache deux', 'coffre-fort', 'coffres-forts', 'derrière ses tableaux.', 'Un nom, « coffre », et un adjectif, « fort » : les deux mots prennent un s, des coffres-forts.', ['coffre-forts', 'coffres-fort', 'coffre-fort']),
-    W('a11-mys-105', 1, T, 'Sur l\'enveloppe mystérieuse, il y a trois', 'timbre-poste', 'timbres-poste', 'étrangers.', 'Ce sont des timbres pour la poste : seul « timbre » prend un s, « poste » reste au singulier.', ['timbre-postes', 'timbres-postes', 'timbre-poste']),
-    W('a11-mys-106', 1, T, 'Après la pluie, deux', 'arc-en-ciel', 'arcs-en-ciel', 'apparaissent au-dessus du phare.', 'Il y a plusieurs arcs, mais un seul ciel : seul « arc » prend un s, des arcs-en-ciel.', ['arc-en-ciels', 'arcs-en-ciels', 'arcs-ens-ciel']),
+    W('a11-mys-105', 1, T, 'Le train de l\'enquête compte deux', 'wagon-restaurant', 'wagons-restaurants', 'très animés.', 'Deux noms : « wagon » et « restaurant » prennent tous les deux un s, des wagons-restaurants.', ['wagon-restaurants', 'wagons-restaurant', 'wagon-restaurant']),
+    W('a11-mys-106', 1, T, 'Au bord de l\'étang, Lou compte trois', 'poisson-chat', 'poissons-chats', 'endormis.', 'Deux noms : « poisson » et « chat » prennent tous les deux un s, des poissons-chats.', ['poisson-chats', 'poissons-chat', 'poisson-chat']),
     W('a11-mys-107', 1, T, 'Dans le jardin, Lou observe trois', 'rouge-gorge', 'rouges-gorges', 'sur la clôture.', 'Un adjectif, « rouge », et un nom, « gorge » : les deux mots prennent un s, des rouges-gorges.', ['rouge-gorges', 'rouges-gorge', 'rouge-gorge']),
     W('a11-mys-108', 1, T, 'Le club organise deux', 'pique-nique', 'pique-niques', 'pour fêter les énigmes résolues.', '« Pique » vient du verbe piquer et ne change pas ; « nique » prend un s : des pique-niques.', ['piques-niques', 'pique-nique', 'piques-nique']),
     W('a11-mys-109', 1, T, 'Mes deux', 'grand-père', 'grands-pères', 'adorent les romans policiers.', 'Un adjectif, « grand », et un nom, « père » : les deux mots prennent un s, des grands-pères.', ['grand-pères', 'grands-père', 'grand-père']),
@@ -159,11 +159,11 @@
     W('a11-mys-402', 4, T, 'Chaque', 'coffre-fort', 'coffre-fort', 'du musée possède un code secret différent.', 'Piège : après « chaque », le nom reste au singulier, même s\'il y a plusieurs coffres : chaque coffre-fort.'),
     W('a11-mys-403', 4, T, 'Sur le bureau de l\'inspectrice traînent trois', 'coupe-papier', 'coupe-papier', 'en métal.', '« Coupe » est un verbe, et on coupe « du papier » : pas de s. On écrit aussi « coupe-papiers ».', { variants: ['coupe-papiers'] }),
     W('a11-mys-404', 4, T, 'Sur cette enveloppe, il n\'y a aucun', 'timbre-poste', 'timbre-poste', ', donc on l\'a déposée à la main.', 'Piège : après « aucun », le nom reste au singulier : aucun timbre-poste, sans s.'),
-    W('a11-mys-405', 4, T, 'Les deux plus rusés', 'grand-père', 'grands-pères', 'du village organisent le jeu de piste.', 'Le petit mot « les » est loin, mais il compte : « grand » et « père » prennent un s, des grands-pères.'),
+    W('a11-mys-405', 4, T, 'Dans la forêt du jeu de piste, deux', 'garde-chasse', 'gardes-chasse', 'guident les enquêteurs.', 'Piège : ici, « garde » désigne des personnes, c\'est un nom et il prend un s. On écrit aussi « gardes-chasses ».', { variants: ['gardes-chasses'] }),
     W('a11-mys-406', 4, T, 'Les enquêtrices relèvent leurs manches jusqu\'aux', 'avant-bras', 'avant-bras', 'pour fouiller la malle.', '« Avant » est un petit mot qui ne change pas, et « bras » finit déjà par un s : avant-bras ne change pas.'),
     W('a11-mys-407', 4, T, 'Derrière les deux', 'abat-jour', 'abat-jour', 'du salon, Inès découvre un message.', '« Abat » est un verbe, et la lampe abat « le jour » : pas de s. On écrit aussi « abat-jours ».', { variants: ['abat-jours'] }),
     W('a11-mys-408', 4, T, 'Le grand jeu de piste traverse trois', 'chef-lieu', 'chefs-lieux', 'de canton.', 'Deux noms : « chef » prend un s et « lieu » un x (-eu donne -eux), des chefs-lieux.'),
-    W('a11-mys-409', 4, T, 'Les enquêteurs visitent plusieurs', 'basse-cour', 'basses-cours', 'à la recherche d\'une poule farceuse.', 'Un adjectif, « basse », et un nom, « cour » : les deux mots prennent un s, des basses-cours.'),
+    W('a11-mys-409', 4, T, 'Dans la grange où se cache l\'indice, la chatte veille sur ses trois', 'nouveau-né', 'nouveau-nés', 'endormis.', 'Piège : « nouveau » veut dire ici « nouvellement » (nés depuis peu) et ne change pas ; seul « né » prend un s.'),
     W('a11-mys-410', 4, T, 'Le détective garde toujours deux', 'porte-bonheur', 'porte-bonheur', 'dans sa poche.', '« Porte » est un verbe, et ils portent « le bonheur » : pas de s. On écrit aussi « porte-bonheurs ».', { variants: ['porte-bonheurs'] })
   ]);
 
@@ -173,12 +173,12 @@
     A12('a12-mys-102', 1, T, 'Sur la table, Inès trouve une enveloppe', 'mystérieux', 'mystérieuse', 'sans adresse.', 'L\'adjectif parle de « une enveloppe », féminin singulier : -eux devient -euse, mystérieuse.', ['mystérieux', 'mystérieuses', 'mystérieuxe']),
     V12('a12-mys-103', 1, T, 'Chaque soir, les jumeaux', 'déchiffrer', 'déchiffrent', 'un nouveau message codé.', 'Qui est-ce qui déchiffre ? « Les jumeaux », pluriel, comme « ils » : le verbe prend -ent.', ['déchiffre', 'déchiffres', 'déchiffrer']),
     E12('a12-mys-104', 1, T, 'Les deux inspectrices sont', 'retourner', 'retournées', 'au musée après la fermeture.', 'Avec « être », le participe s\'accorde avec le sujet « les deux inspectrices », féminin pluriel : retournées.', ['retourné', 'retournés', 'retourner']),
-    H12('a12-mys-105', 1, T, 'Les indices que Zoé a', 'trouver', 'trouvés', 'sont rangés dans une boîte.', 'Avec « avoir », « que » remplace « les indices », placés avant : le participe s\'accorde, trouvés.', ['trouvé', 'trouvées', 'trouver']),
+    H12('a12-mys-105', 1, T, 'Ce matin, Zoé a', 'trouver', 'trouvé', 'un indice sous le banc.', 'Avec « avoir », le participe ne s\'accorde pas avec le sujet « Zoé » : on écrit « trouvé ».', ['trouvée', 'trouvés', 'trouver']),
     K12('a12-mys-106', 1, T, 'Le détective enfile des gants', 'marron', 'marron', 'pour ne laisser aucune trace.', '« Marron » est une couleur qui vient d\'un nom, le fruit du marronnier : elle ne change jamais.', ['marrons', 'marronnes', 'marronne']),
     N12('a12-mys-107', 1, T, 'La carte du trésor indique', '400', 'quatre cents', 'pas jusqu\'au vieux chêne.', '« Cent » est multiplié par quatre et termine le nombre : il prend un s, quatre cents.', ['quatre cent', 'quatres cents', 'quatre centes']),
     M12('a12-mys-108', 1, T, 'Les deux équipes ont résolu', 'tout', 'toutes', 'les énigmes du château.', '« Tout » est devant « les énigmes », féminin pluriel : il s\'accorde avec ce nom, toutes.', ['tout', 'tous', 'toute']),
     R12('a12-mys-109', 1, T, 'Les petits détectives se sont', 'réunir', 'réunis', 'dans le grenier de Mamie.', 'Le sujet « les petits détectives » est masculin pluriel : le participe du verbe en « se » prend un s.', ['réuni', 'réunies', 'réunir']),
-    W12('a12-mys-110', 1, T, 'Le musée expose trois', 'chef-d\'œuvre', 'chefs-d\'œuvre', 'qui cachent un secret.', 'Ce sont des chefs « d\'œuvre » : seul le premier nom, « chef », prend un s, des chefs-d\'œuvre.', ['chef-d\'œuvres', 'chefs-d\'œuvres', 'chef-d\'œuvre']),
+    W12('a12-mys-110', 1, T, 'Le détective a deux', 'beau-frère', 'beaux-frères', 'qui l\'aident à enquêter.', 'Un adjectif, « beau », et un nom, « frère » : les deux prennent la marque du pluriel, des beaux-frères.', ['beau-frères', 'beaux-frère', 'beaus-frères']),
 
     // Palier 2 : saisie, cartes mélangées
     C12('a12-mys-201', 2, T, 'Les empreintes', 'boueux', 'boueuses', 'mènent jusqu\'à la cabane du jardin.', 'L\'adjectif parle de « les empreintes », féminin pluriel : -eux devient -euses, boueuses.'),
@@ -209,7 +209,7 @@
     R12('a12-mys-402', 4, T, 'Après l\'enquête, les deux détectives se sont', 'serrer', 'serré', 'la main.', 'Ils ont serré quoi ? « La main », placée après le verbe : le participe ne s\'accorde pas, serré.'),
     C12('a12-mys-403', 4, T, 'Sous la loupe', 'apparaître', 'apparaissent', 'de minuscules traces de craie.', 'Le sujet est après le verbe : qui est-ce qui apparaît ? « De minuscules traces », pluriel : -ent.'),
     N12('a12-mys-404', 4, T, 'Le puzzle géant du club compte', '4 080', 'quatre mille quatre-vingts', 'pièces.', '« Mille » ne change jamais. « Vingt », multiplié par quatre, termine le nombre : quatre-vingts.'),
-    M12('a12-mys-405', 4, T, 'Le plus jeune enquêteur est', 'tout', 'tout', 'ébloui par le coffre aux trésors.', 'Devant l\'adjectif masculin « ébloui », « tout » veut dire « très » : il ne change pas.'),
+    M12('a12-mys-405', 4, T, 'Devant le coffre aux trésors, les deux enquêtrices restent', 'tout', 'tout', 'ébahies.', 'Piège : « ébahies » est féminin pluriel, mais commence par une voyelle : « tout » (très) ne change pas.'),
     K12('a12-mys-406', 4, T, 'Les filles du club portent des foulards', 'rose', 'roses', 'et des bottes vertes.', 'Piège : « rose » vient d\'une fleur, mais il s\'accorde quand même. Il parle de « foulards » : roses.'),
     W12('a12-mys-407', 4, T, 'Avant de partir, l\'enquêtrice vérifie ses deux', 'porte-monnaie', 'porte-monnaie', 'et sa loupe.', '« Porte » est un verbe, « monnaie » reste au singulier : pas de s. On écrit aussi « porte-monnaies ».', { variants: ['porte-monnaies'] }),
     E12('a12-mys-408', 4, T, 'Au rendez-vous des détectives sont', 'venir', 'venues', 'deux inspectrices célèbres.', 'Le sujet est après le verbe : qui est venu ? « Deux inspectrices », féminin pluriel : venues.'),

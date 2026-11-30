@@ -24,11 +24,11 @@
     C('c5-ave-203', 2, T, 'Pendant l\'expédition, tu as', 'lire', 'lu', 'le carnet de bord du capitaine.', 'Après l\'auxiliaire « as », on écrit le participe passé. Celui de « lire » finit par -u : lu.'),
     C('c5-ave-204', 2, T, 'Hier soir, les campeurs ont', 'entendre', 'entendu', 'le chant des grenouilles près du lac.', '« Hier soir » et « ont » annoncent le passé composé. Les verbes en -dre comme « entendre » font -u : entendu.'),
     C('c5-ave-205', 2, T, 'La semaine dernière, j\'ai', 'attendre', 'attendu', 'le guide au pied de la montagne.', 'Après « j\'ai », le participe passé. Comme « vendre » (vendu), « attendre » a un participe en -u : attendu.'),
-    C('c5-ave-206', 2, T, 'Ce matin-là, Malik a', 'réussir', 'réussi', 'à allumer le feu de camp.', 'Après « a », le participe passé. « Réussir » fait comme « finir » : au féminin « réussie », donc réussi, sans s.'),
+    C('c5-ave-206', 2, T, 'Ce matin-là, après trois essais, Malik a enfin', 'réussir', 'réussi', 'à allumer le feu de camp.', '« Enfin » s\'intercale entre « a » et le verbe : c\'est bien le participe passé. « Réussir » fait comme « finir » : réussi, sans s.'),
     C('c5-ave-207', 2, T, 'Hier, vous avez', 'voir', 'vu', 'des singes jouer dans les lianes.', '« Hier » et « vous avez » forment le passé composé. Le participe passé de « voir » finit par -u : vu.'),
-    C('c5-ave-208', 2, T, 'Avant de partir, nous avons', 'vérifier', 'vérifié', 'le contenu de nos sacs à dos.', 'L\'auxiliaire « avons » demande le participe passé. Verbe en -er : on remplace par « vendu », c\'est -é.'),
+    C('c5-ave-208', 2, T, 'Avant de partir, nous avons soigneusement', 'vérifier', 'vérifié', 'le contenu de nos sacs à dos.', '« Soigneusement » se glisse après « avons », mais il faut toujours le participe passé. On remplace par « vendu » : c\'est -é.'),
     C('c5-ave-209', 2, T, 'Au dernier campement, Zoé a', 'courir', 'couru', 'jusqu\'au bord de la cascade.', 'Après l\'auxiliaire « a », on écrit le participe passé. Celui de « courir » finit par -u : couru.'),
-    C('c5-ave-210', 2, T, 'L\'an dernier, mes cousins ont', 'franchir', 'franchi', 'un col enneigé dans les Alpes.', '« L\'an dernier » et « ont » forment le passé composé. « Franchir » fait comme « finir » : participe en -i.'),
+    C('c5-ave-210', 2, T, 'L\'an dernier, mes cousins ont courageusement', 'franchir', 'franchi', 'un col enneigé dans les Alpes.', '« Courageusement » s\'intercale après « ont » : c\'est le participe passé. « Franchir » fait comme « finir » : franchi, sans s.'),
     // Palier 3 : saisie, participes en -is, -it, -ert, -int
     C('c5-ave-301', 3, T, 'Hier, la guide a', 'prendre', 'pris', 'une photo du lever de soleil sur les montagnes.', 'Après « a », le participe passé. Au féminin, « prise » fait entendre le s : le participe de « prendre » est pris.'),
     C('c5-ave-302', 3, T, 'Ce matin, nous avons', 'mettre', 'mis', 'nos bottes pour traverser le marais.', '« Ce matin » et « avons » : passé composé. Au féminin, « mise » fait entendre le s : le participe est mis.'),
@@ -40,17 +40,17 @@
     C('c5-ave-308', 3, T, 'Hier, les randonneurs ont', 'conduire', 'conduit', 'leur radeau jusqu\'à l\'autre rive.', 'Après « ont », le participe passé. Au féminin, « conduite » fait entendre le t : conduit.'),
     C('c5-ave-309', 3, T, 'Ce matin, Inès a', 'offrir', 'offert', 'sa plus belle carte à son petit frère.', 'Après l\'auxiliaire « a », le participe passé. « Offrir » se conjugue comme « ouvrir » : participe en -ert.'),
     C('c5-ave-310', 3, T, 'Hier, les enfants ont', 'peindre', 'peint', 'un grand drapeau pour le campement.', '« Hier » et « ont » : passé composé. Au féminin, « peinte » fait entendre le t : le participe est peint, en -int.'),
-    // Palier 4 : saisie, auxiliaire être avec accord, participes en -int et -ert
+    // Palier 4 : saisie, auxiliaire être avec accord, pièges de l'accord avec avoir
     C('c5-ave-401', 4, T, 'Hier, Léa et Nora sont', 'arriver', 'arrivées', 'au sommet de la montagne avant midi.', 'Verbe de mouvement : auxiliaire être. Le participe s\'accorde avec Léa et Nora, féminin pluriel : arrivées.'),
     C('c5-ave-402', 4, T, 'Ce matin, l\'exploratrice est', 'partir', 'partie', 'vers la jungle avec sa boussole.', 'Avec l\'auxiliaire être, le participe s\'accorde avec le sujet : « l\'exploratrice » est au féminin, donc partie.'),
     C('c5-ave-403', 4, T, 'Hier soir, les explorateurs sont', 'revenir', 'revenus', 'au campement, ravis de leur journée.', 'Auxiliaire être : le participe s\'accorde avec « les explorateurs », masculin pluriel. On ajoute un s : revenus.'),
     C('c5-ave-404', 4, T, 'L\'été dernier, ma tante est', 'monter', 'montée', 'jusqu\'au refuge du glacier.', 'Verbe de mouvement, auxiliaire être : le participe s\'accorde avec « ma tante », féminin singulier : montée.'),
     C('c5-ave-405', 4, T, 'Hier, les filles sont', 'descendre', 'descendues', 'dans la grotte avec des lampes frontales.', 'Avec être, le participe s\'accorde avec le sujet « les filles », féminin pluriel : on ajoute -es, descendues.'),
-    C('c5-ave-406', 4, T, 'Ce matin, nous avons', 'atteindre', 'atteint', 'le pont de cordes au-dessus de la rivière.', 'Après « avons », le participe passé. Au féminin, « atteinte » fait entendre le t : atteint, en -int.'),
-    C('c5-ave-407', 4, T, 'Après la veillée, mon père a', 'éteindre', 'éteint', 'le feu de camp avec un seau d\'eau.', 'Après « a », le participe passé, sans accord avec avoir. Au féminin, « éteinte » fait entendre le t : éteint.'),
-    C('c5-ave-408', 4, T, 'Hier, Paul est', 'aller', 'allé', 'chercher du bois pour le campement.', 'Verbe de mouvement : auxiliaire être et accord avec le sujet. « Paul » est masculin singulier : allé, sans e ni s.'),
-    C('c5-ave-409', 4, T, 'Hier, la petite expédition a', 'suivre', 'suivi', 'un sentier bordé de fougères géantes.', 'Avec avoir, pas d\'accord avec le sujet. Au féminin, « suivie » : rien ne s\'entend après le i, donc suivi.'),
-    C('c5-ave-410', 4, T, 'Hier, sur le radeau, j\'ai', 'couvrir', 'couvert', 'mon sac pour le protéger de la pluie.', 'Après « j\'ai », le participe passé. « Couvrir » se conjugue comme « ouvrir » : participe en -ert, couvert.'),
+    C('c5-ave-406', 4, T, 'Les cartes que nous avons', 'dessiner', 'dessinées', 'hier soir nous guident aujourd\'hui sur le sentier.', 'Avec avoir, le participe s\'accorde avec le COD placé avant : « que » reprend « les cartes », féminin pluriel : dessinées.'),
+    C('c5-ave-407', 4, T, 'Ce soir-là, ma grand-mère et ma tante ont', 'éteindre', 'éteint', 'le feu de camp avec un seau d\'eau.', 'Piège : avec avoir, le participe ne s\'accorde pas avec le sujet féminin pluriel. Au féminin « éteinte » : éteint, en -int.'),
+    C('c5-ave-408', 4, T, 'Hier, Paul et sa sœur Lou sont', 'aller', 'allés', 'chercher du bois pour le campement.', 'Avec être, on accorde avec le sujet. Un garçon et une fille ensemble : le masculin l\'emporte, au pluriel, allés.'),
+    C('c5-ave-409', 4, T, 'Épuisées mais ravies, les deux exploratrices ont', 'suivre', 'suivi', 'un sentier bordé de fougères géantes.', 'Piège : le sujet est féminin pluriel, mais avec avoir le participe ne s\'accorde pas avec lui. Le COD est après : suivi.'),
+    C('c5-ave-410', 4, T, 'Les deux sœurs de Malik, trempées par l\'orage, sont', 'rentrer', 'rentrées', 'au campement en courant.', 'Auxiliaire être : on accorde avec le sujet éloigné « les deux sœurs » (et non « Malik »), féminin pluriel : rentrées.'),
   ]);
 
   LettresBank.add('conj-6', [
@@ -62,7 +62,7 @@
     D('c6-ave-105', 1, T, 'Si vous campiez au bord du lac, vous', 'admirer', 'admireriez', 'les étoiles toute la nuit.', '« Si vous campiez » est à l\'imparfait : le verbe suivant est au conditionnel. Avec « vous », -riez.', ['admirerez', 'admiriez', 'admirerions']),
     D('c6-ave-106', 1, T, 'Si Lina grimpait au sommet, elle', 'contempler', 'contemplerait', 'toute la vallée.', '« Si Lina grimpait » est à l\'imparfait : c\'est imaginé, donc conditionnel. Avec « elle », -rait.', ['contemplera', 'contemple', 'contempleraient']),
     D('c6-ave-107', 1, T, 'À ta place, j\'', 'emporter', 'emporterais', 'une gourde de plus pour la randonnée.', '« À ta place » : on imagine, c\'est le conditionnel. Avec « je », infinitif + -ais : j\'emporterais.', ['emporterai', 'emportais', 'emporterait']),
-    D('c6-ave-108', 1, T, 'Pour demander poliment, Zoé dit au guide : « Je', 'vouloir', 'voudrais', 'une carte des sentiers. »', 'Pour une demande polie, on emploie le conditionnel. « Vouloir » avec « je » : radical voud- et -rais.', ['voudrai', 'veux', 'voudrait']),
+    D('c6-ave-108', 1, T, 'Zoé demande poliment au guide : « J\'', 'aimer', 'aimerais', 'une carte des sentiers. »', 'Pour une demande polie, on emploie le conditionnel. Avec « je », infinitif + -ais : j\'aimerais.', ['aimerai', 'aime', 'aimerait']),
     D('c6-ave-109', 1, T, 'Si nous montions plus haut, nous', 'arriver', 'arriverions', 'au glacier avant le soir.', '« Si nous montions » est à l\'imparfait : le verbe suivant est au conditionnel. Avec « nous », -rions.', ['arriverons', 'arrivons', 'arriveriez']),
     D('c6-ave-110', 1, T, 'Si le guide avait le temps, il nous', 'raconter', 'raconterait', 'l\'histoire de la vieille carte.', '« Si le guide avait » : condition à l\'imparfait, donc conditionnel. Avec « il », infinitif + -ait.', ['racontera', 'raconte', 'raconteraient']),
     // Palier 2 : saisie, verbes en -ir et en -re
@@ -93,11 +93,11 @@
     D('c6-ave-403', 4, T, 'Quand nous arriverons au sommet, je', 'planter', 'planterai', 'le drapeau de notre club.', '« Quand nous arriverons » est au futur : l\'action est prévue et sûre. Futur avec « je » : -rai, sans s.'),
     D('c6-ave-404', 4, T, 'Si j\'avais un radeau, je', 'descendre', 'descendrais', 'la rivière jusqu\'à la mer.', '« Si j\'avais » est à l\'imparfait : conditionnel. On enlève le e de « descendre », puis -ais : descendrais.'),
     D('c6-ave-405', 4, T, 'L\'été prochain, quand je serai en montagne, je', 'grimper', 'grimperai', 'jusqu\'au refuge.', '« L\'été prochain » et « quand je serai » annoncent un futur certain. Avec « je », le futur finit par -rai.'),
-    D('c6-ave-406', 4, T, 'Si je connaissais ce sentier, je', 'guider', 'guiderais', 'toute l\'équipe jusqu\'à la cascade.', '« Si je connaissais » est à l\'imparfait : le verbe suivant est au conditionnel. Avec « je » : -rais.'),
+    D('c6-ave-406', 4, T, 'Je', 'guider', 'guiderais', 'toute l\'équipe jusqu\'à la cascade si je connaissais mieux ce sentier.', 'La condition arrive à la fin : « si je connaissais » est à l\'imparfait, donc conditionnel. Avec « je » : -rais.'),
     D('c6-ave-407', 4, T, 'Dès que le soleil se lèvera, je', 'replier', 'replierai', 'ma tente avec soin.', '« Dès que le soleil se lèvera » est au futur : c\'est certain. Futur : on garde « replier » entier, puis -ai.'),
-    D('c6-ave-408', 4, T, 'Si je savais faire des nœuds marins, j\'', 'attacher', 'attacherais', 'le radeau tout seul.', '« Si je savais » : condition à l\'imparfait, donc conditionnel. Avec « je », infinitif + -ais : attacherais.'),
+    D('c6-ave-408', 4, T, 'Si je savais faire des nœuds marins, je', 'pouvoir', 'pourrais', 'attacher le radeau tout seul.', '« Si je savais » : condition à l\'imparfait, donc conditionnel. « Pouvoir » fait pourr-, deux r, puis -ais : pourrais.'),
     D('c6-ave-409', 4, T, 'Je te le promets : quand tu reviendras, je te', 'décrire', 'décrirai', 'notre expédition dans la jungle.', '« Quand tu reviendras » est au futur et c\'est promis : futur. « Décrire » perd son e : décrir- + -ai.'),
-    D('c6-ave-410', 4, T, 'Si j\'étais un aigle, je', 'survoler', 'survolerais', 'les montagnes et les glaciers.', '« Si j\'étais un aigle » : c\'est imaginé, la condition est à l\'imparfait. Conditionnel avec « je » : -rais.'),
+    D('c6-ave-410', 4, T, 'Même si le brouillard se levait, je ne', 'courir', 'courrais', 'pas sur ce sentier glissant.', '« Même si le brouillard se levait » : condition à l\'imparfait, donc conditionnel. « Courir » prend deux r, puis -ais.'),
   ]);
 
   LettresBank.add('conj-7', [
@@ -134,15 +134,15 @@
     O('c7-ave-308', 3, T, '', 'savoir', 'Sachez', 'que le sentier rouge mène tout droit au lac, les amis.', 'On parle aux amis : impératif avec « vous ». « Savoir » est irrégulier, son radical devient sach- : sachez.'),
     O('c7-ave-309', 3, T, '', 'aller', 'Allons', 'tous ensemble jusqu\'au sommet de la montagne !', '« Tous ensemble » : on se donne un ordre à nous-mêmes. « Aller » avec « nous » : allons.'),
     O('c7-ave-310', 3, T, '', 'faire', 'Fais', 'un nœud bien serré à ta corde, Nolan.', 'On parle à Nolan (« ta corde ») : impératif avec « tu ». « Faire » garde son s : fais.'),
-    // Palier 4 : saisie, pièges (vas-y, -en, verbes en -ir qui font comme -er, être et avoir)
+    // Palier 4 : saisie, pièges (vas-y, -en, verbes en -ir qui font comme -er, irréguliers sans s)
     O('c7-ave-401', 4, T, '', 'aller', 'Vas', '-y la première, Mila, tu connais bien le sentier !', 'Devant « y », on ajoute un s à « va » pour faire la liaison : vas-y. Sans « y », on écrit « va ».'),
     O('c7-ave-402', 4, T, 'Ces mangues sont bien mûres :', 'cueillir', 'cueilles', '-en une pour toi, Léon !', '« Cueillir » se conjugue comme un verbe en -er : cueille. Devant « en », on ajoute un s pour la liaison : cueilles-en.'),
     O('c7-ave-403', 4, T, 'Le campement est tout près :', 'retourner', 'retournes', '-y avant la nuit, Ilan.', 'Devant « y », un verbe en -er prend un s pour la liaison : retournes-y. Sans « y », on écrit « retourne ».'),
     O('c7-ave-404', 4, T, '', 'ouvrir', 'Ouvre', 'le coffre doucement, Clara, la serrure est fragile.', 'On parle à Clara : impératif avec « tu ». « Ouvrir » fait « tu ouvres » comme un verbe en -er : ouvre, sans s.'),
     O('c7-ave-405', 4, T, '', 'essuyer', 'Essuie', 'tes lunettes, Paul : la brume de la jungle les couvre de gouttes.', 'On parle à Paul : impératif avec « tu ». Le y devient i devant le e muet, et pas de s : essuie.'),
     O('c7-ave-406', 4, T, '', 'jeter', 'Jette', 'un coup d\'œil à la carte, Alix, avant le carrefour.', 'On parle à Alix : impératif avec « tu ». « Jeter » double son t devant le e muet : jette, sans s.'),
-    O('c7-ave-407', 4, T, '', 'être', 'Soyez', 'attentifs aux balises jaunes, les explorateurs.', 'On parle aux explorateurs : impératif avec « vous ». « Être » est irrégulier : soyez, avec un y.'),
-    O('c7-ave-408', 4, T, '', 'avoir', 'Ayons', 'du courage et grimpons jusqu\'au refuge !', '« Grimpons » montre qu\'on parle à nous. « Avoir » avec « nous » est irrégulier : ayons, avec un y.'),
+    O('c7-ave-407', 4, T, '', 'savoir', 'Sache', 'que ce volcan dort depuis des siècles, Yanis : nous pouvons grimper sans crainte.', 'On parle à Yanis : impératif avec « tu ». Piège : « savoir » est irrégulier et s\'écrit sans s, sache.'),
+    O('c7-ave-408', 4, T, '', 'accueillir', 'Accueille', 'nos nouveaux compagnons de route avec le sourire, Lou.', '« Accueillir » se conjugue comme un verbe en -er (tu accueilles) : à l\'impératif, accueille, sans s. Attention à « ueil ».'),
     O('c7-ave-409', 4, T, '', 'appeler', 'Appelons', 'nos amis, et partons ensemble explorer la grotte !', '« Partons ensemble » : on parle à nous. « Appeler » ne double pas son l devant -ons : appelons.'),
     O('c7-ave-410', 4, T, '', 'tenir', 'Tiens', 'fermement la corde du radeau, Iris, pendant que je l\'attache.', 'On parle à Iris : impératif avec « tu ». « Tenir » se conjugue comme « venir » et garde son s : tiens.'),
   ]);
@@ -181,14 +181,14 @@
     S('c8-ave-308', 3, T, 'Alors le guide', 'dire', 'dit', '« En route ! » et tout le groupe se mit en marche.', '« Se mit » est au passé simple : les actions se suivent. « Dire » avec « il » fait dit, en -it.'),
     S('c8-ave-309', 3, T, 'Ce jour-là, grâce à la carte, les deux cousins', 'pouvoir', 'purent', 'ouvrir le vieux coffre.', '« Ce jour-là » : action terminée du récit, passé simple. « Pouvoir » avec « ils » fait purent.'),
     S('c8-ave-310', 3, T, 'Soudain, le chef de l\'expédition', 'découvrir', 'découvrit', 'une source cachée sous les fougères.', '« Soudain » : passé simple. « Découvrir » fait -it avec « il », comme les verbes en -ir : découvrit.'),
-    // Palier 4 : saisie, venir, tenir, être, avoir, faire
+    // Palier 4 : saisie, venir, tenir, être, avoir, faire, sujets inversés ou multiples
     S('c8-ave-401', 4, T, 'Ce jour-là, un vieux marin', 'venir', 'vint', 'nous montrer sa carte au trésor.', '« Ce jour-là » : action terminée, passé simple. « Venir » avec « il » fait vint, en -int.'),
     S('c8-ave-402', 4, T, 'Alors les explorateurs', 'tenir', 'tinrent', 'la corde et hissèrent le radeau sur la rive.', '« Hissèrent » est au passé simple, ce verbe aussi. « Tenir » avec « ils » fait tinrent, comme « vinrent ».'),
     S('c8-ave-403', 4, T, 'Soudain, nous', 'avoir', 'eûmes', 'une idée : suivre le vol des oiseaux.', '« Soudain » : passé simple. « Avoir » fait eus, eut ; avec « nous », eûmes, avec un accent circonflexe.'),
-    S('c8-ave-404', 4, T, 'Tout à coup, la brume se leva et la vallée', 'être', 'fut', 'baignée de soleil.', '« Tout à coup » et « se leva » : passé simple. « Être » avec « elle » fait fut.'),
+    S('c8-ave-404', 4, T, 'Ce soir-là, le chef de l\'expédition et sa fille', 'être', 'furent', 'les premiers à voir l\'aurore boréale.', 'Deux sujets reliés par « et » : le verbe se met au pluriel, comme avec « ils ». « Être » au passé simple : furent.'),
     S('c8-ave-405', 4, T, 'Ce jour-là, les enfants', 'faire', 'firent', 'une découverte : une grotte couverte de cristaux.', '« Ce jour-là » : action terminée, passé simple. « Faire » avec « ils » fait firent, en -irent.'),
     S('c8-ave-406', 4, T, 'Alors je', 'tenir', 'tins', 'la lanterne pendant que Noé dessinait la carte.', '« Alors » enchaîne une action du récit : passé simple. « Tenir » avec « je » fait tins, en -ins.'),
-    S('c8-ave-407', 4, T, 'Tout à coup, Lucie', 'avoir', 'eut', 'envie de grimper au sommet du rocher.', '« Tout à coup » annonce une action soudaine : passé simple. « Avoir » avec « elle » fait eut.'),
+    S('c8-ave-407', 4, T, 'Soudain, au sommet de la falaise,', 'apparaître', 'apparurent', 'deux aigles royaux aux ailes immenses.', 'Le sujet est placé après le verbe : « deux aigles royaux », pluriel. « Apparaître » au passé simple avec « ils » : apparurent.'),
     S('c8-ave-408', 4, T, 'Soudain, des dauphins', 'venir', 'vinrent', 'nager tout près de notre radeau.', '« Soudain » : action brève, passé simple. « Venir » avec « ils » fait vinrent, en -inrent.'),
     S('c8-ave-409', 4, T, 'Ce matin-là, nous', 'faire', 'fîmes', 'nos sacs et partîmes vers la jungle.', '« Partîmes » est au passé simple, ce verbe aussi. « Faire » avec « nous » : fîmes, avec un accent circonflexe.'),
     S('c8-ave-410', 4, T, 'En 1953, Edmund Hillary et Tensing Norgay', 'atteindre', 'atteignirent', 'pour la première fois le sommet de l\'Everest.', '« En 1953 » raconte un exploit terminé de l\'histoire : passé simple. « Atteindre » avec « ils » : atteign- et -irent.'),

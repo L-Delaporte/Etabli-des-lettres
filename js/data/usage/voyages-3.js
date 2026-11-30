@@ -48,9 +48,9 @@
     O('u9-voy-303', 3, T, 'Un immense', 'paqueb…t', 'paquebot', 'blanc entre lentement dans le port de Gênes.', 'Ici, le son « o » final s\'écrit -ot, avec un t muet, comme dans « canot ». C\'est un mot à mémoriser.'),
     O('u9-voy-304', 3, T, 'En Norvège, des', '…rores', 'aurores', 'boréales dansent dans le ciel d\'hiver.', 'Aurore commence par au, comme automne. Au pluriel, on ajoute simplement un s : des aurores.'),
     O('u9-voy-305', 3, T, 'Dans ce parc du Kenya, on observe des animaux', 's…vages', 'sauvages', 'en liberté.', 'Sauvage s\'écrit avec au, comme « sauvagement ». C\'est un mot à mémoriser : sau-va-ge.'),
-    O('u9-voy-306', 3, T, 'Notre cabine est petite, mais elle a un', 'lavab…', 'lavabo', 'et une douche.', 'Lavabo finit par un simple o, comme piano ou numéro. C\'est un mot à mémoriser : la-va-bo.'),
+    O('u9-voy-306', 3, T, 'Dans le port d\'Anvers, un immense', 'carg…', 'cargo', 'décharge des conteneurs venus d\'Asie.', 'Un cargo est un grand bateau de marchandises. Il finit par un simple o, comme piano ou numéro : mot à mémoriser.'),
     O('u9-voy-307', 3, T, 'Nous remplissons nos gourdes dans un', 'ruiss…', 'ruisseau', 'de montagne.', 'Ruisseau est un nom masculin qui finit par « o » : on écrit -eau. Pense à « ruisseler ».'),
-    O('u9-voy-308', 3, T, 'Au carrefour des sentiers, un', 'pot…', 'poteau', 'en bois indique le refuge.', 'Poteau est un nom masculin qui finit par le son « o » : on écrit -eau, comme un panneau.'),
+    O('u9-voy-308', 3, T, 'Au carrefour des sentiers, un vieil', 'écrit…', 'écriteau', 'en bois indique la direction du refuge.', 'Un écriteau est un petit panneau sur lequel on a écrit. Nom masculin en « o » : on écrit -eau, comme panneau.'),
     O('u9-voy-309', 3, T, 'Sur l\'', '…toroute', 'autoroute', 'du Soleil, nous roulons vers la mer.', 'Autoroute est fait de « auto » et de « route » : le début s\'écrit au, comme dans autobus.'),
     O('u9-voy-310', 3, T, 'À Porto, nous louons un petit', 'studi…', 'studio', 'avec vue sur le fleuve.', 'Studio finit par un simple o, comme piano ou lavabo. C\'est un mot à mémoriser : stu-di-o.'),
 
@@ -58,7 +58,7 @@
     O('u9-voy-401', 4, T, 'Sur le quai, un bébé dort dans son', 'land…', 'landau', 'pendant que le train arrive.', 'Piège : landau finit par -au, sans e. C\'est un mot à mémoriser, comme un tuyau ou un noyau.'),
     O('u9-voy-402', 4, T, 'Devant l\'hôtel flottent les', 'drap…x', 'drapeaux', 'de vingt pays.', 'Un drapeau finit par -eau, comme un bateau. Piège : au pluriel, il prend un x et pas un s.'),
     O('u9-voy-403', 4, T, 'Depuis le', 'h…t', 'haut', 'du phare, on voit toutes les îles.', 'Pense à « haute » et à « hauteur » : le son « o » s\'écrit au, et le t muet se réveille.'),
-    O('u9-voy-404', 4, T, 'Je marche toute la journée avec mon sac sur le', 'd…s', 'dos', '.', 'Piège : pense à « dossier » et à « adosser ». On y voit un o simple et le s muet de « dos ».'),
+    O('u9-voy-404', 4, T, 'Dans ce ranch du Montana, les chevaux passent la nuit dans un vaste', 'encl…s', 'enclos', 'de bois.', 'Piège : ni -eau ni -ot ! Pense à « clos », un terrain fermé : le o est simple et le s final reste muet.'),
     O('u9-voy-405', 4, T, 'Après trois jours de marche, nous prenons un jour de', 'rep…s', 'repos', 'au bord du lac.', 'Pense au verbe « se reposer » : on y voit le o simple et le s. « Repos » garde ce s muet.'),
     O('u9-voy-406', 4, T, 'Assise près du', 'hubl…t', 'hublot', ', Jade regarde les nuages sous l\'avion.', 'Piège : hublot finit par -ot, avec un t muet, comme « paquebot ». C\'est un mot à mémoriser.'),
     O('u9-voy-407', 4, T, 'Sur la plage, je remplis mon', 's…', 'seau', 'de jolis coquillages.', 'Piège : le seau de plage s\'écrit -eau, comme un bateau. Un « saut », lui, est un bond.'),
@@ -74,10 +74,10 @@
     L('u10-voy-103', 1, T, 'Pour ne pas manquer l\'avion, mon', 'rév…', 'réveil', 'sonne à cinq heures.', 'Avec « mon », c\'est un nom masculin : la fin est courte, un réveil, sans e, comme un soleil.', ['réveille', 'réveile', 'révail']),
     L('u10-voy-104', 1, T, 'Dans le train, mon', 'faut…', 'fauteuil', 'est tourné vers le paysage.', 'Avec « mon », c\'est un nom masculin : la fin est courte, un fauteuil, avec -euil, sans e final.', ['fauteuille', 'fauteil', 'fauteuile']),
     L('u10-voy-105', 1, T, 'Au Canada, je ramasse une', 'f…', 'feuille', 'd\'érable toute rouge.', 'On dit « une feuille » : c\'est un nom féminin, donc la fin est longue, -euille, avec un e final.', ['feuil', 'feuile', 'feille']),
-    L('u10-voy-106', 1, T, 'Dans l\'avion, l\'hôtesse me glisse un mot à l\'', 'or…', 'oreille', '.', 'On dit « une oreille » : c\'est un nom féminin, donc la fin est longue, -eille, comme une bouteille.', ['oreil', 'oreile', 'oraille']),
+    L('u10-voy-106', 1, T, 'Au zoo de Berlin, un petit éléphant remue une', 'or…', 'oreille', '.', 'On dit « une oreille » : c\'est un nom féminin, donc la fin est longue, -eille, comme une bouteille.', ['oreil', 'oreile', 'oraille']),
     L('u10-voy-107', 1, T, 'À l\'hôtel, une', 'corb…', 'corbeille', 'de fruits nous attend sur la table.', 'Avec « une », la fin est longue : une corbeille, avec -eille. Le e final marque le féminin.', ['corbeil', 'corbeile', 'corbaille']),
     L('u10-voy-108', 1, T, 'Derrière le', 'port…', 'portail', 'bleu se cache un jardin plein d\'orangers.', 'Avec « le », c\'est un nom masculin : la fin est courte, un portail, avec -ail, sans e final.', ['portaille', 'portaile', 'porteil']),
-    L('u10-voy-109', 1, T, 'Au marché, maman achète un joli panier de', 'p…', 'paille', 'tressée.', 'On dit « la paille » : c\'est un nom féminin, donc la fin est longue, -aille, avec un e final.', ['pail', 'paile', 'peille']),
+    L('u10-voy-109', 1, T, 'Sur la plage, je bois mon jus avec une', 'p…', 'paille', 'rayée.', 'On dit « une paille » : c\'est un nom féminin, donc la fin est longue, -aille, avec un e final.', ['pail', 'paile', 'peille']),
     L('u10-voy-110', 1, T, 'Au bord de la rizière, une', 'gren…', 'grenouille', 'verte saute dans l\'eau.', 'On dit « une grenouille » : c\'est un nom féminin, donc la fin est longue, -ouille, avec un e final.', ['grenouil', 'grenouile', 'grenoulle']),
 
     // Palier 2 : saisie, noms courants
@@ -123,7 +123,7 @@
     I('u11-voy-102', 1, T, 'Mon petit frère n\'a', 'jam…', 'jamais', 'pris l\'avion : il est tout excité.', 'Jamais finit par -ais, avec un s muet. Ce mot invariable se range avec toujours et depuis.', ['jamai', 'jamait', 'jamés']),
     I('u11-voy-103', 1, T, 'Il y a', 'beauc…', 'beaucoup', 'de voyageurs dans la gare ce matin.', 'Beaucoup est fait de « beau » et de « coup » : il garde le p muet de « coup ». Il ne change jamais.', ['beaucou', 'beaucoud', 'beaucoups']),
     I('u11-voy-104', 1, T, 'Le train roule', 'longtem…', 'longtemps', 'le long de la mer.', 'Longtemps, c\'est « long » collé à « temps » : on garde le p et le s muets de « temps ».', ['longtemp', 'longtems', 'longtant']),
-    I('u11-voy-105', 1, T, 'Je cherche ma valise bleue', 'parm…', 'parmi', 'toutes celles du tapis roulant.', 'Piège : parmi ne prend jamais de s, alors que jamais et toujours en ont un. À mémoriser !', ['parmis', 'parmit', 'parmie']),
+    I('u11-voy-105', 1, T, 'Notre train pour Venise est', 'tr…', 'très', 'rapide.', 'Très finit par -ès : un accent grave sur le e et un s muet, comme après et près.', ['trés', 'trè', 'trais']),
     I('u11-voy-106', 1, T, 'Nous marchons', 'depui…', 'depuis', 'ce matin sur le sentier des douaniers.', 'Depuis finit par un s muet, comme « puis », qu\'on voit dedans. Range-le avec toujours et jamais.', ['depui', 'depuit', 'depuie']),
     I('u11-voy-107', 1, T, 'Nous visitons le musée, et', 'ensui…', 'ensuite', 'nous montons sur la colline.', 'Ensuite contient le mot « suite » : c\'est ce qui vient à la suite. Il finit donc par -te.', ['ensuit', 'ensuitte', 'ensuis']),
     I('u11-voy-108', 1, T, 'Je regarde le paysage', 'pend…', 'pendant', 'tout le trajet.', 'Pendant finit par un t muet, comme souvent et maintenant, les invariables rangés avec t.', ['pendan', 'pendent', 'pendand']),
@@ -164,7 +164,7 @@
     I('u11-voy-407', 4, T, 'Demain, nous marcherons', 'davant…', 'davantage', 'pour atteindre le lac.', 'Davantage s\'écrit en un seul mot, sans apostrophe. Il veut dire « plus » et finit comme « avantage ».'),
     I('u11-voy-408', 4, T, 'Notre hôtel se trouve tout', 'pr…', 'près', 'de la gare.', 'Piège : près, « pas loin », prend un accent grave et un s. « Prêt », avec un t, veut dire « préparé ».'),
     I('u11-voy-409', 4, T, 'Nous sommes venus', 'expr…', 'exprès', 'pour voir le carnaval de Venise.', 'Piège : exprès finit par -ès, avec un accent grave et un s muet, comme près et après.'),
-    I('u11-voy-410', 4, T, 'Le car tourne et', 'soud…', 'soudain', 'la mer brille entre les collines.', 'Soudain finit par -ain, comme demain, sans lettre muette. Pense à « soudaine » : on entend le n.')
+    I('u11-voy-410', 4, T, 'Comme il pleut sur Londres, nous visiterons', 'plut…', 'plutôt', 'le grand musée d\'histoire naturelle.', 'Piège : « plutôt », en un mot, veut dire « de préférence ». « Plus tôt », en deux mots, s\'oppose à « plus tard ».')
   ]);
 
   LettresBank.add('us-12', [
@@ -193,7 +193,7 @@
     In('u12-voy-210', 2, T, 'Il reste', 'enc…', 'encore', 'deux places dans le car pour Madrid.', 'Encore finit par -ore, avec un e muet à la fin. Ce mot invariable ne change jamais.'),
 
     // Palier 3 : saisie, mots plus longs
-    Mu('u12-voy-301', 3, T, 'Notre guide parle français avec un joli', 'accen…', 'accent', 'italien.', 'Pense au verbe « accentuer » : on y entend le t. Le mot « accent » finit donc par un t muet.'),
+    Mu('u12-voy-301', 3, T, 'Sous le soleil de midi, les coupoles bleues de Samarcande brillent d\'un vif', 'écla…', 'éclat', '.', 'Pense à « éclatant » et à « éclater » : on y entend le t. Le nom « éclat » finit donc par un t muet.'),
     Do('u12-voy-302', 3, T, 'Avec mes', 'jume…es', 'jumelles', ', j\'observe un aigle au-dessus de la vallée.', 'Pour la fin -elle, on double le l : des jumelles, comme une passerelle ou une chapelle.'),
     Ac('u12-voy-303', 3, T, 'Sur la carte, papa trace notre', 'itin…raire', 'itinéraire', 'au crayon.', 'Coupe : i-ti-né-rai-re. Le e finit sa syllabe et se dit « é » : il prend un accent aigu.'),
     Mb('u12-voy-304', 3, T, 'Dans notre', 'co…partiment', 'compartiment', ', six voyageurs partagent des biscuits.', 'Devant le p, on écrit m au lieu de n : un compartiment, comme une compagnie.'),

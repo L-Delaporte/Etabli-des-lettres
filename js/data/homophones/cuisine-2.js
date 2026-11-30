@@ -21,25 +21,25 @@
 
     // Palier 2 : saisie c'est / s'est / sait / ses
     CE('h5-cui-201', 2, T, '', 'C\'est', 'avec du lait, des œufs et de la farine qu\'on fait les crêpes.', 'On peut dire « cela est avec du lait… qu\'on fait les crêpes » : ça marche, on écrit donc « c\'est ».'),
-    CE('h5-cui-202', 2, T, 'Ce fruit jaune et courbé,', 'c\'est', 'une banane.', 'On peut dire « ce fruit, cela est une banane » : on présente le fruit, c\'est donc « c\'est ».'),
+    CE('h5-cui-202', 2, T, 'Ce fruit jaune que les singes épluchent si adroitement,', 'c\'est', 'la banane.', 'On peut dire « ce fruit, cela est la banane » : on présente le fruit, c\'est donc « c\'est ».'),
     CE('h5-cui-203', 2, T, 'Le plus amusant en cuisine,', 'c\'est', 'de casser les œufs.', 'On peut dire « le plus amusant, cela est de casser les œufs » : le test marche, on écrit « c\'est ».'),
-    CE('h5-cui-204', 2, T, 'Le fromage', 's\'est', 'mis à fondre sur les pâtes chaudes.', 'C\'est le verbe « se mettre » : avec « je », on dirait « je me suis mis à… ». On écrit donc « s\'est ».'),
+    CE('h5-cui-204', 2, T, 'Sur les pâtes encore fumantes, le gruyère râpé', 's\'est', 'mis à fondre doucement.', 'C\'est le verbe « se mettre » : avec « je », on dirait « je me suis mis à… ». On écrit donc « s\'est ».'),
     CE('h5-cui-205', 2, T, 'Ce matin, Inès', 's\'est', 'levée de bonne heure pour aller au marché.', 'Avec « je », on dirait « je me suis levé » : c\'est le verbe « se lever », donc « s\'est ».'),
-    CE('h5-cui-206', 2, T, 'Le caramel', 's\'est', 'durci en refroidissant dans le moule.', 'C\'est le verbe « se durcir » : on dirait « je me suis durci ». On écrit donc « s\'est ».'),
-    CE('h5-cui-207', 2, T, 'Mon cousin', 'sait', 'faire une omelette sans aide.', 'On peut dire « mon cousin savait faire une omelette » : c\'est le verbe savoir, donc « sait ».'),
+    CE('h5-cui-206', 2, T, 'En refroidissant dans le moule, le caramel blond', 's\'est', 'durci comme du verre.', 'C\'est le verbe « se durcir » : on dirait « je me suis durci ». On écrit donc « s\'est ».'),
+    CE('h5-cui-207', 2, T, 'Depuis l\'été dernier, mon cousin Malo', 'sait', 'préparer une omelette aux herbes sans aide.', 'On peut dire « mon cousin savait préparer une omelette » : c\'est le verbe savoir, donc « sait ».'),
     CE('h5-cui-208', 2, T, 'Le fromager', 'sait', 'reconnaître chaque fromage à son odeur.', 'On peut dire « le fromager savait reconnaître » : c\'est le verbe savoir, on écrit « sait ».'),
     CE('h5-cui-209', 2, T, 'Le pâtissier lave', 'ses', 'mains et son plan de travail avant de commencer.', 'Comme « son plan de travail », les mains sont au pâtissier : au singulier, « sa main ». C\'est « ses ».'),
     CE('h5-cui-210', 2, T, 'Chaque été, Noé vend', 'ses', 'confitures et son miel à la fête du village.', 'Comme « son miel », les confitures sont à Noé, les siennes : au singulier, « sa confiture ». C\'est « ses ».'),
 
     // Palier 3 : saisie, 5 ces / ses puis 5 c'est / s'est
-    CS('h5-cui-301', 3, T, 'Prends', 'ces', 'tomates-ci pour la salade : elles sont bien mûres.', 'On montre des tomates précises, celles-ci. Au singulier, on dirait « cette tomate-ci » : c\'est « ces ».'),
-    CS('h5-cui-302', 3, T, 'La cuisinière range sa poêle et', 'ses', 'casseroles sur l\'étagère.', 'Comme « sa poêle », les casseroles sont à la cuisinière : au singulier, « sa casserole ». On écrit « ses ».'),
-    CS('h5-cui-303', 3, T, 'Ce pain long et croustillant,', 'c\'est', 'une baguette.', 'On peut dire « ce pain, cela est une baguette » : on présente le pain, c\'est donc « c\'est ».'),
-    CS('h5-cui-304', 3, T, 'Le beurre', 's\'est', 'ramolli au soleil sur la nappe du pique-nique.', 'C\'est le verbe « se ramollir » : on dirait « je me suis ramolli ». On écrit donc « s\'est ».'),
-    CS('h5-cui-305', 3, T, 'Les enfants adorent', 'ces', 'biscuits-là, en forme d\'étoile.', 'On montre des biscuits précis, ceux-là. Au singulier, on dirait « ce biscuit-là » : on écrit « ces ».'),
-    CE('h5-cui-306', 3, T, 'Grâce au fouet, la crème', 's\'est', 'transformée en chantilly.', 'C\'est le verbe « se transformer » : on dirait « je me suis transformé ». On écrit donc « s\'est ».'),
-    CE('h5-cui-307', 3, T, '', 'C\'est', 'le jour du marché : les étals débordent de fruits.', 'On peut dire « cela est le jour du marché » : on présente le jour, c\'est donc « c\'est ».'),
-    CE('h5-cui-308', 3, T, 'Ma grand-mère', 'sait', 'préparer un couscous délicieux.', 'On peut dire « ma grand-mère savait préparer un couscous » : c\'est le verbe savoir, donc « sait ».'),
+    CS('h5-cui-301', 3, T, 'Pour la salade de ce soir, prends plutôt', 'ces', 'tomates-ci, bien plus mûres que les autres.', 'On montre des tomates précises, celles-ci. Au singulier, on dirait « cette tomate-ci » : c\'est « ces ».'),
+    CS('h5-cui-302', 3, T, 'Après le service, la cuisinière essuie sa poêle préférée, puis elle range', 'ses', 'casseroles en cuivre sur l\'étagère.', 'Comme « sa poêle », les casseroles sont à la cuisinière : au singulier, « sa casserole ». On écrit « ses ».'),
+    CS('h5-cui-303', 3, T, 'Long, doré et croustillant à souhait, ce pain que tout le monde réclame,', 'c\'est', 'la baguette.', '« Ce pain » est loin du verbe, mais on peut dire « ce pain, cela est la baguette » : on écrit « c\'est ».'),
+    CS('h5-cui-304', 3, T, 'Oublié au soleil sur la nappe du pique-nique, le beurre', 's\'est', 'ramolli en quelques minutes.', 'C\'est le verbe « se ramollir » : on dirait « je me suis ramolli ». On écrit donc « s\'est ».'),
+    CS('h5-cui-305', 3, T, 'Parmi tous les biscuits de la boîte, les enfants réclament toujours', 'ces', 'petites étoiles-là, saupoudrées de sucre.', 'On montre des biscuits précis, ces étoiles-là. Au singulier, on dirait « cette étoile-là » : on écrit « ces ».'),
+    CE('h5-cui-306', 3, T, 'Battue énergiquement au fouet pendant dix minutes, la crème', 's\'est', 'transformée en une chantilly légère.', 'C\'est le verbe « se transformer » : on dirait « je me suis transformé ». On écrit donc « s\'est ».'),
+    CE('h5-cui-307', 3, T, 'Chaque samedi matin, sur la place, les étals débordent de fruits :', 'c\'est', 'le jour du marché.', 'On peut dire « cela est le jour du marché » : on présente le jour, c\'est donc « c\'est ».'),
+    CE('h5-cui-308', 3, T, 'Dans la famille, personne ne', 'sait', 'rouler la semoule du couscous aussi bien que ma grand-mère.', 'On peut dire « personne ne savait rouler la semoule » : c\'est le verbe savoir, donc « sait ».'),
     CE('h5-cui-309', 3, T, 'Léo prête', 'ses', 'emporte-pièces et son rouleau à pâtisserie à sa sœur.', 'Comme « son rouleau », les emporte-pièces sont à Léo : au singulier, « son emporte-pièce ». C\'est « ses ».'),
     CE('h5-cui-310', 3, T, 'Mon père ne', 'sait', 'pas encore faire le pain, mais il apprend.', 'On peut dire « mon père ne savait pas encore faire le pain » : c\'est le verbe savoir, donc « sait ».'),
 
@@ -48,9 +48,9 @@
     CS('h5-cui-402', 4, T, 'Avec ses copains, Paul décore', 'ces', 'petits gâteaux-ci de vermicelles colorés.', '« Ses copains » sont ceux de Paul. Mais on montre les gâteaux-ci : au singulier, « ce gâteau-ci ». C\'est « ces ».'),
     CE('h5-cui-403', 4, T, 'Lila', 'sait', 'que c\'est la levure qui fait gonfler le pain.', 'On peut dire « Lila savait que… » : c\'est le verbe savoir, donc « sait ». Plus loin, « c\'est » veut dire « cela est ».'),
     CS('h5-cui-404', 4, T, 'Ces oranges sont si juteuses que Jade en offre à', 'ses', 'voisins et à son cousin.', '« Ces oranges » sont montrées. Ici, comme « son cousin », les voisins sont ceux de Jade : « son voisin », donc « ses ».'),
-    CE('h5-cui-405', 4, T, '', 'C\'est', 'en goûtant les tartes de sa tante que Hugo a voulu devenir pâtissier.', 'On peut dire « cela est en goûtant les tartes… que Hugo a voulu » : ça marche, on écrit donc « c\'est ».'),
+    CE('h5-cui-405', 4, T, 'Hugo démoule son premier flan sans le casser :', 'c\'est', 'réussi, et toute la famille applaudit !', '« Réussi » ressemble à un participe, mais « se réussir » n\'existe pas. On peut dire « cela est réussi » : « c\'est ».'),
     CS('h5-cui-406', 4, T, 'La mayonnaise, que Tom fouette depuis cinq minutes,', 's\'est', 'enfin épaissie.', 'Le verbe est loin de « la mayonnaise » : c\'est « s\'épaissir » (je me suis épaissi). On écrit « s\'est ».'),
-    CS('h5-cui-407', 4, T, 'Le citron a l\'air sucré, mais', 'c\'est', 'un fruit très acide.', 'On peut dire « mais cela est un fruit très acide » : on présente le citron, c\'est donc « c\'est ».'),
+    CS('h5-cui-407', 4, T, 'Le pique-nique sous la pluie ? Finalement, ça', 's\'est', 'très bien passé, avec des crêpes à l\'abri.', '« Ça » fait penser à « c\'est », mais ici c\'est le verbe « se passer » (ça se passe bien). On écrit « s\'est ».'),
     CE('h5-cui-408', 4, T, 'Mon oncle, qui tient une boulangerie près de la gare,', 'sait', 'faire plus de dix sortes de pains.', 'Le verbe est loin de « mon oncle » : on peut dire « mon oncle savait faire… ». C\'est le verbe savoir : « sait ».'),
     CS('h5-cui-409', 4, T, 'Le soleil s\'est levé sur le marché : admire', 'ces', 'paniers de cerises là-bas !', '« S\'est levé » vient de « se lever ». Ensuite, on montre les paniers là-bas : « ce panier », donc « ces ».'),
     CE('h5-cui-410', 4, T, 'Ces crêpes sont réussies : la pâte', 's\'est', 'bien étalée dans la poêle.', '« Ces » montre les crêpes. Ici, c\'est le verbe « s\'étaler » : on dirait « je me suis étalé ». C\'est « s\'est ».')
@@ -70,12 +70,12 @@
     PT('h6-cui-110', 1, T, 'Ces macarons à la pistache sont', 'plutôt', 'réussis pour un premier essai !', 'Cela veut dire « assez réussis » : « plus tard réussis » ne veut rien dire. On écrit donc « plutôt ».'),
 
     // Palier 2 : saisie quand / quant / qu'en
-    QQ('h6-cui-201', 2, T, '', 'Quand', 'l\'eau bout, on verse les pâtes dans la casserole.', 'On peut dire « lorsque l\'eau bout » : on parle du moment où l\'on verse les pâtes, donc « quand ».'),
+    QQ('h6-cui-201', 2, T, '', 'Quand', 'de grosses bulles apparaissent à la surface de l\'eau, on y verse les pâtes.', 'On peut dire « lorsque de grosses bulles apparaissent » : on parle du moment où l\'on verse les pâtes, donc « quand ».'),
     QQ('h6-cui-202', 2, T, 'Le chocolat fond', 'quand', 'on le chauffe doucement au bain-marie.', 'On peut dire « lorsqu\'on le chauffe doucement » : c\'est le moment où il fond. On écrit « quand ».'),
     QQ('h6-cui-203', 2, T, '', 'Quand', 'les clémentines arrivent-elles sur les étals ?', 'On demande « à quel moment ? » : c\'est une question sur le temps, donc « quand ».'),
-    QQ('h6-cui-204', 2, T, 'Les crêpes sont meilleures', 'quand', 'on les mange bien chaudes.', 'On peut dire « lorsqu\'on les mange bien chaudes » : le test marche, c\'est donc « quand ».'),
-    QQ('h6-cui-205', 2, T, 'Préviens-moi', 'quand', 'le gâteau sera doré.', 'On peut dire « préviens-moi lorsque le gâteau sera doré » : on parle du moment, donc « quand ».'),
-    QQ('h6-cui-206', 2, T, '', 'Quant', 'au dessert, ce sera une tarte aux pommes.', 'Le mot est suivi de « au » : on veut dire « pour ce qui est du dessert ». On écrit « quant » avec un t.'),
+    QQ('h6-cui-204', 2, T, 'Les crêpes de la Chandeleur sont bien meilleures', 'quand', 'on les déguste encore chaudes.', 'On peut dire « lorsqu\'on les déguste encore chaudes » : le test marche, c\'est donc « quand ».'),
+    QQ('h6-cui-205', 2, T, 'Préviens-moi, s\'il te plaît,', 'quand', 'le dessus du gâteau commencera à dorer.', 'On peut dire « préviens-moi lorsque le dessus du gâteau commencera à dorer » : on parle du moment, donc « quand ».'),
+    QQ('h6-cui-206', 2, T, 'L\'entrée et le plat sont prêts ;', 'quant', 'au dessert, ce sera une surprise du chef.', 'Le mot est suivi de « au » : on veut dire « pour ce qui est du dessert ». On écrit « quant » avec un t.'),
     QQ('h6-cui-207', 2, T, 'Moi, je prends une gaufre ;', 'quant', 'à Lucas, il veut une crêpe.', '« Lorsque à Lucas » ne veut rien dire. Le mot est suivi de « à » : « pour ce qui est de Lucas ». C\'est « quant ».'),
     QQ('h6-cui-208', 2, T, 'Les haricots cuisent à la vapeur ;', 'quant', 'aux pommes de terre, elles dorent au four.', 'Le mot est suivi de « aux » : on veut dire « pour ce qui est des pommes de terre ». On écrit « quant ».'),
     QQ('h6-cui-209', 2, T, 'Le chef a goûté ta sauce :', 'qu\'en', 'pense-t-il ?', '« Qu\'en pense-t-il ? » veut dire « que pense-t-il de cela ? » : c\'est « que » + « en », donc « qu\'en ».'),
@@ -83,27 +83,27 @@
 
     // Palier 3 : saisie, 5 plus tôt / plutôt puis 5 quand / quant / qu'en
     PT('h6-cui-301', 3, T, 'Hier, le pâtissier a fermé sa boutique deux heures', 'plus tôt', 'pour préparer un grand gâteau de mariage.', 'On peut dire « il a fermé plus tard » : la phrase parle de l\'heure de fermeture, donc « plus tôt ».'),
-    PT('h6-cui-302', 3, T, 'Pour la pâte à tarte, prends', 'plutôt', 'du beurre bien froid.', 'Cela veut dire « de préférence » : « prends plus tard du beurre » n\'a pas de sens. On écrit « plutôt ».'),
-    PT('h6-cui-303', 3, T, 'Cette sauce au curry est', 'plutôt', 'douce : même les petits l\'aiment.', 'Cela veut dire « assez douce » : « plus tard douce » ne veut rien dire. On écrit « plutôt » en un mot.'),
-    PT('h6-cui-304', 3, T, 'Les cerises du Sud mûrissent', 'plus tôt', 'que celles du Nord.', 'On peut dire « elles mûrissent plus tard que celles du Nord » : c\'est une question de moment, donc « plus tôt ».'),
+    PT('h6-cui-302', 3, T, 'Pour réussir une pâte brisée bien friable, prends', 'plutôt', 'du beurre qui sort tout juste du réfrigérateur.', 'Cela veut dire « de préférence » : « prends plus tard du beurre » n\'a pas de sens. On écrit « plutôt ».'),
+    PT('h6-cui-303', 3, T, 'Malgré son nom qui impressionne, cette sauce au curry est', 'plutôt', 'douce : même les petits l\'apprécient.', 'Cela veut dire « assez douce » : « plus tard douce » ne veut rien dire. On écrit « plutôt » en un mot.'),
+    PT('h6-cui-304', 3, T, 'Grâce au climat ensoleillé, les cerises de Provence mûrissent', 'plus tôt', 'que celles de Normandie.', 'On peut dire « elles mûrissent plus tard que celles de Normandie » : c\'est une question de moment, donc « plus tôt ».'),
     PT('h6-cui-305', 3, T, 'Au lieu du sucre blanc, mets', 'plutôt', 'du miel dans ton yaourt.', '« Au lieu de » montre un choix : cela veut dire « de préférence ». On ne dit pas « mets plus tard du miel ».'),
-    QQ('h6-cui-306', 3, T, 'Les invités applaudissent', 'quand', 'le chef apporte la paella.', 'On peut dire « lorsque le chef apporte la paella » : c\'est le moment des applaudissements, donc « quand ».'),
+    QQ('h6-cui-306', 3, T, 'Toute la tablée applaudit', 'quand', ', fier de lui, le chef apporte enfin la paella.', 'Le sujet « le chef » est séparé du mot, mais on peut dire « lorsque, fier de lui, le chef apporte la paella » : c\'est le moment des applaudissements, donc « quand ».'),
     QQ('h6-cui-307', 3, T, 'Les tomates sont rouges ;', 'quant', 'aux poivrons, ils sont verts ou jaunes.', 'Le mot est suivi de « aux » : « pour ce qui est des poivrons ». « Lorsque aux poivrons » n\'a pas de sens : « quant ».'),
-    QQ('h6-cui-308', 3, T, 'On ne trouve des châtaignes fraîches', 'qu\'en', 'automne.', 'On peut dire « on ne trouve des châtaignes que en automne » : c\'est « que » + « en », donc « qu\'en ».'),
-    QQ('h6-cui-309', 3, T, '', 'Quand', 'tu feras les courses, n\'oublie pas les œufs.', 'On peut dire « lorsque tu feras les courses » : on parle du moment, donc « quand ».'),
+    QQ('h6-cui-308', 3, T, 'Les châtaignes fraîches, on ne les trouve guère', 'qu\'en', 'automne, quand elles tombent des arbres.', '« Ne… guère que » veut dire « presque seulement » : « on ne les trouve guère que en automne ». C\'est « que » + « en », « qu\'en ».'),
+    QQ('h6-cui-309', 3, T, '', 'Quand', 'viendra enfin la saison des fraises, nous ferons des confitures.', 'Le sujet est inversé (« la saison viendra »), mais on peut dire « lorsque viendra la saison » : c\'est le moment, donc « quand ».'),
     QQ('h6-cui-310', 3, T, 'Grand-père se demande', 'quand', 'les premières asperges arriveront au marché.', 'Il se demande « à quel moment » elles arriveront : on parle du temps, on écrit donc « quand ».'),
 
     // Palier 4 : pièges
     QQ('h6-cui-401', 4, T, 'Quand le four est chaud, on enfourne le poulet ;', 'quant', 'aux légumes, ils attendent un peu.', 'Le premier « quand » veut dire « lorsque ». Le second est suivi de « aux » : « pour ce qui est des légumes ». « Quant ».'),
     PT('h6-cui-402', 4, T, 'Le gâteau est plutôt réussi, même s\'il est sorti du four dix minutes', 'plus tôt', '.', '« Plutôt réussi » veut dire « assez réussi ». Mais on peut dire « dix minutes plus tard » : ici, c\'est « plus tôt ».'),
     PT('h6-cui-403', 4, T, 'Ce gâteau a cuit plus tôt que le pain, et il est', 'plutôt', 'moelleux.', '« Plus tôt que le pain » parle du temps. Ici, cela veut dire « assez moelleux » : on écrit « plutôt ».'),
-    QQ('h6-cui-404', 4, T, 'Dans notre région, les fraises ne se cueillent', 'qu\'en', 'mai et en juin.', 'On peut dire « elles ne se cueillent que en mai » : c\'est « que » + « en », donc « qu\'en ».'),
+    QQ('h6-cui-404', 4, T, '', 'Qu\'en', 'feras-tu, de toutes ces belles cerises : une tarte ou un clafoutis ?', 'On ne demande pas « à quel moment », mais « que feras-tu de ces cerises ? » : c\'est « que » + « en », donc « qu\'en ».'),
     QQ('h6-cui-405', 4, T, 'Quant au pain, on l\'achète', 'quand', 'la boulangerie ouvre, à sept heures.', '« Quant au pain » veut dire « pour ce qui est du pain ». Ici, on peut dire « lorsque la boulangerie ouvre » : « quand ».'),
     PT('h6-cui-406', 4, T, 'D\'habitude, on dîne plutôt tard, mais pour l\'anniversaire de Mamie, on mange', 'plus tôt', '.', '« Plutôt tard » veut dire « assez tard ». Mais ici, on peut dire « on mange plus tard » : c\'est l\'heure, donc « plus tôt ».'),
-    QQ('h6-cui-407', 4, T, 'Chez le boulanger, la galette des rois ne se vend presque', 'qu\'en', 'janvier.', 'On peut dire « elle ne se vend presque que en janvier » : c\'est « que » + « en », donc « qu\'en ».'),
+    QQ('h6-cui-407', 4, T, 'Les élèves se pressent vers la cantine', 'quand', ', à midi, la cloche sonne enfin.', 'Attention, « à » vient juste après le mot ! Mais on peut dire « lorsque, à midi, la cloche sonne » : c\'est le moment, donc « quand ».'),
     QQ('h6-cui-408', 4, T, 'Mon père cuisine les légumes ; mon grand frère,', 'quant', 'à lui, prépare le dessert.', 'Le mot est loin du début, mais il est suivi de « à » : « pour ce qui est de lui ». On écrit « quant ».'),
     PT('h6-cui-409', 4, T, 'La boulangerie, qui ferme d\'habitude à vingt heures, fermera deux heures', 'plus tôt', 'ce soir.', 'Le mot est loin de « la boulangerie », mais on peut dire « deux heures plus tard » : c\'est l\'heure, donc « plus tôt ».'),
-    PT('h6-cui-410', 4, T, 'Le melon est un fruit', 'plutôt', 'sucré, que l\'on mange souvent en été.', 'Cela veut dire « assez sucré » : « un fruit plus tard sucré » n\'a pas de sens, même si l\'été est cité. C\'est « plutôt ».')
+    PT('h6-cui-410', 4, T, 'Papa préfère pétrir sa pâte à pizza lui-même', 'plutôt', 'que de l\'acheter toute prête.', 'Attention au « que » qui suit ! « Plus tôt que » comparerait deux moments ; ici, cela veut dire « au lieu de » : « plutôt ».')
   ]);
 
   LettresBank.add('homo-7', [
@@ -121,25 +121,25 @@
 
     // Palier 2 : saisie quel / quelle / quelles / qu'elle
     QE('h7-cui-201', 2, T, 'Maman dit', 'qu\'elle', 'fera une tarte aux poires dimanche.', 'On peut dire « Maman dit qu\'il fera une tarte » : ça marche, c\'est donc « que » + « elle », « qu\'elle ».'),
-    QE('h7-cui-202', 2, T, 'Léa goûte la soupe pour vérifier', 'qu\'elle', 'est assez salée.', 'On peut remplacer par « pour vérifier qu\'il est salé » : c\'est « que » + « elle », donc « qu\'elle ».'),
+    QE('h7-cui-202', 2, T, 'Avant de servir ses invités, Léa goûte la soupe pour vérifier', 'qu\'elle', 'est assez salée.', 'On peut remplacer par « pour vérifier qu\'il est salé » : c\'est « que » + « elle », donc « qu\'elle ».'),
     QE('h7-cui-203', 2, T, 'La pâtissière espère', 'qu\'elle', 'gagnera le concours de gâteaux.', 'On peut dire « elle espère qu\'il gagnera » : le test marche, c\'est « que » + « elle », « qu\'elle ».'),
     QE('h7-cui-204', 2, T, '', 'Quelle', 'bonne odeur de cannelle dans la cuisine !', 'On s\'exclame sur « odeur », un nom féminin singulier : on écrit « quelle », avec -le.'),
     QE('h7-cui-205', 2, T, 'Dans', 'quelle', 'casserole faut-il faire fondre le beurre ?', '« Casserole » est un nom féminin singulier, et « qu\'il casserole » n\'a pas de sens : on écrit « quelle ».'),
     QE('h7-cui-206', 2, T, '', 'Quelle', 'est ta recette préférée pour le goûter ?', 'On ne peut pas dire « qu\'il est ta recette ». Le mot va avec « recette », féminin singulier : « quelle ».'),
-    QE('h7-cui-207', 2, T, '', 'Quel', 'délicieux gâteau au chocolat, Mamie !', 'On s\'exclame sur « gâteau », un nom masculin singulier : on écrit « quel », sans e.'),
+    QE('h7-cui-207', 2, T, '', 'Quel', 'délicieux parfum de vanille et de beurre fondu, Mamie !', 'On s\'exclame sur « parfum », masculin singulier, et non sur « vanille » : on écrit « quel », sans e.'),
     QE('h7-cui-208', 2, T, 'Devine', 'quel', 'fruit on écrase pour faire le guacamole !', 'Le mot va avec « fruit », un nom masculin singulier (c\'est l\'avocat) : on écrit « quel ».'),
-    QE('h7-cui-209', 2, T, '', 'Quelles', 'épices mets-tu dans ton couscous ?', '« Épices » est un nom féminin pluriel : on écrit « quelles », avec -les et un s.'),
+    QE('h7-cui-209', 2, T, '', 'Quelles', 'épices parfumées mets-tu dans ton couscous du dimanche ?', '« Épices » est un nom féminin pluriel : on écrit « quelles », avec -les et un s.'),
     QE('h7-cui-210', 2, T, 'Regarde', 'quelles', 'jolies couleurs ont ces poivrons !', 'Le mot va avec « couleurs », féminin pluriel, et non avec « poivrons » : on écrit « quelles ».'),
 
     // Palier 3 : saisie, 5 tout / tous puis 5 quel / qu'elle
-    TT('h7-cui-301', 3, T, 'Le boulanger a vendu', 'toutes', 'les baguettes avant midi.', '« Les baguettes » est un nom féminin pluriel : on écrit « toutes », avec un e et un s.'),
-    TT('h7-cui-302', 3, T, 'Le bouillon de légumes a mijoté', 'tout', 'le temps de la promenade.', '« Le temps » est un nom masculin singulier, avec « le » devant : on écrit « tout le temps », sans s.'),
-    TT('h7-cui-303', 3, T, 'Au marché, on trouve des pommes', 'toute', 'l\'année.', '« L\'année » est un nom féminin singulier : on écrit « toute l\'année », avec un e.'),
-    TT('h7-cui-304', 3, T, 'Après le service, les cuisiniers lavent', 'tous', 'les plats.', '« Les plats » est un nom masculin pluriel : on écrit « tous », avec un s.'),
-    TT('h7-cui-305', 3, T, 'Pour ce flan, il faut', 'tous', 'les œufs de la boîte.', '« Les œufs » est un nom masculin pluriel, avec « les » devant : on écrit « tous les œufs ».'),
+    TT('h7-cui-301', 3, T, 'Dès onze heures, le boulanger du village avait vendu', 'toutes', 'ses baguettes aux céréales.', 'Ici, c\'est « ses » et non « les », mais « baguettes » est un nom féminin pluriel : on écrit « toutes ».'),
+    TT('h7-cui-302', 3, T, 'Pendant que nous marchions dans les bois, le bouillon de légumes a mijoté', 'tout', 'le temps de notre promenade.', '« Temps » finit par un s, mais il est singulier : on voit « le » devant. On écrit « tout le temps », sans s.'),
+    TT('h7-cui-303', 3, T, 'Grâce aux variétés qui se conservent bien, on trouve des pommes au marché', 'toute', 'l\'année.', 'Avec « l\' », on ne voit pas le genre : on dit « une année », féminin singulier. On écrit « toute l\'année ».'),
+    TT('h7-cui-304', 3, T, 'Après le service, les commis récurent un à un', 'tous', 'les plats et les casseroles.', 'Un nom masculin (« plats ») et un nom féminin (« casseroles ») ensemble : on accorde au masculin pluriel, « tous ».'),
+    TT('h7-cui-305', 3, T, 'Pour ce flan onctueux, il faudra casser', 'tous', 'ces œufs frais de la ferme.', 'Ici, c\'est « ces » et non « les », mais « œufs » est un nom masculin pluriel : on écrit « tous ».'),
     QE('h7-cui-306', 3, T, 'Clara range la farine dès', 'qu\'elle', 'a fini sa pâte.', 'On peut dire « dès qu\'il a fini sa pâte » : le test marche, c\'est « que » + « elle », donc « qu\'elle ».'),
-    QE('h7-cui-307', 3, T, '', 'Quel', 'bonheur, ces tartines de miel au petit déjeuner !', 'On s\'exclame sur « bonheur », un nom masculin singulier : on écrit « quel ».'),
-    QE('h7-cui-308', 3, T, 'Pour', 'quelle', 'fête prépare-t-on la galette des rois ?', '« Fête » est féminin singulier, et « qu\'il fête » n\'a pas de sens ici : c\'est « quelle ».'),
+    QE('h7-cui-307', 3, T, 'Ces tartines de miel au petit déjeuner,', 'quel', 'bonheur !', 'Le mot va avec « bonheur », masculin singulier, et non avec « tartines », plus haut : on écrit « quel ».'),
+    QE('h7-cui-308', 3, T, '', 'Quelle', 'est donc la fête pour laquelle on prépare la galette des rois ?', 'Le nom vient après le verbe : « la fête », féminin singulier. « Qu\'il est la fête » n\'a pas de sens : « quelle ».'),
     QE('h7-cui-309', 3, T, 'Le chef nous montre', 'quelles', 'herbes il cueille dans son jardin.', '« Herbes » est un nom féminin pluriel : on écrit « quelles », avec -les et un s.'),
     QE('h7-cui-310', 3, T, 'Ma tante connaît tant de recettes', 'qu\'elle', 'pourrait écrire un livre.', 'On peut dire « tant de recettes qu\'il pourrait écrire » : c\'est « que » + « elle », donc « qu\'elle ».'),
 
@@ -147,7 +147,7 @@
     QE('h7-cui-401', 4, T, 'Quelle tarte choisit Lina ? Je crois', 'qu\'elle', 'prendra celle aux abricots.', '« Quelle tarte » va avec un nom. Ici, on peut dire « je crois qu\'il prendra » : c\'est « qu\'elle ».'),
     TT('h7-cui-402', 4, T, 'Tout le gâteau a été mangé, mais', 'toutes', 'les bougies sont restées sur la table.', '« Tout le gâteau » est au singulier. Mais « les bougies » est féminin pluriel : on écrit « toutes ».'),
     TT('h7-cui-403', 4, T, 'Mon grand-père a planté', 'tous', 'ses pieds de tomates en mai.', 'Attention à « tomates » ! Le mot va avec « ses pieds », masculin pluriel : on écrit « tous ».'),
-    TT('h7-cui-404', 4, T, 'À six, nous avons mangé', 'toute', 'cette énorme pastèque !', 'Ici, il y a « cette » et non « la », mais « pastèque » est féminin singulier : on écrit « toute ».'),
+    TT('h7-cui-404', 4, T, 'La tarte aux pommes sort du four', 'toute', 'dorée et fumante.', 'Ici, le mot veut dire « tout à fait ». Il reste « tout », sauf devant un adjectif féminin qui commence par une consonne : « toute dorée ».'),
     TT('h7-cui-405', 4, T, 'Les deux sœurs ont partagé', 'tout', 'le gâteau au yaourt.', 'Attention : « les deux sœurs » est pluriel, mais le mot va avec « le gâteau », masculin singulier : « tout ».'),
     QE('h7-cui-406', 4, T, 'Elle se demande', 'quel', 'fromage ira le mieux avec cette salade.', 'Le mot « elle » est tout près, mais « qu\'il fromage » n\'a pas de sens. Il va avec « fromage », masculin : « quel ».'),
     QE('h7-cui-407', 4, T, 'Les crêpes sont prêtes : avec', 'quelles', 'garnitures veux-tu les manger ?', '« Garnitures » est un nom féminin pluriel, et « qu\'il garnitures » n\'a pas de sens : on écrit « quelles ».'),
@@ -170,27 +170,27 @@
     PP('h8-cui-110', 1, T, 'Si tu veux, tu', 'peux', 'ajouter des pépites de chocolat.', 'On peut dire « tu pouvais ajouter des pépites » : c\'est le verbe pouvoir. Avec « tu », c\'est « peux ».'),
 
     // Palier 2 : saisie ni / n'y
-    NY('h8-cui-201', 2, T, 'Il', 'n\'y', 'a plus de lait dans le réfrigérateur.', 'C\'est l\'expression « il y a » avec « ne… plus » : « il n\'y a plus de lait ». On écrit « n\'y ».'),
+    NY('h8-cui-201', 2, T, 'Pour les crêpes de ce soir, il', 'n\'y', 'a malheureusement plus une goutte de lait.', 'C\'est l\'expression « il y a » avec « ne… plus » : « il n\'y a plus de lait ». On écrit « n\'y ».'),
     NY('h8-cui-202', 2, T, 'Le marché est fermé le lundi : on', 'n\'y', 'trouve aucun marchand.', 'On peut dire « on ne trouve là aucun marchand » : « y » veut dire « au marché ». C\'est « n\'y ».'),
     NY('h8-cui-203', 2, T, 'Cette pâtisserie est loin, alors nous', 'n\'y', 'allons que le dimanche.', 'On peut dire « nous n\'allons là que le dimanche » : c\'est « ne » + « y » (à la pâtisserie), donc « n\'y ».'),
     NY('h8-cui-204', 2, T, 'Ce plat est très épicé ; mon petit frère', 'n\'y', 'touche pas.', 'On peut dire « il ne touche pas à cela » : c\'est « ne » + « y » (au plat), donc « n\'y ».'),
     NY('h8-cui-205', 2, T, 'Le sucre est rangé en haut du placard, et Léo', 'n\'y', 'arrive pas sans un tabouret.', 'On peut dire « Léo n\'arrive pas là sans un tabouret » : « y » veut dire « en haut du placard ». C\'est « n\'y ».'),
-    NY('h8-cui-206', 2, T, 'Ce gâteau ne contient', 'ni', 'œufs ni lait.', 'On refuse deux choses à la suite : pas d\'œufs, pas de lait. On ne peut pas ajouter « là » : c\'est « ni ».'),
-    NY('h8-cui-207', 2, T, 'Je ne veux', 'ni', 'moutarde ni cornichons dans mon sandwich.', 'Je refuse deux choses : la moutarde et les cornichons. Le mot les relie, on écrit « ni ».'),
+    NY('h8-cui-206', 2, T, 'Ce gâteau spécial, préparé pour mon amie allergique, ne contient', 'ni', 'œufs ni lait.', 'On refuse deux choses à la suite : pas d\'œufs, pas de lait. On ne peut pas ajouter « là » : c\'est « ni ».'),
+    NY('h8-cui-207', 2, T, 'Dans mon sandwich au jambon, je ne veux', 'ni', 'moutarde piquante ni cornichons.', 'Je refuse deux choses : la moutarde et les cornichons. Le mot les relie, on écrit « ni ».'),
     NY('h8-cui-208', 2, T, 'Ce matin, le boulanger n\'avait', 'ni', 'croissants ni pains au lait.', 'Deux choses manquent : les croissants et les pains au lait. On ne peut pas dire « là » : on écrit « ni ».'),
-    NY('h8-cui-209', 2, T, 'Le chef ne met', 'ni', 'beurre ni crème dans cette sauce.', 'Deux ingrédients sont refusés : le beurre et la crème. Le mot les relie, on écrit « ni ».'),
+    NY('h8-cui-209', 2, T, 'Pour alléger sa sauce, le chef n\'ajoute', 'ni', 'beurre ni crème fraîche.', 'Deux ingrédients sont refusés : le beurre et la crème. Le mot les relie, on écrit « ni ».'),
     NY('h8-cui-210', 2, T, 'Pour ce pique-nique, on n\'a besoin', 'ni', 'de couteaux ni de fourchettes.', 'On refuse deux choses : les couteaux et les fourchettes. Le mot les relie, c\'est « ni ».'),
 
     // Palier 3 : saisie, 5 peu / peut / peux puis 5 ni / n'y
-    PP('h8-cui-301', 3, T, 'Cette casserole en fonte', 'peut', 'aller directement au four.', 'On peut dire « cette casserole pouvait aller au four » : c\'est le verbe pouvoir, donc « peut ».'),
-    PP('h8-cui-302', 3, T, 'Mamie met très', 'peu', 'de sucre dans sa compote.', 'Cela veut dire « pas beaucoup de sucre » : « très pouvait de sucre » n\'a pas de sens. On écrit « peu ».'),
-    PP('h8-cui-303', 3, T, 'Avec ce mixeur, tu', 'peux', 'préparer un smoothie en une minute.', 'On peut dire « tu pouvais préparer un smoothie » : c\'est le verbe pouvoir. Avec « tu », c\'est « peux ».'),
-    PP('h8-cui-304', 3, T, 'Je', 'peux', 'éplucher les carottes, si tu veux.', 'On peut dire « je pouvais éplucher les carottes » : c\'est le verbe pouvoir. Avec « je », on écrit « peux ».'),
-    PP('h8-cui-305', 3, T, 'En été, les courgettes coûtent', 'peu', 'au marché.', 'Cela veut dire « ne coûtent pas beaucoup » : ce n\'est pas le verbe pouvoir. On écrit « peu ».'),
+    PP('h8-cui-301', 3, T, 'Robuste et lourde, cette vieille cocotte en fonte', 'peut', 'passer directement du feu au four.', 'Le sujet « cette cocotte » est précédé de deux adjectifs : on peut dire « elle pouvait passer au four ». C\'est « peut ».'),
+    PP('h8-cui-302', 3, T, 'Pour garder le goût du fruit, Mamie met', 'peu', 'de sucre dans sa compote de rhubarbe.', 'Cela veut dire « pas beaucoup de sucre » : « met pouvait de sucre » n\'a pas de sens. On écrit « peu ».'),
+    PP('h8-cui-303', 3, T, 'Avec ce mixeur, en une minute à peine,', 'peux', '-tu préparer un smoothie ?', 'Le sujet « tu » est placé après le verbe : « pouvais-tu préparer… ? » marche. Avec « tu », on écrit « peux ».'),
+    PP('h8-cui-304', 3, T, 'Si tu t\'occupes de la soupe, moi, je', 'peux', 'éplucher et râper les carottes.', 'On peut dire « moi, je pouvais éplucher les carottes » : c\'est le verbe pouvoir. Avec « je », on écrit « peux ».'),
+    PP('h8-cui-305', 3, T, 'Au cœur de l\'été, quand elles abondent, les courgettes coûtent', 'peu', 'cher au marché.', '« Coûtent peu cher » veut dire « ne coûtent pas beaucoup » : ce n\'est pas le verbe pouvoir. On écrit « peu ».'),
     NY('h8-cui-306', 3, T, 'Le potager est au fond du jardin ; Papi', 'n\'y', 'va que le matin.', 'On peut dire « Papi ne va là que le matin » : « y » veut dire « au potager ». C\'est « ne » + « y », « n\'y ».'),
-    NY('h8-cui-307', 3, T, 'Ce dessert n\'est', 'ni', 'trop sucré ni trop gras.', 'On refuse deux idées : trop sucré et trop gras. Le mot les relie, on écrit « ni ».'),
-    NY('h8-cui-308', 3, T, 'Il', 'n\'y', 'a aucune miette sur la table : bravo !', '« Il n\'y a aucune miette » : c\'est l\'expression « il y a » avec « ne ». On écrit « n\'y ».'),
-    NY('h8-cui-309', 3, T, 'Dans cette salade, il ne faut', 'ni', 'oignon ni ail.', 'Deux ingrédients sont refusés : l\'oignon et l\'ail. On ne peut pas ajouter « là » : c\'est « ni ».'),
+    NY('h8-cui-307', 3, T, 'Ce dessert léger, à base de fromage blanc, n\'est', 'ni', 'trop sucré ni trop gras.', 'On refuse deux idées : trop sucré et trop gras. Le « n\' » est déjà devant « est » : le mot les relie, c\'est « ni ».'),
+    NY('h8-cui-308', 3, T, 'Les enfants ont tout rangé : sur la table, il', 'n\'y', 'a plus la moindre miette !', '« Il n\'y a plus la moindre miette » : c\'est l\'expression « il y a » avec « ne… plus ». On écrit « n\'y ».'),
+    NY('h8-cui-309', 3, T, 'Pour cette salade de fruits exotiques, on n\'utilise', 'ni', 'sucre ajouté ni sirop : les fruits suffisent.', 'Deux choses sont refusées : le sucre et le sirop. Le « n\' » est déjà devant « utilise » : c\'est « ni ».'),
     NY('h8-cui-310', 3, T, 'La cuisine est rangée : il', 'n\'y', 'traîne plus aucun bol sale.', 'On peut dire « il ne traîne plus là aucun bol » : « y » veut dire « dans la cuisine ». C\'est « n\'y ».'),
 
     // Palier 4 : pièges
@@ -202,7 +202,7 @@
     NY('h8-cui-406', 4, T, 'Il n\'y a plus de pain, alors on ne fera', 'ni', 'tartines ni sandwichs.', '« Il n\'y a » contient « n\'y ». Ensuite, on refuse deux choses, les tartines et les sandwichs : c\'est « ni ».'),
     NY('h8-cui-407', 4, T, 'Ni le pâtissier ni son apprenti', 'n\'y', 'croyaient, mais le soufflé a bien gonflé !', '« Ni le pâtissier ni son apprenti » relie deux personnes. Ici, on peut dire « ne croyaient pas à cela » : « n\'y ».'),
     NY('h8-cui-408', 4, T, 'Ce marché couvert, plein de fruits du monde, est si grand qu\'on', 'n\'y', 'trouve jamais vite la sortie !', 'Le mot est loin de « ce marché », mais on peut dire « on ne trouve jamais vite la sortie là-dedans » : c\'est « n\'y ».'),
-    NY('h8-cui-409', 4, T, 'Ce velouté de courgettes n\'a besoin', 'ni', 'de crème ni de fromage pour être onctueux.', 'Deux choses sont refusées : la crème et le fromage. On ne peut pas ajouter « là » : on écrit « ni ».'),
+    NY('h8-cui-409', 4, T, 'Mamie assaisonne sa purée sans sel', 'ni', 'poivre, juste avec une pincée de muscade.', 'Il n\'y a pas de « ne » ici, mais « sans… ni » relie deux choses refusées, le sel et le poivre : on écrit « ni ».'),
     NY('h8-cui-410', 4, T, 'Mes cousins adorent la cuisine de Mamie, mais ils', 'n\'y', 'entrent jamais sans se laver les mains.', 'On peut dire « ils n\'entrent jamais là » : « y » veut dire « dans la cuisine ». C\'est « ne » + « y », « n\'y ».')
   ]);
 })();

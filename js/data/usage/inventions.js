@@ -17,7 +17,7 @@
     M('u1-inv-107', 1, T, 'Les lettres de Gutenberg étaient fondues dans un métal riche en', 'plom…', 'plomb', '.', 'Pense à « plombier », celui qui travaillait le plomb : on y entend le b. « Plomb » finit par un b muet.', ['plon', 'plomp', 'plond']),
     M('u1-inv-108', 1, T, 'Le premier ordinateur était si', 'gro…', 'gros', 'qu\'il remplissait une salle entière.', 'Au féminin, on dit « grosse » : le s s\'entend. Le mot « gros » finit donc par un s muet.', ['grot', 'grop', 'gro']),
     M('u1-inv-109', 1, T, 'Pour fabriquer sa table, le menuisier choisit un beau', 'boi…', 'bois', 'de chêne.', 'Pense à « boiserie » ou au verbe « boiser » : on y entend le s. Le mot « bois » finit donc par un s muet.', ['boit', 'boix', 'boi']),
-    M('u1-inv-110', 1, T, 'Le premier vol des frères Wright a duré douze secondes : un vol très', 'cour…', 'court', '.', 'Au féminin, on dit « courte » : on entend le t. Le mot « court » s\'écrit donc avec un t muet à la fin.', ['courd', 'cours', 'cour']),
+    M('u1-inv-110', 1, T, 'Le premier vol des frères Wright était très', 'cour…', 'court', '.', 'Au féminin, on dit « courte » : on entend le t. Le mot « court » s\'écrit donc avec un t muet à la fin.', ['courd', 'cours', 'cour']),
 
     // Palier 2 : saisie, mots de la famille faciles à trouver
     M('u1-inv-201', 2, T, 'L\'inventrice présente son', 'proje…', 'projet', 'à toute la classe.', 'Pense au verbe « projeter » : on y entend le t. Le mot « projet » finit donc par un t muet.'),
@@ -40,8 +40,8 @@
     M('u1-inv-306', 3, T, 'La pénicilline a été découverte un peu par', 'hasar…', 'hasard', 'en 1928.', 'Pense à « hasardeux » ou à « se hasarder » : le d s\'entend. Le mot « hasard » finit donc par un d muet.'),
     M('u1-inv-307', 3, T, 'Cet appareil photo prend une image en un', 'instan…', 'instant', '.', 'Pense à « instantané », qui se fait en un instant : on y entend le t. « Instant » finit par un t muet.'),
     M('u1-inv-308', 3, T, 'L\'inventeur a un vrai', 'talen…', 'talent', 'pour réparer les machines.', 'Pense à « talentueux », qui a du talent : on y entend le t. Le mot « talent » finit donc par un t muet.'),
-    M('u1-inv-309', 3, T, 'La machine trie chaque', 'frui…', 'fruit', 'selon sa taille.', 'Pense à « fruitier » ou à « fruité » : on y entend le t. Le mot « fruit » finit donc par un t muet.'),
-    M('u1-inv-310', 3, T, 'Le robot soulève la boîte avec son long', 'bra…', 'bras', 'articulé.', 'Pense à « brassard », qu\'on porte autour du bras : on y entend le s. « Bras » finit par un s muet.'),
+    M('u1-inv-309', 3, T, 'Après un long', 'déba…', 'débat', ', le jury du concours récompense enfin la jeune inventrice.', 'Pense au verbe « débattre », discuter à plusieurs : on y entend le t. « Débat » finit donc par un t muet.'),
+    M('u1-inv-310', 3, T, 'Lors de son premier saut, le parachute de l\'inventeur s\'est ouvert sans le moindre', 'accro…', 'accroc', '.', 'Pense au verbe « accrocher » : on y entend le c, qui sonne « k ». « Accroc » finit donc par un c muet.'),
 
     // Palier 4 : pièges (outil, numéro, établi, jus, caoutchouc)
     M('u1-inv-401', 4, T, 'Le menuisier accroche chaque', 'outi…', 'outil', 'au mur de l\'atelier.', 'Piège ! Le l ne s\'entend pas, mais il est là : pense à « outiller » et à « outillage ».'),
@@ -50,9 +50,9 @@
     M('u1-inv-404', 4, T, 'Les roues du premier vélo étaient en bois, sans pneu en', 'caoutchou…', 'caoutchouc', '.', 'Piège ! « Caoutchouc » finit par un c muet. Astuce : ce mot commence et finit par la même lettre, c.'),
     M('u1-inv-405', 4, T, 'La machine presse les oranges pour en faire du', 'ju…', 'jus', '.', 'Piège ! On dit « juteux », avec un t, mais « jus » finit par un s muet. C\'est un mot à mémoriser.'),
     M('u1-inv-406', 4, T, 'Ce robot à quatre pattes imite le', 'galo…', 'galop', 'du cheval.', 'Pense au verbe « galoper » : on y entend le p. Le mot « galop » finit donc par un p muet, pas par un t.'),
-    M('u1-inv-407', 4, T, 'Un drone survole le', 'cham…', 'champ', 'pour aider l\'agricultrice.', 'Pense à « champêtre », qui vient des champs : on y entend le p. « Champ » finit donc par un p muet.'),
+    M('u1-inv-407', 4, T, 'Guidé par satellite, un drone survole le', 'cham…', 'champ', 'de blé et repère les zones trop sèches.', 'Pense à « champêtre » : on y entend le p. Ne confonds pas avec le « chant » de « chanter », qui finit par un t.'),
     M('u1-inv-408', 4, T, 'Avec ses cartes perforées, le métier de Jacquard tisse des motifs dans le', 'dra…', 'drap', '.', 'Pense à « draper » ou à « draperie » : on y entend le p. Le mot « drap » finit donc par un p muet.'),
-    M('u1-inv-409', 4, T, 'L\'inventeur s\'assoit sur un', 'ban…', 'banc', 'pour réfléchir.', 'Pense à « banquette », un long siège : on entend le c, qui sonne « k ». « Banc » finit par un c muet.'),
+    M('u1-inv-409', 4, T, 'Pendant l\'orage, l\'inventeur range son cerf-volant à l\'', 'abr…', 'abri', 'sous le hangar.', 'Piège ! On dit « abriter », avec un t, mais « abri » n\'a pas de lettre muette à la fin. À mémoriser !'),
     M('u1-inv-410', 4, T, 'La scie mécanique découpe le', 'tron…', 'tronc', 'en planches.', 'Pense à « tronçon » et à « tronçonneuse » : on y entend le c. Le mot « tronc » finit donc par un c muet.')
   ]);
 
@@ -86,12 +86,12 @@
     D('u2-inv-302', 3, T, 'L\'', 'a…areil', 'appareil', 'photo de Niépce était une simple boîte en bois.', 'Au début du mot, ap- double souvent le p : un appareil, comme appeler.'),
     D('u2-inv-303', 3, T, 'Après des années de travail, la chercheuse a', 'a…ompli', 'accompli', 'un exploit.', 'Au début du mot, ac- double souvent le c : accompli, comme accepter.'),
     D('u2-inv-304', 3, T, 'Le robot change d\'', 'a…essoire', 'accessoire', 'pour peindre le mur.', 'Au début du mot, ac- double souvent le c : un accessoire. Le premier c sonne « k », le second « s ».'),
-    D('u2-inv-305', 3, T, 'L\'architecte construit une', 'maque…e', 'maquette', 'du futur pont.', 'Le son « ette » à la fin du mot s\'écrit avec deux t : une maquette, comme une manette.'),
+    D('u2-inv-305', 3, T, 'Dans la brume du matin, on devine la', 'silhoue…e', 'silhouette', 'du premier dirigeable.', 'Le son « ette » à la fin du mot s\'écrit avec deux t : une silhouette, comme une manette.'),
     D('u2-inv-306', 3, T, 'La première', 'allume…e', 'allumette', 'à frotter a été inventée en Angleterre.', 'Le son « ette » à la fin du mot s\'écrit avec deux t : une allumette, comme une maquette.'),
-    D('u2-inv-307', 3, T, 'Le cerf-volant tient au bout d\'une longue', 'fice…e', 'ficelle', '.', 'Le son « elle » à la fin du mot s\'écrit avec deux l : une ficelle, comme une étincelle.'),
+    D('u2-inv-307', 3, T, 'Sous le ballon des frères Montgolfier, les passagers voyageaient dans une', 'nace…e', 'nacelle', 'en osier.', 'Le son « elle » à la fin du mot s\'écrit avec deux l : une nacelle, comme une étincelle.'),
     D('u2-inv-308', 3, T, 'Avant de souder les fils, la jeune inventrice', 'raiso…e', 'raisonne', 'calmement.', '« Raisonner » vient de « raison » : on double le n devant le e, comme « fonctionner ».'),
     D('u2-inv-309', 3, T, 'Les ingénieurs ont', 'e…ectué', 'effectué', 'des tests sur le prototype.', 'Au début du mot, ef- double le f : effectuer, comme efficace.'),
-    D('u2-inv-310', 3, T, 'Avant l\'ampoule, on s\'éclairait à la', 'chande…e', 'chandelle', '.', 'Le son « elle » à la fin du mot s\'écrit avec deux l : une chandelle, comme une ficelle.'),
+    D('u2-inv-310', 3, T, 'Avant l\'ampoule d\'Edison, les familles s\'éclairaient le soir à la lueur d\'une', 'chande…e', 'chandelle', '.', 'Le son « elle » à la fin du mot s\'écrit avec deux l : une chandelle, comme une ficelle.'),
 
     // Palier 4 : pièges, les exceptions et les familles qui ne doublent pas pareil
     D('u2-inv-401', 4, T, 'Avec le télescope, on peut', 'a…ercevoir', 'apercevoir', 'les anneaux de Saturne.', 'Piège ! « Apercevoir » est une exception : un seul p, malgré son début en ap-. À mémoriser !'),
@@ -140,8 +140,8 @@
     A('u3-inv-306', 3, T, 'Ce robot plie les', 'v…tements', 'vêtements', 'à toute vitesse.', 'L\'accent circonflexe remplace un ancien s, qu\'on retrouve dans « veste » et « vestiaire ».'),
     A('u3-inv-307', 3, T, 'Marie Curie est la', 'premi…re', 'première', 'femme à recevoir le prix Nobel.', 'Coupe : pre-miè-re. Devant la syllabe « re » au e muet, on écrit è, comme dans « barrière ».'),
     A('u3-inv-308', 3, T, 'Le robot de l\'', 'h…tel', 'hôtel', 'porte les valises jusqu\'aux chambres.', 'L\'accent circonflexe remplace un ancien s, qu\'on retrouve dans « hospitalité » et « hospitalier ».'),
-    A('u3-inv-309', 3, T, 'Une', 'd…couverte', 'découverte', 'importante peut changer le monde.', 'Coupe : dé-cou-ver-te. Le e finit la syllabe et se dit « é » : il prend un accent aigu.'),
-    A('u3-inv-310', 3, T, 'Sur l\'écran, une', 'fl…che', 'flèche', 'montre le chemin au robot.', 'Coupe : flè-che. Devant la syllabe « che » au e muet, on écrit è, comme dans « achève ».'),
+    A('u3-inv-309', 3, T, 'Avec la machine à vapeur, la', 'r…volution', 'révolution', 'industrielle a transformé les ateliers.', 'Coupe : ré-vo-lu-tion. Le e finit la syllabe et se dit « é » : il prend un accent aigu.'),
+    A('u3-inv-310', 3, T, 'Sur l\'écran de navigation, une', 'fl…che', 'flèche', 'clignotante indique au robot le chemin le plus court.', 'Coupe : flè-che. Devant la syllabe « che » au e muet, on écrit è, comme dans « achève ».'),
 
     // Palier 4 : pièges, pas d'accent devant deux consonnes, et les accents qui changent
     A('u3-inv-401', 4, T, 'L\'inventeur', '…xplique', 'explique', 'son projet au public.', 'Piège ! Le e est suivi d\'un x, qui fait deux sons, « ks » : pas d\'accent, comme dans « exercice ».'),
@@ -195,7 +195,7 @@
 
     // Palier 4 : pièges, l'exception bonbonne et le n devant les autres lettres
     B('u4-inv-401', 4, T, 'Le chimiste remplit une grande', 'bo…bonne', 'bonbonne', 'd\'eau.', 'Piège ! « Bonbonne » est une exception, comme « bonbon » : on garde le n devant le b.'),
-    B('u4-inv-402', 4, T, 'Cet', 'i…venteur', 'inventeur', 'a déposé plus de cent brevets.', 'Piège ! La lettre suivante est un v, pas m, b ou p : on écrit donc n, comme dans « invention ».'),
+    B('u4-inv-402', 4, T, 'Le premier avion était fragile ;', 'néa…moins', 'néanmoins', ', il a réussi à voler.', 'Piège ! « Néanmoins » est formé de « néant » et de « moins » : il garde le n devant le m. À mémoriser !'),
     B('u4-inv-403', 4, T, 'L\'', 'i…génieure', 'ingénieure', 'vérifie les calculs du pont.', 'Piège ! La lettre suivante est un g, pas m, b ou p : on écrit donc n, comme dans « un ange ».'),
     B('u4-inv-404', 4, T, 'Dans la montre, chaque', 'e…grenage', 'engrenage', 'fait tourner le suivant.', 'Piège ! La lettre suivante est un g, pas m, b ou p : on écrit donc n, comme dans « ingénieure ».'),
     B('u4-inv-405', 4, T, 'Nicolas Appert a inventé la', 'co…serve', 'conserve', 'pour garder les aliments.', 'Piège ! La lettre suivante est un s, pas m, b ou p : on écrit donc n, comme dans « ensemble ».'),

@@ -35,21 +35,21 @@
     M('u1-ani-301', 3, T, 'Une petite', 'souri…', 'souris', 'grise sort de son trou.', 'Pense au « souriceau », le petit de la souris : on y entend le s. Le mot « souris » finit donc par un s muet.'),
     M('u1-ani-302', 3, T, 'Le', 'léza…', 'lézard', 'se chauffe sur un mur tout chaud.', 'Pense au verbe « lézarder », se reposer au soleil : on y entend le d. « Lézard » finit donc par un d muet.'),
     M('u1-ani-303', 3, T, 'Après sa promenade, le lion prend un long', 'repo…', 'repos', 'à l\'ombre.', 'Pense au verbe « reposer » : on y entend le s, qui chante « z ». Le mot « repos » finit donc par un s muet.'),
-    M('u1-ani-304', 3, T, 'Mon chat aime dormir au pied de mon', 'li…', 'lit', '.', 'Pense à la « literie », les draps et la couette : on y entend le t. Le mot « lit » finit donc par un t muet.'),
+    M('u1-ani-304', 3, T, 'Le cœur minuscule du colibri fait circuler son', 'san…', 'sang', 'à une vitesse étonnante.', 'Pense à « sanguin », comme dans « vaisseau sanguin » : on y entend le g. Le mot « sang » finit donc par un g muet.'),
     M('u1-ani-305', 3, T, 'Chaque printemps, la cigogne fait son nid sur le', 'toi…', 'toit', 'de l\'école.', 'Pense à la « toiture », l\'ensemble du toit : on y entend le t. Le mot « toit » finit donc par un t muet.'),
     M('u1-ani-306', 3, T, 'Le hamster cache un', 'ta…', 'tas', 'de graines dans sa cage.', 'Pense au verbe « tasser », serrer en tas : on y entend le s. Le mot « tas » finit donc par un s muet.'),
     M('u1-ani-307', 3, T, 'La chouette a un', 'rega…', 'regard', 'perçant qui voit dans le noir.', 'Pense au verbe « regarder » : on y entend le d. Le mot « regard » finit donc par un d muet.'),
     M('u1-ani-308', 3, T, 'Le cygne se laisse porter par le', 'flo…', 'flot', 'de la rivière.', 'Pense au verbe « flotter » : on y entend le t. Le mot « flot » finit donc par un t muet.'),
-    M('u1-ani-309', 3, T, 'Le poney du club a un poil', 'cour…', 'court', 'et doux.', 'Au féminin, on dit « courte » : le t s\'entend. Au masculin, « court » garde donc un t muet.'),
-    M('u1-ani-310', 3, T, 'Le blaireau creuse un terrier très', 'profon…', 'profond', 'sous la colline.', 'Au féminin, on dit « profonde » : on entend le d. Le mot « profond » finit donc par un d muet.'),
+    M('u1-ani-309', 3, T, 'Pour défendre la ruche, l\'abeille plante son', 'dar…', 'dard', 'dans la peau de l\'intrus.', 'Pense au verbe « darder », lancer vivement comme une flèche : on y entend le d. « Dard » finit donc par un d muet.'),
+    M('u1-ani-310', 3, T, 'D\'un', 'bon…', 'bond', 'prodigieux, le kangourou franchit la haute clôture.', 'Pense au verbe « bondir » : on y entend le d. Ne confonds pas avec « bon » : le saut s\'écrit « bond », avec un d muet.'),
 
     // Palier 4 : pièges, les mots à mémoriser et les familles qui trompent
     M('u1-ani-401', 4, T, 'Les oisillons attendent leurs parents dans le', 'ni…', 'nid', 'douillet.', 'Le mot « nid » finit par un d muet, comme « nidifier », faire son nid. C\'est un mot à mémoriser.'),
-    M('u1-ani-402', 4, T, 'Le dauphin est mon animal', 'favor…', 'favori', '.', 'Piège ! On dit « favorite » au féminin, mais le masculin « favori » s\'écrit sans t. C\'est l\'exception de la carte.'),
+    M('u1-ani-402', 4, T, 'Parmi tous les animaux marins, le dauphin reste mon animal', 'favor…', 'favori', '.', 'Piège ! On dit « favorite » au féminin, mais le masculin « favori » s\'écrit sans t. C\'est l\'exception de la carte.'),
     M('u1-ani-403', 4, T, 'Le lapin trouve un', 'abr…', 'abri', 'sous la haie.', 'Piège ! Le verbe « abriter » a un t, mais le nom « abri » finit par un i, sans lettre muette.'),
     M('u1-ani-404', 4, T, 'La', 'brebi…', 'brebis', 'broute l\'herbe fraîche du pré.', 'Piège ! On n\'entend rien à la fin, et aucun mot de la famille n\'aide : « brebis » prend un s. À mémoriser.'),
     M('u1-ani-405', 4, T, 'Une', 'perdri…', 'perdrix', 'picore des graines au bord du champ.', 'Piège ! « Perdrix » finit par un x muet, comme « prix ». C\'est un mot à mémoriser.'),
-    M('u1-ani-406', 4, T, 'Le', 'por…', 'porc', 'se roule dans la boue pour se rafraîchir.', 'Piège ! Pense au « porcelet », le petit du porc : on y entend le c. « Porc » finit donc par un c muet.'),
+    M('u1-ani-406', 4, T, 'Loin d\'être sale, le', 'por…', 'porc', 'se roule dans la boue pour protéger sa peau du soleil.', 'Piège ! Pense au « porcelet », le petit du porc : on y entend le c. « Porc » finit donc par un c muet.'),
     M('u1-ani-407', 4, T, 'L\'', 'escargo…', 'escargot', 'sort ses cornes après la pluie.', 'Piège ! « Escargot » finit par un t muet que l\'on n\'entend jamais. Retiens-le comme « mot » et « pot ».'),
     M('u1-ani-408', 4, T, 'Dans la forêt, le', 'cer…', 'cerf', 'porte de grands bois sur la tête.', 'Piège ! Le f de « cerf » ne se prononce pas, et aucun mot courant de la famille ne l\'aide. À mémoriser.'),
     M('u1-ani-409', 4, T, 'Le', 'crapau…', 'crapaud', 'chante le soir au bord de la mare.', 'Piège ! « Crapaud » finit par un d muet, comme « chaud ». C\'est un mot à mémoriser.'),
@@ -83,10 +83,10 @@
 
     // Palier 3 : saisie, des mots plus longs
     D('u2-ani-301', 3, T, 'La cane', 'a…ompagne', 'accompagne', 'ses canetons jusqu\'à la mare.', 'Au début du mot, ac- double souvent le c : accompagner, comme accrocher et accueillir.'),
-    D('u2-ani-302', 3, T, 'Le faon s\'', 'a…roche', 'approche', 'doucement du ruisseau.', 'Au début du mot, ap- double souvent le p : approcher, il s\'approche, comme apporter.'),
+    D('u2-ani-302', 3, T, 'Avec beaucoup de patience, la soigneuse a réussi à', 'a…rivoiser', 'apprivoiser', 'le jeune renard craintif.', 'Au début du mot, ap- double souvent le p : apprivoiser, comme apprendre et apporter.'),
     D('u2-ani-303', 3, T, 'Le chat est un chasseur de souris très', 'e…icace', 'efficace', '.', 'Au début du mot, ef- double souvent le f : efficace, comme effort et effacer.'),
     D('u2-ani-304', 3, T, 'La', 'sautere…e', 'sauterelle', 'saute d\'un brin d\'herbe à l\'autre.', 'La fin -elle double le l : sauterelle. Les deux l font chanter le e en « è », comme dans « belle ».'),
-    D('u2-ani-305', 3, T, 'L\'', 'alou…e', 'alouette', 'chante en montant vers le ciel.', 'La fin -ette double le t : alouette, comme mouette et chouette.'),
+    D('u2-ani-305', 3, T, 'Au bord du ruisseau, une', 'bergero…e', 'bergeronnette', 'agite sans cesse sa longue queue.', 'Deux indices à combiner : -onne double le n, comme dans « bonne », et -ette double le t. On écrit donc bergeronnette.'),
     D('u2-ani-306', 3, T, 'La gazelle de Thomson est une', 'champio…e', 'championne', 'de vitesse.', 'Champion → championne : au féminin, -on devient -onne avec deux n, comme lion → lionne.'),
     D('u2-ani-307', 3, T, 'Le paon fait la roue devant la', 'feme…e', 'femelle', '.', 'La fin -elle double le l : femelle. Le deuxième e se dit « è » devant les deux l.'),
     D('u2-ani-308', 3, T, 'Les poussins', 'a…ourent', 'accourent', 'quand la fermière apporte le grain.', 'Au début du mot, ac- double souvent le c : accourir, ils accourent, comme accompagner.'),
@@ -184,25 +184,25 @@
     // Palier 3 : saisie, des mots plus longs
     B('u4-ani-301', 3, T, 'Le héron reste', 'i…mobile', 'immobile', 'pour guetter les poissons.', 'Regarde la lettre qui suit : c\'est un m. Devant m, on écrit m : immobile, avec deux m.'),
     B('u4-ani-302', 3, T, 'Le vétérinaire joue un rôle', 'i…portant', 'important', 'au zoo.', 'Après le « i », il y a un p. Devant p, on écrit m : important, comme impossible.'),
-    B('u4-ani-303', 3, T, 'Le chiot', 'i…patient', 'impatient', 'attend sa promenade devant la porte.', 'Après le « i », il y a un p. Devant p, on écrit m au lieu de n : impatient.'),
+    B('u4-ani-303', 3, T, 'Le paon déploie un plumage', 'so…ptueux', 'somptueux', 'pour séduire la femelle.', 'Après le « on », il y a un p. Devant p, on écrit m au lieu de n : somptueux, comme compter.'),
     B('u4-ani-304', 3, T, 'La baleine bleue est un animal', 'i…mense', 'immense', '.', 'Regarde la lettre qui suit : c\'est un m. Devant m, on écrit m : immense, avec deux m.'),
     B('u4-ani-305', 3, T, 'Le hamster', 're…plit', 'remplit', 'ses joues de graines.', 'Le son « an » est suivi d\'un p : on écrit donc m au lieu de n. Il remplit, comme il trempe.'),
     B('u4-ani-306', 3, T, 'Le coq est le', 'sy…bole', 'symbole', 'de la France.', 'Après le « y », il y a un b. Devant b, on écrit m, même après un y : symbole.'),
     B('u4-ani-307', 3, T, 'En', 'déce…bre', 'décembre', ', la marmotte dort dans son terrier.', 'Le son « an » est suivi d\'un b : on écrit donc m au lieu de n. Décembre, comme novembre.'),
     B('u4-ani-308', 3, T, 'Le chien est un bel', 'exe…ple', 'exemple', 'de fidélité.', 'Dans « exemple », le son « an » est suivi d\'un p : on écrit donc m, comme dans « temple ».'),
     B('u4-ani-309', 3, T, 'Les savants étudient le', 'co…portement', 'comportement', 'des dauphins.', 'Après le « on » du début, il y a un p. Devant p, on écrit m : le comportement.'),
-    B('u4-ani-310', 3, T, 'La fourmi', 'e…porte', 'emporte', 'une miette de pain vers son nid.', 'Regarde la lettre qui suit : c\'est un p. Devant p, on écrit m : elle emporte, comme emmener.'),
+    B('u4-ani-310', 3, T, 'Fixée à un rocher par sa bouche ronde, la', 'la…proie', 'lamproie', 'se laisse bercer par le courant.', 'Dans ce mot rare, le son « an » est suivi d\'un p : on écrit donc m, comme dans « lampe ».'),
 
     // Palier 4 : pièges, les exceptions et le n devant les autres lettres
     B('u4-ani-401', 4, T, 'Le vétérinaire est clair : jamais de', 'bo…bon', 'bonbon', 'pour le chien !', 'Piège ! « Bonbon » est une exception de la carte : on garde le n devant le b. À mémoriser.'),
     B('u4-ani-402', 4, T, 'Le paresseux est très lent ;', 'néa…moins', 'néanmoins', ', il nage plutôt bien.', 'Piège ! « Néanmoins » est une exception de la carte : on garde le n devant le m. À mémoriser.'),
     B('u4-ani-403', 4, T, 'En automne, l\'ours prend de l\'', 'embo…point', 'embonpoint', 'avant de dormir.', 'Piège ! « Embonpoint » est une exception : on garde le n devant le p du milieu. À mémoriser.'),
     B('u4-ani-404', 4, T, 'Le', 'ma…chot', 'manchot', 'plonge dans l\'eau glacée.', 'Piège ! La lettre suivante est un c, pas m, b ou p : on écrit donc n, comme dans « un ange ».'),
-    B('u4-ani-405', 4, T, 'Le', 'ka…gourou', 'kangourou', 'saute très loin avec ses pattes arrière.', 'Piège ! La lettre suivante est un g, pas m, b ou p : on écrit donc n, comme dans « une montagne ».'),
+    B('u4-ani-405', 4, T, 'Dans le sous-bois, un', 'dai…', 'daim', 'aux taches blanches broute en silence.', 'Piège ! Aucune lettre ne suit, la règle ne joue pas, et pourtant « daim » finit par un m, comme « faim ». À mémoriser.'),
     B('u4-ani-406', 4, T, 'L\'', 'a…tilope', 'antilope', 'boit à la rivière avec son troupeau.', 'Piège ! La lettre suivante est un t, pas m, b ou p : on écrit n. Le p arrive plus loin, sans « an » devant.'),
     B('u4-ani-407', 4, T, 'Le', 'pi…gouin', 'pingouin', 'vole au ras des vagues.', 'Piège ! La lettre suivante est un g, pas m, b ou p : on écrit donc n, comme dans « un ange ».'),
-    B('u4-ani-408', 4, T, 'La', 'di…de', 'dinde', 'se promène dans la basse-cour.', 'Piège ! La lettre suivante est un d, pas m, b ou p : on écrit donc n, comme dans « un enfant ».'),
+    B('u4-ani-408', 4, T, 'En hiver, le lièvre variable devient blanc pour se cacher dans les champs', 'e…eigés', 'enneigés', '.', 'Piège ! Après le son « an », la lettre suivante est un n, pas m, b ou p : on écrit donc deux n, comme dans « ennui ».'),
     B('u4-ani-409', 4, T, 'Le', 'sa…glier', 'sanglier', 'cherche des glands sous les chênes.', 'Piège ! La lettre suivante est un g, pas m, b ou p : on écrit donc n, comme dans « une sangle ».'),
-    B('u4-ani-410', 4, T, 'La', 'jume…t', 'jument', 'galope avec son poulain dans le pré.', 'Piège ! La lettre suivante est un t, pas m, b ou p : on écrit donc n, comme dans « un enfant ».')
+    B('u4-ani-410', 4, T, 'Au', 'printe…s', 'printemps', ', les hirondelles reviennent de leur long voyage.', 'Piège ! On n\'entend pas le p de « printemps », mais il est là, comme dans « le temps » : devant ce p muet, on écrit m.')
   ]);
 })();

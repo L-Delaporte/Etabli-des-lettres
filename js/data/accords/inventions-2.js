@@ -16,7 +16,7 @@
     E('a5-inv-106', 1, T, 'Le nouveau prototype est', 'sortir', 'sorti', 'de l\'atelier sous les applaudissements.', 'Qui est-ce qui est sorti ? « Le nouveau prototype », masculin singulier : le participe reste « sorti ».', ['sortie', 'sortis', 'sortir']),
     E('a5-inv-107', 1, T, 'Cette petite pièce de métal est', 'tomber', 'tombée', 'sous l\'établi.', 'Le sujet « cette petite pièce de métal » est féminin singulier : avec « être », le participe prend un e, tombée.', ['tombé', 'tombés', 'tomber']),
     E('a5-inv-108', 1, T, 'Les deux ingénieurs sont', 'rester', 'restés', 'tard pour finir leur prototype.', 'Le sujet « les deux ingénieurs » est masculin pluriel : avec « être », le participe prend un s, restés.', ['resté', 'restées', 'rester']),
-    E('a5-inv-109', 1, T, 'Mes sœurs et moi, nous sommes', 'entrer', 'entrées', 'dans le musée des inventions.', '« Nous » désigne ici un groupe de filles, mes sœurs et moi : féminin pluriel, le participe prend -es.', ['entré', 'entrés', 'entrer']),
+    E('a5-inv-109', 1, T, 'Mes cousines sont', 'entrer', 'entrées', 'dans le musée des inventions.', 'Le sujet « mes cousines » est féminin pluriel : avec « être », le participe prend -es, entrées.', ['entré', 'entrés', 'entrer']),
     E('a5-inv-110', 1, T, 'Le drone de la classe est', 'descendre', 'descendu', 'doucement sur la piste du gymnase.', 'Le sujet « le drone de la classe » est masculin singulier : avec « être », le participe s\'écrit « descendu ».', ['descendue', 'descendus', 'descendre']),
 
     // Palier 2 : saisie, sujet clair, verbes de mouvement et d'état
@@ -34,23 +34,23 @@
     // Palier 3 : saisie, nous et vous, verbes en -i, -u, sujets plus longs
     E('a5-inv-301', 3, T, 'Nous, les filles du club de robotique, nous sommes', 'arriver', 'arrivées', 'premières au concours.', '« Nous » désigne « les filles du club », féminin pluriel : avec « être », le participe prend -es, arrivées.'),
     E('a5-inv-302', 3, T, 'Vous, les garçons de 5e, vous êtes', 'partir', 'partis', 'chercher des piles pour la maquette.', '« Vous » désigne « les garçons de 5e », masculin pluriel : avec « être », le participe prend un s, partis.'),
-    E('a5-inv-303', 3, T, 'Marie Curie est', 'naître', 'née', 'à Varsovie, en Pologne, en 1867.', 'Le sujet « Marie Curie » est féminin singulier : le participe de « naître » est « né », il prend un e, née.'),
+    E('a5-inv-303', 3, T, 'Marie Curie, la célèbre physicienne, est', 'naître', 'née', 'à Varsovie, en Pologne, en 1867.', 'Le sujet est « Marie Curie » ; « la célèbre physicienne » la présente entre virgules : féminin singulier, née.'),
     E('a5-inv-304', 3, T, 'Plus tard, Louis Braille est', 'devenir', 'devenu', 'professeur dans l\'école où il avait étudié.', 'Le sujet « Louis Braille » est masculin singulier : avec « être », le participe reste « devenu », sans e ni s.'),
     E('a5-inv-305', 3, T, 'La presse et les caractères mobiles de Gutenberg sont', 'devenir', 'devenus', 'célèbres dans toute l\'Europe.', 'Le sujet réunit « la presse » (féminin) et « les caractères » (masculin) : on accorde au masculin pluriel, devenus.'),
     E('a5-inv-306', 3, T, 'Les sœurs du savant sont', 'venir', 'venues', 'admirer sa nouvelle machine.', 'Le chef du sujet est « les sœurs », pas « savant » : féminin pluriel, le participe prend -es, venues.'),
-    E('a5-inv-307', 3, T, 'Cette inventrice est', 'retourner', 'retournée', 'dans son ancien laboratoire pour une fête.', 'Le sujet « cette inventrice » est féminin singulier : avec « être », on ajoute un e au participe, retournée.'),
+    E('a5-inv-307', 3, T, 'Après des années à l\'étranger, cette inventrice audacieuse est enfin', 'retourner', 'retournée', 'dans son ancien laboratoire.', 'Le sujet « cette inventrice audacieuse » est féminin singulier ; « enfin » s\'intercale sans rien changer : retournée.'),
     E('a5-inv-308', 3, T, 'Les pièces du moteur sont', 'descendre', 'descendues', 'de l\'étagère grâce à une poulie.', 'Le chef du sujet est « les pièces », pas « moteur » : féminin pluriel, le participe prend -es, descendues.'),
-    E('a5-inv-309', 3, T, 'Hier soir, les lampes de l\'exposition sont', 'rester', 'restées', 'allumées très tard.', 'Le sujet « les lampes de l\'exposition » est féminin pluriel : avec « être », le participe prend -es, restées.'),
+    E('a5-inv-309', 3, T, 'Hier soir, les lampes que les visiteurs admiraient sont', 'rester', 'restées', 'allumées très tard.', 'Le chef du sujet est « les lampes », pas « visiteurs », qui appartient à la relative : féminin pluriel, restées.'),
     E('a5-inv-310', 3, T, 'Les bras chargés de plans, l\'architecte Sophie est', 'entrer', 'entrée', 'dans l\'atelier.', 'Le sujet est « l\'architecte Sophie », une femme, féminin singulier : le participe prend un e, entrée.'),
 
     // Palier 4 : saisie, pièges (sujet éloigné ou inversé, masculin et féminin, nom collectif)
-    E('a5-inv-401', 4, T, 'Les inventions de cette ingénieure sont', 'devenir', 'devenues', 'très utiles à tout le monde.', 'Le chef du sujet est « les inventions », pas « ingénieure » : féminin pluriel, le participe prend -es.'),
+    E('a5-inv-401', 4, T, 'Madame Laporte, vous êtes', 'arriver', 'arrivée', 'la première au laboratoire ce matin.', 'Ce « vous » de politesse désigne une seule femme : le participe s\'accorde au féminin singulier, arrivée, sans s.'),
     E('a5-inv-402', 4, T, 'Le carnet de croquis des inventrices est', 'rester', 'resté', 'ouvert sur la table.', 'Le chef du sujet est « le carnet », masculin singulier, pas « inventrices » : le participe reste « resté ».'),
-    E('a5-inv-403', 4, T, 'Ma sœur Inès et mon frère Hugo sont', 'aller', 'allés', 'à la fête de la science.', 'Le sujet réunit une fille et un garçon, Inès et Hugo : on accorde au masculin pluriel, allés.'),
+    E('a5-inv-403', 4, T, 'Inès, accompagnée de ses deux frères, est', 'aller', 'allée', 'à la fête de la science.', 'Le sujet est « Inès » seule : « accompagnée de ses deux frères » est mis à part entre virgules. Féminin singulier, allée.'),
     E('a5-inv-404', 4, T, 'Où sont', 'partir', 'parties', 'les deux mallettes d\'outils ?', 'Le sujet est placé après le verbe : « les deux mallettes », féminin pluriel. Le participe prend -es, parties.'),
     E('a5-inv-405', 4, T, 'Juste après la démonstration sont', 'arriver', 'arrivées', 'les photos du prototype.', 'Qui est-ce qui est arrivé ? « Les photos », placé après le verbe : féminin pluriel, le participe prend -es.'),
-    E('a5-inv-406', 4, T, 'Toi, Julie, tu es', 'venir', 'venue', 'avec ta maquette de moulin à vent.', '« Tu » désigne Julie, une fille : féminin singulier, le participe prend un e, venue.'),
-    E('a5-inv-407', 4, T, 'Nous, les deux inventeurs de ce jeu, nous sommes', 'devenir', 'devenus', 'amis pendant le concours.', '« Nous » désigne « les deux inventeurs », masculin pluriel : avec « être », le participe prend un s, devenus.'),
+    E('a5-inv-406', 4, T, 'Toi, Julie, et toi, Marc, vous êtes', 'venir', 'venus', 'avec votre maquette de moulin à vent.', '« Vous » réunit Julie et Marc, une fille et un garçon : on accorde au masculin pluriel, venus.'),
+    E('a5-inv-407', 4, T, 'C\'est nous, les inventrices de la classe, qui sommes', 'monter', 'montées', 'sur l\'estrade pour recevoir le prix.', '« Qui » reprend « nous, les inventrices de la classe » : le sujet est féminin pluriel, montées.'),
     E('a5-inv-408', 4, T, 'Au XVIIIe siècle, grâce à la machine à vapeur, de grandes usines sont', 'naître', 'nées', 'en Angleterre.', 'Le sujet « de grandes usines » est loin du début de phrase : féminin pluriel, « né » devient nées.'),
     E('a5-inv-409', 4, T, 'L\'équipe des ingénieures est', 'sortir', 'sortie', 'du laboratoire en chantant.', 'Le chef du sujet est « l\'équipe », un seul groupe, féminin singulier : le participe prend un e, sans s.'),
     E('a5-inv-410', 4, T, 'Les deux robots, Rob et Zia, que tout le monde attendait, sont enfin', 'arriver', 'arrivés', 'sur la scène.', 'Le sujet « les deux robots » est loin du verbe : masculin pluriel, avec « être », le participe prend un s.')
@@ -95,13 +95,13 @@
 
     // Palier 4 : saisie, accord plus difficile à voir (combien de, quelles, chef éloigné)
     H('a6-inv-401', 4, T, 'La lunette que Galilée a', 'pointer', 'pointée', 'vers la Lune en 1609 lui a montré des montagnes.', 'Galilée a pointé quoi ? « que », c\'est-à-dire « la lunette », placé avant : accord au féminin singulier.'),
-    H('a6-inv-402', 4, T, 'Les piles que tu m\'as', 'prêter', 'prêtées', 'font marcher mon robot.', 'Tu m\'as prêté quoi ? « que », qui remplace « les piles », placé avant : accord au féminin pluriel, prêtées.'),
-    H('a6-inv-403', 4, T, 'Ces machines, les ingénieures les ont', 'vérifier', 'vérifiées', 'une par une.', 'Elles ont vérifié quoi ? « les », c\'est-à-dire « ces machines », placé avant : accord au féminin pluriel.'),
-    H('a6-inv-404', 4, T, 'Voici la pile électrique qu\'Alessandro Volta a', 'inventer', 'inventée', 'en 1800.', 'Volta a inventé quoi ? « qu\' », qui remplace « la pile électrique », placé avant : féminin singulier.'),
+    H('a6-inv-402', 4, T, 'Des prototypes, l\'inventrice en a', 'fabriquer', 'fabriqué', 'plus de vingt.', '« En » placé avant n\'entraîne pas d\'accord : le participe reste fabriqué, même si « en » parle des prototypes.'),
+    H('a6-inv-403', 4, T, 'Les trois heures que la machine a', 'fonctionner', 'fonctionné', 'ont suffi à tout trier.', '« Fonctionner » n\'a pas de COD : « que » indique la durée (pendant trois heures). Pas d\'accord, fonctionné.'),
+    H('a6-inv-404', 4, T, 'Les robots que la professeure a', 'faire', 'fait', 'construire par ses élèves sont prêts.', '« Fait » suivi d\'un infinitif reste invariable : les robots ne sont pas « faits », ils sont construits.'),
     H('a6-inv-405', 4, T, 'Combien de prototypes les élèves ont-ils', 'fabriquer', 'fabriqués', '?', 'Ils ont fabriqué quoi ? « combien de prototypes », placé avant le verbe : accord au masculin pluriel.', { variants: ['fabriqué'] }),
-    H('a6-inv-406', 4, T, 'Les deux robots que mon frère et moi avons', 'monter', 'montés', 'marchent tout seuls.', 'Nous avons monté quoi ? « que », c\'est-à-dire « les deux robots », placé avant : accord au masculin pluriel.'),
-    H('a6-inv-407', 4, T, 'Cette expérience, les chercheurs l\'ont', 'répéter', 'répétée', 'dix fois.', 'Ils ont répété quoi ? « l\' », qui remplace « cette expérience », placé avant : accord au féminin singulier.'),
-    H('a6-inv-408', 4, T, 'La découverte de la pénicilline, Alexander Fleming l\'a', 'faire', 'faite', 'en 1928.', 'Fleming a fait quoi ? « l\' », qui remplace « la découverte », placé avant : accord au féminin singulier.'),
+    H('a6-inv-406', 4, T, 'La maquette qu\'ont', 'construire', 'construite', 'les élèves de 3e a gagné le premier prix.', 'Les élèves ont construit quoi ? « qu\' », c\'est-à-dire « la maquette », placé avant : féminin singulier. Le sujet inversé ne compte pas.'),
+    H('a6-inv-407', 4, T, 'L\'inventrice a réalisé toutes les expériences qu\'elle a', 'vouloir', 'voulu', '.', 'On comprend « qu\'elle a voulu réaliser » : « que » est le COD de l\'infinitif sous-entendu. Pas d\'accord, voulu.'),
+    H('a6-inv-408', 4, T, 'Ces calculs de trajectoire, Katherine Johnson les a', 'vérifier', 'vérifiés', 'pour la NASA en 1962.', '« Les » reprend « ces calculs », masculin pluriel, placé avant : vérifiés. Le sujet, une femme, ne compte pas.'),
     H('a6-inv-409', 4, T, 'Les dessins de machines volantes que Léonard de Vinci a', 'laisser', 'laissés', 'fascinent les ingénieurs.', 'Il a laissé quoi ? « que », qui remplace « les dessins » (pas « machines »), placé avant : masculin pluriel.'),
     H('a6-inv-410', 4, T, 'Quelles inventions la classe a-t-elle', 'choisir', 'choisies', 'pour l\'exposition ?', 'La classe a choisi quoi ? « quelles inventions », placé avant le verbe : accord au féminin pluriel, choisies.')
   ]);
@@ -115,7 +115,7 @@
     K('a7-inv-105', 1, T, 'Ma tante a une imprimante', 'noir', 'noire', 'très silencieuse.', '« Noir » est une couleur simple : il s\'accorde avec « une imprimante », féminin singulier, et prend un e.', ['noir', 'noirs', 'noires']),
     K('a7-inv-106', 1, T, 'Les ampoules de la guirlande sont', 'violet', 'violettes', 'et clignotent.', '« Violet » s\'accorde avec « les ampoules », féminin pluriel : au féminin, on double le t, violettes.', ['violets', 'violet', 'violette']),
     K('a7-inv-107', 1, T, 'Le robot jardinier a des bras', 'kaki', 'kaki', 'et une tête ronde.', '« Kaki » vient du nom d\'un fruit : cette couleur reste invariable, même avec « des bras ».', ['kakis', 'kakie', 'kakies']),
-    K('a7-inv-108', 1, T, 'Les capsules de la fusée à eau sont', 'rose', 'roses', 'et brillantes.', '« Rose » vient d\'une fleur, mais c\'est une exception : il s\'accorde avec « les capsules » et prend un s.', ['rose', 'rosés', 'rosent']),
+    K('a7-inv-108', 1, T, 'Les capsules de la fusée à eau sont', 'jaune', 'jaunes', 'et brillantes.', '« Jaune » est une couleur simple : il s\'accorde avec « les capsules », au pluriel, et prend un s.', ['jaune', 'jaunis', 'jaunies']),
     K('a7-inv-109', 1, T, 'Le savant range ses lunettes', 'gris', 'grises', 'dans sa poche.', '« Gris » est une couleur simple : il s\'accorde avec « ses lunettes », féminin pluriel, et devient grises.', ['gris', 'grise', 'grisses']),
     K('a7-inv-110', 1, T, 'Les boutons du tableau de commande sont', 'argent', 'argent', 'et noirs.', '« Argent » est le nom d\'un métal employé comme couleur : il reste invariable, même avec « les boutons ».', ['argents', 'argentes', 'argente']),
 
@@ -145,11 +145,11 @@
 
     // Palier 4 : saisie, pièges (chef éloigné, masculin et féminin, noms de pierres et de métaux)
     K('a7-inv-401', 4, T, 'Les maquettes et les robots de l\'exposition sont', 'noir', 'noirs', 'comme la nuit.', '« Noir » parle des maquettes (féminin) et des robots (masculin) : on accorde au masculin pluriel, noirs.'),
-    K('a7-inv-402', 4, T, 'Les briques du vieux moulin à papier sont', 'ocre', 'ocre', 'et rugueuses.', '« Ocre » est le nom d\'une terre employé comme couleur : il reste invariable, même avec « les briques ».'),
-    K('a7-inv-403', 4, T, 'Les deux pierres de ce bijou électronique sont', 'émeraude', 'émeraude', 'et brillent au soleil.', '« Émeraude » est le nom d\'une pierre précieuse employé comme couleur : il reste invariable.'),
-    K('a7-inv-404', 4, T, 'Les aiguilles de cette horloge ancienne sont', 'or', 'or', 'et très fines.', '« Or » est le nom d\'un métal employé comme couleur : il reste invariable, même avec « les aiguilles ».'),
+    K('a7-inv-402', 4, T, 'Sur le stand du club flottent des fanions bleu, blanc et', 'rouge', 'rouge', '.', 'Chaque fanion porte les trois couleurs à la fois : aucune ne s\'accorde, ni bleu, ni blanc, ni rouge.'),
+    K('a7-inv-403', 4, T, 'Les boutons du robot jouet de ma petite sœur sont', 'rose bonbon', 'rose bonbon', 'et très doux.', '« Rose » seul s\'accorde, mais « rose bonbon » est une couleur faite de deux mots : elle reste invariable.'),
+    K('a7-inv-404', 4, T, 'Les deux inventrices aux cheveux', 'châtain', 'châtains', 'présentent leur robot.', '« Châtain » est un adjectif de couleur, pas un nom employé comme couleur : il s\'accorde avec « cheveux ».'),
     K('a7-inv-405', 4, T, 'Les ailes du prototype de l\'avion solaire sont', 'blanc', 'blanches', 'comme la neige.', 'Le chef est « les ailes », pas « prototype » ni « avion » : la couleur simple « blanc » devient blanches.'),
-    K('a7-inv-406', 4, T, 'À la fin du test, les voyants de la machine deviennent', 'rouge vif', 'rouge vif', '.', '« Rouge vif » est une couleur faite de deux mots : elle reste invariable, même avec « les voyants ».'),
+    K('a7-inv-406', 4, T, 'Les lampes de l\'atelier donnent des reflets', 'orangé', 'orangés', 'très doux.', '« Orange » reste invariable, mais « orangé » est un adjectif dérivé : il s\'accorde avec « des reflets », orangés.'),
     K('a7-inv-407', 4, T, 'La table et le tabouret de l\'atelier sont', 'gris', 'gris', 'et solides.', 'Une table et un tabouret : on accorde au masculin pluriel, et « gris » ne change pas, il finit déjà par s.'),
     K('a7-inv-408', 4, T, 'Ce soir, les guirlandes lumineuses de la fête de la science sont', 'violet', 'violettes', '.', '« Violet » s\'accorde avec « les guirlandes », féminin pluriel, loin devant : on double le t, violettes.'),
     K('a7-inv-409', 4, T, 'Mes deux cousines inventent des robots aux yeux', 'marron', 'marron', 'et rieurs.', '« Marron » vient du nom d\'un fruit : il ne s\'accorde pas avec « yeux », alors que « rieurs » s\'accorde.'),
@@ -167,7 +167,7 @@
     N('a8-inv-107', 1, T, 'La maquette du moulin compte', '220', 'deux cent vingt', 'petites planches.', '« Cent » est suivi de « vingt » : pas de s. « Vingt » n\'est pas multiplié : pas de s non plus.', ['deux cents vingt', 'deux cent vingts', 'deux cents vingts']),
     N('a8-inv-108', 1, T, 'Il y a', '90', 'quatre-vingt-dix', 'ampoules sur la grande guirlande.', '« Vingt » est suivi de « dix » : il ne termine pas le nombre, donc pas de s, quatre-vingt-dix.', ['quatre-vingts-dix', 'quatre-vingt-dixs', 'quatre-vingts dix']),
     N('a8-inv-109', 1, T, 'Le laboratoire commande', '101', 'cent un', 'tubes à essai.', '« Cent » n\'est pas multiplié : il ne prend pas de s. Après cent, on ne met pas « et » : cent un.', ['cents un', 'cent-et-un', 'cents-un']),
-    N('a8-inv-110', 1, T, 'La presse de Gutenberg a imprimé environ', '180', 'cent quatre-vingts', 'Bibles.', '« Vingt » est multiplié par quatre et termine le nombre : quatre-vingts. « Cent » seul ne prend pas de s.', ['cent quatre-vingt', 'cents quatre-vingts', 'cent quatres-vingts']),
+    N('a8-inv-110', 1, T, 'Le club a fabriqué', '200', 'deux cents', 'fusées en papier.', '« Cent » est multiplié par deux et termine le nombre : il prend un s, deux cents.', ['deux cent', 'deuxs cents', 'deux cens']),
 
     // Palier 2 : saisie, nombres simples avec vingt, cent et mille
     N('a8-inv-201', 2, T, 'Le salon des inventions reçoit', '700', 'sept cents', 'visiteurs chaque jour.', '« Cent » est multiplié par sept et termine le nombre : il prend un s, sept cents.'),
@@ -184,25 +184,25 @@
     // Palier 3 : saisie, nombres plus longs
     N('a8-inv-301', 3, T, 'Le robot jardinier arrose', '480', 'quatre cent quatre-vingts', 'fleurs chaque matin.', '« Cent » est suivi d\'autres nombres : pas de s. « Vingt », multiplié par quatre, termine le nombre : un s.'),
     N('a8-inv-302', 3, T, 'Mon livre sur les inventeurs a', '280', 'deux cent quatre-vingts', 'pages.', '« Cent » est suivi de quatre-vingts : pas de s. « Vingt » est multiplié et finit le nombre : quatre-vingts.'),
-    N('a8-inv-303', 3, T, 'L\'usine assemble', '900', 'neuf cents', 'vélos électriques par mois.', '« Cent » est multiplié par neuf et termine le nombre : il prend un s, neuf cents.'),
+    N('a8-inv-303', 3, T, 'L\'usine assemble', '1 500', 'mille cinq cents', 'vélos électriques par mois.', '« Mille » ne change jamais. « Cent » est multiplié par cinq et termine le nombre : cinq cents.'),
     N('a8-inv-304', 3, T, 'Le musée des inventions expose', '1 200', 'mille deux cents', 'objets anciens.', '« Mille » ne change jamais. « Cent » est multiplié par deux et termine le nombre : deux cents.'),
     N('a8-inv-305', 3, T, 'Pour la fête de la science, la ville installe', '71', 'soixante et onze', 'stands.', 'Pour 71, on écrit « soixante et onze », avec « et » et sans trait d\'union, comme vingt et un.'),
     N('a8-inv-306', 3, T, 'Le compteur de la machine indique', '803', 'huit cent trois', 'tours.', '« Cent » est multiplié par huit, mais il est suivi de « trois » : il ne prend pas de s.'),
-    N('a8-inv-307', 3, T, 'Le grand salon accueille', '5 000', 'cinq mille', 'élèves curieux.', '« Mille » ne prend jamais de s, même multiplié par cinq : on écrit cinq mille.'),
+    N('a8-inv-307', 3, T, 'Le grand salon accueille', '5 090', 'cinq mille quatre-vingt-dix', 'élèves curieux.', '« Mille » ne prend jamais de s. « Vingt » est suivi de « dix » : il ne termine pas le nombre, donc pas de s.'),
     N('a8-inv-308', 3, T, 'Ce vieux moulin à vent tourne depuis', '380', 'trois cent quatre-vingts', 'ans.', '« Cent » est suivi d\'autres nombres : pas de s. « Vingt » est multiplié par quatre et finit le nombre : un s.'),
     N('a8-inv-309', 3, T, 'Le robot du musée salue', '4 080', 'quatre mille quatre-vingts', 'visiteurs par semaine.', '« Mille » ne change pas. « Vingt » est multiplié par quatre et termine le nombre : quatre-vingts.'),
-    N('a8-inv-310', 3, T, 'Notre maquette de train a', '21', 'vingt et un', 'wagons.', 'Pour 21, on écrit « vingt et un » : avec « et », sans trait d\'union, et « vingt » ne prend pas de s.'),
+    N('a8-inv-310', 3, T, 'Notre maquette de train a', '321', 'trois cent vingt et un', 'rails.', '« Cent » est suivi d\'autres nombres : pas de s. Pour 21, on écrit « vingt et un », avec « et », sans trait d\'union.'),
 
     // Palier 4 : saisie, pièges (vingt et cent devant mille, grands nombres)
     N('a8-inv-401', 4, T, 'Cette usine fabrique', '80 000', 'quatre-vingt mille', 'ampoules par jour.', '« Vingt » est suivi de « mille » : il ne termine pas le nombre, donc pas de s. « Mille » reste invariable.'),
     N('a8-inv-402', 4, T, 'La grande imprimerie imprime', '480 000', 'quatre cent quatre-vingt mille', 'pages par jour.', 'Ni « cent » ni « vingt » ne terminent le nombre : « mille » les suit. Donc aucun s, et mille ne change pas.'),
     N('a8-inv-403', 4, T, 'Le laboratoire a reçu', '6 200', 'six mille deux cents', 'euros pour son projet.', '« Mille » ne prend jamais de s. « Cent » est multiplié par deux et termine le nombre : deux cents.'),
-    N('a8-inv-404', 4, T, 'Le grand livre des inventions compte', '1 280', 'mille deux cent quatre-vingts', 'pages illustrées.', '« Cent » est suivi d\'autres nombres : pas de s. « Vingt » est multiplié par quatre et finit le nombre : un s.'),
+    N('a8-inv-404', 4, T, 'Chaque année, les usines du monde produisent plus de', '80 000 000', 'quatre-vingts millions', 'de véhicules.', '« Million » est un nom, pas comme « mille » : il prend un s. Devant un nom, « quatre-vingts » garde son s.'),
     N('a8-inv-405', 4, T, 'La lumière parcourt environ', '300 000', 'trois cent mille', 'kilomètres par seconde.', '« Cent » est multiplié par trois, mais il est suivi de « mille » : il ne prend pas de s. Mille reste invariable.'),
     N('a8-inv-406', 4, T, 'Thomas Edison a obtenu', '1 093', 'mille quatre-vingt-treize', 'brevets aux États-Unis.', '« Mille » ne change pas. « Vingt » est suivi de « treize » : il ne termine pas le nombre, donc pas de s.'),
     N('a8-inv-407', 4, T, 'Le club a vendu', '2 080', 'deux mille quatre-vingts', 'billets pour la fête de la science.', '« Mille » ne prend jamais de s. « Vingt » est multiplié par quatre et termine le nombre : quatre-vingts.'),
     N('a8-inv-408', 4, T, 'La tour Eiffel est faite d\'environ', '18 000', 'dix-huit mille', 'pièces de fer.', '« Mille » ne prend jamais de s, même multiplié par dix-huit. Trait d\'union entre « dix » et « huit ».'),
     N('a8-inv-409', 4, T, 'La bibliothèque du laboratoire rassemble', '8 400', 'huit mille quatre cents', 'livres de sciences.', '« Mille » ne change jamais. « Cent » est multiplié par quatre et termine le nombre : quatre cents.'),
-    N('a8-inv-410', 4, T, 'Le robot de nettoyage a ramassé', '281', 'deux cent quatre-vingt-un', 'billes.', '« Cent » et « vingt » sont suivis d\'autres nombres : aucun s. Avec quatre-vingt-un, on ne met pas « et ».')
+    N('a8-inv-410', 4, T, 'Ouvre le grand livre des inventions à la page', '280', 'deux cent quatre-vingt', '.', 'Ici le nombre indique un rang (la deux cent quatre-vingtième page) : « cent » et « vingt » restent sans s.')
   ]);
 })();

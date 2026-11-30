@@ -9,8 +9,8 @@
   LettresBank.add('homo-5', [
     // Palier 1 : QCM ces / ses / c'est / s'est
     CS('h5-myt-101', 1, T, 'Hermès attache', 'ses', 'sandales ailées et son casque pour porter un message.', 'On dirait « sa sandale », comme « son casque » : les sandales sont à Hermès, ce sont les siennes. On écrit « ses ».'),
-    CS('h5-myt-102', 1, T, 'La déesse Isis déploie', 'ses', 'ailes et son voile pour protéger son fils Horus.', 'Au singulier, on dirait « son aile », comme « son voile » : ce sont les ailes d\'Isis. C\'est « ses ».'),
-    CS('h5-myt-103', 1, T, 'Le dieu Thor attelle', 'ses', 'deux chèvres à son char pour traverser le ciel.', 'On dirait « sa chèvre », comme « son char » : les chèvres sont à Thor, ce sont les siennes. On écrit « ses ».'),
+    CS('h5-myt-102', 1, T, 'La déesse Isis déploie', 'ses', 'ailes et son voile sur Horus.', 'Au singulier, on dirait « son aile », comme « son voile » : ce sont les ailes d\'Isis. C\'est « ses ».'),
+    CS('h5-myt-103', 1, T, 'Le dieu Thor attelle', 'ses', 'deux chèvres à son char.', 'On dirait « sa chèvre », comme « son char » : les chèvres sont à Thor, ce sont les siennes. On écrit « ses ».'),
     CS('h5-myt-104', 1, T, '', 'Ces', 'pommes d\'or que tu vois là viennent du jardin des Hespérides.', 'On montre les pommes du doigt, celles que tu vois là. Au singulier, on dirait « cette pomme » : c\'est « ces ».'),
     CS('h5-myt-105', 1, T, 'Au musée, admire', 'ces', 'statues-ci : elles représentent les neuf Muses.', 'On montre des statues précises, celles-ci. Au singulier, on dirait « cette statue-ci » : on écrit « ces ».'),
     CS('h5-myt-106', 1, T, 'Dans', 'ces', 'temples-là, les Égyptiens honoraient le dieu Râ.', 'On montre des temples précis, ceux-là. Au singulier, on dirait « ce temple-là » : c\'est donc « ces ».'),
@@ -24,24 +24,24 @@
     CE('h5-myt-202', 2, T, '', 'C\'est', 'sur le mont Olympe que vivent les dieux grecs.', 'On peut dire « cela est sur le mont Olympe que… » : ça marche, on écrit donc « c\'est ».'),
     CE('h5-myt-203', 2, T, 'Le trésor préféré de Thor,', 'c\'est', 'son marteau magique, Mjöllnir.', 'On peut dire « le trésor de Thor, cela est son marteau » : on le présente, donc « c\'est ».'),
     CE('h5-myt-204', 2, T, 'Le jour de sa naissance, le petit Hermès', 's\'est', 'glissé hors de son berceau.', 'Avec « je », on dirait « je me suis glissé » : c\'est le verbe « se glisser », donc « s\'est ».'),
-    CE('h5-myt-205', 2, T, 'Le phénix', 's\'est', 'envolé dans un éclat de lumière dorée.', 'C\'est le verbe « s\'envoler » : on dirait « je me suis envolé ». On écrit donc « s\'est ».'),
+    CE('h5-myt-205', 2, T, 'Au terme de sa longue vie, le phénix', 's\'est', 'envolé dans un éclat de lumière dorée.', 'C\'est le verbe « s\'envoler » : on dirait « je me suis envolé ». On écrit donc « s\'est ».'),
     CE('h5-myt-206', 2, T, 'Grâce à ses sandales ailées, Persée', 's\'est', 'élancé dans le ciel.', 'Avec « je », on dirait « je me suis élancé » : c\'est le verbe « s\'élancer », donc « s\'est ».'),
-    CE('h5-myt-207', 2, T, 'Le dieu Odin', 'sait', 'lire les runes, les lettres magiques du Nord.', 'On peut dire « Odin savait lire les runes » : c\'est le verbe savoir, donc « sait ».'),
-    CE('h5-myt-208', 2, T, 'Le centaure Chiron', 'sait', 'soigner les malades avec des plantes.', 'On peut dire « Chiron savait soigner les malades » : c\'est le verbe savoir, on écrit « sait ».'),
+    CE('h5-myt-207', 2, T, 'Le vieux dieu Odin', 'sait', 'déchiffrer les runes, les lettres magiques du Nord.', 'On peut dire « Odin savait déchiffrer les runes » : c\'est le verbe savoir, donc « sait ».'),
+    CE('h5-myt-208', 2, T, 'Le sage centaure Chiron', 'sait', 'soigner les blessures avec des plantes.', 'On peut dire « Chiron savait soigner les malades » : c\'est le verbe savoir, on écrit « sait ».'),
     CE('h5-myt-209', 2, T, 'Apollon joue de la lyre pour', 'ses', 'amies les Muses et pour sa sœur Artémis.', 'On dirait « son amie », comme « sa sœur » : ce sont les amies d\'Apollon, les siennes. On écrit « ses ».'),
     CE('h5-myt-210', 2, T, 'Odin voyage avec', 'ses', 'deux corbeaux et son cheval à huit pattes.', 'On dirait « son corbeau », comme « son cheval » : ce sont les corbeaux d\'Odin, les siens. C\'est « ses ».'),
 
     // Palier 3 : saisie, 5 ces / ses puis 5 c'est / s'est
-    CS('h5-myt-301', 3, T, 'Le dieu Thot, le scribe des dieux, range', 'ses', 'rouleaux et son calame.', 'On dirait « son rouleau », comme « son calame » : les rouleaux sont à Thot, les siens. On écrit « ses ».'),
-    CS('h5-myt-302', 3, T, 'Tu vois', 'ces', 'oiseaux-là ? Ce sont des chouettes, l\'animal d\'Athéna.', 'On montre les oiseaux du doigt, ceux-là. Au singulier, on dirait « cet oiseau-là » : c\'est « ces ».'),
-    CS('h5-myt-303', 3, T, 'Cette créature, moitié homme et moitié cheval,', 'c\'est', 'un centaure.', 'On peut dire « cela est un centaure » : on présente la créature, c\'est donc « c\'est ».'),
-    CS('h5-myt-304', 3, T, 'Ce matin, le dieu Râ', 's\'est', 'levé à l\'est dans sa barque dorée.', 'Avec « je », on dirait « je me suis levé » : c\'est le verbe « se lever », donc « s\'est ».'),
-    CS('h5-myt-305', 3, T, '', 'Ces', 'colonnes-ci appartenaient au temple de Zeus à Olympie.', 'On montre des colonnes précises, celles-ci. Au singulier, on dirait « cette colonne-ci » : c\'est « ces ».'),
-    CE('h5-myt-306', 3, T, 'Le pont arc-en-ciel des dieux nordiques,', 'c\'est', 'le Bifröst.', 'On peut dire « le pont des dieux, cela est le Bifröst » : on présente le pont, donc « c\'est ».'),
-    CE('h5-myt-307', 3, T, 'Au printemps, la déesse Déméter', 's\'est', 'réjouie du retour de sa fille.', 'C\'est le verbe « se réjouir » : avec « je », on dirait « je me suis réjoui ». On écrit « s\'est ».'),
-    CE('h5-myt-308', 3, T, 'La déesse Athéna', 'sait', 'tisser des étoffes merveilleuses.', 'On peut dire « Athéna savait tisser des étoffes » : c\'est le verbe savoir, donc « sait ».'),
-    CE('h5-myt-309', 3, T, 'Héphaïstos travaille dans sa forge avec', 'ses', 'marteaux et son enclume.', 'On dirait « son marteau », comme « son enclume » : ce sont les marteaux d\'Héphaïstos. On écrit « ses ».'),
-    CE('h5-myt-310', 3, T, '', 'C\'est', 'Prométhée qui, selon la légende, a offert le feu aux humains.', 'On peut dire « cela est Prométhée qui a offert le feu » : on présente le héros, donc « c\'est ».'),
+    CS('h5-myt-301', 3, T, 'Le dieu Thot, scribe infatigable des dieux, consigne dans', 'ses', 'rouleaux de papyrus le jugement des morts.', 'Le mot est loin de « Thot », mais au singulier on dirait « son rouleau » : les rouleaux sont à Thot, les siens. On écrit « ses ».'),
+    CS('h5-myt-302', 3, T, 'Tu aperçois, perchés sur les colonnes du temple,', 'ces', 'oiseaux aux grands yeux ronds ? Ce sont des chouettes, l\'animal d\'Athéna.', 'On montre les oiseaux qu\'on aperçoit. Au singulier, on dirait « cet oiseau » : ce ne sont pas « les siens ». C\'est « ces ».'),
+    CS('h5-myt-303', 3, T, 'Ce qu\'Ulysse redoute le plus en approchant de l\'île des sirènes,', 'c\'est', 'leur chant envoûtant.', 'Ce qui est redouté vient d\'abord, puis on le présente : « cela est leur chant ». On écrit « c\'est ».'),
+    CS('h5-myt-304', 3, T, 'Ce matin encore, après avoir vaincu durant la nuit le serpent Apophis, le dieu Râ', 's\'est', 'levé à l\'horizon dans sa barque dorée.', 'Le verbe arrive tard dans la phrase. Avec « je », on dirait « je me suis levé » : c\'est le verbe « se lever », donc « s\'est ».'),
+    CS('h5-myt-305', 3, T, '', 'Ces', 'colonnes gigantesques, aujourd\'hui couchées dans l\'herbe, soutenaient jadis le temple de Zeus à Olympie.', 'On désigne des colonnes précises, celles qu\'on voit dans l\'herbe. Au singulier, on dirait « cette colonne » : c\'est « ces ».'),
+    CE('h5-myt-306', 3, T, 'Ce que garde nuit et jour le dieu Heimdall,', 'c\'est', 'le Bifröst, le pont arc-en-ciel qui mène à Asgard.', 'Le sujet « Heimdall » est inversé, après le verbe « garde ». Puis on présente ce qu\'il garde : « cela est le Bifröst ». C\'est « c\'est ».'),
+    CE('h5-myt-307', 3, T, 'Lorsque sa fille Perséphone est remontée des Enfers, Déméter', 's\'est', 'réjouie, et la terre a refleuri.', '« Est remontée » n\'a pas de « se ». Ici, c\'est le verbe « se réjouir » : on dirait « je me suis réjoui ». On écrit « s\'est ».'),
+    CE('h5-myt-308', 3, T, 'Habile entre toutes, la tisseuse Arachné', 'sait', 'mêler sur sa toile des fils si fins qu\'elle ose défier Athéna.', 'On peut dire « Arachné savait mêler des fils » : c\'est le verbe savoir, donc « sait ».'),
+    CE('h5-myt-309', 3, T, 'Au fond de sa forge brûlante, Héphaïstos martèle sans relâche le bronze et polit', 'ses', 'chefs-d\'œuvre destinés aux dieux.', 'Au singulier, on dirait « son chef-d\'œuvre » : ce sont ceux d\'Héphaïstos, les siens. On écrit « ses ».'),
+    CE('h5-myt-310', 3, T, '', 'C\'est', 'à Prométhée, puni ensuite par Zeus, que les humains doivent, selon la légende, le don du feu.', 'On peut dire « cela est à Prométhée que les humains doivent le feu » : la phrase met le héros en valeur, donc « c\'est ».'),
 
     // Palier 4 : pièges
     CE('h5-myt-401', 4, T, 'C\'est jour de fête sur l\'Olympe : Héra', 's\'est', 'parée de ses plus beaux bijoux.', 'Le premier « c\'est » veut dire « cela est ». Le second vient de « se parer » (je me suis paré) : « s\'est ».'),
@@ -49,7 +49,7 @@
     CE('h5-myt-403', 4, T, 'Thor', 'sait', 'que c\'est son marteau qui fait gronder le tonnerre.', 'On peut dire « Thor savait que… » : c\'est le verbe savoir, donc « sait ». Plus loin, « c\'est » veut dire « cela est ».'),
     CS('h5-myt-404', 4, T, 'Ces colliers brillent : Freyja les range avec', 'ses', 'bijoux, dans son coffre d\'or.', '« Ces » montre les colliers. Ici, on dirait « son bijou », comme « son coffre » : ce sont ceux de Freyja, « ses ».'),
     CE('h5-myt-405', 4, T, '', 'C\'est', 'avec ses huit pattes que Sleipnir, le cheval d\'Odin, galope si vite.', 'On peut dire « cela est avec ses huit pattes que… » : c\'est « c\'est ». Plus loin, « ses pattes » sont à Sleipnir.'),
-    CS('h5-myt-406', 4, T, 'Le héros Jason, après un long voyage sur la mer,', 's\'est', 'emparé de la Toison d\'or.', 'Le verbe est loin de « Jason » : c\'est « s\'emparer » (je me suis emparé). On écrit donc « s\'est ».'),
+    CS('h5-myt-406', 4, T, 'Jason, que ses compagnons croyaient perdu à jamais,', 's\'est', 'emparé de la Toison d\'or.', '« Ses compagnons » sont ceux de Jason. Le verbe est loin, mais c\'est « s\'emparer » (je me suis emparé) : on écrit « s\'est ».'),
     CS('h5-myt-407', 4, T, 'Si les chats étaient respectés en Égypte,', 'c\'est', 'grâce à la déesse Bastet.', 'On peut dire « cela est grâce à la déesse Bastet » : la phrase donne une raison, donc « c\'est ».'),
     CE('h5-myt-408', 4, T, 'Hermès, le messager rapide aux sandales ailées,', 'sait', 'aussi jouer de la lyre.', 'Le verbe est loin d\'« Hermès » : on peut dire « Hermès savait jouer de la lyre ». C\'est le verbe savoir : « sait ».'),
     CS('h5-myt-409', 4, T, 'Le jour s\'est levé sur Delphes : admire', 'ces', 'colonnes-ci du temple d\'Apollon !', '« S\'est levé » vient de « se lever ». Ensuite, on montre les colonnes-ci : « cette colonne-ci », donc « ces ».'),
@@ -58,15 +58,15 @@
 
   LettresBank.add('homo-6', [
     // Palier 1 : QCM plus tôt / plutôt
-    PT('h6-myt-101', 1, T, 'Chaque matin, la déesse Aurore se lève une heure', 'plus tôt', 'que le soleil.', 'On peut dire « elle se lève plus tard que le soleil » : la phrase parle du moment, donc « plus tôt ».'),
-    PT('h6-myt-102', 1, T, 'Le jour de la grande fête, les dieux de l\'Olympe se réunissent', 'plus tôt', 'que d\'habitude.', 'On peut dire « ils se réunissent plus tard que d\'habitude » : on parle de l\'heure, donc « plus tôt ».'),
+    PT('h6-myt-101', 1, T, 'La déesse Aurore se lève', 'plus tôt', 'que le soleil.', 'On peut dire « elle se lève plus tard que le soleil » : la phrase parle du moment, donc « plus tôt ».'),
+    PT('h6-myt-102', 1, T, 'Les jours de fête, les dieux se réunissent', 'plus tôt', 'que d\'habitude.', 'On peut dire « ils se réunissent plus tard que d\'habitude » : on parle de l\'heure, donc « plus tôt ».'),
     PT('h6-myt-103', 1, T, 'En été, la barque du dieu Râ apparaît', 'plus tôt', 'dans le ciel.', 'On peut dire « elle apparaît plus tard dans le ciel » : c\'est le moment qui change, donc « plus tôt ».'),
     PT('h6-myt-104', 1, T, 'Ulysse aurait aimé retrouver Pénélope bien', 'plus tôt', '.', 'On peut dire « bien plus tard » : la phrase parle du temps du voyage, donc « plus tôt » en deux mots.'),
-    PT('h6-myt-105', 1, T, 'Pour arriver à temps au festin d\'Asgard, Thor part une heure', 'plus tôt', '.', 'On peut dire « une heure plus tard » : il s\'agit de l\'heure du départ, donc « plus tôt » en deux mots.'),
+    PT('h6-myt-105', 1, T, 'Pour le festin d\'Asgard, Thor part une heure', 'plus tôt', '.', 'On peut dire « une heure plus tard » : il s\'agit de l\'heure du départ, donc « plus tôt » en deux mots.'),
     PT('h6-myt-106', 1, T, 'Pour voyager, Hermès choisit', 'plutôt', 'ses sandales ailées qu\'un char.', 'Ici, cela veut dire « de préférence » : « Hermès choisit plus tard ses sandales » n\'a pas de sens. En un mot !'),
     PT('h6-myt-107', 1, T, 'Le dieu Pan est', 'plutôt', 'joyeux : il danse et joue de la flûte.', 'Cela veut dire « assez joyeux » : « Pan est plus tard joyeux » ne veut rien dire. On écrit « plutôt ».'),
-    PT('h6-myt-108', 1, T, 'Le phénix n\'est pas un oiseau ordinaire, c\'est', 'plutôt', 'un oiseau de feu.', 'Cela veut dire « il vaut mieux dire » : « c\'est plus tard un oiseau de feu » n\'a pas de sens. C\'est « plutôt ».'),
-    PT('h6-myt-109', 1, T, 'Dans les légendes nordiques, les nains sont', 'plutôt', 'doués pour forger des trésors.', 'Cela veut dire « assez doués » : on ne peut pas dire « plus tard doués ». On écrit « plutôt » en un mot.'),
+    PT('h6-myt-108', 1, T, 'Le phénix est un oiseau', 'plutôt', 'rare.', 'Cela veut dire « assez rare » : « un oiseau plus tard rare » n\'a pas de sens. C\'est « plutôt ».'),
+    PT('h6-myt-109', 1, T, 'Les nains sont', 'plutôt', 'doués pour forger des trésors.', 'Cela veut dire « assez doués » : on ne peut pas dire « plus tard doués ». On écrit « plutôt » en un mot.'),
     PT('h6-myt-110', 1, T, 'Le lutin des contes du Nord est', 'plutôt', 'farceur, mais très gentil.', 'Cela veut dire « assez farceur » : « le lutin est plus tard farceur » n\'a pas de sens. On écrit « plutôt ».'),
 
     // Palier 2 : saisie quand / quant / qu'en
@@ -74,36 +74,36 @@
     QQ('h6-myt-202', 2, T, 'Les arbres se couvrent de fleurs', 'quand', 'Perséphone revient auprès de sa mère.', 'On peut dire « lorsque Perséphone revient » : c\'est le moment où les arbres fleurissent. On écrit « quand ».'),
     QQ('h6-myt-203', 2, T, 'Les Égyptiens se demandaient', 'quand', 'le Nil allait monter.', 'La question cachée est « à quel moment le Nil va-t-il monter ? » : on parle du temps, donc « quand ».'),
     QQ('h6-myt-204', 2, T, '', 'Quand', 'Thor lance son marteau, celui-ci revient toujours dans sa main.', 'On peut dire « lorsque Thor lance son marteau » : ça marche, c\'est donc « quand ».'),
-    QQ('h6-myt-205', 2, T, 'Le ciel s\'illumine', 'quand', 'le dieu Hélios conduit son char doré.', 'On peut dire « lorsque le dieu Hélios conduit son char » : on parle du moment, donc « quand ».'),
-    QQ('h6-myt-206', 2, T, '', 'Quant', 'à Poséidon, il règne sur les océans avec son trident.', 'Le mot est suivi de « à » : on veut dire « pour ce qui est de Poséidon ». On écrit « quant » avec un t.'),
+    QQ('h6-myt-205', 2, T, 'Le ciel tout entier s\'illumine', 'quand', 'le dieu Hélios conduit son char doré à travers les nuages.', 'On peut dire « lorsque le dieu Hélios conduit son char » : on parle du moment, donc « quand ».'),
+    QQ('h6-myt-206', 2, T, '', 'Quant', 'au dieu Poséidon, frère de Zeus, il règne sur les océans avec son trident.', 'Le mot est suivi de « au » (à + le) : on veut dire « pour ce qui est de Poséidon ». On écrit « quant » avec un t.'),
     QQ('h6-myt-207', 2, T, 'Zeus lance la foudre ;', 'quant', 'à Hermès, il porte les messages des dieux.', '« Lorsque à Hermès » ne veut rien dire. Le mot est suivi de « à » : « pour ce qui est d\'Hermès ». C\'est « quant ».'),
     QQ('h6-myt-208', 2, T, 'Thor adore les festins, mais', 'quant', 'à Odin, il cherche surtout la sagesse.', 'Le mot est suivi de « à » : on veut dire « pour ce qui est d\'Odin ». On écrit « quant », avec un t.'),
     QQ('h6-myt-209', 2, T, '', 'Qu\'en', 'penses-tu : Pégase est-il le plus beau des chevaux ?', 'On peut dire « que penses-tu de cela ? » : c\'est « que » + « en », donc « qu\'en ».'),
     QQ('h6-myt-210', 2, T, 'Selon la légende, le phénix ne renaît', 'qu\'en', 'sortant de ses propres cendres.', 'On peut dire « il ne renaît que en sortant de ses cendres » : c\'est « que » + « en », donc « qu\'en ».'),
 
     // Palier 3 : saisie, 5 plus tôt / plutôt puis 5 quand / quant / qu'en
-    PT('h6-myt-301', 3, T, 'Hermès est rentré sur l\'Olympe une heure', 'plus tôt', 'que les autres dieux.', 'On peut dire « une heure plus tard que les autres dieux » : on parle du moment, donc « plus tôt ».'),
-    PT('h6-myt-302', 3, T, 'En hiver, Déméter attend sa fille Perséphone : elle voudrait la revoir', 'plus tôt', '.', 'On peut dire « elle voudrait la revoir plus tard » : la phrase parle du temps, donc « plus tôt ».'),
-    PT('h6-myt-303', 3, T, 'Le dieu Pan vit', 'plutôt', 'dans les forêts que dans les palais.', 'Cela veut dire « de préférence » : « Pan vit plus tard dans les forêts » n\'a pas de sens. C\'est « plutôt ».'),
-    PT('h6-myt-304', 3, T, 'La licorne est', 'plutôt', 'timide : elle se cache au fond des bois.', 'Cela veut dire « assez timide » : « la licorne est plus tard timide » ne veut rien dire. On écrit « plutôt ».'),
-    PT('h6-myt-305', 3, T, 'Pour voir passer le char du soleil, lève-toi un peu', 'plus tôt', 'demain matin.', 'On peut dire « lève-toi un peu plus tard » : on parle de l\'heure du réveil, donc « plus tôt ».'),
-    QQ('h6-myt-306', 3, T, '', 'Quand', 'Pégase frappe le sol de son sabot, une source jaillit.', 'On peut dire « lorsque Pégase frappe le sol » : c\'est le moment où la source jaillit, donc « quand ».'),
-    QQ('h6-myt-307', 3, T, 'Les Vikings racontaient que le tonnerre gronde', 'quand', 'Thor traverse le ciel sur son char.', 'On peut dire « lorsque Thor traverse le ciel » : ça marche, on écrit donc « quand ».'),
-    QQ('h6-myt-308', 3, T, '', 'Quant', 'aux Muses, ce sont neuf sœurs qui aiment les arts.', 'Le mot est suivi de « aux » : on veut dire « pour ce qui est des Muses ». On écrit « quant ».'),
-    QQ('h6-myt-309', 3, T, 'Freyja voyage sur un char tiré par des chats ;', 'quant', 'à Thor, des chèvres tirent le sien.', 'Le mot est suivi de « à » : on veut dire « pour ce qui est de Thor ». On écrit « quant », avec un t.'),
-    QQ('h6-myt-310', 3, T, 'Voici l\'histoire de la licorne :', 'qu\'en', 'retiens-tu ?', 'On peut dire « que retiens-tu de cela ? » : c\'est « que » + « en », donc « qu\'en ».'),
+    PT('h6-myt-301', 3, T, 'Pour échapper au Cyclope, Ulysse et ses compagnons doivent quitter la caverne le', 'plus tôt', 'possible.', 'Dans « le plus tôt possible », on peut dire « le plus tard possible » : on parle du moment, donc « plus tôt », en deux mots.'),
+    PT('h6-myt-302', 3, T, 'Privée de sa fille pendant tout l\'hiver, Déméter aurait voulu que Perséphone remonte des Enfers bien', 'plus tôt', '.', 'On peut dire « bien plus tard » : la phrase parle du moment du retour, donc « plus tôt ».'),
+    PT('h6-myt-303', 3, T, 'Pour sortir du Labyrinthe, Thésée se fie', 'plutôt', 'au fil d\'Ariane qu\'à sa propre mémoire.', 'Cela veut dire « de préférence » : « se fie plus tard au fil » n\'a pas de sens. C\'est « plutôt ».'),
+    PT('h6-myt-304', 3, T, 'La licorne, que les chasseurs n\'ont jamais pu capturer, est', 'plutôt', 'farouche.', 'Le mot est loin de « licorne » ; il veut dire « assez farouche », c\'est-à-dire sauvage et craintive. On écrit « plutôt ».'),
+    PT('h6-myt-305', 3, T, 'Pour admirer le char d\'Hélios surgir de l\'horizon, il faudra te lever bien', 'plus tôt', 'que d\'ordinaire.', '« D\'ordinaire » veut dire « d\'habitude ». On peut dire « plus tard que d\'ordinaire » : on parle de l\'heure, donc « plus tôt ».'),
+    QQ('h6-myt-306', 3, T, '', 'Quand', ', d\'un coup de sabot, Pégase frappe le rocher de l\'Hélicon, une source jaillit aussitôt.', 'Une incise sépare le mot du sujet, mais on peut dire « lorsque Pégase frappe le rocher » : c\'est « quand ».'),
+    QQ('h6-myt-307', 3, T, 'Personne, parmi les mortels, ne sait', 'quand', 'Thor traversera de nouveau le ciel sur son char grondant.', 'La question cachée est « à quel moment Thor traversera-t-il le ciel ? » : on parle du temps, donc « quand ».'),
+    QQ('h6-myt-308', 3, T, 'Apollon dirige le chœur ;', 'quant', 'aux neuf Muses, filles de Zeus et de Mnémosyne, elles veillent chacune sur un art.', 'Le mot est suivi de « aux » (à + les) : on veut dire « pour ce qui est des Muses ». On écrit « quant ».'),
+    QQ('h6-myt-309', 3, T, 'Freyja voyage sur un char tiré par des chats ;', 'quant', 'au char de Thor, ce sont deux boucs qui le tirent.', 'Le mot est suivi de « au » (à + le) : on veut dire « pour ce qui est du char de Thor ». On écrit « quant », avec un t.'),
+    QQ('h6-myt-310', 3, T, 'Les Grecs racontaient bien des choses sur le phénix ; mais', 'qu\'en', 'savaient-ils vraiment ?', 'Le sujet « ils » est inversé. On peut dire « que savaient-ils de cela ? » : c\'est « que » + « en », donc « qu\'en ».'),
 
     // Palier 4 : pièges
     QQ('h6-myt-401', 4, T, 'Quand Apollon chante, les Muses dansent ;', 'quant', 'à Pan, il joue de la flûte.', 'Le premier « quand » veut dire « lorsque ». Le second est suivi de « à » : « pour ce qui est de Pan ». C\'est « quant ».'),
     PT('h6-myt-402', 4, T, '', 'Plutôt', 'que de marcher, Hermès vole grâce à ses sandales ailées.', 'Cela veut dire « au lieu de » : « plus tard que de marcher » n\'a pas de sens. On écrit « plutôt » en un mot.'),
     PT('h6-myt-403', 4, T, 'En hiver, quand la nuit tombe', 'plus tôt', ', les Vikings racontent les légendes d\'Odin.', '« Quand » veut dire « lorsque ». On peut dire « la nuit tombe plus tard » : on parle du moment, donc « plus tôt ».'),
     QQ('h6-myt-404', 4, T, 'Ulysse a choisi de rentrer chez lui plutôt que de rester avec Calypso :', 'qu\'en', 'dis-tu ?', '« Plutôt » veut dire « au lieu de ». Ensuite, « que dis-tu de cela ? » : c\'est « que » + « en », donc « qu\'en ».'),
-    QQ('h6-myt-405', 4, T, 'Les nymphes, qui aiment tant les sources et les fleurs, chantent', 'quand', 'le printemps arrive.', 'Le mot est loin des « nymphes », mais on peut dire « lorsque le printemps arrive » : c\'est « quand ».'),
+    QQ('h6-myt-405', 4, T, 'Quant aux nymphes des sources, on raconte qu\'elles ne chantent que', 'quand', 'le printemps revient.', 'Après « que », on peut dire « que lorsque le printemps revient » : c\'est « quand ». Ce n\'est pas « qu\'en » : « que en le printemps » n\'a pas de sens.'),
     PT('h6-myt-406', 4, T, 'Le dieu Pan est', 'plutôt', 'joueur, quand il ne fait pas la sieste à midi.', 'Cela veut dire « assez joueur » : « Pan est plus tard joueur » n\'a pas de sens. Plus loin, « quand » veut dire « lorsque ».'),
     QQ('h6-myt-407', 4, T, 'Héra demande à Iris', 'quand', 'elle partira sur l\'arc-en-ciel.', 'La question cachée est « à quel moment partira-t-elle ? » : on parle du temps, c\'est donc « quand ».'),
     PT('h6-myt-408', 4, T, 'Quant à Bellérophon, il voyageait', 'plutôt', 'à dos de Pégase qu\'à pied.', '« Quant à » veut dire « pour ce qui est de ». Ici, le mot veut dire « de préférence » : c\'est « plutôt ».'),
     QQ('h6-myt-409', 4, T, 'Ce n\'est', 'qu\'en', 'été que la barque de Râ reste le plus longtemps dans le ciel.', 'On peut dire « ce n\'est que en été » : c\'est « que » + « en », donc « qu\'en ». Ce n\'est ni « quand » ni « quant ».'),
-    PT('h6-myt-410', 4, T, 'Le dieu Thot, qui sait tant de choses, est', 'plutôt', 'calme et patient.', 'Le mot est loin de « Thot », mais il veut dire « assez calme » : « plus tard calme » n\'a pas de sens. C\'est « plutôt ».')
+    PT('h6-myt-410', 4, T, 'Ce matin-là, Hélios a lancé son char', 'plutôt', 'tard, et les dieux s\'en sont étonnés.', 'La phrase parle de l\'heure, mais le mot veut dire « assez tard » : « plus tôt tard » n\'a pas de sens. On écrit « plutôt ».')
   ]);
 
   LettresBank.add('homo-7', [
@@ -132,15 +132,15 @@
     QE('h7-myt-210', 2, T, 'La licorne est si discrète', 'qu\'elle', 'se montre rarement aux humains.', 'On peut dire « si discret qu\'il se montre rarement » : c\'est « que » + « elle », donc « qu\'elle ».'),
 
     // Palier 3 : saisie, 5 tout / tous puis 5 quel / qu'elle
-    TT('h7-myt-301', 3, T, 'Le dieu Hermès court plus vite que', 'tous', 'les autres dieux.', '« Les autres dieux » est masculin pluriel, avec « les » devant : on écrit « tous », avec un s.'),
-    TT('h7-myt-302', 3, T, 'Le corps de la déesse Nout recouvre', 'toute', 'la terre, comme un ciel étoilé.', '« La terre » est un nom féminin singulier : on écrit « toute la terre », avec un e.'),
-    TT('h7-myt-303', 3, T, 'Le dieu Pan veille sur', 'tous', 'les bergers et leurs troupeaux.', '« Les bergers » est un nom masculin pluriel : on écrit « tous les bergers », avec un s.'),
-    TT('h7-myt-304', 3, T, 'Avec sa lyre, Orphée charme', 'toutes', 'les créatures de la forêt.', '« Les créatures » est un nom féminin pluriel : on écrit « toutes », avec -es.'),
+    TT('h7-myt-301', 3, T, 'Les géants de glace menaçaient Asgard : Thor les a', 'tous', 'repoussés à grands coups de marteau.', 'Le nom est plus tôt : « les », ce sont « les géants », masculin pluriel. On écrit « tous », avec un s.'),
+    TT('h7-myt-302', 3, T, 'Arquée comme une voûte étoilée, la déesse Nout recouvre de son corps', 'toute', 'l\'étendue de la terre.', 'L\'apostrophe cache le genre : on dit « une étendue », nom féminin singulier. On écrit « toute l\'étendue ».'),
+    TT('h7-myt-303', 3, T, 'Le dieu Pan protège', 'tous', 'ceux qui gardent leurs troupeaux dans les collines d\'Arcadie.', '« Ceux » désigne des bergers : c\'est un masculin pluriel. On écrit « tous ceux », avec un s.'),
+    TT('h7-myt-304', 3, T, 'Les sirènes, à en croire Homère, attiraient par leur chant', 'toutes', 'les embarcations qui passaient près de leur île.', 'Le mot va avec « les embarcations », c\'est-à-dire les bateaux : un nom féminin pluriel. On écrit « toutes ».'),
     TT('h7-myt-305', 3, T, 'Le grand frêne Yggdrasil porte', 'tout', 'l\'univers des Vikings dans ses branches.', '« L\'univers » est un nom masculin singulier : on écrit « tout l\'univers », sans s.'),
-    QE('h7-myt-306', 3, T, '', 'Quelle', 'merveille, ce palais doré des dieux d\'Asgard !', 'On s\'exclame sur « merveille », un nom féminin singulier : on écrit « quelle », avec -le.'),
-    QE('h7-myt-307', 3, T, 'Dis-moi', 'quel', 'animal accompagne la déesse Athéna.', '« Animal » est un nom masculin singulier : on écrit « quel », sans e. Réponse : la chouette !'),
+    QE('h7-myt-306', 3, T, '', 'Quelle', 'splendeur que ce Valhalla, le palais aux boucliers d\'or où Odin accueille les héros !', 'On s\'exclame sur « splendeur », un nom féminin singulier (une splendeur) : on écrit « quelle », avec -le.'),
+    QE('h7-myt-307', 3, T, 'Dis-moi', 'quel', 'est l\'animal qui accompagne la déesse Athéna.', 'Le nom vient après le verbe « est » : c\'est « l\'animal », masculin singulier. On écrit « quel », sans e. Réponse : la chouette !'),
     QE('h7-myt-308', 3, T, 'Déméter sourit dès', 'qu\'elle', 'retrouve sa fille au printemps.', 'On peut dire « il sourit dès qu\'il retrouve » : le test marche, c\'est « que » + « elle », « qu\'elle ».'),
-    QE('h7-myt-309', 3, T, '', 'Quelles', 'couleurs magnifiques sur l\'arc-en-ciel d\'Iris !', 'On s\'exclame sur « couleurs », un nom féminin pluriel : on écrit « quelles », avec -les et un s.'),
+    QE('h7-myt-309', 3, T, '', 'Quelles', 'nuances éclatantes déploie, après l\'orage, l\'écharpe de la messagère Iris !', 'Le sujet « l\'écharpe » est inversé, à la fin. Le mot va avec « nuances », féminin pluriel : on écrit « quelles ».'),
     QE('h7-myt-310', 3, T, 'Sais-tu sous', 'quelle', 'forme on représente la déesse Bastet ?', '« Forme » est un nom féminin singulier, et « sous qu\'il forme » n\'a pas de sens : on écrit « quelle ».'),
 
     // Palier 4 : pièges
@@ -148,8 +148,8 @@
     TT('h7-myt-402', 4, T, 'Toute la famille des dieux se réunit sur l\'Olympe', 'tous', 'les jours.', '« Toute la famille » est féminin singulier. Mais « les jours » est masculin pluriel : on écrit « tous ».'),
     QE('h7-myt-403', 4, T, 'Tous les Grecs connaissent Athéna : ils savent', 'qu\'elle', 'aime la sagesse.', '« Tous » va avec « les Grecs ». Ici, on peut dire « ils savent qu\'il aime » : c\'est « que » + « elle ».'),
     TT('h7-myt-404', 4, T, 'Isis, la grande déesse au trône sur la tête, est aimée de', 'tout', 'le peuple égyptien.', 'Le mot est loin d\'« Isis », qui est féminin. Il va avec « le peuple », masculin singulier : « tout ».'),
-    QE('h7-myt-405', 4, T, '', 'Quel', 'trésor les nains ont-ils forgé pour Thor ? Son marteau !', '« Trésor » est un nom masculin singulier, même si on parle des nains : on écrit « quel », sans e.'),
-    TT('h7-myt-406', 4, T, 'Quelle joie : Perséphone revient et fait fleurir', 'toutes', 'les prairies.', '« Quelle joie » s\'exclame. Ici, « les prairies » est un nom féminin pluriel : on écrit « toutes ».'),
+    QE('h7-myt-405', 4, T, '', 'Quelle', 'que soit la tempête, Poséidon sait la calmer d\'un coup de trident.', '« Quelle que soit » s\'accorde avec le nom « la tempête », féminin singulier. « Qu\'il que soit » n\'a pas de sens : ce n\'est pas « qu\'elle ».'),
+    TT('h7-myt-406', 4, T, 'Quand Perséphone remonte des Enfers, Déméter,', 'tout', 'heureuse, fait refleurir les prairies.', 'Ici, le mot veut dire « tout à fait ». Devant un adjectif féminin qui commence par une voyelle ou un h muet, il ne change pas : « tout heureuse ».'),
     QE('h7-myt-407', 4, T, 'Toutes les déesses admirent Freyja, car on raconte', 'qu\'elle', 'possède un collier merveilleux.', '« Toutes » va avec « les déesses ». Ici, on peut dire « qu\'il possède » : c\'est « que » + « elle ».'),
     TT('h7-myt-408', 4, T, 'Le dieu Hapi, qui fait monter les eaux du Nil, nourrit', 'toute', 'l\'Égypte.', 'Le mot est loin de « Hapi », qui est masculin. Il va avec « l\'Égypte », un nom féminin : « toute ».'),
     QE('h7-myt-409', 4, T, 'Regarde cette chouette : sais-tu à', 'quelle', 'déesse elle appartient ?', 'Le mot va avec « déesse », féminin singulier. Même si « elle » suit, « à qu\'il déesse » n\'a pas de sens : « quelle ».'),
@@ -161,7 +161,7 @@
     PP('h8-myt-101', 1, T, 'Le phénix', 'peut', 'renaître de ses cendres.', 'On peut dire « le phénix pouvait renaître » : c\'est le verbe pouvoir, donc « peut ».'),
     PP('h8-myt-102', 1, T, 'Grâce à ses sandales ailées, Hermès', 'peut', 'voler au-dessus des mers.', 'On peut dire « Hermès pouvait voler » : c\'est le verbe pouvoir avec « il », donc « peut ».'),
     PP('h8-myt-103', 1, T, 'Le dieu Thor', 'peut', 'faire gronder le tonnerre avec son marteau.', 'On peut dire « Thor pouvait faire gronder le tonnerre » : c\'est le verbe pouvoir, donc « peut ».'),
-    PP('h8-myt-104', 1, T, 'Depuis son trône, Odin', 'peut', 'voir ce qui se passe dans tous les mondes.', 'On peut dire « Odin pouvait voir » : c\'est le verbe pouvoir avec « il », on écrit « peut ».'),
+    PP('h8-myt-104', 1, T, 'Depuis son trône, Odin', 'peut', 'voir tous les mondes.', 'On peut dire « Odin pouvait voir » : c\'est le verbe pouvoir avec « il », on écrit « peut ».'),
     PP('h8-myt-105', 1, T, 'Le dieu Pan dort un', 'peu', 'chaque jour à midi.', '« Pan dort un pouvait » n\'a pas de sens. Ici, le mot veut dire « pas beaucoup » : on écrit « peu ».'),
     PP('h8-myt-106', 1, T, 'Les licornes se montrent très', 'peu', 'aux humains.', 'On ne peut pas dire « très pouvait ». Le mot veut dire « pas beaucoup » : on écrit « peu ».'),
     PP('h8-myt-107', 1, T, 'Les nains des légendes parlent', 'peu', ', mais ils forgent des trésors merveilleux.', '« Ils parlent pouvait » ne veut rien dire. Ici, le mot veut dire « pas beaucoup » : c\'est « peu ».'),
@@ -182,16 +182,16 @@
     NY('h8-myt-210', 2, T, 'Il', 'n\'y', 'a pas de dieu plus rapide qu\'Hermès sur l\'Olympe.', '« Il y a » devient « il n\'y a pas » à la forme négative : c\'est « ne » + « y », donc « n\'y ».'),
 
     // Palier 3 : saisie, 5 peu / peut / peux puis 5 ni / n'y
-    PP('h8-myt-301', 3, T, 'La déesse Iris', 'peut', 'traverser le ciel sur un arc-en-ciel.', 'On peut dire « Iris pouvait traverser le ciel » : c\'est le verbe pouvoir, donc « peut ».'),
-    PP('h8-myt-302', 3, T, 'Tu', 'peux', 'reconnaître Poséidon à son grand trident.', 'On peut dire « tu pouvais reconnaître » : c\'est le verbe pouvoir avec « tu », donc « peux ».'),
+    PP('h8-myt-301', 3, T, 'Messagère des dieux, la déesse Iris, en déployant son arc-en-ciel,', 'peut', 'relier en un instant le ciel et la terre.', 'Le verbe est loin de « Iris », mais on peut dire « Iris pouvait relier le ciel et la terre » : c\'est le verbe pouvoir, donc « peut ».'),
+    PP('h8-myt-302', 3, T, 'Sur ce vase grec,', 'peux', '-tu reconnaître Poséidon à son trident ?', 'Le sujet « tu » est placé après le verbe. On peut dire « pouvais-tu reconnaître » : c\'est le verbe pouvoir avec « tu », donc « peux ».'),
     PP('h8-myt-303', 3, T, 'L\'Égypte reçoit', 'peu', 'de pluie : c\'est le dieu Hapi qui fait monter le Nil.', '« L\'Égypte reçoit pouvait de pluie » n\'a pas de sens. Le mot veut dire « pas beaucoup » : c\'est « peu ».'),
-    PP('h8-myt-304', 3, T, 'Avec cet alphabet, je', 'peux', 'écrire mon prénom en runes, comme les Vikings.', 'On peut dire « je pouvais écrire » : c\'est le verbe pouvoir, et avec « je », on écrit « peux ».'),
-    PP('h8-myt-305', 3, T, 'Les dieux grecs boivent un', 'peu', 'de nectar à chaque festin.', '« Un pouvait de nectar » ne veut rien dire. Ici, le mot veut dire « une petite quantité » : c\'est « peu ».'),
+    PP('h8-myt-304', 3, T, 'Graver mon prénom en runes, comme les Vikings ? Bien sûr, je le', 'peux', '!', 'Le pronom « le » s\'intercale et le verbe finit la phrase. On peut dire « je le pouvais » : c\'est le verbe pouvoir avec « je », donc « peux ».'),
+    PP('h8-myt-305', 3, T, 'L\'ambroisie est un mets si rare que bien', 'peu', 'de mortels ont pu y goûter.', '« Bien pouvait de mortels » ne veut rien dire. Le mot veut dire « pas beaucoup » : c\'est « peu ». Plus loin, « pu » vient de pouvoir.'),
     NY('h8-myt-306', 3, T, 'Ce n\'est', 'ni', 'Zeus ni Héra qui porte les messages : c\'est Hermès.', 'Le mot relie deux dieux qu\'on écarte, Zeus et Héra. On ne peut pas ajouter « là » : c\'est « ni ».'),
     NY('h8-myt-307', 3, T, 'L\'île d\'Ithaque est loin, mais Ulysse', 'n\'y', 'renonce pas.', 'On peut dire « Ulysse ne renonce pas à cela » : c\'est « ne » + « y », donc « n\'y ».'),
-    NY('h8-myt-308', 3, T, 'Le Bifröst mène à Asgard, mais les géants', 'n\'y', 'passent pas.', 'On peut dire « les géants ne passent pas là » : c\'est « ne » + « y », on écrit « n\'y ».'),
+    NY('h8-myt-308', 3, T, 'Heimdall garde le pont du Bifröst avec tant de vigilance que jamais les géants', 'n\'y', 'posent le pied.', 'Il n\'y a pas de « pas », mais « jamais ». On peut dire « les géants ne posent jamais le pied là » : c\'est « ne » + « y », donc « n\'y ».'),
     NY('h8-myt-309', 3, T, 'Le dieu Thot, scribe parfait, n\'oublie', 'ni', 'un mot ni une date.', 'Le mot relie deux choses, un mot et une date. « N\'oublie là un mot » n\'a pas de sens : c\'est « ni ».'),
-    NY('h8-myt-310', 3, T, 'Je', 'n\'y', 'arrive pas : comment Hermès fait-il pour voler si vite ?', 'On peut dire « je n\'arrive pas à cela » : c\'est « ne » + « y », donc « n\'y ».'),
+    NY('h8-myt-310', 3, T, 'Suivre Hermès à la course ? Inutile d\'essayer : personne', 'n\'y', 'parvient.', 'Avec « personne », la phrase est négative. On peut dire « personne ne parvient à cela » : c\'est « ne » + « y », donc « n\'y ».'),
 
     // Palier 4 : pièges
     NY('h8-myt-401', 4, T, 'Sur l\'Olympe, il', 'n\'y', 'a ni pluie ni neige, raconte Homère.', '« Il y a » devient « il n\'y a » à la forme négative : c\'est « n\'y ». Puis « ni pluie ni neige » refuse deux choses.'),
@@ -201,8 +201,8 @@
     PP('h8-myt-405', 4, T, 'Toi qui aimes tant les légendes nordiques, tu', 'peux', 'lire l\'histoire de Thor.', 'Le mot est loin de « toi », mais il va avec « tu » : on dirait « tu pouvais lire ». C\'est « peux ».'),
     NY('h8-myt-406', 4, T, 'Ni le froid ni la nuit n\'arrêtent Odin : il', 'n\'y', 'fait même pas attention.', '« Ni le froid ni la nuit » relie deux choses. Ici, on peut dire « il ne fait pas attention à cela » : « n\'y ».'),
     PP('h8-myt-407', 4, T, 'Le dieu Râ, qui traverse le ciel dans sa barque dorée,', 'peut', 'éclairer toute la Terre.', 'Le mot est loin de « Râ », mais on peut dire « Râ pouvait éclairer » : c\'est le verbe pouvoir, « peut ».'),
-    NY('h8-myt-408', 4, T, 'Je ne connais', 'ni', 'Isis ni Horus : peux-tu m\'en parler ?', 'Le mot relie deux dieux qu\'on écarte, Isis et Horus. On ne peut pas ajouter « là » : c\'est « ni ».'),
-    PP('h8-myt-409', 4, T, 'Il y a', 'peu', 'de chevaux ailés dans les légendes, mais Pégase est le plus célèbre.', '« Il y a pouvait de chevaux » n\'a pas de sens. Le mot veut dire « pas beaucoup » : on écrit « peu ».'),
+    NY('h8-myt-408', 4, T, 'Pégase traverse les mers sans voile', 'ni', 'rame.', 'Il n\'y a pas de « ne », mais « sans » écarte deux choses : la voile et la rame. On ne peut pas dire « là » : c\'est « ni ».'),
+    PP('h8-myt-409', 4, T, '', 'Peu', 'importe la distance : avec ses sandales ailées, Hermès arrive toujours à temps.', '« Peu importe » est une expression : elle veut dire « cela compte peu ». « Pouvait importe » n\'a pas de sens : on écrit « peu ».'),
     NY('h8-myt-410', 4, T, 'Peu de gens ont vu un phénix, et moi, je', 'n\'y', 'crois qu\'à moitié.', '« Peu » veut dire « pas beaucoup ». Ici, on peut dire « je ne crois à cela qu\'à moitié » : c\'est « n\'y ».')
   ]);
 })();

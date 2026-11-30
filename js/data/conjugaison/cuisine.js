@@ -17,15 +17,15 @@
     P('c1-cui-107', 1, T, 'Regarde : les pâtissiers', 'décorer', 'décorent', 'les éclairs avec un glaçage au chocolat.', '« Regarde » montre que l\'action se passe maintenant. Le sujet « les pâtissiers » est pluriel : terminaison -ent.', ['décore', 'décores', 'décorons']),
     P('c1-cui-108', 1, T, 'Chaque dimanche, ma tante', 'cuisiner', 'cuisine', 'un couscous aux légumes pour la famille.', '« Chaque dimanche » indique une habitude au présent. Avec « ma tante » (elle), la terminaison est -e.', ['cuisines', 'cuisinent', 'cuisinez']),
     P('c1-cui-109', 1, T, 'En ce moment, tu', 'remuer', 'remues', 'la pâte à crêpes avec un fouet.', 'Au présent, avec « tu », on garde le radical « remu- » et on ajoute -es : tu remues.', ['remue', 'remuent', 'remus']),
-    P('c1-cui-110', 1, T, 'Maintenant, assis dans l\'herbe, nous', 'partager', 'partageons', 'les sandwichs et les tomates cerises.', 'Avec « nous », le présent prend -ons ; après le g, on garde un e pour le son [j] : nous partageons.', ['partagons', 'partageont', 'partage']),
+    P('c1-cui-110', 1, T, 'En ce moment, au jardin, nous', 'partager', 'partageons', 'les sandwichs et les tomates.', 'Avec « nous », le présent prend -ons ; après le g, on garde un e pour le son [j] : nous partageons.', ['partagons', 'partageont', 'partage']),
 
     // Palier 2 : saisie, verbes en -er et verbes comme « finir »
     P('c1-cui-201', 2, T, 'En ce moment, le pâtissier', 'remplir', 'remplit', 'des choux avec de la crème à la vanille.', '« En ce moment » indique le présent. « Remplir » se conjugue comme « finir » : avec « il », on écrit -it.'),
     P('c1-cui-202', 2, T, 'Aujourd\'hui, nous', 'garnir', 'garnissons', 'les tartelettes de framboises fraîches.', '« Garnir » est du 2e groupe, comme « finir » : avec « nous », on ajoute -iss- puis -ons.'),
     P('c1-cui-203', 2, T, 'En ce moment, les pêches', 'mûrir', 'mûrissent', 'doucement dans la corbeille de fruits.', 'Le sujet « les pêches » est au pluriel. « Mûrir » fait comme « finir » : la terminaison est -issent.'),
-    P('c1-cui-204', 2, T, 'Regarde, je', 'laver', 'lave', 'les fraises avant de les équeuter.', '« Regarde » montre que l\'action se passe maintenant. Avec « je », un verbe en -er prend -e, sans s : je lave.'),
+    P('c1-cui-204', 2, T, 'Avant de les équeuter, chaque fois, je', 'laver', 'lave', 'soigneusement les fraises du jardin.', 'C\'est une habitude au présent. « Équeuter » est à l\'infinitif après « de » ; avec « je », « laver » prend -e, sans s : je lave.'),
     P('c1-cui-205', 2, T, 'Chaque semaine, vous', 'choisir', 'choisissez', 'vos fruits au marché, et vous aimez ce moment.', '« Vous aimez », au présent, montre le présent. « Choisir » est comme « finir » : vous choisissez.'),
-    P('c1-cui-206', 2, T, 'Le four est chaud : tu', 'glisser', 'glisses', 'le plat de lasagnes à l\'intérieur.', '« Le four est chaud » montre le présent. Avec « tu », un verbe en -er se termine par -es : tu glisses.'),
+    P('c1-cui-206', 2, T, 'Le four est enfin chaud : avec précaution, tu', 'glisser', 'glisses', 'le lourd plat de lasagnes à l\'intérieur.', '« Le four est chaud » montre le présent. Avec « tu », un verbe en -er se termine par -es : tu glisses.'),
     P('c1-cui-207', 2, T, 'À feu doux, les oignons', 'blondir', 'blondissent', 'pendant que nous parlons.', '« Pendant que nous parlons » indique le présent. Avec « les oignons » (ils), « blondir » fait -issent.'),
     P('c1-cui-208', 2, T, 'En ce moment, ma sœur et moi', 'verser', 'versons', 'la pâte dans les moules à muffins.', '« Ma sœur et moi », c\'est « nous » : au présent, un verbe en -er prend la terminaison -ons.'),
     P('c1-cui-209', 2, T, 'Avant de cuire les pâtes, papa', 'saler', 'sale', 'toujours l\'eau qui bout.', 'Le verbe « bout » est au présent, donc « saler » aussi. Avec « papa » (il), la terminaison est -e.'),
@@ -52,7 +52,7 @@
     P('c1-cui-406', 4, T, 'Depuis que nous habitons en ville, mes grands-parents nous', 'envoyer', 'envoient', 'des pots de confiture d\'abricot.', '« Nous habitons » est au présent. Le sujet est « mes grands-parents » (ils), pas « nous » : ils envoient.'),
     P('c1-cui-407', 4, T, 'Aujourd\'hui, vous', 'faire', 'faites', 'des madeleines toutes dorées.', 'Avec « vous », « faire » est irrégulier au présent : on écrit « vous faites », jamais « vous faisez ».'),
     P('c1-cui-408', 4, T, 'À la fin du repas, vous', 'dire', 'dites', 'toujours merci au chef, et il vous sourit.', '« Il vous sourit », au présent, montre le présent. « Dire » est irrégulier : on écrit « vous dites », jamais « disez ».'),
-    P('c1-cui-409', 4, T, 'Aujourd\'hui, c\'est samedi : mes parents', 'aller', 'vont', 'au marché acheter des fruits de saison.', '« C\'est samedi » montre le présent. Avec « mes parents » (ils), « aller » devient « ils vont » : le radical change.'),
+    P('c1-cui-409', 4, T, 'Le marché couvert, où', 'aller', 'vont', 'flâner mes parents chaque samedi, sent bon les fraises.', 'Le sujet est placé après le verbe : qui va flâner ? « Mes parents » (ils). Au présent, « aller » change de radical : ils vont.'),
     P('c1-cui-410', 4, T, 'Si tu veux, je', 'pouvoir', 'peux', 't\'aider à rouler les sushis.', '« Si tu veux » indique le présent. Avec « je », « pouvoir » fait « je peux », avec un x à la fin.')
   ]);
 
@@ -65,7 +65,7 @@
     I('c2-cui-105', 1, T, 'Quand tu étais petite, tu', 'adorer', 'adorais', 'les tartines de beurre et de miel.', '« Quand tu étais petite » indique un passé qui durait : l\'imparfait. Avec « tu », la terminaison est -ais.', ['adorait', 'adores', 'adoreras']),
     I('c2-cui-106', 1, T, 'À cette époque, vous', 'déguster', 'dégustiez', 'des gaufres chaque dimanche au marché.', '« À cette époque » indique une habitude passée : l\'imparfait. Avec « vous », la terminaison est -iez.', ['dégustez', 'dégustions', 'dégusterez']),
     I('c2-cui-107', 1, T, 'Il y a cent ans, on', 'conserver', 'conservait', 'les légumes dans une cave fraîche.', '« Il y a cent ans » montre une habitude passée : l\'imparfait. Avec « on », comme avec « il », c\'est -ait.', ['conservais', 'conserve', 'conservera']),
-    I('c2-cui-108', 1, T, 'Quand nous étions petits, mon frère et moi', 'aider', 'aidions', 'papa à préparer la pâte à pizza.', '« Mon frère et moi », c\'est « nous ». « Quand nous étions petits » appelle l\'imparfait : -ions.', ['aidons', 'aidiez', 'aiderons']),
+    I('c2-cui-108', 1, T, 'Autrefois, nous', 'aider', 'aidions', 'papa à préparer la pâte à pizza.', '« Autrefois » indique une habitude passée : l\'imparfait. Avec « nous », la terminaison est -ions.', ['aidons', 'aidiez', 'aiderons']),
     I('c2-cui-109', 1, T, 'Autrefois, les marchands d\'épices', 'transporter', 'transportaient', 'le poivre sur de grands voiliers.', '« Autrefois » indique un passé qui durait : l\'imparfait. Avec « les marchands » (ils), c\'est -aient.', ['transportait', 'transportent', 'transporteront']),
     I('c2-cui-110', 1, T, 'Quand il était enfant, mon oncle', 'grignoter', 'grignotait', 'des radis en rentrant du potager.', '« Quand il était enfant » indique une habitude passée : l\'imparfait. Avec « mon oncle » (il) : -ait.', ['grignotais', 'grignote', 'grignotera']),
 
@@ -99,25 +99,25 @@
     I('c2-cui-403', 4, T, 'À cette époque, vous nous', 'apporter', 'apportiez', 'des paniers de figues fraîches.', 'Le sujet est « vous » ; « nous » reçoit les figues. Imparfait avec « vous » : la terminaison est -iez.'),
     I('c2-cui-404', 4, T, 'Quand nous allions camper, vous', 'griller', 'grilliez', 'des épis de maïs sur le barbecue.', '« Nous allions » montre l\'imparfait, mais le sujet de « griller » est « vous » : la terminaison est -iez.'),
     I('c2-cui-405', 4, T, 'Autrefois, chaque dimanche, la famille entière', 'déjeuner', 'déjeunait', 'chez mon arrière-grand-mère.', '« Chaque dimanche, autrefois » montre une habitude passée. « La famille » est au singulier : -ait.'),
-    I('c2-cui-406', 4, T, 'Quand tu étais petit, avec ton père, tu', 'pétrir', 'pétrissais', 'la pâte des brioches.', 'Habitude passée : l\'imparfait. « Pétrir » garde -iss- (nous pétrissons) et prend -ais avec « tu ».'),
+    I('c2-cui-406', 4, T, 'Quand tu étais petit, c\'était toi qui', 'pétrir', 'pétrissais', 'la pâte des brioches avec ton père.', '« Qui » reprend « toi » : le verbe est à la 2e personne, pas « il ». Imparfait de « pétrir » : -iss- puis -ais, tu pétrissais.'),
     I('c2-cui-407', 4, T, 'Chaque hiver, autrefois, mes parents et moi', 'préparer', 'préparions', 'une grande soupe au potiron.', '« Mes parents et moi », c\'est « nous ». Habitude passée, donc imparfait : la terminaison est -ions.'),
     I('c2-cui-408', 4, T, 'À cette époque, les marchands qui rentraient de la ville', 'vendre', 'vendaient', 'les derniers fruits à petit prix.', 'Qui vendait ? « Les marchands », pas « la ville » : au pluriel, l\'imparfait se termine par -aient.'),
     I('c2-cui-409', 4, T, 'Il y a longtemps, en Italie, ma grand-mère et toi', 'rouler', 'rouliez', 'les raviolis à la main.', '« Ma grand-mère et toi », c\'est « vous ». « Il y a longtemps » appelle l\'imparfait : -iez.'),
-    I('c2-cui-410', 4, T, 'Quand il était apprenti, le chef', 'éplucher', 'épluchait', 'des kilos de pommes de terre chaque matin.', '« Quand il était apprenti » montre une habitude passée : l\'imparfait. Avec « le chef » (il), c\'est -ait.')
+    I('c2-cui-410', 4, T, 'Autrefois, les pommes de terre de la cantine, c\'était le jeune apprenti qui les', 'éplucher', 'épluchait', 'chaque matin.', '« Les » est complément, pas sujet : « qui » reprend « le jeune apprenti », au singulier. Imparfait : -ait.')
   ]);
 
   LettresBank.add('conj-3', [
     // Palier 1 : QCM, verbes en -er
     F('c3-cui-101', 1, T, 'Demain, quand tu rentreras, je', 'cuisiner', 'cuisinerai', 'un gratin de courgettes.', '« Quand tu rentreras » est au futur, donc « cuisiner » aussi : on garde l\'infinitif et on ajoute -ai avec « je ».', ['cuisinerais', 'cuisine', 'cuisinera']),
-    F('c3-cui-102', 1, T, 'Quand il fera beau, l\'été prochain, nous', 'planter', 'planterons', 'des tomates cerises sur le balcon.', '« Quand il fera beau » est au futur, donc « planter » aussi : l\'infinitif suivi de -ons avec « nous ».', ['planterions', 'plantons', 'planterez']),
+    F('c3-cui-102', 1, T, 'L\'été prochain, nous', 'planter', 'planterons', 'des tomates sur le balcon.', '« L\'été prochain » annonce le futur : l\'infinitif « planter » suivi de -ons avec « nous ».', ['planterions', 'plantons', 'planterez']),
     F('c3-cui-103', 1, T, 'Quand tu viendras chez nous, tu', 'goûter', 'goûteras', 'la tarte aux mirabelles de Mamie.', '« Quand tu viendras » est au futur, donc « goûter » aussi : l\'infinitif suivi de -as avec « tu ».', ['goûterais', 'goûtes', 'goûtera']),
     F('c3-cui-104', 1, T, 'Lorsque la table sera prête, les invités', 'arriver', 'arriveront', 'pour le grand repas.', '« Sera » est au futur, donc « arriver » aussi. Avec « les invités » (ils), on ajoute -ont à l\'infinitif.', ['arriveraient', 'arrivent', 'arrivera']),
-    F('c3-cui-105', 1, T, 'Dès que la crème sera prise, vous', 'décorer', 'décorerez', 'la pièce montée avec des fleurs en sucre.', '« Dès que la crème sera prise » est au futur, donc « décorer » aussi : l\'infinitif suivi de -ez avec « vous ».', ['décoreriez', 'décorez', 'décorerons']),
-    F('c3-cui-106', 1, T, 'Demain, dès qu\'il se lèvera, le boulanger', 'façonner', 'façonnera', 'des croissants pour la fête de l\'école.', '« Dès qu\'il se lèvera » est au futur, donc « façonner » aussi. Avec « le boulanger » (il), on ajoute -a.', ['façonnerait', 'façonne', 'façonneras']),
+    F('c3-cui-105', 1, T, 'Demain, vous', 'décorer', 'décorerez', 'la pièce montée avec des fleurs en sucre.', '« Demain » annonce le futur : l\'infinitif « décorer » suivi de -ez avec « vous ».', ['décoreriez', 'décorez', 'décorerons']),
+    F('c3-cui-106', 1, T, 'Demain, le boulanger', 'façonner', 'façonnera', 'des croissants pour la fête de l\'école.', '« Demain » annonce le futur. Avec « le boulanger » (il), on ajoute -a.', ['façonnerait', 'façonne', 'façonneras']),
     F('c3-cui-107', 1, T, 'Quand nous fêterons la fin de l\'année, j\'', 'apporter', 'apporterai', 'un gâteau pour la classe.', '« Quand nous fêterons » est au futur, donc « apporter » aussi : l\'infinitif suivi de -ai avec « je ».', ['apporterais', 'apporte', 'apportera']),
     F('c3-cui-108', 1, T, 'Quand tu seras grand, tu', 'inventer', 'inventeras', 'des desserts incroyables.', '« Quand tu seras grand » annonce le futur : l\'infinitif « inventer » suivi de -as avec « tu ».', ['inventerais', 'inventes', 'inventera']),
-    F('c3-cui-109', 1, T, 'Quand les vacances commenceront, mes cousins', 'organiser', 'organiseront', 'un grand pique-nique au bord du lac.', '« Commenceront » est au futur, donc « organiser » aussi. Avec « mes cousins » (ils), on ajoute -ont.', ['organiseraient', 'organisent', 'organisera']),
-    F('c3-cui-110', 1, T, 'Quand Noël arrivera, Mamie et moi', 'confectionner', 'confectionnerons', 'des sablés à la cannelle.', '« Mamie et moi », c\'est « nous ». « Arrivera » est au futur, donc l\'infinitif suivi de -ons.', ['confectionnerions', 'confectionnons', 'confectionnerez']),
+    F('c3-cui-109', 1, T, 'Cet été, mes cousins', 'organiser', 'organiseront', 'un pique-nique au bord du lac.', '« Cet été » annonce ici le futur. Avec « mes cousins » (ils), on ajoute -ont.', ['organiseraient', 'organisent', 'organisera']),
+    F('c3-cui-110', 1, T, 'Au prochain Noël, nous', 'confectionner', 'confectionnerons', 'des sablés à la cannelle.', '« Au prochain Noël » annonce le futur : l\'infinitif « confectionner » suivi de -ons avec « nous ».', ['confectionnerions', 'confectionnons', 'confectionnerez']),
 
     // Palier 2 : saisie, 2e groupe, verbes en -re, verbes en -ier et -ouer
     F('c3-cui-201', 2, T, 'Demain, quand il sortira du four, le pain', 'refroidir', 'refroidira', 'sur la grille avant d\'être coupé.', '« Quand il sortira du four » est au futur, donc « refroidir » aussi : on ajoute -a, il refroidira.'),
@@ -144,13 +144,13 @@
     F('c3-cui-310', 3, T, 'La semaine prochaine, quand elle sera en Provence, Mamie nous', 'envoyer', 'enverra', 'un colis de calissons.', 'Le sujet est « Mamie », pas « nous ». « Quand elle sera » est au futur : « envoyer » devient enverr-, puis -a.'),
 
     // Palier 4 : saisie, pièges (-rai ou -rais, sujet éloigné, nous et vous)
-    F('c3-cui-401', 4, T, 'Demain, quand Mamie arrivera, j\'', 'éplucher', 'éplucherai', 'les pommes pour la compote.', '« Quand Mamie arrivera » annonce un futur certain : avec « je », le futur se termine par -rai, sans s.'),
+    F('c3-cui-401', 4, T, 'Demain matin, avant l\'arrivée de Mamie, j\'', 'acheter', 'achèterai', 'des pommes pour la compote.', 'Au futur, « acheter » prend un accent grave : j\'achèterai. Avec « je », on écrit -rai, sans s (-rais serait le conditionnel).'),
     F('c3-cui-402', 4, T, 'Quand je serai grand, j\'', 'ouvrir', 'ouvrirai', 'une boulangerie près de la mer.', '« Quand je serai grand » annonce le futur : avec « je », on écrit -rai, sans s (-rais serait le conditionnel).'),
     F('c3-cui-403', 4, T, 'L\'an prochain, quand ma tante viendra, j\'', 'apprendre', 'apprendrai', 'à faire des nems avec elle.', '« Quand ma tante viendra » est au futur. Le e de « apprendre » tombe, et avec « je » on écrit -rai, sans s.'),
     F('c3-cui-404', 4, T, 'Quand l\'été arrivera, les cerises de notre vieux cerisier', 'remplir', 'rempliront', 'des paniers entiers.', 'Le sujet « les cerises » est loin du verbe. « Quand l\'été arrivera » annonce le futur : remplir + -ont.'),
     F('c3-cui-405', 4, T, 'Demain, quand nous viendrons chez vous, vous nous', 'montrer', 'montrerez', 'comment plier des raviolis chinois.', 'Le sujet est « vous » ; « nous » reçoit l\'explication. « Quand nous viendrons » est au futur : -ez.'),
     F('c3-cui-406', 4, T, 'Dès que nous aurons les épices, toi et moi', 'préparer', 'préparerons', 'un tajine aux légumes.', '« Toi et moi », c\'est « nous ». « Dès que nous aurons » annonce le futur : l\'infinitif « préparer » suivi de -ons.'),
-    F('c3-cui-407', 4, T, 'Au prochain marché, quand j\'arriverai devant le primeur, je', 'choisir', 'choisirai', 'les plus belles pêches.', '« Quand j\'arriverai » annonce le futur. Avec « je », le futur se termine par -rai, sans s : je choisirai.'),
+    F('c3-cui-407', 4, T, 'Ce soir, après le repas, c\'est moi qui', 'nettoyer', 'nettoierai', 'la grande marmite, promis !', '« Qui » reprend « moi » : c\'est la 1re personne. Au futur, les verbes en -oyer changent le y en i : je nettoierai.'),
     F('c3-cui-408', 4, T, 'Demain, quand le goûter sera servi, ton frère et toi', 'partager', 'partagerez', 'une grande galette.', '« Ton frère et toi », c\'est « vous ». « Quand le goûter sera servi » annonce le futur : -ez.'),
     F('c3-cui-409', 4, T, 'L\'hiver prochain, les marrons que nous ramasserons', 'sentir', 'sentiront', 'bon dans la maison.', 'Qui sentira bon ? « Les marrons », pas « nous » : au futur et au pluriel, sentir + -ont.'),
     F('c3-cui-410', 4, T, 'Après-demain, quand le réveil sonnera, je', 'courir', 'courrai', 'à la boulangerie dès son ouverture.', '« Quand le réveil sonnera » annonce le futur. « Courir » prend deux r, et -ai sans s : je courrai.')
@@ -170,39 +170,39 @@
     E('c4-cui-110', 1, T, 'Le boulanger a', 'saupoudrer', 'saupoudré', 'les beignets de sucre glace.', 'Après « a » (avoir), on met le participe passé : on dirait « a vendu », donc -é : il a saupoudré.', ['saupoudrer', 'saupoudrait', 'saupoudrez']),
 
     // Palier 2 : saisie, -er ou -é
-    E('c4-cui-201', 2, T, 'Ce soir, nous allons', 'dîner', 'dîner', 'dans un restaurant italien.', 'Après « allons » (aller), le verbe reste à l\'infinitif : on dirait « allons vendre », c\'est -er.'),
-    E('c4-cui-202', 2, T, 'Ma cousine a', 'fabriquer', 'fabriqué', 'des sucettes au caramel.', 'Après « a » (avoir), c\'est le participe passé : on dirait « a vendu », donc -é : elle a fabriqué.'),
-    E('c4-cui-203', 2, T, 'J\'ai', 'mélanger', 'mélangé', 'le chocolat fondu et le beurre.', 'Après « ai » (avoir), c\'est le participe passé : on dirait « j\'ai vendu », donc -é : j\'ai mélangé.'),
-    E('c4-cui-204', 2, T, 'Tu dois', 'laver', 'laver', 'les fraises avant de les équeuter.', 'Après « dois » (devoir), le verbe reste à l\'infinitif : on dirait « tu dois vendre », c\'est -er.'),
+    E('c4-cui-201', 2, T, 'Ce soir, nous allons enfin', 'dîner', 'dîner', 'dans le restaurant italien du quartier.', '« Enfin » se glisse après « allons » (aller), mais le verbe reste à l\'infinitif : on dirait « allons enfin vendre », c\'est -er.'),
+    E('c4-cui-202', 2, T, 'Pour la kermesse, ma cousine a patiemment', 'fabriquer', 'fabriqué', 'des sucettes au caramel.', '« Patiemment » se glisse après « a » (avoir), mais c\'est le participe passé : on dirait « a patiemment vendu », donc -é.'),
+    E('c4-cui-203', 2, T, 'Dans un grand bol, j\'ai doucement', 'mélanger', 'mélangé', 'le chocolat fondu et le beurre.', '« Doucement » se glisse après « ai » (avoir), mais c\'est le participe passé : on dirait « j\'ai doucement vendu », donc -é.'),
+    E('c4-cui-204', 2, T, 'Avant de les équeuter, tu dois toujours', 'laver', 'laver', 'les fraises du jardin.', '« Toujours » se glisse après « dois » (devoir), mais le verbe reste à l\'infinitif : on dirait « tu dois toujours vendre », c\'est -er.'),
     E('c4-cui-205', 2, T, 'Les enfants ont', 'savourer', 'savouré', 'les beignets de la fête foraine.', 'Après « ont » (avoir), c\'est le participe passé : on dirait « ont vendu », donc -é : ils ont savouré.'),
-    E('c4-cui-206', 2, T, 'Nous voulons', 'tester', 'tester', 'la nouvelle recette de cookies.', 'Après « voulons » (vouloir), le verbe reste à l\'infinitif : on dirait « voulons vendre », c\'est -er.'),
+    E('c4-cui-206', 2, T, 'Ce week-end, nous voulons absolument', 'tester', 'tester', 'la nouvelle recette de cookies.', '« Absolument » se glisse après « voulons » (vouloir), mais le verbe reste à l\'infinitif : on dirait « voulons vendre », c\'est -er.'),
     E('c4-cui-207', 2, T, 'Mamie m\'apprend à', 'rouler', 'rouler', 'des feuilles de vigne farcies.', 'Après la préposition « à », le verbe reste à l\'infinitif : on dirait « à vendre », c\'est -er.'),
-    E('c4-cui-208', 2, T, 'Hier, le pâtissier a', 'glacer', 'glacé', 'un grand gâteau au citron.', 'Après « a » (avoir), c\'est le participe passé : on dirait « a vendu », donc -é : il a glacé.'),
+    E('c4-cui-208', 2, T, 'Hier, pour la fête, le pâtissier a soigneusement', 'glacer', 'glacé', 'un grand gâteau au citron.', '« Soigneusement » se glisse après « a » (avoir), mais c\'est le participe passé : on dirait « a soigneusement vendu », donc -é.'),
     E('c4-cui-209', 2, T, 'Vous avez', 'ajouter', 'ajouté', 'une pincée de cannelle dans la compote.', 'Après « avez » (avoir), c\'est le participe passé, même avec « vous » : on dirait « avez vendu », donc -é.'),
     E('c4-cui-210', 2, T, 'Le serveur vient d\'', 'apporter', 'apporter', 'les crêpes au chocolat.', 'Après la préposition « de » (ici « d\' »), le verbe reste à l\'infinitif : on dirait « vient de vendre », c\'est -er.'),
 
     // Palier 3 : saisie, -er, -é ou -ez
-    E('c4-cui-301', 3, T, 'Maintenant, vous', 'couper', 'coupez', 'le concombre en fines rondelles.', '« Maintenant » montre le présent. Avec « vous », la terminaison est -ez : on dirait « vous prenez », donc vous coupez.'),
-    E('c4-cui-302', 3, T, 'Le marchand a', 'peser', 'pesé', 'les cerises sur sa vieille balance.', 'Après « a » (avoir), c\'est le participe passé : on dirait « a vendu », donc -é : il a pesé.'),
-    E('c4-cui-303', 3, T, 'Nous aimons', 'cuisiner', 'cuisiner', 'avec les légumes du jardin.', 'Après « aimons » (aimer), le verbe reste à l\'infinitif : on dirait « aimons vendre », c\'est -er.'),
+    E('c4-cui-301', 3, T, 'Pendant que je prépare la sauce, ton frère et vous', 'couper', 'coupez', 'le concombre en fines rondelles.', '« Ton frère et vous », c\'est « vous ». Au présent, avec « vous », c\'est -ez : on dirait « vous prenez », donc vous coupez.'),
+    E('c4-cui-302', 3, T, 'Le marchand de fruits a, comme chaque matin,', 'peser', 'pesé', 'les cerises sur sa vieille balance.', '« Comme chaque matin » sépare « a » (avoir) du verbe, mais c\'est bien le participe passé : on dirait « a vendu », donc -é.'),
+    E('c4-cui-303', 3, T, 'Le dimanche, mes parents et moi aimons beaucoup', 'cuisiner', 'cuisiner', 'les légumes du jardin.', '« Mes parents et moi », c\'est « nous » : « aimons » est conjugué, et le verbe qui le suit reste à l\'infinitif. On dirait « aimons vendre », c\'est -er.'),
     E('c4-cui-304', 3, T, 'Depuis que vous habitez en ville, est-ce que vous', 'goûter', 'goûtez', 'souvent des plats d\'autres pays ?', '« Vous habitez » est au présent : avec « vous », c\'est -ez. On dirait « vous prenez », donc vous goûtez.'),
-    E('c4-cui-305', 3, T, 'Ce matin, elle a', 'griller', 'grillé', 'des tranches de pain pour le petit déjeuner.', 'Après « a » (avoir), c\'est le participe passé : on dirait « a vendu », donc -é : elle a grillé.'),
+    E('c4-cui-305', 3, T, 'Ce matin, avant de partir, elle a', 'griller', 'grillé', 'des tranches de pain pour toute la famille.', '« Partir » est à l\'infinitif après « de », mais « griller » suit « a » (avoir) : c\'est le participe passé, on dirait « a vendu », donc -é.'),
     E('c4-cui-306', 3, T, 'Vous pouvez', 'verser', 'verser', 'le lait petit à petit.', 'Après « pouvez », le second verbe reste à l\'infinitif, même avec « vous » : on dirait « vendre », c\'est -er.'),
-    E('c4-cui-307', 3, T, 'Tu as', 'trouver', 'trouvé', 'une recette de pain d\'épices.', 'Après « as » (avoir), c\'est le participe passé : on dirait « tu as vendu », donc -é : tu as trouvé.'),
+    E('c4-cui-307', 3, T, 'Dans le grenier de Mamie, tu as enfin', 'trouver', 'trouvé', 'sa vieille recette de pain d\'épices.', '« Enfin » se glisse après « as » (avoir), mais c\'est le participe passé : on dirait « tu as enfin vendu », donc -é.'),
     E('c4-cui-308', 3, T, 'En ce moment, chaque soir, vous', 'arroser', 'arrosez', 'les tomates du potager.', '« En ce moment » montre le présent. Avec « vous », on écrit -ez : on dirait « vous prenez », donc vous arrosez.'),
-    E('c4-cui-309', 3, T, 'Pour', 'décorer', 'décorer', 'la bûche, Lina utilise des meringues.', 'Après la préposition « pour », le verbe reste à l\'infinitif : on dirait « pour vendre », c\'est -er.'),
+    E('c4-cui-309', 3, T, 'Lina a acheté des meringues pour', 'décorer', 'décorer', 'la bûche de Noël.', 'Le verbe ne suit pas « a » mais la préposition « pour » : il reste à l\'infinitif, on dirait « pour vendre », c\'est -er.'),
     E('c4-cui-310', 3, T, 'Vous avez', 'préparer', 'préparé', 'un délicieux curry de légumes.', 'Après « avez » (avoir), c\'est le participe passé, même avec « vous » : on dirait « avez vendu », donc -é.'),
 
     // Palier 4 : saisie, les quatre formes et des pièges
-    E('c4-cui-401', 4, T, 'Autrefois, au marché, la fermière', 'proposer', 'proposait', 'des œufs frais et du fromage.', '« Autrefois » indique l\'imparfait : on dirait « elle vendait », donc -ait : elle proposait.'),
-    E('c4-cui-402', 4, T, 'Il faut', 'tamiser', 'tamiser', 'la farine pour éviter les grumeaux.', 'Après « il faut », le verbe reste à l\'infinitif : on dirait « il faut vendre », c\'est -er.'),
+    E('c4-cui-401', 4, T, 'Autrefois, chaque soir, la boulangère nous', 'donner', 'donnait', 'les croissants qui restaient.', '« Nous » n\'est pas le sujet : c\'est « la boulangère » qui donnait. Imparfait au singulier : on dirait « elle vendait », donc -ait.'),
+    E('c4-cui-402', 4, T, 'Pour éviter les grumeaux, les apprentis ont dû', 'tamiser', 'tamiser', 'la farine deux fois.', 'Le participe passé, c\'est « dû » (devoir) ; le verbe qui suit reste à l\'infinitif : on dirait « ont dû vendre », c\'est -er.'),
     E('c4-cui-403', 4, T, 'Noé reprend une part de tarte sans', 'hésiter', 'hésiter', '.', 'Après la préposition « sans », le verbe reste à l\'infinitif : on dirait « sans vendre », c\'est -er.'),
     E('c4-cui-404', 4, T, 'Ma sœur veut aller', 'chercher', 'chercher', 'des brioches à la boulangerie.', 'Deux verbes suivent « veut » : « aller » puis « chercher », tous deux à l\'infinitif. On dirait « aller vendre ».'),
     E('c4-cui-405', 4, T, 'Le dimanche, vous', 'mitonner', 'mitonnez', 'un pot-au-feu, et la famille se régale.', '« La famille se régale » est au présent : avec « vous », c\'est -ez. On dirait « vous prenez », donc vous mitonnez.'),
     E('c4-cui-406', 4, T, 'Lina sort le fouet pour bien', 'mélanger', 'mélanger', 'les blancs et le sucre.', 'La préposition « pour » est séparée du verbe par « bien », mais le verbe reste à l\'infinitif : -er.'),
-    E('c4-cui-407', 4, T, 'Quand j\'étais petite, j\'', 'adorer', 'adorais', 'la soupe de Mamie.', '« Quand j\'étais petite » indique l\'imparfait. Avec « je », c\'est -ais : on dirait « je vendais ».'),
+    E('c4-cui-407', 4, T, 'Ce soir, c\'est vous qui', 'cuisiner', 'cuisinez', 'le dîner, et nous mettons la table.', '« Qui » reprend « vous » : le verbe s\'accorde avec « vous ». On dirait « c\'est vous qui prenez », donc -ez.'),
     E('c4-cui-408', 4, T, 'Le pâtissier a longuement', 'fouetter', 'fouetté', 'la crème.', '« Longuement » se glisse entre « a » et le verbe, mais c\'est le participe passé : on dirait « a vendu », -é.'),
     E('c4-cui-409', 4, T, 'Avant de servir le plat, le chef a', 'parsemer', 'parsemé', 'des herbes fraîches sur le dessus.', 'Après « a » (avoir), c\'est le participe passé, malgré « de servir » avant : on dirait « a vendu », -é.'),
-    E('c4-cui-410', 4, T, 'À cette époque, les marchands de fruits', 'installer', 'installaient', 'des étals colorés dès l\'aube.', '« À cette époque » indique l\'imparfait. Avec « les marchands » (ils), c\'est -aient : ils vendaient.')
+    E('c4-cui-410', 4, T, 'Autrefois, les étals du marché, c\'était le vieux primeur qui les', 'installer', 'installait', 'dès l\'aube.', '« Les » est complément ; « qui » reprend « le vieux primeur », au singulier. « C\'était » indique l\'imparfait : on dirait « il vendait », -ait.')
   ]);
 })();

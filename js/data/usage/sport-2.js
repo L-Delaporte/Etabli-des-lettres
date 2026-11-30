@@ -8,7 +8,7 @@
 
   LettresBank.add('us-5', [
     // Palier 1 : QCM, le son « s » ou « z » s'entend bien dans la phrase
-    S('u5-spo-101', 1, T, 'Sur la piste, Léa court', '…ent', 'cent', 'mètres sans s\'arrêter.', 'Ici, c\'est le nombre 100. Le c fait « s » devant e, i, y : cent. Le mot « sent » vient du verbe sentir.', ['sent', 'ssent', 'çent']),
+    S('u5-spo-101', 1, T, 'Le samedi, ma sœur va au cours de', 'dan…e', 'danse', '.', 'Après une consonne comme le n, un seul s suffit pour faire « s » : la danse, comme une course.', ['dansse', 'dance', 'dançe']),
     S('u5-spo-102', 1, T, 'Les patineurs aiment', 'gli…er', 'glisser', 'sur la glace de la patinoire.', 'On entend « s » entre deux voyelles : il faut deux s. Avec un seul s, on lirait « gli-zer ».', ['gliser', 'glicer', 'gliçer']),
     S('u5-spo-103', 1, T, 'Le petit', 'gar…on', 'garçon', 'marque son premier but au football.', 'Devant le o, le c a besoin d\'une cédille pour faire « s » : un garçon. Sans elle, on lirait « garcon » avec un son « k ».', ['garcon', 'garson', 'garsson']),
     S('u5-spo-104', 1, T, 'Toute la classe participe à la grande', 'cour…e', 'course', 'du printemps.', 'Après une consonne comme le r, un seul s suffit pour faire « s » : une course, comme une danse.', ['coursse', 'cource', 'courçe']),
@@ -35,25 +35,25 @@
     S('u5-spo-301', 3, T, 'Ballon au pied, nous', 'avan…ons', 'avançons', 'vers le but adverse.', 'Devant le o, le c prend une cédille pour garder le son « s » : nous avançons, comme avancer.'),
     S('u5-spo-302', 3, T, 'Au rugby, Jules marque un', 'e…ai', 'essai', 'magnifique.', 'On entend « s » entre deux voyelles : il faut deux s. Avec un seul s, on lirait « ézai ».'),
     S('u5-spo-303', 3, T, 'Après l\'effort, le cycliste prend une', 'boi…on', 'boisson', 'bien fraîche.', 'On entend « s » entre deux voyelles : deux s. Avec un seul s, on lirait « boizon ». Boire, boisson : même famille.'),
-    S('u5-spo-304', 3, T, 'Au judo, Yanis réussit une belle', 'pri…e', 'prise', 'et salue son partenaire.', 'On entend « z » entre deux voyelles : un seul s, comme dans « une rose ». Pris, prise : même famille.'),
+    S('u5-spo-304', 3, T, 'Au bout de trois heures de course, le marathonien,', 'épui…é', 'épuisé', 'mais fier, franchit la ligne.', 'On entend « z » entre deux voyelles : un seul s, comme dans « une rose ». Épuiser, épuisement : même famille.'),
     S('u5-spo-305', 3, T, 'Au tennis, Emma serre la main de son', 'adver…aire', 'adversaire', 'après le match.', 'Après une consonne comme le r, un seul s suffit pour faire « s » : adversaire, comme une danse.'),
-    S('u5-spo-306', 3, T, 'Au tennis, Paul réussit un', 'servi…e', 'service', 'très rapide.', 'Le c fait « s » devant e, i, y : un service. Devant le e, le c n\'a pas besoin de cédille.'),
-    S('u5-spo-307', 3, T, 'À la mi-temps, les joueurs font une', 'pau…e', 'pause', 'pour boire de l\'eau.', 'On entend « z » entre deux voyelles : un seul s suffit, comme dans « une rose ».'),
-    S('u5-spo-308', 3, T, 'Avant le match, Lou noue bien chaque', 'la…et', 'lacet', 'de ses baskets.', 'Le c fait « s » devant e, i, y : un lacet. Lacer, lacet : même famille, toujours avec un c.'),
+    S('u5-spo-306', 3, T, 'Toujours en tête de la course, la nageuse ne', 'fai…ait', 'faisait', 'aucune erreur de rythme.', 'On entend « z » entre deux voyelles : un seul s. Nous faisons, elle faisait : le s reste seul.'),
+    S('u5-spo-307', 3, T, 'Sans relâche, les rameuses', 'pou…ent', 'poussent', 'leur bateau vers la ligne d\'arrivée.', 'On entend « s » entre deux voyelles : il faut deux s. Avec un seul s, on lirait « pouzent ». Pousser, poussée : même famille.'),
+    S('u5-spo-308', 3, T, 'Boueux et très', 'gli…ant', 'glissant', ', le parcours de cross épuise les coureurs.', 'On entend « s » entre deux voyelles : deux s, comme dans glisser. Avec un seul s, on lirait « glizant ».'),
     S('u5-spo-309', 3, T, 'Au hockey, le joueur tient sa', 'cro…e', 'crosse', 'à deux mains.', 'On entend « s » entre deux voyelles : il faut deux s. Avec un seul s, on lirait « croze ».'),
-    S('u5-spo-310', 3, T, 'Notre gardien et notre', 'défen…e', 'défense', 'protègent bien le but.', 'Après une consonne comme le n, un seul s suffit pour faire « s » : défense, comme une danse.'),
+    S('u5-spo-310', 3, T, 'Dans la dernière ligne droite, l\'athlète accélère et', 'dépa…e', 'dépasse', 'toutes ses rivales.', 'On entend « s » entre deux voyelles : il faut deux s. Dépasser vient de passer, qui en a déjà deux.'),
 
     // Palier 4 : pièges, une lettre de plus et le mot change de sens
     S('u5-spo-401', 4, T, 'Dans la piscine, Lina nage comme un petit', 'poi…on', 'poisson', 'rouge.', 'On entend « s » : deux s. Avec un seul s, on écrit « poison », un tout autre mot. Lis à voix haute.'),
     S('u5-spo-402', 4, T, 'Après le match, toute l\'équipe partage un', 'de…ert', 'dessert', 'au chocolat.', 'On entend « s » : deux s pour le dessert qu\'on mange. Avec un seul s, c\'est le désert de sable.'),
-    S('u5-spo-403', 4, T, 'Le coureur étire le muscle de sa', 'cui…e', 'cuisse', 'avant de partir.', 'On entend « s » entre deux voyelles : il faut deux s. Avec un seul s, on lirait « cuize ».'),
+    S('u5-spo-403', 4, T, 'Au bord du terrain, mon', 'cou…in', 'cousin', 'Théo encourage notre équipe de rugby.', 'On entend « z » : un seul s, c\'est mon cousin. Avec deux s, on écrirait « coussin », l\'objet sur lequel on s\'assoit.'),
     S('u5-spo-404', 4, T, 'Pendant l\'escalade, Sam', 'a…ure', 'assure', 'son amie avec la corde.', 'On entend « s » entre deux voyelles : deux s. Avec un seul s, on lirait « azure », comme le ciel d\'azur.'),
-    S('u5-spo-405', 4, T, 'Avec de l\'entraînement, tu vas', 'réu…ir', 'réussir', 'ce saut.', 'On entend « s » entre deux voyelles : il faut deux s. Avec un seul s, on lirait « réuzir ».'),
+    S('u5-spo-405', 4, T, 'Sous les applaudissements, la skieuse', 're…ut', 'reçut', 'le trophée des mains du maire.', 'Devant le u aussi, le c prend une cédille pour faire « s » : elle reçut. Sans elle, on lirait « rekut ».'),
     S('u5-spo-406', 4, T, 'Le match', 'commen…ait', 'commençait', 'quand le soleil est sorti.', 'Devant le a, le c prend une cédille pour garder le son « s » : il commençait. Mais on écrit « commencer ».'),
     S('u5-spo-407', 4, T, 'Au bas de la piste, le skieur', 'aper…oit', 'aperçoit', 'le drapeau d\'arrivée.', 'Devant le o, le c prend une cédille pour faire « s » : il aperçoit. Sans elle, on lirait « aperkoit ».'),
     S('u5-spo-408', 4, T, 'Le meneur de jeu, très', 'ru…é', 'rusé', ', trompe la défense avec une feinte.', 'On entend « z » entre deux voyelles : un seul s, comme dans « une ruse ». Avec deux s, on lirait « russé ».'),
-    S('u5-spo-409', 4, T, 'Les supporters sont', 'a…is', 'assis', 'dans les tribunes du stade.', 'On entend « s » entre deux voyelles : il faut deux s. Avec un seul s, on lirait « azi ».'),
-    S('u5-spo-410', 4, T, 'La gymnaste fait tourner son', '…erceau', 'cerceau', 'autour de sa taille.', 'Le c fait « s » devant e, i, y : un cerceau. Le mot commence par un c, c\'est à retenir.')
+    S('u5-spo-409', 4, T, 'Au baseball, le coureur atteint la deuxième', 'ba…e', 'base', 'avant le lancer suivant.', 'On entend « z » : un seul s, c\'est la base. Avec deux s, on écrirait « basse », le contraire de haute.'),
+    S('u5-spo-410', 4, T, 'Le cycliste aborde le dernier', 'tron…on', 'tronçon', 'de la montée, le plus raide de tous.', 'Devant le o, le c prend une cédille pour faire « s » : un tronçon, comme un garçon. Sans elle, on lirait « tronkon ».')
   ]);
 
   LettresBank.add('us-6', [
@@ -84,17 +84,17 @@
     // Palier 3 : saisie, ge devant a ou o, gu devant e ou i
     G('u6-spo-301', 3, T, 'Le gardien', 'bou…ait', 'bougeait', 'sans arrêt sur sa ligne.', 'Pour garder un g doux devant le a, on glisse un e : il bougeait, comme il nageait. Sans lui : « bougait ».'),
     G('u6-spo-302', 3, T, 'Pour le carnaval du club, les nageurs sont', 'dé…isés', 'déguisés', 'en pirates.', 'Pour garder un g dur devant le i, on ajoute un u : déguisés. Sans lui, on lirait « déjisés ».'),
-    G('u6-spo-303', 3, T, 'L\'arbitre annonce un', 'chan…ement', 'changement', 'de joueur.', 'Devant le e, le g est doux comme un j : un changement. Changer, même famille.'),
+    G('u6-spo-303', 3, T, 'Après la finale, les deux équipes,', 'lon…ement', 'longuement', 'applaudies, saluent le public.', 'Pour garder un g dur devant le e, on ajoute un u : longuement, comme longue. Sans lui, on lirait « lonjement ».'),
     G('u6-spo-304', 3, T, 'Les judokas dépensent leur', 'éner…ie', 'énergie', 'pendant le cours.', 'Devant le i, le g est doux comme un j : l\'énergie, comme la girafe. Énergique, même famille.'),
     G('u6-spo-305', 3, T, 'Au football, Adam', '…ongle', 'jongle', 'avec le ballon sans le faire tomber.', 'Devant le o, un g serait dur. Le son « j » s\'écrit ici avec la lettre j : il jongle, un jongleur.'),
     G('u6-spo-306', 3, T, 'Nous achetons nos billets au', '…ichet', 'guichet', 'du stade.', 'Pour garder un g dur devant le i, on ajoute un u : un guichet. Le u ne s\'entend pas.'),
     G('u6-spo-307', 3, T, 'Après la victoire, nous', 'parta…ons', 'partageons', 'un goûter avec l\'autre équipe.', 'Pour garder un g doux devant le o, on glisse un e : nous partageons, comme nous mangeons.'),
-    G('u6-spo-308', 3, T, 'Pendant les vacances, Nora fait un', 'sta…e', 'stage', 'de tennis.', 'À la fin du mot, devant le e, le g est doux comme un j : un stage, comme une page.'),
+    G('u6-spo-308', 3, T, 'En', 'plon…ant', 'plongeant', 'vers sa gauche, le gardien détourne le tir.', 'Pour garder un g doux devant le a, on glisse un e : en plongeant, comme en mangeant. Sans lui : « plongant ».'),
     G('u6-spo-309', 3, T, 'Pendant tout le match, le gardien reste', 'vi…ilant', 'vigilant', '.', 'Devant le i, le g est doux comme un j : vigilant. Un simple g suffit, sans u.'),
-    G('u6-spo-310', 3, T, 'Les skieurs dévalent la piste couverte de', 'nei…e', 'neige', 'fraîche.', 'Devant le e, le g est doux comme un j : la neige. Neiger, enneigé, même famille.'),
+    G('u6-spo-310', 3, T, 'Debout dans les tribunes, les supporters', 'a…itent', 'agitent', 'leurs écharpes.', 'Devant le i, le g est doux comme un j : ils agitent. Un simple g suffit, ni u ni e.'),
 
     // Palier 4 : pièges, le u muet et le e glissé
-    G('u6-spo-401', 4, T, 'Dans le vestiaire, Hugo raconte une', 'bla…e', 'blague', 'à ses amis.', 'Dans « blague », on n\'entend pas le u, mais il est indispensable : sans lui, on lirait « blaje ».'),
+    G('u6-spo-401', 4, T, 'Cette longue montée à vélo est vraiment', 'fati…ante', 'fatigante', '.', 'Piège : l\'adjectif s\'écrit fatigante, sans u, car devant a le g est déjà dur. Le u reste dans le verbe : « en se fatiguant ».'),
     G('u6-spo-402', 4, T, 'Pour le tournoi, nous', 'voya…ons', 'voyageons', 'en car jusqu\'à Lyon.', 'Pour garder un g doux devant le o, on glisse un e : nous voyageons. Sans lui, on lirait « voyagons » avec un g dur.'),
     G('u6-spo-403', 4, T, 'L\'entraîneuse', 'diri…ait', 'dirigeait', 'l\'équipe avec bonne humeur.', 'Pour garder un g doux devant le a, on glisse un e : elle dirigeait. Sans lui, on lirait « dirigait ».'),
     G('u6-spo-404', 4, T, 'Le skieur', 'zigza…e', 'zigzague', 'entre les piquets du slalom.', 'Pour garder un g dur devant le e, on ajoute un u : il zigzague. Sans lui, on lirait « zigzaje ».'),
@@ -103,7 +103,7 @@
     G('u6-spo-407', 4, T, 'Le nouveau stade de la ville est', 'gi…antesque', 'gigantesque', '.', 'Le premier g est doux devant i. Le second est devant a : il est dur, un simple g suffit, comme dans « gâteau ».'),
     G('u6-spo-408', 4, T, 'Inès saute dans le bassin depuis le', 'plon…oir', 'plongeoir', '.', 'Pour garder un g doux devant le o, on glisse un e : un plongeoir. Sans lui, on lirait « plongoir ».'),
     G('u6-spo-409', 4, T, 'Notre entraîneur est', 'exi…ant', 'exigeant', 'mais toujours gentil.', 'Pour garder un g doux devant le a, on glisse un e : exigeant. Sans lui, on lirait « exigant » avec un g dur.'),
-    G('u6-spo-410', 4, T, 'En nageant dans la mer, Tom frôle une', 'al…e', 'algue', 'verte.', 'Pour garder un g dur devant le e, on ajoute un u : une algue. Le u ne s\'entend pas, mais il est indispensable.')
+    G('u6-spo-410', 4, T, 'En finale, nous', 'conju…ons', 'conjuguons', 'nos efforts pour l\'emporter.', 'Piège : devant le o, le g serait dur sans aide, mais le verbe conjuguer garde son u dans toute sa conjugaison : nous conjuguons.')
   ]);
 
   LettresBank.add('us-7', [
@@ -137,8 +137,8 @@
     V('u7-spo-303', 3, T, 'Notre entraîneur a une bonne', 'mé…ode', 'méthode', 'pour apprendre à nager.', 'Le son « t » s\'écrit th : une méthode. Pense à « méthodique », le mot de la même famille.'),
     V('u7-spo-304', 3, T, 'Pendant l\'effort, le coureur pense à sa bonne', '…dratation', 'hydratation', '.', 'Ce mot savant commence par hy : hydratation. Hydro veut dire « eau » en grec, comme dans hydravion.'),
     V('u7-spo-305', 3, T, 'La coureuse saute la', '…aie', 'haie', 'sans la toucher.', 'Ce mot commence par un h aspiré : on dit « la haie » et « les haies » sans liaison. Le h est à retenir.'),
-    V('u7-spo-306', 3, T, 'En haut de la piste, le skieur', '…ésite', 'hésite', 'un peu, puis s\'élance.', 'Le h du début ne se prononce pas : il hésite. Pense à « hésitation », le mot de la même famille.'),
-    V('u7-spo-307', 3, T, 'Après la victoire, tout le monde est de bonne', '…umeur', 'humeur', '.', 'Le h du début ne se prononce pas : la bonne humeur. C\'est un mot à mémoriser.'),
+    V('u7-spo-306', 3, T, 'Après sa blessure au genou, le joueur suit des séances chez le', 'kinési…érapeute', 'kinésithérapeute', '.', 'Le son « t » s\'écrit th : thérapeute vient du grec et veut dire « celui qui soigne ». On dit souvent « le kiné ».'),
+    V('u7-spo-307', 3, T, 'Arrivés au sommet, les alpinistes, épuisés, sont gagnés par l\'', 'eu…orie', 'euphorie', '.', 'Le son « f » s\'écrit ph : l\'euphorie, une joie très forte. C\'est un mot savant venu du grec, comme photo.'),
     V('u7-spo-308', 3, T, 'À la piscine, on sent l\'odeur du', '…lore', 'chlore', 'dans l\'eau.', 'Dans ce mot savant, ch se prononce « k » : le chlore, comme une chorale. À retenir.'),
     V('u7-spo-309', 3, T, 'Dans les tribunes, les supporters applaudissent avec', 'en…ousiasme', 'enthousiasme', '.', 'Le son « t » s\'écrit th : l\'enthousiasme. Pense à « enthousiaste », le mot de la même famille.'),
     V('u7-spo-310', 3, T, 'Le public chante pour les championnes en leur', '…onneur', 'honneur', '.', 'Le h du début ne se prononce pas : en leur honneur. Pense à « honorer », toujours avec un h.'),
@@ -148,9 +148,9 @@
     V('u7-spo-402', 4, T, 'Le capitaine de notre équipe est très', 'sympa…ique', 'sympathique', '.', 'Le son « t » s\'écrit th : sympathique. Pense à « sympathie », le mot de la même famille.'),
     V('u7-spo-403', 4, T, 'Un', 'or…estre', 'orchestre', 'joue avant le début du match.', 'Dans ce mot savant, ch se prononce « k » : un orchestre. Ce n\'est pas le ch de chocolat.'),
     V('u7-spo-404', 4, T, 'Les supporters applaudissent les', '…éros', 'héros', 'du match.', 'Le h aspiré ne s\'entend pas, mais il empêche la liaison : on dit « les / héros ». Le h est à retenir.'),
-    V('u7-spo-405', 4, T, 'Le club affiche les', '…oraires', 'horaires', 'des entraînements.', 'Le h du début ne se prononce pas : un horaire. Pense à « heure » : les deux commencent par un h.'),
-    V('u7-spo-406', 4, T, 'Ce nageur a un', 'st…le', 'style', 'très élégant.', 'Le son « i » s\'écrit ici y : un style. Pense à « styliste », le mot de la même famille.'),
-    V('u7-spo-407', 4, T, 'Courir chaque matin est une bonne', '…abitude', 'habitude', '.', 'Le h du début ne se prononce pas : une habitude. Pense à « habituel » ou « s\'habituer », toujours avec un h.'),
+    V('u7-spo-405', 4, T, 'Grâce à son traitement, Lou court le cross sans crise d\'', 'as…me', 'asthme', '.', 'Piège : on prononce « asme », mais on écrit asthme, avec un th muet. Asthmatique garde aussi ce th.'),
+    V('u7-spo-406', 4, T, 'Malgré un gros', 'r…ume', 'rhume', ', la coureuse termine l\'épreuve en souriant.', 'Piège : le h se cache après le r, sans s\'entendre : un rhume, comme rhinocéros. Enrhumé garde ce h.'),
+    V('u7-spo-407', 4, T, 'Sous un soleil de plomb, le coureur qui ne boit pas risque la', 'dés…dratation', 'déshydratation', '.', 'Piège : dés- s\'ajoute devant hydrater, et le mot garde son h et son y : déshydratation. Hydro veut dire « eau ».'),
     V('u7-spo-408', 4, T, 'Dans la montagne, un', 'é…o', 'écho', 'répète les cris joyeux des skieurs.', 'Dans ce mot savant, ch se prononce « k » : un écho. C\'est un mot venu du grec, à mémoriser.'),
     V('u7-spo-409', 4, T, 'La flamme est un', 's…mbole', 'symbole', 'des Jeux olympiques.', 'Le son « i » s\'écrit ici y : un symbole. Pense à « symbolique », le mot de la même famille.'),
     V('u7-spo-410', 4, T, 'Notre meneuse de jeu est rapide et', 'd…namique', 'dynamique', '.', 'Le son « i » s\'écrit ici y : dynamique. Il vient d\'un mot grec qui veut dire « force », comme dynamite.')
@@ -197,12 +197,12 @@
     N('u8-spo-401', 4, T, 'Le gardien fait très', 'atten…ion', 'attention', 'au ballon.', 'Après le n, on pourrait hésiter. Pense à « attentif » : il contient un t, donc on écrit attention.'),
     N('u8-spo-402', 4, T, 'Au football, notre équipe garde la', 'posse…ion', 'possession', 'du ballon.', 'Pense au verbe « posséder » : on y entend « s » avec deux s. On écrit donc la possession, avec -ssion.'),
     N('u8-spo-403', 4, T, 'Le gymnaste fait une', 'exten…ion', 'extension', 'des bras vers le ciel.', 'Après le n, on trouve ici -sion : pense à « extensible », sans t. On écrit donc extension.'),
-    N('u8-spo-404', 4, T, 'L\'entraîneuse trouve vite la', 'solu…ion', 'solution', 'pour gagner le match.', '-tion est la fin la plus fréquente : la solution. C\'est un mot à retenir, avec son t qui fait « s ».'),
-    N('u8-spo-405', 4, T, 'Notre petite équipe de basket a une grande', 'ambi…ion', 'ambition', '.', '-tion est la fin la plus fréquente : une ambition. Pense à « ambitieux », avec le même t.'),
+    N('u8-spo-404', 4, T, 'Avant de sauter, la gymnaste fait une lente', 'fle…ion', 'flexion', 'des genoux.', 'Piège : on entend « ksion », et ce son s\'écrit avec un x : une flexion, comme une réflexion. Pense à « flexible ».'),
+    N('u8-spo-405', 4, T, 'En 2024, le breaking a fait une', 'appari…ion', 'apparition', 'remarquée aux Jeux olympiques de Paris.', 'Piège : apparaître ne contient pas de t, mais on écrit bien une apparition, avec -tion, la fin la plus fréquente.'),
     N('u8-spo-406', 4, T, 'Pour la', 'conclu…ion', 'conclusion', 'du tournoi, tous les enfants reçoivent une médaille.', 'On entend « zion » : c\'est -sion avec un seul s, comme une décision. C\'est un mot à retenir.'),
-    N('u8-spo-407', 4, T, 'Le public regarde la nageuse avec', 'admira…ion', 'admiration', '.', 'Cherche le verbe : admirer donne admiration. Les mots en -ation s\'écrivent avec -tion.'),
+    N('u8-spo-407', 4, T, 'Après des heures d\'effort, la cordée réussit l\'', 'ascen…ion', 'ascension', 'du mont Blanc.', 'Piège : après le n, on entend « sion » avec un son « s », et on écrit -sion : l\'ascension. Le sc du début est à retenir aussi.'),
     N('u8-spo-408', 4, T, 'Au relais, la', 'transmi…ion', 'transmission', 'du témoin est parfaite.', 'Avec les verbes en -mettre, c\'est -ssion : transmettre donne transmission, comme permettre donne permission.'),
-    N('u8-spo-409', 4, T, 'Le patineur réussit une triple', 'rota…ion', 'rotation', 'dans les airs.', 'Les mots en -ation s\'écrivent avec -tion : une rotation. Pense à « rotatif », avec un t.'),
+    N('u8-spo-409', 4, T, 'Sur la poutre, la gymnaste enchaîne une', 'succe…ion', 'succession', 'de sauts parfaits.', 'Piège : on entend « sion », mais pense à « successeur » : on y entend « s » avec deux s. On écrit donc la succession, avec -ssion.'),
     N('u8-spo-410', 4, T, 'Ma tante a fait du ski sa', 'profe…ion', 'profession', '.', 'Pense à « professeur » : on y entend « s » avec deux s. On écrit donc la profession, avec -ssion.')
   ]);
 })();

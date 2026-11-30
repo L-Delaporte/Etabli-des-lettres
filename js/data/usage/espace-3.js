@@ -46,12 +46,12 @@
     O('u9-esp-301', 3, T, 'En apesanteur, le', 'cerv…', 'cerveau', 'de l\'astronaute doit apprendre où sont le haut et le bas.', 'Cerveau est un nom masculin qui finit par « o » : on écrit -eau. Au pluriel : des cerveaux.'),
     O('u9-esp-302', 3, T, 'Sur la porte de la fusée, on lit le', 'numér…', 'numéro', 'de la mission.', 'Numéro finit par un simple o, comme zéro ou vélo. C\'est un mot à mémoriser : nu-mé-ro.'),
     O('u9-esp-303', 3, T, 'À l\'', '…be', 'aube', ', la planète Vénus brille encore au-dessus de l\'horizon.', 'Aube commence par au, comme aurore, autre ou auteur. Ce petit mot est à mémoriser : au-be.'),
-    O('u9-esp-304', 3, T, 'Le', 'niv…', 'niveau', 'd\'oxygène de la station est vérifié chaque jour.', 'Niveau est un nom masculin qui finit par « o » : on l\'écrit -eau, comme bateau ou chapeau.'),
+    O('u9-esp-304', 3, T, 'En une heure et demie, la station survole tous les', 'fus…x', 'fuseaux', 'horaires de la Terre.', 'On dit « un fuseau horaire » : c\'est un nom masculin en -eau, comme bateau. Au pluriel, il prend un x : des fuseaux.'),
     O('u9-esp-305', 3, T, 'Un', 'chari…t', 'chariot', 'transporte les outils jusqu\'au pied de la fusée.', 'Le son « o » final s\'écrit ici -ot, avec un t muet, comme dans robot ou escargot. Mot à mémoriser.'),
-    O('u9-esp-306', 3, T, 'Le pilote surveille les écrans du', 'tabl…', 'tableau', 'de bord.', 'Tableau est un nom masculin qui finit par le son « o » : on l\'écrit -eau, comme bateau.'),
+    O('u9-esp-306', 3, T, 'Par temps de brume, un large', 'hal…', 'halo', 'lumineux entoure parfois la Lune.', 'Halo est un nom masculin, mais il finit par un simple o, comme vélo ou piano. C\'est un mot à mémoriser : h-a-l-o.'),
     O('u9-esp-307', 3, T, 'L\'', '…teur', 'auteur', 'de ce livre sur les comètes est une astronome.', 'Auteur commence par au, comme automne ou aurore. C\'est un mot à mémoriser : au-teur.'),
     O('u9-esp-308', 3, T, 'Dans la fusée, les astronautes respirent de l\'', '…xygène', 'oxygène', 'gardé dans des réservoirs.', 'Oxygène commence par un simple o, comme orbite ou orange. Ce mot savant est à mémoriser.'),
-    O('u9-esp-309', 3, T, 'Ce', 'morc…', 'morceau', 'de météorite est exposé au musée.', 'Morceau est un nom masculin qui finit par « o » : on l\'écrit -eau. Au pluriel : des morceaux.'),
+    O('u9-esp-309', 3, T, 'Le phare du robot projette un mince', 'pinc…', 'pinceau', 'de lumière sur les rochers de Mars.', 'Un pinceau de lumière, c\'est un rayon étroit. Le nom est masculin et finit par « o » : on l\'écrit -eau, comme bateau.'),
     O('u9-esp-310', 3, T, 'Les', 'ch…ssures', 'chaussures', 'de l\'astronaute ont des semelles très épaisses.', 'Chaussure s\'écrit avec au, comme le verbe « chausser ». Toute la famille garde au : chaussette.'),
 
     // Palier 4 : saisie, pièges (noms féminins, -au, pluriels)
@@ -61,10 +61,10 @@
     O('u9-esp-404', 4, T, 'Jupiter est un astre si', 'gr…s', 'gros', 'qu\'il contiendrait plus de mille Terres.', 'Pense au féminin « grosse » : on y entend un o simple. Le mot « gros » s\'écrit donc avec o et un s muet.'),
     O('u9-esp-405', 4, T, 'Cette nébuleuse brille d\'une jolie couleur', 'm…ve', 'mauve', '.', 'Piège : mauve s\'écrit avec au, comme la fleur du même nom. C\'est un mot à mémoriser : m-au-ve.'),
     O('u9-esp-406', 4, T, 'De toutes les planètes,', '…cune', 'aucune', 'n\'est plus chaude que Vénus.', 'Aucune commence par au, comme autre ou aussi. Pense à « aucun » : le son « o » s\'y écrit déjà au.'),
-    O('u9-esp-407', 4, T, 'L\'', '…tre', 'autre', 'face de la Lune n\'est jamais tournée vers la Terre.', 'Autre commence par au, comme autour ou aucun. C\'est un mot à mémoriser : au-tre.'),
-    O('u9-esp-408', 4, T, 'Au', 'bur…', 'bureau', 'de la mission, les ingénieurs suivent le vol.', 'Bureau est un nom masculin qui finit par le son « o » : on l\'écrit -eau. Au pluriel : des bureaux.'),
+    O('u9-esp-407', 4, T, 'Un', 'fl…', 'flot', 'de particules venues du Soleil frappe sans cesse la Terre.', 'Piège : flot est masculin mais ne finit pas par -eau. Pense à « flotter », où l\'on entend le t : un flot, avec un t muet.'),
+    O('u9-esp-408', 4, T, 'Avec ses anneaux, Saturne est le plus beau', 'joy…', 'joyau', 'du système solaire.', 'Piège : malgré « beau » juste avant, joyau finit par -au, comme tuyau et noyau. Au pluriel : des joyaux.'),
     O('u9-esp-409', 4, T, 'Ce soir, le télescope nous offre de très', 'b…x', 'beaux', 'spectacles.', 'Piège : beau finit par -eau. Au pluriel, il prend un x et pas un s : de beaux spectacles.'),
-    O('u9-esp-410', 4, T, 'Un', 'cosmon…te', 'cosmonaute', 'russe a été le premier humain à voler dans l\'espace.', 'Comme astronaute, cosmonaute finit par « naute », le navigateur : on écrit au, comme dans « nautique ».')
+    O('u9-esp-410', 4, T, 'Pour une étude, des savants ont comparé deux astronautes', 'jum…x', 'jumeaux', ': l\'un est resté près d\'un an dans l\'espace, l\'autre sur la Terre.', 'Piège : au féminin, on dit « jumelle », mais le masculin finit par -eau, comme bateau. Au pluriel, il prend un x : des jumeaux.')
   ]);
 
   LettresBank.add('us-10', [
@@ -93,13 +93,13 @@
     L('u10-esp-210', 2, T, 'Le télescope montre chaque', 'dét…', 'détail', 'des cratères lunaires.', 'On dit « un détail » : c\'est un nom masculin, donc la fin est courte, -ail, comme un portail.'),
 
     // Palier 3 : saisie, noms et verbes
-    L('u10-esp-301', 3, T, 'Les panneaux solaires s\'ouvrent comme un', 'évent…', 'éventail', '.', 'Avec « un », la fin est courte : un éventail, comme un travail. Il n\'y a pas de e à la fin.'),
+    L('u10-esp-301', 3, T, 'Une fois en orbite, les grands panneaux solaires se déploient en', 'évent…', 'éventail', '.', 'Ici, pas de déterminant devant le mot : pense à « un éventail ». C\'est un nom masculin, donc la fin est courte, -ail, sans e.'),
     L('u10-esp-302', 3, T, 'La', 'v…', 'veille', 'du décollage, l\'équipage se repose.', 'Avec « la », c\'est un nom féminin : la fin est longue, -eille, comme une abeille.'),
     L('u10-esp-303', 3, T, 'Cette petite météorite est une belle', 'trouv…', 'trouvaille', 'pour le musée.', 'Avec « une », la fin est longue : une trouvaille, avec -aille, comme une médaille.'),
     L('u10-esp-304', 3, T, 'Au centre de contrôle, l\'ingénieur', 'surv…', 'surveille', 'les écrans toute la nuit.', 'C\'est un verbe : il surveille. Pour les verbes, c\'est toujours la forme longue, -eille.'),
     L('u10-esp-305', 3, T, 'Le ciel rempli d\'étoiles', 'émerv…', 'émerveille', 'les enfants du club.', 'C\'est un verbe : le ciel émerveille. Les verbes prennent toujours la fin longue : -eille.'),
     L('u10-esp-306', 3, T, 'Depuis l\'espace, à l\'œil nu, on ne distingue pas la longue', 'mur…', 'muraille', 'de Chine.', 'Avec « la », c\'est un nom féminin : la fin est longue, une muraille, avec -aille, comme une paille.'),
-    L('u10-esp-307', 3, T, 'Mars est rouge à cause de la', 'r…', 'rouille', 'présente dans ses roches.', 'Avec « la », c\'est un nom féminin : la fin est longue, -ouille, comme une grenouille.'),
+    L('u10-esp-307', 3, T, 'Mars doit sa couleur rouge à une sorte de', 'r…', 'rouille', 'présente dans ses roches.', 'Le déterminant est loin : pense à « la rouille ». C\'est un nom féminin, donc la fin est longue, -ouille, comme une grenouille.'),
     L('u10-esp-308', 3, T, 'Les astronautes mangent des', 'nou…', 'nouilles', 'en sachet.', 'On dit « une nouille » : nom féminin, donc fin longue, -ouille. Au pluriel : des nouilles.'),
     L('u10-esp-309', 3, T, 'Ce soir, la', 'gris…', 'grisaille', 'cache les étoiles, mais le ciel sera bientôt clair.', 'Avec « la », c\'est un nom féminin : la fin est longue, -aille, comme une paille.'),
     L('u10-esp-310', 3, T, 'Une grande', 'f…', 'faille', 'traverse la surface de Mars sur des milliers de kilomètres.', 'Avec « une », la fin est longue : une faille, avec -aille, comme une médaille.'),
@@ -110,11 +110,11 @@
     L('u10-esp-403', 4, T, 'L\'astronaute garde une photo de sa famille dans son', 'portef…', 'portefeuille', '.', 'Piège : c\'est un nom masculin, mais il garde la fin longue -euille, car il est fait du mot « feuille ».'),
     L('u10-esp-404', 4, T, 'Dans la serre de la station, on', 'cu…', 'cueille', 'des salades poussées en apesanteur.', 'Piège : c\'est un verbe, donc fin longue. Après c, on écrit -ueille pour garder le son « k » : on cueille.'),
     L('u10-esp-405', 4, T, 'Le robot', 'f…', 'fouille', 'le sol de Mars à la recherche de traces d\'eau.', 'Piège : c\'est un verbe, il fouille. Pour les verbes, c\'est toujours la fin longue : -ouille.'),
-    L('u10-esp-406', 4, T, 'La pluie', 'm…', 'mouille', 'la coupole fermée de l\'observatoire.', 'C\'est un verbe : la pluie mouille. Les verbes prennent toujours la fin longue, -ouille.'),
+    L('u10-esp-406', 4, T, 'Même la nuit, le petit robot martien', 'trav…', 'travaille', 'sans relâche.', 'Piège : on entend comme « le travail », mais ici c\'est le verbe : le robot travaille. Les verbes prennent toujours la fin longue, -aille.'),
     L('u10-esp-407', 4, T, 'Sans l\'aide du centre de contrôle, l\'équipage se', 'débr…', 'débrouille', 'très bien.', 'Piège : c\'est un verbe, il se débrouille. Pour les verbes, on écrit toujours la fin longue : -ouille.'),
     L('u10-esp-408', 4, T, 'Sur la Lune, l\'astronaute s\'', 'agen…', 'agenouille', 'pour ramasser une pierre.', 'C\'est un verbe de la famille de « genou » : il s\'agenouille. Fin longue -ouille, comme tous les verbes.'),
     L('u10-esp-409', 4, T, 'La lumière de cette', 'vi…', 'vieille', 'étoile a voyagé pendant des siècles.', 'Piège : vieille est un adjectif féminin, comme dans « une vieille étoile » : il prend la fin longue -eille.'),
-    L('u10-esp-410', 4, T, 'En apesanteur, une mèche flottante', 'chat…', 'chatouille', 'le nez de l\'astronaute.', 'C\'est un verbe : la mèche chatouille. Les verbes prennent toujours la fin longue : -ouille.')
+    L('u10-esp-410', 4, T, 'Dès que sonne son réveil, l\'astronaute se', 'rév…', 'réveille', 'et salue la Terre par le hublot.', 'Piège : la phrase contient le nom « un réveil », sans e. Mais ici c\'est le verbe : il se réveille, avec la fin longue -eille.')
   ]);
 
   LettresBank.add('us-11', [
@@ -123,7 +123,7 @@
     I('u11-esp-102', 1, T, 'Un astronaute n\'oublie', 'jam…', 'jamais', 'son premier regard sur la Terre.', 'Jamais est un mot invariable qui finit par -ais, avec un s muet. Range-le avec toujours et depuis.', ['jamai', 'jamait', 'jamè']),
     I('u11-esp-103', 1, T, 'Il y a', 'beauc…', 'beaucoup', 'd\'étoiles dans notre galaxie.', 'Beaucoup commence comme « beau » et finit par un p muet, comme trop. Ce mot ne change jamais.', ['beaucou', 'beaucoud', 'beaucoups']),
     I('u11-esp-104', 1, T, 'Les astronautes s\'entraînent', 'longtem…', 'longtemps', 'avant leur premier vol.', 'Longtemps est fait de « long » et de « temps » : il garde le p et le s muets de « temps ».', ['longtemp', 'longtems', 'longtant']),
-    I('u11-esp-105', 1, T, 'Avec son télescope, Inès cherche la comète', 'parm…', 'parmi', 'les étoiles du soir.', 'Piège : parmi n\'a jamais de s, alors que jamais et toujours en ont un. Il ne change jamais.', ['parmis', 'parmit', 'parmie']),
+    I('u11-esp-105', 1, T, 'Avec son télescope, Inès observe', 'auss…', 'aussi', 'la Lune ce soir.', 'Aussi est invariable : il s\'écrit avec deux s au milieu et finit par un simple i, sans lettre muette.', ['ausi', 'aussit', 'aussie']),
     I('u11-esp-106', 1, T, 'La station tourne autour de la Terre', 'depui…', 'depuis', 'plus de vingt ans.', 'Depuis est invariable et finit par un s muet, comme puis. Range-le avec toujours et jamais.', ['depui', 'depuit', 'depuix']),
     I('u11-esp-107', 1, T, 'La fusée monte d\'abord tout droit, et', 'ensui…', 'ensuite', 'elle penche vers l\'horizon.', 'Ensuite est invariable et finit par -te, comme « suite ». Pense : en-suite, ce qui vient après.', ['ensuit', 'ensuitte', 'ensuis']),
     I('u11-esp-108', 1, T, 'Les astronautes dorment dans un sac attaché', 'pend…', 'pendant', 'le vol.', 'Pendant finit par un t muet, comme souvent et maintenant. Ce mot invariable ne change jamais.', ['pendan', 'pendent', 'pendand']),
@@ -160,10 +160,10 @@
     I('u11-esp-403', 4, T, 'Le ciel est nuageux ;', 'cepend…', 'cependant', 'la Lune reste visible.', 'Cependant finit par -ant avec un t muet, comme pendant, qu\'on entend dedans : ce-pendant.'),
     I('u11-esp-404', 4, T, 'Vénus est brûlante ;', 'pourt…', 'pourtant', 'elle est plus loin du Soleil que Mercure.', 'Pourtant finit par -ant avec un t muet. Pense : pour-tant, comme « tant ». Il ne change jamais.'),
     I('u11-esp-405', 4, T, 'La fusée décolle et disparaît', 'aussit…', 'aussitôt', 'dans les nuages.', 'Aussitôt est fait de « aussi » et de « tôt » : il garde l\'accent circonflexe et le t muet de « tôt ».'),
-    I('u11-esp-406', 4, T, 'Les astronomes aiment', 'aut…', 'autant', 'les comètes que les planètes.', 'Autant commence par au et finit par -ant avec un t muet. Ce mot invariable ne change jamais.'),
+    I('u11-esp-406', 4, T, 'À la fin de la conférence, l\'astronaute répond', 'volonti…', 'volontiers', 'aux questions des élèves.', 'Piège : volontiers finit par -iers, avec un s muet, même quand il ne s\'agit que d\'une seule chose. Ce mot invariable ne change jamais.'),
     I('u11-esp-407', 4, T, 'Depuis la station, l\'astronaute voit les nuages de très', 'pr…', 'près', '.', 'Piège : près, qui veut dire « pas loin », prend un accent grave et un s. Ne le confonds pas avec « prêt ».'),
     I('u11-esp-408', 4, T, 'Dans l\'espace, on ne peut pas sortir', 's…', 'sans', 'son scaphandre.', 'Piège : sans, le contraire de « avec », s\'écrit -ans. Ne le confonds pas avec « sang » ni « cent ».'),
-    I('u11-esp-409', 4, T, 'En apesanteur, on peut dormir', 'debo…', 'debout', 'dans un sac attaché au mur.', 'Debout finit par un t muet, comme « bout ». Pense : de-bout. Ce mot ne change jamais.'),
+    I('u11-esp-409', 4, T, 'La station spatiale brille', 'parm…', 'parmi', 'les milliers d\'étoiles visibles ce soir.', 'Piège : parmi est suivi d\'un pluriel, mais il ne prend jamais de s, alors que jamais et toujours en ont un. Il s\'écrit p-a-r-m-i.'),
     I('u11-esp-410', 4, T, 'Saturne est', 'tellem…', 'tellement', 'peu dense qu\'elle flotterait sur l\'eau.', 'Tellement est un adverbe en -ment : il est invariable. Il vient de « telle », avec deux l.')
   ]);
 
@@ -175,8 +175,8 @@
     Mb('u12-esp-104', 1, T, 'Loin des villes, le ciel', 'so…bre', 'sombre', 'laisse voir des milliers d\'étoiles.', 'Devant b, on écrit m et pas n : sombre, comme ombre et nombre. Les lèvres se ferment.', ['sonbre', 'sombe', 'sombrre']),
     Ss('u12-esp-105', 1, T, 'Entre Mars et Jupiter, une', '…einture', 'ceinture', 'd\'astéroïdes tourne autour du Soleil.', 'Devant e, le c se prononce « s » : ceinture, comme cerise. C\'est un mot à mémoriser avec un c.', ['seinture', 'sceinture', 'ceintture']),
     Gu('u12-esp-106', 1, T, 'Le sol de Mars est', 'ru…eux', 'rugueux', ', couvert de cailloux et de poussière rouge.', 'Devant e, il faut un u pour garder le g dur : ru-gu-eux. Sans le u, on lirait « rujeux ».', ['rugeux', 'rugueu', 'rugeu']),
-    Sa('u12-esp-107', 1, T, 'En été, l\'', '…émisphère', 'hémisphère', 'Nord penche vers le Soleil.', 'Le mot commence par un h muet et garde le ph grec de « sphère » : hé-mi-sphè-re.', ['émisphère', 'hémisfère', 'émisfère']),
-    Ti('u12-esp-108', 1, T, 'La', 'gravita…', 'gravitation', 'retient la Lune autour de la Terre.', 'Pense au verbe « graviter » : il contient un t. Le nom s\'écrit donc avec -tion.', ['gravitassion', 'gravitasion', 'gravitacion']),
+    Sa('u12-esp-107', 1, T, 'La nuit, la Lune éclaire la mer comme un', '…are', 'phare', '.', 'Phare s\'écrit avec ph, qui se dit « f » : c\'est une lettre venue du grec, comme dans photo.', ['fare', 'phar', 'phart']),
+    Ti('u12-esp-108', 1, T, 'Le décollage de la fusée donne une grande', 'émo…', 'émotion', 'au public.', 'On entend « sion », mais on écrit -tion, comme dans potion ou addition : é-mo-tion.', ['émossion', 'émosion', 'émocion']),
     Ob('u12-esp-109', 1, T, 'Les Anciens voyaient un', 'taur…', 'taureau', 'dans un groupe d\'étoiles.', 'Taureau commence par au et finit par -eau, comme bateau : tau-reau. C\'est un mot à mémoriser.', ['toreau', 'taurau', 'tauro']),
     Ai('u12-esp-110', 1, T, 'Sous les étoiles, une', 'gren…', 'grenouille', 'chante au bord de l\'étang de l\'observatoire.', 'Avec « une », la fin est longue : une grenouille, avec -ouille, comme une citrouille.', ['grenouil', 'grenouile', 'grenoulle']),
 
@@ -195,7 +195,7 @@
     // Palier 3 : saisie, mots plus longs
     Mu('u12-esp-301', 3, T, 'Chaque', 'candida…', 'candidat', 'astronaute passe de longs tests avant d\'être choisi.', 'Pense à « candidature » : on y entend le t. Le mot « candidat » finit donc par un t muet.'),
     Do('u12-esp-302', 3, T, 'Pour démarrer les moteurs, le pilote doit', 'a…uyer', 'appuyer', 'sur un gros bouton.', 'Au début du mot, ap- double souvent la consonne : apporter, appuyer. On écrit deux p.'),
-    Ac('u12-esp-303', 3, T, 'Le Soleil est une', '…norme', 'énorme', 'boule de gaz brûlant.', 'Coupe : é-nor-me. Le e qui finit la première syllabe se prononce « é » : il prend un accent aigu.'),
+    Ac('u12-esp-303', 3, T, 'Il y a plus d\'un', 's…cle', 'siècle', ', des savants rêvaient déjà de voyager jusqu\'à la Lune.', 'Coupe : siè-cle. Le e est suivi d\'une syllabe avec un e muet (cle) : il prend un accent grave, comme dans « père ».'),
     Mb('u12-esp-304', 3, T, 'Autour de la Terre, un', 'cha…p', 'champ', 'magnétique nous protège des vents du Soleil.', 'Devant p, on écrit m et pas n : champ. Le p est muet, mais on le retrouve dans « champêtre ».'),
     Ss('u12-esp-305', 3, T, 'Chaque matin, la station', 're…oit', 'reçoit', 'des messages du centre de contrôle.', 'Devant o, le c a besoin d\'une cédille pour faire « s » : il reçoit, comme un reçu.'),
     Gu('u12-esp-306', 3, T, 'Pour nous entraîner comme les astronautes, nous', 'plon…ons', 'plongeons', 'dans une grande piscine.', 'Devant o, il faut un e pour garder le g doux : nous plongeons, comme nous mangeons.'),
@@ -205,15 +205,15 @@
     In('u12-esp-310', 3, T, 'Avec la lunette, Sacha voit', 'mie…', 'mieux', 'les cratères de la Lune.', 'Mieux finit par un x muet, comme « deux ». Ce mot invariable ne change jamais : m-i-e-u-x.'),
 
     // Palier 4 : saisie, pièges de toutes les cartes
-    Mu('u12-esp-401', 4, T, 'Les savants de l\'Antiquité savaient déjà que la Terre n\'est pas un disque', 'pla…', 'plat', '.', 'Pense au féminin « plate » : on y entend le t. Le mot « plat » finit donc par un t muet.'),
-    Do('u12-esp-402', 4, T, 'La Lune a un', 'e…et', 'effet', 'sur les marées des océans.', 'Au début du mot, ef- double souvent la consonne : effacer, effet. On écrit deux f.'),
+    Mu('u12-esp-401', 4, T, 'En apesanteur, les astronautes boivent leur', 'sir…', 'sirop', 'à la paille, dans une poche fermée.', 'Piège : le verbe « siroter » fait penser à un t, mais sirop finit par un p muet. C\'est un mot à mémoriser.'),
+    Do('u12-esp-402', 4, T, 'Ce grand musée', 'ho…ore', 'honore', 'les pionniers de la conquête spatiale.', 'Piège : honneur prend deux n, mais le verbe honorer n\'en prend qu\'un : le musée honore, comme honorable.'),
     Ac('u12-esp-403', 4, T, 'Dans le club d\'astronomie, chaque', 'él…ve', 'élève', 'dessine une comète.', 'Coupe : é-lè-ve. Le premier e dit « é » ; le second, devant une syllabe avec un e muet, prend un accent grave.'),
-    Mb('u12-esp-404', 4, T, 'Ce', 'ti…bre', 'timbre', 'montre une fusée qui décolle.', 'Devant b, on écrit m et pas n : timbre, comme ombre ou nombre. Les lèvres se ferment.'),
-    Ss('u12-esp-405', 4, T, 'Dans le tunnel de la station, l\'astronaute', 'gli…e', 'glisse', 'sans toucher les murs.', 'Entre deux voyelles, il faut deux s pour entendre « s » : il glisse. Avec un seul s, on lirait « glize ».'),
+    Mb('u12-esp-404', 4, T, 'Les astronautes', 'e…ènent', 'emmènent', 'des graines pour les faire pousser dans l\'espace.', 'Piège : emmener est fait de « en » et de « mener ». Devant m, le n devient m : em-mè-nent, avec aussi un accent grave.'),
+    Ss('u12-esp-405', 4, T, 'Dans la serre de la station, un', 'tourne…ol', 'tournesol', 'a fleuri en apesanteur.', 'Piège : un seul s entre deux voyelles, et pourtant on entend « s », car le mot est fait de « tourne » et de « sol », le soleil.'),
     Gu('u12-esp-406', 4, T, 'Un', 'diri…able', 'dirigeable', 'gonflé d\'hélium flotte au-dessus de l\'observatoire.', 'Devant a, il faut un e pour garder le g doux : diri-gea-ble, comme dans « nous mangeons ».'),
     Sa('u12-esp-407', 4, T, 'Sur les cartes du ciel, chaque planète a son', 's…mbole', 'symbole', '.', 'Symbole vient du grec et prend un y qui se dit « i ». Et devant b, on écrit m : sym-bo-le.'),
-    Ai('u12-esp-408', 4, T, 'La coupole colorée de l\'observatoire brille comme un', 'vitr…', 'vitrail', '.', 'Avec « un », la fin est courte : un vitrail, avec -ail, comme un travail. Pas de e final.'),
-    In('u12-esp-409', 4, T, 'Neptune est si', 'loi…', 'loin', 'du Soleil que sa lumière y est faible.', 'Piège : loin finit par -oin, sans lettre muette. Il ne change jamais, même au pluriel : ils sont loin.'),
-    In('u12-esp-410', 4, T, 'La Terre tourne sur elle-même : c\'est', 'ain…', 'ainsi', 'que le jour et la nuit se suivent.', 'Ainsi finit par un simple i, sans s ni t. Ce mot invariable est à mémoriser : ain-si.')
+    Ai('u12-esp-408', 4, T, 'Au coucher, le disque', 'verm…', 'vermeil', 'du Soleil glisse derrière l\'horizon.', 'Vermeil veut dire « d\'un rouge vif ». Il se rapporte à « le disque », un masculin : la fin est courte, -eil. Au féminin : vermeille.'),
+    In('u12-esp-409', 4, T, 'Avec le nouveau télescope, les astronomes verront', '…vantage', 'davantage', 'd\'étoiles.', 'Piège : davantage, qui veut dire « plus », s\'écrit en un seul mot, sans apostrophe. Ne le confonds pas avec « un avantage ».'),
+    In('u12-esp-410', 4, T, 'Toutes les planètes ont au moins une lune,', 'horm…', 'hormis', 'Mercure et Vénus.', 'Hormis veut dire « sauf ». Il commence par un h muet et finit par un s qu\'on prononce. Ce mot invariable ne change jamais.')
   ]);
 })();

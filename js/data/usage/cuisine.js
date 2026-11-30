@@ -37,22 +37,22 @@
     M('u1-cui-303', 3, T, 'À Montélimar, on fabrique un délicieux', 'nouga…', 'nougat', 'aux amandes et au miel.', 'Pense à « nougatine », une sorte de caramel aux amandes : le t s\'entend. Le mot « nougat » finit par un t muet.'),
     M('u1-cui-304', 3, T, 'Le cuisinier ajoute un peu de', 'lar…', 'lard', 'fumé dans la soupe aux haricots.', 'Pense à « lardon », un petit morceau de lard : on y entend le d. Le mot « lard » finit donc par un d muet.'),
     M('u1-cui-305', 3, T, 'Sur mes crêpes, je verse un filet de', 'siro…', 'sirop', 'd\'érable.', 'Pense au verbe « siroter », qui vient de « sirop » : on y entend le p. Le mot « sirop » finit donc par un p muet.'),
-    M('u1-cui-306', 3, T, 'Ce petit gâteau est', 'délica…', 'délicat', 'à démouler : il se casse facilement.', 'Au féminin, on dit « délicate » : le t s\'entend. Le mot « délicat » garde donc un t muet à la fin.'),
+    M('u1-cui-306', 3, T, 'Ce velouté de potiron a un', 'goû…', 'goût', 'légèrement sucré qui plaît à toute la famille.', 'Pense au verbe « goûter » ou à l\'adjectif « goûteux » : on y entend le t. Le mot « goût » finit donc par un t muet.'),
     M('u1-cui-307', 3, T, 'Sur le cake, le pâtissier pose un fruit', 'confi…', 'confit', 'rouge et brillant.', 'Au féminin, on dit « confite », comme une orange confite : le t s\'entend. Le mot « confit » garde un t muet.'),
-    M('u1-cui-308', 3, T, 'Ce sablé aux noisettes est', 'croquan…', 'croquant', 'sous la dent.', 'Au féminin, on dit « croquante » : le t s\'entend. Le mot « croquant » garde donc un t muet à la fin.'),
-    M('u1-cui-309', 3, T, 'Ce gâteau à la noix de coco a un cœur', 'fondan…', 'fondant', 'et tiède.', 'Au féminin, on dit « fondante », comme une glace fondante : le t s\'entend. « Fondant » finit par un t muet.'),
+    M('u1-cui-308', 3, T, 'Après le couscous, nous savourons un', 'sorbe…', 'sorbet', 'au citron vert servi dans des coupes givrées.', 'Pense à « sorbetière », l\'appareil qui fabrique les sorbets : on y entend le t. Le mot « sorbet » finit donc par un t muet.'),
+    M('u1-cui-309', 3, T, 'Le pâtissier passe la farine au', 'tami…', 'tamis', 'pour enlever tous les petits grumeaux.', 'Pense au verbe « tamiser » : on y entend le s, qui chante « z ». Le mot « tamis » finit donc par un s muet.'),
     M('u1-cui-310', 3, T, 'Le', 'poule…', 'poulet', 'aux olives dore doucement dans le four.', 'Pense à « poulette », une jeune poule : on y entend le t. Le mot « poulet » finit donc par un t muet.'),
 
     // Palier 4 : saisie, pièges (la lettre muette n'est pas celle qu'on croit)
     M('u1-cui-401', 4, T, 'L\'odeur du pain grillé m\'ouvre l\'', 'appéti…', 'appétit', '.', 'Pense à « appétissant » : on y entend le t. Le mot « appétit » finit donc par un t muet, et non par un s.'),
     M('u1-cui-402', 4, T, 'Le riz est un', 'alimen…', 'aliment', 'que l\'on mange dans le monde entier.', 'Pense à « alimentaire » ou à « alimentation » : le t s\'entend. Le mot « aliment » finit donc par un t muet.'),
     M('u1-cui-403', 4, T, 'Ce petit chou à la vanille est', 'exqui…', 'exquis', ': on en reprendrait volontiers !', 'Au féminin, on dit « exquise » : le s s\'entend et chante « z ». « Exquis » finit donc par un s muet, pas un z.'),
-    M('u1-cui-404', 4, T, 'Les sushis sont un plat', 'japonai…', 'japonais', 'à base de riz et de poisson.', 'Au féminin, on dit « japonaise » : on entend le s. « Japonais » finit donc par un s muet, pas par un t ni un x.'),
+    M('u1-cui-404', 4, T, 'De tous les gâteaux de la boulangerie, le mille-feuille reste mon dessert', 'favor…', 'favori', '.', 'Piège ! Au féminin, on dit « favorite », avec un t, mais le masculin « favori » s\'écrit sans lettre muette. C\'est l\'exception de la carte.'),
     M('u1-cui-405', 4, T, 'Avant le repas, je mets le', 'couver…', 'couvert', 'pour toute la famille.', 'Pense à « couverture » ou à « couverte » : on y entend le t. Le mot « couvert » finit donc par un t muet.'),
-    M('u1-cui-406', 4, T, 'Le couscous aux légumes de mon oncle est', 'succulen…', 'succulent', '.', 'Au féminin, on dit « succulente », comme une sauce succulente : le t s\'entend. « Succulent » finit par un t, pas un d.'),
-    M('u1-cui-407', 4, T, 'Le chef verse un bouillon', 'bouillan…', 'bouillant', 'sur les légumes.', 'Au féminin, on dit « bouillante », comme l\'eau bouillante : le t s\'entend. « Bouillant » garde donc un t muet.'),
-    M('u1-cui-408', 4, T, 'Ton gâteau marbré est vraiment', 'excellen…', 'excellent', '!', 'Au féminin, on dit « excellente » : on entend le t. Le mot « excellent » finit donc par un t muet, pas par un d.'),
-    M('u1-cui-409', 4, T, 'Seul un adulte utilise ce couteau', 'tranchan…', 'tranchant', 'pour couper le pain.', 'Au féminin, on dit « tranchante », comme une lame tranchante : le t s\'entend. « Tranchant » garde un t muet.'),
+    M('u1-cui-406', 4, T, 'Pour le repas de fête, le chef prépare chaque', 'me…', 'mets', 'avec un soin infini.', 'Piège ! Un mets, c\'est un plat cuisiné : il finit par un t et un s muets, même au singulier. Ne le confonds pas avec « il met », du verbe mettre.'),
+    M('u1-cui-407', 4, T, 'Cette orange est si juteuse qu\'elle remplit à elle seule un grand verre de', 'ju…', 'jus', '.', 'Piège ! « Juteux » fait entendre un t, mais « jus » finit par un s muet. Ici, le mot de la famille trompe : c\'est un mot à mémoriser.'),
+    M('u1-cui-408', 4, T, 'Sur la balance de la cuisine, je vérifie le', 'poi…', 'poids', 'exact de la farine.', 'Piège ! On pense à « peser », qui n\'aide pas : « poids » prend deux lettres muettes, un d et un s. Ne le confonds pas avec les petits « pois ».'),
+    M('u1-cui-409', 4, T, 'Mamie fait cuire un', 'coin…', 'coing', 'avec du sucre pour préparer une gelée ambrée et parfumée.', 'Pense à « cognassier », l\'arbre qui donne ce fruit : on y entend le g. Le fruit s\'écrit « coing », à ne pas confondre avec le « coin » de la table.'),
     M('u1-cui-410', 4, T, 'En camping, nous faisons cuire les pâtes sur un', 'récha…', 'réchaud', '.', 'Le réchaud sert à chauffer : il vient de « chaud ». Au féminin, on dit « chaude », donc on écrit le d muet.')
   ]);
 
@@ -67,7 +67,7 @@
     D('u2-cui-107', 1, T, 'À la récré, je croque une', 'po…e', 'pomme', 'rouge et juteuse.', 'Le mot « pomme » s\'écrit avec deux m : c\'est un mot à mémoriser, comme « pommier », l\'arbre qui la porte.', ['pome', 'pomm', 'paume']),
     D('u2-cui-108', 1, T, 'Au restaurant, papa demande l\'', 'a…ition', 'addition', 'au serveur.', 'Le mot « addition » double le d au début : c\'est le même mot que l\'addition des calculs.', ['adition', 'adittion', 'adission']),
     D('u2-cui-109', 1, T, 'Le boulanger sort une', 'bague…e', 'baguette', 'bien dorée du four.', 'La finale -ette double le t : une baguette, avec deux t, comme une fourchette.', ['baguete', 'baguète', 'baguettte']),
-    D('u2-cui-110', 1, T, 'Avec les doigts, j\'', 'e…rite', 'effrite', 'le biscuit sur la crème.', 'Au début du mot, ef- double souvent le f : effriter, comme effacer et effort.', ['efrite', 'éfrite', 'efffrite']),
+    D('u2-cui-110', 1, T, 'Au goûter, Lina', 'o…re', 'offre', 'une crêpe à son ami.', 'Au début du mot, of- double le f : offrir, elle offre, comme une offre.', ['ofre', 'ôfre', 'offfre']),
 
     // Palier 2 : saisie, doubles fréquents
     D('u2-cui-201', 2, T, 'Ma tante m\'a appris la', 'rece…e', 'recette', 'de la tarte aux poires.', 'Le mot « recette » finit en -ette : on double le t, comme dans « galette » et « baguette ».'),
@@ -82,15 +82,15 @@
     D('u2-cui-210', 2, T, 'Ma grand-mère cuit le ragoût dans une', 'coco…e', 'cocotte', 'en fonte.', 'La finale -otte double le t : une cocotte, comme une carotte ou une marmotte.'),
 
     // Palier 3 : saisie, mots du marché et de la cuisine
-    D('u2-cui-301', 3, T, 'L\'hiver, à la montagne, nous mangeons une', 'racle…e', 'raclette', 'en famille.', 'La finale -ette double le t : une raclette, comme une fourchette ou une baguette.'),
+    D('u2-cui-301', 3, T, 'Dans son petit restaurant, le chef', 'a…ueille', 'accueille', 'chaque client avec un grand sourire.', 'Au début du mot, ac- double ici le c : accueillir, comme accrocher. Attention, la suite s\'écrit -ueil, comme dans « cueillir ».'),
     D('u2-cui-302', 3, T, 'En Lorraine, on fait des tartes à la', 'mirabe…e', 'mirabelle', ', une petite prune jaune.', 'La finale -elle double le l : une mirabelle, comme une belle prune bien dorée.'),
-    D('u2-cui-303', 3, T, 'Le boucher entoure le morceau de bœuf d\'une', 'fice…e', 'ficelle', 'pour la cuisson.', 'La finale -elle double le l : une ficelle, comme une poubelle ou une vaisselle.'),
+    D('u2-cui-303', 3, T, 'Pour la sauce au pistou, je dois', 'e…euiller', 'effeuiller', 'délicatement les branches de basilic.', 'Au début du mot, ef- double ici le f : effeuiller, c\'est enlever les feuilles, comme effacer et effort.'),
     D('u2-cui-304', 3, T, 'Le', 'sou…lé', 'soufflé', 'au fromage gonfle dans le four.', 'Le soufflé se gonfle d\'air, comme quand on souffle : les deux mots prennent deux f.'),
     D('u2-cui-305', 3, T, 'Au restaurant, le serveur note notre', 'co…ande', 'commande', 'sur un carnet.', 'Le mot « commande » s\'écrit avec deux m, comme le verbe « commander », de la même famille.'),
     D('u2-cui-306', 3, T, 'En entrée, le chef sert une', 'te…ine', 'terrine', 'de légumes.', 'Le mot « terrine » prend deux r, comme « terre » : autrefois, la terrine était un plat en terre cuite.'),
     D('u2-cui-307', 3, T, 'Une', 'gou…e', 'goutte', 'de jus de citron suffit pour la sauce.', 'Le mot « goutte » s\'écrit avec deux t, comme « gouttelette » et « égoutter ».'),
     D('u2-cui-308', 3, T, 'Au marché, le', 'poisso…ier', 'poissonnier', 'vend des sardines fraîches.', 'Dans « poissonnier », le n est doublé : on le retrouve aussi dans « poissonnerie ».'),
-    D('u2-cui-309', 3, T, 'Je mélange l\'huile et le vinaigre pour faire la', 'vinaigre…e', 'vinaigrette', '.', 'La finale -ette double le t : la vinaigrette, une petite sauce faite avec du vinaigre.'),
+    D('u2-cui-309', 3, T, 'Avec sa croûte dorée et son fromage fondu, ce gratin a l\'air vraiment', 'a…étissant', 'appétissant', '.', 'Au début du mot, ap- double ici le p : appétissant, de la même famille qu\'« appétit », comme apporter.'),
     D('u2-cui-310', 3, T, 'Papa va', 'a…umer', 'allumer', 'le four pour cuire la pizza.', 'Le mot « allumer » prend deux l au début : c\'est un mot à mémoriser, comme « allumette ».'),
 
     // Palier 4 : saisie, pièges (une seule consonne, ou une double inattendue)
@@ -136,12 +136,12 @@
     A('u3-cui-302', 3, T, 'Mamie remplit la', 'théi…re', 'théière', 'pour le goûter de quatre heures.', 'Dans « thé-iè-re », la syllabe suivante a un e muet : on met un accent grave sur le deuxième e.'),
     A('u3-cui-303', 3, T, 'Le matin, papa met en marche la', 'cafeti…re', 'cafetière', '.', 'Dans « ca-fe-tiè-re », la syllabe suivante a un e muet : on met un accent grave, è.'),
     A('u3-cui-304', 3, T, 'Range le beurre dans le', 'r…frigérateur', 'réfrigérateur', 'pour qu\'il reste frais.', 'Coupe : ré-fri-gé-ra-teur. Les deux e finissent leur syllabe et se disent « é » : accents aigus.'),
-    A('u3-cui-305', 3, T, 'Ce soir, nous mangeons du poulet', 'saut…', 'sauté', 'aux poivrons.', 'Coupe en syllabes : sau-té. On entend « é » à la fin du mot : on met un accent aigu.'),
-    A('u3-cui-306', 3, T, 'Pour le pique-nique, nous tartinons du', 'pât…', 'pâté', 'sur le pain.', 'Coupe en syllabes : pâ-té. Le e de la fin se dit « é » : on met un accent aigu.'),
+    A('u3-cui-305', 3, T, 'Le dimanche, nous ramassons des champignons dans la', 'for…t', 'forêt', 'pour préparer une omelette.', 'L\'accent circonflexe de « forêt » remplace un ancien s, qu\'on retrouve dans « forestier » et « forestière ».'),
+    A('u3-cui-306', 3, T, 'Ce petit restaurant de Lyon est', 'c…lèbre', 'célèbre', 'pour ses quenelles et ses tartes aux pralines.', 'Coupe : cé-lè-bre. Le premier e finit sa syllabe et se dit « é » : accent aigu. Le second, devant une syllabe muette, prend un accent grave.'),
     A('u3-cui-307', 3, T, 'Le dimanche, mamie fait cuire un', 'r…ti', 'rôti', 'de porc au four.', 'L\'accent circonflexe de « rôti » remplace un ancien s : autrefois, on disait « rostir » pour rôtir.'),
     A('u3-cui-308', 3, T, 'Pour le barbecue, le boucher coupe une', 'c…telette', 'côtelette', 'de porc.', 'Le ô de « côtelette » vient de « côte », où il remplace un ancien s qu\'on retrouve dans « accoster ».'),
-    A('u3-cui-309', 3, T, 'Le pâtissier ajoute de la', 'g…latine', 'gélatine', 'pour que la mousse tienne bien.', 'Coupe en syllabes : gé-la-ti-ne. Le e finit la syllabe et se dit « é » : on met un accent aigu.'),
-    A('u3-cui-310', 3, T, 'La', 'pâtissi…re', 'pâtissière', 'décore ses éclairs avec du chocolat.', 'Dans « pâ-tis-siè-re », la syllabe suivante a un e muet : on met un accent grave, è.'),
+    A('u3-cui-309', 3, T, 'Pour les lasagnes, le cuisinier verse une épaisse sauce', 'b…chamel', 'béchamel', 'entre les couches de pâtes.', 'Coupe : bé-cha-mel. Le premier e finit sa syllabe et se dit « é » : accent aigu. Le dernier, suivi d\'un l prononcé dans la même syllabe, n\'en prend pas.'),
+    A('u3-cui-310', 3, T, 'Mamie pose la tarte aux pommes sur le rebord de la', 'fen…tre', 'fenêtre', 'pour la laisser refroidir.', 'L\'accent circonflexe de « fenêtre » remplace un ancien s : autrefois, on écrivait « fenestre ».'),
 
     // Palier 4 : saisie, pièges (pas d'accent)
     A('u3-cui-401', 4, T, 'Je râpe le', 'z…ste', 'zeste', 'd\'un citron dans la pâte.', 'Piège : pas d\'accent dans « zeste », car le e est suivi de deux consonnes, s et t : zes-te.'),
@@ -182,10 +182,10 @@
     B('u4-cui-210', 2, T, 'Dans la salade, j\'ajoute des rondelles de', 'conco…bre', 'concombre', '.', 'Devant le b, on écrit m : con-com-bre. Mais devant le c du milieu, on garde un n.'),
 
     // Palier 3 : saisie, mots plus longs, mm et m dans des mots du monde
-    B('u4-cui-301', 3, T, 'Au restaurant, mon oncle choisit des', 'ga…bas', 'gambas', 'grillées.', 'Devant le b, on écrit m au lieu de n : gam-bas, de grosses crevettes.'),
+    B('u4-cui-301', 3, T, 'Ce dimanche, papa nous', 'e…mène', 'emmène', 'goûter les spécialités du marché de Noël.', 'Devant le m de « mener », on écrit m : em-mè-ne. Le mot prend donc deux m, comme « emmener ».'),
     B('u4-cui-302', 3, T, 'Les pâtes sont prêtes : il faut les servir', 'i…édiatement', 'immédiatement', '.', 'Devant le m, on écrit m : im-mé-dia-te-ment. Le mot prend donc deux m.'),
     B('u4-cui-303', 3, T, 'Le boulanger du village vend un bon pain', 'ca…pagnard', 'campagnard', '.', 'Devant le p, on écrit m au lieu de n : cam-pa-gnard, comme « campagne ».'),
-    B('u4-cui-304', 3, T, 'En Afrique de l\'Ouest, le', 'go…bo', 'gombo', 'est un légume vert très apprécié.', 'Devant le b, on écrit m au lieu de n : gom-bo. Les lèvres se ferment pour dire m, puis b.'),
+    B('u4-cui-304', 3, T, 'Le petit restaurant du port a une', 'a…biance', 'ambiance', 'chaleureuse et joyeuse.', 'Devant le b, on écrit m au lieu de n : am-bian-ce. Plus loin, devant le c, on garde un n : regarde chaque fois la lettre qui suit.'),
     B('u4-cui-305', 3, T, 'Le samedi, papa fait ses', 'e…plettes', 'emplettes', 'au marché du quartier.', 'Devant le p, on écrit m au lieu de n : des em-plet-tes, de petits achats.'),
     B('u4-cui-306', 3, T, 'Le chef', 'asse…ble', 'assemble', 'les couches de son gâteau à étages.', 'Devant le b, on écrit m au lieu de n : il as-sem-ble, comme dans « ensemble ».'),
     B('u4-cui-307', 3, T, 'Je plonge mes bâtonnets de carotte dans la', 'tre…pette', 'trempette', 'au fromage blanc.', 'Devant le p, on écrit m au lieu de n : trem-pet-te, car on trempe les légumes dans la sauce.'),
@@ -197,12 +197,12 @@
     B('u4-cui-401', 4, T, 'À la fête foraine, j\'achète un', 'bo…bon', 'bonbon', 'à la fraise.', 'Piège : « bonbon » garde son n devant le b. C\'est une exception à retenir, avec « bonbonne ».'),
     B('u4-cui-402', 4, T, 'Papa remplit une', 'bo…bonne', 'bonbonne', 'd\'eau fraîche pour le pique-nique.', 'Piège : « bonbonne » garde son n devant le b, comme « bonbon ». C\'est une exception à retenir.'),
     B('u4-cui-403', 4, T, 'Le gâteau est un peu trop cuit,', 'néa…moins', 'néanmoins', 'il reste délicieux.', 'Piège : « néanmoins » garde son n devant le m. C\'est une exception de la carte, à retenir.'),
-    B('u4-cui-404', 4, T, 'Le boucher coupe la', 'via…de', 'viande', 'en petits morceaux.', 'Piège : devant le d, on écrit n, pas m. La règle du m ne vaut que devant m, b et p.'),
+    B('u4-cui-404', 4, T, 'Pour réussir le gâteau, respecte bien le', 'te…ps', 'temps', 'de cuisson indiqué dans la recette.', 'Piège : on n\'entend pas le p de « temps », mais il est bien écrit, et devant lui on met un m, comme dans « printemps » et « longtemps ».'),
     B('u4-cui-405', 4, T, 'Je tartine de la', 'co…fiture', 'confiture', 'sur ma crêpe.', 'Piège : devant le f, on écrit n : con-fi-tu-re. Le m ne va que devant m, b et p.'),
-    B('u4-cui-406', 4, T, 'Une feuille de', 'me…the', 'menthe', 'parfume la salade de fruits.', 'Piège : devant le t, on écrit n : men-the. Le m ne va que devant m, b et p.'),
-    B('u4-cui-407', 4, T, 'Les', 'i…vités', 'invités', 'arrivent pour goûter le gâteau d\'anniversaire.', 'Piège : devant le v, on écrit n : in-vi-tés. Le m ne va que devant m, b et p.'),
-    B('u4-cui-408', 4, T, 'Ma tante prépare une soupe de', 'le…tilles', 'lentilles', 'corail.', 'Piège : devant le t, on écrit n : len-tilles. Le m ne va que devant m, b et p.'),
-    B('u4-cui-409', 4, T, 'Au marché, nous achetons un filet d\'', 'ora…ges', 'oranges', 'pour faire du jus.', 'Piège : devant le g, on écrit n : o-ran-ges. Le m ne va que devant m, b et p.'),
-    B('u4-cui-410', 4, T, 'Une pincée de persil', 'e…bellit', 'embellit', 'l\'assiette de purée.', 'Pas de piège ici : devant le b, on écrit bien m. Il em-bel-lit l\'assiette, il la rend plus belle.')
+    B('u4-cui-406', 4, T, 'Le', 'parfu…', 'parfum', 'de la vanille et de la cannelle envahit toute la cuisine.', 'Piège : aucune lettre ne suit, et pourtant « parfum » finit par un m. Pense à « parfumer », où l\'on entend bien le m.'),
+    B('u4-cui-407', 4, T, 'Pour amuser les enfants, le pizzaïolo donne un', 'no…', 'nom', 'rigolo à chacune de ses pizzas.', 'Piège : « nom » finit par un m sans b ni p après lui. Pense à « nommer », de la même famille, et ne le confonds pas avec « non ».'),
+    B('u4-cui-408', 4, T, 'Après la longue balade en forêt, toute la famille a une', 'fai…', 'faim', 'de loup.', 'Piège : aucune lettre ne suit, et pourtant on écrit m : « faim ». Pense à « affamé », de la même famille, où l\'on entend le m.'),
+    B('u4-cui-409', 4, T, 'Sur sa tartine, papa pose une fine tranche de', 'co…té', 'comté', ', un fromage du Jura.', 'Piège : « comté » garde un m devant le t, une exception venue du latin. On le retrouve dans « Franche-Comté », la région de ce fromage.'),
+    B('u4-cui-410', 4, T, 'Après les fêtes, le chat gourmand de la boulangère a pris un peu d\'', 'embo…point', 'embonpoint', '.', 'Piège : « embonpoint » vient de « en bon point » et garde son n devant le p, une exception de la carte. Le premier m, devant le b, suit la règle.')
   ]);
 })();

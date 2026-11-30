@@ -45,14 +45,14 @@
 
     // Palier 4 : pièges, une lettre de plus et le mot change de sens
     S('u5-cui-401', 4, T, 'Le pâtissier fouette une crème bien', 'épai…e', 'épaisse', '.', 'Au féminin, épais devient épaisse : deux s pour garder le son « s ». Avec un seul, on lirait « épaize ».'),
-    S('u5-cui-402', 4, T, 'Le pêcheur vend un beau', 'poi…on', 'poisson', 'frais au marché du port.', 'Entre deux voyelles, deux s font « s » : un poisson. Avec un seul s, on entendrait « z » et ce serait un autre mot.'),
+    S('u5-cui-402', 4, T, 'Avant de servir la salade, le chef l\'', 'assai…onne', 'assaisonne', 'd\'huile et de citron.', 'Piège : le mot commence par deux s qui font « s », puis un seul s entre deux voyelles qui fait « z ». Assaisonner est de la même famille que « saison ».'),
     S('u5-cui-403', 4, T, 'Le chef', 're…oit', 'reçoit', 'ses invités avec un grand sourire.', 'Devant le o, le c prend une cédille : il reçoit. Devant e, elle disparaît : recevoir, nous recevons.'),
     S('u5-cui-404', 4, T, 'Pendant la cuisson, papa doit', 'arro…er', 'arroser', 'le poulet avec son jus.', 'Pense à « arrosoir » : un seul s, qui chante « z » entre deux voyelles. Avec deux s, on entendrait « s » et non « z ».'),
-    S('u5-cui-405', 4, T, 'Avec une fourchette, il faut', 'écra…er', 'écraser', 'les pommes de terre pour la purée.', 'Un seul s entre deux voyelles chante « z » : écraser. Deux s feraient « écrasser », qui n\'existe pas.'),
+    S('u5-cui-405', 4, T, 'Avant de cuisiner, le chef nous donne un', 'aper…u', 'aperçu', 'de son menu de fête.', 'Devant le u, le c prend une cédille pour faire « s » : un aperçu. Pense à « apercevoir » : devant le e, le c reste sans cédille.'),
     S('u5-cui-406', 4, T, 'Pour faire une omelette, je dois', 'ca…er', 'casser', 'quatre œufs dans un bol.', 'Deux s pour entendre « s » : casser des œufs. Avec un seul s, c\'est « caser », ranger dans une petite place.'),
     S('u5-cui-407', 4, T, 'Le boulanger saupoudre ses petits pains de graines de', 'sé…ame', 'sésame', '.', 'Entre le é et le a, on entend « z » : un seul s suffit. Le début du mot, lui, prend un s simple.'),
     S('u5-cui-408', 4, T, 'Ensemble, nous', 'pla…ons', 'plaçons', 'les biscuits sur la plaque du four.', 'Le verbe placer s\'écrit avec un c. Devant le o, ce c prend une cédille pour garder « s » : nous plaçons.'),
-    S('u5-cui-409', 4, T, 'Sur la pizza, maman ajoute des feuilles de', 'ba…ilic', 'basilic', 'frais.', 'Entre le a et le i, on entend « z » : un seul s suffit, comme dans « une rose ».'),
+    S('u5-cui-409', 4, T, 'Sur la terrasse du restaurant, un grand', 'para…ol', 'parasol', 'protège les clients du soleil.', 'Piège : un seul s entre deux voyelles, et pourtant on entend « s ». Parasol est formé de « para » et de « sol », le soleil : le s garde le son qu\'il a au début de « sol ».'),
     S('u5-cui-410', 4, T, 'Je coupe un peu de', '…iboulette', 'ciboulette', 'au-dessus de l\'omelette.', 'Ce mot commence par un c, qui fait « s » devant i : la ciboulette. On ne l\'écrit pas avec un s.')
   ]);
 
@@ -86,24 +86,24 @@
     G('u6-cui-302', 3, T, 'Le marchand pose un', 'ca…ot', 'cageot', 'de pêches sur l\'étal.', 'Devant le o, il faut un e pour garder le g doux : un cageot. Sans lui, on lirait « cagot ».'),
     G('u6-cui-303', 3, T, 'Sur la tarte au citron, le chef dépose une', 'merin…e', 'meringue', 'légère.', 'Pour garder le g dur devant le e final, on écrit gue : une meringue, comme une mangue.'),
     G('u6-cui-304', 3, T, 'Au goûter, je bois une', 'oran…ade', 'orangeade', 'bien fraîche.', 'Devant le a, on glisse un e pour garder le g doux : une orangeade. Elle vient du mot « orange ».'),
-    G('u6-cui-305', 3, T, 'Au fond du jardin, notre', 'pota…er', 'potager', 'donne des tomates et des radis.', 'Devant le e, le g se prononce comme un j : un potager. On n\'écrit pas de j.'),
+    G('u6-cui-305', 3, T, 'Sur la table du réveillon, un', 'bou…oir', 'bougeoir', 'en argent éclaire les assiettes.', 'Devant le o, on glisse un e pour garder le g doux : un bougeoir. Sans lui, on lirait « bougoir ». Pense à « bougie », de la même famille.'),
     G('u6-cui-306', 3, T, 'Pour le repas de Pâques, papa fait cuire un', 'gi…ot', 'gigot', 'avec de l\'ail.', 'Devant le o, le g est dur : un gigot. Le premier g, devant i, est doux comme un j.'),
     G('u6-cui-307', 3, T, 'Le', 'boulan…er', 'boulanger', 'se lève très tôt pour faire le pain.', 'Devant le e, le g est doux comme un j : le boulanger. Pense à « boulangerie », de la même famille.'),
     G('u6-cui-308', 3, T, 'Pour la fête, nous dressons une table très', 'lon…e', 'longue', 'dans le jardin.', 'Pour garder le g dur devant e, on ajoute un u : longue. Sans lui, on lirait « longe ».'),
-    G('u6-cui-309', 3, T, 'Le poulet est servi avec une', '…arniture', 'garniture', 'de petits pois.', 'Devant le a, le g est dur : une garniture. Pense à « garnir », de la même famille.'),
-    G('u6-cui-310', 3, T, 'Sur les tartines, je mets de la', '…elée', 'gelée', 'de groseilles.', 'Devant le e, le g est doux comme un j : la gelée. Pense à « geler » : le g reste doux.'),
+    G('u6-cui-309', 3, T, 'Chaque matin, le boulanger sort du four des', 'ba…ettes', 'baguettes', 'bien dorées.', 'Pour garder le g dur devant e, on ajoute un u : une baguette. Sans lui, on lirait « bajette ».'),
+    G('u6-cui-310', 3, T, 'Pour obtenir une pâte bien lisse, le pâtissier la pétrit', 'lon…ement', 'longuement', '.', 'L\'adverbe se forme sur le féminin « longue » : longuement garde le u pour que le g reste dur devant e.'),
 
     // Palier 4 : pièges, le u muet et le e glissé
     G('u6-cui-401', 4, T, 'Hier, mon frère', 'parta…ait', 'partageait', 'son goûter avec ses amis.', 'Pour garder le g doux devant a, on glisse un e : il partageait. Sans lui, on lirait « partagait ».'),
     G('u6-cui-402', 4, T, 'Nous', 'plon…ons', 'plongeons', 'les pâtes dans l\'eau bouillante.', 'Le e glissé garde le g doux devant o : nous plongeons. Sans lui, on lirait « plon-gons ».'),
     G('u6-cui-403', 4, T, 'Au jardin de mamie, le', 'fi…ier', 'figuier', 'est couvert de fruits.', 'Pour garder le g dur devant i, on ajoute un u : le figuier, l\'arbre qui donne les figues.'),
-    G('u6-cui-404', 4, T, 'Après un bon repas, il faut du temps pour', 'di…érer', 'digérer', '.', 'Devant le é, le g est doux comme un j : digérer. Pense à « digestion », de la même famille.'),
+    G('u6-cui-404', 4, T, 'Préparer le repas de fête pour trente invités est', 'fati…ant', 'fatigant', ', mais quelle joie !', 'Piège : l\'adjectif s\'écrit sans u, fatigant, car devant a le g est déjà dur. Seul le verbe garde le u : « en se fatiguant ».'),
     G('u6-cui-405', 4, T, 'Ce plat asiatique est parfumé au', 'gin…embre', 'gingembre', '.', 'Devant le e, le g est doux comme un j : le gingembre. Le premier g, devant i, est doux lui aussi.'),
-    G('u6-cui-406', 4, T, 'Papa range les glaces dans le', 'con…élateur', 'congélateur', '.', 'Devant le é, le g est doux comme un j : le congélateur. Pense à « geler » et à « congeler ».'),
+    G('u6-cui-406', 4, T, 'Le caviar, ces petits œufs noirs, vient d\'un grand poisson : l\'', 'estur…on', 'esturgeon', '.', 'Devant le o, on glisse un e pour garder le g doux : l\'esturgeon, comme un pigeon. Sans lui, on lirait « esturgon ».'),
     G('u6-cui-407', 4, T, 'Je bois une', 'gor…ée', 'gorgée', 'de jus de pomme bien frais.', 'Le premier g est dur devant o, le second est doux devant é : une gorgée. Pense à « gorge ».'),
-    G('u6-cui-408', 4, T, 'Dans la sauce, le chef ajoute des feuilles d\'', 'estra…on', 'estragon', '.', 'Devant le o, le g est dur : l\'estragon. Il ne faut ajouter ni u ni e.'),
-    G('u6-cui-409', 4, T, 'Au bord de la mer, nous goûtons une', 'lan…ouste', 'langouste', 'toute rouge.', 'Devant le o, le g est dur : une langouste. Le u ne sert que devant e ou i.'),
-    G('u6-cui-410', 4, T, 'Pour la fête de mon cousin, nous offrons des', 'dra…ées', 'dragées', 'aux amandes.', 'Devant le é, le g est doux comme un j : une dragée. On ne l\'écrit pas avec un j.')
+    G('u6-cui-408', 4, T, 'Avant de découper le rôti, le chef', 'ai…ise', 'aiguise', 'la lame de son couteau.', 'Ici, le u de gu se prononce : ai-gu-ise. Il faut l\'écrire, sinon on lirait « aijise ». Pense à « aiguille », de la même famille.'),
+    G('u6-cui-409', 4, T, 'Quand nous étions petits, nous', 'man…ions', 'mangions', 'chez mamie le dimanche.', 'Piège : devant i, le g est déjà doux, pas besoin de e : nous mangions. Le e glissé ne sert que devant a ou o, comme dans « nous mangeons ».'),
+    G('u6-cui-410', 4, T, 'Pour le repas du dimanche, papa mijote un bœuf', 'bour…ignon', 'bourguignon', '.', 'Devant le i, il faut un u pour garder le g dur : bourguignon. Sans lui, on lirait « bourjignon ». Ce plat vient de Bourgogne.')
   ]);
 
   LettresBank.add('us-7', [
@@ -147,7 +147,7 @@
     V('u7-cui-401', 4, T, 'Avec le rôti, mamie sert un gratin', 'dau…inois', 'dauphinois', '.', 'Le ph se prononce « f » : dauphinois. Ce plat vient du Dauphiné, une région des Alpes.'),
     V('u7-cui-402', 4, T, 'La soupe au lait de coco est une recette', '…aïlandaise', 'thaïlandaise', '.', 'Le th se prononce « t » : la Thaïlande, une recette thaïlandaise. Le tréma fait entendre a puis i.'),
     V('u7-cui-403', 4, T, 'Fouette bien pour obtenir une pâte', '…omogène', 'homogène', ', sans grumeaux.', 'Ce mot savant commence par un h muet : homogène, c\'est-à-dire pareil partout. À mémoriser.'),
-    V('u7-cui-404', 4, T, 'Papa règle le four sur le', '…ermostat', 'thermostat', '6.', 'Le th se prononce « t » : le thermostat. Il vient de « thermo », la chaleur, comme le thermomètre.'),
+    V('u7-cui-404', 4, T, 'En cuisine, le chef dirige sa brigade comme un chef d\'', 'or…estre', 'orchestre', '.', 'Dans ce mot savant venu du grec, ch se prononce « k » : un orchestre, comme une orchidée ou une chorale.'),
     V('u7-cui-405', 4, T, 'Le samedi, nous faisons les courses à l\'', '…permarché', 'hypermarché', '.', 'En grec, « hyper » veut dire « au-dessus » : il s\'écrit avec un h muet et un y qui se lit « i ».'),
     V('u7-cui-406', 4, T, 'Les enfants goûtent leur premier plat avec', 'en…ousiasme', 'enthousiasme', '.', 'Le th se prononce « t » : l\'enthousiasme. Ce mot savant est long, il faut le mémoriser.'),
     V('u7-cui-407', 4, T, 'Dans la cuisine de grand-mère règne une', 'atmos…ère', 'atmosphère', 'joyeuse.', 'Le ph se prononce « f » : une atmosphère. On le retrouve dans « sphère », une boule.'),
@@ -196,13 +196,13 @@
     // Palier 4 : pièges, la fin entendue ne suffit pas
     N('u8-cui-401', 4, T, 'Vérifie les', 'dimen…ions', 'dimensions', 'du moule avant d\'y mettre la pâte.', 'Attention : après le n, on écrit ici -sion, qui se prononce « s ». Les dimensions, comme une pension.'),
     N('u8-cui-402', 4, T, 'À la cantine, chaque élève a une', 'por…ion', 'portion', 'de frites.', 'Attention : après le r, on écrit ici -tion, et non -sion comme dans « version ». Une portion, à retenir.'),
-    N('u8-cui-403', 4, T, 'Ce mixeur plongeant fonctionne par', 'immer…ion', 'immersion', 'dans la soupe.', 'Après le r, on écrit -sion : l\'immersion, comme une version ou une excursion.'),
-    N('u8-cui-404', 4, T, '« Avoir du pain sur la planche » est une', 'expre…ion', 'expression', 'qui parle du travail.', 'Expression est un nom courant en -ssion à retenir, comme impression ou discussion.'),
-    N('u8-cui-405', 4, T, 'La', 'transmi…ion', 'transmission', 'des recettes de famille passe de mamie à maman.', 'Pense au verbe « transmettre » : avec les verbes en -mettre, c\'est -ssion. La transmission.'),
+    N('u8-cui-403', 4, T, 'Une petite promenade après le repas aide à la', 'diges…ion', 'digestion', '.', 'Piège : après le s, le t garde son vrai son « t » : on dit « diges-tion ». On écrit -tion, jamais -ssion. Pense à « digestif ».'),
+    N('u8-cui-404', 4, T, 'Ce plat compliqué demande un moment de', 'réfle…ion', 'réflexion', 'avant de commencer.', 'Piège : on entend « ksion », et cela s\'écrit avec un x : la réflexion, comme la connexion. On n\'écrit pas « réflection ».'),
+    N('u8-cui-405', 4, T, 'Le serveur nous remercie de notre', 'compréhen…ion', 'compréhension', 'pendant l\'attente.', 'Après le n, on écrit ici -sion : la compréhension, comme une dimension. Pense à « compréhensif », de la même famille, avec un s.'),
     N('u8-cui-406', 4, T, 'Ce gâteau est préparé à l\'', 'inten…ion', 'intention', 'de mon parrain.', 'Après le n, on écrit ici -tion, comme dans « attention ». Pense à « intentionnel ».'),
     N('u8-cui-407', 4, T, 'À dix heures, nous prenons une petite', 'colla…ion', 'collation', ': une pomme et un verre de lait.', 'Le t de collation se prononce « s ». C\'est un nom en -tion à mémoriser : aucun verbe proche ne l\'explique.'),
     N('u8-cui-408', 4, T, 'Le chef sourit avec', 'satisfac…ion', 'satisfaction', ': ses invités ont tout mangé.', 'Après le c, la fin est -tion : la satisfaction, comme une réaction. Pense à « satisfait », avec son t.'),
-    N('u8-cui-409', 4, T, 'Avant la cuisson, le boulanger fait une', 'inci…ion', 'incision', 'sur le dessus du pain.', 'On entend « zion » après une voyelle : -sion avec un seul s. Une incision, comme une décision.'),
+    N('u8-cui-409', 4, T, 'Ce soir, à titre d\'', 'excep…ion', 'exception', ', nous dînons sur la terrasse.', 'Après le p, on écrit -tion : une exception, comme une réception. Pense à « exceptionnel ». Ici, le c se prononce « k ».'),
     N('u8-cui-410', 4, T, 'Au salon du chocolat, une', 'exposi…ion', 'exposition', 'présente des sculptures sucrées.', 'Le verbe « exposer » n\'a pas de t, mais le nom finit par -tion : une exposition. À retenir.')
   ]);
 })();

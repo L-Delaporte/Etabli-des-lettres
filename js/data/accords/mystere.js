@@ -44,16 +44,16 @@
     P('a1-mys-310', 3, T, 'Pendant les', 'travail', 'travaux', 'du musée, les ouvriers découvrent un passage secret.', 'Après « les », le nom est au pluriel ; « travail » fait partie des noms en -ail qui deviennent -aux.'),
 
     // Palier 4 : saisie, pièges (nombres, petit mot éloigné, œil, chaque, aucun)
-    P('a1-mys-401', 4, T, 'Le coffre s\'ouvre avec quatre', 'clé', 'clés', 'de couleurs différentes.', 'Le nombre « quatre » annonce plusieurs clés : le nom prend un s au pluriel.'),
+    P('a1-mys-401', 4, T, 'Le vieux coffre du pirate est fermé par vingt et une', 'serrure', 'serrures', 'minuscules.', '« Vingt et une » se termine par « une », mais c\'est le nombre 21 : le nom est au pluriel, serrures.'),
     P('a1-mys-402', 4, T, 'Quelques', 'piste', 'pistes', 'mènent à la vieille bibliothèque.', 'Le petit mot « quelques » annonce plusieurs pistes : le nom prend un s, et le verbe « mènent » le confirme.'),
     P('a1-mys-403', 4, T, 'Ces très anciens', 'manuscrit', 'manuscrits', 'contiennent des cartes du royaume.', 'Le petit mot « ces » est un peu loin, mais il commande : le nom est au pluriel et prend un s.'),
     P('a1-mys-404', 4, T, 'Garde les', 'œil', 'yeux', 'bien ouverts : un indice se cache ici !', 'Après « les », le nom est au pluriel ; « œil » change complètement au pluriel : il devient « yeux ».'),
     P('a1-mys-405', 4, T, 'Chaque', 'enquêteur', 'enquêteur', 'garde ses notes dans un carnet.', 'Après « chaque », le nom reste au singulier, même si le groupe est grand : pas de s.'),
     P('a1-mys-406', 4, T, 'Aucun', 'passage', 'passage', 'secret n\'est dessiné sur ce plan.', 'Après « aucun », le nom reste au singulier : il n\'y en a pas un seul, donc pas de s.'),
-    P('a1-mys-407', 4, T, 'Le grenier abrite plusieurs', 'coffre', 'coffres', 'fermés à clé.', 'Le petit mot « plusieurs » annonce toujours un pluriel : le nom prend un s.'),
+    P('a1-mys-407', 4, T, 'Autrefois, le château donnait de grands', 'bal', 'bals', 'masqués où l\'on cachait des énigmes.', 'Après « de grands », le nom est au pluriel ; « bal » est une exception en -al : il prend simplement un s, des bals.'),
     P('a1-mys-408', 4, T, 'Les plus curieux', 'objet', 'objets', 'du grenier ont chacun une histoire.', 'Le petit mot « les » est séparé du nom par « plus curieux », mais il commande : on écrit « objets ».'),
     P('a1-mys-409', 4, T, 'Sur la carte, les deux longs', 'canal', 'canaux', 'mènent à l\'île du trésor.', 'Après « les deux », le nom est au pluriel ; « canal » finit par -al, il devient « canaux ».'),
-    P('a1-mys-410', 4, T, 'Il faut trouver cinq', 'chiffre', 'chiffres', 'pour ouvrir le cadenas.', 'Le nombre « cinq » annonce plusieurs chiffres : le nom prend un s au pluriel.')
+    P('a1-mys-410', 4, T, 'Le détective et son assistante ont chacun un', 'carnet', 'carnet', 'rempli de croquis.', 'Il y a deux personnes, mais « chacun un » annonce un seul carnet par personne : le nom reste au singulier.')
   ]);
 
   LettresBank.add('acc-2', [
@@ -94,9 +94,9 @@
     A('a2-mys-310', 3, T, 'Les deux clubs de détectives organisent des concours', 'amical', 'amicaux', 'le mercredi.', 'L\'adjectif parle de « des concours » (masculin pluriel) : « amical » finit par -al, il devient « amicaux ».'),
 
     // Palier 4 : saisie, pièges (attribut, adjectif loin du nom ou avant lui, masculin et féminin ensemble)
-    A('a2-mys-401', 4, T, 'Ces énigmes sont vraiment', 'facile', 'faciles', 'à résoudre.', 'Après « sont », l\'adjectif parle de « ces énigmes » (féminin pluriel) : il finit déjà par e, on ajoute un s.'),
+    A('a2-mys-401', 4, T, 'Ces énigmes, cachées par le vieux libraire entre les pages de ses romans, sont restées', 'secret', 'secrètes', 'pendant un siècle.', 'L\'adjectif est loin, mais il parle de « ces énigmes » (féminin pluriel) : « secret » prend un accent grave, secrètes.'),
     A('a2-mys-402', 4, T, 'La pièce secrète semble', 'petit', 'petite', ', mais elle cache trois coffres.', 'Après « semble », l\'adjectif parle de « la pièce » (féminin singulier) : on ajoute un e.'),
-    A('a2-mys-403', 4, T, 'Les indices deviennent de plus en plus', 'clair', 'clairs', '.', 'Après « deviennent », l\'adjectif parle de « les indices » (masculin pluriel) : on ajoute un s.'),
+    A('a2-mys-403', 4, T, 'Le suspect portait des gants', 'marron', 'marron', 'tachés de peinture.', '« Marron » est d\'abord le nom d\'un fruit : employé comme couleur, il reste invariable, des gants marron.'),
     A('a2-mys-404', 4, T, 'Les lettres du message secret, écrites à l\'envers, restent', 'mystérieux', 'mystérieuses', '.', 'L\'adjectif est loin, mais il parle de « les lettres » (féminin pluriel) : « mystérieux » devient « mystérieuses ».'),
     A('a2-mys-405', 4, T, 'Mia découvre de', 'beau', 'belles', 'surprises dans la malle du grenier.', 'L\'adjectif est placé avant « surprises » (féminin pluriel) : « beau » devient « belles ».'),
     A('a2-mys-406', 4, T, 'Le coffre et la clé sont', 'doré', 'dorés', '.', 'L\'adjectif parle d\'un nom masculin et d\'un nom féminin ensemble : il se met au masculin pluriel.'),
@@ -133,8 +133,8 @@
 
     // Palier 3 : saisie, verbes fréquents des 2e et 3e groupes
     V('a3-mys-301', 3, T, 'Nous', 'finir', 'finissons', 'le puzzle de la carte.', 'Le sujet est « nous » : « finir » prend -issons au présent, nous finissons.'),
-    V('a3-mys-302', 3, T, 'Le chat', 'être', 'est', 'le seul témoin de l\'affaire.', 'Le sujet « le chat » est au singulier (il) : le verbe être fait « il est ».'),
-    V('a3-mys-303', 3, T, 'Vous', 'avoir', 'avez', 'la clé du mystère !', 'Le sujet est « vous » : le verbe avoir fait « vous avez » au présent.'),
+    V('a3-mys-302', 3, T, 'Le vieux chat des voisins', 'être', 'est', 'le seul témoin de l\'affaire.', 'Qui est-ce qui est témoin ? « Le chat », pas « les voisins » : singulier, le verbe être fait « il est ».'),
+    V('a3-mys-303', 3, T, 'Grâce à vos déductions, vous', 'avoir', 'avez', 'enfin la clé du mystère !', 'Le sujet est « vous », pas « vos déductions » : le verbe avoir fait « vous avez » au présent.'),
     V('a3-mys-304', 3, T, 'Je', 'aller', 'vais', 'à la bibliothèque chercher un indice.', 'Le sujet est « je » : le verbe aller change complètement au présent, je vais.'),
     V('a3-mys-305', 3, T, 'Ils', 'faire', 'font', 'une découverte étonnante.', 'Le sujet est « ils » (pluriel) : le verbe faire fait « ils font » au présent.'),
     V('a3-mys-306', 3, T, 'Tu', 'prendre', 'prends', 'des photos des empreintes.', 'Le sujet est « tu » : le verbe prendre garde son d et prend un s, tu prends.'),

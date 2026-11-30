@@ -32,14 +32,14 @@
     CE('h5-mys-210', 2, T, 'Chaque enquêteur garde', 'ses', 'indices dans sa propre boîte.', 'On peut dire « son indice », comme « sa propre boîte » : les indices sont à l\'enquêteur. On écrit « ses ».'),
 
     // Palier 3 : saisie, 5 ces / ses puis 5 c'est / s'est
-    CS('h5-mys-301', 3, T, 'Il faut comparer', 'ces', 'deux écritures-là avant de conclure.', 'On montre deux écritures précises, celles-là. Au singulier, on dirait « cette écriture-là » : c\'est « ces ».'),
-    CS('h5-mys-302', 3, T, 'Le jardinier a retrouvé', 'ses', 'clés et son sécateur sous les feuilles.', 'On peut dire « sa clé », comme « son sécateur » : les clés sont au jardinier, les siennes. On écrit « ses ».'),
+    CS('h5-mys-301', 3, T, 'Avant de conclure, il faut comparer', 'ces', 'deux écritures retrouvées hier au grenier.', 'Personne ne possède ces écritures : on désigne celles retrouvées hier. Au singulier, on dirait « cette écriture » : c\'est « ces ».'),
+    CS('h5-mys-302', 3, T, 'En fouillant le tas de feuilles mortes, le jardinier a enfin retrouvé', 'ses', 'clés, perdues depuis l\'automne.', 'Le jardinier est loin du mot, mais ce sont ses clés à lui, les siennes. Au singulier, « sa clé » : on écrit « ses ».'),
     CS('h5-mys-303', 3, T, 'Ce dessin bizarre ? Pour moi,', 'c\'est', 'une carte au trésor !', 'On peut dire « pour moi, cela est une carte au trésor » : on présente le dessin, c\'est donc « c\'est ».'),
-    CS('h5-mys-304', 3, T, 'Le hamster de la classe', 's\'est', 'glissé dans la boîte aux indices.', 'Avec « je », on dirait « je me suis glissé » : c\'est le verbe « se glisser », donc « s\'est ».'),
-    CS('h5-mys-305', 3, T, '', 'Ces', 'symboles-ci forment un message à lire dans un miroir.', 'On montre des symboles précis, ceux-ci. Au singulier, on dirait « ce symbole-ci » : on écrit « ces ».'),
+    CS('h5-mys-304', 3, T, 'Le hamster, que personne ne surveillait pendant la récréation,', 's\'est', 'glissé dans la boîte aux indices.', 'Le sujet « le hamster » est séparé du verbe. Avec « je », on dirait « je me suis glissé » : c\'est « se glisser », donc « s\'est ».'),
+    CS('h5-mys-305', 3, T, '', 'Ces', 'symboles étranges, gravés sur la porte, forment un message à lire dans un miroir.', 'On désigne des symboles précis, ceux de la porte, que personne ne possède. Au singulier, « ce symbole » : on écrit « ces ».'),
     CE('h5-mys-306', 3, T, 'Ouvrir un coffre sans clé,', 'c\'est', 'le défi du jour !', 'On peut dire « ouvrir un coffre sans clé, cela est le défi du jour » : ça marche, donc « c\'est ».'),
     CE('h5-mys-307', 3, T, 'Grâce à sa loupe, Romane', 's\'est', 'aperçue que le timbre était à l\'envers.', 'C\'est le verbe « s\'apercevoir » : on dirait « je me suis aperçue ». On écrit donc « s\'est ».'),
-    CE('h5-mys-308', 3, T, 'Ma voisine', 'sait', 'résoudre les rébus plus vite que tout le monde.', 'On peut dire « ma voisine savait résoudre les rébus » : c\'est le verbe savoir, donc « sait ».'),
+    CE('h5-mys-308', 3, T, 'Ma voisine, passionnée d\'énigmes depuis toujours,', 'sait', 'résoudre les rébus plus vite que tout le monde.', 'Une incise sépare le sujet du verbe. On peut dire « ma voisine savait résoudre les rébus » : c\'est le verbe savoir, donc « sait ».'),
     CE('h5-mys-309', 3, T, 'Le magicien a perdu', 'ses', 'cartes, mais son lapin les retrouve vite.', 'Ce sont les cartes du magicien, comme « son lapin » : le mot montre à qui elles sont. On écrit « ses ».'),
     CE('h5-mys-310', 3, T, 'Qui', 'sait', 'ouvrir ce cadenas à quatre chiffres ?', 'On peut dire « qui savait ouvrir ce cadenas ? » : c\'est le verbe savoir, on écrit donc « sait ».'),
 
@@ -62,7 +62,7 @@
     PT('h6-mys-102', 1, T, 'Pour être les premiers sur la piste, nous partons dix minutes', 'plus tôt', '.', 'On peut dire « dix minutes plus tard » : il s\'agit de l\'heure du départ, donc « plus tôt » en deux mots.'),
     PT('h6-mys-103', 1, T, 'Cinq minutes', 'plus tôt', ', tu aurais vu le facteur déposer la lettre mystère.', 'On peut dire « cinq minutes plus tard » : on parle du moment où arrive le facteur. On écrit « plus tôt ».'),
     PT('h6-mys-104', 1, T, 'Le jour de la grande enquête, le musée ouvre deux heures', 'plus tôt', '.', 'On peut dire « deux heures plus tard » : c\'est l\'heure d\'ouverture qui change, donc « plus tôt ».'),
-    PT('h6-mys-105', 1, T, 'Ce matin, Hugo s\'est levé bien', 'plus tôt', 'que sa sœur pour cacher les indices.', 'On peut dire « bien plus tard que sa sœur » : la phrase parle de l\'heure du réveil, donc « plus tôt ».'),
+    PT('h6-mys-105', 1, T, 'Ce matin, Hugo s\'est levé', 'plus tôt', 'que sa sœur.', 'On peut dire « plus tard que sa sœur » : la phrase parle de l\'heure du réveil, donc « plus tôt ».'),
     PT('h6-mys-106', 1, T, 'Ce cadenas est', 'plutôt', 'facile à ouvrir si on connaît l\'astuce.', 'Cela veut dire « assez facile » : « le cadenas est plus tard facile » n\'a pas de sens. On écrit « plutôt ».'),
     PT('h6-mys-107', 1, T, 'Ne cherche pas dans la cuisine : fouille', 'plutôt', 'le salon.', 'Cela veut dire « de préférence » : on ne peut pas dire « fouille plus tard le salon » ici. En un mot !'),
     PT('h6-mys-108', 1, T, 'Le message est écrit en lettres', 'plutôt', 'petites, alors prends ta loupe.', 'Cela veut dire « assez petites » : « des lettres plus tard petites » ne veut rien dire. C\'est « plutôt ».'),
@@ -82,27 +82,27 @@
     QQ('h6-mys-210', 2, T, 'Nos détectives n\'ont parlé', 'qu\'en', 'langage secret pendant la récréation.', 'On peut dire « ils n\'ont parlé que en langage secret » : c\'est « que » + « en », on écrit « qu\'en ».'),
 
     // Palier 3 : saisie, 5 plus tôt / plutôt puis 5 quand / quant
-    PT('h6-mys-301', 3, T, 'La lettre est arrivée deux jours', 'plus tôt', 'que l\'invitation.', 'On peut dire « deux jours plus tard que l\'invitation » : on parle du moment, donc « plus tôt ».'),
-    PT('h6-mys-302', 3, T, 'Pour suivre une piste dans la neige, prends', 'plutôt', 'tes bottes.', 'Cela veut dire « de préférence tes bottes » : « prends plus tard tes bottes » n\'a pas de sens ici. C\'est « plutôt ».'),
-    PT('h6-mys-303', 3, T, 'L\'écriture du message est', 'plutôt', 'ronde, comme celle de Papa.', 'Cela veut dire « assez ronde » : « une écriture plus tard ronde » ne veut rien dire. On écrit « plutôt ».'),
-    PT('h6-mys-304', 3, T, 'Grand-père a caché les œufs dans le jardin bien', 'plus tôt', 'que d\'habitude.', 'On peut dire « bien plus tard que d\'habitude » : on parle du moment, donc « plus tôt » en deux mots.'),
+    PT('h6-mys-301', 3, T, 'Si nous étions arrivés', 'plus tôt', ', nous aurions surpris le voleur de confitures.', 'On peut dire « si nous étions arrivés plus tard » : on parle du moment de l\'arrivée, donc « plus tôt » en deux mots.'),
+    PT('h6-mys-302', 3, T, 'Le bruit venait du grenier, ou', 'plutôt', 'du placard juste en dessous.', '« Ou plutôt » veut dire « ou plus exactement » : on se corrige. « Ou plus tard du placard » n\'a pas de sens : « plutôt ».'),
+    PT('h6-mys-303', 3, T, 'Ronde et appliquée, l\'écriture du message ressemble', 'plutôt', 'à celle de Papa qu\'à celle de Maman.', 'Cela veut dire « davantage » : elle ressemble davantage à celle de Papa. « Ressemble plus tard à » n\'a pas de sens : « plutôt ».'),
+    PT('h6-mys-304', 3, T, 'Grand-père avait caché les œufs', 'plus tôt', 'dans la matinée, pendant que nous dormions.', 'On peut dire « plus tard dans la matinée » : on parle du moment où il a caché les œufs, donc « plus tôt ».'),
     PT('h6-mys-305', 3, T, 'Ce n\'est pas une clé, c\'est', 'plutôt', 'un petit tournevis !', 'Cela veut dire « c\'est plus exactement un tournevis » : « c\'est plus tard un tournevis » n\'a pas de sens. C\'est « plutôt ».'),
-    QQ('h6-mys-306', 3, T, 'Le club se réunit', 'quand', 'une nouvelle énigme arrive dans la boîte.', 'On peut dire « lorsqu\'une nouvelle énigme arrive » : on parle du moment, donc « quand ».'),
+    QQ('h6-mys-306', 3, T, 'Le club ne se réunit que', 'quand', 'une nouvelle énigme arrive dans la boîte.', '« Ne… que » a déjà son « que ». Le mot suivant veut dire « lorsque » : « que lorsqu\'une énigme arrive ». On écrit « quand ».'),
     QQ('h6-mys-307', 3, T, '', 'Quant', 'aux indices, ils sont rangés dans une enveloppe jaune.', 'Le mot est suivi de « aux » : on veut dire « pour ce qui est des indices ». On écrit « quant » avec un t.'),
-    QQ('h6-mys-308', 3, T, 'Cette carte ne devient lisible', 'qu\'en', 'la pliant en quatre.', 'On peut dire « elle ne devient lisible que en la pliant » : c\'est « que » + « en », donc « qu\'en ».'),
-    QQ('h6-mys-309', 3, T, 'Dis-moi', 'quand', 'tu auras trouvé la solution du rébus.', 'On peut dire « dis-moi lorsque tu auras trouvé » : on parle du moment, on écrit donc « quand ».'),
+    QQ('h6-mys-308', 3, T, 'Ce n\'est', 'qu\'en', 'reliant tous les points qu\'on découvre le dessin caché.', 'On peut dire « ce n\'est que en reliant les points » : c\'est « que » + « en », donc « qu\'en ».'),
+    QQ('h6-mys-309', 3, T, 'Personne ne sait encore', 'quand', 'le mystérieux visiteur reviendra frapper à la porte.', 'On peut dire « à quel moment il reviendra » : c\'est une question sur le temps, glissée dans la phrase. On écrit « quand ».'),
     QQ('h6-mys-310', 3, T, 'Ma cousine,', 'quant', 'à elle, a déjà deviné le code.', 'Le mot est suivi de « à » : on veut dire « pour ce qui est d\'elle ». On écrit « quant » avec un t.'),
 
     // Palier 4 : pièges
     PT('h6-mys-401', 4, T, 'Plus tôt dans la journée, la pièce semblait', 'plutôt', 'normale.', '« Plus tôt dans la journée » parle du moment. Ici, cela veut dire « assez normale » : on écrit « plutôt ».'),
     QQ('h6-mys-402', 4, T, 'Quant à moi, je saurai la vérité', 'quand', 'j\'aurai ouvert la dernière boîte.', '« Quant à moi » est suivi de « à ». Ici, on peut dire « lorsque j\'aurai ouvert la boîte » : c\'est « quand ».'),
-    QQ('h6-mys-403', 4, T, 'Sur la carte, on ne voit la petite flèche', 'qu\'en', 'plissant les yeux.', 'On peut dire « on ne la voit que en plissant les yeux » : c\'est « que » + « en », donc « qu\'en ».'),
+    QQ('h6-mys-403', 4, T, 'Le trésor ? Je ne le chercherai', 'qu\'en', 'été, quand les jours seront longs.', 'On peut dire « je ne le chercherai que en été » : c\'est « que » + « en ». Le « quand » qui suit, lui, veut dire « lorsque ».'),
     PT('h6-mys-404', 4, T, 'Plutôt que d\'attendre, Lou est arrivée une heure', 'plus tôt', 'au rendez-vous.', '« Plutôt que » veut dire « au lieu de ». Mais on peut dire « une heure plus tard » : ici, c\'est « plus tôt ».'),
     QQ('h6-mys-405', 4, T, 'Tu sais quand la fête commence, mais', 'quant', 'au trésor, tu ne sais rien !', '« Quand la fête commence » parle du moment. Ici, le mot est suivi de « au » : « pour ce qui est du trésor », « quant ».'),
     PT('h6-mys-406', 4, T, 'Le message, que Max a mis toute la matinée à déchiffrer, est', 'plutôt', 'drôle.', 'Le mot est loin du début de la phrase. Il veut dire « assez drôle » : on ne peut pas dire « plus tard drôle ». C\'est « plutôt ».'),
     QQ('h6-mys-407', 4, T, '', 'Quand', ', d\'après toi, le colis mystère arrivera-t-il ?', 'La question demande « à quel moment ? », même si « d\'après toi » coupe la phrase. On écrit « quand ».'),
     PT('h6-mys-408', 4, T, 'Tu veux trouver le trésor avant les autres ? Lève-toi', 'plus tôt', 'qu\'eux !', 'On peut dire « lève-toi plus tard qu\'eux » (le contraire) : on parle de l\'heure du réveil, donc « plus tôt ».'),
-    QQ('h6-mys-409', 4, T, 'Ce dessin mystérieux ne prend son sens', 'qu\'en', 'le regardant de loin.', 'On peut dire « il ne prend son sens que en le regardant de loin » : c\'est « que » + « en », donc « qu\'en ».'),
+    QQ('h6-mys-409', 4, T, '', 'Qu\'en', 'déduis-tu, toi qui as tout vu depuis la fenêtre ?', 'On peut dire « que déduis-tu de cela ? » : c\'est « que » + « en ». La question ne porte pas sur le moment : pas « quand ».'),
     QQ('h6-mys-410', 4, T, 'Quand les autres sont rentrés, Malo,', 'quant', 'à lui, a continué à chercher.', 'Le premier « quand » veut dire « lorsque ». Ici, le mot est suivi de « à » : « pour ce qui est de lui ». C\'est « quant ».')
   ]);
 
@@ -132,14 +132,14 @@
     QE('h7-mys-210', 2, T, 'Je me demande', 'quelles', 'surprises nous attendent au bout de la piste.', '« Surprises » est féminin pluriel, et « qu\'il surprises » n\'a pas de sens : on écrit « quelles ».'),
 
     // Palier 3 : saisie, 5 tout / tous puis 5 quel / qu'elle
-    TT('h7-mys-301', 3, T, 'Lou a recopié', 'toutes', 'les énigmes dans son carnet.', '« Les énigmes » est un nom féminin pluriel : on écrit « toutes », avec un e et un s.'),
-    TT('h7-mys-302', 3, T, 'Le chien a reniflé', 'tout', 'le jardin avant de trouver la balle perdue.', '« Le jardin » est masculin singulier, avec « le » devant : on écrit « tout », sans s.'),
-    TT('h7-mys-303', 3, T, 'On change le code du cadenas', 'tous', 'les soirs.', '« Les soirs » est un nom masculin pluriel : on écrit « tous les soirs », avec un s.'),
-    TT('h7-mys-304', 3, T, 'La mélodie de la boîte à musique a résonné', 'toute', 'la soirée dans le salon.', '« La soirée » est un nom féminin singulier : on écrit « toute la soirée », avec un e.'),
-    TT('h7-mys-305', 3, T, '', 'Tous', 'les membres du club portent un badge en forme de loupe.', '« Les membres » est masculin pluriel, avec « les » devant : on écrit « tous ».'),
+    TT('h7-mys-301', 3, T, 'Il a fallu', 'toute', 'l\'astuce de Lou pour ouvrir le coffre.', 'L\'apostrophe cache le genre de « astuce » : on dit « une astuce », c\'est féminin singulier. On écrit « toute ».'),
+    TT('h7-mys-302', 3, T, 'Le chien a reniflé', 'tout', 'l\'escalier avant de trouver la balle perdue.', 'L\'apostrophe cache le genre : on dit « un escalier », masculin singulier. On écrit « tout », sans s et sans e.'),
+    TT('h7-mys-303', 3, T, 'Le code du cadenas change', 'tous', 'les trois jours, par prudence.', 'Le nombre « trois » s\'intercale, mais « jours » reste un nom masculin pluriel : on écrit « tous ».'),
+    TT('h7-mys-304', 3, T, 'La mélodie de la boîte à musique a résonné', 'toute', 'une soirée dans le salon désert.', 'Le déterminant est « une » et non « la », mais « soirée » est féminin singulier : « toute une soirée ».'),
+    TT('h7-mys-305', 3, T, '', 'Tous', 'ces anciens détectives se souviennent de l\'affaire du parapluie.', '« Détectives » peut être masculin ou féminin : c\'est « anciens » qui montre le masculin pluriel. On écrit « tous ».'),
     QE('h7-mys-306', 3, T, '', 'Quel', 'mystère, ce parapluie qui change de place chaque matin !', 'On s\'exclame sur « mystère », un nom masculin singulier : on écrit « quel ».'),
     QE('h7-mys-307', 3, T, 'Jade relit la lettre pour être sûre', 'qu\'elle', 'n\'a oublié aucun indice.', 'On peut dire « pour être sûr qu\'il n\'a oublié aucun indice » : c\'est « que » + « elle », « qu\'elle ».'),
-    QE('h7-mys-308', 3, T, 'Dans', 'quelle', 'boîte as-tu rangé la loupe ?', '« Boîte » est féminin singulier, et « qu\'il boîte » n\'a pas de sens ici : on écrit « quelle ».'),
+    QE('h7-mys-308', 3, T, 'Dans', 'quelle', 'vieille malle du grenier as-tu rangé la loupe ?', 'Un adjectif s\'intercale, mais le mot va avec « malle », un nom féminin singulier : on écrit « quelle ».'),
     QE('h7-mys-309', 3, T, 'Sais-tu', 'quelles', 'lettres manquent dans ce message ?', '« Lettres » est un nom féminin pluriel : on écrit « quelles », avec -les et un s.'),
     QE('h7-mys-310', 3, T, 'Lina a tellement cherché', 'qu\'elle', 'connaît le grenier par cœur.', 'On peut dire « il a tellement cherché qu\'il connaît le grenier » : c\'est « que » + « elle », « qu\'elle ».'),
 
@@ -182,15 +182,15 @@
     NY('h8-mys-210', 2, T, 'Ce code secret n\'utilise', 'ni', 'chiffres ni lettres, mais des dessins.', 'On refuse deux choses : les chiffres et les lettres. On ne peut pas ajouter « là » : c\'est « ni ».'),
 
     // Palier 3 : saisie, 5 peu / peut / peux puis 5 ni / n'y
-    PP('h8-mys-301', 3, T, 'Cette lettre', 'peut', 'contenir un message écrit au jus de citron.', 'On peut dire « cette lettre pouvait contenir un message » : c\'est le verbe pouvoir, donc « peut ».'),
+    PP('h8-mys-301', 3, T, 'Cette lettre, en apparence banale,', 'peut', 'contenir un message écrit au jus de citron.', 'Une incise sépare le sujet du verbe. On peut dire « cette lettre pouvait contenir » : c\'est le verbe pouvoir, donc « peut ».'),
     PP('h8-mys-302', 3, T, 'Mon frère parle', 'peu', ', mais il remarque le moindre détail.', 'Cela veut dire « il ne parle pas beaucoup » : « il parle pouvait » n\'a pas de sens. On écrit « peu ».'),
-    PP('h8-mys-303', 3, T, 'Avec ce plan, tu', 'peux', 'retrouver le chemin du lavoir.', 'On peut dire « tu pouvais retrouver le chemin » : c\'est le verbe pouvoir. Avec « tu », c\'est « peux ».'),
+    PP('h8-mys-303', 3, T, 'Toi qui', 'peux', 'lire les cartes anciennes, aide-nous à retrouver le lavoir.', '« Qui » remplace « toi » : le verbe s\'accorde comme avec « tu ». On dirait « toi qui pouvais » : verbe pouvoir, « peux ».'),
     PP('h8-mys-304', 3, T, 'Qui', 'peut', 'expliquer pourquoi la statue regarde à gauche ?', 'On peut dire « qui pouvait expliquer ? » : c\'est le verbe pouvoir avec « qui », donc « peut ».'),
     PP('h8-mys-305', 3, T, '', 'Peu', 'de gens connaissent le passage sous la bibliothèque.', 'Cela veut dire « pas beaucoup de gens » : « pouvait de gens » n\'a pas de sens. On écrit « peu ».'),
     NY('h8-mys-306', 3, T, 'Le labyrinthe de maïs est immense : on', 'n\'y', 'entre jamais sans une carte.', 'On peut dire « on n\'entre jamais là sans carte » : « y » veut dire « dans le labyrinthe ». C\'est « n\'y ».'),
-    NY('h8-mys-307', 3, T, 'Mon détective préféré ne porte', 'ni', 'chapeau ni imperméable.', 'On refuse deux choses : le chapeau et l\'imperméable. Le mot les relie, on écrit « ni ».'),
+    NY('h8-mys-307', 3, T, '', 'Ni', 'le gardien ni son chien n\'ont entendu le voleur entrer.', 'En tête de phrase, le mot relie deux sujets refusés : ni le gardien, ni son chien. On ne peut pas dire « là » : « ni ».'),
     NY('h8-mys-308', 3, T, 'Je pense à cette énigme, mais je', 'n\'y', 'vois pas de solution.', 'On peut dire « je ne vois pas de solution à cela » : c\'est « ne » + « y », donc « n\'y ».'),
-    NY('h8-mys-309', 3, T, 'Ce mystérieux paquet n\'est', 'ni', 'lourd ni fragile.', 'On refuse deux idées : lourd et fragile. Le mot les relie, on ne peut pas dire « là » : « ni ».'),
+    NY('h8-mys-309', 3, T, 'Je ne connais', 'ni', 'l\'auteur de cette lettre ni la raison de son silence.', 'On refuse deux choses : l\'auteur et la raison. Le mot les relie, et on ne peut pas dire « là » : « ni ».'),
     NY('h8-mys-310', 3, T, 'Le tiroir est presque vide : il', 'n\'y', 'a qu\'un bouton doré.', 'C\'est l\'expression « il y a » avec « ne… que » : « il n\'y a qu\'un bouton ». On écrit « n\'y ».'),
 
     // Palier 4 : pièges

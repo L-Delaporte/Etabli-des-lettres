@@ -32,10 +32,10 @@
     P('c1-oce-210', 2, T, 'Regarde : la marée', 'monter', 'monte', 'et recouvre les rochers.', '« Regarde » et « recouvre » montrent le présent. Avec « la marée » (elle), la terminaison est -e : elle monte.'),
 
     // Palier 3 : saisie, verbes fréquents du 3e groupe
-    P('c1-oce-301', 3, T, 'Aujourd\'hui, la mer', 'être', 'est', 'calme et transparente : on voit le fond !', '« On voit le fond » est au présent, donc ce verbe aussi. « Être » est irrégulier : avec « elle », on écrit « est ».'),
+    P('c1-oce-301', 3, T, 'Aujourd\'hui, la mer et le ciel', 'être', 'sont', 'si bleus qu\'on ne distingue plus l\'horizon.', '« On ne distingue plus » est au présent. Deux sujets, « la mer et le ciel », valent « ils » : « être » fait « ils sont ».'),
     P('c1-oce-302', 3, T, 'En ce moment, les plongeurs', 'prendre', 'prennent', 'des photos des poissons-clowns.', 'Au présent, « prendre » double le n avec « ils » : les plongeurs prennent, terminaison -ent.'),
     P('c1-oce-303', 3, T, 'Maintenant, je', 'mettre', 'mets', 'mes palmes pour descendre.', '« Maintenant » indique le présent. Avec « je », « mettre » fait « je mets », avec un s final.'),
-    P('c1-oce-304', 3, T, 'Regarde, tu', 'voir', 'vois', 'le phare au loin ?', '« Regarde » montre que tout se passe maintenant : présent. Avec « tu », « voir » fait « tu vois », avec un s.'),
+    P('c1-oce-304', 3, T, 'Du haut de la falaise, est-ce que tu', 'voir', 'vois', 'le phare qui clignote au loin ?', '« Qui clignote » est au présent, donc ce verbe aussi. Avec « tu », « voir » fait « tu vois », avec un s.'),
     P('c1-oce-305', 3, T, 'Les baleines', 'pouvoir', 'peuvent', 'rester longtemps sous l\'eau sans respirer.', 'C\'est une vérité générale, au présent. « Pouvoir » change de radical : avec « les baleines » (elles), c\'est « peuvent ».'),
     P('c1-oce-306', 3, T, 'Vite, le bateau attend : nous', 'partir', 'partons', 'vers l\'île aux oiseaux !', '« Le bateau attend » est au présent. Avec « nous », « partir » garde le radical part- et prend -ons : nous partons.'),
     P('c1-oce-307', 3, T, 'Les tortues marines', 'savoir', 'savent', 'retrouver la plage où elles sont nées.', 'C\'est une vérité générale, au présent. Avec « les tortues » (elles), « savoir » fait « savent ».'),
@@ -51,9 +51,9 @@
     P('c1-oce-405', 4, T, 'En ce moment, sur le pont, Hugo', 'nettoyer', 'nettoie', 'le hublot avec un chiffon.', 'Les verbes en -oyer changent le y en i devant un e muet : Hugo nettoie, au présent.'),
     P('c1-oce-406', 4, T, 'Depuis le bateau, en ce moment, vous', 'faire', 'faites', 'des signes aux dauphins.', '« Faire » est irrégulier avec « vous » : on écrit « vous faites », jamais « vous faisez ».'),
     P('c1-oce-407', 4, T, 'En arrivant au phare, vous', 'dire', 'dites', 'bonjour au gardien, qui vous sourit.', '« Qui vous sourit » est au présent. « Dire » est irrégulier avec « vous » : on écrit « vous dites », jamais « vous disez ».'),
-    P('c1-oce-408', 4, T, 'En ce moment, les explorateurs', 'aller', 'vont', 'vers le récif à bord d\'un sous-marin jaune.', '« En ce moment » indique le présent. « Aller » est très irrégulier : avec « ils », on écrit « vont ».'),
+    P('c1-oce-408', 4, T, 'En ce moment, à bord d\'un sous-marin jaune, les explorateurs que tu vois sur l\'écran', 'aller', 'vont', 'vers le récif.', 'Qui va vers le récif ? « les explorateurs » (ils), et non « tu ». « Aller » est très irrégulier au présent : ils vont.'),
     P('c1-oce-409', 4, T, 'Derrière notre bateau, les dauphins', 'faire', 'font', 'des sauts magnifiques en ce moment.', '« En ce moment » indique le présent. Avec « les dauphins » (ils), « faire » donne « font », sans -ent.'),
-    P('c1-oce-410', 4, T, 'Regarde : avec ce masque, je', 'pouvoir', 'peux', 'voir les poissons du récif !', '« Regarde » montre que c\'est maintenant : présent. Avec « je », « pouvoir » fait « je peux », avec un x final.')
+    P('c1-oce-410', 4, T, 'Depuis que maman m\'a prêté son masque, je', 'pouvoir', 'peux', 'enfin observer les poissons du récif !', '« M\'a prêté » est au passé, mais l\'action se passe maintenant : présent. Avec « je », « pouvoir » fait « je peux », avec un x.')
   ]);
 
   LettresBank.add('conj-2', [
@@ -103,7 +103,7 @@
     I('c2-oce-407', 4, T, 'À cette époque, quand nous partions en mer, vous', 'surveiller', 'surveilliez', 'la météo depuis le port.', 'Le sujet du verbe est « vous », pas « nous ». « À cette époque » : imparfait, terminaison -iez.'),
     I('c2-oce-408', 4, T, 'Chaque hiver, il y a longtemps, sur cette plage', 'arriver', 'arrivaient', 'des milliers d\'oiseaux marins.', 'Le sujet est après le verbe : qui arrivait ? « des milliers d\'oiseaux » (ils). Habitude passée : -aient.'),
     I('c2-oce-409', 4, T, 'Autrefois, les enfants du village qui adoraient la mer', 'apprendre', 'apprenaient', 'à nager dans la baie.', 'Qui apprenait ? « les enfants » (ils). « Autrefois » : imparfait, radical appren- et terminaison -aient.'),
-    I('c2-oce-410', 4, T, 'Quand j\'étais petite, chaque soir, je', 'regarder', 'regardais', 'les lumières du phare depuis ma fenêtre.', 'Habitude passée : imparfait. Avec « je », la terminaison est -ais, avec un s : je regardais.')
+    I('c2-oce-410', 4, T, 'Quand j\'étais petite, chaque soir, toute ma famille', 'regarder', 'regardait', 'les lumières du phare depuis la fenêtre.', '« Toute ma famille » désigne plusieurs personnes, mais c\'est un nom singulier (elle). Habitude passée : imparfait en -ait.')
   ]);
 
   LettresBank.add('conj-3', [
@@ -182,22 +182,22 @@
     E('c4-oce-210', 2, T, 'Au club de plongée, vous pouvez', 'emprunter', 'emprunter', 'des palmes.', 'Après le verbe « pouvoir », le verbe suivant est à l\'infinitif : « vous pouvez vendre », donc -er.'),
 
     // Palier 3 : -er, -é ou -ez
-    E('c4-oce-301', 3, T, 'En ce moment, vous', 'ramer', 'ramez', 'vers la petite île.', '« Vous » est le sujet du verbe au présent : on peut dire « vous prenez », donc la terminaison -ez.'),
+    E('c4-oce-301', 3, T, 'En ce moment, sous un soleil brûlant, vous', 'ramer', 'ramez', 'vers la petite île.', 'Malgré les mots intercalés, « vous » est le sujet du verbe au présent : « vous prenez », donc -ez.'),
     E('c4-oce-302', 3, T, 'Le moniteur nous a', 'montrer', 'montré', 'une étoile de mer.', 'Après « a » (verbe avoir), c\'est le participe passé : « il nous a vendu », donc -é.'),
     E('c4-oce-303', 3, T, 'Ma petite sœur commence à', 'nager', 'nager', 'sans bouée.', 'Après la préposition « à », le verbe est à l\'infinitif : « commence à vendre », donc -er.'),
     E('c4-oce-304', 3, T, 'En ce moment, avec vos jumelles, vous', 'guetter', 'guettez', 'le souffle des baleines.', 'Avec le sujet « vous », le présent se termine par -ez : on peut dire « vous prenez », donc vous guettez.'),
     E('c4-oce-305', 3, T, 'Le soleil se couche : il est temps de', 'rentrer', 'rentrer', 'au port.', 'Après la préposition « de », le verbe reste à l\'infinitif : « il est temps de vendre », donc -er.'),
     E('c4-oce-306', 3, T, 'Sur la plage, nous avons', 'rencontrer', 'rencontré', 'un phoque très curieux.', 'Après « avons » (verbe avoir), on met le participe passé : « nous avons vendu », donc -é.'),
-    E('c4-oce-307', 3, T, 'Maintenant, vous', 'partager', 'partagez', 'vos plus belles photos du récif.', 'Avec le sujet « vous », au présent, on écrit -ez : on peut dire « vous prenez », donc vous partagez.'),
+    E('c4-oce-307', 3, T, 'Sur le bateau du retour, vous', 'partager', 'partagez', 'avec les autres plongeurs vos plus belles photos du récif.', 'Avec le sujet « vous », au présent, on écrit -ez : on peut dire « vous prenez », donc vous partagez.'),
     E('c4-oce-308', 3, T, 'Sans', 'déranger', 'déranger', 'les dauphins, le bateau avance doucement.', 'Après la préposition « sans », le verbe est à l\'infinitif : « sans vendre », donc -er.'),
     E('c4-oce-309', 3, T, 'Tu as', 'filmer', 'filmé', 'une tortue marine qui mangeait des algues.', 'Après « as » (verbe avoir), c\'est le participe passé : « tu as vendu », donc -é.'),
-    E('c4-oce-310', 3, T, 'Maintenant, vous', 'habiter', 'habitez', 'juste à côté du phare ?', '« Vous » est le sujet du verbe au présent : on peut dire « vous prenez », donc vous habitez, avec -ez.'),
+    E('c4-oce-310', 3, T, 'Est-ce que, depuis cet été, vous', 'habiter', 'habitez', 'juste à côté du phare ?', '« Vous » est le sujet du verbe au présent, même dans la question : « vous prenez », donc vous habitez, avec -ez.'),
 
     // Palier 4 : les quatre formes, avec des pièges
-    E('c4-oce-401', 4, T, 'Autrefois, le soir, les marins', 'chanter', 'chantaient', 'sur le pont.', '« Autrefois » indique l\'imparfait : « ils vendaient ». Avec « les marins » (ils), la terminaison est -aient.'),
-    E('c4-oce-402', 4, T, 'Avant de monter à bord, il faut', 'attacher', 'attacher', 'son gilet.', 'Après « il faut », le verbe reste à l\'infinitif : on peut dire « il faut vendre », donc -er.'),
+    E('c4-oce-401', 4, T, 'Autrefois, le soir, sur le pont des grands voiliers,', 'chanter', 'chantaient', 'les marins fatigués.', 'Le sujet est après le verbe : qui chantait ? « les marins » (ils). « Autrefois » : imparfait (« ils vendaient »), donc -aient.'),
+    E('c4-oce-402', 4, T, 'Avant de monter à bord, nous avons dû', 'attacher', 'attacher', 'nos gilets.', '« Avons » est suivi de « dû » : le verbe suivant est à l\'infinitif, « nous avons dû vendre », donc -er.'),
     E('c4-oce-403', 4, T, 'Le guide nous a demandé de bien', 'regarder', 'regarder', 'les couleurs du récif.', 'Après « de », même séparé par « bien », c\'est l\'infinitif : « de bien vendre », donc -er.'),
-    E('c4-oce-404', 4, T, 'Le moniteur a', 'expliquer', 'expliqué', 'aux enfants comment respirer sous l\'eau.', 'Après « a » (verbe avoir), on met le participe passé : « il a vendu », donc -é.'),
+    E('c4-oce-404', 4, T, 'Avec patience, le moniteur leur a longuement', 'expliquer', 'expliqué', 'comment respirer sous l\'eau.', 'Même séparé de « a » par « longuement », c\'est le participe passé : « il a longuement vendu », donc -é.'),
     E('c4-oce-405', 4, T, 'Quand nous étions au phare, le gardien nous', 'raconter', 'racontait', 'des légendes de la mer.', 'Le sujet est « le gardien », pas « nous ». « Quand nous étions » : imparfait (« il vendait »), donc -ait.'),
     E('c4-oce-406', 4, T, 'Maintenant, vous', 'aimer', 'aimez', 'plonger près des récifs.', 'Deux verbes se suivent : le premier a pour sujet « vous », au présent : « vous prenez », donc -ez.'),
     E('c4-oce-407', 4, T, 'Après avoir', 'plonger', 'plongé', ', nous nous séchons au soleil.', 'Après « avoir », même à l\'infinitif, on met le participe passé : « après avoir vendu », donc -é.'),

@@ -9,7 +9,7 @@
     // Palier 1 : QCM sans / s'en / sent / cent
     SS('h9-inv-101', 1, T, 'Le premier téléphone de Bell fonctionnait', 'sans', 'écran ni clavier.', 'On peut dire le contraire : « avec un écran ». Ce n\'est ni un verbe ni un nombre : on écrit « sans ».'),
     SS('h9-inv-102', 1, T, 'Ce robot aspirateur nettoie tout le salon', 'sans', 'aucune aide.', '« sans aide » est le contraire de « avec de l\'aide ». Il n\'y a pas de verbe juste après : c\'est « sans ».'),
-    SS('h9-inv-103', 1, T, 'Grâce à la machine à laver, on lave le linge', 'sans', 'frotter à la main.', 'On peut dire le contraire : laver « en frottant », avec les mains. Le mot veut dire « pas de » : c\'est « sans ».'),
+    SS('h9-inv-103', 1, T, 'Avec la machine à laver, on lave', 'sans', 'frotter.', 'On peut dire le contraire : laver « en frottant ». Le mot veut dire « pas de » : c\'est « sans ».'),
     SS('h9-inv-104', 1, T, 'L\'inventrice n\'a plus de crayon, mais elle', 's\'en', 'passe et dessine au stylo.', 'Avec « je », on dirait « je m\'en passe » : c\'est le verbe « s\'en passer ». On écrit donc « s\'en ».'),
     SS('h9-inv-105', 1, T, 'Quand l\'atelier ferme, le vieil horloger', 's\'en', 'va en sifflotant.', 'Avec « je », on dirait « je m\'en vais » : c\'est le verbe « s\'en aller ». On écrit donc « s\'en ».'),
     SS('h9-inv-106', 1, T, 'Les pièces du moteur sont sales : le mécanicien', 's\'en', 'occupe tout de suite.', 'Avec « je », on dirait « je m\'en occupe » : c\'est le verbe « s\'occuper de ». On écrit « s\'en ».'),
@@ -31,15 +31,15 @@
     DD('h9-inv-210', 2, T, 'Chaque', 'dent', 'de cette roue en bois fait avancer l\'aiguille de l\'horloge.', 'On parle d\'une pointe de la roue : « une dent » est un nom. Ce n\'est pas un lieu : on écrit « dent ».'),
 
     // Palier 3 : saisie, 5 sans / s'en / sent / cent puis 5 dans / d'en / dent
-    SS('h9-inv-301', 3, T, 'Le Velcro ferme une veste', 'sans', 'bouton ni fermeture éclair.', 'On peut dire le contraire : « avec un bouton ». Le mot veut dire « pas de » : on écrit « sans ».'),
+    SS('h9-inv-301', 3, T, 'Inventé par un ingénieur suisse après une promenade, le Velcro permet de fermer un vêtement', 'sans', 'le moindre bouton.', 'On peut dire le contraire : « avec un bouton ». Ce n\'est ni un verbe ni un nombre : on écrit « sans ».'),
     SS('h9-inv-302', 3, T, 'Louis Braille a inventé une écriture en relief, et beaucoup de personnes aveugles', 's\'en', 'servent.', 'Avec « je », on dirait « je m\'en sers » : c\'est le verbe « se servir de ». On écrit donc « s\'en ».'),
-    SS('h9-inv-303', 3, T, 'Le cuisinier ouvre le four solaire et', 'sent', 'la bonne odeur du gâteau.', 'On peut dire « le cuisinier sentait la bonne odeur » : c\'est le verbe sentir. On écrit « sent ».'),
-    SS('h9-inv-304', 3, T, 'Mon arrière-grand-père a', 'cent', 'ans et il répare encore des montres.', 'On compte les années : il a 100 ans. C\'est un nombre, on écrit donc « cent ».'),
-    SS('h9-inv-305', 3, T, 'En 1783, le premier ballon des frères Montgolfier s\'est élevé', 'sans', 'passagers.', 'On peut dire le contraire : « avec des passagers ». Ce n\'est pas un verbe : on écrit « sans ».'),
-    DD('h9-inv-306', 3, T, 'Les frères Lumière ont présenté leurs premiers films', 'dans', 'un café de Paris, en 1895.', '« dans » dit où les films ont été montrés : à l\'intérieur d\'un café. Un nom suit, pas un verbe : c\'est « dans ».'),
+    SS('h9-inv-303', 3, T, 'Penché au-dessus du four solaire qu\'il vient d\'ouvrir, le cuisinier', 'sent', 'monter l\'odeur du gâteau.', 'Le sujet « le cuisinier » est loin du début. On peut dire « le cuisinier sentait monter l\'odeur » : verbe sentir, « sent ».'),
+    SS('h9-inv-304', 3, T, 'Il y a plus de', 'cent', 'cinquante ans, Graham Bell déposait le brevet du téléphone.', 'On compte les années : plus de 150 ans. Dans ce nombre, on écrit « cent », sans s.'),
+    SS('h9-inv-305', 3, T, 'Avant d\'embarquer des humains, les frères Montgolfier, prudents, ont fait voler leur ballon', 'sans', 'passager, puis avec un mouton, un canard et un coq.', 'Le contraire est écrit juste après : « avec un mouton ». Le mot veut dire « pas de » : on écrit « sans ».'),
+    DD('h9-inv-306', 3, T, 'C\'est', 'dans', 'le sous-sol d\'un grand café parisien que les frères Lumière ont présenté leurs premiers films, en 1895.', '« dans » dit où les films ont été montrés : à l\'intérieur du sous-sol. Un nom suit, pas un verbe : c\'est « dans ».'),
     DD('h9-inv-307', 3, T, 'Cette pâte à modeler est géniale : j\'ai hâte', 'd\'en', 'faire un robot.', 'On peut dire « hâte de faire un robot avec cette pâte » : « d\'en » = « de » + « en », devant le verbe « faire ».'),
-    DD('h9-inv-308', 3, T, 'La brosse à dents électrique nettoie chaque', 'dent', 'en douceur.', '« chaque dent » : c\'est le nom, une seule dent à la fois. Ce n\'est ni un lieu ni « de » + « en ».'),
-    DD('h9-inv-309', 3, T, 'Le robot Curiosity se promène', 'dans', 'un grand cratère de la planète Mars.', '« dans » dit où se promène le robot : à l\'intérieur du cratère. Aucun verbe ne suit : c\'est « dans ».'),
+    DD('h9-inv-308', 3, T, 'Avec une lime minuscule, l\'horloger polit patiemment chaque', 'dent', 'du petit engrenage.', '« chaque dent » : c\'est un nom, une pointe de l\'engrenage. Ce n\'est ni un lieu ni « de » + « en ».'),
+    DD('h9-inv-309', 3, T, 'Depuis 2012, le robot Curiosity explore patiemment,', 'dans', 'le cratère Gale, le sol de la planète Mars.', '« dans » dit où le robot explore : à l\'intérieur du cratère Gale. Aucun verbe ne suit : c\'est « dans ».'),
     DD('h9-inv-310', 3, T, 'Le laboratoire a reçu des microscopes neufs et vient', 'd\'en', 'installer deux.', 'On peut dire « vient d\'installer deux de ces microscopes » : c\'est « de » + « en », devant le verbe « installer ».'),
 
     // Palier 4 : pièges
@@ -60,9 +60,9 @@
     MM('h10-inv-101', 1, T, 'Je range', 'mes', 'tournevis dans la boîte à outils.', 'Au singulier, on dirait « mon tournevis » : ce sont les miens. Devant ce nom au pluriel, on écrit « mes ».'),
     MM('h10-inv-102', 1, T, '', 'Mes', 'cousins ont construit un pont en bâtonnets.', 'Au singulier, on dirait « mon cousin » : ce sont les miens. Devant un nom au pluriel, on écrit « mes ».'),
     MM('h10-inv-103', 1, T, 'Pour la fête de la science, je montre', 'mes', 'dessins de machines volantes.', 'Au singulier, on dirait « mon dessin » : ce sont les miens. Devant ce nom au pluriel, c\'est « mes ».'),
-    MM('h10-inv-104', 1, T, 'Le premier ordinateur était énorme,', 'mais', 'il calculait moins vite qu\'un téléphone d\'aujourd\'hui.', 'On peut dire « pourtant il calculait moins vite » : énorme et moins rapide s\'opposent. On écrit « mais ».'),
+    MM('h10-inv-104', 1, T, 'Le premier ordinateur était énorme,', 'mais', 'peu puissant.', 'On peut dire « énorme, pourtant peu puissant » : les deux idées s\'opposent. On écrit « mais ».'),
     MM('h10-inv-105', 1, T, 'Le prototype est un peu lent,', 'mais', 'il marche très bien.', 'On peut dire « il est lent, pourtant il marche très bien » : les deux idées s\'opposent. C\'est « mais ».'),
-    MM('h10-inv-106', 1, T, 'En 1890, l\'avion Éole de Clément Ader a décollé,', 'mais', 'il n\'a volé qu\'à une vingtaine de centimètres du sol.', 'On peut dire « pourtant il n\'a volé qu\'à vingt centimètres du sol » : les deux idées s\'opposent. On écrit « mais ».'),
+    MM('h10-inv-106', 1, T, 'L\'avion de Clément Ader a décollé,', 'mais', 'il a volé très bas.', 'On peut dire « pourtant il a volé très bas » : les deux idées s\'opposent. On écrit « mais ».'),
     MM('h10-inv-107', 1, T, 'Chaque matin, l\'imprimeur', 'met', 'de l\'encre sur ses lettres en métal.', 'On peut dire « l\'imprimeur mettait de l\'encre » : c\'est le verbe mettre avec « il ». On écrit « met ».'),
     MM('h10-inv-108', 1, T, 'La chimiste', 'met', 'ses lunettes de protection avant l\'expérience.', 'On peut dire « la chimiste mettait ses lunettes » : c\'est le verbe mettre avec « elle », donc « met ».'),
     MM('h10-inv-109', 1, T, 'Je', 'mets', 'des piles neuves dans la télécommande.', 'On peut dire « je mettais des piles neuves » : c\'est le verbe mettre. Avec « je », on écrit « mets ».'),
@@ -83,14 +83,14 @@
     // Palier 3 : saisie, 5 mes / mais / met / mets puis 5 près / prêt
     MM('h10-inv-301', 3, T, 'Le stylo à bille est petit,', 'mais', 'il peut tracer des kilomètres de lignes.', 'On peut dire « pourtant il peut tracer des kilomètres » : petit et kilomètres s\'opposent. On écrit « mais ».'),
     MM('h10-inv-302', 3, T, 'Avec', 'mes', 'amis du club, je construis un robot qui arrose les plantes.', 'Au singulier, on dirait « mon ami » : ce sont les miens. Devant ce nom au pluriel, on écrit « mes ».'),
-    MM('h10-inv-303', 3, T, 'Le photographe', 'met', 'son appareil sur un trépied.', 'On peut dire « le photographe mettait son appareil » : verbe mettre avec « il ». On écrit « met ».'),
-    MM('h10-inv-304', 3, T, 'Quand je bricole, je', 'mets', 'toujours des gants.', 'On peut dire « je mettais toujours des gants » : c\'est le verbe mettre. Avec « je », on écrit « mets ».'),
+    MM('h10-inv-303', 3, T, 'Avant chaque prise de vue, le photographe, très soigneux,', 'met', 'son appareil sur un trépied.', 'Le sujet est séparé du verbe. On peut dire « le photographe mettait son appareil » : verbe mettre avec « il », « met ».'),
+    MM('h10-inv-304', 3, T, 'Mes gants de bricolage, je les', 'mets', 'toujours avant de scier.', '« les » s\'intercale entre « je » et le verbe. On peut dire « je les mettais » : verbe mettre avec « je », « mets ».'),
     MM('h10-inv-305', 3, T, 'La première photo de Niépce est floue,', 'mais', 'elle est très précieuse.', 'On peut dire « pourtant elle est très précieuse » : floue et précieuse s\'opposent ici. On écrit « mais ».'),
-    PR('h10-inv-306', 3, T, 'Mon école est', 'près', 'd\'un musée des sciences.', 'L\'école n\'est pas préparée, elle est proche du musée : c\'est « près de ». Ce mot ne change jamais.'),
+    PR('h10-inv-306', 3, T, 'Au musée des Arts et Métiers, à Paris, on peut s\'approcher tout', 'près', 'du célèbre pendule de Foucault.', 'On s\'approche, on devient proche : on ne pourrait pas dire « prête du pendule ». C\'est « près de », qui ne change jamais.'),
     PR('h10-inv-307', 3, T, 'La montgolfière en papier est', 'prête', 'à s\'envoler.', 'La montgolfière est préparée : c\'est « prêt à », accordé au féminin. On écrit donc « prête ».'),
     PR('h10-inv-308', 3, T, 'Les garçons de la classe sont', 'prêts', 'à imprimer leur journal.', 'Les garçons sont préparés : c\'est « prêt à ». Ils sont plusieurs, au masculin : on écrit donc « prêts ».'),
-    PR('h10-inv-309', 3, T, 'Assieds-toi', 'près', 'de l\'établi pour voir le menuisier travailler.', 'Tu dois être proche de l\'établi, pas préparé : c\'est « près de ». Ce mot ne change jamais.'),
-    PR('h10-inv-310', 3, T, 'Le four a sonné : le gâteau du goûter est', 'prêt', '.', 'Le gâteau est préparé : on dirait « la tarte est prête ». Au masculin singulier, on écrit « prêt ».'),
+    PR('h10-inv-309', 3, T, 'Pour bien observer le menuisier, les élèves s\'assoient', 'près', 'de l\'établi.', 'Les élèves sont plusieurs, mais on parle du lieu : ils sont proches de l\'établi. « près de » ne s\'accorde jamais.'),
+    PR('h10-inv-310', 3, T, 'Le four a sonné : le gâteau que papa a préparé pour les invités est', 'prêt', '.', 'C\'est le gâteau qui est préparé, pas les invités. On dirait « la tarte est prête » : au masculin singulier, « prêt ».'),
 
     // Palier 4 : pièges
     MM('h10-inv-401', 4, T, 'Mais oui, je', 'mets', 'mes vieilles pièces de moteur dans ce carton.', 'Trois sosies ! Ici, on peut dire « je mettais mes pièces » : c\'est le verbe mettre, avec « je » : « mets ».'),
@@ -116,7 +116,7 @@
     QU('h11-inv-107', 1, T, 'L\'inventeur reste calme,', 'quoi que', 'son prototype fasse.', 'Il reste calme, peu importe la chose que fait le prototype. « Bien que » n\'a pas de sens ici : en deux mots.'),
     QU('h11-inv-108', 1, T, '', 'Quoi que', 'les élèves inventent, le jury les félicite.', 'Cela veut dire « n\'importe quelle chose que les élèves inventent ». « Bien que » ne marche pas : en deux mots.'),
     QU('h11-inv-109', 1, T, 'Ce robot cuisinier fait toujours un bon plat,', 'quoi que', 'tu lui demandes.', 'Cela veut dire « n\'importe quelle chose que tu lui demandes ». « Bien que » ne marche pas ici : en deux mots.'),
-    QU('h11-inv-110', 1, T, '', 'Quoi que', 'tu lui montres sur l\'écran, le petit robot sait le dessiner.', 'Cela veut dire « n\'importe quelle chose que tu lui montres ». « Bien que » n\'a pas de sens : en deux mots.'),
+    QU('h11-inv-110', 1, T, '', 'Quoi que', 'tu lui montres, le petit robot sait le dessiner.', 'Cela veut dire « n\'importe quelle chose que tu lui montres ». « Bien que » n\'a pas de sens : en deux mots.'),
 
     // Palier 2 : saisie quelque / quelques / quel que / quelle que
     QL('h11-inv-201', 2, T, 'Il ne reste aujourd\'hui que', 'quelques', 'dizaines de Bibles imprimées par Gutenberg.', 'Devant le nom « dizaines », au pluriel, on écrit « quelques » en un mot, avec un s : un petit nombre.'),
@@ -131,26 +131,26 @@
     QL('h11-inv-210', 2, T, 'Le grenier cache', 'quelque', 'chose de précieux : une machine à coudre de 1900.', 'Devant le nom « chose », sans « soit », on écrit en un mot : « quelque chose », sans s.'),
 
     // Palier 3 : saisie, 5 quoique / quoi que puis 5 quelque / quel que
-    QU('h11-inv-301', 3, T, 'Ce cerf-volant monte très haut,', 'quoique', 'le vent soit léger.', 'On peut dire « bien que le vent soit léger » : ça marche, on écrit donc « quoique » en un seul mot.'),
+    QU('h11-inv-301', 3, T, 'Le planeur de bois que mon oncle a fabriqué vole longtemps,', 'quoique', 'l\'air de ce matin soit presque immobile.', 'On peut dire « bien que l\'air soit presque immobile » : ça marche, on écrit donc « quoique » en un seul mot.'),
     QU('h11-inv-302', 3, T, '', 'Quoi que', 'tu fabriques avec ce carton, fais-le avec soin.', 'Cela veut dire « n\'importe quelle chose que tu fabriques ». « Bien que » ne marche pas : en deux mots.'),
-    QU('h11-inv-303', 3, T, 'Ce robot lit les étiquettes,', 'quoique', 'les lettres soient minuscules.', 'On peut dire « bien que les lettres soient minuscules » : ça marche, c\'est « quoique » en un mot.'),
+    QU('h11-inv-303', 3, T, 'Ce robot déchiffre sans peine les étiquettes,', 'quoique', 'les caractères en soient minuscules.', 'On peut dire « bien que les caractères en soient minuscules » : ça marche, c\'est « quoique » en un mot.'),
     QU('h11-inv-304', 3, T, 'Le jury écoute avec attention,', 'quoi que', 'les jeunes inventeurs racontent.', 'Le jury écoute n\'importe quelle chose que racontent les inventeurs. « Bien que » ne marche pas : en deux mots.'),
-    QU('h11-inv-305', 3, T, 'L\'imprimerie du village marche encore,', 'quoique', 'ses presses soient très anciennes.', 'On peut dire « bien que ses presses soient très anciennes » : ça marche, on écrit « quoique » en un mot.'),
-    QL('h11-inv-306', 3, T, 'Il a fallu', 'quelques', 'années à Edison pour améliorer son ampoule.', 'Devant le nom « années », au pluriel, on écrit « quelques » en un mot : un petit nombre d\'années.'),
+    QU('h11-inv-305', 3, T, '', 'Quoique', 'centenaires, les presses de l\'imprimerie du village fonctionnent encore.', 'On peut dire « bien que centenaires, les presses fonctionnent » : ça marche, même sans verbe. On écrit « quoique » en un mot.'),
+    QL('h11-inv-306', 3, T, 'Pour trouver le bon filament de son ampoule, Edison a essayé, paraît-il,', 'quelques', 'milliers de matériaux.', 'Le mot est loin du verbe, mais il est devant le nom « milliers », au pluriel : on écrit « quelques », avec un s.'),
     QL('h11-inv-307', 3, T, '', 'Quelle que', 'soit ton idée, dessine-la d\'abord dans un carnet.', 'Devant « soit », en deux mots, accordé avec « ton idée », un nom féminin singulier : « quelle que ».'),
     QL('h11-inv-308', 3, T, 'Le robot ramasse les colis,', 'quel que', 'soit leur poids.', 'Devant « soit », on écrit en deux mots, accordé avec « leur poids », masculin singulier : « quel que ».'),
-    QL('h11-inv-309', 3, T, 'Il y a', 'quelque', 'temps, mon oncle a inventé un porte-clés qui siffle.', 'Devant le nom « temps », sans « soit », on écrit en un seul mot : « il y a quelque temps », sans s.'),
-    QL('h11-inv-310', 3, T, 'Avec', 'quelques', 'points en relief, Louis Braille a créé une écriture pour les aveugles.', 'Devant le nom « points », au pluriel, on écrit « quelques » en un mot, avec un s.'),
+    QL('h11-inv-309', 3, T, 'Mon oncle, qui a inventé un porte-clés qui siffle, cherche depuis', 'quelque', 'temps un nom pour sa trouvaille.', 'Devant le nom « temps », sans « soit », on écrit en un seul mot : « quelque temps » est une durée, sans s.'),
+    QL('h11-inv-310', 3, T, 'C\'est en combinant', 'quelques', 'points en relief, six au plus, que Louis Braille a créé son alphabet.', 'Devant le nom « points », au pluriel, on écrit « quelques » en un mot, avec un s : un petit nombre de points.'),
 
     // Palier 4 : pièges
     QL('h11-inv-401', 4, T, 'Quoique l\'atelier soit petit, on y range', 'quelques', 'grosses machines.', '« soit » est loin, après « quoique ». Le mot est devant le nom « machines », au pluriel : on écrit « quelques ».'),
     QU('h11-inv-402', 4, T, 'Quelle que soit l\'heure, Lina bricole,', 'quoique', 'son établi soit encombré.', '« Quelle que soit » est déjà écrit. Ici, on peut dire « bien que son établi soit encombré » : « quoique ».'),
-    QL('h11-inv-403', 4, T, 'Ce robot nageur avance,', 'quelle que', 'soit la température de l\'eau.', 'Devant « soit », en deux mots, accordé avec « la température », un nom féminin singulier : « quelle que ».'),
+    QL('h11-inv-403', 4, T, '', 'Quelle que', 'soit l\'humeur du jury, Zoé présentera son robot avec le sourire.', '« l\' » cache le genre du nom. On dit « une humeur » : féminin singulier. Devant « soit », en deux mots : « quelle que ».'),
     QU('h11-inv-404', 4, T, '', 'Quoi que', 'disent les quelques curieux, la machine de Zoé fonctionne.', '« quelques » est devant un nom. Ici, cela veut dire « n\'importe quelle chose que disent les curieux » : en deux mots.'),
     QL('h11-inv-405', 4, T, 'Les ingénieurs, qui travaillent depuis des mois dans ce laboratoire, testent', 'quelques', 'nouveaux moteurs.', 'Le mot est loin du début, mais il est devant le nom « moteurs », au pluriel : on écrit « quelques ».'),
     QU('h11-inv-406', 4, T, 'Ce vieux phonographe joue encore,', 'quoique', 'quelques sillons du disque soient abîmés.', 'On peut dire « bien que quelques sillons soient abîmés » : ça marche. On écrit « quoique » en un seul mot.'),
-    QL('h11-inv-407', 4, T, 'Le jury applaudira,', 'quel que', 'soit le robot gagnant.', 'Devant « soit », on écrit en deux mots, accordé avec « le robot », masculin singulier : « quel que ».'),
-    QU('h11-inv-408', 4, T, 'Le métier à tisser de Jacquard dessine des motifs compliqués,', 'quoique', 'ses cartes perforées soient simples.', 'On peut dire « bien que ses cartes perforées soient simples » : ça marche, on écrit « quoique » en un mot.'),
+    QL('h11-inv-407', 4, T, 'Le jury applaudira chaque équipe,', 'quel que', 'soit l\'ordre d\'arrivée des robots.', 'On accorde avec « l\'ordre » (un ordre), masculin singulier, et non avec « des robots ». Devant « soit » : « quel que ».'),
+    QU('h11-inv-408', 4, T, 'Ce métier à tisser, inspiré de celui de Jacquard, crée de jolis motifs,', 'quoique', 'son mécanisme fasse un bruit assourdissant.', '« fasse » a déjà son complément, « un bruit ». On peut dire « bien que son mécanisme fasse un bruit » : « quoique ».'),
     QL('h11-inv-409', 4, T, 'Ma tante, passionnée de vieilles machines à écrire, cherche', 'quelque', 'chose de rare.', 'Le mot est loin du début. Devant le nom « chose », sans « soit », on écrit « quelque chose », sans s.'),
     QU('h11-inv-410', 4, T, 'Quelle que soit la panne, Léo répare son robot,', 'quoique', 'cela lui prenne du temps.', '« Quelle que soit » est déjà écrit. Ici, on peut dire « bien que cela lui prenne du temps » : « quoique ».')
   ]);
@@ -196,12 +196,12 @@
     // Palier 3
     ZW('h12-inv-301', 3, T, '', 'Quoique', 'ce robot soit petit, il porte de lourdes caisses.', 'On peut dire « bien que ce robot soit petit » : ça marche, on écrit donc « quoique » en un seul mot.'),
     ZH('h12-inv-302', 3, T, 'Nous terminerons la machine,', 'quelle que', 'soit la difficulté.', 'Devant « soit », en deux mots, accordé avec « la difficulté », un nom féminin singulier : « quelle que ».'),
-    ZA('h12-inv-303', 3, T, 'Tu', 'as', 'construit une maison en carton pour ton robot ?', 'Avec « tu », le verbe avoir s\'écrit « as » : on peut dire « tu avais construit ». On écrit « as ».'),
-    ZE('h12-inv-304', 3, T, 'Tu', 'es', 'le plus jeune inventeur du concours.', 'Avec « tu », le verbe être s\'écrit « es » : on peut dire « tu étais le plus jeune ». On écrit « es ».'),
+    ZA('h12-inv-303', 3, T, 'Quelle belle maison en carton', 'as', '-tu construite pour ton robot ?', 'Le sujet « tu » est après le verbe. On peut dire « avais-tu construite » : verbe avoir avec « tu », on écrit « as ».'),
+    ZE('h12-inv-304', 3, T, 'Toi qui', 'es', 'le plus jeune inventeur du concours, tu peux être fier !', '« qui » remplace « toi » : le verbe être s\'accorde avec « tu ». On peut dire « toi qui étais » : on écrit « es ».'),
     ZL('h12-inv-305', 3, T, 'Ce prototype ? L\'ingénieure', 'l\'a', 'présenté hier au salon.', 'On peut dire « l\'ingénieure l\'avait présenté » : c\'est le verbe avoir, avec « l\' » devant. On écrit « l\'a ».'),
-    ZO('h12-inv-306', 3, T, '', 'On', 'a construit un robot qui arrose les fleurs.', 'On peut dire « il a construit un robot » : « on » désigne quelqu\'un, ce n\'est pas le verbe avoir. On écrit « on ».'),
+    ZO('h12-inv-306', 3, T, 'Les ingénieurs du club nous ont aidés, et avec eux,', 'on', 'a construit un robot qui arrose les fleurs.', 'Ce ne sont pas « les ingénieurs » le sujet ici. On peut dire « il a construit » : « on » est le sujet du verbe « a ».'),
     ZR('h12-inv-307', 3, T, 'Les élèves ont demandé à l\'inventrice de', 'leur', 'expliquer sa machine.', 'Devant le verbe « expliquer », on peut dire « de lui expliquer » : c\'est « leur », sans s.'),
-    ZT('h12-inv-308', 3, T, 'Le petit robot', 's\'est', 'arrêté devant la porte.', 'Avec « je », on dirait « je me suis arrêté » : c\'est le verbe « s\'arrêter ». On écrit donc « s\'est ».'),
+    ZT('h12-inv-308', 3, T, 'Le petit robot, à court de batterie,', 's\'est', 'arrêté net devant la porte.', 'Le sujet est séparé du verbe. Avec « je », on dirait « je me suis arrêté » : verbe « s\'arrêter », donc « s\'est ».'),
     ZQ('h12-inv-309', 3, T, '', 'Quant', 'à Marie Curie, elle a reçu deux prix Nobel.', 'Le mot est suivi de « à » : « quant à Marie Curie ». On ne peut pas dire « lorsque à » : c\'est « quant ».'),
     ZK('h12-inv-310', 3, T, 'Le savant verse de l\'eau colorée dans', 'ces', 'éprouvettes-ci, puis dans celles-là.', 'On montre les éprouvettes du doigt : « ces éprouvettes-ci ». Au singulier, on dirait « cette éprouvette ». C\'est « ces ».'),
 
@@ -210,11 +210,11 @@
     ZC('h12-inv-402', 4, T, '', 'Ce', 'que Gutenberg a inventé a changé la façon de fabriquer les livres.', 'On ne peut pas dire « me que Gutenberg » : il n\'y a pas de verbe en « se ». « Ce que » montre une chose : « ce ».'),
     ZS('h12-inv-403', 4, T, 'Ma cousine améliore', 'son', 'robot, puis le montre à ses amis, qui sont ravis.', '« sont » est le verbe être, plus loin. Ici, on peut dire « mon robot » : le robot est à elle. On écrit « son ».'),
     ZY('h12-inv-404', 4, T, 'Lina dit', 'qu\'elle', 'construira un robot qui plie le linge.', 'On peut dire « Léo dit qu\'il construira un robot » : ça marche. C\'est « que » + « elle » : « qu\'elle ».'),
-    ZV('h12-inv-405', 4, T, 'Je ne sais pas encore si je', 'peux', 'réparer ce vieux réveil.', 'On peut dire « si je pouvais réparer ce réveil » : c\'est le verbe pouvoir. Avec « je », on écrit « peux ».'),
+    ZV('h12-inv-405', 4, T, 'Moi qui', 'peux', 'réparer presque tout, je bute sur ce vieux réveil.', '« qui » remplace « moi » : le verbe pouvoir s\'accorde avec « je ». On peut dire « moi qui pouvais » : on écrit « peux ».'),
     ZN('h12-inv-406', 4, T, 'Le chercheur', 'n\'y', 'croyait pas, mais l\'expérience a réussi !', 'On peut dire « il ne croyait pas à cela » : « n\'y » = « ne » + « y ». Rien n\'est relié comme avec « ni » : « n\'y ».'),
-    ZX('h12-inv-407', 4, T, '', 'Toutes', 'les pièces de cette montre ont été fabriquées à la main.', 'Le mot est devant « les pièces », un nom féminin pluriel : on écrit « toutes », avec un e et un s.'),
+    ZX('h12-inv-407', 4, T, 'Ces montres anciennes sont', 'toutes', 'petites, et pourtant elles donnent l\'heure exacte.', 'Devant un adjectif féminin qui commence par une consonne, « tout » s\'accorde : « toutes petites ». On écrit « toutes ».'),
     ZP('h12-inv-408', 4, T, 'Pour fabriquer ta maquette, prends', 'plutôt', 'du carton léger que du bois.', '« prends du carton plus tard » n\'a pas de sens : cela veut dire « de préférence ». On écrit « plutôt » en un mot.'),
     ZG('h12-inv-409', 4, T, 'L\'imprimeur, prêt à travailler, s\'installe', 'près', 'de sa presse.', '« prêt à travailler » veut dire préparé. Ici, on dit où il s\'installe : à côté de la presse. C\'est « près de ».'),
-    ZD('h12-inv-410', 4, T, 'Le robot cuisinier a fait des crêpes : il est temps', 'd\'en', 'goûter une !', 'On peut dire « temps de goûter une de ces crêpes » : « d\'en » = « de » + « en », devant le verbe « goûter ».')
+    ZD('h12-inv-410', 4, T, 'Des crêpes ? Le robot cuisinier, très fier', 'd\'en', 'avoir fait trente, les dépose dans une grande assiette.', '« dans une assiette » dit le lieu. Ici, « fier d\'avoir fait trente de ces crêpes » : « de » + « en » devant un verbe.')
   ]);
 })();

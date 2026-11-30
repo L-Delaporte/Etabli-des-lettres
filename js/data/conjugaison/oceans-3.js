@@ -44,20 +44,20 @@
 
     // Palier 3 : saisie, accords avec être, nous et vous
     Q('c9-oce-301', 3, T, 'Quand le gardien a ouvert la porte du phare, les visiteuses', EA, 'étaient', 'déjà arrivées devant l\'entrée.', 'Elles sont arrivées avant l\'ouverture : plus-que-parfait. « Arriver » prend être ; « arrivées » s\'accorde : elles étaient.'),
-    Q('c9-oce-302', 3, T, 'Le bateau brillait au soleil : la veille, nous', EA, 'avions', 'peint sa coque en bleu.', '« La veille » : la peinture vient avant. « Peindre » prend avoir, sans accord ici : nous avions, en -ions.'),
+    Q('c9-oce-302', 3, T, 'Le vieux chalutier brillait au soleil : la veille, mon oncle et moi', EA, 'avions', 'repeint sa coque en bleu marine.', '« La veille » : avant « brillait », donc plus-que-parfait. « Mon oncle et moi » valent « nous », et « repeindre » prend avoir : nous avions.'),
     Q('c9-oce-303', 3, T, 'Quand la marée est remontée, vous', EA, 'étiez', 'déjà sortis de la grotte.', 'Vous êtes sortis avant la marée haute : plus-que-parfait. « Sortir » sans complément prend être : vous étiez, en -iez.'),
-    Q('c9-oce-304', 3, T, 'Les plongeuses étaient émues : le matin même, elles', EA, 'avaient', 'vu leurs premières tortues marines.', '« Le matin même » : l\'action vient avant l\'émotion. « Voir » prend avoir : elles avaient, sans accord de « vu ».'),
+    Q('c9-oce-304', 3, T, 'Émerveillées, les plongeuses évoquaient encore les tortues marines que leur groupe', EA, 'avait', 'aperçues au large le matin même.', 'Le sujet est « leur groupe » (il), au singulier. « Apercevoir » prend avoir : il avait ; « aperçues » s\'accorde avec « les tortues », placé avant.'),
     Q('c9-oce-305', 3, T, 'Quand nous sommes revenus, la petite tortue', EA, 'était', 'déjà descendue jusqu\'à l\'eau.', '« Déjà » : elle est descendue avant notre retour. « Descendre » sans complément prend être ; « descendue » s\'accorde.'),
-    Q('c9-oce-306', 3, T, 'Quand le guide a sonné la cloche, tu', EA, 'avais', 'déjà pris place à l\'avant du bateau.', '« Déjà » : tu t\'es installé avant la cloche. « Prendre » prend avoir : tu avais, avec -ais à l\'imparfait.'),
+    Q('c9-oce-306', 3, T, 'Quand le guide a sonné la cloche, la plupart des passagers', EA, 'avaient', 'déjà pris place à l\'avant du bateau.', '« La plupart des passagers » demande un verbe au pluriel : ils avaient. « Prendre place » prend avoir, et « déjà » marque l\'action d\'avant.'),
     Q('c9-oce-307', 3, T, 'Mes cousines m\'ont raconté qu\'elles', EA, 'étaient', 'venues ici en bateau l\'année précédente.', '« L\'année précédente » : avant le récit. « Venir » prend être, et « venues » s\'accorde avec « elles » : elles étaient.'),
-    Q('c9-oce-308', 3, T, 'Quand les plongeurs sont remontés, ils', EA, 'avaient', 'découvert un champ d\'anémones de mer.', 'La découverte a eu lieu avant la remontée : plus-que-parfait. « Découvrir » prend avoir : ils avaient, en -aient.'),
+    Q('c9-oce-308', 3, T, 'Les biologistes se réjouissaient : la veille, au fond de la baie, l\'équipe de plongeurs du club', EA, 'avait', 'découvert un champ d\'anémones de mer.', 'Le sujet est « l\'équipe » (elle), au singulier, malgré « plongeurs ». « Découvrir » prend avoir : elle avait, en -ait.'),
     Q('c9-oce-309', 3, T, 'Nous étions contents : la veille, nous', EA, 'étions', 'partis voir les dauphins au lever du soleil.', '« La veille » : avant « nous étions contents ». « Partir » prend être ; « partis » s\'accorde avec « nous » : nous étions.'),
-    Q('c9-oce-310', 3, T, 'Quand le bateau est arrivé, vous', EA, 'aviez', 'déjà ramassé tous les déchets de la plage.', '« Déjà » : le ramassage vient avant l\'arrivée du bateau. « Ramasser » prend avoir : vous aviez, en -iez.'),
+    Q('c9-oce-310', 3, T, 'Quand le bateau du parc marin a accosté, Léo et toi', EA, 'aviez', 'déjà ramassé tous les déchets de la plage.', '« Léo et toi » valent « vous » : vous aviez, en -iez. « Ramasser » prend avoir, et « déjà » marque l\'action d\'avant.'),
 
     // Palier 4 : saisie, pièges (verbes en « se », sortir ou descendre avec un complément, on, sujet inversé)
     Q('c9-oce-401', 4, T, 'Quand nous sommes arrivés, les enfants s\'', EA, 'étaient', 'déjà baignés dans l\'eau tiède du lagon.', 'Les verbes en « se » prennent toujours être : ils s\'étaient baignés. « Déjà » montre une action d\'avant notre arrivée.'),
     Q('c9-oce-402', 4, T, 'Quand nous sommes montés à bord, le capitaine', EA, 'avait', 'déjà sorti les gilets du coffre.', 'Piège : « sortir » suivi d\'un complément (« les gilets ») prend avoir : il avait sorti. « Déjà » : plus-que-parfait.'),
-    Q('c9-oce-403', 4, T, 'Quand la cloche a sonné, les mousses', EA, 'étaient', 'déjà montés sur le pont.', '« Monter sur le pont » est un mouvement sans complément direct : être. Avec « les mousses » (ils), l\'imparfait est étaient.'),
+    Q('c9-oce-403', 4, T, 'Le capitaine félicita les passagers : pendant toute la tempête, ils', EA, 'étaient', 'restés calmes dans la cabine.', 'Piège : « rester » n\'est pas un mouvement, mais il prend être, comme « devenir » : ils étaient restés. La tempête vient avant les félicitations.'),
     Q('c9-oce-404', 4, T, 'Quand le ferry est parti, les marins', EA, 'avaient', 'déjà descendu les valises dans la cale.', 'Piège : « descendre les valises » a un complément, donc avoir : ils avaient descendu. « Déjà » : plus-que-parfait.'),
     Q('c9-oce-405', 4, T, 'Quand nous avons rejoint la crique, Zoé et sa mère s\'', EA, 'étaient', 'déjà installées sur un rocher.', 'Verbe en « se » : être. Le sujet « Zoé et sa mère » est au pluriel : elles s\'étaient installées, avec -ées.'),
     Q('c9-oce-406', 4, T, 'Au dîner, on riait encore, car le matin on', EA, 'avait', 'aperçu un phoque qui faisait des bulles.', '« On » se conjugue comme « il » : on avait aperçu. Le matin vient avant le dîner : c\'est le plus-que-parfait.'),
@@ -71,13 +71,13 @@
     // Palier 1 : QCM, verbes courants (l'indicatif, le futur, une autre personne)
     J('c10-oce-101', 1, T, 'Il faut que tu', 'dire', 'dises', 'bonjour au gardien du phare.', 'Après « il faut que », le verbe est au subjonctif. Avec « tu », la terminaison est -es : que tu dises.', ['dis', 'diras', 'disent']),
     J('c10-oce-102', 1, T, 'Le moniteur veut que nous', 'mettre', 'mettions', 'nos palmes avant de sauter.', '« Veut que » demande le subjonctif. Avec « nous », la terminaison est -ions : que nous mettions.', ['mettons', 'mettrons', 'mettiez']),
-    J('c10-oce-103', 1, T, 'Pour que les tortues marines', 'pouvoir', 'puissent', 'pondre tranquilles, on éteint les lumières de la plage.', '« Pour que » exprime un but : subjonctif. « Pouvoir » est irrégulier : qu\'elles puissent, avec -ent.', ['peuvent', 'pourront', 'puisse']),
+    J('c10-oce-103', 1, T, 'On éteint les lampes pour que les tortues', 'pouvoir', 'puissent', 'pondre.', '« Pour que » exprime un but : subjonctif. « Pouvoir » est irrégulier : qu\'elles puissent, avec -ent.', ['peuvent', 'pourront', 'puisse']),
     J('c10-oce-104', 1, T, 'Maman veut que je', 'finir', 'finisse', 'mon château de sable avant la marée haute.', 'Après « veut que », c\'est le subjonctif. « Finir » donne que je finisse, avec -isse, et non « je finis ».', ['finis', 'finirai', 'finissent']),
     J('c10-oce-105', 1, T, 'Il faut que vous', 'écrire', 'écriviez', 'le nom des coquillages sur les étiquettes.', 'Après « il faut que », le subjonctif. Avec « vous », la terminaison est -iez : que vous écriviez.', ['écrivez', 'écrirez', 'écrivent']),
     J('c10-oce-106', 1, T, 'Le capitaine souhaite que tu', 'prendre', 'prennes', 'la barre un moment.', '« Souhaite que » demande le subjonctif. « Prendre » double le n : que tu prennes, avec -es.', ['prends', 'prendras', 'prenne']),
     J('c10-oce-107', 1, T, 'Pour voir les baleines, il faut qu\'il', 'faire', 'fasse', 'beau sur la mer.', 'Après « il faut que », c\'est le subjonctif. « Faire » est irrégulier : qu\'il fasse, avec -e.', ['fait', 'fera', 'fassent']),
     J('c10-oce-108', 1, T, 'Je veux que mes amis', 'venir', 'viennent', 'avec moi au club de plongée.', '« Je veux que » demande le subjonctif. « Venir » donne qu\'ils viennent, avec deux n et -ent.', ['viendront', 'vient', 'vienne']),
-    J('c10-oce-109', 1, T, 'Pour que nous', 'voir', 'voyions', 'les coquillages, le guide allume sa lampe.', '« Pour que » exprime un but : subjonctif. Avec « nous », « voir » fait que nous voyions, avec y et i.', ['voyons', 'verrons', 'voient']),
+    J('c10-oce-109', 1, T, 'Pour que nous', 'regarder', 'regardions', 'les poissons, le guide allume sa lampe.', '« Pour que » exprime un but : subjonctif. Avec « nous », la terminaison est -ions : que nous regardions.', ['regardons', 'regarderons', 'regardiez']),
     J('c10-oce-110', 1, T, 'Il faut que chaque marin', 'savoir', 'sache', 'faire des nœuds solides.', 'Après « il faut que », le subjonctif. « Savoir » est irrégulier : qu\'il sache, avec -e.', ['sait', 'saura', 'sachent']),
 
     // Palier 2 : saisie, verbes en -er, finir, prendre
@@ -107,11 +107,11 @@
     // Palier 4 : saisie, nous et vous, « bien que », « avant que »
     J('c10-oce-401', 4, T, 'Il faut que nous', 'être', 'soyons', 'prêts à partir avant le lever du soleil.', 'Après « il faut que », le subjonctif. « Être » est irrégulier : que nous soyons, avec y et sans i.'),
     J('c10-oce-402', 4, T, 'Bien que vous', 'aller', 'alliez', 'souvent à la plage, vous n\'avez jamais vu de phoque.', '« Bien que » est toujours suivi du subjonctif. Avec « vous », « aller » donne que vous alliez, en -iez.'),
-    J('c10-oce-403', 4, T, 'Range ton masque avant que le bateau', 'partir', 'parte', 'pour l\'île aux phoques.', '« Avant que » demande le subjonctif. « Partir » donne qu\'il parte, avec -e et non « part ».'),
+    J('c10-oce-403', 4, T, 'Il faut que, d\'ici la tombée de la nuit, le vieux pêcheur et son fils', 'pouvoir', 'puissent', 'rentrer au port.', 'Le sujet est éloigné et double : « le vieux pêcheur et son fils » valent « ils ». Après « il faut que », « pouvoir » donne qu\'ils puissent.'),
     J('c10-oce-404', 4, T, 'Bien que nous', 'avoir', 'ayons', 'peu de temps, nous visitons le phare.', '« Bien que » demande le subjonctif. « Avoir » donne que nous ayons, avec y et sans i.'),
-    J('c10-oce-405', 4, T, 'Le guide veut que vous', 'être', 'soyez', 'silencieux près des nids de tortues.', '« Veut que » demande le subjonctif. « Être » donne que vous soyez, avec y et sans i.'),
+    J('c10-oce-405', 4, T, 'Il est important que vous ne', 'rire', 'riiez', 'pas trop fort près des nids de tortues.', '« Il est important que » demande le subjonctif. Le radical ri- reçoit -iez : que vous riiez, avec deux i (et non « riez », l\'indicatif).'),
     J('c10-oce-406', 4, T, 'Bien que le récif', 'paraître', 'paraisse', 'immobile, il est plein de vie.', '« Bien que » demande le subjonctif. « Paraître » donne qu\'il paraisse, avec -sse et sans accent.'),
-    J('c10-oce-407', 4, T, 'Avant que vous', 'plonger', 'plongiez', ', vérifiez bien vos bouteilles.', '« Avant que » demande le subjonctif. Avec « vous », -iez : que vous plongiez, sans e après le g.'),
+    J('c10-oce-407', 4, T, 'Bien que vous', 'croire', 'croyiez', 'avoir tout vu, le récif cache encore mille surprises.', '« Bien que » demande le subjonctif. « Croire » garde le y et prend -iez : que vous croyiez (et non « croyez », l\'indicatif).'),
     J('c10-oce-408', 4, T, 'Il faut que nous', 'appeler', 'appelions', 'le capitaine du port avant de rentrer.', 'Après « il faut que », le subjonctif. Avec « nous », « appeler » garde un seul l : que nous appelions.'),
     J('c10-oce-409', 4, T, 'Bien que vous', 'faire', 'fassiez', 'de la voile depuis peu, vous naviguez très bien.', '« Bien que » demande le subjonctif. « Faire » donne que vous fassiez, avec -ss- et -iez.'),
     J('c10-oce-410', 4, T, 'Avant que nous', 'aller', 'allions', 'voir les dauphins, le guide nous explique les règles.', '« Avant que » demande le subjonctif. Avec « nous », « aller » donne que nous allions, en -ions.')
@@ -146,13 +146,13 @@
     A('c11-oce-301', 3, T, 'Nous avons admiré des vagues', 'impressionner', 'impressionnantes', 'au pied du phare.', '« Impressionnantes » décrit les vagues : adjectif. Il s\'accorde avec « des vagues », féminin pluriel.'),
     A('c11-oce-302', 3, T, 'Les marins,', 'connaître', 'connaissant', 'bien les marées, sortent du port à l\'aube.', 'Suivi du complément « les marées », c\'est un participe présent : invariable, en -ant.'),
     A('c11-oce-303', 3, T, 'Les nuits d\'été, la mer devient', 'scintiller', 'scintillante', 'sous la lune.', '« Scintillante » décrit la mer : adjectif. Il s\'accorde avec « la mer », féminin singulier : -ante.'),
-    A('c11-oce-304', 3, T, 'Les plongeurs remontent lentement en', 'respirer', 'respirant', 'calmement.', 'Après « en », c\'est un gérondif : le participe présent ne s\'accorde pas avec « les plongeurs ».'),
+    A('c11-oce-304', 3, T, 'Les plongeuses,', 'avoir', 'ayant', 'peu d\'air dans leurs bouteilles, remontèrent vers la surface.', 'Suivi du complément « peu d\'air », c\'est un participe présent : invariable, même avec « les plongeuses ». « Avoir » donne ayant, avec un y.'),
     A('c11-oce-305', 3, T, 'Les crabes,', 'creuser', 'creusant', 'des trous dans le sable, se cachent à marée basse.', 'Suivi du complément « des trous », c\'est un participe présent : il reste invariable, en -ant.'),
     A('c11-oce-306', 3, T, 'Les élèves trouvent les cours de voile', 'passionner', 'passionnants', '.', '« Passionnants » décrit les cours : adjectif. Il s\'accorde avec « les cours », masculin pluriel : -ants.'),
     A('c11-oce-307', 3, T, 'Les enfants,', 'tenir', 'tenant', 'leurs seaux à la main, courent vers les rochers.', 'Suivi du complément « leurs seaux », c\'est un participe présent : invariable, même au pluriel.'),
     A('c11-oce-308', 3, T, 'Le guide nous montre des poissons aux formes', 'surprendre', 'surprenantes', '.', '« Surprenantes » décrit les formes : adjectif. Il s\'accorde avec « formes », féminin pluriel : -antes.'),
     A('c11-oce-309', 3, T, 'Les chants', 'émouvoir', 'émouvants', 'des baleines résonnent sous l\'eau.', '« Émouvants » décrit une qualité des chants : adjectif. Il s\'accorde au masculin pluriel : -ants.'),
-    A('c11-oce-310', 3, T, 'En', 'ouvrir', 'ouvrant', 'le coffre du bateau, Paul a trouvé une vieille carte.', 'Après « en », participe présent (gérondif) : invariable, terminaison -ant.'),
+    A('c11-oce-310', 3, T, 'Ne', 'voir', 'voyant', 'plus la côte, les marins se repérèrent grâce aux étoiles.', 'Une action avec un complément (« la côte ») : participe présent, invariable malgré « les marins ». « Voir » donne voyant, avec un y.'),
 
     // Palier 4 : saisie, les paires qui changent d'orthographe
     A('c11-oce-401', 4, T, 'Cette longue nage contre le courant était très', 'fatiguer', 'fatigante', '.', 'Adjectif (une qualité de la nage) : il s\'écrit sans u, fatigante, et s\'accorde au féminin. Le participe est fatiguant.'),
@@ -193,11 +193,11 @@
     XE('c12-oce-210', 2, T, 'Après la plongée, Léa a', 'rincer', 'rincé', 'son masque à l\'eau douce.', 'Après l\'auxiliaire « a », c\'est le participe passé : remplace par « vendu », c\'est la forme en -é.'),
 
     // Palier 3 : saisie, phrases plus riches
-    XQ('c12-oce-301', 3, T, 'Le soir, Tom était ravi : le matin même, il', EA, 'avait', 'nagé à côté d\'une tortue marine.', '« Le matin même » : avant « Tom était ravi », donc plus-que-parfait. « Nager » prend avoir : il avait.'),
+    XQ('c12-oce-301', 3, T, 'Au retour, Tom racontait qu\'au large de la pointe, une tortue marine', EA, 'était', 'remontée juste à côté de lui.', 'L\'action vient avant le récit : plus-que-parfait. « Remonter » sans complément est un mouvement, donc être : elle était remontée.'),
     XS('c12-oce-302', 3, T, 'Soudain, le dauphin', 'prendre', 'prit', 'son élan et bondit au-dessus de la vague.', '« Soudain » et « bondit » : passé simple. « Prendre » fait il prit, avec -it.'),
     XD('c12-oce-303', 3, T, 'Si la mer était calme, nous', 'aller', 'irions', 'pêcher des crevettes à marée basse.', '« Si la mer était » demande le conditionnel. « Aller » change de radical : nous irions, en -rions.'),
     XF('c12-oce-304', 3, T, 'Demain, quand la marée sera basse, les enfants', 'faire', 'feront', 'un grand château de sable.', '« Demain » et « quand la marée sera » : futur. « Faire » change de radical : ils feront, en -ront.'),
-    XP('c12-oce-305', 3, T, 'Regarde : depuis ce matin, les dauphins', 'suivre', 'suivent', 'notre bateau !', '« Regarde » et « depuis ce matin » : l\'action dure encore, présent. Avec « ils » : ils suivent.'),
+    XP('c12-oce-305', 3, T, 'Regarde : ce banc de dauphins qui nous accompagne depuis l\'aube', 'suivre', 'suit', 'encore notre sillage !', '« Regarde » et « encore » : présent. Le sujet est « ce banc », au singulier, et non « dauphins » : il suit, avec un t.'),
     XA('c12-oce-306', 3, T, 'Sur la mer, le soleil couchant laisse des reflets', 'éblouir', 'éblouissants', '.', '« Éblouissants » décrit les reflets : adjectif, accordé au masculin pluriel : -ants.'),
     XJ('c12-oce-307', 3, T, 'Bien que la plage', 'être', 'soit', 'loin, nous y allons à vélo.', '« Bien que » demande le subjonctif. « Être » est irrégulier : qu\'elle soit, avec -t.'),
     XI('c12-oce-308', 3, T, 'À cette époque, les gardiens', 'vivre', 'vivaient', 'toute l\'année dans le phare.', '« À cette époque » : une situation qui durait, imparfait. Avec « les gardiens » (ils) : -aient.'),
@@ -213,7 +213,7 @@
     XJ('c12-oce-406', 4, T, 'Il faut que nous', 'faire', 'fassions', 'le tour de l\'île avant la marée haute.', 'Après « il faut que », le subjonctif. « Faire » donne que nous fassions, avec -ss- et -ions.'),
     XO('c12-oce-407', 4, T, '', 'être', 'Soyez', 'patients : les baleines remontent souvent pour respirer.', 'Conseil donné à plusieurs (« patients »), sans sujet : impératif avec « vous ». « Être » fait soyez.'),
     XA('c12-oce-408', 4, T, 'Ces deux coquillages ont des formes très', 'différer', 'différentes', '.', '« Différentes » décrit les formes : adjectif en -ent, accordé au féminin pluriel. Le participe est différant.'),
-    XE('c12-oce-409', 4, T, 'Vous allez', 'adorer', 'adorer', 'la sortie en kayak autour du phare.', 'Piège : après « vous allez », le second verbe reste à l\'infinitif. Remplace par « vendre » : c\'est -er.'),
+    XE('c12-oce-409', 4, T, 'Depuis le pont, nous avons vu les dauphins', 'sauter', 'sauter', 'autour de la proue.', 'Piège : « avons vu » porte déjà le passé composé ; « sauter » est un second verbe, à l\'infinitif. Remplace par « mordre » : c\'est -er.'),
     XC('c12-oce-410', 4, T, 'Mardi dernier, les filles de ma classe sont', 'descendre', 'descendues', 'jusqu\'à la plage en courant.', '« Mardi dernier » et « sont » : passé composé avec être. Le participe s\'accorde avec « les filles » : -ues.')
   ]);
 })();

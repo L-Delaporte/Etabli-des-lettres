@@ -41,16 +41,16 @@
     C('c5-voy-309', 3, T, 'Pendant le voyage, vous avez', 'dire', 'dit', 'bonjour dans cinq langues différentes.', 'Après « vous avez », c\'est le participe passé. Au féminin, « dite » fait entendre le t : dit.'),
     C('c5-voy-310', 3, T, 'L\'été dernier, mon père a', 'conduire', 'conduit', 'le camping-car jusqu\'en Bretagne.', 'Après « a », c\'est le participe passé. Au féminin, « conduite » fait entendre le t : on écrit conduit.'),
     // Palier 4 : saisie, accords avec être et participes difficiles
-    C('c5-voy-401', 4, T, 'Hier, mes grands-parents sont', 'aller', 'allés', 'à Venise en train de nuit.', 'Avec être, le participe s\'accorde avec le sujet : « mes grands-parents » est au masculin pluriel, donc -és.'),
-    C('c5-voy-402', 4, T, 'Ce matin, les randonneuses sont', 'descendre', 'descendues', 'du col avant midi.', 'Avec être, accord avec le sujet : « les randonneuses », féminin pluriel. Participe en -u, puis -es : descendues.'),
-    C('c5-voy-403', 4, T, 'L\'été dernier, nous avons', 'apprendre', 'appris', 'quelques mots de grec pendant notre voyage à Athènes.', 'Après « avons », participe passé. « Apprendre » est comme « prendre » : au féminin « apprise », donc appris.'),
-    C('c5-voy-404', 4, T, 'Hier soir, ma cousine est', 'revenir', 'revenue', 'du Canada avec une valise pleine de souvenirs.', 'Avec être, le participe s\'accorde avec « ma cousine », féminin singulier : on ajoute un e à revenu.'),
-    C('c5-voy-405', 4, T, 'La semaine dernière, le guide a', 'offrir', 'offert', 'une carte de la ville à chaque voyageur.', 'Après « a », il faut le participe passé. « Offrir » est comme « ouvrir » : offert, en -ert (féminin offerte).'),
-    C('c5-voy-406', 4, T, 'Ce matin, j\'ai', 'atteindre', 'atteint', 'le sommet de la colline, d\'où l\'on voit toute la baie.', 'Après « j\'ai », participe passé. Au féminin, « atteinte » fait entendre le t : atteint, comme peint.'),
-    C('c5-voy-407', 4, T, 'Dimanche, tu as', 'construire', 'construit', 'un château de sable sur une plage de Normandie.', 'Après « tu as », c\'est le participe passé. Au féminin, « construite » fait entendre le t : construit.'),
-    C('c5-voy-408', 4, T, 'Hier, les deux voyageuses sont', 'monter', 'montées', 'dans le téléphérique de l\'aiguille du Midi.', 'Avec être, le participe s\'accorde avec « les deux voyageuses », féminin pluriel : -ées.'),
-    C('c5-voy-409', 4, T, 'Ce matin, nous avons', 'recevoir', 'reçu', 'une carte postale de notre oncle parti au Pérou.', 'Après « avons », participe passé de « recevoir » : reçu, en -u. La cédille garde le son [s] devant le u.'),
-    C('c5-voy-410', 4, T, 'Pendant notre séjour, vous avez', 'traduire', 'traduit', 'le menu du restaurant pour toute la famille.', 'Après « vous avez », participe passé. Au féminin, « traduite » fait entendre le t : traduit, comme conduit.')
+    C('c5-voy-401', 4, T, 'Hier, Paul et sa sœur Margot sont', 'aller', 'allés', 'à Venise en train de nuit.', 'Avec être, accord avec le sujet. Un garçon et une fille ensemble, c\'est le masculin pluriel qui l\'emporte : allés.'),
+    C('c5-voy-402', 4, T, 'Ce matin, les randonneuses du club alpin de Grenoble sont', 'descendre', 'descendues', 'du col avant midi.', 'Le sujet n\'est pas « club » mais « les randonneuses », féminin pluriel. Avec être, participe en -u, puis -es : descendues.'),
+    C('c5-voy-403', 4, T, 'L\'été dernier, mes deux sœurs ont', 'apprendre', 'appris', 'quelques mots de grec pendant notre voyage à Athènes.', 'Piège : avec avoir, le participe ne s\'accorde pas avec le sujet. Même avec « mes deux sœurs », on écrit appris.'),
+    C('c5-voy-404', 4, T, 'Madame Leroy, vous êtes', 'revenir', 'revenue', 'du Canada avec une valise pleine de souvenirs !', '« Vous » désigne ici une seule dame, Madame Leroy (vouvoiement). Avec être : féminin singulier, revenue.'),
+    C('c5-voy-405', 4, T, 'La semaine dernière, les guides de l\'office de tourisme ont', 'offrir', 'offert', 'une carte de la ville à chaque voyageuse.', 'Avec avoir, pas d\'accord avec le sujet « les guides ». « Offrir » est comme « ouvrir » : offert, en -ert.'),
+    C('c5-voy-406', 4, T, 'À l\'hôtel, ma sœur a', 'monter', 'monté', 'sa lourde valise jusqu\'au cinquième étage.', 'Ici « monter » a un complément (« sa valise ») : il se conjugue avec avoir, donc pas d\'accord avec « ma sœur » : monté.'),
+    C('c5-voy-407', 4, T, 'Dimanche, sur une plage de Normandie, Lou et ses cousines ont', 'construire', 'construit', 'un château de sable aux tours pointues.', 'Avec avoir, pas d\'accord avec le sujet. Au féminin, « construite » fait entendre le t : on écrit construit.'),
+    C('c5-voy-408', 4, T, 'Hier, dans le téléphérique de l\'aiguille du Midi, sont', 'monter', 'montées', 'deux voyageuses venues du Japon.', 'Le sujet est placé après le verbe : « deux voyageuses », féminin pluriel. Avec être, on accorde : montées.'),
+    C('c5-voy-409', 4, T, 'Ce matin, mes parents et moi avons', 'recevoir', 'reçu', 'une carte postale de notre oncle parti au Pérou.', '« Mes parents et moi », c\'est « nous » : avec avoir, pas d\'accord. Participe de « recevoir » : reçu, avec une cédille.'),
+    C('c5-voy-410', 4, T, 'Pendant notre séjour à Rome, Madame Dupont, vous avez', 'traduire', 'traduit', 'le menu du restaurant pour toute la famille.', 'Même si « vous » désigne une dame, avec avoir le participe ne s\'accorde pas avec le sujet : traduit, en -it.')
   ]);
 
   LettresBank.add('conj-6', [
@@ -88,14 +88,14 @@
     D('c6-voy-309', 3, T, 'À ta place, j\'', 'envoyer', 'enverrais', 'une carte postale de Venise à ta maîtresse.', '« À ta place » imagine une situation : conditionnel. « Envoyer » prend le radical enverr- : j\'enverrais.'),
     D('c6-voy-310', 3, T, 'Si le téléphérique était fermé, nous', 'devoir', 'devrions', 'monter au sommet à pied.', '« Si le téléphérique était » est à l\'imparfait : conditionnel. « Devoir » prend le radical devr- : devrions.'),
     // Palier 4 : saisie, je + -rai (futur certain) ou -rais (si + imparfait)
-    D('c6-voy-401', 4, T, 'Quand j\'arriverai à Rome, je', 'manger', 'mangerai', 'une glace près du Panthéon.', '« Quand j\'arriverai » est au futur : c\'est prévu et certain, donc futur. Avec « je », -rai sans s.'),
-    D('c6-voy-402', 4, T, 'Si j\'avais des ailes, je', 'survoler', 'survolerais', 'la cordillère des Andes.', '« Si j\'avais » est à l\'imparfait : c\'est imaginé, donc conditionnel. Avec « je », la terminaison est -rais.'),
+    D('c6-voy-401', 4, T, 'S\'il fait beau demain à Rome, je', 'manger', 'mangerai', 'une glace près du Panthéon.', 'Piège : « s\'il fait » est au présent, pas à l\'imparfait. Si + présent, la suite est au futur : -rai sans s.'),
+    D('c6-voy-402', 4, T, 'Je', 'survoler', 'survolerais', 'la cordillère des Andes si j\'avais des ailes.', 'La condition vient après : « si j\'avais » est à l\'imparfait, c\'est imaginé. Conditionnel avec « je » : -rais.'),
     D('c6-voy-403', 4, T, 'Demain, c\'est promis, je', 'téléphoner', 'téléphonerai', 'à mamie dès que l\'avion aura atterri.', '« Demain, c\'est promis » et « dès que l\'avion aura atterri » : c\'est certain, donc futur. Avec « je » : -rai.'),
-    D('c6-voy-404', 4, T, 'Si je parlais chinois, je', 'discuter', 'discuterais', 'avec les marchands des marchés de Pékin.', '« Si je parlais » est à l\'imparfait : le verbe suivant est au conditionnel. Avec « je », c\'est -rais.'),
+    D('c6-voy-404', 4, T, 'Moi qui adore bavarder, je', 'discuter', 'discuterais', 'avec les marchands de Pékin si je parlais chinois.', 'La condition est à la fin : « si je parlais », à l\'imparfait. Ce n\'est pas réel, donc conditionnel : -rais.'),
     D('c6-voy-405', 4, T, 'Quand tu viendras à Lyon, je te', 'faire', 'ferai', 'visiter le vieux quartier.', '« Quand tu viendras » est au futur : c\'est sûr, donc futur aussi. Radical fer- et, avec « je », -ai sans s.'),
     D('c6-voy-406', 4, T, 'Si je gagnais un voyage, je', 'partir', 'partirais', 'aussitôt découvrir les lacs italiens.', '« Si je gagnais » est à l\'imparfait : c\'est imaginé, donc conditionnel. Avec « je », la terminaison est -rais.'),
     D('c6-voy-407', 4, T, 'L\'été prochain, quand nous serons en Grèce, je', 'nager', 'nagerai', 'dans une eau bleue et transparente.', '« L\'été prochain » et « quand nous serons » annoncent un futur certain. Avec « je », le futur finit par -rai.'),
-    D('c6-voy-408', 4, T, 'Si je trouvais un vieux plan de Paris, je l\'', 'accrocher', 'accrocherais', 'au mur de ma chambre.', '« Si je trouvais » est à l\'imparfait : le verbe suivant est au conditionnel. Avec « je » : -rais.'),
+    D('c6-voy-408', 4, T, 'Je l\'', 'accrocher', 'accrocherais', 'au mur de ma chambre si je trouvais un vieux plan de Paris.', 'Le « si » est placé après : « si je trouvais », à l\'imparfait, c\'est imaginé. Conditionnel avec « je » : -rais.'),
     D('c6-voy-409', 4, T, 'Lorsque je serai à New York, j\'', 'aller', 'irai', 'voir la statue de la Liberté en bateau.', '« Lorsque je serai » est au futur : c\'est un projet sûr. Futur d\'« aller » avec « je » : ir- + -ai, sans s.'),
     D('c6-voy-410', 4, T, 'Si j\'étais pilote, j\'', 'emmener', 'emmènerais', 'mes amis au bout du monde.', '« Si j\'étais » est à l\'imparfait : conditionnel. Accent grave sur le e, puis -rais avec « je » : emmènerais.')
   ]);
@@ -142,8 +142,8 @@
     O('c7-voy-405', 4, T, '', 'envoyer', 'Envoie', 'une photo du Grand Canyon à tes cousins, Ethan.', 'On parle à Ethan : impératif avec « tu ». Le y devient i devant le e muet, et pas de s : envoie.'),
     O('c7-voy-406', 4, T, '', 'appeler', 'Appelle', 'le guide, Sarah : le groupe est prêt pour la visite.', 'On parle à Sarah : impératif avec « tu ». « Appeler » double son l devant le e muet : appelle, sans s.'),
     O('c7-voy-407', 4, T, 'Le sable de cette plage est très doux :', 'marcher', 'marches', '-y pieds nus, Louise !', 'Devant « y », un verbe en -er prend un s pour la liaison : marches-y. Sans « y », on écrit « marche ».'),
-    O('c7-voy-408', 4, T, '', 'accueillir', 'Accueillons', 'chaleureusement nos correspondants espagnols à la gare !', '« Nos correspondants » : on s\'inclut dans le groupe. Impératif d\'« accueillir » avec « nous » : -ons.'),
-    O('c7-voy-409', 4, T, '', 'rappeler', 'Rappelle', 'à ton frère de prendre sa casquette pour la randonnée, Inès.', 'On parle à Inès : impératif avec « tu ». « Rappeler » double son l comme « appeler » : rappelle, sans s.'),
+    O('c7-voy-408', 4, T, '', 'vouloir', 'Veuillez', 'présenter vos passeports au contrôle, mesdames et messieurs.', 'Formule de politesse avec « vous ». L\'impératif de « vouloir » est très irrégulier : veuillez, et non « voulez ».'),
+    O('c7-voy-409', 4, T, 'Il te reste des cartes postales :', 'offrir', 'offres', '-en une à ta maîtresse, Inès.', '« Offrir » se conjugue comme un verbe en -er : offre. Devant « en », on ajoute un s pour la liaison : offres-en.'),
     O('c7-voy-410', 4, T, 'Il reste des biscuits dans le sac :', 'donner', 'donnes', '-en à ton ami, Théo, il a faim après la randonnée.', 'Devant « en », un verbe en -er prend un s pour la liaison : donnes-en. Sans « en », on écrit « donne ».')
   ]);
 

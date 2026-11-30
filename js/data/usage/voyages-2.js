@@ -34,7 +34,7 @@
     // Palier 3 : saisie, mots plus longs
     S('u5-voy-301', 3, T, 'Je laisse la clé de la chambre à la', 'ré…eption', 'réception', 'de l\'hôtel.', 'Devant le e, le c chante « s » : la réception. Pense au verbe « recevoir », qui garde le c.'),
     S('u5-voy-302', 3, T, 'Ce soir, nous découvrons la cuisine', 'fran…aise', 'française', 'dans un petit restaurant.', 'Devant le a, le c ferait « k ». La cédille garde le son « s » de France : française.'),
-    S('u5-voy-303', 3, T, 'Dans ma trousse de toilette, je range ma', 'bro…e', 'brosse', 'à dents.', 'Entre o et e, on entend « s » : il faut doubler le s. Avec un seul s, on lirait « broze ».'),
+    S('u5-voy-303', 3, T, 'Dans la jungle épaisse et humide, nous', 'avan…ions', 'avancions', 'lentement derrière notre guide.', 'Devant le i, le c chante déjà « s » : pas de cédille, nous avancions. Mais devant o : nous avançons.'),
     S('u5-voy-304', 3, T, 'Nous faisons le tour du lac à', 'bi…yclette', 'bicyclette', '.', 'Devant le y, le c chante « s », comme devant e et i : une bicyclette. Pense à « cycliste ».'),
     S('u5-voy-305', 3, T, 'Un voyageur très', 'pre…é', 'pressé', 'court vers le quai numéro trois.', 'Entre e et é, on entend « s » : il faut deux s. Pense au verbe « presser », qui garde ss.'),
     S('u5-voy-306', 3, T, 'Notre bateau traverse l\'', 'o…éan', 'océan', 'Atlantique en six jours.', 'Devant le é, le c chante déjà « s » : l\'océan. Pense à « océanique », qui garde le c.'),
@@ -50,10 +50,10 @@
     S('u5-voy-404', 4, T, 'Au Brésil, nous apprenons une', 'dan…e', 'danse', 'joyeuse au son des tambours.', 'Piège ! Après une consonne comme le n, un seul s suffit pour faire « s » : une danse.'),
     S('u5-voy-405', 4, T, 'Un', 'commer…ant', 'commerçant', 'du marché nous offre une figue.', 'Piège ! On pense au verbe « commercer », mais devant le a, le c a besoin d\'une cédille : commerçant.'),
     S('u5-voy-406', 4, T, 'Sur le lac de Genève nage un', '…ygne', 'cygne', 'tout blanc.', 'Piège ! L\'oiseau s\'écrit avec un c, qui chante « s » devant le y. Un signe, avec s, c\'est un geste.'),
-    S('u5-voy-407', 4, T, 'Le', 'mu…ée', 'musée', 'du Prado se trouve à Madrid, en Espagne.', 'Piège ! On entend « z » entre u et é : un seul s, musée. On n\'écrit jamais de z ici.'),
+    S('u5-voy-407', 4, T, 'Du pont du ferry, à travers la brume, nous', 'aper…evons', 'apercevons', 'enfin les lumières du port.', 'Piège ! On pense à « il aperçoit », mais devant le e, le c chante déjà « s » : pas de cédille, nous apercevons.'),
     S('u5-voy-408', 4, T, 'Sur la plage, papa plante un grand', 'para…ol', 'parasol', 'jaune.', 'Piège ! Un seul s, et pourtant on entend « s » : parasol est fait de « para » et de « sol », le soleil.'),
     S('u5-voy-409', 4, T, 'Le hamac se', 'balan…ait', 'balançait', 'doucement entre deux palmiers.', 'Piège ! « Balancer » n\'a pas de cédille, mais devant le a, il en faut une : il se balançait.'),
-    S('u5-voy-410', 4, T, 'Le petit', 'gar…on', 'garçon', 'nous montre le chemin du port.', 'Piège ! Devant le o, sans cédille, on lirait « garkon ». La cédille garde le son « s » : un garçon.')
+    S('u5-voy-410', 4, T, 'Selon notre guide, cette vieille légende de pirates est tout à fait', 'vrai…emblable', 'vraisemblable', '.', 'Piège ! Un seul s entre deux voyelles, et pourtant on entend « s » : le mot est fait de « vrai » et de « semblable ».')
   ]);
 
   LettresBank.add('us-6', [
@@ -88,10 +88,10 @@
     G('u6-voy-304', 3, T, 'À Lyon, nous', 'chan…ons', 'changeons', 'de train pour aller à Marseille.', 'Devant le o, on glisse un e pour garder le son « j » du verbe changer : nous changeons.'),
     G('u6-voy-305', 3, T, 'Nous descendons les', 'gor…es', 'gorges', 'du Verdon en canoë.', 'Devant le e, le g chante « j » : les gorges. Le premier g, devant o, reste dur.'),
     G('u6-voy-306', 3, T, 'Au Kenya, un', '…épard', 'guépard', 'court très vite dans la savane.', 'Devant le é, un g seul ferait « j ». On ajoute un u pour garder le g dur : un guépard.'),
-    G('u6-voy-307', 3, T, 'Un', 'sin…e', 'singe', 'nous regarde du haut d\'un arbre.', 'Devant le e, le g chante « j » : un singe. Pense à « singerie », qui garde le g.'),
-    G('u6-voy-308', 3, T, 'Le car ralentit dans chaque', 'vira…e', 'virage', 'de la route de montagne.', 'Devant le e, le g devient doux comme un j : un virage. Pense au verbe « virer ».'),
+    G('u6-voy-307', 3, T, 'Avant chaque escale, le commandant du voilier', 'interro…e', 'interroge', 'longuement la météo.', 'Devant le e, le g chante « j » : il interroge. Pense à « interrogation », où le g devant a reste dur.'),
+    G('u6-voy-308', 3, T, 'Dans une crêperie de Quimper, nous nous', 'ré…alons', 'régalons', 'de galettes au fromage.', 'Devant le a, le g est déjà dur : nous nous régalons. Rien à ajouter, ni e ni u, à la différence de « nous mangeons ».'),
     G('u6-voy-309', 3, T, 'Avec nos sacs à dos, nous nous', 'diri…ons', 'dirigeons', 'vers le port.', 'Devant le o, on glisse un e pour garder le son « j » du verbe diriger : nous nous dirigeons.'),
-    G('u6-voy-310', 3, T, 'Un petit', 'nua…e', 'nuage', 'cache le sommet du volcan.', 'Devant le e, le g chante « j » : un nuage. Pense à « nuageux », qui garde aussi le g.'),
+    G('u6-voy-310', 3, T, 'Au loin, la silhouette', 'élé…ante', 'élégante', 'd\'un voilier glisse sur la mer calme.', 'Devant le a, le g est dur : élégante. N\'ajoute pas de e, qui ferait entendre « éléjante ».'),
 
     // Palier 4 : pièges
     G('u6-voy-401', 4, T, 'Nous marchons avec un guide sur un', '…lacier', 'glacier', 'des Alpes.', 'Piège ! Devant une consonne comme le l, le g est toujours dur : un glacier. Le u ne sert à rien ici.'),
@@ -99,7 +99,7 @@
     G('u6-voy-403', 4, T, 'Ma grand-mère', 'voya…ait', 'voyageait', 'souvent en bateau.', 'Piège ! Devant le a, on glisse un e pour garder le son « j » du verbe voyager : elle voyageait.'),
     G('u6-voy-404', 4, T, 'Sur la terrasse, je bois une', 'oran…ade', 'orangeade', 'bien froide.', 'Piège ! Devant le a, le g serait dur. On garde le e d\'orange pour entendre « j » : une orangeade.'),
     G('u6-voy-405', 4, T, 'Au Brésil, les habitants parlent', 'portu…ais', 'portugais', '.', 'Piège ! Devant le a, le g est déjà dur : portugais. On n\'ajoute pas de u devant le a.'),
-    G('u6-voy-406', 4, T, 'Depuis le rocher, mon frère fait un', 'plon…on', 'plongeon', 'dans la mer.', 'Piège ! Devant le o, on glisse un e pour garder le son « j » du verbe plonger : un plongeon.'),
+    G('u6-voy-406', 4, T, 'Perdus dans le brouillard, nous suivons l\'', 'ai…ille', 'aiguille', 'de la boussole, qui indique le nord.', 'Piège ! Ici, on entend le u : ai-gu-ille. Mais il s\'écrit comme dans guide, gu devant le i.'),
     G('u6-voy-407', 4, T, 'Nous traversons la petite rivière à', '…é', 'gué', ', en sautant sur les pierres.', 'Piège ! Un g seul devant le é ferait « jé ». Le u, qu\'on n\'entend pas, garde le g dur : à gué.'),
     G('u6-voy-408', 4, T, 'Un douanier très', '…entil', 'gentil', 'vérifie nos papiers.', 'Piège ! On entend « j », mais gentil s\'écrit avec un g, doux devant le e. Pense à « gentillesse ».'),
     G('u6-voy-409', 4, T, 'À Kyoto, nous pique-niquons dans un', '…ardin', 'jardin', 'japonais.', 'Piège ! Devant le a, un g serait dur et ferait « gardin ». Le son « j » s\'écrit ici avec un j.'),
@@ -137,20 +137,20 @@
     H('u7-voy-303', 3, T, 'La tour Eiffel est le', 's…mbole', 'symbole', 'de Paris.', 'Le son « i » s\'écrit y : un symbole. Pense à « symbolique », qui garde aussi le y.'),
     H('u7-voy-304', 3, T, 'Nous nous amusons dans un', 'lab…rinthe', 'labyrinthe', 'de maïs.', 'Le son « i » s\'écrit y : un labyrinthe. Retiens que ce mot savant a un y puis un th.'),
     H('u7-voy-305', 3, T, 'En Égypte, une', 'ar…éologue', 'archéologue', 'nous montre une statue.', 'Ici, ch se prononce « k » : archéologue. Pense à « archéologie », de la même famille.'),
-    H('u7-voy-306', 3, T, 'Sous les palmiers, je me repose dans un', '…amac', 'hamac', '.', 'Le h ne s\'entend pas, mais il est bien là : un hamac. C\'est un mot à mémoriser.'),
+    H('u7-voy-306', 3, T, 'À Kyoto, les jardins de pierres et de mousse invitent au calme et à l\'', '…armonie', 'harmonie', '.', 'Le h du début ne s\'entend pas : l\'harmonie. Pense à « harmonieux », de la même famille, qui garde le h.'),
     H('u7-voy-307', 3, T, 'Avant le départ, maman achète de la crème solaire à la', '…armacie', 'pharmacie', '.', 'Le ph se prononce « f » : pharmacie. Pense à « pharmacien », qui garde aussi le ph.'),
     H('u7-voy-308', 3, T, 'Nous mangeons un plat', 't…pique', 'typique', 'de la région.', 'Le son « i » s\'écrit y : typique. Pense à « type », de la même famille, qui garde le y.'),
     H('u7-voy-309', 3, T, 'Les enfants découvrent la mer avec', 'en…ousiasme', 'enthousiasme', '.', 'Le th se prononce « t » : enthousiasme. Pense à « enthousiaste », de la même famille.'),
-    H('u7-voy-310', 3, T, 'Dans la forêt tropicale, l\'air est chaud et', '…umide', 'humide', '.', 'Le h du début ne se prononce pas : humide. Pense à « humidité », qui garde aussi le h.'),
+    H('u7-voy-310', 3, T, 'Au musée d\'Athènes, une statue représente un héros de la', 'm…thologie', 'mythologie', 'grecque.', 'Le son « i » s\'écrit y, et le « t » s\'écrit th : mythologie. Pense à « mythe », de la même famille.'),
 
     // Palier 4 : pièges
     H('u7-voy-401', 4, T, 'En Mongolie, nous montons sur un', '…ameau', 'chameau', 'à deux bosses.', 'Piège ! Ce n\'est pas un mot savant : ici, ch se prononce « ch », comme dans chocolat.'),
     H('u7-voy-402', 4, T, 'L\'avion attend dans le', '…angar', 'hangar', 'de l\'aéroport.', 'Piège ! On dit « le hangar » et pas « l\'angar » : ce h empêche d\'écrire l\'. C\'est un h aspiré.'),
     H('u7-voy-403', 4, T, 'Dans la serre du jardin botanique, une', 'or…idée', 'orchidée', 'fleurit.', 'Piège ! On entend « k », mais c\'est un mot savant : il s\'écrit avec ch, comme orchestre.'),
-    H('u7-voy-404', 4, T, 'En Thaïlande, nous donnons des bananes à un', 'élé…ant', 'éléphant', '.', 'Piège ! On entend « f », mais c\'est un mot savant : éléphant s\'écrit avec ph, au milieu.'),
-    H('u7-voy-405', 4, T, 'Au Maroc, le marché sent bon la', 'men…e', 'menthe', 'et les épices.', 'Piège ! On n\'entend que « t », mais la menthe s\'écrit avec th. C\'est un mot à mémoriser.'),
+    H('u7-voy-404', 4, T, 'À Nîmes, nous visitons les arènes, un ancien', 'am…ithéâtre', 'amphithéâtre', 'romain encore debout.', 'Piège ! Ce mot savant a deux lettres grecques : le ph du son « f », puis le th de théâtre. Ne les oublie pas.'),
+    H('u7-voy-405', 4, T, 'En Égypte, les murs des temples sont couverts de', 'hiérogl…phes', 'hiéroglyphes', 'gravés.', 'Piège ! Après le l, le son « i » s\'écrit y : hiéroglyphes. Ce mot réunit trois lettres grecques : h, y et ph.'),
     H('u7-voy-406', 4, T, 'Au-dessus de la gare, les', '…irondelles', 'hirondelles', 'tournent en criant de joie.', 'Piège ! On fait la liaison, « les-z-hirondelles », mais le h est bien là au début. À retenir.'),
-    H('u7-voy-407', 4, T, 'J\'écris ma carte postale avec un', 'st…lo', 'stylo', 'bleu.', 'Piège ! On entend « i », mais stylo s\'écrit avec un y. Pense à « stylographe », son nom complet.'),
+    H('u7-voy-407', 4, T, 'Dans une réserve du Kenya, un', 'r…inocéros', 'rhinocéros', 'se roule dans la boue pour se protéger du soleil.', 'Piège ! Le h ne se cache pas toujours au début : ici, il suit le r. C\'est un mot grec qui veut dire « nez à corne ».'),
     H('u7-voy-408', 4, T, 'Un', 'ar…itecte', 'architecte', 'a dessiné ce pont très moderne.', 'Piège ! Ici, ch se prononce « ch » et pas « k » : un architecte. Pense à « architecture ».'),
     H('u7-voy-409', 4, T, 'À Dublin, nous visitons une très vieille', 'biblio…èque', 'bibliothèque', '.', 'Piège ! On entend « t », mais c\'est th : bibliothèque. Pense à « bibliothécaire », qui garde le th.'),
     H('u7-voy-410', 4, T, 'Au sommet de la montagne, on respire moins d\'', 'ox…gène', 'oxygène', '.', 'Piège ! On entend « i » après le x, mais c\'est un y : oxygène. C\'est un mot savant à retenir.')
@@ -186,11 +186,11 @@
     N('u8-voy-302', 3, T, 'Dans le train, j\'ai une longue', 'discu…', 'discussion', 'avec ma voisine.', 'Discussion est un nom courant en -ssion. Pense au verbe « discuter » pour le sens, mais retiens ss.'),
     N('u8-voy-303', 3, T, 'Au cinéma de Londres, le film passe en', 'ver…', 'version', 'anglaise.', 'Après le r, on trouve -sion : une version. C\'est un exemple de la carte, à retenir.'),
     N('u8-voy-304', 3, T, 'Le capitaine du voilier utilise une carte de', 'naviga…', 'navigation', '.', 'Pense au verbe « naviguer » : on dit navigation, avec la fin -tion, la plus fréquente.'),
-    N('u8-voy-305', 3, T, 'Pour ne pas se perdre, le plan de la ville est la meilleure', 'solu…', 'solution', '.', '-tion est la fin la plus fréquente : solution. Le t s\'y prononce « s », comme dans addition.'),
+    N('u8-voy-305', 3, T, 'Pour la longue randonnée dans les Pyrénées, chacun emporte des', 'provi…', 'provisions', 'd\'eau et de fruits secs.', 'On entend « zion » : c\'est -sion avec un seul s, au pluriel ici : des provisions, comme une occasion.'),
     N('u8-voy-306', 3, T, 'Ce séjour au soleil est un vrai moment d\'', 'éva…', 'évasion', '.', 'On entend « zion » : c\'est -sion avec un seul s, comme dans occasion.'),
     N('u8-voy-307', 3, T, 'Je remplis ma fiche d\'', 'inscrip…', 'inscription', 'pour la colonie de vacances.', 'Après le p, on écrit -tion : inscription. Le t s\'y prononce « s », comme dans adoption.'),
     N('u8-voy-308', 3, T, 'Hier, j\'ai regardé une', 'émi…', 'émission', 'sur le Japon.', 'Le verbe est « émettre » : avec les verbes en -mettre, on écrit -ssion : émission.'),
-    N('u8-voy-309', 3, T, 'Faites bien', 'atten…', 'attention', 'à la marche en descendant du train.', 'Le t s\'entend dans « attentif » : on écrit donc -tion, comme dans attention.'),
+    N('u8-voy-309', 3, T, 'Dans la vallée enneigée, la', 'progre…', 'progression', 'des randonneurs devient plus lente.', 'Pense au verbe « progresser », qui a déjà deux s : on écrit -ssion, une progression.'),
     N('u8-voy-310', 3, T, 'Le guide nous donne la', 'traduc…', 'traduction', 'en français.', 'Après le c, on écrit -tion : traduction. Pense à « traducteur », qui contient un t.'),
 
     // Palier 4 : pièges
@@ -200,9 +200,9 @@
     N('u8-voy-404', 4, T, 'Au restaurant, on nous sert une grosse', 'por…', 'portion', 'de frites.', 'Piège ! Après le r, on trouve parfois -sion (version), mais ici c\'est -tion : une portion.'),
     N('u8-voy-405', 4, T, 'Au Sénégal, un groupe joue des', 'percu…', 'percussions', 'sur la plage.', 'Piège ! C\'est un nom en -ssion, au pluriel : des percussions. Pense au verbe « percuter » pour le sens.'),
     N('u8-voy-406', 4, T, 'En', 'conclu…', 'conclusion', ', ce voyage était parfait !', 'Piège ! On entend « zion » : c\'est -sion avec un seul s. Pense au verbe « conclure », sans t.'),
-    N('u8-voy-407', 4, T, 'À l\'hôtel, je fais de la', 'nata…', 'natation', 'dans la piscine.', 'Piège ! Le premier t s\'entend « t », le second se prononce « s » : natation. Exemple de la carte.'),
+    N('u8-voy-407', 4, T, 'À cause des turbulences, le pilote annonce une courte', 'interrup…', 'interruption', 'du service à bord.', 'Piège ! Le verbe « interrompre » n\'a pas de t, et pourtant on écrit -tion : après le p, c\'est toujours -ption.'),
     N('u8-voy-408', 4, T, 'L\'', 'ascen…', 'ascension', 'du mont Blanc demande souvent deux jours.', 'Piège ! Après le n, c\'est -sion avec un seul s : une ascension. C\'est un mot à retenir, comme pension.'),
-    N('u8-voy-409', 4, T, 'Depuis cette colline, on observe la', 'migra…', 'migration', 'des oiseaux.', 'Pense au verbe « migrer » : on dit migration, avec la fin -tion, la plus fréquente.'),
+    N('u8-voy-409', 4, T, 'Au bureau de change de l\'aéroport, la', 'conver…', 'conversion', 'de nos euros en dollars est rapide.', 'Piège ! Le verbe « convertir » a un t, mais après le r on écrit -sion : une conversion, comme une version.'),
     N('u8-voy-410', 4, T, 'Au Japon, enlever ses souliers à l\'entrée est une', 'tradi…', 'tradition', '.', 'Piège ! Ce n\'est pas -ssion : c\'est -tion. Pense à « traditionnel », qui garde le t.')
   ]);
 })();

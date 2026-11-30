@@ -44,14 +44,14 @@
 
     // Palier 3 : saisie, accords et compléments
     Q('c9-cui-301', 3, T, 'Quand nous sommes arrivées au salon du chocolat, nos amies', B, 'étaient', 'déjà entrées dans la grande salle.', 'Nos amies sont entrées avant nous : plus-que-parfait. « Entrer » prend être, et « entrées » s\'accorde au féminin pluriel.'),
-    Q('c9-cui-302', 3, T, 'Le jour du pique-nique, le soleil brillait ; le matin, nous', B, 'avions', 'rempli le panier de fruits.', '« Le matin », avant le pique-nique : c\'est le plus-que-parfait. « Remplir » prend avoir, avec « nous » : nous avions.'),
+    Q('c9-cui-302', 3, T, 'Le jour du pique-nique, le panier débordait de mûres que nous', B, 'avions', 'cueillies dès l\'aube au bord du chemin.', 'Le sujet est « nous », placé après « que ». La cueillette a précédé le pique-nique : plus-que-parfait. « Cueillir » prend avoir : avions.'),
     Q('c9-cui-303', 3, T, 'Lorsque le serveur a apporté les gaufres, vous', B, 'étiez', 'déjà revenus de la plage.', 'Vous êtes revenus avant l\'arrivée des gaufres : plus-que-parfait. « Revenir » est un verbe de mouvement : vous étiez.'),
     Q('c9-cui-304', 3, T, 'Mes cousins découvraient les sushis : ils n\'en', B, 'avaient', 'jamais mangé avant ce dîner.', '« Avant ce dîner » : il faut le plus-que-parfait. « Manger » prend avoir, même avec « n\'en » devant : ils avaient.'),
     Q('c9-cui-305', 3, T, 'Quand j\'ai ouvert la porte, ma grand-mère', B, 'était', 'montée au grenier chercher ses moules à cannelés.', 'Elle est montée avant que j\'ouvre : plus-que-parfait. « Monter » est un verbe de mouvement : être, et « montée » s\'accorde.'),
-    Q('c9-cui-306', 3, T, 'Lorsque nous avons servi le dessert, les enfants', B, 'avaient', 'fini leur assiette de légumes.', 'Les assiettes ont été finies avant le dessert : plus-que-parfait. « Finir » prend avoir, avec « ils » : ils avaient.'),
+    Q('c9-cui-306', 3, T, 'Lorsque nous avons servi le dessert, les enfants, d\'habitude peu friands de légumes,', B, 'avaient', 'terminé leur assiette de brocolis.', 'Le sujet « les enfants » est séparé du verbe par une précision. Les assiettes ont été terminées avant le dessert : « terminer » prend avoir, ils avaient.'),
     Q('c9-cui-307', 3, T, 'Tu réussissais bien le pain d\'épices, car ta grand-mère t\'', B, 'avait', 'montré sa recette.', 'Elle a montré la recette avant : plus-que-parfait. « Montrer » prend avoir ; « t\' » veut dire « à toi », sans accord : avait.'),
     Q('c9-cui-308', 3, T, 'Quand la pâtissière est arrivée, son apprenti', B, 'était', 'déjà allé chercher le beurre.', 'L\'apprenti est allé chercher le beurre avant son arrivée : plus-que-parfait. « Aller » prend être : il était.'),
-    Q('c9-cui-309', 3, T, 'Ce soir-là, nous avons dégusté un tajine : l\'après-midi, papa', B, 'avait', 'cuit l\'agneau avec des abricots.', '« L\'après-midi », avant le dîner : c\'est le plus-que-parfait. « Cuire » prend avoir, avec « papa » (il) : il avait.'),
+    Q('c9-cui-309', 3, T, 'Ce soir-là, le tajine était savoureux : tout l\'après-midi, l\'agneau', B, 'avait', 'mijoté à feu doux avec des abricots secs.', '« Tout l\'après-midi », avant le dîner : plus-que-parfait. L\'agneau ne fait rien lui-même, mais « mijoter » prend avoir (il a mijoté) : il avait.'),
     Q('c9-cui-310', 3, T, 'Quand Lina est entrée à l\'atelier de cuisine, les garçons', B, 'étaient', 'arrivés depuis un quart d\'heure.', 'Les garçons sont arrivés avant Lina : plus-que-parfait. « Arriver » est un verbe de mouvement : être, ils étaient.'),
 
     // Palier 4 : saisie, pièges
@@ -77,7 +77,7 @@
     J('c10-cui-106', 1, T, 'Je souhaite que vous', 'faire', 'fassiez', 'une tarte aux mirabelles pour dimanche.', 'Après « je souhaite que », c\'est le subjonctif. « Faire » devient « fass- » : que vous fassiez, avec -iez.', ['faites', 'ferez', 'fassions']),
     J('c10-cui-107', 1, T, 'Il faut que les enfants', 'avoir', 'aient', 'un bon goûter après l\'école.', 'Après « il faut que », c\'est le subjonctif. « Avoir » est irrégulier : qu\'ils aient, avec -ent.', ['ont', 'auront', 'ait']),
     J('c10-cui-108', 1, T, 'Papa veut que nous', 'aller', 'allions', 'au marché avant midi.', 'Après « veut que », c\'est le subjonctif. Avec « nous », « aller » fait « all- » puis -ions : que nous allions.', ['allons', 'irons', 'alliez']),
-    J('c10-cui-109', 1, T, 'Pour que la sauce', 'épaissir', 'épaississe', ', il faut la remuer doucement.', '« Pour que » est suivi du subjonctif. « Épaissir » garde -iss-, et avec « elle », on ajoute -e : épaississe.', ['épaissit', 'épaissira', 'épaississent']),
+    J('c10-cui-109', 1, T, 'Il faut que je', 'remuer', 'remue', 'la sauce doucement.', 'Après « il faut que », c\'est le subjonctif. Avec « je », un verbe en -er prend la terminaison -e : que je remue.', ['remuerai', 'remues', 'remuais']),
     J('c10-cui-110', 1, T, 'Il faut que tu', 'venir', 'viennes', 'nous aider à décorer les cupcakes.', 'Après « il faut que », c\'est le subjonctif. « Venir » fait « vienn- » avec « tu », puis -es : que tu viennes.', ['viens', 'viendras', 'vienne']),
 
     // Palier 2 : saisie
@@ -93,15 +93,15 @@
     J('c10-cui-210', 2, T, 'Il faut qu\'elle', 'acheter', 'achète', 'du lait à l\'épicerie.', 'Après « il faut que », c\'est le subjonctif. « Acheter » prend un accent grave devant le e muet : qu\'elle achète.'),
 
     // Palier 3 : saisie
-    J('c10-cui-301', 3, T, 'Pour que la soupe', 'chauffer', 'chauffe', 'plus vite, mets un couvercle sur la casserole.', '« Pour que » exprime un but : il est suivi du subjonctif. Avec « la soupe » (elle), -e : qu\'elle chauffe.'),
-    J('c10-cui-302', 3, T, 'Je veux que tu', 'déguster', 'dégustes', 'ma tarte au citron en premier.', 'Après « je veux que », c\'est le subjonctif. Avec « tu », un verbe en -er prend -es : que tu dégustes.'),
+    J('c10-cui-301', 3, T, 'Pour que, dans la grande marmite, la soupe de potiron', 'chauffer', 'chauffe', 'plus vite, mets un couvercle.', '« Pour que » exprime un but : subjonctif. Le sujet « la soupe » est éloigné de « que », mais c\'est bien « elle » : qu\'elle chauffe.'),
+    J('c10-cui-302', 3, T, 'Mon oncle tient à ce que tu', 'déguster', 'dégustes', 'sa tarte au citron encore tiède.', '« Tenir à ce que » exprime un souhait : il est suivi du subjonctif. Avec « tu », un verbe en -er prend -es : que tu dégustes.'),
     J('c10-cui-303', 3, T, 'Il faut que les pâtissiers', 'prendre', 'prennent', 'le temps de bien tamiser la farine.', 'Après « il faut que », c\'est le subjonctif. « Prendre » fait « prenn- » avec « ils », puis -ent : qu\'ils prennent.'),
-    J('c10-cui-304', 3, T, 'Il faut que Léo', 'finir', 'finisse', 'ses haricots verts avant le dessert.', 'Après « il faut que », c\'est le subjonctif. « Finir » garde -iss-, et avec « Léo » (il), -e : qu\'il finisse.'),
+    J('c10-cui-304', 3, T, 'Il est important que Léo', 'boire', 'boive', 'un grand verre d\'eau pendant le repas.', '« Il est important que » est suivi du subjonctif. « Boire » change de radical : qu\'il boive, avec un v et la terminaison -e.'),
     J('c10-cui-305', 3, T, 'Mes parents veulent que je', 'venir', 'vienne', 'avec eux au marché du samedi.', 'Après « veulent que », c\'est le subjonctif. « Venir » fait « vienn- » avec « je », puis -e : que je vienne.'),
     J('c10-cui-306', 3, T, 'Il faut que les fraises', 'mûrir', 'mûrissent', 'encore un peu au soleil.', 'Après « il faut que », c\'est le subjonctif. « Mûrir » garde -iss-, et avec « elles », -ent : qu\'elles mûrissent.'),
     J('c10-cui-307', 3, T, 'Pour que le pain', 'lever', 'lève', 'bien, on le couvre d\'un torchon.', '« Pour que » est suivi du subjonctif. « Lever » prend un accent grave devant le e muet : qu\'il lève.'),
     J('c10-cui-308', 3, T, 'Le chef souhaite que ses commis', 'nettoyer', 'nettoient', 'les plans de travail.', 'Après « souhaite que », c\'est le subjonctif. Devant un e muet, le y devient i : qu\'ils nettoient, avec -ent.'),
-    J('c10-cui-309', 3, T, 'Pour ce gâteau, il faut que tu', 'remplacer', 'remplaces', 'le beurre par de l\'huile d\'olive.', 'Après « il faut que », c\'est le subjonctif. Avec « tu », un verbe en -er prend -es, sans cédille : que tu remplaces.'),
+    J('c10-cui-309', 3, T, 'Pour réussir ce soufflé, il faut que le four', 'atteindre', 'atteigne', 'une température bien régulière.', 'Après « il faut que », c\'est le subjonctif. « Atteindre » fait « atteign- » (nous atteignons), puis -e : qu\'il atteigne.'),
     J('c10-cui-310', 3, T, 'Je voudrais qu\'on', 'pouvoir', 'puisse', 'cuisiner un vrai curry indien.', 'Après « je voudrais que », c\'est le subjonctif. « Pouvoir » devient « puiss- », et avec « on », -e : qu\'on puisse.'),
 
     // Palier 4 : saisie, nous et vous, bien que et avant que
@@ -109,12 +109,12 @@
     J('c10-cui-402', 4, T, 'Pour cette recette, il faut que vous', 'avoir', 'ayez', 'un grand saladier.', 'Après « il faut que », c\'est le subjonctif. « Avoir » avec « vous » : que vous ayez, avec un y et sans i après.'),
     J('c10-cui-403', 4, T, 'Avant que vous', 'aller', 'alliez', 'au marché, je vais écrire la liste des courses.', '« Avant que » est suivi du subjonctif. Avec « vous », « aller » fait « all- » puis -iez : que vous alliez.'),
     J('c10-cui-404', 4, T, 'Bien que vous', 'faire', 'fassiez', 'souvent du pain, vous aimez toujours apprendre.', '« Bien que » est suivi du subjonctif. « Faire » devient « fass- », avec « vous », -iez : que vous fassiez.'),
-    J('c10-cui-405', 4, T, 'Avant que nous', 'goûter', 'goûtions', 'le flan, il doit refroidir.', '« Avant que » est suivi du subjonctif. Avec « nous », la terminaison est -ions, comme à l\'imparfait : goûtions.'),
-    J('c10-cui-406', 4, T, 'Bien que nous', 'cuisiner', 'cuisinions', 'souvent ensemble, nous découvrons toujours de nouvelles recettes.', '« Bien que » est suivi du subjonctif. Avec « nous », un verbe en -er prend -ions : que nous cuisinions.'),
+    J('c10-cui-405', 4, T, 'Avant que nous', 'voir', 'voyions', 'le flan démoulé, il doit refroidir une heure.', '« Avant que » est suivi du subjonctif. « Voir » fait « voy- », puis -ions : que nous voyions, avec y et i (et non « voyons »).'),
+    J('c10-cui-406', 4, T, 'Bien que nous', 'croire', 'croyions', 'connaître cette recette, mamie nous apprend toujours une astuce.', '« Bien que » est suivi du subjonctif. « Croire » fait « croy- », puis -ions : que nous croyions, avec y suivi d\'un i.'),
     J('c10-cui-407', 4, T, 'Au marché, il faut que vous', 'savoir', 'sachiez', 'reconnaître une mangue bien mûre.', 'Après « il faut que », c\'est le subjonctif. « Savoir » devient « sach- », et avec « vous », -iez : que vous sachiez.'),
-    J('c10-cui-408', 4, T, 'Avant que vous', 'rentrer', 'rentriez', 'de l\'école, nous cuisinerons des falafels.', '« Avant que » est suivi du subjonctif. Avec « vous », un verbe en -er prend -iez : que vous rentriez.'),
-    J('c10-cui-409', 4, T, 'Il faut que nous', 'éplucher', 'épluchions', 'des pommes bien croquantes pour le crumble.', 'Après « il faut que », c\'est le subjonctif. Avec « nous », un verbe en -er prend -ions : que nous épluchions.'),
-    J('c10-cui-410', 4, T, 'Bien que vous', 'débuter', 'débutiez', 'en pâtisserie, vos madeleines sont très réussies.', '« Bien que » est suivi du subjonctif. Avec « vous », un verbe en -er prend -iez, comme à l\'imparfait : débutiez.')
+    J('c10-cui-408', 4, T, 'Avant que vous', 'payer', 'payiez', 'le marchand, vérifiez que les fruits sont bien mûrs.', '« Avant que » est suivi du subjonctif. « Payer » garde « pay- », puis -iez : que vous payiez, avec y suivi d\'un i.'),
+    J('c10-cui-409', 4, T, 'Il faut que nous', 'travailler', 'travaillions', 'la pâte à beignets délicatement pour qu\'elle reste légère.', 'Après « il faut que », c\'est le subjonctif. « Travaill- » + -ions : on garde le i de la terminaison après ill, travaillions.'),
+    J('c10-cui-410', 4, T, 'Bien que vous', 'étudier', 'étudiiez', 'souvent les livres de cuisine, rien ne vaut la pratique.', '« Bien que » est suivi du subjonctif. « Étudi- » + -iez : il faut deux i à la suite, que vous étudiiez.')
   ]);
 
   LettresBank.add('conj-11', [
@@ -145,14 +145,14 @@
     // Palier 3 : saisie
     A('c11-cui-301', 3, T, 'Les épices de ce curry sont', 'surprendre', 'surprenantes', 'pour ceux qui les découvrent.', '« Surprenantes » décrit les épices : c\'est un adjectif, accordé avec « les épices », féminin pluriel.'),
     A('c11-cui-302', 3, T, 'Les apprentis,', 'suivre', 'suivant', 'les conseils du chef, réussissent leurs choux.', '« Suivant les conseils » montre une action avec un complément : c\'est un participe présent, invariable.'),
-    A('c11-cui-303', 3, T, 'Ces sablés au beurre sont', 'craquer', 'craquants', 'sous la dent.', '« Craquants » décrit les sablés : c\'est un adjectif, accordé avec « ces sablés », au masculin pluriel.'),
-    A('c11-cui-304', 3, T, 'Tout en', 'surveiller', 'surveillant', 'la cuisson des pâtes, Hugo met la table.', 'Après « tout en », c\'est un gérondif : le participe présent est invariable et se termine par -ant.'),
+    A('c11-cui-303', 3, T, 'Ces sablés au beurre, servis encore tièdes, sont', 'craquer', 'craquants', 'sous la dent.', '« Craquants » décrit les sablés, placés loin du mot : c\'est un adjectif, accordé avec « ces sablés », au masculin pluriel.'),
+    A('c11-cui-304', 3, T, 'Le cuisinier,', 'craindre', 'craignant', 'de brûler le caramel, baisse aussitôt le feu.', '« Craignant de brûler » a un complément : participe présent, invariable, formé sur « nous craignons » : craignant.'),
     A('c11-cui-305', 3, T, 'Mamie connaît une recette', 'étonner', 'étonnante', 'de tarte aux tomates et au miel.', '« Étonnante » décrit la recette : c\'est un adjectif, accordé avec « une recette », féminin singulier.'),
     A('c11-cui-306', 3, T, 'Les abricots,', 'mûrir', 'mûrissant', 'au soleil, deviennent très sucrés.', '« Mûrissant au soleil » montre une action en cours : participe présent, invariable, formé sur « nous mûrissons ».'),
     A('c11-cui-307', 3, T, 'Ces deux cuisinières sont très', 'accueillir', 'accueillantes', 'avec les clients du restaurant.', '« Accueillantes » décrit les cuisinières : c\'est un adjectif, accordé au féminin pluriel avec -antes.'),
     A('c11-cui-308', 3, T, 'Maman,', 'voir', 'voyant', 'nos mains pleines de farine, éclate de rire.', '« Voyant nos mains » a un complément : c\'est un participe présent, invariable, formé sur « nous voyons ».'),
     A('c11-cui-309', 3, T, 'Au marché, les étals de fruits sont', 'charmer', 'charmants', 'sous le soleil du matin.', '« Charmants » décrit les étals : c\'est un adjectif, accordé avec « les étals », au masculin pluriel.'),
-    A('c11-cui-310', 3, T, 'En', 'faire', 'faisant', 'le goûter, nous avons écouté de la musique.', 'Après « en », c\'est un gérondif, invariable. Il se forme sur « nous faisons » : en faisant.'),
+    A('c11-cui-310', 3, T, 'Les jeunes commis,', 'savoir', 'sachant', 'que le chef arrive, rangent vite leurs couteaux.', '« Sachant que… » a un complément : participe présent, invariable. Il ne se forme pas sur « nous savons » : on écrit sachant.'),
 
     // Palier 4 : saisie, paires qui changent d'orthographe
     A('c11-cui-401', 4, T, 'Pour le boulanger, la nuit au fournil est très', 'fatiguer', 'fatigante', '.', '« Fatigante » décrit la nuit : c\'est un adjectif. Il s\'écrit sans u (fatigant) et s\'accorde au féminin.'),
@@ -194,26 +194,26 @@
 
     // Palier 3 : saisie, phrases plus riches
     R('c12-cui-301', 3, T, 'À la fête, les invités se régalaient : l\'après-midi, nous', B, 'avions', 'cuisiné un couscous aux légumes.', '« L\'après-midi », avant le repas : c\'est le plus-que-parfait. « Cuisiner » prend avoir, avec « nous » : avions.'),
-    S('c12-cui-302', 3, T, 'Tout à coup, la pâte', 'gonfler', 'gonfla', 'et dépassa du moule.', '« Tout à coup » et « dépassa » : récit au passé simple. Avec « elle », un verbe en -er prend -a : elle gonfla.'),
+    S('c12-cui-302', 3, T, 'Tout à coup, sous les yeux ravis des enfants, la brioche', 'gonfler', 'gonfla', 'et dépassa du moule.', '« Tout à coup » et « dépassa » : récit au passé simple. Le sujet est « la brioche » (elle) : un verbe en -er prend -a, elle gonfla.'),
     D('c12-cui-303', 3, T, 'Si tu venais samedi, nous', 'faire', 'ferions', 'ensemble un gâteau au yaourt.', '« Si tu venais » appelle le conditionnel. « Faire » change de radical : nous ferions, avec -ions.'),
-    F('c12-cui-304', 3, T, 'Quand vous serez au Japon, vous', 'manger', 'mangerez', 'de vrais sushis.', '« Quand vous serez » indique le futur. On garde l\'infinitif et on ajoute -ez : vous mangerez.'),
+    F('c12-cui-304', 3, T, 'Lorsque vous visiterez Tokyo, vous', 'pouvoir', 'pourrez', 'goûter de vrais sushis.', '« Lorsque vous visiterez » indique le futur. « Pouvoir » change de radical, avec deux r : vous pourrez.'),
     I('c12-cui-305', 3, T, 'Chaque été, il y a longtemps, nous', 'partager', 'partagions', 'une pastèque sur la plage.', '« Il y a longtemps » : habitude passée, imparfait. Avec « nous », -ions, sans e après le g devant le i : partagions.'),
     C('c12-cui-306', 3, T, 'Avant le goûter d\'hier, Lucie a', 'écrire', 'écrit', 'la recette des cookies dans son carnet.', 'Après « a », c\'est le participe passé. Au féminin, on dit « écrite » : on entend le t, donc écrit.'),
-    N('c12-cui-307', 3, T, 'Le pâtissier décore le gâteau en', 'tenir', 'tenant', 'sa poche à douille bien droite.', 'Après « en », c\'est un gérondif : le participe présent est invariable et se termine par -ant : en tenant.'),
+    N('c12-cui-307', 3, T, 'Les tartelettes, nappées de chocolat noir, sont', 'briller', 'brillantes', 'sous la lumière de la vitrine.', '« Brillantes » décrit les tartelettes, loin du mot : c\'est un adjectif, accordé au féminin pluriel avec -antes.'),
     U('c12-cui-308', 3, T, 'Bien que nous', 'être', 'soyons', 'débutants, nos crêpes sont réussies.', '« Bien que » est suivi du subjonctif. « Être » avec « nous » : que nous soyons, avec un y et sans i.'),
     O('c12-cui-309', 3, T, '', 'être', 'Soyez', 'patients, les enfants : votre pain doit lever encore une heure.', '« Votre pain » montre qu\'on parle aux enfants : impératif avec « vous ». « Être » est irrégulier : soyez.'),
     P('c12-cui-310', 3, T, 'Depuis que nous habitons ici, nous', 'aller', 'allons', 'chaque samedi au marché bio.', '« Depuis que nous habitons » : l\'habitude dure encore, c\'est le présent. « Aller » est irrégulier : nous allons.'),
 
     // Palier 4 : saisie, pièges
     S('c12-cui-401', 4, T, 'Ce jour-là, le jeune pâtissier', 'venir', 'vint', 'présenter son gâteau au concours et le gagna.', '« Ce jour-là » et « gagna » racontent des actions terminées : passé simple. « Venir » fait -int avec « il » : il vint.'),
-    D('c12-cui-402', 4, T, 'Si j\'avais plus de temps, j\'', 'apprendre', 'apprendrais', 'à faire du pain.', '« Si j\'avais » appelle le conditionnel. Avec « je », la terminaison est -rais, avec un s : j\'apprendrais.'),
+    D('c12-cui-402', 4, T, 'Si nous habitions à la campagne, nous', 'cueillir', 'cueillerions', 'nous-mêmes les mûres pour la confiture.', '« Si nous habitions » appelle le conditionnel. Piège : « cueillir » fait « cueiller- » (et non « cueillir- ») : nous cueillerions.'),
     F('c12-cui-403', 4, T, 'Demain, c\'est promis, je', 'cuisiner', 'cuisinerai', 'des pâtes pour toute la famille.', '« Demain, c\'est promis » : futur certain. Avec « je », la terminaison est -rai, sans s : je cuisinerai.'),
     O('c12-cui-404', 4, T, '', 'aller', 'Vas', '-y doucement avec le sel, s\'il te plaît !', 'Devant « y », on ajoute un s à « va » pour faire la liaison : vas-y. Sans « y », on écrit « va ».'),
     C('c12-cui-405', 4, T, 'Dimanche dernier, mamie nous a', 'transmettre', 'transmis', 'sa recette secrète de madeleines.', 'Après « a », c\'est le participe passé. Au féminin, on dit « transmise » : on entend le s, donc transmis.'),
-    U('c12-cui-406', 4, T, 'Avant que vous', 'partir', 'partiez', 'à la boulangerie, regardez s\'il reste du pain.', '« Avant que » est suivi du subjonctif. « Partir » garde « part- », et avec « vous », -iez : que vous partiez.'),
+    U('c12-cui-406', 4, T, 'Il faudrait que vous', 'prévoir', 'prévoyiez', 'assez de farine pour toutes les crêpes.', '« Il faudrait que » est suivi du subjonctif. « Prévoir » fait « prévoy- », puis -iez : que vous prévoyiez, avec y suivi d\'un i.'),
     R('c12-cui-407', 4, T, 'Quand mes parents sont rentrés, ma sœur et moi', B, 'avions', 'préparé tout le dîner.', '« Ma sœur et moi », c\'est « nous ». Le dîner a été préparé avant leur retour : plus-que-parfait, nous avions.'),
     N('c12-cui-408', 4, T, 'Pétrir la pâte à la main est', 'fatiguer', 'fatigant', 'mais amusant.', '« Fatigant » décrit le pétrissage, comme « amusant » : c\'est un adjectif, écrit sans u : fatigant.'),
     I('c12-cui-409', 4, T, 'Quand ils étaient enfants, mon père et ses frères', 'aider', 'aidaient', 'mamie à la crêperie chaque été.', '« Quand ils étaient enfants » : habitude passée, imparfait. « Mon père et ses frères », c\'est « ils » : -aient.'),
-    E('c12-cui-410', 4, T, 'Pour éviter les grumeaux, il faut', 'remuer', 'remuer', 'la sauce sans arrêt.', 'Après « il faut », le verbe reste à l\'infinitif. Remplace par « vendre » : il faut vendre, donc -er.')
+    E('c12-cui-410', 4, T, 'Pour éviter les grumeaux, mamie m\'a appris à', 'remuer', 'remuer', 'la sauce sans jamais m\'arrêter.', 'Piège : « a appris » est loin. Juste avant, « à » est une préposition : le verbe reste à l\'infinitif. Remplace par « vendre » : à vendre, donc -er.')
   ]);
 })();

@@ -21,7 +21,7 @@
     // Palier 2 : saisie dans / d'en / dent
     DA('h9-mys-201', 2, T, 'Le message secret est caché', 'dans', 'la reliure du vieux livre.', '« Dans la reliure » dit où se trouve le message. Pas de verbe juste après : on ne peut pas dire « de cela », c\'est « dans ».'),
     DA('h9-mys-202', 2, T, 'Rendez-vous', 'dans', 'une heure au pied de la grande horloge.', '« Dans une heure » dit dans combien de temps. Il n\'y a pas de verbe derrière : on écrit « dans ».'),
-    DA('h9-mys-203', 2, T, 'Les enquêteurs fouillent', 'dans', 'chaque tiroir du bureau.', 'On dit où ils cherchent : « dans chaque tiroir ». Le mot qui suit est un nom, pas un verbe : c\'est « dans ».'),
+    DA('h9-mys-203', 2, T, 'Armés de lampes, les enquêteurs fouillent méthodiquement', 'dans', 'chaque tiroir du vieux secrétaire.', 'On dit où ils cherchent : « dans chaque tiroir ». Le mot qui suit est un nom, pas un verbe : c\'est « dans ».'),
     DA('h9-mys-204', 2, T, 'Il y a des indices partout : avant', 'd\'en', 'parler, notons-les dans le carnet.', '« Avant de parler de cela » : on peut remplacer par « de cela ». Le mot est suivi du verbe « parler » : c\'est « d\'en ».'),
     DA('h9-mys-205', 2, T, 'Le puzzle est si beau que Léo est fier', 'd\'en', 'avoir posé la dernière pièce.', 'Léo a posé la dernière pièce du puzzle : « en » remplace « du puzzle ». Le mot est suivi du verbe « avoir » : on écrit « d\'en ».'),
     DA('h9-mys-206', 2, T, 'Les clés du coffre ? Nous venons', 'd\'en', 'retrouver une sous le tapis.', 'On a retrouvé une de ces choses, une des clés. Le verbe « retrouver » suit : on écrit « d\'en » (de + en).'),
@@ -31,12 +31,12 @@
     DA('h9-mys-210', 2, T, 'Le peigne doré retrouvé sous le banc a perdu une', 'dent', '.', 'Un peigne a des dents, comme une bouche. Ici, c\'est un nom précédé de « une » : on écrit « dent ».'),
 
     // Palier 3 : saisie, 5 sans / s'en, 5 dans / d'en
-    SA('h9-mys-301', 3, T, 'Mila déchiffre le code', 'sans', 'faire une seule erreur.', 'Avec « je », « je m\'en faire » ne veut rien dire : ce n\'est pas « s\'en ». Mila ne fait aucune erreur : on écrit « sans ».'),
-    SA('h9-mys-302', 3, T, 'Le chat de la maison', 's\'en', 'moque : il dort sur la carte au trésor.', 'Avec « je », on dirait « je m\'en moque » : « s\'en » devient « m\'en ». On écrit donc « s\'en ».'),
-    SA('h9-mys-303', 3, T, 'Ce vieux carnet d\'enquête', 'sent', 'la vanille et le papier ancien.', 'On peut dire « ce carnet sentait la vanille » : c\'est le verbe sentir. On écrit « sent », avec un t.'),
-    SA('h9-mys-304', 3, T, 'La loupe de Grand-Père a plus de', 'cent', 'ans, et elle grossit encore très bien.', 'La loupe a plus de 100 ans : c\'est un nombre. On écrit « cent », comme dans « cent bougies ».'),
+    SA('h9-mys-301', 3, T, 'Malgré l\'obscurité, Mila déchiffre le message codé', 'sans', 'commettre la moindre erreur.', 'Le mot veut dire « pas de » : Mila ne commet aucune erreur. Avec « je », « je m\'en commettre » n\'a pas de sens : ce n\'est pas « s\'en », c\'est « sans ».'),
+    SA('h9-mys-302', 3, T, 'Le vieux chat roux, couché sur la carte au trésor depuis ce matin,', 's\'en', 'moque complètement.', 'Le sujet « le vieux chat » est loin du trou. Avec « je », on dirait « je m\'en moque » : le test « m\'en » marche, c\'est « s\'en ».'),
+    SA('h9-mys-303', 3, T, 'Retrouvé au fond d\'une malle, ce carnet d\'enquête jauni', 'sent', 'encore la vanille et le papier ancien.', 'Le sujet est « ce carnet », après un long début de phrase. On peut dire « ce carnet sentait encore la vanille » : c\'est le verbe sentir, « sent ».'),
+    SA('h9-mys-304', 3, T, 'D\'après son étiquette, cette loupe en laiton aurait été fabriquée il y a plus de', 'cent', 'ans.', 'Le mot indique une quantité d\'années : plus de 100 ans. C\'est le nombre, on écrit « cent ».'),
     SA('h9-mys-305', 3, T, 'Les enfants ont trouvé la sortie du labyrinthe ; ils', 's\'en', 'souviendront longtemps.', 'Avec « je », on dirait « je m\'en souviendrai » : le test « m\'en » marche. On écrit donc « s\'en ».'),
-    DA('h9-mys-306', 3, T, 'Le trésor est enterré', 'dans', 'le bac à sable de l\'école.', '« Dans le bac à sable » dit où est le trésor. Un nom suit, pas un verbe : on écrit « dans ».'),
+    DA('h9-mys-306', 3, T, 'Selon le vieux jardinier, le trésor aurait été enfoui', 'dans', 'les profondeurs du potager, sous les rhubarbes.', '« Dans les profondeurs du potager » dit où serait le trésor. Le mot est suivi d\'un nom, pas d\'un verbe : on écrit « dans ».'),
     DA('h9-mys-307', 3, T, 'Ces énigmes sont si drôles que tout le monde a envie', 'd\'en', 'inventer.', 'Tout le monde a envie d\'inventer de ces choses, des énigmes. Le verbe « inventer » suit : c\'est « d\'en ».'),
     DA('h9-mys-308', 3, T, 'Ce gâteau-mystère est délicieux : Sam demande la permission', 'd\'en', 'reprendre.', 'Sam veut reprendre de cela, du gâteau. Le mot est suivi du verbe « reprendre » : on écrit « d\'en ».'),
     DA('h9-mys-309', 3, T, 'Le petit chien mâchouille la clé : on voit la marque de chaque', 'dent', '.', 'On parle des dents du chien : « chaque dent » est un nom, au singulier après « chaque ». On écrit « dent ».'),
@@ -47,11 +47,11 @@
     SA('h9-mys-402', 4, T, 'Le chat repère la pelote cachée et s\'en approche', 'sans', 'aucun bruit.', '« S\'en » est déjà écrit devant « approche ». Le trou a pour contraire « avec du bruit » : il veut dire « pas de », c\'est « sans ».'),
     DA('h9-mys-403', 4, T, 'Le trésor est dans le coffre, mais il est interdit', 'd\'en', 'parler avant la fin du jeu.', 'Le premier « dans » dit où est le trésor. Le trou est suivi du verbe « parler » : parler de cela, c\'est « d\'en ».'),
     DA('h9-mys-404', 4, T, 'Avant d\'en ouvrir une, range les enveloppes', 'dans', 'l\'ordre des numéros.', '« D\'en » est devant le verbe « ouvrir ». Le trou est suivi d\'un nom, « l\'ordre » : on écrit « dans ».'),
-    SA('h9-mys-405', 4, T, 'Le message', 'sent', 'le citron : écrit à l\'encre invisible, il apparaît à la chaleur.', 'On peut dire « le message sentait le citron » : c\'est le verbe sentir, pas « s\'en ». On écrit « sent ».'),
+    SA('h9-mys-405', 4, T, 'Ce parfum mystérieux, Ugo le', 'sent', 'en passant devant la porte du grenier.', '« En passant » suit le trou, mais ce n\'est pas « s\'en » : « je m\'en en passant » ne veut rien dire. On peut dire « Ugo le sentait » : c\'est le verbe sentir, « sent ».'),
     SA('h9-mys-406', 4, T, 'Ce vieux coffre, que personne n\'a ouvert depuis des années,', 'sent', 'le bois ciré.', 'Le sujet est loin : « ce vieux coffre sentait le bois ciré ». C\'est le verbe sentir, on écrit « sent ».'),
     SA('h9-mys-407', 4, T, 'Sans se tromper, Yanis compte', 'cent', 'pas jusqu\'au vieux chêne.', '« Sans » est déjà écrit au début. Ici, Yanis compte 100 pas : c\'est le nombre, on écrit « cent ».'),
-    DA('h9-mys-408', 4, T, 'Dans la boîte à indices, Rose trouve une', 'dent', 'de lait toute blanche.', '« Dans » est au début de la phrase. Le trou, lui, est un nom précédé de « une » : une dent de lait, c\'est « dent ».'),
-    SA('h9-mys-409', 4, T, 'Le cadenas résiste, mais Jade ne', 's\'en', 'inquiète pas : elle a la clé.', 'Avec « je », on dirait « je ne m\'en inquiète pas » : « s\'en » devient « m\'en ». On écrit « s\'en ».'),
+    DA('h9-mys-408', 4, T, 'Dans la vitrine des fossiles, il manque une', 'dent', 'de mammouth : qui l\'a emportée ?', '« Dans » est déjà écrit au début. Le trou est un nom précédé de « une » : on pourrait dire « deux dents de mammouth ». On écrit « dent ».'),
+    SA('h9-mys-409', 4, T, 'Ils ont perdu la clé du coffre, mais ils', 's\'en', 'passeront : la serrure est déjà ouverte.', 'Le sens fait penser à « sans clé », mais le trou est devant le verbe « passeront ». Avec « je », on dirait « je m\'en passerai » : c\'est « s\'en ».'),
     DA('h9-mys-410', 4, T, 'Il reste trois énigmes : nous avons envie d\'en résoudre une', 'dans', 'la soirée.', '« D\'en » est devant le verbe « résoudre ». Le trou dit quand : « dans la soirée », suivi d\'un nom, c\'est « dans ».')
   ]);
 
@@ -69,7 +69,7 @@
     MM('h10-mys-110', 1, T, 'Où ai-je posé', 'mes', 'lunettes et ma lampe de poche ?', 'Les lunettes sont à moi, comme « ma lampe » : ce sont les miennes. Devant ce nom au pluriel, c\'est « mes ».'),
 
     // Palier 2 : saisie près / prêt / prête / prêts
-    PR('h10-mys-201', 2, T, 'Le coffre est caché tout', 'près', 'de la fontaine.', 'Le coffre n\'est pas loin de la fontaine : « près de ». On ne peut pas dire « prête » ici, donc c\'est « près ».'),
+    PR('h10-mys-201', 2, T, 'Le coffre aux lettres anonymes est dissimulé tout', 'près', 'de la fontaine du square.', 'Le coffre n\'est pas loin de la fontaine : « près de ». On ne peut pas dire « prête » ici, donc c\'est « près ».'),
     PR('h10-mys-202', 2, T, 'Les enquêteurs s\'installent', 'près', 'de la fenêtre pour mieux voir.', '« Près de la fenêtre » veut dire « pas loin ». Le féminin « prête » n\'a pas de sens ici : on écrit « près ».'),
     PR('h10-mys-203', 2, T, 'Le chien renifle la piste, le nez', 'près', 'du sol.', 'Le nez du chien est tout proche du sol : « près du sol ». Ce mot ne change jamais, on écrit « près ».'),
     PR('h10-mys-204', 2, T, 'Le détective est', 'prêt', 'à ouvrir la dernière enveloppe.', 'Pour une enquêtrice, on dirait « elle est prête à ouvrir » : il est préparé. Au masculin, c\'est « prêt ».'),
@@ -81,16 +81,16 @@
     PR('h10-mys-210', 2, T, 'La cabane secrète se trouve', 'près', 'du grand saule.', 'La cabane est proche du saule : « près du saule ». On ne peut pas dire « prête » ici, c\'est donc « près ».'),
 
     // Palier 3 : saisie, 5 mes / mais / met / mets, 5 près / prêt
-    MM('h10-mys-301', 3, T, 'Grand-Mère a retrouvé', 'mes', 'billes et mon sifflet sous le canapé.', 'Au singulier, on dirait « ma bille », comme « mon sifflet » : ce sont les miennes. On écrit « mes ».'),
-    MM('h10-mys-302', 3, T, 'Le message est court,', 'mais', 'il contient tout le plan.', 'On peut dire « le message est court, pourtant il contient le plan » : les idées s\'opposent, c\'est « mais ».'),
-    MM('h10-mys-303', 3, T, 'Léon', 'met', 'les indices dans l\'ordre, du plus vieux au plus récent.', 'On peut dire « Léon mettait les indices dans l\'ordre » : c\'est le verbe mettre, avec il. On écrit « met ».'),
-    MM('h10-mys-304', 3, T, 'Tu', 'mets', 'ton oreille contre le mur pour écouter le tic-tac.', 'On peut dire « tu mettais ton oreille » : c\'est le verbe mettre. Avec « tu », il prend un s : « mets ».'),
-    MM('h10-mys-305', 3, T, 'Le perroquet répète le mot de passe,', 'mais', 'personne ne le comprend.', 'Le test marche : « le perroquet répète le mot, pourtant personne ne le comprend ». On écrit « mais ».'),
-    PR('h10-mys-306', 3, T, 'Le carnet était posé tout', 'près', 'du téléphone.', 'Le carnet n\'était pas loin du téléphone : « près du ». Ce mot ne s\'accorde pas, on écrit « près ».'),
-    PR('h10-mys-307', 3, T, 'Ma cousine est', 'prête', 'à résoudre l\'énigme du phare.', 'Ma cousine est préparée : « prête à résoudre ». C\'est une fille, donc on écrit le féminin « prête ».'),
+    MM('h10-mys-301', 3, T, 'Ces vieilles photos jaunies, ce sont', 'mes', 'seuls indices pour retrouver la maison de mon arrière-grand-père.', 'Un adjectif s\'intercale avant le nom. Au singulier, on dirait « mon seul indice » : ce sont les miens. On écrit « mes ».'),
+    MM('h10-mys-302', 3, T, 'L\'inscription gravée sur la stèle est presque effacée ;', 'mais', 'en l\'éclairant de biais, on la déchiffre.', 'On peut dire « pourtant, en l\'éclairant de biais, on la déchiffre » : deux idées s\'opposent, c\'est « mais ».'),
+    MM('h10-mys-303', 3, T, 'Chaque matin, avant d\'ouvrir le courrier, l\'archiviste', 'met', 'ses gants blancs.', 'Le sujet « l\'archiviste » arrive après un long début de phrase. « L\'archiviste mettait ses gants » : verbe mettre, avec il ou elle, « met ».'),
+    MM('h10-mys-304', 3, T, 'Toi qui es si attentif, tu', 'mets', 'toujours le doigt sur le détail qui cloche.', '« Mettre le doigt sur » veut dire « trouver ». On peut dire « tu mettais le doigt » : verbe mettre avec « tu », il prend un s : « mets ».'),
+    MM('h10-mys-305', 3, T, 'Le suspect affirme être resté chez lui,', 'mais', 'ses chaussures sont couvertes de boue fraîche.', 'Le test marche : « il affirme être resté chez lui, pourtant ses chaussures sont couvertes de boue ». On écrit « mais ».'),
+    PR('h10-mys-306', 3, T, 'On a découvert l\'enveloppe scellée', 'près', 'd\'une pile de registres poussiéreux.', 'L\'enveloppe n\'était pas loin de la pile : « près de ». On ne peut pas dire « prête d\'une pile » : on écrit « près ».'),
+    PR('h10-mys-307', 3, T, 'Après des heures de réflexion, ma cousine se sent enfin', 'prête', 'à révéler le nom du coupable.', 'Ma cousine se sent préparée : « prête à révéler ». Le sujet, loin du trou, est féminin : on écrit « prête ».'),
     PR('h10-mys-308', 3, T, 'Le gâteau d\'anniversaire est', 'prêt', ', mais où sont passées les bougies ?', 'Le gâteau est préparé : pour une tarte, on dirait « prête ». « Gâteau » est masculin singulier : « prêt ».'),
-    PR('h10-mys-309', 3, T, 'Les sacs du jeu de piste sont', 'prêts', 'dans l\'entrée.', 'Les sacs sont préparés. « Sacs » est un nom masculin au pluriel : on accorde et on écrit « prêts ».'),
-    PR('h10-mys-310', 3, T, 'On a retrouvé le ballon perdu', 'près', 'de la haie du voisin.', 'Le ballon n\'était pas loin de la haie : « près de la haie ». Le mot ne change jamais, on écrit « près ».'),
+    PR('h10-mys-309', 3, T, 'Les sacs à dos, remplis de cordes et de lampes, sont', 'prêts', 'dans l\'entrée.', 'Le sujet « les sacs à dos » est loin du trou. Les sacs sont préparés : masculin pluriel, on écrit « prêts ».'),
+    PR('h10-mys-310', 3, T, 'C\'est', 'près', 'de l\'ancien lavoir que les traces de pas s\'arrêtent net.', 'Les traces s\'arrêtent pas loin du lavoir : « près de ». On ne peut pas dire « prête de » : le mot ne change jamais, « près ».'),
 
     // Palier 4 : pièges, les deux cartes mélangées
     MM('h10-mys-401', 4, T, 'Je mets', 'mes', 'lunettes de détective, mais je ne vois toujours rien.', 'Trois sosies ! « Mets » et « mais » sont écrits. Le trou est devant un nom au pluriel : « mon » au singulier, donc « mes ».'),
@@ -131,14 +131,14 @@
     QL('h11-mys-210', 2, T, 'Ce vieux coffre cache', 'quelque', 'chose de précieux, j\'en suis sûr.', '« Quelque chose » s\'écrit en un mot, sans s : le mot est devant le nom « chose », pas devant « soit ».'),
 
     // Palier 3 : saisie, 5 quoique / quoi que, 5 quelque / quel que
-    QO('h11-mys-301', 3, T, 'Le message est lisible,', 'quoique', 'l\'encre soit un peu pâle.', 'On peut dire « bien que l\'encre soit un peu pâle » : le test marche. On écrit donc « quoique », en un mot.'),
-    QO('h11-mys-302', 3, T, '', 'Quoi que', 'vous fassiez, regardez toujours sous le tapis.', '« Bien que vous fassiez » ne veut rien dire ici. Le sens est « peu importe ce que vous faites » : « quoi que ».'),
+    QO('h11-mys-301', 3, T, 'Le témoin semble sincère,', 'quoique', 'son récit comporte quelques contradictions troublantes.', 'On peut dire « bien que son récit comporte quelques contradictions » : le test marche. On écrit « quoique », en un mot.'),
+    QO('h11-mys-302', 3, T, 'Les détectives restent impassibles,', 'quoi que', 'leur raconte le suspect.', 'Le sujet « le suspect » est placé après le verbe. « Bien que leur raconte le suspect » ne veut rien dire : peu importe ce qu\'il raconte, « quoi que ».'),
     QO('h11-mys-303', 3, T, 'Ce coffre est léger,', 'quoique', 'très grand.', 'On peut dire « ce coffre est léger, bien que très grand » : le test marche. On écrit « quoique » en un mot.'),
     QO('h11-mys-304', 3, T, 'Note tout,', 'quoi que', 'tu découvres dans le grenier.', '« Bien que tu découvres dans le grenier » ne marche pas. Le sens est « peu importe ce que tu découvres » : « quoi que ».'),
-    QO('h11-mys-305', 3, T, 'Nina trouve vite la sortie du labyrinthe,', 'quoique', 'le chemin soit plein de détours.', 'Le test marche : « bien que le chemin soit plein de détours ». Le sens reste le même, on écrit « quoique » en un mot.'),
-    QL('h11-mys-306', 3, T, 'Il manque encore', 'quelques', 'pièces au puzzle mystère.', 'Devant le nom « pièces », au pluriel, le mot veut dire « un petit nombre de » : on écrit « quelques ».'),
+    QO('h11-mys-305', 3, T, 'Nina s\'oriente aisément dans le labyrinthe de haies,', 'quoique', 'chaque allée ressemble étrangement à la précédente.', 'Le test marche : « bien que chaque allée ressemble à la précédente ». Le sens reste le même, on écrit « quoique » en un mot.'),
+    QL('h11-mys-306', 3, T, 'Le détective a relevé', 'quelques', 'minuscules traces de cire sur le tapis.', 'Un adjectif, « minuscules », s\'intercale avant le nom « traces », au pluriel : un petit nombre, on écrit « quelques ».'),
     QL('h11-mys-307', 3, T, '', 'Quelle que', 'soit l\'heure, le gardien du musée répond à nos questions.', 'Devant « soit », deux mots. On accorde avec « l\'heure », un nom féminin singulier : « quelle que ».'),
-    QL('h11-mys-308', 3, T, 'Le chat a', 'quelque', 'chose dans la gueule : la clé perdue !', 'Le mot est devant le nom « chose », et non devant « soit » : un seul mot. « Quelque chose » ne prend pas de s.'),
+    QL('h11-mys-308', 3, T, 'Le gardien éprouve', 'quelque', 'inquiétude en voyant la porte entrouverte.', 'Devant le nom « inquiétude », au singulier, le mot veut dire « une certaine » : en un seul mot, sans s, « quelque ».'),
     QL('h11-mys-309', 3, T, '', 'Quel que', 'soit le prochain indice, Léon le dessinera dans son carnet.', 'Devant « soit », on écrit en deux mots. « Le prochain indice » est masculin singulier : on écrit « quel que ».'),
     QL('h11-mys-310', 3, T, 'Sur la carte, on voit', 'quelques', 'croix rouges et une flèche.', 'Il y a un petit nombre de croix. Le mot est devant le nom « croix », ici au pluriel : on écrit « quelques ».'),
 
@@ -152,7 +152,7 @@
     QL('h11-mys-407', 4, T, 'Le chien de Mia, quoique tout petit, a flairé', 'quelque', 'chose sous le banc.', '« Quoique » est déjà écrit. Le trou est devant le nom « chose » : « quelque chose », en un mot et sans s.'),
     QO('h11-mys-408', 4, T, 'Le cadenas reste fermé,', 'quoi que', 'fasse Malo avec ses quelques clés.', '« Bien que fasse Malo » ne veut rien dire. Le sens est « peu importe ce que fait Malo » : en deux mots, « quoi que ».'),
     QL('h11-mys-409', 4, T, 'Le gagnant,', 'quel que', 'soit le niveau du jeu, recevra une loupe dorée.', 'Le trou est devant « soit » : deux mots. On accorde avec « le niveau », un nom masculin singulier : « quel que ».'),
-    QO('h11-mys-410', 4, T, '', 'Quoique', 'très ancien, ce code secret se lit encore facilement.', 'On peut dire « bien que très ancien, ce code se lit encore facilement » : le test marche. C\'est « quoique ».')
+    QO('h11-mys-410', 4, T, '', 'Quoique', 'le suspect dise la vérité, les enquêteurs vérifient tout.', '« Dise » rappelle « quoi que tu dises », mais ici le verbe a déjà son complément, « la vérité ». On peut dire « bien que le suspect dise la vérité » : « quoique ».')
   ]);
 
   // Terre 12 : toutes les cartes, saisie du palier 1 au palier 4
@@ -170,7 +170,7 @@
 
   LettresBank.add('homo-12', [
     // Palier 1
-    A1('h12-mys-101', 1, T, 'L\'inspectrice', 'a', 'trouvé une plume bleue sur le rebord de la fenêtre.', 'On peut dire « l\'inspectrice avait trouvé une plume » : c\'est le verbe avoir. On écrit « a », sans accent.'),
+    A1('h12-mys-101', 1, T, 'L\'inspectrice', 'a', 'trouvé une plume bleue.', 'On peut dire « l\'inspectrice avait trouvé une plume » : c\'est le verbe avoir. On écrit « a », sans accent.'),
     E1('h12-mys-102', 1, T, 'La boîte est lourde', 'et', 'son couvercle grince un peu.', 'On peut dire « la boîte est lourde, et puis son couvercle grince » : le mot relie deux idées, c\'est « et ».'),
     S1('h12-mys-103', 1, T, 'Les indices', 'sont', 'rangés dans une boîte à chaussures.', 'On peut dire « les indices étaient rangés » : c\'est le verbe être, au pluriel. On écrit « sont ».'),
     O1('h12-mys-104', 1, T, 'Les enfants', 'ont', 'suivi les flèches jusqu\'au kiosque.', 'On peut dire « les enfants avaient suivi les flèches » : c\'est le verbe avoir. On écrit « ont ».'),
@@ -196,22 +196,22 @@
     // Palier 3
     Q2('h12-mys-301', 3, T, '', 'Quoique', 'minuscule, cette empreinte nous guide jusqu\'au jardin.', 'On peut dire « bien que minuscule, cette empreinte nous guide » : le test marche, on écrit « quoique ».'),
     Q3('h12-mys-302', 3, T, '', 'Quelle que', 'soit la porte choisie, un indice vous attend derrière.', 'Devant « soit », on écrit en deux mots, accordés avec « la porte », un nom féminin : « quelle que ».'),
-    A1('h12-mys-303', 3, T, 'Tu', 'as', 'oublié ta loupe sur le banc du parc.', 'On peut dire « tu avais oublié ta loupe » : c\'est le verbe avoir. Avec « tu », il s\'écrit « as ».'),
-    E1('h12-mys-304', 3, T, 'Tu', 'es', 'la meilleure pour retrouver les objets perdus.', 'On peut dire « tu étais la meilleure » : c\'est le verbe être. Avec « tu », il s\'écrit « es ».'),
+    A1('h12-mys-303', 3, T, 'Toi qui', 'as', 'tout vu depuis la fenêtre, décris-nous le voleur !', 'Le sujet est « toi qui » : le verbe va avec « tu ». On peut dire « toi qui avais tout vu » : c\'est le verbe avoir, « as ».'),
+    E1('h12-mys-304', 3, T, 'Méfiante et rusée, tu', 'es', 'la seule à avoir remarqué le faux tableau.', '« Et » est déjà écrit entre les deux adjectifs. Le trou : « tu étais la seule », verbe être avec « tu », « es ».'),
     L1('h12-mys-305', 3, T, 'Le carnet est', 'là', ', sous la pile de journaux.', 'On peut dire « le carnet est ici » : le mot indique un lieu. On écrit donc « là », avec un accent.'),
     R1('h12-mys-306', 3, T, 'Les jumeaux cherchent la clé ; je', 'leur', 'donne un premier indice.', 'Devant le verbe « donne », on peut dire « je lui donne » : « leur » veut dire « à eux », sans s.'),
     CE('h12-mys-307', 3, T, 'Ce petit garçon', 'sait', 'ouvrir tous les cadenas à chiffres.', 'On peut dire « ce petit garçon savait ouvrir les cadenas » : c\'est le verbe savoir. On écrit « sait ».'),
     QQ('h12-mys-308', 3, T, '', 'Quant', 'à la clé du grenier, elle est toujours introuvable.', 'Le mot est suivi de « à » : « quant à la clé » veut dire « pour ce qui est de la clé ». On écrit « quant ».'),
-    PP('h12-mys-309', 3, T, 'Avec ce code, on', 'peut', 'ouvrir la boîte à musique.', 'On peut dire « avec ce code, on pouvait ouvrir la boîte » : c\'est le verbe pouvoir. On écrit « peut ».'),
-    U1('h12-mys-310', 3, T, 'Prends-tu la lampe', 'ou', 'la loupe pour explorer la cave ?', 'On peut dire « la lampe ou bien la loupe » : c\'est un choix entre deux objets. On écrit « ou », sans accent.'),
+    PP('h12-mys-309', 3, T, 'Un indice, même', 'peu', 'visible, peut changer toute l\'enquête.', '« Peut » est écrit plus loin. Le trou : « même pouvait visible » ne veut rien dire. Il veut dire « pas très » : « peu ».'),
+    U1('h12-mys-310', 3, T, 'Le jour', 'où', 'le phare s\'est éteint, la carte a disparu.', '« Le jour ou bien le phare » ne veut rien dire. Ici, « où » parle d\'un moment, pas d\'un lieu : on met l\'accent.'),
 
     // Palier 4
     A1('h12-mys-401', 4, T, 'Il', 'a', 'à trouver trois indices avant midi.', 'Deux sosies à la suite ! On peut dire « il avait à trouver » : le premier est le verbe avoir, « a ».'),
-    E1('h12-mys-402', 4, T, 'Hier, j\'', 'ai', 'retrouvé la montre de Papi dans le sable.', 'On peut dire « j\'avais retrouvé la montre » : c\'est le verbe avoir. Avec « je », il s\'écrit « ai ».'),
+    E1('h12-mys-402', 4, T, 'Ce secret, je te l\'', 'ai', 'confié et tu l\'as bien gardé.', '« Te l\' » s\'intercale entre « je » et le verbe. On peut dire « je te l\'avais confié » : c\'est le verbe avoir avec « je », « ai ».'),
     S1('h12-mys-403', 4, T, 'Son chien et son chat', 'sont', 'les meilleurs détectives de la maison.', '« Son » est déjà écrit deux fois. Le trou : « ils étaient les meilleurs détectives », verbe être, « sont ».'),
     O1('h12-mys-404', 4, T, 'Mes amis et moi,', 'on', 'adore les jeux de piste du dimanche.', 'On peut dire « il adore » : le mot désigne des personnes. Même s\'ils sont plusieurs, on écrit « on », sans t.'),
     CS('h12-mys-405', 4, T, 'Le détective montre du doigt', 'ces', 'traces-là, près de la barrière.', 'On montre des traces précises, celles-là. Au singulier, on dirait « cette trace-là » : on écrit « ces ».'),
-    TT('h12-mys-406', 4, T, 'Ce matin,', 'toutes', 'les enquêtrices ont glissé une loupe dans leur poche.', 'Le mot est devant « les enquêtrices », un nom féminin pluriel : on accorde et on écrit « toutes ».'),
+    TT('h12-mys-406', 4, T, 'Les enquêtrices sont', 'toutes', 'rentrées bredouilles, mais pas découragées.', 'Ici, le mot n\'est pas devant un nom : il reprend « les enquêtrices », un nom féminin pluriel. On accorde : « toutes ».'),
     QE('h12-mys-407', 4, T, 'Je crois', 'qu\'elle', 'a caché la clé dans le vase.', 'On peut dire « je crois qu\'il a caché la clé » : le test marche. C\'est « que » + « elle », donc « qu\'elle ».'),
     NY('h12-mys-408', 4, T, 'Il', 'n\'y', 'a ni clé ni cadenas dans ce coffre.', 'Deux sosies ! « Il n\'y a pas de clé là » : le premier est « ne » + « y ». Les « ni » qui suivent relient deux refus.'),
     D2('h12-mys-409', 4, T, 'Ravi d\'en avoir trouvé deux, Malik range les clés', 'dans', 'sa poche.', '« D\'en » est devant le verbe « avoir ». Le trou dit où sont rangées les clés : « dans sa poche ».'),

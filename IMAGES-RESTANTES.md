@@ -1,6 +1,9 @@
 # Images restantes à générer — L'Établi des Lettres
 
-> État au 30/11/2026 : 48 images (les Racines et les Indices sont intégrés). Ce fichier ne contient **que les images qui manquent encore** au site. Le catalogue complet reste dans IMAGES-NANO-BANANA.md.
+> **État au 30/11/2026, soir : toutes les images des routes sont intégrées**, y compris le lot 5 (les 48 images ci-dessous).
+> **Ces 48 images seront à refaire plus tard** : le propriétaire les trouve moins réussies que les autres. Pour les refaire, il suffit de reprendre les prompts ci-dessous et de garder les mêmes noms de fichier.
+>
+> Ce qui reste à générer : les couvertures de la librairie (IMAGES-LIVRES.md) et la route des Dictées (IMAGES-DICTEES.md).
 
 **Mode d'emploi**
 1. Un prompt = une image. Colle d'abord **le style commun** ci-dessous, puis le prompt de l'image.

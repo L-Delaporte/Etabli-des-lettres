@@ -48,7 +48,7 @@
     O('u9-cui-303', 3, T, 'Dans le conte, la soupe mijote dans un énorme', 'ch…dron', 'chaudron', '.', 'Le chaudron sert à faire chauffer : il vient de « chaud ». Toute la famille s\'écrit avec au.'),
     O('u9-cui-304', 3, T, 'En Italie, on cuit le riz tout doucement pour faire un', 'risott…', 'risotto', 'crémeux.', 'Ce plat finit par un simple o, comme d\'autres mots venus d\'Italie : un risotto, un piano, un scénario.'),
     O('u9-cui-305', 3, T, 'Après la pluie, un', 'escarg…', 'escargot', 'se promène sur les salades du potager.', 'Ici, le son « o » final s\'écrit -ot, avec un t muet, comme dans « haricot » et « abricot ». C\'est un mot à mémoriser.'),
-    O('u9-cui-306', 3, T, 'Dans le verre doseur, le', 'niv…', 'niveau', 'du lait arrive au trait rouge.', 'On dit « le niveau » : nom masculin qui finit par le son « o », donc -eau. Au pluriel : des niveaux.'),
+    O('u9-cui-306', 3, T, 'Pendant que nous', 'réch…ffons', 'réchauffons', 'la soupe, mamie coupe le pain.', 'Réchauffer est de la famille de « chaud » : toute la famille garde au, même au milieu d\'un verbe conjugué.'),
     O('u9-cui-307', 3, T, 'Grâce à l\'', '…tocuiseur', 'autocuiseur', ', les légumes sont prêts en dix minutes.', 'Ce mot commence par « auto », qui veut dire « tout seul », comme dans « automatique » : on écrit au.'),
     O('u9-cui-308', 3, T, 'Pour le repas de dimanche, le boucher prépare une', 'ép…le', 'épaule', 'd\'agneau.', 'Au milieu du mot, le son « o » s\'écrit ici au : é-pau-le. Pense à « épaulette », de la même famille.'),
     O('u9-cui-309', 3, T, 'En promenade, nous ramassons des fraises', 's…vages', 'sauvages', 'au bord du chemin.', 'Sauvage s\'écrit avec au dans la première syllabe : sau-va-ge. C\'est un mot à mémoriser, comme « sauter ».'),
@@ -101,7 +101,7 @@
     F('u10-cui-306', 3, T, 'D\'un geste rapide, le chef', 'ta…', 'taille', 'les carottes en bâtonnets.', 'C\'est un verbe : le chef taille les carottes. Les verbes prennent toujours la fin longue, -aille.'),
     F('u10-cui-307', 3, T, 'Au marché, on trouve les tout petits œufs tachetés de la', 'cai…', 'caille', '.', 'Avec « la », c\'est un nom féminin : la fin est longue, -aille. La caille est un petit oiseau des champs.'),
     F('u10-cui-308', 3, T, 'Dès le', 'seu…', 'seuil', 'de la boulangerie, on sent la brioche tiède.', 'Avec « le », c\'est un nom masculin : la fin est courte, -euil, comme un fauteuil. Le seuil, c\'est l\'entrée.'),
-    F('u10-cui-309', 3, T, 'Ce petit pain a la forme d\'une', 'or…', 'oreille', 'de lapin.', 'Avec « une », la fin est longue : une oreille, avec -eille. Le e final marque le féminin.'),
+    F('u10-cui-309', 3, T, 'Pour parfumer le gigot, papa écrase une gousse d\'', 'a…', 'ail', 'bien frais.', '« Une » va avec « gousse », pas avec le mot du trou. On dit « l\'ail », un nom masculin : fin courte, -ail, sans e.'),
     F('u10-cui-310', 3, T, 'Cette épice rare est une belle', 'trouv…', 'trouvaille', 'du marché.', 'Avec « une », la fin est longue : une trouvaille, avec -aille. C\'est une chose qu\'on est content d\'avoir trouvée.'),
 
     // Palier 4 : saisie, pièges (-ueil, portefeuille, verbes, adjectifs)
@@ -123,7 +123,7 @@
     I('u11-cui-102', 1, T, 'Je ne refuse', 'jam…', 'jamais', 'une part de gâteau au chocolat.', 'Jamais finit par -ais, avec un s muet. C\'est un mot invariable de la carte, à ranger avec « toujours ».', ['jamai', 'jamait', 'jamès']),
     I('u11-cui-103', 1, T, 'Il y a', 'beauc…', 'beaucoup', 'de fruits sur l\'étal du marchand.', 'Beaucoup commence comme « beau » et finit par un p muet, comme « trop ». Il ne prend jamais de s.', ['beaucou', 'beaucout', 'bocoup']),
     I('u11-cui-104', 1, T, 'La confiture doit cuire', 'longtem…', 'longtemps', 'à feu doux.', 'Longtemps est fait de « long » et de « temps » : il garde le p et le s muets du mot « temps ».', ['longtemp', 'longtems', 'lontemps']),
-    I('u11-cui-105', 1, T, 'Je cherche la fraise la plus rouge', 'parm…', 'parmi', 'toutes celles du panier.', 'Piège de la carte : parmi n\'a jamais de s, alors que « jamais » et « toujours » en ont un.', ['parmis', 'parmit', 'parmie']),
+    I('u11-cui-105', 1, T, 'Je cherche la fraise la plus rouge', 'parm…', 'parmi', 'toutes celles du panier.', 'Parmi finit par un simple i, sans s ni t. C\'est un mot invariable de la carte : il ne change jamais.', ['parmis', 'parmit', 'parmie']),
     I('u11-cui-106', 1, T, 'Ma grand-mère fait son pain elle-même', 'depui…', 'depuis', 'trente ans.', 'Depuis finit par un s muet, comme « puis », caché dans le mot. Range-le avec « toujours » et « jamais ».', ['depui', 'depuit', 'depuie']),
     I('u11-cui-107', 1, T, 'Je bats les œufs, et', 'ensui…', 'ensuite', 'j\'ajoute le sucre.', 'Ensuite finit par -te, comme « la suite » : c\'est ce qui vient après. Ce mot invariable ne change jamais.', ['ensuit', 'ensuitte', 'ensuis']),
     I('u11-cui-108', 1, T, 'Il ne faut pas ouvrir le four', 'pend…', 'pendant', 'la cuisson du soufflé.', 'Pendant finit par un t muet, comme « souvent » et « maintenant ». C\'est un mot invariable de la carte.', ['pendan', 'pendent', 'pendand']),
@@ -162,7 +162,7 @@
     I('u11-cui-405', 4, T, 'Dès que les cookies sortent du four, ils disparaissent', 'aussit…', 'aussitôt', '!', 'Aussitôt réunit « aussi » et « tôt » en un seul mot : il garde le ô et le t muet de « tôt ».'),
     I('u11-cui-406', 4, T, 'Pour le goûter, je choisis', 'plut…', 'plutôt', 'une pomme qu\'un biscuit.', 'Piège : en un seul mot, plutôt veut dire « de préférence ». Il garde le ô et le t muet de « tôt », sans s.'),
     I('u11-cui-407', 4, T, 'Assieds-toi tout', 'prè…', 'près', 'de moi pour regarder la pâte lever.', 'Piège : près, qui veut dire « pas loin », prend un accent grave et un s muet. « Prêt » veut dire « préparé ».'),
-    I('u11-cui-408', 4, T, 'Cette compote de pommes est faite', 'sa…', 'sans', 'sucre ajouté.', 'Piège : sans est le contraire de « avec » et s\'écrit s-a-n-s. Ne le confonds pas avec « cent », le nombre.'),
+    I('u11-cui-408', 4, T, 'Mon frère a', 'ta…', 'tant', 'aimé ce gâteau qu\'il en redemande une part.', 'Piège : ici, tant veut dire « tellement » et finit par -ant avec un t muet. Ne le confonds pas avec « le temps » qui passe.'),
     I('u11-cui-409', 4, T, 'Le chef a laissé', 'expr…', 'exprès', 'un peu de pâte au fond du bol pour nous.', 'Exprès finit par -ès, avec un accent grave et un s muet, comme « près ». Il veut dire « volontairement ».'),
     I('u11-cui-410', 4, T, 'Cette soupe de potiron est', 'vrai…', 'vraiment', 'savoureuse.', 'Piège : vraiment vient de « vrai », mais il n\'y a pas de e avant -ment. Il finit par un t muet.')
   ]);
@@ -211,7 +211,7 @@
     Mb('u12-cui-404', 4, T, 'Le boulanger', 'e…fourne', 'enfourne', 'ses baguettes à cinq heures du matin.', 'Piège : devant le f, on garde le n : il enfourne, il met au four. Le m ne va que devant m, b et p.'),
     Ss('u12-cui-405', 4, T, 'Mon', 'cou…in', 'cousin', 'Malo prépare un couscous pour toute la famille.', 'Piège : un seul s entre deux voyelles chante « z » : mon cousin. Avec deux s, ce serait un coussin !'),
     Gu('u12-cui-406', 4, T, 'Pour la randonnée, je remplis ma', '…ourde', 'gourde', 'd\'eau fraîche.', 'Piège : devant o, le g est déjà dur. Pas besoin de u juste après lui : une gourde, comme une goutte.'),
-    Sa('u12-cui-407', 4, T, 'Découvrir les plats du monde, c\'est faire de la', 'géogra…ie', 'géographie', 'avec sa fourchette.', 'Le ph se prononce « f » : la géographie. En grec, « graphie » veut dire écriture, comme dans « orthographe ».'),
+    Sa('u12-cui-407', 4, T, 'Sur les tomates rôties, mamie parsème quelques brins de', '…ym', 'thym', 'du jardin.', 'Piège : on entend seulement « tin », mais ce nom venu du grec cache deux lettres savantes : un th et un y, le thym.'),
     Ti('u12-cui-408', 4, T, 'Avant de cuisiner, papa part faire quelques', 'commi…ions', 'commissions', 'à l\'épicerie.', 'Piège : les verbes en -mettre donnent -ssion, comme permettre → permission. C\'est pareil pour commission.'),
     Ai('u12-cui-409', 4, T, 'Tandis que le pain cuit, le chat', 'somm…', 'sommeille', 'au coin du four.', 'Piège : ici, c\'est un verbe, le chat sommeille. Fin longue, -eille. Le nom, lui, est court : le sommeil.'),
     In('u12-cui-410', 4, T, 'Le dimanche, mes sœurs et moi cuisinons', 'ensem…', 'ensemble', '.', 'Piège : ensemble est invariable. Même avec « nous », il ne prend jamais de s : nous cuisinons ensemble.')

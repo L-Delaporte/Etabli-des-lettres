@@ -31,28 +31,28 @@
     DD('h9-voy-210', 2, T, 'Vu du train, ce rocher pointu ressemble à une', 'dent', 'géante.', 'Le rocher ressemble à « une dent » : c\'est un nom, avec « une » devant. On écrit donc « dent », avec un t.'),
 
     // Palier 3 : saisie, 5 sans / s'en / sent / cent puis 5 dans / d'en / dent
-    SS('h9-voy-301', 3, T, 'Le TGV file vers Marseille', 'sans', 'aucun arrêt.', 'Le contraire serait « avec des arrêts » : ce n\'est pas un verbe en « se ». On écrit donc « sans ».'),
-    SS('h9-voy-302', 3, T, 'Le touriste a oublié son plan de la ville, mais il', 's\'en', 'passe très bien.', 'Avec « je », on dirait « je m\'en passe très bien » : c\'est le verbe « se passer de ». On écrit « s\'en ».'),
-    SS('h9-voy-303', 3, T, 'Au sommet du col, Inès', 'sent', 'le vent frais sur son visage.', 'On peut dire « Inès sentait le vent frais » : c\'est le verbe sentir. On écrit donc « sent », avec un t.'),
-    SS('h9-voy-304', 3, T, 'Notre carnet de voyage contient déjà', 'cent', 'photos de paysages.', 'On compte les photos : 100 photos. C\'est le nombre, on écrit donc « cent », avec un c.'),
-    SS('h9-voy-305', 3, T, 'À la gare, les voyageurs montent dans le train', 'sans', 'bousculade.', 'Le contraire serait « avec une bousculade » : cela marche. Ce n\'est pas un verbe, on écrit « sans ».'),
-    DD('h9-voy-306', 3, T, 'Le passeport est bien caché', 'dans', 'la poche avant du sac.', '« dans » dit où se trouve le passeport : à l\'intérieur de la poche. Aucun verbe ne suit : c\'est « dans ».'),
-    DD('h9-voy-307', 3, T, 'Si tout va bien, nous arriverons à Barcelone', 'dans', 'trois heures.', '« dans » dit dans combien de temps nous arriverons. Il n\'y a pas de verbe juste après : on écrit « dans ».'),
-    DD('h9-voy-308', 3, T, 'Ces glaces italiennes sont délicieuses : je viens', 'd\'en', 'commander une à la pistache.', 'On peut dire « je viens de commander une de ces glaces » : « d\'en » = « de » + « en », devant un verbe.'),
+    SS('h9-voy-301', 3, T, 'À la gare de Tokyo, les voyageurs, pourtant très nombreux, montent dans le train', 'sans', 'la moindre bousculade.', 'Le contraire serait « avec une bousculade » : cela marche. Le verbe « montent » est loin et n\'a rien à voir : on écrit « sans ».'),
+    SS('h9-voy-302', 3, T, 'Privé de son plan de la ville, le touriste, qui connaît Rome par cœur,', 's\'en', 'passe sans difficulté.', 'Le sujet « le touriste » est loin du trou. Avec « je », on dirait « je m\'en passe » : c\'est « se passer de ». On écrit « s\'en ».'),
+    SS('h9-voy-303', 3, T, 'Au sommet du col, Inès, glacée par la bise,', 'sent', 'ses doigts s\'engourdir.', '« glacée par la bise » sépare le sujet du verbe. On peut dire « Inès sentait ses doigts s\'engourdir » : verbe sentir, « sent ».'),
+    SS('h9-voy-304', 3, T, 'En une seule journée, notre guide a parcouru près de', 'cent', 'kilomètres à vélo le long du canal.', 'On compte les kilomètres : près de 100. « près de » veut dire « presque » ; le trou est le nombre, on écrit « cent ».'),
+    SS('h9-voy-305', 3, T, 'Épuisés par la longue marche, les randonneurs se sont endormis au refuge', 'sans', 'même dîner.', 'Un verbe suit, mais avec « je », « je m\'en même dîner » n\'a pas de sens. « sans dîner » est le contraire de « après avoir dîné » : « sans ».'),
+    DD('h9-voy-306', 3, T, 'Le passeport que je croyais perdu était glissé', 'dans', 'la doublure de mon sac.', '« dans » dit où se trouvait le passeport : à l\'intérieur de la doublure, le tissu qui garnit le sac. C\'est « dans ».'),
+    DD('h9-voy-307', 3, T, 'Si les douaniers ne nous retiennent pas trop longtemps, nous atteindrons Barcelone', 'dans', 'moins de trois heures.', '« dans » dit dans combien de temps nous arriverons. Aucun verbe ne suit le trou : on écrit « dans ».'),
+    DD('h9-voy-308', 3, T, 'Le pâtissier de Lisbonne m\'a fait goûter ses gâteaux à la crème ; je rêve', 'd\'en', 'rapporter une boîte entière.', '« en » reprend les gâteaux, loin au début : « je rêve de rapporter une boîte de ces gâteaux ». « de » + « en », devant un verbe.'),
     DD('h9-voy-309', 3, T, 'Le vieux pont de pierre est si beau que mon père prend le temps', 'd\'en', 'faire un dessin.', 'On peut dire « le temps de faire un dessin du pont » : c\'est « de » + « en », suivi du verbe « faire ».'),
-    DD('h9-voy-310', 3, T, 'Au musée d\'histoire naturelle, le guide nous montre une', 'dent', 'de mammouth.', '« une dent de mammouth » est un nom, avec « une » devant. Ce n\'est pas un lieu : on écrit « dent ».'),
+    DD('h9-voy-310', 3, T, 'Le petit train à crémaillère grimpe grâce à une roue dont chaque', 'dent', 's\'accroche au rail central.', 'Ici, « dent » est un nom : c\'est une pointe de la roue, comme les dents d\'un peigne. On dit « chaque dent ».'),
 
     // Palier 4 : pièges
     SS('h9-voy-401', 4, T, 'Le ferry s\'en va', 'sans', 'bruit vers l\'île d\'Yeu.', '« s\'en va » est déjà écrit. Pour le trou, le contraire « avec du bruit » marche : on écrit « sans ».'),
     SS('h9-voy-402', 4, T, 'Le randonneur aperçoit le chalet au loin et', 's\'en', 'approche sans se presser.', 'Avec « je », on dirait « je m\'en approche » : c\'est « s\'en ». Le « sans » qui suit est le contraire de « avec ».'),
-    DD('h9-voy-403', 4, T, 'Dans la gare, il y a des distributeurs de jus et Tom est content', 'd\'en', 'trouver un.', 'Le trou est suivi du verbe « trouver » : « content de trouver un de ces distributeurs ». On écrit « d\'en ».'),
-    DD('h9-voy-404', 4, T, 'Il reste des places dans le train de nuit : il est encore temps', 'd\'en', 'réserver deux.', 'On peut dire « temps de réserver deux de ces places » : « de » + « en », devant un verbe. C\'est « d\'en ».'),
-    SS('h9-voy-405', 4, T, 'Sur le marché aux fleurs de Nice, Julie', 'sent', 'les roses sans les toucher.', 'On peut dire « Julie sentait les roses » : c\'est le verbe sentir. Le « sans » plus loin veut dire « pas avec ».'),
-    DD('h9-voy-406', 4, T, 'Sans carte, nous nous promenons au hasard', 'dans', 'les ruelles de Venise.', '« dans » dit où nous nous promenons : dans les ruelles. Aucun verbe ne suit, donc ce n\'est pas « d\'en ».'),
-    SS('h9-voy-407', 4, T, 'Venise compte plus de', 'cent', 'ponts : on ne s\'en lasse pas !', 'On compte les ponts : plus de 100. C\'est un nombre, on écrit « cent ». Le « s\'en » plus loin est un verbe.'),
-    SS('h9-voy-408', 4, T, 'Ma valise est lourde, mais mon grand frère', 's\'en', 'charge sans râler.', 'Avec « je », on dirait « je m\'en charge » : c\'est le verbe « se charger de ». On écrit donc « s\'en ».'),
+    DD('h9-voy-403', 4, T, 'Pour le pique-nique, nous choisissons la colline : la vue', 'd\'en', 'haut sur le village est splendide.', '« d\'en haut », comme « d\'en face », est une expression : aucun verbe ne suit, mais « dans haut » n\'a pas de sens. On écrit « d\'en ».'),
+    DD('h9-voy-404', 4, T, 'Les places du train de nuit partaient vite : nous sommes soulagés', 'd\'en', 'avoir obtenu deux.', 'Après le trou vient l\'auxiliaire « avoir » : « soulagés d\'avoir obtenu deux de ces places ». C\'est « de » + « en ».'),
+    SS('h9-voy-405', 4, T, 'Loin de son village pour la première fois, le jeune voyageur se', 'sent', 'un peu perdu.', '« se » est déjà écrit : c\'est le verbe « se sentir ». On peut dire « il se sentait perdu » : on écrit « sent », pas « s\'en ».'),
+    DD('h9-voy-406', 4, T, 'Le dernier bateau pour l\'île part', 'dans', 'dix minutes : inutile d\'en attendre un autre.', '« dans dix minutes » dit dans combien de temps il part : un nombre suit, pas un verbe. Le « d\'en » de la fin précède « attendre ».'),
+    SS('h9-voy-407', 4, T, 'Pour rejoindre le lac, il nous reste encore deux', 'cent', 'cinquante mètres de montée.', 'C\'est le nombre. « deux cents » prend un s, mais pas quand un autre nombre suit : deux cent cinquante. On écrit « cent ».'),
+    SS('h9-voy-408', 4, T, 'Mon frère avait promis de porter ma valise, et il', 's\'en', 'est chargé sans râler.', 'Au passé composé, avec « je », on dirait « je m\'en suis chargé » : c\'est « se charger de ». « s\'en », même devant « est ».'),
     DD('h9-voy-409', 4, T, 'Dans le wagon-restaurant, les crêpes sentent bon : j\'ai hâte', 'd\'en', 'goûter une.', 'Le verbe « goûter » suit : « hâte de goûter une de ces crêpes ». On écrit « d\'en », pas « dans ».'),
-    DD('h9-voy-410', 4, T, 'Le petit garçon sourit dans le train : il lui manque une', 'dent', 'de devant.', 'Il manque « une dent » : c\'est un nom, avec « une » devant. Le « dans » plus haut indique un lieu.')
+    DD('h9-voy-410', 4, T, 'Dans le train, le petit garçon sourit fièrement : il vient de perdre sa première', 'dent', 'et s\'en souviendra longtemps.', '« sa première dent » : c\'est un nom, avec « sa » devant. « Dans » et « s\'en », ailleurs dans la phrase, sont d\'autres sosies.')
   ]);
 
   LettresBank.add('homo-10', [
@@ -81,16 +81,16 @@
     PR('h10-voy-210', 2, T, 'Les enfants sont', 'prêts', 'à embarquer sur le ferry.', 'Les enfants sont préparés à embarquer : « prêt à », au pluriel. On écrit donc « prêts », avec un s.'),
 
     // Palier 3 : saisie, 5 mes / mais / met / mets puis 5 près / prêt
-    MM('h10-voy-301', 3, T, 'Le contrôleur', 'met', 'un tampon sur notre billet.', 'On peut dire « le contrôleur mettait un tampon » : c\'est le verbe mettre, avec « il ». On écrit « met ».'),
-    MM('h10-voy-302', 3, T, 'Il pleut à Londres,', 'mais', 'nous visitons un musée bien au chaud.', 'On peut dire « pourtant nous visitons un musée » : les deux idées s\'opposent. On écrit donc « mais ».'),
-    MM('h10-voy-303', 3, T, 'Grand-mère m\'a offert un carnet pour noter', 'mes', 'souvenirs de voyage.', 'Ce sont les miens : au singulier, on dirait « mon souvenir ». Devant ce nom au pluriel, on écrit « mes ».'),
-    MM('h10-voy-304', 3, T, 'Tu', 'mets', 'ta casquette pour visiter les pyramides d\'Égypte.', 'On peut dire « tu mettais ta casquette » : c\'est le verbe mettre. Avec « tu », on écrit « mets ».'),
-    MM('h10-voy-305', 3, T, 'L\'avion est tout petit,', 'mais', 'il vole jusqu\'aux îles lointaines.', 'On peut dire « pourtant il vole jusqu\'aux îles » : cela marche. On écrit donc « mais ».'),
-    PR('h10-voy-306', 3, T, 'Le Mont-Saint-Michel se dresse', 'près', 'de la côte normande.', 'Le Mont n\'est pas préparé, il est proche de la côte : « près de ». On écrit donc « près ».'),
-    PR('h10-voy-307', 3, T, 'Le guide est', 'prêt', 'à nous raconter l\'histoire de la ville.', 'Le guide est préparé : « prêt à ». Au féminin, on dirait « la guide est prête ». On écrit « prêt ».'),
-    PR('h10-voy-308', 3, T, 'Ma valise est', 'prête', 'depuis hier soir !', 'La valise est préparée : c\'est « prêt », au féminin car on dit « une valise ». On écrit « prête ».'),
+    MM('h10-voy-301', 3, T, 'Voici le coffret où grand-mère', 'met', 'les coquillages ramassés sur les plages bretonnes.', 'Le sujet est « grand-mère », après « où ». On peut dire « grand-mère mettait » : verbe mettre avec « elle », on écrit « met ».'),
+    MM('h10-voy-302', 3, T, 'Le ciel de Londres est resté gris toute la semaine,', 'mais', 'nous avons profité des musées, souvent gratuits.', 'On peut dire « pourtant nous avons profité des musées » : les deux idées s\'opposent. On écrit donc « mais ».'),
+    MM('h10-voy-303', 3, T, 'Grand-mère m\'a offert un carnet pour noter', 'mes', 'plus beaux souvenirs de voyage.', '« plus beaux » s\'intercale avant le nom. Au singulier, on dirait « mon plus beau souvenir » : ce sont les miens, « mes ».'),
+    MM('h10-voy-304', 3, T, 'Avant de visiter les pyramides sous ce soleil brûlant,', 'mets', 'ta casquette et ta crème solaire !', 'C\'est un ordre donné à « tu », sans le pronom : « tu mets ta casquette ». Verbe mettre avec « tu » : on écrit « mets ».'),
+    MM('h10-voy-305', 3, T, 'Cet avion à hélices paraît minuscule sur la piste,', 'mais', 'il relie chaque jour des îles très éloignées.', 'On peut dire « pourtant il relie des îles très éloignées » : les deux idées s\'opposent. On écrit donc « mais ».'),
+    PR('h10-voy-306', 3, T, 'Le Mont-Saint-Michel, célèbre pour ses grandes marées, se dresse tout', 'près', 'de la côte normande.', 'Le Mont est proche de la côte, il n\'est pas préparé : « près de ». On ne pourrait pas dire « prête de la côte ».'),
+    PR('h10-voy-307', 3, T, 'Après avoir compté tous les élèves du groupe, le guide est enfin', 'prêt', 'à commencer la visite du château.', 'Le guide est préparé : « prêt à ». Au féminin, on dirait « la guide est prête ». On écrit « prêt ».'),
+    PR('h10-voy-308', 3, T, 'La valise que ma mère a bouclée hier soir est', 'prête', 'depuis longtemps.', 'Ce qui est préparé, c\'est « la valise », loin du trou, pas « ma mère ». Nom féminin : on écrit « prête ».'),
     PR('h10-voy-309', 3, T, 'Papa et moi, nous sommes', 'prêts', 'pour la longue marche dans les dunes du désert.', 'Papa et moi sommes préparés : c\'est « prêt ». Nous sommes deux et papa est un homme : on écrit « prêts », avec un s.'),
-    PR('h10-voy-310', 3, T, 'La station de ski se trouve', 'près', 'du petit village.', 'La station n\'est pas préparée, elle est proche du village : « près de ». Ce mot reste toujours pareil.'),
+    PR('h10-voy-310', 3, T, 'Le refuge où nous dormirons ce soir est situé assez', 'près', 'du glacier pour l\'entendre craquer la nuit.', '« près du glacier » veut dire « pas loin du glacier ». Le refuge n\'est pas préparé : « près », qui ne change jamais.'),
 
     // Palier 4 : pièges
     MM('h10-voy-401', 4, T, 'Je', 'mets', 'mes lunettes de soleil, mais le ciel reste gris.', 'Trois sosies ! Le trou suit « je » : « je mettais mes lunettes ». C\'est le verbe mettre, on écrit « mets ».'),
@@ -98,10 +98,10 @@
     PR('h10-voy-403', 4, T, 'Le bus est', 'prêt', 'à partir, et l\'arrêt est tout près.', 'Le bus est préparé à partir : « prêt à ». Le « près » de la fin veut dire « pas loin ». On écrit « prêt ».'),
     PR('h10-voy-404', 4, T, 'Ma cousine, qui adore les longs voyages en train, est toujours', 'prête', 'à repartir.', 'Le mot est loin de « ma cousine », mais c\'est elle qui est préparée : « prêt à », au féminin. On écrit « prête ».'),
     MM('h10-voy-405', 4, T, 'Tu peux prendre', 'mes', 'jumelles, mais rends-les-moi avant la descente.', 'Ce sont les jumelles à moi, les miennes. Le « mais » de la suite veut dire « pourtant ». On écrit « mes ».'),
-    PR('h10-voy-406', 4, T, 'Après une bonne nuit à l\'hôtel, mes grands-parents sont', 'prêts', 'à visiter Florence.', 'Mes grands-parents sont préparés : « prêt à ». Ils sont deux, on met un s : on écrit « prêts ».'),
-    PR('h10-voy-407', 4, T, 'Près du quai, le train de nuit est', 'prêt', 'à partir pour Vienne.', '« Près du quai » indique le lieu. Le train, lui, est préparé : « prêt à ». On écrit donc « prêt ».'),
+    PR('h10-voy-406', 4, T, 'Ma sœur et mon cousin, après une bonne nuit à l\'hôtel, sont', 'prêts', 'à visiter Florence.', 'Une fille et un garçon sont préparés : ensemble, on accorde au masculin pluriel. On écrit « prêts », pas « prêtes ».'),
+    PR('h10-voy-407', 4, T, 'À la réception de l\'hôtel, le', 'prêt', 'de vélos est gratuit pour tous les clients.', 'Ici, « prêt » est un nom : le fait de prêter, d\'où le t. Ce n\'est pas « près », qui veut dire « pas loin ».'),
     MM('h10-voy-408', 4, T, 'La quenelle est un', 'mets', 'que l\'on goûte souvent à Lyon.', 'Ici, le mot est un nom : « un mets » est un plat. Il garde son s, même au singulier : on écrit « mets ».'),
-    PR('h10-voy-409', 4, T, 'Sophie pose son sac', 'près', 'de la porte : elle est prête à partir.', 'Le sac est proche de la porte : « près de ». Le « prête » de la fin parle de Sophie, qui est préparée.'),
+    PR('h10-voy-409', 4, T, 'Dépêchons-nous : le dernier bus de la journée est', 'près', 'de partir !', '« près de partir » veut dire « sur le point de partir ». On est « prêt à » partir, mais jamais « prêt de » : on écrit « près ».'),
     MM('h10-voy-410', 4, T, 'Le voyage est long,', 'mais', 'je mets mes écouteurs et le temps passe vite.', 'Trois sosies ! Le trou peut se remplacer par « pourtant » : « pourtant je mets mes écouteurs ». C\'est « mais ».')
   ]);
 
@@ -131,24 +131,24 @@
     QL('h11-voy-210', 2, T, 'Le guide trouve toujours son chemin,', 'quelle que', 'soit la ville.', 'Devant « soit », on écrit en deux mots, accordé avec « la ville », un nom féminin : « quelle que ».'),
 
     // Palier 3 : saisie, 5 quoique / quoi que puis 5 quelque / quel que
-    QU('h11-voy-301', 3, T, 'La randonnée autour du lac était facile,', 'quoique', 'très longue.', 'On peut dire « bien que très longue » : le sens reste le même. On écrit donc « quoique » en un mot.'),
-    QU('h11-voy-302', 3, T, '', 'Quoi que', 'tu photographies à Venise, ta photo sera belle.', 'Cela veut dire « n\'importe quelle chose que tu photographies ». « Bien que » ne marche pas : en deux mots.'),
-    QU('h11-voy-303', 3, T, 'Nous aimons beaucoup ce petit hôtel,', 'quoique', 'les chambres soient étroites.', 'On peut dire « bien que les chambres soient étroites » : ça marche. On écrit « quoique » en un mot.'),
-    QU('h11-voy-304', 3, T, 'Le voyageur reste calme,', 'quoi que', 'le haut-parleur annonce.', 'Il reste calme, n\'importe quelle chose que le haut-parleur annonce. « Bien que » n\'a pas de sens : deux mots.'),
+    QU('h11-voy-301', 3, T, 'Les voyageurs,', 'quoique', 'épuisés par un très long vol, sourient en apercevant Sydney.', 'On peut dire « bien qu\'épuisés par un long vol » : ça marche, même sans verbe conjugué. On écrit « quoique » en un mot.'),
+    QU('h11-voy-302', 3, T, 'Ta photo de Venise sera réussie,', 'quoi que', 'tu choisisses de cadrer : un canal, un pont ou une gondole.', 'Cela veut dire « n\'importe quelle chose que tu choisisses ». « Bien que tu choisisses » n\'a pas ce sens : deux mots.'),
+    QU('h11-voy-303', 3, T, '', 'Quoique', 'les ruelles de Lisbonne soient raides et pavées, nous les parcourons à pied avec plaisir.', 'En tête de phrase aussi, on peut dire « Bien que les ruelles soient raides » : ça marche. On écrit « Quoique » en un mot.'),
+    QU('h11-voy-304', 3, T, 'Le pilote, très expérimenté, garde son sang-froid,', 'quoi que', 'lui réserve la météo au-dessus de l\'océan.', 'Le sujet « la météo » est placé après le verbe. Cela veut dire « n\'importe quelle chose que la météo lui réserve » : deux mots.'),
     QU('h11-voy-305', 3, T, 'Le pont du Golden Gate est célèbre,', 'quoique', 'le brouillard le cache souvent.', 'On peut dire « bien que le brouillard le cache souvent » : ça marche. On écrit « quoique » en un mot.'),
-    QL('h11-voy-306', 3, T, 'À Kyoto, nous visiterons', 'quelques', 'temples très anciens.', '« temples » est un nom au pluriel : « un petit nombre de temples ». On écrit « quelques », avec un s.'),
-    QL('h11-voy-307', 3, T, 'Le guide nous attend', 'quelque', 'part près de la fontaine.', '« quelque part » veut dire « à un endroit » : il n\'y a pas de pluriel ni de « soit ». On écrit « quelque ».'),
-    QL('h11-voy-308', 3, T, 'Je prends mon appareil photo,', 'quel que', 'soit le paysage.', 'Devant « soit », on écrit en deux mots. « le paysage » est masculin singulier : on écrit « quel que ».'),
-    QL('h11-voy-309', 3, T, 'Le vieux phare breton guide les voiliers,', 'quelle que', 'soit la météo.', 'Devant « soit », on écrit en deux mots, accordé avec « la météo », un nom féminin : « quelle que ».'),
-    QL('h11-voy-310', 3, T, 'Il reste encore', 'quelques', 'places dans le car pour Bordeaux.', '« places » est au pluriel : un petit nombre de places. Il n\'y a pas de « soit » après : c\'est « quelques ».'),
+    QL('h11-voy-306', 3, T, 'Dans le désert d\'Atacama, on ne croise que', 'quelques', 'rares voyageurs à vélo.', '« rares » s\'intercale, mais le nom « voyageurs » est au pluriel : un petit nombre de voyageurs. On écrit « quelques ».'),
+    QL('h11-voy-307', 3, T, 'Après six heures de car, les voyageurs sont', 'quelque', 'peu fatigués.', '« quelque peu » veut dire « un peu » : devant « peu », on écrit « quelque » sans s, même si « fatigués » est au pluriel.'),
+    QL('h11-voy-308', 3, T, 'J\'emporte toujours mon appareil photo,', 'quel que', 'soit l\'itinéraire choisi.', 'Devant « soit », en deux mots. « l\'itinéraire » cache son genre : on dit « un itinéraire », masculin. On écrit « quel que ».'),
+    QL('h11-voy-309', 3, T, 'Le vieux phare breton guide les voiliers,', 'quelle que', 'soit l\'heure de la nuit.', 'Devant « soit », en deux mots. « l\'heure » cache son genre : on dit « une heure », féminin. On écrit « quelle que ».'),
+    QL('h11-voy-310', 3, T, 'Le car pour Bordeaux est presque complet : seules', 'quelques', 'places, tout au fond, restent libres.', '« places » est au pluriel : un petit nombre de places. Aucun « soit » ne suit : on écrit « quelques », avec un s.'),
 
     // Palier 4 : pièges
     QL('h11-voy-401', 4, T, 'Quoi que tu en penses, il faut', 'quelques', 'heures de bateau pour aller en Corse.', '« heures » est au pluriel : un petit nombre d\'heures. Le « quoi que » du début est un autre sosie.'),
     QU('h11-voy-402', 4, T, 'Ce col est difficile à gravir,', 'quoique', 'quelques randonneurs le montent en courant.', 'On peut dire « bien que quelques randonneurs le montent » : ça marche. On écrit « quoique » en un mot.'),
     QL('h11-voy-403', 4, T, 'Ma grand-mère, qui adore les trains de nuit, part toujours,', 'quelle que', 'soit la distance.', 'Devant « soit », on écrit en deux mots. On accorde avec « la distance », féminin, pas avec « grand-mère ».'),
-    QU('h11-voy-404', 4, T, '', 'Quoi que', 'tu fasses pendant quelques jours à Rome, tu adoreras la ville.', 'Cela veut dire « n\'importe quelle chose que tu fasses ». « Bien que » ne marche pas : en deux mots.'),
-    QL('h11-voy-405', 4, T, 'Dans le désert, il faut un pull pour la nuit,', 'quelle que', 'soit la chaleur du jour.', 'Devant « soit », on écrit en deux mots, accordé avec « la chaleur », un nom féminin : « quelle que ».'),
-    QL('h11-voy-406', 4, T, 'Quoique tu sois pressé, prends', 'quelque', 'temps pour admirer la cathédrale.', '« quelque temps » veut dire « un certain temps » : « temps » est au singulier. On écrit « quelque » sans s.'),
+    QU('h11-voy-404', 4, T, 'Si tu as besoin de', 'quoi que', 'ce soit pendant la visite, demande au guide.', '« quoi que ce soit » veut dire « n\'importe quelle chose ». « Bien que ce soit » n\'a pas de sens ici : on écrit en deux mots.'),
+    QL('h11-voy-405', 4, T, 'Dans le désert, emporte un pull pour la nuit,', 'quelle que', 'puisse être la chaleur du jour.', 'Pas de « soit », mais « puisse être » : c\'est encore le verbe être. En deux mots, accordé avec « la chaleur » : « quelle que ».'),
+    QL('h11-voy-406', 4, T, 'Le Transsibérien parcourt', 'quelque', 'neuf mille kilomètres entre Moscou et Vladivostok.', 'Devant un nombre, « quelque » veut dire « environ » : il ne prend pas de s, même devant « kilomètres ». On écrit « quelque ».'),
     QU('h11-voy-407', 4, T, 'Je garderai un beau souvenir de ce voyage,', 'quoi que', 'je découvre ensuite.', 'Cela veut dire « n\'importe quelle chose que je découvre ». « Bien que je découvre » n\'a pas de sens : deux mots.'),
     QL('h11-voy-408', 4, T, 'Quoique le ciel soit gris, nous marcherons,', 'quel que', 'soit le temps.', 'Devant « soit », on écrit en deux mots, accordé avec « le temps », masculin singulier : « quel que ».'),
     QU('h11-voy-409', 4, T, 'Quelque chose me dit que ce voyage sera super,', 'quoique', 'le départ soit pluvieux.', 'On peut dire « bien que le départ soit pluvieux » : ça marche. On écrit donc « quoique » en un mot.'),
@@ -195,15 +195,15 @@
 
     // Palier 3
     ZH('h12-voy-301', 3, T, 'Nous avons marché', 'quelques', 'kilomètres le long de la côte.', '« kilomètres » est au pluriel : un petit nombre de kilomètres. Pas de « soit » après : on écrit « quelques ».'),
-    ZA('h12-voy-302', 3, T, 'Cet été, nous allons', 'à', 'Marseille en train.', 'On ne peut pas dire « nous allons avait Marseille » : ce n\'est pas le verbe avoir. On écrit « à », avec un accent.'),
-    ZE('h12-voy-303', 3, T, 'La gare est loin', 'et', 'il faut prendre le bus.', 'On peut dire « et puis il faut prendre le bus » : le mot relie deux idées. Ce n\'est pas « était » : « et ».'),
-    ZO('h12-voy-304', 3, T, 'En Écosse,', 'on', 'peut visiter de nombreux châteaux.', 'On peut dire « il peut visiter de nombreux châteaux » : le mot désigne des gens. On écrit « on », sans t.'),
-    ZS('h12-voy-305', 3, T, 'Le chameau porte', 'son', 'chargement à travers le désert.', 'On peut dire « mon chargement » : le chargement est au chameau, c\'est le sien. On écrit donc « son ».'),
+    ZA('h12-voy-302', 3, T, 'Le bateau qui relie Marseille', 'à', 'la Corse a quitté le port avec une heure de retard.', '« relie Marseille avait la Corse » n\'a pas de sens : c\'est la préposition « à ». Le « a » de « a quitté » est le verbe avoir.'),
+    ZE('h12-voy-303', 3, T, 'Notre guide est né à Florence', 'et', 'il connaît chaque ruelle du vieux quartier.', 'On peut dire « et puis il connaît chaque ruelle » : le mot relie deux idées. Le « est » du début est le verbe être.'),
+    ZO('h12-voy-304', 3, T, 'Au sommet du phare, d\'où', 'on', 'aperçoit les îles au loin, le vent souffle très fort.', 'On peut dire « d\'où il aperçoit les îles » : le mot désigne des gens, c\'est le sujet. On écrit « on », sans t.'),
+    ZS('h12-voy-305', 3, T, 'Le chameau avance lentement dans les dunes, chargé de', 'son', 'lourd ballot de tissus.', '« lourd » s\'intercale avant le nom. On peut dire « mon lourd ballot » : c\'est celui du chameau. On écrit « son ».'),
     ZU('h12-voy-306', 3, T, 'La ville', 'où', 'nous dormons ce soir est au bord de la mer.', '« ou bien » ne marche pas : le mot parle d\'un lieu, la ville. On écrit « où », avec un accent.'),
-    ZC('h12-voy-307', 3, T, '', 'Ce', 'sentier mène à une cascade magnifique.', 'Le mot est devant le nom « sentier » : au pluriel, on dirait « ces sentiers ». On écrit donc « ce ».'),
-    ZX('h12-voy-308', 3, T, 'Les randonneurs ont photographié', 'toutes', 'les fleurs de la prairie.', 'Le mot est devant « les fleurs », un nom féminin pluriel : on écrit « toutes », avec un e et un s.'),
-    ZG('h12-voy-309', 3, T, 'Les marins sont', 'prêts', 'à hisser les voiles.', 'Les marins sont préparés : « prêt à ». Ils sont plusieurs, on ajoute un s : on écrit « prêts ».'),
-    ZV('h12-voy-310', 3, T, 'Mamie', 'peut', 'enfin visiter la Grèce, son rêve d\'enfant.', 'On peut dire « Mamie pouvait enfin visiter la Grèce » : c\'est le verbe pouvoir. On écrit « peut ».'),
+    ZC('h12-voy-307', 3, T, '', 'Ce', 'qui m\'a le plus plu à Lisbonne, ce sont les tramways jaunes.', '« Ce qui » veut dire « la chose qui ». Avec « je », « me qui » n\'a pas de sens : ce n\'est pas un verbe en « se ». On écrit « Ce ».'),
+    ZX('h12-voy-308', 3, T, 'Les fleurs de la prairie, les randonneurs les ont', 'toutes', 'photographiées.', '« toutes » reprend « les fleurs », un nom féminin pluriel placé loin, au début de la phrase. On écrit « toutes ».'),
+    ZG('h12-voy-309', 3, T, 'Dès l\'aube, l\'équipage et le capitaine sont', 'prêts', 'à hisser les voiles.', 'L\'équipage et le capitaine : deux sujets, donc pluriel. Ils sont préparés, « prêt à » : on écrit « prêts ».'),
+    ZV('h12-voy-310', 3, T, 'Depuis le belvédère, par temps clair, le regard', 'peut', 'porter jusqu\'aux sommets enneigés.', 'Le sujet « le regard » est loin du début. On peut dire « le regard pouvait porter » : verbe pouvoir, on écrit « peut ».'),
 
     // Palier 4
     ZL('h12-voy-401', 4, T, 'Cette jolie valise rouge, papa', 'l\'a', 'achetée à Istanbul.', 'On peut dire « papa l\'avait achetée » : c\'est le verbe avoir, avec « l\' » devant. On écrit « l\'a ».'),
@@ -213,8 +213,8 @@
     ZP('h12-voy-405', 4, T, 'Pour aller à Bruxelles, prenons', 'plutôt', 'le train que la voiture.', 'Cela veut dire « de préférence le train ». « plus tard le train » n\'a pas de sens : on écrit « plutôt ».'),
     ZY('h12-voy-406', 4, T, 'Ma tante adore le Portugal : je sais', 'qu\'elle', 'y retourne chaque été.', 'On peut dire « je sais qu\'il y retourne » : ça marche, c\'est « que » + « elle ». On écrit « qu\'elle ».'),
     ZN('h12-voy-407', 4, T, 'Il', 'n\'y', 'a ni bus ni taxi dans ce petit village de montagne.', 'Deux sosies ! Le trou est devant « a » : « il n\'y a » = « ne » + « y ». Les deux « ni » relient bus et taxi.'),
-    ZK('h12-voy-408', 4, T, 'À l\'hôtel, le voyageur défait', 'ses', 'bagages et son sac à dos.', 'Au singulier, on dirait « son bagage », comme « son sac » : ce sont les siens. On écrit donc « ses ».'),
-    ZE('h12-voy-409', 4, T, 'Tu', 'es', 'le meilleur guide de toute la région !', 'On peut dire « tu étais le meilleur guide » : c\'est le verbe être. Avec « tu », il s\'écrit « es ».'),
-    ZH('h12-voy-410', 4, T, 'Nous camperons au bord du lac,', 'quelle que', 'soit la température de l\'eau.', 'Devant « soit », on écrit en deux mots, accordé avec « la température », un nom féminin : « quelle que ».')
+    ZK('h12-voy-408', 4, T, 'Arrivé à l\'hôtel, le voyageur range', 'ses', 'chemises dans ces vieux tiroirs en bois.', 'Les chemises sont au voyageur : on dirait « sa chemise ». On écrit « ses ». Le « ces » de la fin montre des tiroirs précis.'),
+    ZE('h12-voy-409', 4, T, 'Toi qui', 'es', 'déjà allé trois fois en Islande, tu nous conseilleras.', '« qui » remplace « toi » : le verbe être s\'accorde comme avec « tu ». On peut dire « toi qui étais » : on écrit « es ».'),
+    ZH('h12-voy-410', 4, T, 'Les guides de haute montagne gardent le sourire,', 'quelle que', 'soit l\'altitude du sommet visé.', 'Devant « soit », en deux mots. « l\'altitude » cache son genre : on dit « une altitude », féminin. On écrit « quelle que ».')
   ]);
 })();

@@ -37,11 +37,11 @@
     S('u5-oce-303', 3, T, 'Les marins', 'hi…ent', 'hissent', 'la grande voile blanche.', 'On entend « s » entre i et e : on double le s. C\'est le verbe « hisser », qui veut dire faire monter.'),
     S('u5-oce-304', 3, T, 'Le', 'cui…inier', 'cuisinier', 'du bateau prépare une soupe de poisson.', 'Entre ui et i, on entend « z » : un seul s suffit. Pense à « cuisine », de la même famille.'),
     S('u5-oce-305', 3, T, 'La', 'traver…ée', 'traversée', 'vers l\'île dure une heure en bateau.', 'Après la consonne r, un seul s suffit pour faire « s » : traver-sée, comme dans « la course ».'),
-    S('u5-oce-306', 3, T, 'Sous l\'eau, les plongeurs nagent en', 'silen…e', 'silence', '.', 'Le c fait « s » devant e : silen-ce. C\'est la même fin que dans « la patience ».'),
-    S('u5-oce-307', 3, T, 'Avec son', 'pin…eau', 'pinceau', ', Zoé peint un phare rouge et blanc.', 'Le c fait « s » devant e : pin-ceau. Pas de cédille ici, car la lettre qui suit est un e.'),
-    S('u5-oce-308', 3, T, 'Une', 'espè…e', 'espèce', 'rare de tortue vit dans cette baie.', 'Le c fait « s » devant e : espè-ce. C\'est un mot à mémoriser, comme « une pièce ».'),
+    S('u5-oce-306', 3, T, 'Le long du récif, les plongeurs', 'avan…aient', 'avançaient', 'sans bruit derrière leur moniteur.', 'Devant a, le c de « avancer » ferait « k » : il faut une cédille pour garder le son « s ». Ils avançaient.'),
+    S('u5-oce-307', 3, T, 'Du haut de sa passerelle, le capitaine', 'annon…ait', 'annonçait', 'l\'arrivée prochaine au port.', 'Devant a, le c de « annoncer » ferait « k » : on ajoute une cédille. Il annonçait, comme « je commençais ».'),
+    S('u5-oce-308', 3, T, 'Sur le pont, le jeune', 'mou…aillon', 'moussaillon', 'enroule soigneusement les cordages.', 'On entend « s » entre ou et ai : il faut deux s. Le moussaillon est un jeune apprenti marin.'),
     S('u5-oce-309', 3, T, 'Le', 'ma…on', 'maçon', 'répare le mur du vieux phare.', 'Devant o, il faut une cédille pour que le c fasse « s ». Sans elle, on lirait « makon ».'),
-    S('u5-oce-310', 3, T, 'Notre', 'voi…in', 'voisin', 'nous prête son bateau pour la journée.', 'Entre oi et in, on entend « z » : un seul s suffit, comme dans « raisin ».'),
+    S('u5-oce-310', 3, T, 'Au petit matin, la mer redevient calme et', 'pai…ible', 'paisible', 'au fond de la crique.', 'Entre ai et i, on entend « z » : un seul s suffit. Pense à « la paix » et « apaiser », de la même famille.'),
 
     // Palier 4 : pièges (cousin / coussin, désert / dessert, parasol) et cédilles
     S('u5-oce-401', 4, T, 'Mon', 'cou…in', 'cousin', 'Hugo m\'apprend à nager avec un tuba.', 'Piège ! On entend « z » : un seul s. Avec deux s, ce serait un « coussin », le petit oreiller.'),
@@ -50,10 +50,10 @@
     S('u5-oce-404', 4, T, 'Au lever du soleil, la plage est encore', 'dé…erte', 'déserte', '.', 'Piège ! On entend « z » : un seul s, comme dans « désert ». Avec deux s, on penserait au « dessert ».'),
     S('u5-oce-405', 4, T, 'Les jeunes plongeurs', 're…oivent', 'reçoivent', 'leur premier diplôme.', 'Devant o, le c a besoin d\'une cédille pour faire « s » : ils reçoivent, comme « je reçois ».'),
     S('u5-oce-406', 4, T, 'Brest est un grand port', 'fran…ais', 'français', 'au bord de l\'océan.', 'Devant a, le c ferait « k » : la cédille lui garde le son « s ». Pense à « la France ».'),
-    S('u5-oce-407', 4, T, 'Le crabe avance d\'une', 'fa…on', 'façon', 'étonnante : de côté !', 'Devant o, le c ferait « k » : on ajoute une cédille. Sans elle, on lirait « fakon ».'),
+    S('u5-oce-407', 4, T, 'Du haut de la falaise, nous', 'aper…evons', 'apercevons', 'un phoque qui se dore au soleil.', 'Piège ! On écrit « il aperçoit » avec une cédille, mais devant e, le c fait déjà « s » : nous apercevons, sans cédille.'),
     S('u5-oce-408', 4, T, 'Pour se protéger du soleil, Papa plante un', 'para…ol', 'parasol', 'dans le sable.', 'Piège ! Dans « parasol », on entend « s » avec un seul s : c\'est un mot composé, à mémoriser, comme « tournesol ».'),
     S('u5-oce-409', 4, T, 'Après la baignade, Lou met deux', 'gla…ons', 'glaçons', 'dans sa limonade.', 'Pense à « glace » : devant o, il faut une cédille pour garder le son « s ». On écrit « glaçons ».'),
-    S('u5-oce-410', 4, T, 'Les dauphins nagent en', '…ercle', 'cercle', 'autour du bateau.', 'Piège ! Le son « s » du début s\'écrit avec un c, qui fait « s » devant e. C\'est un mot à mémoriser.')
+    S('u5-oce-410', 4, T, 'Une sirène qui chante sur un rocher, ce n\'est pas', 'vrai…emblable', 'vraisemblable', ', mais l\'histoire est belle.', 'Piège ! On entend « s » entre deux voyelles avec un seul s : c\'est « vrai » + « semblable », un mot composé, comme « parasol ».')
   ]);
 
   LettresBank.add('us-6', [
@@ -61,7 +61,7 @@
     G('u6-oce-101', 1, T, 'Une grande', 'va…e', 'vague', 'soulève le surfeur.', 'Devant e, le g deviendrait doux comme un j. Pour garder le son dur, on ajoute un u : va-gue.', ['vage', 'vaque', 'vagge']),
     G('u6-oce-102', 1, T, 'Les enfants courent sur la', 'pla…e', 'plage', 'jusqu\'à l\'eau.', 'Devant e, le g se prononce comme un j : pla-ge. La fin -age est très courante.', ['plaje', 'plague', 'plagge']),
     G('u6-oce-103', 1, T, 'Les', 'al…es', 'algues', 'vertes ondulent au fond de l\'eau.', 'On entend un g dur devant e : il faut un u entre les deux. Sans lui, on lirait « alje ».', ['alges', 'alques', 'alggues']),
-    G('u6-oce-104', 1, T, 'Le poisson remue sa', 'na…oire', 'nageoire', 'pour avancer.', 'Pour garder le g doux devant o, on glisse un e : nage-oire. Pense à « nager », de la même famille.', ['nagoire', 'najoire', 'naguoire']),
+    G('u6-oce-104', 1, T, 'Une', '…outte', 'goutte', 'd\'eau perle sur le masque.', 'Devant o, le g est toujours dur : gout-te. Pas besoin d\'ajouter un u devant a, o ou u.', ['guoutte', 'joutte', 'gheoutte']),
     G('u6-oce-105', 1, T, 'Le', '…ide', 'guide', 'de l\'aquarium nous montre les requins.', 'Devant i, le g deviendrait doux. Pour entendre un g dur, on ajoute un u : gui-de.', ['gide', 'ghide', 'jide']),
     G('u6-oce-106', 1, T, 'Une étoile de mer', 'rou…e', 'rouge', 'se repose sur un rocher.', 'Devant e, le g se prononce comme un j : rou-ge. Pas besoin d\'ajouter une autre lettre.', ['rouje', 'rougue', 'rougge']),
     G('u6-oce-107', 1, T, 'Un gros', 'nua…e', 'nuage', 'blanc passe au-dessus du phare.', 'Devant e, le g est doux comme un j : nua-ge. Comme « plage », il finit par -age.', ['nuaje', 'nuague', 'nuache']),
@@ -86,10 +86,10 @@
     G('u6-oce-302', 3, T, 'Sur le pont du bateau, nous', 'man…ons', 'mangeons', 'des crêpes au sucre.', 'Devant o, le g deviendrait dur. On glisse un e pour garder le son « j » de « manger ».'),
     G('u6-oce-303', 3, T, 'Les dauphins se parlent avec un', 'langa…e', 'langage', 'fait de sifflements.', 'Devant e, le g final est doux comme un j : langa-ge. Le premier g, devant a, reste dur.'),
     G('u6-oce-304', 3, T, 'Des', 'pi…ons', 'pigeons', 'picorent des miettes sur le quai.', 'Pour garder le g doux devant o, on glisse un e : pi-geon. Sans lui, on lirait « pigon ».'),
-    G('u6-oce-305', 3, T, 'Voir une baleine sauter est un moment', 'ma…ique', 'magique', '.', 'Devant i, le g est doux comme un j : ma-gique. Pense à « la magie », de la même famille.'),
+    G('u6-oce-305', 3, T, 'Dans le bassin, une', 'an…ille', 'anguille', 'se faufile entre les pierres moussues.', 'Devant i, il faut un u pour garder le g dur : an-guille. Sans lui, on lirait « anjille ».'),
     G('u6-oce-306', 3, T, 'Après la nage, Hugo boit une', 'gor…ée', 'gorgée', 'd\'eau.', 'Devant é, le second g est doux comme un j : gor-gée. Le premier, devant o, reste dur.'),
     G('u6-oce-307', 3, T, 'Le matelot charge les', 'baga…es', 'bagages', 'sur le bateau.', 'Devant e, le g se prononce comme un j : baga-ges. Le premier g, devant a, reste dur.'),
-    G('u6-oce-308', 3, T, 'La soigneuse est très', '…entille', 'gentille', 'avec le petit phoque.', 'Devant e, le g est doux comme un j : gen-tille. C\'est un mot à mémoriser, avec un g.'),
+    G('u6-oce-308', 3, T, 'Poussé par la houle, le voilier se met doucement à', 'tan…er', 'tanguer', '.', 'On entend un g dur devant e : il faut un u, même si on ne l\'entend pas. Sans lui, on lirait « tanjer ».'),
     G('u6-oce-309', 3, T, 'Le capitaine tient le', '…ouvernail', 'gouvernail', 'pour guider son bateau.', 'Devant o, le g est toujours dur : gou-vernail. Pas besoin de u devant a, o ou u.'),
     G('u6-oce-310', 3, T, 'Le voilier', 'navi…e', 'navigue', 'tranquillement vers le phare.', 'On entend un g dur devant e : il faut un u, même si on ne l\'entend pas. Sinon, on lirait « navije ».'),
 
@@ -116,7 +116,7 @@
     K('u7-oce-106', 1, T, 'En', '…iver', 'hiver', ', les vagues sont plus hautes sur la côte.', 'Le h du début ne s\'entend pas, mais il est là : on dit « l\'hiver ». C\'est un mot à mémoriser.', ['iver', 'hivert', 'hyver']),
     K('u7-oce-107', 1, T, 'La', '…orale', 'chorale', 'de l\'école chante une chanson de marins.', 'Dans ce mot savant, ch se prononce « k ». Pense à « choriste », de la même famille.', ['corale', 'khorale', 'quorale']),
     K('u7-oce-108', 1, T, 'Le soleil se couche lentement à l\'', '…orizon', 'horizon', '.', 'Le h du début ne se prononce pas : on dit « l\'horizon ». Pense à « horizontal », de la même famille.', ['orizon', 'horison', 'aurizon']),
-    K('u7-oce-109', 1, T, 'Les rameurs suivent tous le même', 'r…me', 'rythme', 'pour avancer vite.', 'Ce mot vient du grec : y se prononce « i » et th « t ». Pense à « rythmique », de la même famille.', ['ritme', 'rytme', 'rhytme']),
+    K('u7-oce-109', 1, T, 'Papa ouvre une', '…uître', 'huître', 'pour le repas.', 'Le h du début ne s\'entend pas, mais il est là : on dit « l\'huître ». C\'est un mot à mémoriser.', ['uître', 'huîttre', 'ouître']),
     K('u7-oce-110', 1, T, 'Après la baignade, Papa boit un', '…é', 'thé', 'bien chaud.', 'Dans « thé », le son « t » s\'écrit th. Pense à « théière », de la même famille.', ['té', 'thée', 'tée']),
 
     // Palier 2 : saisie, h muet et lettres grecques
@@ -138,9 +138,9 @@
     K('u7-oce-304', 3, T, 'La bouteille du plongeur a la forme d\'un', 'c…lindre', 'cylindre', '.', 'Ce mot vient du grec : y se prononce « i ». Pense à « cylindrique », de la même famille.'),
     K('u7-oce-305', 3, T, 'Les enfants jouent une pièce de', '…éâtre', 'théâtre', 'sur les pirates.', 'Ce mot savant commence par th, qui se prononce « t ». Pense à « théâtral », de la même famille.'),
     K('u7-oce-306', 3, T, 'Le moniteur montre la', 'te…nique', 'technique', 'pour nager avec des palmes.', 'Dans ce mot savant, ch se prononce « k ». Pense à « technicien », de la même famille.'),
-    K('u7-oce-307', 3, T, 'Le', '…ème', 'thème', 'de notre exposé, ce sont les tortues marines.', 'Ce mot vient du grec : th se prononce « t ». Pense à « thématique », de la même famille.'),
+    K('u7-oce-307', 3, T, 'Dans la', 'm…ologie', 'mythologie', 'grecque, Poséidon est le dieu de la mer.', 'Ce mot vient du grec : y se prononce « i » et th « t ». Pense à « mythe », de la même famille.'),
     K('u7-oce-308', 3, T, 'Une', 'ar…éologue', 'archéologue', 'étudie une vieille épave au fond de la mer.', 'Dans ce mot savant, ch se prononce « k ». Pense à « archéologie », de la même famille.'),
-    K('u7-oce-309', 3, T, 'Notre', '…ôtel', 'hôtel', 'se trouve juste en face de la plage.', 'Le h du début ne s\'entend pas : on dit « l\'hôtel ». Pense à « hôtelier », de la même famille.'),
+    K('u7-oce-309', 3, T, 'Un', '…dravion', 'hydravion', 'se pose en douceur sur l\'eau du lagon.', 'Ce mot savant commence par « hydro », l\'eau en grec : un h muet, puis un y qui se prononce « i ».'),
     K('u7-oce-310', 3, T, 'Le', 'c…cle', 'cycle', 'de l\'eau commence quand l\'eau des océans s\'évapore.', 'Ce mot vient du grec : y se prononce « i ». Pense à « cycliste » ou « bicyclette », de la même famille.'),
 
     // Palier 4 : pièges (h caché au milieu du mot, th inattendu)
@@ -152,7 +152,7 @@
     K('u7-oce-406', 4, T, 'Le moniteur de plongée est très', 'sympa…ique', 'sympathique', '.', 'Piège ! Ce mot savant cache un th au milieu, qui se prononce « t ». Pense à « la sympathie ».'),
     K('u7-oce-407', 4, T, 'Les enfants accueillent le bateau des pêcheurs avec', 'en…ousiasme', 'enthousiasme', '.', 'Piège ! Ce mot savant cache un th, qui se prononce « t » : en-thou-siasme. C\'est à mémoriser.'),
     K('u7-oce-408', 4, T, 'La navigatrice gagne un', 'tro…ée', 'trophée', 'pour sa course à la voile.', 'Piège ! Ce nom masculin vient du grec : le son « f » s\'écrit ph, comme dans « dauphin ». C\'est à mémoriser.'),
-    K('u7-oce-409', 4, T, 'Les enfants sont', '…eureux', 'heureux', 'de voir les baleines.', 'Piège ! On n\'entend pas le h du début, mais il est là, comme dans « bonheur ». C\'est un mot à mémoriser.'),
+    K('u7-oce-409', 4, T, 'Les baleines se nourrissent de plancton, et le', '…toplancton', 'phytoplancton', 'produit une grande partie de l\'oxygène que nous respirons.', 'Piège ! Deux lettres grecques se suivent : ph pour « f » et y pour « i ». « Phyto » veut dire plante en grec.'),
     K('u7-oce-410', 4, T, 'Le capitaine a une', 'mé…ode', 'méthode', 'pour faire un nœud solide.', 'Piège ! Ce mot savant cache un th, qui se prononce « t ». Pense à « méthodique », de la même famille.')
   ]);
 
@@ -191,7 +191,7 @@
     N('u8-oce-307', 3, T, 'Le stage de plongée en', 'immer…ion', 'immersion', 'commence demain matin.', 'Après la lettre r, on écrit souvent -sion, comme dans « une version » ou « une excursion ».'),
     N('u8-oce-308', 3, T, 'Ce voyage en mer est une belle', 'occa…ion', 'occasion', 'de voir des dauphins.', 'On entend « zion » : c\'est -sion avec un seul s, comme dans « décision ».'),
     N('u8-oce-309', 3, T, 'Les marins chargent des', 'provi…ions', 'provisions', 'pour la longue traversée.', 'On entend « zion » : un seul s, comme dans « télévision ». Au pluriel, on ajoute un s.'),
-    N('u8-oce-310', 3, T, 'La', 'sta…ion', 'station', 'de recherche se trouve sur une petite île.', 'Pense à « stationner », avec un t : on écrit -tion, la fin la plus fréquente.'),
+    N('u8-oce-310', 3, T, 'Les plongeurs remontent lentement, sans aucune', 'précipita…ion', 'précipitation', ', pour protéger leurs oreilles.', 'Pense à « se précipiter », avec un t : on écrit -tion, la fin la plus fréquente.'),
 
     // Palier 4 : pièges (noms courants en -ssion, -sion après n et r)
     N('u8-oce-401', 4, T, 'Hugo a une vraie', 'pa…ion', 'passion', 'pour les bateaux à voile.', 'Piège ! Pas de verbe en -mettre ici, mais « passion » prend -ssion. C\'est un nom très courant à retenir.'),
@@ -203,6 +203,6 @@
     N('u8-oce-407', 4, T, 'Les', 'dimen…ions', 'dimensions', 'de la baleine bleue sont étonnantes.', 'Piège ! Ici, c\'est -sion avec un seul s, comme dans « une pension », et non -tion. C\'est à mémoriser.'),
     N('u8-oce-408', 4, T, 'Sous l\'eau, le poisson plat donne l\'', 'illu…ion', 'illusion', 'd\'être un caillou.', 'On entend « zion » : c\'est -sion avec un seul s, comme dans « décision ». Attention aux deux l.'),
     N('u8-oce-409', 4, T, 'Sur le bateau, Inès joue des', 'percu…ions', 'percussions', 'pour les passagers.', 'Piège ! « Percuter » a un t, mais le nom prend -ssion. C\'est un mot à mémoriser.'),
-    N('u8-oce-410', 4, T, 'En', 'conclu…ion', 'conclusion', ', les océans sont pleins de merveilles.', 'On entend « zion » : c\'est -sion avec un seul s. Pense au verbe « conclure », sans t.')
+    N('u8-oce-410', 4, T, 'Après une longue', 'réfle…ion', 'réflexion', ', la capitaine décide de contourner l\'île par le nord.', 'Piège ! Ici, ni -tion ni -sion : le son « ksion » s\'écrit -xion, comme dans « connexion ». C\'est un mot à mémoriser.')
   ]);
 })();

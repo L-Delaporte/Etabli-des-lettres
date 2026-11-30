@@ -47,8 +47,8 @@
     Q('c9-spo-302', 3, T, 'Le jour du marathon, je me sentais prêt, car je m\'', B, 'étais', 'entraîné pendant six mois.', '« S\'entraîner » est un verbe en « se » : il prend être. L\'entraînement a eu lieu avant le marathon : je m\'étais entraîné.'),
     Q('c9-spo-303', 3, T, 'Les judokas, qui', B, 'avaient', 'salué leur professeur, attendaient le début du combat.', 'Le salut a eu lieu avant l\'attente : plus-que-parfait. « Qui » remplace « les judokas » : « saluer » prend avoir, ils avaient.'),
     Q('c9-spo-304', 3, T, 'Lorsque leurs parents sont arrivés à la gare, Inès et Chloé', B, 'étaient', 'déjà descendues du train.', 'Elles sont descendues avant l\'arrivée des parents. « Descendre » sans complément direct prend être : elles étaient descendues.'),
-    Q('c9-spo-305', 3, T, 'Toute l\'équipe souriait : quelques minutes plus tôt, nous', B, 'avions', 'gagné la finale.', '« Quelques minutes plus tôt » : action passée avant une autre, c\'est le plus-que-parfait. « Gagner » prend avoir : nous avions.'),
-    Q('c9-spo-306', 3, T, 'Vous étiez épuisés mais heureux : vous', B, 'aviez', 'grimpé jusqu\'au sommet de la voie.', 'Vous avez grimpé avant d\'être épuisés : plus-que-parfait. « Grimper » prend avoir, à l\'imparfait avec « vous » : aviez.'),
+    Q('c9-spo-305', 3, T, 'Toute l\'équipe souriait : quelques minutes plus tôt, Léa et moi', B, 'avions', 'gagné la finale du double.', '« Léa et moi », c\'est « nous » : à l\'imparfait, avions. « Gagner » prend avoir, et la victoire précède les sourires : plus-que-parfait.'),
+    Q('c9-spo-306', 3, T, 'Ton amie et toi', B, 'aviez', 'grimpé jusqu\'au sommet de la voie, et vous étiez épuisés mais heureux.', '« Ton amie et toi », c\'est « vous » : aviez. « Grimper » prend avoir ; l\'escalade précède la fatigue : plus-que-parfait.'),
     Q('c9-spo-307', 3, T, 'Le vélo de Hugo roulait sans bruit, car son père', B, 'avait', 'nettoyé la chaîne la veille.', '« La veille » : le nettoyage a eu lieu avant, c\'est le plus-que-parfait. Le sujet est « son père » : il avait nettoyé.'),
     Q('c9-spo-308', 3, T, 'Quand la sirène a retenti, tu t\'', B, 'étais', 'déjà placé sur le plot de départ.', '« Se placer » est un verbe en « se » : il prend être. « Déjà » montre une action faite avant la sirène : tu t\'étais placé.'),
     Q('c9-spo-309', 3, T, 'La skieuse, qui', B, 'était', 'partie la première, attendait ses amis en bas de la piste.', 'Elle est partie avant d\'attendre ses amis : plus-que-parfait. « Partir » prend être, et « partie » s\'accorde : elle était.'),
@@ -64,7 +64,7 @@
     Q('c9-spo-407', 4, T, 'Lorsque les supporters sont arrivés, l\'équipe de basket', B, 'était', 'déjà entrée dans le gymnase.', '« L\'équipe » est un seul groupe : elle, au singulier. « Entrer » prend être, donc elle était entrée, avant les supporters.'),
     Q('c9-spo-408', 4, T, 'Tu souriais sur le podium, toi qui', B, 'avais', 'tant progressé pendant la saison.', 'Après « toi qui », le verbe se conjugue avec « tu » : tu avais. Les progrès ont eu lieu avant le podium : plus-que-parfait.'),
     Q('c9-spo-409', 4, T, 'Quand le moniteur est arrivé, vous vous', B, 'étiez', 'déjà équipés de vos skis.', '« S\'équiper » est un verbe en « se » : il prend être. « Déjà » montre l\'action faite avant l\'arrivée du moniteur : vous vous étiez.'),
-    Q('c9-spo-410', 4, T, 'Le matin du tournoi, les parents ont découvert que les judokas', B, 'avaient', 'rangé le dojo la veille.', '« La veille » : le rangement a eu lieu avant la découverte. « Ranger » prend avoir ; le sujet est « les judokas » : avaient.')
+    Q('c9-spo-410', 4, T, 'Quand le tournoi a commencé, les judokas', B, 'avaient', 'monté les tapis au premier étage du gymnase.', '« Monter » suivi d\'un complément direct (les tapis) prend avoir : ils avaient monté. Sans complément, on dirait « ils étaient montés ».')
   ]);
 
   LettresBank.add('conj-10', [
@@ -95,7 +95,7 @@
     // Palier 3 : saisie, autres déclencheurs et verbes variés
     J('c10-spo-301', 3, T, 'Il est important que vous', 'boire', 'buviez', 'de l\'eau pendant le match.', 'Après « il est important que », on emploie le subjonctif. « Boire » fait « buv- » avec « vous », puis -iez : que vous buviez.'),
     J('c10-spo-302', 3, T, 'Pour que le ballon', 'rebondir', 'rebondisse', 'bien, il faut le gonfler.', 'Après « pour que », c\'est le subjonctif. « Rebondir » se conjugue comme « finir » : qu\'il rebondisse.'),
-    J('c10-spo-303', 3, T, 'L\'entraîneur souhaite que nous', 'arriver', 'arrivions', 'au gymnase dix minutes en avance.', 'Après « souhaite que », on emploie le subjonctif. Avec « nous », la terminaison est -ions : que nous arrivions.'),
+    J('c10-spo-303', 3, T, 'Il est juste que les vainqueurs du tournoi', 'recevoir', 'reçoivent', 'une médaille.', 'Après « il est juste que », on emploie le subjonctif. « Recevoir » fait « reçoiv- » avec « ils », avec une cédille : qu\'ils reçoivent.'),
     J('c10-spo-304', 3, T, 'Il faut que les cyclistes', 'savoir', 'sachent', 'réparer une crevaison.', 'Après « il faut que », c\'est le subjonctif. « Savoir » devient « sach- » : qu\'ils sachent, avec -ent.'),
     J('c10-spo-305', 3, T, 'Je voudrais que tu', 'faire', 'fasses', 'partie de notre équipe de football.', 'Après « je voudrais que », on emploie le subjonctif. « Faire » devient « fass- » : que tu fasses, avec -es.'),
     J('c10-spo-306', 3, T, 'Il faut que vous', 'tenir', 'teniez', 'la corde à deux mains pendant l\'escalade.', 'Après « il faut que », c\'est le subjonctif. Avec « vous », le radical est « ten- », puis -iez : que vous teniez.'),
@@ -110,7 +110,7 @@
     J('c10-spo-403', 4, T, 'Avant que nous', 'aller', 'allions', 'à la piscine, papa vérifie nos sacs.', 'Après « avant que », on emploie le subjonctif. « Aller » avec « nous » : que nous allions, avec -ions.'),
     J('c10-spo-404', 4, T, 'L\'entraîneuse veut que vous', 'faire', 'fassiez', 'des étirements après la course.', 'Après « veut que », c\'est le subjonctif. « Faire » devient « fass- », et avec « vous », -iez : que vous fassiez.'),
     J('c10-spo-405', 4, T, 'Bien qu\'il', 'pleuvoir', 'pleuve', 'un peu, le match de football continue.', 'Après « bien que », on met le subjonctif. « Pleuvoir » fait « pleuv- » : qu\'il pleuve, avec -e.'),
-    J('c10-spo-406', 4, T, 'Avant que vous', 'partir', 'partiez', 'en randonnée à vélo, vérifiez vos freins.', 'Après « avant que », c\'est le subjonctif. Avec « vous », la terminaison est -iez : que vous partiez.'),
+    J('c10-spo-406', 4, T, 'Pour que vous', 'croire', 'croyiez', 'en vos chances, le coach vous rappelle vos progrès.', 'Après « pour que », c\'est le subjonctif. Avec « vous », on garde le y de « croy- » et on ajoute -iez : que vous croyiez, avec y puis i.'),
     J('c10-spo-407', 4, T, 'Il faut que nous', 'savoir', 'sachions', 'nager cinquante mètres pour le stage de voile.', 'Après « il faut que », on emploie le subjonctif. « Savoir » devient « sach- », et avec « nous », -ions : sachions.'),
     J('c10-spo-408', 4, T, 'Bien que nous', 'avoir', 'ayons', 'peu de temps, nous nous entraînons chaque soir.', 'Après « bien que », c\'est le subjonctif. « Avoir » avec « nous » : que nous ayons, avec un y et sans i.'),
     J('c10-spo-409', 4, T, 'Le capitaine attend que vous', 'venir', 'veniez', 'sur le terrain pour la photo d\'équipe.', 'Après « attend que », on emploie le subjonctif. Avec « vous », le radical est « ven- », puis -iez : que vous veniez.'),
@@ -176,9 +176,9 @@
     C('c12-spo-105', 1, T, 'Hier, notre équipe a', 'battre', 'battu', 'son propre record au relais.', '« Hier » et l\'auxiliaire « a » : passé composé. Le participe de « battre » finit par -u, sans accord après avoir : battu.', ['battue', 'battut', 'battre']),
     D('c12-spo-106', 1, T, 'Si j\'avais des skis, je', 'descendre', 'descendrais', 'la piste bleue avec toi.', '« Si j\'avais » appelle le conditionnel. Avec « je », la terminaison est -rais : je descendrais.', ['descendrai', 'descends', 'descendrait']),
     O('c12-spo-107', 1, T, '', 'mettre', 'Mets', 'ton casque avant de monter sur ton vélo !', 'On parle à une personne (« ton casque ») : impératif avec « tu ». « Mettre » n\'est pas en -er, il garde son s : mets.', ['Met', 'Mettes', 'Mettons']),
-    S('c12-spo-108', 1, T, 'Soudain, le gardien', 'plonger', 'plongea', 'et arrêta le penalty.', '« Soudain » et « arrêta » racontent une action brève : passé simple. Avec « il », -a, avec un e après le g : plongea.', ['plongeat', 'plongeait', 'plongé']),
+    S('c12-spo-108', 1, T, 'Soudain, le gardien', 'sauter', 'sauta', 'et arrêta le penalty.', '« Soudain » et « arrêta » racontent une action brève : passé simple. Avec « il », un verbe en -er se termine par -a : sauta.', ['sautat', 'sautait', 'sauté']),
     R('c12-spo-109', 1, T, 'Quand la course a commencé, les coureurs', B, 'avaient', 'attaché leur dossard.', 'Les dossards ont été attachés avant le départ : plus-que-parfait. « Attacher » prend avoir, avec « ils » : avaient.', ['étaient', 'étais', 'avait']),
-    U('c12-spo-110', 1, T, 'Il faut que tu', 'boire', 'boives', 'beaucoup d\'eau pendant la course.', 'Après « il faut que », on emploie le subjonctif. « Boire » fait « boiv- » : que tu boives, avec -es.', ['bois', 'boiras', 'boive']),
+    U('c12-spo-110', 1, T, 'Il faut que tu', 'manger', 'manges', 'avant le match de tennis.', 'Après « il faut que », on emploie le subjonctif. Avec « tu », la terminaison est -es : que tu manges.', ['mangeras', 'mangeais', 'mange']),
 
     // Palier 2 : saisie
     N('c12-spo-201', 2, T, 'Les nageurs se réchauffent en', 'marcher', 'marchant', 'autour du bassin.', 'Après « en », c\'est un gérondif : le participe présent est invariable et se termine par -ant : en marchant.'),
@@ -201,14 +201,14 @@
     P('c12-spo-306', 3, T, 'En ce moment, les grimpeurs', 'atteindre', 'atteignent', 'le sommet de la falaise.', '« En ce moment » indique le présent. « Atteindre » fait « atteign- » au pluriel, et avec « ils », -ent.'),
     C('c12-spo-307', 3, T, 'Hier après-midi, les skieuses sont', 'descendre', 'descendues', 'jusqu\'au village.', 'Avec l\'auxiliaire être, le participe s\'accorde avec le sujet : « les skieuses », féminin pluriel, donc -ues.'),
     N('c12-spo-308', 3, T, 'Nous avons fait une randonnée à vélo', 'épuiser', 'épuisante', 'mais magnifique.', '« Épuisante » décrit la randonnée, comme « magnifique » : c\'est un adjectif, accordé au féminin singulier.'),
-    E('c12-spo-309', 3, T, 'Au basket, vous', 'dribbler', 'dribblez', 'beaucoup mieux depuis la rentrée.', 'Avec « vous », au présent, c\'est -ez. Remplace par « vous prenez » : ça marche, donc dribblez.'),
+    E('c12-spo-309', 3, T, 'Au basket, ton frère et toi', 'dribbler', 'dribblez', 'beaucoup mieux depuis la rentrée.', '« Ton frère et toi », c\'est « vous » : au présent, -ez. Remplace par « vous prenez » : ça marche, donc dribblez.'),
     O('c12-spo-310', 3, T, '', 'être', 'Soyez', 'attentifs aux consignes du maître-nageur, les enfants !', 'On parle aux enfants : impératif avec « vous ». « Être » est irrégulier : sois, soyons, soyez.'),
 
     // Palier 4 : saisie, pièges
     U('c12-spo-401', 4, T, 'Bien que nous', 'être', 'soyons', 'fatigués, nous finirons la course.', 'Après « bien que », c\'est le subjonctif. « Être » avec « nous » : que nous soyons, avec un y et sans i.'),
     R('c12-spo-402', 4, T, 'Quand le gong a retenti, les judokas s\'', B, 'étaient', 'déjà salués au centre du tapis.', '« Se saluer » est un verbe en « se » : il prend être. Le salut précède le gong : ils s\'étaient salués.'),
     S('c12-spo-403', 4, T, 'Ce jour-là, le champion', 'venir', 'vint', 'saluer ses supporters, puis il repartit.', '« Ce jour-là » et « repartit » : récit au passé simple. « Venir » fait -int avec « il » : il vint.'),
-    D('c12-spo-404', 4, T, 'Si tu m\'invitais, je', 'venir', 'viendrais', 'volontiers à ton match de basket.', '« Si tu m\'invitais » appelle le conditionnel. Avec « je », la terminaison est -rais, avec un s : je viendrais.'),
+    D('c12-spo-404', 4, T, 'Mon frère m\'avait promis qu\'il', 'courir', 'courrait', 'avec moi le lendemain matin.', 'Après « avait promis », le futur vu du passé se met au conditionnel. « Courir » prend deux r : il courrait (« il courait » est l\'imparfait).'),
     F('c12-spo-405', 4, T, 'Quand tu viendras au stade, je te', 'montrer', 'montrerai', 'ma nouvelle médaille, c\'est promis.', '« Quand tu viendras » et « c\'est promis » : futur certain. Avec « je », -rai sans s : je montrerai.'),
     O('c12-spo-406', 4, T, 'Ces compotes sont délicieuses après l\'effort :', 'goûter', 'goûtes', '-en une, Léo !', 'Devant « en », un verbe en -er prend un s pour la liaison : goûtes-en. Sans « en », on écrit « goûte ».'),
     N('c12-spo-407', 4, T, 'Pour nous motiver, le coach a trouvé un argument', 'convaincre', 'convaincant', '.', '« Convaincant » décrit l\'argument : c\'est un adjectif, écrit avec c (et non qu), au masculin singulier.'),

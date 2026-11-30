@@ -17,15 +17,15 @@
     E('a5-mys-107', 1, T, 'La solution de l\'énigme est', 'venir', 'venue', 'd\'une élève de CM2.', 'Le sujet est « la solution », féminin singulier : avec « être », le participe de « venir » prend un e, venue.', ['venu', 'venues', 'venir']),
     E('a5-mys-108', 1, T, 'Le chat disparu est', 'revenir', 'revenu', 'tout seul à la maison ce matin.', 'Le sujet « le chat disparu » est masculin singulier : avec « être », le participe s\'écrit « revenu ».', ['revenue', 'revenus', 'revenir']),
     E('a5-mys-109', 1, T, 'Les deux sœurs sont', 'descendre', 'descendues', 'à la cave pour suivre le jeu de piste.', 'Le sujet « les deux sœurs » est féminin pluriel : avec « être », le participe prend -es, descendues.', ['descendu', 'descendus', 'descendre']),
-    E('a5-mys-110', 1, T, 'Les filles de l\'équipe rouge sont', 'partir', 'parties', 'les premières sur la piste.', 'Qui est-ce qui est parti ? « Les filles », féminin pluriel : avec « être », on ajoute -es au participe, parties.', ['parti', 'partis', 'partir']),
+    E('a5-mys-110', 1, T, 'Les filles sont', 'partir', 'parties', 'les premières sur la piste.', 'Qui est-ce qui est parti ? « Les filles », féminin pluriel : avec « être », on ajoute -es au participe, parties.', ['parti', 'partis', 'partir']),
 
     // Palier 2 : saisie, sujet clair, verbes de mouvement et d'état
     E('a5-mys-201', 2, T, 'Hier, Capucine est', 'aller', 'allée', 'à la mairie pour un grand jeu de piste.', 'Le sujet « Capucine » est une fille, féminin singulier : avec « être », le participe prend un e, allée.'),
-    E('a5-mys-202', 2, T, 'Les loupes sont', 'rester', 'restées', 'sur la table du détective toute la nuit.', 'Le sujet « les loupes » est féminin pluriel : avec « être », le participe prend -es, restées.'),
+    E('a5-mys-202', 2, T, 'Toute la nuit, les loupes de la détective sont', 'rester', 'restées', 'sur la table du bureau.', 'Qui est-ce qui est resté ? « Les loupes » (de la détective), féminin pluriel : avec « être », on écrit restées.'),
     E('a5-mys-203', 2, T, 'Le détective Hugo est', 'retourner', 'retourné', 'sur les lieux de l\'énigme.', 'Le sujet « le détective Hugo » est masculin singulier : avec « être », le participe reste « retourné ».'),
     E('a5-mys-204', 2, T, 'La petite boîte à secrets est', 'tomber', 'tombée', 'du haut de l\'étagère.', 'Qui est-ce qui est tombé ? « La petite boîte », féminin singulier : avec « être », on ajoute un e, tombée.'),
-    E('a5-mys-205', 2, T, 'Les enquêteurs sont', 'entrer', 'entrés', 'sans bruit dans la salle des archives.', 'Le sujet « les enquêteurs » est masculin pluriel : avec « être », le participe prend un s, entrés.'),
-    E('a5-mys-206', 2, T, 'Mes deux amies sont', 'venir', 'venues', 'm\'aider à déchiffrer le code secret.', 'Le sujet « mes deux amies » est féminin pluriel : avec « être », le participe de « venir » devient venues.'),
+    E('a5-mys-205', 2, T, 'Sans faire de bruit, les jeunes enquêteurs sont', 'entrer', 'entrés', 'dans la salle des archives.', 'Le sujet « les jeunes enquêteurs » est masculin pluriel : avec « être », le participe prend un s, entrés.'),
+    E('a5-mys-206', 2, T, 'Mes deux amies d\'enfance sont', 'venir', 'venues', 'm\'aider à déchiffrer le code secret.', 'Le chef du sujet est « mes deux amies », féminin pluriel : avec « être », le participe de « venir » devient venues.'),
     E('a5-mys-207', 2, T, 'Le mystère du collier est', 'devenir', 'devenu', 'le sujet préféré de toute la classe.', 'Le chef est « le mystère », masculin singulier : avec « être », le participe reste « devenu », sans e ni s.'),
     E('a5-mys-208', 2, T, 'Ce matin, Inès est', 'partir', 'partie', 'à la recherche du trésor caché.', 'Qui est-ce qui est parti ? « Inès », une fille, féminin singulier : avec « être », le participe prend un e.'),
     E('a5-mys-209', 2, T, 'Les cartes au trésor sont', 'arriver', 'arrivées', 'par la poste dans une enveloppe dorée.', 'Le sujet « les cartes au trésor » est féminin pluriel : avec « être », le participe prend -es, arrivées.'),
@@ -40,7 +40,7 @@
     E('a5-mys-306', 3, T, 'La bande des quatre enquêteurs est', 'partir', 'partie', 'tôt sur la piste du trésor.', 'Le chef du sujet est « la bande », féminin singulier, pas « enquêteurs » : avec « être », on écrit partie.'),
     E('a5-mys-307', 3, T, 'Nous sommes', 'sortir', 'sortis', ', Tom et moi, avec une loupe et un carnet.', '« Nous », c\'est Tom et moi : avec un garçon dans le groupe, on accorde au masculin pluriel, sortis.'),
     E('a5-mys-308', 3, T, 'Les invitations au jeu de piste sont', 'parvenir', 'parvenues', 'à toute la classe.', 'Le chef du sujet est « les invitations », féminin pluriel : avec « être », le participe devient parvenues.'),
-    E('a5-mys-309', 3, T, 'Elles sont', 'revenir', 'revenues', 'du parc avec trois nouveaux indices.', 'Le sujet « elles » est féminin pluriel : avec « être », le participe de « revenir » prend -es, revenues.'),
+    E('a5-mys-309', 3, T, 'Après une longue promenade, elles sont enfin', 'revenir', 'revenues', 'du parc avec trois nouveaux indices.', 'Le sujet « elles » est féminin pluriel. « Enfin » se glisse entre « sont » et le participe, mais on accorde : revenues.'),
     E('a5-mys-310', 3, T, 'Grâce à ce jeu, mes deux cousines sont', 'devenir', 'devenues', 'expertes en codes secrets.', 'Le sujet « mes deux cousines » est féminin pluriel : avec « être », on ajoute -es au participe, devenues.'),
 
     // Palier 4 : saisie, pièges (inversion, masculin et féminin, « qui », complément trompeur, vous de politesse)
@@ -96,12 +96,12 @@
     // Palier 4 : saisie, accord avec la réponse placée avant, dans des phrases trompeuses
     H('a6-mys-401', 4, T, 'Les énigmes que Lina nous a', 'proposer', 'proposées', 'étaient très drôles.', '« Nous » ne répond pas à « quoi ? ». Lina a proposé quoi ? « que », c\'est-à-dire « les énigmes » : proposées.'),
     H('a6-mys-402', 4, T, 'Le carnet des enquêtrices, Hugo l\'a', 'oublier', 'oublié', 'sur un banc du parc.', 'Hugo a oublié quoi ? « l\' », qui remplace « le carnet », masculin singulier : le participe reste « oublié ».'),
-    H('a6-mys-403', 4, T, 'Cette vieille clé, je l\'ai', 'garder', 'gardée', 'précieusement dans ma boîte à trésors.', 'J\'ai gardé quoi ? « l\' », qui remplace « cette vieille clé », placé avant : accord au féminin, gardée.'),
+    H('a6-mys-403', 4, T, 'Combien d\'énigmes as-tu', 'résoudre', 'résolues', 'depuis le début du jeu de piste ?', 'Tu as résolu quoi ? « combien d\'énigmes », placé avant le verbe : accord au féminin pluriel, résolues.'),
     H('a6-mys-404', 4, T, 'Le stylo et la règle que la détective a', 'examiner', 'examinés', 'portent les mêmes empreintes.', '« Que » remplace un nom masculin et un nom féminin, placés avant : accord au masculin pluriel, examinés.'),
-    H('a6-mys-405', 4, T, 'Les mots de passe que Tom a', 'choisir', 'choisis', 'sont impossibles à deviner.', 'Tom a choisi quoi ? « que », c\'est-à-dire « les mots de passe », masculin pluriel, placé avant : choisis.'),
+    H('a6-mys-405', 4, T, 'Des indices, la détective en a', 'trouver', 'trouvé', 'trois sous le vieux tapis.', 'Piège : « en » est placé avant, mais il ne fait pas accorder le participe. Avec « avoir », on écrit trouvé.'),
     H('a6-mys-406', 4, T, 'Toutes ces devinettes, c\'est mon oncle qui les a', 'inventer', 'inventées', '.', 'Mon oncle a inventé quoi ? « les », qui remplace « ces devinettes », placé avant : accord au féminin pluriel.'),
     H('a6-mys-407', 4, T, 'La solution, personne ne l\'avait', 'deviner', 'devinée', 'avant Clara.', 'Personne n\'avait deviné quoi ? « l\' », qui remplace « la solution », placé avant : accord au féminin, devinée.'),
-    H('a6-mys-408', 4, T, 'Les deux statuettes, les enquêteurs les ont enfin', 'retrouver', 'retrouvées', 'dans le jardin.', 'Ils ont retrouvé quoi ? « les », qui remplace « les deux statuettes », placé avant : féminin pluriel.'),
+    H('a6-mys-408', 4, T, 'Les photos du vieux manoir que les enquêteurs ont', 'prendre', 'prises', 'sont un peu floues.', 'Ils ont pris quoi ? « que », c\'est-à-dire « les photos », et non « le manoir » : accord au féminin pluriel, prises.'),
     H('a6-mys-409', 4, T, 'Les messages codés que mes amis et moi avons', 'envoyer', 'envoyés', 'restent un mystère pour nos parents.', 'Nous avons envoyé quoi ? « que », c\'est-à-dire « les messages codés », placé avant : masculin pluriel.'),
     H('a6-mys-410', 4, T, 'Quelle énigme as-tu', 'préférer', 'préférée', 'pendant le jeu de piste ?', 'Tu as préféré quoi ? « quelle énigme », placée avant le verbe : accord au féminin singulier, préférée.')
   ]);
@@ -115,20 +115,20 @@
     K('a7-mys-105', 1, T, 'Les loupes du club ont des manches', 'marron', 'marron', 'en bois verni.', '« Marron » est d\'abord un fruit, la châtaigne : cette couleur vient d\'un nom et reste invariable.', ['marrons', 'marronnes', 'marronne']),
     K('a7-mys-106', 1, T, 'Une plume', 'violet', 'violette', 'dépasse du vieux livre de la bibliothèque.', '« Violet » s\'accorde avec « une plume », féminin singulier : il double son t et prend un e, violette.', ['violet', 'violets', 'violettes']),
     K('a7-mys-107', 1, T, 'Les indices sont rangés dans des boîtes', 'bleu', 'bleues', 'numérotées.', '« Bleu » est une couleur simple : elle s\'accorde avec « des boîtes », féminin pluriel, et prend -es.', ['bleu', 'bleus', 'bleue']),
-    K('a7-mys-108', 1, T, 'Les deux enquêteurs portent des imperméables', 'kaki', 'kaki', 'les jours de pluie.', '« Kaki » est d\'abord le nom d\'un fruit : cette couleur vient d\'un nom et ne prend pas de s.', ['kakis', 'kakies', 'kakie']),
-    K('a7-mys-109', 1, T, 'Le coffre du jeu de piste est décoré de boutons', 'or', 'or', 'qui brillent.', '« Or » est le nom d\'un métal : cette couleur vient d\'un nom et ne s\'accorde pas avec « des boutons ».', ['ors', 'ore', 'ores']),
+    K('a7-mys-108', 1, T, 'Les deux enquêteurs portent des imperméables', 'vert', 'verts', 'les jours de pluie.', '« Vert » est une couleur simple : elle s\'accorde avec « des imperméables », masculin pluriel, et prend un s.', ['vert', 'verte', 'vertes']),
+    K('a7-mys-109', 1, T, 'Le coffre du jeu de piste a des boutons', 'blanc', 'blancs', 'qui brillent.', '« Blanc » est une couleur simple : elle s\'accorde avec « des boutons », masculin pluriel, et prend un s.', ['blanc', 'blanche', 'blanches']),
     K('a7-mys-110', 1, T, 'Le hibou en peluche du club a de grandes ailes', 'brun', 'brunes', '.', '« Brun » est une couleur simple : elle s\'accorde avec « des ailes », féminin pluriel, et prend -es.', ['brun', 'bruns', 'brune']),
 
     // Palier 2 : saisie, couleurs simples
     K('a7-mys-201', 2, T, 'Les enquêtrices suivent des flèches', 'bleu', 'bleues', 'peintes sur les arbres du parc.', '« Bleu » est une couleur simple : elle s\'accorde avec « des flèches », féminin pluriel, et prend -es.'),
-    K('a7-mys-202', 2, T, 'Une voiture', 'blanc', 'blanche', 'est garée devant la maison aux volets clos.', '« Blanc » s\'accorde avec « une voiture », féminin singulier : au féminin, il devient « blanche ».'),
+    K('a7-mys-202', 2, T, 'Devant la maison aux volets clos, on aperçoit une camionnette', 'blanc', 'blanche', 'garée sous le tilleul.', '« Blanc » s\'accorde avec « une camionnette », féminin singulier : au féminin, il devient « blanche ».'),
     K('a7-mys-203', 2, T, 'Le message est caché sous une pierre', 'noir', 'noire', 'au bord du chemin.', '« Noir » est une couleur simple : elle s\'accorde avec « une pierre », féminin singulier, et prend un e.'),
     K('a7-mys-204', 2, T, 'Les deux détectives portent des écharpes', 'violet', 'violettes', 'pour se reconnaître.', '« Violet » s\'accorde avec « des écharpes », féminin pluriel : il double son t et prend -es, violettes.'),
     K('a7-mys-205', 2, T, 'L\'indice suivant est écrit à l\'encre', 'vert', 'verte', 'sur le mur de la cabane.', '« Vert » est une couleur simple : elle s\'accorde avec « l\'encre », féminin singulier, et prend un e.'),
     K('a7-mys-206', 2, T, 'Deux chatons', 'gris', 'gris', 'jouent avec la pelote disparue.', '« Gris » s\'accorde avec « deux chatons », masculin pluriel : il finit déjà par s, donc il ne change pas.'),
     K('a7-mys-207', 2, T, 'Mila découvre des empreintes', 'rouge', 'rouges', 'de peinture sur le carrelage.', '« Rouge » est une couleur simple : elle s\'accorde avec « des empreintes », féminin pluriel, et prend un s.'),
     K('a7-mys-208', 2, T, 'Les capes', 'jaune', 'jaunes', 'de l\'équipe des enquêteurs se voient de loin.', '« Jaune » est une couleur simple : elle s\'accorde avec « les capes », féminin pluriel, et prend un s.'),
-    K('a7-mys-209', 2, T, 'Sous le banc, Théo ramasse des gants', 'brun', 'bruns', 'oubliés.', '« Brun » est une couleur simple : elle s\'accorde avec « des gants », masculin pluriel, et prend un s.'),
+    K('a7-mys-209', 2, T, 'Sous le banc, Théo ramasse des gants de laine', 'brun', 'bruns', 'oubliés.', '« Brun » s\'accorde avec « des gants », masculin pluriel, et non avec « laine » : il prend un s, bruns.'),
     K('a7-mys-210', 2, T, 'Les cartes du jeu portent des chiffres', 'blanc', 'blancs', 'sur un fond sombre.', '« Blanc » s\'accorde avec « des chiffres », masculin pluriel : il prend simplement un s, blancs.'),
 
     // Palier 3 : saisie, couleurs venant d'un nom (invariables) et rose, mauve, fauve, écarlate (qui s'accordent)
@@ -149,9 +149,9 @@
     K('a7-mys-403', 4, T, 'Les flèches', 'rouge vif', 'rouge vif', 'mènent tout droit au trésor caché.', '« Rouge vif » est une couleur composée de deux mots : elle reste invariable, même avec « les flèches ».'),
     K('a7-mys-404', 4, T, 'Les lettres anciennes sont rangées dans des enveloppes', 'gris perle', 'gris perle', '.', '« Gris perle » est une couleur composée : invariable, elle ne prend pas de e malgré « des enveloppes ».'),
     K('a7-mys-405', 4, T, 'Les maillots de l\'équipe ont des rayures', 'bleu', 'bleues', 'et jaunes.', 'Chaque rayure a une seule couleur : « bleu » est simple et s\'accorde avec « des rayures », bleues.'),
-    K('a7-mys-406', 4, T, 'Sur le couvercle du coffre brillent des étoiles', 'argent', 'argent', '.', '« Argent » est le nom d\'un métal : cette couleur reste invariable, même avec « des étoiles ».'),
-    K('a7-mys-407', 4, T, 'Les murs de la cabane secrète sont', 'ocre', 'ocre', 'comme la terre du chemin.', '« Ocre » est le nom d\'une terre colorée : cette couleur reste invariable, même après « les murs sont ».'),
-    K('a7-mys-408', 4, T, 'Les deux loupes de Jade sont', 'rose', 'roses', 'et brillantes.', '« Rose » s\'accorde, c\'est une exception : il prend un s avec « les deux loupes », même après « sont ».'),
+    K('a7-mys-406', 4, T, 'Les membres du club agitent des fanions', 'bleu', 'bleu', 'et blanc, deux couleurs sur chaque fanion.', 'Piège : chaque fanion est à la fois bleu et blanc. Les deux couleurs vont ensemble : « bleu » reste invariable.'),
+    K('a7-mys-407', 4, T, 'Les deux détectives ont les cheveux', 'châtain', 'châtains', 'et les yeux noisette.', 'Piège : « châtain » fait penser à la châtaigne, mais c\'est un vrai adjectif de couleur : il s\'accorde, châtains.'),
+    K('a7-mys-408', 4, T, 'Après la course au trésor, les joues de Jade sont toutes', 'rose', 'roses', '.', '« Rose » vient d\'une fleur, mais c\'est une exception qui s\'accorde : avec « les joues », on écrit roses.'),
     K('a7-mys-409', 4, T, 'Les deux comédiennes du jeu de piste portent des perruques', 'vert pomme', 'vert pomme', '.', '« Vert pomme » est une couleur composée de deux mots : elle reste invariable avec « des perruques ».'),
     K('a7-mys-410', 4, T, 'Sous la loupe, les fils trouvés sur la porte sont', 'bleu marine', 'bleu marine', '.', '« Bleu marine » est une couleur composée : elle reste invariable, même avec « les fils » au pluriel.')
   ]);
@@ -163,7 +163,7 @@
     N('a8-mys-103', 1, T, 'Le détective relève', '90', 'quatre-vingt-dix', 'empreintes dans le grand hall.', '« Vingt » est suivi de « dix » : il ne termine pas le nombre, donc pas de s, quatre-vingt-dix.', ['quatre-vingts-dix', 'quatre-vingt dix', 'quatre-vingts dix']),
     N('a8-mys-104', 1, T, 'Le trésor est caché à', '500', 'cinq cents', 'pas du vieux chêne.', '« Cent » est multiplié par cinq et termine le nombre : il prend un s, cinq cents.', ['cinq cent', 'cinqs cents', 'cinq cens']),
     N('a8-mys-105', 1, T, 'Le château mystérieux a plus de', '1 000', 'mille', 'ans.', '« Mille » ne prend jamais de s, et on n\'écrit pas « un » devant : plus de mille ans.', ['milles', 'un mille', 'mile']),
-    N('a8-mys-106', 1, T, 'La salle des archives contient', '81', 'quatre-vingt-un', 'dossiers secrets.', '« Vingt » est suivi de « un » : pas de s. Après quatre-vingts, on ne met pas « et » : quatre-vingt-un.', ['quatre-vingts-un', 'quatre-vingt-et-un', 'quatre-vingt et un']),
+    N('a8-mys-106', 1, T, 'La salle des archives contient', '800', 'huit cents', 'dossiers secrets.', '« Cent » est multiplié par huit et termine le nombre : il prend un s, huit cents.', ['huit cent', 'huits cents', 'huit cens']),
     N('a8-mys-107', 1, T, 'Le puzzle de l\'énigme compte', '700', 'sept cents', 'pièces.', '« Cent » est multiplié par sept et termine le nombre : il prend un s, sept cents.', ['sept cent', 'septs cents', 'sept cens']),
     N('a8-mys-108', 1, T, 'Le grand jeu de piste de la ville attire', '4 000', 'quatre mille', 'visiteurs chaque été.', '« Mille » ne prend jamais de s, même multiplié par quatre : on écrit « quatre mille ».', ['quatre milles', 'quatres mille', 'quatre-milles']),
     N('a8-mys-109', 1, T, 'Notre club d\'enquêteurs a résolu', '102', 'cent deux', 'énigmes depuis sa création.', 'On n\'écrit pas « un » devant « cent ». « Cent » est suivi de « deux » : il ne prend pas de s.', ['cents deux', 'un cent deux', 'cent deuxs']),
@@ -174,7 +174,7 @@
     N('a8-mys-202', 2, T, 'La maison au passage secret porte le numéro', '83', 'quatre-vingt-trois', '.', '« Vingt » est suivi de « trois » : il ne termine pas le nombre, donc pas de s, quatre-vingt-trois.'),
     N('a8-mys-203', 2, T, 'Le jeu de piste fait', '600', 'six cents', 'mètres de long.', '« Cent » est multiplié par six et termine le nombre : il prend un s, six cents.'),
     N('a8-mys-204', 2, T, 'La bibliothèque de la ville possède', '2 000', 'deux mille', 'romans policiers.', '« Mille » ne prend jamais de s, même quand il est multiplié par deux : deux mille.'),
-    N('a8-mys-205', 2, T, 'L\'énigme du jour tient en', '25', 'vingt-cinq', 'mots seulement.', 'Les nombres plus petits que cent sont reliés par un trait d\'union : vingt-cinq.'),
+    N('a8-mys-205', 2, T, 'L\'énigme du jour tient en', '160', 'cent soixante', 'mots seulement.', 'On n\'écrit pas « un » devant « cent ». Suivi de « soixante », « cent » ne termine pas le nombre : pas de s.'),
     N('a8-mys-206', 2, T, 'Il faut monter', '180', 'cent quatre-vingts', 'marches pour atteindre le sommet du phare.', '« Cent » est suivi d\'un nombre : pas de s. « Vingt », multiplié par quatre, termine le nombre : il prend un s.'),
     N('a8-mys-207', 2, T, 'La carte au trésor indique', '310', 'trois cent dix', 'pas vers le nord.', '« Cent » est suivi de « dix » : il ne termine pas le nombre et ne prend donc pas de s.'),
     N('a8-mys-208', 2, T, 'Le vieux recueil compte', '99', 'quatre-vingt-dix-neuf', 'énigmes à résoudre.', '« Vingt » est suivi de « dix-neuf » : pas de s, et des traits d\'union entre tous les mots.'),
@@ -187,9 +187,9 @@
     N('a8-mys-303', 3, T, 'Le premier roman de Sherlock Holmes paraît en', '1887', 'mille huit cent quatre-vingt-sept', '.', '« Mille » ne change pas, et « cent » et « vingt » sont suivis d\'autres nombres : aucun s.'),
     N('a8-mys-304', 3, T, 'Le labyrinthe du parc mesure', '220', 'deux cent vingt', 'mètres de long.', '« Cent » est multiplié par deux mais suivi de « vingt » : pas de s. « Vingt » n\'est pas multiplié.'),
     N('a8-mys-305', 3, T, 'Le musée des objets retrouvés expose', '3 200', 'trois mille deux cents', 'trouvailles.', '« Mille » reste invariable. « Cent », multiplié par deux, termine le nombre : il prend un s.'),
-    N('a8-mys-306', 3, T, 'L\'enquête du collier dure', '92', 'quatre-vingt-douze', 'jours.', '« Vingt » est suivi de « douze » : il ne termine pas le nombre, donc pas de s, quatre-vingt-douze.'),
+    N('a8-mys-306', 3, T, 'L\'enquête du collier dure', '280', 'deux cent quatre-vingts', 'jours.', '« Cent » est suivi d\'un nombre : pas de s. « Vingt », multiplié par quatre, termine le nombre : quatre-vingts.'),
     N('a8-mys-307', 3, T, 'La salle des coffres contient', '405', 'quatre cent cinq', 'clés différentes.', '« Cent » est multiplié par quatre, mais suivi de « cinq » : il ne prend pas de s.'),
-    N('a8-mys-308', 3, T, 'Le grand concours d\'énigmes réunit', '12 000', 'douze mille', 'joueurs.', '« Mille » ne prend jamais de s, même multiplié par douze : on écrit « douze mille ».'),
+    N('a8-mys-308', 3, T, 'Le grand concours d\'énigmes réunit', '9 280', 'neuf mille deux cent quatre-vingts', 'joueurs.', '« Mille » est invariable, « cent » est suivi d\'un nombre : pas de s. « Quatre-vingts » termine le nombre : s.'),
     N('a8-mys-309', 3, T, 'Le premier roman d\'Agatha Christie paraît en', '1920', 'mille neuf cent vingt', '.', '« Mille » reste invariable. « Cent » est suivi de « vingt », et « vingt » n\'est pas multiplié : aucun s.'),
     N('a8-mys-310', 3, T, 'Le coffre du jeu de piste contient', '760', 'sept cent soixante', 'pièces en chocolat.', '« Cent » est suivi de « soixante » : il ne termine pas le nombre et ne prend pas de s.'),
 
@@ -200,9 +200,9 @@
     N('a8-mys-404', 4, T, 'Le carnet secret de Margot compte', '71', 'soixante et onze', 'pages.', 'Comme « vingt et un », on écrit « soixante et onze » avec « et », sans trait d\'union.'),
     N('a8-mys-405', 4, T, 'La grande carte au trésor compte', '2 080', 'deux mille quatre-vingts', 'cases.', '« Mille » est invariable. « Vingt », multiplié par quatre, termine le nombre : il prend un s.'),
     N('a8-mys-406', 4, T, 'Le dernier indice est caché dans la chambre', '101', 'cent un', 'de l\'hôtel.', 'Pas de « un » devant « cent », et pas de « et » : on écrit « cent un », sans s ni trait d\'union.'),
-    N('a8-mys-407', 4, T, 'Le grand-père de Lou a', '96', 'quatre-vingt-seize', 'ans et adore les énigmes.', '« Vingt » est suivi de « seize » : il ne termine pas le nombre, donc pas de s, quatre-vingt-seize.'),
+    N('a8-mys-407', 4, T, 'Les romans d\'Agatha Christie se sont vendus à plus de', '2 000 000 000', 'deux milliards', 'd\'exemplaires.', 'Piège : « milliard » n\'est pas un nombre comme « mille », c\'est un nom : il prend un s, deux milliards.'),
     N('a8-mys-408', 4, T, 'Le vieux registre du château contient', '581', 'cinq cent quatre-vingt-un', 'noms.', '« Cent » et « vingt » sont suivis d\'autres nombres : aucun s. Pas de « et » après quatre-vingt.'),
     N('a8-mys-409', 4, T, 'Le jeu de piste dure exactement', '41', 'quarante et une', 'minutes.', 'Piège : « minutes » est un nom féminin, alors « un » devient « une » : quarante et une minutes.'),
-    N('a8-mys-410', 4, T, 'Ce jeu d\'énigmes géant compte', '2 400', 'deux mille quatre cents', 'cartes.', '« Mille » ne prend jamais de s. « Cent », multiplié par quatre, termine le nombre : quatre cents.')
+    N('a8-mys-410', 4, T, 'La réponse de l\'énigme se trouve à la page', '200', 'deux cent', 'du vieux grimoire.', 'Piège : ici, le nombre indique un rang, la deux-centième page. Employé ainsi, « cent » ne prend pas de s.')
   ]);
 })();

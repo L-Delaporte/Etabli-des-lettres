@@ -19,7 +19,7 @@
 
   LettresBank.add('conj-9', [
     // Palier 1 : QCM, auxiliaire à l'imparfait
-    Q('c9-ave-101', 1, T, 'Quand nous sommes arrivés au camp, les guides', EA, 'avaient', 'déjà monté les tentes.', 'Les tentes sont montées avant « sommes arrivés » : plus-que-parfait. « Monter les tentes » prend avoir ; avec « ils », avaient.', ['étaient', 'étais', 'avait']),
+    Q('c9-ave-101', 1, T, 'Quand nous sommes arrivés au camp, les guides', EA, 'avaient', 'déjà installé les tentes.', 'Les tentes sont installées avant « sommes arrivés » : plus-que-parfait. « Installer » prend avoir ; avec « ils », avaient.', ['étaient', 'étais', 'avait']),
     Q('c9-ave-102', 1, T, 'Le matin du départ, tout était prêt : la veille, j\'', EA, 'avais', 'tracé notre parcours sur la carte.', '« La veille » montre une action faite avant une autre action passée : plus-que-parfait. « Tracer » prend avoir : j\'avais.', ['étais', 'était', 'avait']),
     Q('c9-ave-103', 1, T, 'Lorsque le radeau a touché la rive, tu', EA, 'avais', 'déjà repéré un bon endroit pour camper.', 'Le repérage a eu lieu avant « a touché » : plus-que-parfait. « Repérer » prend avoir ; avec « tu », c\'est avais.', ['étais', 'était', 'avait']),
     Q('c9-ave-104', 1, T, 'Quand Léo a ouvert le coffre, ses amis', EA, 'avaient', 'déjà deviné ce qu\'il contenait.', 'Ils ont deviné avant que Léo ouvre le coffre : plus-que-parfait. « Deviner » prend avoir ; avec « ils » (ses amis), avaient.', ['étaient', 'étais', 'avions']),
@@ -57,14 +57,14 @@
     // Palier 4 : saisie, verbes en « se », sujet inversé ou groupé, pièges
     Q('c9-ave-401', 4, T, 'Quand le guide est arrivé, les alpinistes s\'', EA, 'étaient', 'déjà installés au refuge.', 'Avant « est arrivé », plus-que-parfait. Les verbes en « se » prennent être : ils s\'étaient installés, avec accord.'),
     Q('c9-ave-402', 4, T, 'Nous nous', EA, 'étions', 'levées avant l\'aube, puis nous avons admiré le lever du soleil.', 'Le lever précède « avons admiré » : plus-que-parfait. Verbe en « se » : être ; avec « nous », étions, et « levées » s\'accorde.'),
-    Q('c9-ave-403', 4, T, 'Je suis arrivé au bord du lac où mes cousins', EA, 'avaient', 'construit un radeau l\'été d\'avant.', '« L\'été d\'avant » : avant « suis arrivé », c\'est le plus-que-parfait. « Construire » prend avoir ; avec « ils », avaient.'),
-    Q('c9-ave-404', 4, T, 'Quand vous êtes revenus de la jungle, vous', EA, 'aviez', 'pris plus de cent photos d\'oiseaux.', 'Les photos sont prises avant le retour : plus-que-parfait. « Prendre » prend avoir ; avec « vous », la forme est aviez.'),
+    Q('c9-ave-403', 4, T, 'Quand la nuit est tombée, les randonneurs', EA, 'avaient', 'déjà sorti leurs lampes frontales de leurs sacs.', 'Avant « est tombée » : plus-que-parfait. « Sortir » suivi d\'un COD (« leurs lampes ») prend avoir : ils avaient sorti.'),
+    Q('c9-ave-404', 4, T, 'Quand la marée est montée, les pêcheurs', EA, 'avaient', 'déjà rentré leurs barques sur la plage.', 'Avant « est montée » : plus-que-parfait. « Rentrer » suivi d\'un COD (« leurs barques ») prend avoir : ils avaient rentré.'),
     Q('c9-ave-405', 4, T, 'Sur la vieille carte, Hugo a suivi le sentier qu\'', EA, 'avait', 'tracé un marin des années plus tôt.', 'Le sujet est placé après : « un marin ». Il a tracé le sentier bien avant Hugo : plus-que-parfait, avec avoir, avait.'),
-    Q('c9-ave-406', 4, T, 'Le soir, nous étions fiers : nous', EA, 'avions', 'atteint le col malgré le vent.', 'Le col est atteint avant ce soir où « nous étions fiers » : plus-que-parfait. « Atteindre » prend avoir : nous avions.'),
+    Q('c9-ave-406', 4, T, 'Ravis, nous avons raconté au guide que nous', EA, 'avions', 'passé la nuit entière à observer les étoiles.', 'La nuit précède le récit : plus-que-parfait. « Passer » suivi d\'un COD (« la nuit ») prend avoir : nous avions passé.'),
     Q('c9-ave-407', 4, T, 'Quand ma sœur s\'est réveillée, le guide et moi', EA, 'étions', 'déjà sortis de la tente.', '« Le guide et moi » = nous : étions. Sortir avant son réveil, c\'est le plus-que-parfait ; mouvement : être, et « sortis ».'),
     Q('c9-ave-408', 4, T, 'Les deux exploratrices ont raconté qu\'elles s\'', EA, 'étaient', 'rencontrées dans cette grotte dix ans plus tôt.', '« Dix ans plus tôt » : avant « ont raconté », plus-que-parfait. Verbe en « se » : être ; « rencontrées » s\'accorde.'),
     Q('c9-ave-409', 4, T, 'Mon frère et ma cousine', EA, 'étaient', 'partis à l\'aube ; nous les avons rejoints à midi.', 'Ils sont partis avant « avons rejoints » : plus-que-parfait. Deux sujets = ils : étaient, et « partis » au masculin pluriel.'),
-    Q('c9-ave-410', 4, T, 'Vous', EA, 'aviez', 'déjà allumé les lanternes quand la nuit est tombée sur la jungle.', 'Les lanternes sont allumées avant la tombée de la nuit : plus-que-parfait. « Allumer » prend avoir ; avec « vous », aviez.')
+    Q('c9-ave-410', 4, T, 'Le chef a retrouvé la piste qu\'', EA, 'avaient', 'suivie les premiers explorateurs un siècle plus tôt.', 'Sujet placé après : « les premiers explorateurs ». « Suivre » prend avoir : avaient ; « suivie » s\'accorde avec « qu\' » (la piste).')
   ]);
 
   LettresBank.add('conj-10', [
@@ -89,7 +89,7 @@
     J('c10-ave-206', 2, T, 'Je veux que mon frère', 'aller', 'aille', 'chercher du bois pour le feu.', 'Après « je veux que », on met le subjonctif. « Aller » est irrégulier : qu\'il aille, avec -ill- et un e final.'),
     J('c10-ave-207', 2, T, 'Il faut que les randonneurs', 'savoir', 'sachent', 'lire une carte de montagne.', 'Après « il faut que », c\'est le subjonctif. « Savoir » change de radical : qu\'ils sachent, terminaison -ent.'),
     J('c10-ave-208', 2, T, 'Il faut que j\'', 'avoir', 'aie', 'mon carnet pour noter nos découvertes.', 'Après « il faut que », on met le subjonctif. Avec « je », « avoir » s\'écrit « aie » : que j\'aie, avec un e final.'),
-    J('c10-ave-209', 2, T, 'Il faut que l\'abri', 'résister', 'résiste', 'au vent de la montagne.', 'Après « il faut que », c\'est le subjonctif. Avec « il » (l\'abri), un verbe en -er prend -e : qu\'il résiste.'),
+    J('c10-ave-209', 2, T, 'Avant la longue montée, il faut que chacun', 'boire', 'boive', 'un grand verre d\'eau fraîche.', 'Après « il faut que », c\'est le subjonctif. « Boire » change de radical : qu\'il boive, avec un v et un e final.'),
     J('c10-ave-210', 2, T, 'Pour que tu', 'choisir', 'choisisses', 'le bon chemin, je te prête ma boussole.', '« Pour que » exprime un but : subjonctif. « Choisir » prend -iss- comme finir : que tu choisisses.'),
 
     // Palier 3 : saisie, d'autres verbes et d'autres tournures
@@ -99,7 +99,7 @@
     J('c10-ave-304', 3, T, 'Pour que les grimpeurs', 'dormir', 'dorment', 'au chaud, on a monté un refuge.', '« Pour que » exprime un but : subjonctif. Avec « ils », la terminaison est -ent : qu\'ils dorment.'),
     J('c10-ave-305', 3, T, 'Il est temps que tu', 'écrire', 'écrives', 'le récit de notre voyage.', 'Après « il est temps que », c\'est le subjonctif. « Écrire » prend un v : que tu écrives, terminaison -es.'),
     J('c10-ave-306', 3, T, 'Je voudrais que Zoé', 'découvrir', 'découvre', 'la grotte aux cristaux avec nous.', 'Après « je voudrais que », on met le subjonctif. Avec « elle », « découvrir » prend -e : qu\'elle découvre.'),
-    J('c10-ave-307', 3, T, 'Il faut que les campeurs', 'rentrer', 'rentrent', 'au camp avant la nuit.', 'Après « il faut que », c\'est le subjonctif. Avec « ils », un verbe en -er prend la terminaison -ent : qu\'ils rentrent.'),
+    J('c10-ave-307', 3, T, 'Il est indispensable que les campeurs', 'rejoindre', 'rejoignent', 'le camp avant la tombée de la nuit.', 'Après « il est indispensable que », subjonctif. « Rejoindre » fait rejoign- : qu\'ils rejoignent, terminaison -ent.'),
     J('c10-ave-308', 3, T, 'Il faut que l\'équipe', 'finir', 'finisse', 'la carte avant de quitter l\'île.', 'Après « il faut que », on met le subjonctif. « L\'équipe » = elle : qu\'elle finisse, avec -iss- et un e final.'),
     J('c10-ave-309', 3, T, 'Pour que tu', 'voir', 'voies', 'les flamants roses, nous irons jusqu\'au lac.', '« Pour que » exprime un but : subjonctif. « Voir » fait « que tu voies » : le radical voi-, puis un e muet et le s de « tu ».'),
     J('c10-ave-310', 3, T, 'Il faut que le cuisinier du camp', 'servir', 'serve', 'la soupe avant la veillée.', 'Après « il faut que », c\'est le subjonctif. « Servir » perd le i : qu\'il serve, avec un e final.'),
@@ -108,7 +108,7 @@
     J('c10-ave-401', 4, T, 'Il faut que nous', 'être', 'soyons', 'au sommet avant midi.', 'Après « il faut que », on met le subjonctif. « Être » avec « nous » : que nous soyons, avec un y et sans i.'),
     J('c10-ave-402', 4, T, 'Je veux que vous', 'aller', 'alliez', 'voir la cascade avant de partir.', 'Après « je veux que », c\'est le subjonctif. Avec « vous », « aller » reprend le radical all- : que vous alliez.'),
     J('c10-ave-403', 4, T, 'Bien que la jungle', 'être', 'soit', 'épaisse, nous avançons sans nous perdre.', '« Bien que » est toujours suivi du subjonctif. « Être » avec « elle » (la jungle) : qu\'elle soit, avec un t.'),
-    J('c10-ave-404', 4, T, 'Avant que la marée', 'monter', 'monte', ', nous ramènerons le radeau sur la plage.', '« Avant que » est suivi du subjonctif. Avec « elle » (la marée), un verbe en -er prend -e : qu\'elle monte.'),
+    J('c10-ave-404', 4, T, 'Pour que nous n\'', 'oublier', 'oubliions', 'pas le chemin du retour, Lina trace une carte.', '« Pour que » : subjonctif. Radical oubli- + -ions : deux i, que nous n\'oubliions pas. Avec un seul i, ce serait le présent.'),
     J('c10-ave-405', 4, T, 'Il faut que vous', 'avoir', 'ayez', 'tous une boussole dans votre sac.', 'Après « il faut que », on met le subjonctif. « Avoir » avec « vous » : que vous ayez, avec un y et sans i.'),
     J('c10-ave-406', 4, T, 'Bien que nous', 'faire', 'fassions', 'une longue marche, personne n\'est fatigué.', '« Bien que » est suivi du subjonctif. « Faire » avec « nous » : que nous fassions, radical fass- et -ions.'),
     J('c10-ave-407', 4, T, 'Pour que nous', 'pouvoir', 'puissions', 'traverser le gué, le guide tend une corde.', '« Pour que » exprime un but : subjonctif. « Pouvoir » avec « nous » : que nous puissions, radical puiss- et -ions.'),
@@ -147,12 +147,12 @@
     A('c11-ave-302', 3, T, 'Ces histoires de pirates sont vraiment', 'captiver', 'captivantes', '!', 'Après « sont », le mot décrit une qualité des histoires : adjectif, accordé au féminin pluriel : captivantes.'),
     A('c11-ave-303', 3, T, 'Nous croisons des chamois', 'brouter', 'broutant', 'l\'herbe du versant.', 'Les chamois broutent quelque chose : « l\'herbe » est un complément. Participe présent, invariable : broutant.'),
     A('c11-ave-304', 3, T, 'La grotte est remplie de cristaux', 'étinceler', 'étincelants', 'qui ravissent les visiteurs.', 'Le mot décrit une qualité des cristaux : adjectif. Il s\'accorde au masculin pluriel : étincelants.'),
-    A('c11-ave-305', 3, T, 'Les exploratrices,', 'arriver', 'arrivant', 'au sommet, plantent un petit drapeau.', 'Le mot est suivi d\'un complément (« au sommet ») : participe présent, invariable même au féminin. On écrit arrivant.'),
+    A('c11-ave-305', 3, T, 'Sur le port, on aperçoit des pêcheuses', 'réparer', 'réparant', 'leurs filets avant la marée.', 'Les pêcheuses réparent « leurs filets » : complément, donc participe présent, invariable même au féminin : réparant.'),
     A('c11-ave-306', 3, T, 'Ces cartes anciennes sont', 'intéresser', 'intéressantes', 'pour tous les explorateurs.', 'Après « sont », le mot décrit les cartes : c\'est un adjectif, accordé au féminin pluriel : intéressantes.'),
-    A('c11-ave-307', 3, T, 'Les aventuriers ont trouvé la source en', 'écouter', 'écoutant', 'le bruit de l\'eau.', 'Après « en », c\'est un gérondif : le participe présent ne s\'accorde jamais. On écrit écoutant.'),
+    A('c11-ave-307', 3, T, 'Depuis le bateau, nous observons des dauphins', 'jouer', 'jouant', 'avec les vagues.', 'Les dauphins font une action, suivie d\'un complément (« avec les vagues ») : participe présent, invariable : jouant.'),
     A('c11-ave-308', 3, T, 'Les montagnes', 'dominer', 'dominant', 'le lac se reflètent dans l\'eau.', 'Les montagnes dominent le lac : « le lac » est un complément. C\'est un participe présent, invariable : dominant.'),
     A('c11-ave-309', 3, T, 'Le carnet de l\'exploratrice contient des pages', 'émouvoir', 'émouvantes', 'sur ses voyages.', 'Le mot décrit une qualité des pages : adjectif. Il s\'accorde au féminin pluriel : émouvantes.'),
-    A('c11-ave-310', 3, T, 'Des marmottes,', 'siffler', 'sifflant', 'pour s\'appeler, filent vers les rochers.', 'Le mot montre une action, suivie de « pour s\'appeler » : participe présent, invariable. On écrit sifflant.'),
+    A('c11-ave-310', 3, T, 'J\'entends des marmottes', 'siffler', 'sifflant', 'pour avertir leurs petits du danger.', 'Le mot montre une action, suivie de « pour avertir… » : participe présent, invariable. On écrit sifflant, sans s.'),
 
     // Palier 4 : saisie, les paires qui changent d'orthographe
     A('c11-ave-401', 4, T, 'La montée vers le col est', 'fatiguer', 'fatigante', ', mais le panorama est superbe.', 'Après « est », le mot décrit la montée : c\'est l\'adjectif, écrit sans u : fatigante, accordé au féminin.'),
@@ -200,7 +200,7 @@
     C12('c12-ave-305', 3, T, 'Samedi dernier, Léa et Rose sont', 'aller', 'allées', 'camper au bord de la rivière.', '« Samedi dernier » et « sont » : passé composé avec être. Le participe s\'accorde avec Léa et Rose : allées.'),
     D12('c12-ave-306', 3, T, 'Si la marée était basse, nous', 'pouvoir', 'pourrions', 'rejoindre l\'île à pied.', '« Si la marée était » : après si + imparfait, c\'est le conditionnel. « Pouvoir » fait pourr- ; avec « nous », -ions.'),
     S12('c12-ave-307', 3, T, 'Nous marchions depuis une heure quand soudain nous', 'entendre', 'entendîmes', 'le cri d\'un aigle.', '« Quand soudain » marque une action brève dans un récit : passé simple. Avec « nous », -îmes, avec un accent : entendîmes.'),
-    E12('c12-ave-308', 3, T, 'Le guide nous a appris à', 'repérer', 'repérer', 'le nord grâce à l\'étoile Polaire.', 'Après la préposition « à », le verbe reste à l\'infinitif : remplace par « vendre », c\'est -er.'),
+    E12('c12-ave-308', 3, T, 'Ces étoiles, le guide nous les a fait', 'repérer', 'repérer', 'une à une dans le ciel d\'été.', 'Après « fait », le verbe reste à l\'infinitif : remplace par « vendre » (« fait vendre »), c\'est -er.'),
     J12('c12-ave-309', 3, T, 'Bien que le chemin', 'être', 'soit', 'long, les enfants marchent en chantant.', '« Bien que » est toujours suivi du subjonctif. « Être » avec « il » (le chemin) : qu\'il soit, avec un t.'),
     A12('c12-ave-310', 3, T, 'Ces récits d\'explorateurs sont', 'fasciner', 'fascinants', 'à écouter près du feu.', 'Après « sont », le mot décrit une qualité des récits : adjectif, accordé au masculin pluriel : fascinants.'),
 
@@ -214,6 +214,6 @@
     A12('c12-ave-407', 4, T, 'Les navigateurs,', 'exceller', 'excellant', 'dans la lecture des cartes, tracent la route.', 'Action suivie d\'un complément : participe présent en -ant, invariable : excellant. L\'adjectif s\'écrit « excellent ».'),
     I12('c12-ave-408', 4, T, 'Autrefois, les caravanes qui traversaient le désert', 'avancer', 'avançaient', 'la nuit, quand il faisait plus frais.', '« Autrefois » : habitude passée, imparfait. Le sujet est « les caravanes » : -aient, et une cédille : avançaient.'),
     C12('c12-ave-409', 4, T, 'Ce matin, les explorateurs ont', 'apercevoir', 'aperçu', 'un toucan perché sur une branche.', '« Ce matin » et « ont » : passé composé. Participe en -u, avec une cédille devant u pour le son [s] : aperçu.'),
-    P12('c12-ave-410', 4, T, 'Écoute ! Au fond de la vallée, le guide', 'appeler', 'appelle', 'les marcheurs pour le repas.', '« Écoute ! » montre que l\'action a lieu maintenant : présent. « Appeler » double le l : il appelle.')
+    P12('c12-ave-410', 4, T, 'Écoute ! Depuis le sommet, nous', 'appeler', 'appelons', 'les marcheurs restés au fond de la vallée.', '« Écoute ! » : présent. « Appeler » double le l devant un e muet (il appelle), mais pas avec « nous » : nous appelons.')
   ]);
 })();

@@ -16,7 +16,7 @@
     P('a1-myt-106', 1, T, 'Chaque matin, le', 'char', 'char', 'doré d\'Hélios traverse le ciel.', 'Le petit mot devant le nom est « le » : il s\'agit d\'un seul char, donc pas de s.', ['chars', 'charx', 'charent']),
     P('a1-myt-107', 1, T, 'Les', 'nymphe', 'nymphes', 'des forêts dansent autour des arbres.', 'Après « les », le nom « nymphe » est au pluriel : il prend un s, on écrit des nymphes.', ['nymphe', 'nymphex', 'nymphent']),
     P('a1-myt-108', 1, T, 'Les Grecs organisent des', 'jeu', 'jeux', 'en l\'honneur de Zeus à Olympie.', 'Le petit mot « des » annonce le pluriel : « jeu » finit par -eu, il prend donc un x, des jeux.', ['jeus', 'jeu', 'jeuxs']),
-    P('a1-myt-109', 1, T, 'Héphaïstos, le dieu forgeron, façonne les', 'métal', 'métaux', 'précieux.', 'Après « les », le nom est au pluriel : les noms en -al font -aux, un métal, des métaux.', ['métals', 'métal', 'métauxs']),
+    P('a1-myt-109', 1, T, 'Le dieu forgeron travaille les', 'métal', 'métaux', 'précieux.', 'Après « les », le nom est au pluriel : les noms en -al font -aux, un métal, des métaux.', ['métals', 'métal', 'métauxs']),
     P('a1-myt-110', 1, T, 'Les', 'cadeau', 'cadeaux', 'des dieux aident Persée dans sa quête.', 'Le petit mot « les » annonce plusieurs cadeaux : les noms en -eau prennent un x au pluriel.', ['cadeaus', 'cadeau', 'cadeauxs']),
     // Palier 2 (saisie) : s régulier, -eau, -eu, -au en x
     P('a1-myt-201', 2, T, 'Dans la légende du roi Arthur, les', 'chevalier', 'chevaliers', 'se réunissent autour de la Table ronde.', 'Après « les », le nom « chevalier » est au pluriel : on ajoute simplement un s, des chevaliers.'),
@@ -43,14 +43,14 @@
     // Palier 4 (saisie) : nombres, petit mot éloigné, œil, chaque et aucun
     P('a1-myt-401', 4, T, 'Le géant Argos a cent', 'œil', 'yeux', 'qui ne dorment jamais en même temps.', 'Après « cent », le nom est au pluriel : « œil » change complètement et devient « yeux ».'),
     P('a1-myt-402', 4, T, 'Chaque cyclope n\'a qu\'un seul', 'œil', 'œil', 'au milieu du front.', 'Le petit mot devant le nom est « un seul » : il n\'y a qu\'un œil, le nom reste au singulier.'),
-    P('a1-myt-403', 4, T, 'Le rusé Loki sait prendre plusieurs', 'apparence', 'apparences', ': saumon, jument ou mouche.', 'Après « plusieurs », le nom est toujours au pluriel : « apparence » prend un s.'),
-    P('a1-myt-404', 4, T, 'Grâce à une ruse, Héraclès obtient trois', 'pomme', 'pommes', 'd\'or du jardin des Hespérides.', 'Après le nombre « trois », le nom est au pluriel : « pomme » prend un s, trois pommes.'),
+    P('a1-myt-403', 4, T, 'Le rusé Loki sait prendre plus d\'une', 'apparence', 'apparence', ': saumon, jument ou mouche.', 'Après « plus d\'une », le nom reste au singulier, même s\'il y a plusieurs apparences : il s\'accorde avec « une ».'),
+    P('a1-myt-404', 4, T, 'Selon Homère, un millier de', 'navire', 'navires', 'grecs partent pour la ville de Troie.', 'Le mot « un » est un piège : « un millier » veut dire environ mille, il y a donc plusieurs navires, avec un s.'),
     P('a1-myt-405', 4, T, 'Les plus anciens', 'récit', 'récits', 'gallois racontent les aventures du roi Arthur.', 'Le petit mot « les » est un peu loin, mais il commande le nom : « récit » prend un s.'),
     P('a1-myt-406', 4, T, 'Ces deux immenses', 'taureau', 'taureaux', 'crachent du feu, mais Jason les attelle grâce à Médée.', 'Le petit mot « ces » est séparé du nom par « deux immenses » : le nom est au pluriel et prend un x.'),
     P('a1-myt-407', 4, T, 'Aucun', 'labyrinthe', 'labyrinthe', 'n\'est aussi compliqué que celui de Dédale.', 'Après « aucun », le nom reste au singulier : « aucun » veut dire « pas un seul ».'),
     P('a1-myt-408', 4, T, 'Chaque', 'muse', 'muse', 'protège un art : la musique, la danse ou la poésie.', 'Après « chaque », le nom reste toujours au singulier : on parle des muses une par une.'),
-    P('a1-myt-409', 4, T, 'Ulysse voyage pendant dix', 'année', 'années', 'avant de retrouver Pénélope.', 'Après le nombre « dix », le nom est au pluriel : « année » prend un s, dix années.'),
-    P('a1-myt-410', 4, T, 'Le dieu romain Janus a deux', 'visage', 'visages', ': l\'un regarde le passé, l\'autre l\'avenir.', 'Après « deux », le nom est au pluriel : « visage » prend un s, deux visages.')
+    P('a1-myt-409', 4, T, 'Le Parthénon, temple d\'Athéna, existe depuis près de deux mille cinq cents', 'an', 'ans', '.', '« Mille » ne prend jamais de s, mais le nom qui suit le nombre est bien au pluriel : deux mille cinq cents ans.'),
+    P('a1-myt-410', 4, T, 'Le dieu romain Janus a deux faces : chacun de ses', 'visage', 'visages', 'regarde dans une direction différente.', 'Attention, « chacun de » n\'est pas « chaque » : on choisit un visage parmi plusieurs, donc « ses visages » reste au pluriel.')
   ]);
 
   LettresBank.add('acc-2', [
@@ -59,8 +59,8 @@
     A('a2-myt-102', 1, T, 'Ulysse est un roi', 'rusé', 'rusé', 'qui trouve toujours une solution.', 'L\'adjectif parle d\'« un roi » (masculin singulier) : il garde sa forme de départ, rusé.', ['rusée', 'rusés', 'rusées']),
     A('a2-myt-103', 1, T, 'Les Valkyries chevauchent des chevaux', 'puissant', 'puissants', 'à travers le ciel.', 'L\'adjectif parle des « chevaux » (masculin pluriel) : on ajoute seulement un s, puissants.', ['puissant', 'puissante', 'puissantes']),
     A('a2-myt-104', 1, T, 'Thor possède un marteau', 'lourd', 'lourd', 'qui revient toujours dans sa main.', 'L\'adjectif parle d\'« un marteau » (masculin singulier) : pas de e ni de s, lourd.', ['lourde', 'lourds', 'lourdes']),
-    A('a2-myt-105', 1, T, 'Horus, le dieu à tête de faucon, a des yeux', 'perçant', 'perçants', 'qui voient tout.', 'L\'adjectif parle des « yeux » (masculin pluriel) : on ajoute un s, perçants.', ['perçant', 'perçante', 'perçantes']),
-    A('a2-myt-106', 1, T, 'La Dame du Lac offre au roi Arthur une épée', 'brillant', 'brillante', 'nommée Excalibur.', 'L\'adjectif parle d\'« une épée » (féminin singulier) : on ajoute un e, brillante.', ['brillant', 'brillants', 'brillantes']),
+    A('a2-myt-105', 1, T, 'Horus a des yeux', 'perçant', 'perçants', 'qui voient tout.', 'L\'adjectif parle des « yeux » (masculin pluriel) : on ajoute un s, perçants.', ['perçant', 'perçante', 'perçantes']),
+    A('a2-myt-106', 1, T, 'Le roi Arthur reçoit une épée', 'brillant', 'brillante', 'nommée Excalibur.', 'L\'adjectif parle d\'« une épée » (féminin singulier) : on ajoute un e, brillante.', ['brillant', 'brillants', 'brillantes']),
     A('a2-myt-107', 1, T, 'Merlin se promène dans la forêt', 'profond', 'profonde', 'de Brocéliande.', 'L\'adjectif parle de « la forêt » (féminin singulier) : on ajoute un e, profonde.', ['profond', 'profonds', 'profondes']),
     A('a2-myt-108', 1, T, 'Le dieu Râ navigue sur une barque', 'doré', 'dorée', 'à travers le ciel.', 'L\'adjectif parle d\'« une barque » (féminin singulier) : on ajoute un e, dorée.', ['doré', 'dorés', 'dorées']),
     A('a2-myt-109', 1, T, 'La licorne a une corne', 'pointu', 'pointue', 'sur le front.', 'L\'adjectif parle d\'« une corne » (féminin singulier) : on ajoute un e, pointue.', ['pointu', 'pointus', 'pointues']),
@@ -89,7 +89,7 @@
     A('a2-myt-310', 3, T, 'Hermès offre une lyre', 'neuf', 'neuve', 'à son frère Apollon.', 'L\'adjectif parle d\'« une lyre » (féminin singulier) : « neuf » devient « neuve » au féminin.'),
     // Palier 4 (saisie) : attribut, adjectif éloigné ou placé avant, masculin et féminin ensemble
     A('a2-myt-401', 4, T, 'Quand Perséphone remonte sur la terre, les prairies deviennent', 'vert', 'vertes', 'et pleines de fleurs.', 'Après « deviennent », l\'adjectif parle des « prairies » (féminin pluriel) : on ajoute e et s, vertes.'),
-    A('a2-myt-402', 4, T, 'Les Pléiades semblent', 'minuscule', 'minuscules', 'dans le ciel d\'hiver.', 'Après « semblent », l\'adjectif parle des « Pléiades » (pluriel) : il prend un s, minuscules.'),
+    A('a2-myt-402', 4, T, 'Au coucher du soleil, les nuages autour du char d\'Hélios deviennent', 'orange', 'orange', 'et roses.', '« Orange » est aussi le nom d\'un fruit : comme adjectif de couleur, il reste invariable, alors que « rose » s\'accorde.'),
     A('a2-myt-403', 4, T, 'La statue d\'Athéna, au Parthénon, est', 'grand', 'grande', 'comme un immeuble de quatre étages.', 'Après « est », l\'adjectif parle de « la statue » (féminin singulier), loin devant : on ajoute un e.'),
     A('a2-myt-404', 4, T, 'Les ailes de Pégase, qui l\'emportent jusqu\'à l\'Olympe, sont', 'blanc', 'blanches', 'comme la neige.', 'L\'adjectif parle des « ailes » (féminin pluriel), loin au début : blanc devient blanche, avec un s.'),
     A('a2-myt-405', 4, T, 'Dans la mythologie nordique, les', 'premier', 'premiers', 'humains s\'appellent Ask et Embla.', 'L\'adjectif est placé avant le nom « humains » (masculin pluriel) : il prend un s, premiers.'),
@@ -150,15 +150,15 @@
   LettresBank.add('acc-4', [
     // Palier 1 (QCM) : nom, adjectif ou verbe
     C('a4-myt-101', 1, T, 'Thor fait jaillir des', 'éclair', 'éclairs', 'avec son marteau.', 'Le petit mot « des » commande le nom : il y a plusieurs éclairs, donc on ajoute un s.', ['éclair', 'éclaires', 'éclairent']),
-    C('a4-myt-102', 1, T, 'Le grand Sphinx de Gizeh a un corps de lion et une tête', 'humain', 'humaine', 'qui regarde vers l\'est.', 'L\'adjectif parle d\'« une tête » (féminin singulier) : on ajoute un e, humaine.', ['humain', 'humains', 'humaines']),
+    C('a4-myt-102', 1, T, 'Le Sphinx a une tête', 'humain', 'humaine', 'et un corps de lion.', 'L\'adjectif parle d\'« une tête » (féminin singulier) : on ajoute un e, humaine.', ['humain', 'humains', 'humaines']),
     C('a4-myt-103', 1, T, 'Au Japon, les kitsune', 'être', 'sont', 'des renards rusés qui changent de forme.', 'Le sujet « les kitsune » est au pluriel (ils) : le verbe « être » donne « ils sont ».', ['est', 'es', 'être']),
-    C('a4-myt-104', 1, T, 'Chaque neuvième nuit, l\'anneau Draupnir d\'Odin donne naissance à huit', 'anneau', 'anneaux', 'en or.', 'Après « huit », le nom est au pluriel : les noms en -eau prennent un x, des anneaux.', ['anneaus', 'anneau', 'anneauxs']),
+    C('a4-myt-104', 1, T, 'L\'anneau d\'Odin fait naître huit', 'anneau', 'anneaux', 'en or.', 'Après « huit », le nom est au pluriel : les noms en -eau prennent un x, des anneaux.', ['anneaus', 'anneau', 'anneauxs']),
     C('a4-myt-105', 1, T, 'Le serpent Jörmungandr est si', 'long', 'long', 'qu\'il fait le tour de la Terre.', 'L\'adjectif parle du « serpent » (masculin singulier) : il garde sa forme de départ, long.', ['longue', 'longs', 'longues']),
     C('a4-myt-106', 1, T, 'Nous', 'finir', 'finissons', 'la lecture de l\'Odyssée ce soir.', 'Le sujet est « nous » : « finir » donne « nous finissons », avec -iss- et -ons.', ['finisons', 'finissent', 'finir']),
     C('a4-myt-107', 1, T, 'Poséidon file sur les vagues dans un char tiré par des', 'cheval', 'chevaux', 'marins.', 'Le petit mot « des » annonce le pluriel : « cheval » finit par -al, il devient « chevaux ».', ['chevals', 'cheval', 'chevaus']),
     C('a4-myt-108', 1, T, 'Les pommes d\'or des Hespérides sont', 'rond', 'rondes', 'et lumineuses.', 'Après « sont », l\'adjectif parle des « pommes » (féminin pluriel) : on ajoute e et s, rondes.', ['rond', 'ronde', 'ronds']),
     C('a4-myt-109', 1, T, 'Vous', 'aller', 'allez', 'visiter le temple d\'Athéna à Athènes.', 'Le sujet est « vous » : le verbe « aller » se termine par -ez, vous allez.', ['aller', 'vont', 'allons']),
-    C('a4-myt-110', 1, T, 'Chaque', 'dieu', 'dieu', 'grec possède son animal préféré.', 'Après « chaque », le nom reste au singulier : on parle des dieux un par un, pas de x.', ['dieux', 'dieus', 'dieuxs']),
+    C('a4-myt-110', 1, T, 'Zeus est le', 'dieu', 'dieu', 'du ciel et de la foudre.', 'Le petit mot devant le nom est « le » : il n\'y a qu\'un seul dieu, donc pas de x.', ['dieux', 'dieus', 'dieuxs']),
     // Palier 2 (saisie) : groupes nominaux complets
     C('a4-myt-201', 2, T, 'Les Argonautes naviguent vers des', 'île', 'îles', 'lointaines et mystérieuses.', 'Le petit mot « des » annonce le pluriel : le nom « île » prend un s, comme ses adjectifs.'),
     C('a4-myt-202', 2, T, 'Le labyrinthe de Dédale cache des', 'couloir', 'couloirs', 'si nombreux que personne ne trouve la sortie.', 'Le petit mot « des » commande le nom : il y a plusieurs couloirs, on ajoute un s.'),

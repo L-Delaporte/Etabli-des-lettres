@@ -20,11 +20,11 @@
     M('u1-ave-110', 1, T, 'L\'aiguille de la boussole montre toujours le', 'nor…', 'nord', '.', 'Pense à « nordique », qui vient du nord : on y entend le d. Le mot « nord » finit donc par un d muet.', ['nort', 'nors', 'nor']),
 
     // Palier 2 : saisie, le mot de la famille est facile à trouver
-    M('u1-ave-201', 2, T, 'Le soleil de la jungle est', 'chau…', 'chaud', 'dès le matin.', 'Au féminin, on dit « chaude » : le d s\'entend. Au masculin, « chaud » garde donc un d muet.'),
+    M('u1-ave-201', 2, T, 'Le perroquet du guide est très', 'bava…', 'bavard', 'et répète nos prénoms.', 'Au féminin, on dit « bavarde », et on dit aussi « bavarder » : le d s\'entend. « Bavard » finit donc par un d muet.'),
     M('u1-ave-202', 2, T, 'Les explorateurs suivent un', 'lon…', 'long', 'chemin de montagne.', 'Au féminin, on dit « longue », et on dit aussi « la longueur » : le g s\'entend. « Long » finit par un g muet.'),
     M('u1-ave-203', 2, T, 'On entend le', 'brui…', 'bruit', 'joyeux de la cascade.', 'Pense au « bruitage », les bruits d\'un film : on y entend le t. Le mot « bruit » finit donc par un t muet.'),
     M('u1-ave-204', 2, T, 'Le sentier devient', 'étroi…', 'étroit', 'entre les rochers.', 'Au féminin, on dit « étroite » : on entend le t. Au masculin, « étroit » garde donc un t muet.'),
-    M('u1-ave-205', 2, T, 'Le', 'ven…', 'vent', 'gonfle la voile du radeau.', 'Pense à « venteux », un jour plein de vent : on y entend le t. Le mot « vent » finit donc par un t muet.'),
+    M('u1-ave-205', 2, T, 'Sur la plage, les chevaux partent au', 'galo…', 'galop', 'vers les dunes.', 'Pense au verbe « galoper » : on y entend le p. Le mot « galop » finit donc par un p muet.'),
     M('u1-ave-206', 2, T, 'Le soir, grand-père fait le', 'réci…', 'récit', 'de son voyage en Amazonie.', 'Pense au verbe « réciter », dire un texte à voix haute : on y entend le t. « Récit » finit donc par un t muet.'),
     M('u1-ave-207', 2, T, 'Les mules assurent le', 'transpor…', 'transport', 'du matériel jusqu\'au col.', 'Pense au verbe « transporter » : on y entend le t. Le mot « transport » finit donc par un t muet.'),
     M('u1-ave-208', 2, T, 'Ce hamac offre un', 'confor…', 'confort', 'parfait pour la sieste.', 'Pense à « confortable » : on y entend le t. Le mot « confort » finit donc par un t muet.'),
@@ -40,8 +40,8 @@
     M('u1-ave-306', 3, T, 'Après la marche, les explorateurs ont un', 'appéti…', 'appétit', 'de géant.', 'Pense à « appétissant », qui donne envie de manger : on y entend le t. « Appétit » finit donc par un t muet.'),
     M('u1-ave-307', 3, T, 'Elle gonfle son', 'matela…', 'matelas', 'avant de dormir sous la tente.', 'Pense à « matelassé », rembourré comme un matelas : on y entend le s. « Matelas » finit donc par un s muet.'),
     M('u1-ave-308', 3, T, 'Les enfants traversent le ruisseau sur un', 'tron…', 'tronc', 'couché.', 'Pense à un « tronçon », un morceau de tronc : on y voit le c, avec une cédille. « Tronc » finit par un c muet.'),
-    M('u1-ave-309', 3, T, 'Au', 'bou…', 'bout', 'du sentier, on découvre un lac turquoise.', 'Pense au verbe « aboutir », arriver au bout : on y entend le t. Le mot « bout » finit donc par un t muet.'),
-    M('u1-ave-310', 3, T, 'Le singe croque un', 'frui…', 'fruit', 'tombé de l\'arbre.', 'Pense à un « arbre fruitier », qui donne des fruits : on y entend le t. « Fruit » finit donc par un t muet.'),
+    M('u1-ave-309', 3, T, 'Au refuge, le gardien verse un', 'siro…', 'sirop', 'de menthe dans les gourdes des marcheurs.', 'Pense au verbe « siroter », boire à petites gorgées : on y entend le p. « Sirop » finit donc par un p muet.'),
+    M('u1-ave-310', 3, T, 'Après six heures de marche sous le soleil, un long', 'repo…', 'repos', 's\'impose au refuge.', 'Pense au verbe « reposer » : on y entend le s, qui chante « z ». Le mot « repos » finit donc par un s muet.'),
 
     // Palier 4 : pièges, les mots à mémoriser et les familles qui trompent
     M('u1-ave-401', 4, T, 'Au retour, Malik est le', 'héro…', 'héros', 'du village.', 'Piège ! « Héroïne » et « héroïque » n\'ont pas de s, mais « héros » finit par un s muet. C\'est un mot à mémoriser.'),
@@ -52,7 +52,7 @@
     M('u1-ave-406', 4, T, 'La boussole est l\'', 'outi…', 'outil', 'le plus utile de l\'explorateur.', 'Piège ! Le l de « outil » ne se prononce pas. Pense à « outiller », équiper d\'outils : le l y est toujours écrit.'),
     M('u1-ave-407', 4, T, 'Les campeurs regardent les étoiles toute la', 'nui…', 'nuit', '.', 'Piège ! On n\'entend rien à la fin, mais « nuit » prend un t, comme une « nuitée », une nuit passée au refuge.'),
     M('u1-ave-408', 4, T, 'Les explorateurs marchent dans le', 'respe…', 'respect', 'de la nature.', 'Piège ! Deux lettres muettes à la fin : le c et le t. Pense au verbe « respecter », où on les entend toutes les deux.'),
-    M('u1-ave-409', 4, T, 'Un', 'tapi…', 'tapis', 'de mousse recouvre le sol de la forêt.', 'Piège ! On n\'entend pas le s, mais pense au verbe « tapisser », couvrir comme un tapis : le s revient.'),
+    M('u1-ave-409', 4, T, 'Au sommet, le médecin de l\'expédition prend le', 'pou…', 'pouls', 'de chaque grimpeur essoufflé.', 'Piège ! Deux lettres muettes : le l et le s. Pense à la « pulsation », un battement du cœur : on y entend le l et le s.'),
     M('u1-ave-410', 4, T, 'Après l\'ascension, chacun est', 'heureu…', 'heureux', 'd\'admirer la vue.', 'Piège ! Le féminin « heureuse » a un s, mais le masculin « heureux » finit par un x muet. À mémoriser.')
   ]);
 
@@ -140,18 +140,18 @@
     A('u3-ave-306', 3, T, 'La', 'v…gétation', 'végétation', 'de la jungle est très épaisse.', 'Coupe en syllabes : vé-gé-ta-tion. Les deux e finissent leur syllabe et se disent « é » : accent aigu.'),
     A('u3-ave-307', 3, T, 'Les mules soulèvent un nuage de', 'poussi…re', 'poussière', 'sur la piste.', 'Coupe en syllabes : pous-siè-re. La syllabe d\'après a un e muet, donc on met un accent grave.'),
     A('u3-ave-308', 3, T, 'Pour devenir exploratrice, Inès étudie la', 'g…ographie', 'géographie', '.', 'Coupe en syllabes : gé-o-gra-phie. Le e finit sa syllabe et se dit « é » : il prend un accent aigu.'),
-    A('u3-ave-309', 3, T, 'La reporter filme le volcan avec sa', 'cam…ra', 'caméra', '.', 'Coupe en syllabes : ca-mé-ra. Le e finit sa syllabe et se dit « é » : il prend un accent aigu.'),
-    A('u3-ave-310', 3, T, 'Au marché, Paul', 'ach…te', 'achète', 'une boussole neuve.', 'Coupe en syllabes : a-chè-te. La syllabe d\'après a un e muet, donc on met un accent grave.'),
+    A('u3-ave-309', 3, T, 'Dans le désert, des savants étudient une', 'm…téorite', 'météorite', 'tombée du ciel il y a très longtemps.', 'Coupe en syllabes : mé-té-o-ri-te. Le premier e finit sa syllabe et se dit « é » : il prend un accent aigu.'),
+    A('u3-ave-310', 3, T, 'Sur le vieux chemin de montagne, les', 'p…lerins', 'pèlerins', 'marchent vers un monastère perché.', 'Coupe en syllabes : pè-le-rins. La syllabe d\'après a un e muet, donc on met un accent grave, comme pè-re.'),
 
     // Palier 4 : pièges, pas d'accent devant deux consonnes ou une consonne prononcée
     A('u3-ave-401', 4, T, 'L\'', '…scalade', 'escalade', 'de la falaise demande du courage.', 'Piège ! Coupe en syllabes : es-ca-la-de. Le s se prononce dans la syllabe du e : pas d\'accent.'),
     A('u3-ave-402', 4, T, 'Le plongeur remonte une', 'p…rle', 'perle', 'rose.', 'Piège ! Coupe en syllabes : per-le. Le r se prononce dans la syllabe du e : pas d\'accent, comme « mer ».'),
     A('u3-ave-403', 4, T, 'Après la traversée, les marins sont contents de retrouver la', 't…rre', 'terre', '.', 'Piège ! Le e est suivi de deux r : pas d\'accent. On l\'entend pourtant « è », comme dans « belle ».'),
-    A('u3-ave-404', 4, T, 'Du haut du phare, on voit la', 'm…r', 'mer', 'à perte de vue.', 'Piège ! Le r se prononce dans la même syllabe que le e : pas d\'accent. C\'est l\'exemple de la carte.'),
+    A('u3-ave-404', 4, T, 'Du haut du phare, les voyageurs admirent une', 'm…rveille', 'merveille', 'de la nature : un immense arc-en-ciel.', 'Piège ! Coupe en syllabes : mer-veil-le. Le r se prononce dans la syllabe du e : pas d\'accent, même si on entend « è ».'),
     A('u3-ave-405', 4, T, 'Les campeurs s\'allongent dans l\'', 'h…rbe', 'herbe', 'haute.', 'Piège ! Coupe en syllabes : her-be. Le r se prononce dans la syllabe du e : pas d\'accent.'),
     A('u3-ave-406', 4, T, 'Il fait frais : Malo enfile sa', 'v…ste', 'veste', 'de laine.', 'Piège ! Ici, le s est toujours là et se prononce : ves-te. Pas d\'accent, alors que « vêtement » a perdu son s.'),
     A('u3-ave-407', 4, T, 'Une vieille', 'l…ttre', 'lettre', 'raconte le voyage du capitaine.', 'Piège ! Le e est suivi de deux t : pas d\'accent. On l\'entend pourtant « è », comme dans « nette ».'),
-    A('u3-ave-408', 4, T, 'Il garde la carte au', 's…c', 'sec', 'dans son sac.', 'Piège ! Le c se prononce dans la même syllabe que le e : pas d\'accent. C\'est l\'exemple de la carte.'),
+    A('u3-ave-408', 4, T, 'Un étrange', 'ins…cte', 'insecte', 'aux ailes bleues se pose sur la carte du capitaine.', 'Piège ! Coupe en syllabes : in-sec-te. Le c se prononce dans la syllabe du e : pas d\'accent, comme dans « sec ».'),
     A('u3-ave-409', 4, T, 'Le chemin mène à une vieille', 'f…rme', 'ferme', 'au pied de la montagne.', 'Piège ! Coupe en syllabes : fer-me. Le r se prononce dans la syllabe du e : pas d\'accent.'),
     A('u3-ave-410', 4, T, 'Les randonneurs marchent sur la', 'cr…te', 'crête', 'de la montagne.', 'Piège ! « Crête » garde la trace d\'un ancien s, mais aucun mot courant ne le montre. Retiens son ê.')
   ]);
@@ -197,12 +197,12 @@
     B('u4-ave-401', 4, T, 'Dans son sac, Lise cache des', 'bo…bons', 'bonbons', 'pour la pause.', 'Piège ! « Bonbon » est une exception de la carte : on garde le n devant le b. À mémoriser.'),
     B('u4-ave-402', 4, T, 'La montée est raide ;', 'néa…moins', 'néanmoins', ', tout le monde arrive au sommet.', 'Piège ! « Néanmoins » est une exception de la carte : on garde le n devant le m. À mémoriser.'),
     B('u4-ave-403', 4, T, 'Le campement garde une', 'bo…bonne', 'bonbonne', 'd\'eau fraîche.', 'Piège ! « Bonbonne » est une exception de la carte, comme « bonbon » : on garde le n devant le b.'),
-    B('u4-ave-404', 4, T, 'Les explorateurs plient leur', 'te…te', 'tente', 'avant de partir.', 'Piège ! La lettre suivante est un t, pas m, b ou p : on écrit donc n, comme dans « un enfant ».'),
-    B('u4-ave-405', 4, T, 'Un', 'se…tier', 'sentier', 'serpente à travers les fougères.', 'Piège ! La lettre suivante est un t, pas m, b ou p : on écrit donc n, comme dans « une dent ».'),
-    B('u4-ave-406', 4, T, 'Des perroquets colorés volent dans la', 'ju…gle', 'jungle', '.', 'Piège ! La lettre suivante est un g, pas m, b ou p : on écrit donc n, comme dans « un ongle ».'),
-    B('u4-ave-407', 4, T, 'Une', 'la…terne', 'lanterne', 'éclaire l\'entrée de la grotte.', 'Piège ! La lettre suivante est un t, pas m, b ou p : on écrit donc n, comme dans « une plante ».'),
+    B('u4-ave-404', 4, T, 'Le', 'parfu…', 'parfum', 'des fleurs de vanille embaume toute la forêt.', 'Piège ! Rien ne suit le son « un », et pourtant on écrit m : un parfum, comme dans « parfumer ». À mémoriser.'),
+    B('u4-ave-405', 4, T, 'Au loin, les sommets', 'e…eigés', 'enneigés', 'brillent sous le soleil du matin.', 'Piège ! Devant un n, on écrit n et non m : en-neigé, couvert de neige, avec en- devant. Les deux n se suivent.'),
+    B('u4-ave-406', 4, T, 'Avant l\'aube, le', 'cha…', 'chant', 'des oiseaux réveille tout le campement.', 'Piège ! On entend la même chose que « un champ », mais ici c\'est le chant, de la famille de « chanter » : n devant le t.'),
+    B('u4-ave-407', 4, T, 'Dans le ciel du désert brillent des étoiles', 'i…ombrables', 'innombrables', '.', 'Piège ! Devant un n, on écrit n et non m : in-nombrable, qu\'on ne peut pas compter. Les deux n se suivent.'),
     B('u4-ave-408', 4, T, 'Cette', 'ave…ture', 'aventure', 'restera notre plus beau souvenir.', 'Piège ! La lettre suivante est un t, pas m, b ou p : on écrit donc n, comme dans « le vent ».'),
-    B('u4-ave-409', 4, T, 'La', 'mo…tagne', 'montagne', 'est couverte de neige.', 'Piège ! La lettre suivante est un t, pas m, b ou p : on écrit donc n. C\'est l\'exemple de la carte.'),
+    B('u4-ave-409', 4, T, 'Le vieux guide connaît le', 'no…', 'nom', 'de chaque étoile du ciel austral.', 'Piège ! Rien ne suit le son « on », et pourtant on écrit m : un nom, comme dans « prénom ». À mémoriser.'),
     B('u4-ave-410', 4, T, 'Les amis partent', 'e…semble', 'ensemble', 'vers la vallée.', 'Piège ! Devant le s, on écrit n : en-semble. Mais plus loin, devant le b, on écrit bien m : ensemble.')
   ]);
 })();

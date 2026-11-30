@@ -16,15 +16,15 @@
     E('a5-esp-106', 1, T, 'Mes deux frères sont', 'rester', 'restés', 'dehors pour observer les étoiles filantes.', 'Qui est-ce qui est resté ? « Mes deux frères », masculin pluriel : le participe prend un s, restés.', ['resté', 'restées', 'rester']),
     E('a5-esp-107', 1, T, 'Une petite météorite est', 'tomber', 'tombée', 'dans un champ près du village.', 'Le sujet « une petite météorite » est féminin singulier : avec « être », le participe prend un e, tombée.', ['tombé', 'tombées', 'tomber']),
     E('a5-esp-108', 1, T, 'L\'astronaute Thomas est', 'sortir', 'sorti', 'de la station pour réparer un panneau solaire.', 'Le sujet est « Thomas », un garçon, masculin singulier : avec « être », le participe reste « sorti ».', ['sortie', 'sortis', 'sortir']),
-    E('a5-esp-109', 1, T, 'Les deux astronautes, Inès et Maya, sont', 'entrer', 'entrées', 'dans le module de la station.', 'Le sujet désigne deux filles, Inès et Maya, féminin pluriel : avec « être », on ajoute -es, entrées.', ['entré', 'entrés', 'entrer']),
+    E('a5-esp-109', 1, T, 'Les jeunes ingénieures sont', 'entrer', 'entrées', 'dans la salle de contrôle.', 'Le sujet « les jeunes ingénieures » est féminin pluriel : avec « être », on ajoute -es, entrées.', ['entré', 'entrés', 'entrer']),
     E('a5-esp-110', 1, T, 'Le petit robot est', 'descendre', 'descendu', 'lentement jusqu\'au fond du cratère.', 'Qui est-ce qui est descendu ? « Le petit robot », masculin singulier : le participe s\'écrit « descendu ».', ['descendue', 'descendus', 'descendre']),
 
     // Palier 2 : saisie, sujet clair, verbes de mouvement et d'état
     E('a5-esp-201', 2, T, 'Les fusées réutilisables sont', 'revenir', 'revenues', 'sur leur plateforme d\'atterrissage.', 'Le sujet « les fusées réutilisables » est féminin pluriel : avec « être », le participe prend -es, revenues.'),
-    E('a5-esp-202', 2, T, 'Hier, Lucie est', 'aller', 'allée', 'au planétarium avec sa classe.', 'Le sujet « Lucie » est une fille, féminin singulier : avec « être », le participe prend un e, allée.'),
+    E('a5-esp-202', 2, T, 'Hier, Lucie est enfin', 'aller', 'allée', 'au planétarium avec toute sa classe.', 'Le petit mot « enfin » s\'intercale, mais le sujet reste « Lucie », une fille : avec « être », le participe prend un e, allée.'),
     E('a5-esp-203', 2, T, 'Les premiers hommes sur la Lune sont', 'arriver', 'arrivés', 'en juillet 1969.', 'Le sujet « les premiers hommes » est masculin pluriel : avec « être », on ajoute un s au participe, arrivés.'),
     E('a5-esp-204', 2, T, 'La sonde est', 'entrer', 'entrée', 'dans l\'atmosphère de Mars sans problème.', 'Qui est-ce qui est entré ? « La sonde », féminin singulier : avec « être », le participe prend un e, entrée.'),
-    E('a5-esp-205', 2, T, 'Nos amis sont', 'venir', 'venus', 'observer la Lune avec notre télescope.', 'Le sujet « nos amis » est masculin pluriel : avec « être », le participe prend un s, venus.'),
+    E('a5-esp-205', 2, T, 'Nos amis du club d\'astronomie sont', 'venir', 'venus', 'observer la Lune avec notre télescope.', 'Qui est-ce qui est venu ? « Nos amis », masculin pluriel, et non « le club » : avec « être », le participe prend un s, venus.'),
     E('a5-esp-206', 2, T, 'Cette étoile est', 'naître', 'née', 'il y a plusieurs millions d\'années.', 'Le sujet « cette étoile » est féminin singulier : le participe de « naître » est « né », et il prend un e, née.'),
     E('a5-esp-207', 2, T, 'Les deux comètes sont', 'devenir', 'devenues', 'visibles à l\'œil nu au mois de mars.', 'Le sujet « les deux comètes » est féminin pluriel : avec « être », on ajoute -es au participe, devenues.'),
     E('a5-esp-208', 2, T, 'Le télescope spatial est', 'partir', 'parti', 'vers un point très éloigné de la Terre.', 'Le sujet « le télescope spatial » est masculin singulier : avec « être », le participe reste « parti ».'),
@@ -47,10 +47,10 @@
     E('a5-esp-401', 4, T, 'Voici les sondes qui sont', 'arriver', 'arrivées', 'le plus loin dans le système solaire.', '« Qui » remplace « les sondes », féminin pluriel : avec « être », le participe s\'écrit « arrivées ».'),
     E('a5-esp-402', 4, T, 'Dans le ciel du soir est', 'apparaître', 'apparue', 'une magnifique comète verte.', 'Le sujet est placé après le verbe : c\'est « une comète », féminin singulier. Le participe s\'écrit « apparue ».'),
     E('a5-esp-403', 4, T, 'Mesdames, vous êtes', 'venir', 'venues', 'nombreuses à la soirée d\'observation.', '« Vous » désigne ici des dames, féminin pluriel : avec « être », le participe prend -es, venues.'),
-    E('a5-esp-404', 4, T, 'Les deux sondes Voyager sont', 'sortir', 'sorties', 'de la grande bulle qui entoure le Soleil.', 'Le sujet « les deux sondes » est féminin pluriel : le participe de « sortir » prend -es, sorties.'),
+    E('a5-esp-404', 4, T, 'Les deux sondes, après un voyage de plusieurs dizaines d\'années, sont', 'sortir', 'sorties', 'de la grande bulle qui entoure le Soleil.', 'Le sujet « les deux sondes » est loin du verbe, et « un voyage » s\'intercale : on accorde au féminin pluriel, sorties.'),
     E('a5-esp-405', 4, T, 'Chloé, Inès et moi, trois passionnées d\'étoiles, nous sommes', 'arriver', 'arrivées', 'en avance.', '« Nous », ce sont trois filles, « trois passionnées » : le participe est au féminin pluriel, arrivées.'),
     E('a5-esp-406', 4, T, 'La sonde et son robot sont', 'descendre', 'descendus', 'ensemble sur la surface de la comète.', 'Le sujet réunit un nom féminin, « la sonde », et un nom masculin, « son robot » : on accorde au masculin pluriel.'),
-    E('a5-esp-407', 4, T, 'Le Soleil est', 'naître', 'né', 'il y a environ 4,6 milliards d\'années.', 'Le sujet « le Soleil » est masculin singulier : le participe de « naître » s\'écrit « né », sans e ni s.'),
+    E('a5-esp-407', 4, T, 'Il y a environ 4,6 milliards d\'années est', 'naître', 'né', 'notre Soleil, au cœur d\'un immense nuage de gaz.', 'Le sujet est placé après le verbe : « notre Soleil », masculin singulier. « Années » n\'est pas le sujet : le participe s\'écrit « né ».'),
     E('a5-esp-408', 4, T, 'Au lever du jour, la Lune et les planètes sont', 'devenir', 'devenues', 'invisibles.', 'Le sujet réunit deux noms féminins, « la Lune » et « les planètes » : on accorde au féminin pluriel, devenues.'),
     E('a5-esp-409', 4, T, 'Sur la Lune, où sont', 'aller', 'allés', 'douze hommes, il n\'y a pas de vent.', 'Le sujet est placé après le verbe : « douze hommes », masculin pluriel. Le participe prend un s, allés.'),
     E('a5-esp-410', 4, T, 'Après six mois en orbite, la spationaute est', 'retourner', 'retournée', 'avec joie auprès de sa famille.', 'Le petit mot « la » montre que « la spationaute » est une femme : le participe prend un e, retournée.')
@@ -73,7 +73,7 @@
     H('a6-esp-201', 2, T, 'Les spationautes Emma et Zoé ont', 'dormir', 'dormi', 'dans des sacs de couchage fixés au mur.', 'Avec « avoir », on n\'accorde pas avec le sujet « Emma et Zoé », et rien ne répond à « quoi ? » : dormi.'),
     H('a6-esp-202', 2, T, 'Les filles de ma classe ont', 'écrire', 'écrit', 'une lettre aux astronautes de la station.', 'Elles ont écrit quoi ? « une lettre », placée après le verbe : avec « avoir », le participe reste « écrit ».'),
     H('a6-esp-203', 2, T, 'La comète a', 'traverser', 'traversé', 'le ciel pendant plusieurs semaines.', 'Elle a traversé quoi ? « le ciel », placé après le verbe : avec « avoir », pas d\'accord, on écrit « traversé ».'),
-    H('a6-esp-204', 2, T, 'Les étoiles ont', 'briller', 'brillé', 'toute la nuit au-dessus du désert.', 'Avec « avoir », le participe ne s\'accorde pas avec le sujet « les étoiles » : on écrit « brillé ».'),
+    H('a6-esp-204', 2, T, 'Cette nuit-là, les étoiles de la Voie lactée ont', 'briller', 'brillé', 'au-dessus des dunes du désert.', 'Avec « avoir », on n\'accorde pas avec le sujet « les étoiles », et rien ne répond à « quoi ? » : on écrit « brillé ».'),
     H('a6-esp-205', 2, T, 'Mes amies ont', 'prendre', 'pris', 'de superbes photos de la Lune.', 'Elles ont pris quoi ? « de superbes photos », placées après le verbe : avec « avoir », le participe reste « pris ».'),
     H('a6-esp-206', 2, T, 'Aujourd\'hui, la station spatiale a', 'faire', 'fait', 'environ seize fois le tour de la Terre.', 'Elle a fait quoi ? « le tour de la Terre », placé après le verbe : avec « avoir », pas d\'accord, on écrit « fait ».'),
     H('a6-esp-207', 2, T, 'Pendant les vacances, elles ont', 'voir', 'vu', 'une éclipse de Soleil.', 'Elles ont vu quoi ? « une éclipse », placée après le verbe : avec « avoir », le participe reste « vu ».'),
@@ -100,10 +100,10 @@
     H('a6-esp-404', 4, T, 'Cette nébuleuse colorée, le télescope spatial l\'a', 'photographier', 'photographiée', 'en grand détail.', 'Le télescope a photographié quoi ? « l\' », qui remplace « cette nébuleuse », placé avant : accord au féminin.'),
     H('a6-esp-405', 4, T, 'Les combinaisons, les astronautes les ont', 'mettre', 'mises', 'avant la sortie dans l\'espace.', 'Ils ont mis quoi ? « les », qui remplace « les combinaisons », placé avant : mis devient « mises ».'),
     H('a6-esp-406', 4, T, 'La lunette que Papi m\'a', 'offrir', 'offerte', 'grossit cinquante fois.', 'Papi a offert quoi ? « que », c\'est-à-dire « la lunette » (« m\' » veut dire « à moi ») : offert devient « offerte ».'),
-    H('a6-esp-407', 4, T, 'Les deux comètes que le télescope a', 'repérer', 'repérées', 'cette semaine ont de longues queues.', 'Le télescope a repéré quoi ? « que », c\'est-à-dire « les deux comètes », placé avant : accord au féminin pluriel.'),
+    H('a6-esp-407', 4, T, 'Les astronomes annoncent que la sonde a', 'photographier', 'photographié', 'deux petites lunes inconnues.', 'Piège : ce « que » ne remplace aucun nom, il annonce la nouvelle. La sonde a photographié quoi ? « deux petites lunes », placé après : pas d\'accord.'),
     H('a6-esp-408', 4, T, 'Ces images de Saturne, qui les a', 'prendre', 'prises', '?', 'On a pris quoi ? « les », qui remplace « ces images », placé avant le verbe : pris devient « prises ».'),
     H('a6-esp-409', 4, T, 'La maquette du système solaire que mes frères ont', 'fabriquer', 'fabriquée', 'tourne toute seule.', '« Que » remplace « la maquette », pas « le système solaire » : accord au féminin singulier, fabriquée.'),
-    H('a6-esp-410', 4, T, 'Les questions que vous avez', 'poser', 'posées', 'à l\'astronaute étaient très intéressantes.', 'Vous avez posé quoi ? « que », c\'est-à-dire « les questions », placé avant : accord au féminin pluriel, posées.')
+    H('a6-esp-410', 4, T, 'Avant le départ, la directrice de la mission leur a', 'souhaiter', 'souhaité', 'bonne chance.', 'Piège : « leur » veut dire « à eux » et répond à « à qui ? », pas à « quoi ? ». Elle a souhaité quoi ? « bonne chance », placé après : pas d\'accord.')
   ]);
 
   LettresBank.add('acc-7', [
@@ -115,7 +115,7 @@
     K('a7-esp-105', 1, T, 'Ma cousine a un pyjama couvert d\'étoiles', 'argent', 'argent', 'et de lunes dorées.', '« Argent » est le nom d\'un métal : cette couleur vient d\'un nom et ne s\'accorde pas avec « étoiles ».', ['argents', 'argentes', 'argente']),
     K('a7-esp-106', 1, T, 'Les aurores polaires dessinent dans le ciel des rubans', 'violet', 'violets', 'et verts.', '« Violet » est une couleur simple : il s\'accorde avec « des rubans », masculin pluriel, et prend un s.', ['violet', 'violettes', 'violette']),
     K('a7-esp-107', 1, T, 'Au musée, on voit des météorites', 'noir', 'noires', 'et très lourdes.', '« Noir » est une couleur simple : elle s\'accorde avec « des météorites », féminin pluriel, et prend -es.', ['noirs', 'noir', 'noire']),
-    K('a7-esp-108', 1, T, 'Au coucher du soleil, les nuages deviennent', 'rose', 'roses', 'au-dessus de l\'observatoire.', '« Rose » vient d\'une fleur, mais il fait partie des couleurs qui s\'accordent : avec « les nuages », il prend un s.', ['rose', 'rosent', 'rosées']),
+    K('a7-esp-108', 1, T, 'Au coucher du soleil, les nuages deviennent', 'jaune', 'jaunes', 'au-dessus de l\'observatoire.', '« Jaune » est une couleur simple : il s\'accorde avec « les nuages », au pluriel, et prend un s.', ['jaune', 'jaunis', 'jaunies']),
     K('a7-esp-109', 1, T, 'Les poussières de cette comète forment des taches', 'marron', 'marron', 'sur la photo.', '« Marron » est d\'abord un fruit : cette couleur vient d\'un nom et ne s\'accorde pas avec « des taches ».', ['marrons', 'marronnes', 'marronne']),
     K('a7-esp-110', 1, T, 'Sur Jupiter, on voit de larges bandes', 'brun', 'brunes', 'et blanches.', '« Brun » est une couleur simple : il s\'accorde avec « de larges bandes », féminin pluriel, et prend -es.', ['bruns', 'brun', 'brune']),
 
@@ -146,11 +146,11 @@
     // Palier 4 : saisie, pièges mélangés (attribut, deux couleurs, couleurs composées)
     K('a7-esp-401', 4, T, 'Les yeux de la petite astronaute du dessin animé sont', 'vert', 'verts', 'comme deux émeraudes.', 'Le chef est « les yeux », pas « astronaute » : la couleur simple « vert » se met au masculin pluriel, verts.'),
     K('a7-esp-402', 4, T, 'Les fusées miniatures du club sont', 'rouge vif', 'rouge vif', 'et blanches.', '« Rouge vif » est fait de deux mots : il ne s\'accorde pas, alors que « blanches », couleur simple, s\'accorde.'),
-    K('a7-esp-403', 4, T, 'La spationaute a des yeux', 'marron', 'marron', 'et un grand sourire.', '« Marron » vient du nom d\'un fruit : cette couleur reste invariable, même avec « des yeux ».'),
+    K('a7-esp-403', 4, T, 'Les yeux de la jeune spationaute, sur l\'affiche de la mission, sont', 'marron', 'marron', 'et pétillants.', '« Marron » vient du nom d\'un fruit : il reste invariable, même loin de « les yeux », alors que « pétillants » s\'accorde.'),
     K('a7-esp-404', 4, T, 'Les nébuleuses du poster sont', 'pourpre', 'pourpres', 'et dorées.', '« Pourpre » fait partie des couleurs qui s\'accordent : avec « les nébuleuses », au pluriel, il prend un s.'),
     K('a7-esp-405', 4, T, 'Les nuages de Vénus sont', 'jaune pâle', 'jaune pâle', 'et très épais.', '« Jaune pâle » est une couleur faite de deux mots : elle ne s\'accorde pas avec « les nuages ».'),
-    K('a7-esp-406', 4, T, 'Le soir, les écrans du centre de contrôle projettent des reflets', 'émeraude', 'émeraude', 'sur les murs.', '« Émeraude » est le nom d\'une pierre précieuse : cette couleur ne s\'accorde pas avec « des reflets ».'),
-    K('a7-esp-407', 4, T, 'Le drapeau de la mission a des bandes', 'bleu', 'bleues', 'et blanches.', 'Chaque couleur simple s\'accorde avec « des bandes », féminin pluriel : bleues et blanches.'),
+    K('a7-esp-406', 4, T, 'Au-dessus du cercle polaire, les aurores dessinent des voiles', 'émeraude', 'émeraude', 'et des franges roses.', '« Émeraude » est le nom d\'une pierre : il ne s\'accorde pas avec « des voiles ». « Rose », lui, fait partie des couleurs qui s\'accordent.'),
+    K('a7-esp-407', 4, T, 'Dans le télescope, la planète Mars brille d\'une lueur', 'orangé', 'orangée', 'très douce.', 'Piège : « orange » ne change pas, mais « orangé » est un adjectif tiré de ce nom. Il s\'accorde avec « une lueur » : orangée.'),
     K('a7-esp-408', 4, T, 'Les roches de la Lune sont', 'gris foncé', 'gris foncé', 'dans les mers et plus claires ailleurs.', '« Gris foncé » est une couleur faite de deux mots : elle reste invariable, même avec « les roches ».'),
     K('a7-esp-409', 4, T, 'Mon frère dessine des comètes avec des queues', 'citron', 'citron', 'et des têtes blanches.', '« Citron » est le nom d\'un fruit : cette couleur ne s\'accorde pas avec « des queues ».'),
     K('a7-esp-410', 4, T, 'Sur l\'affiche du festival, les petites lunes semblent', 'rose', 'roses', 'à côté d\'une planète géante.', 'Après « semblent », la couleur parle de « les petites lunes » : « rose » s\'accorde et prend un s.')
@@ -166,7 +166,7 @@
     N('a8-esp-106', 1, T, 'La sonde a envoyé', '120', 'cent vingt', 'photos de la comète.', '« Cent » n\'est pas multiplié, et « vingt » n\'est pas multiplié non plus : aucun des deux ne prend de s.', ['cents vingt', 'cent vingts', 'cent-vingts']),
     N('a8-esp-107', 1, T, 'Une journée sur Mars dure environ', '24', 'vingt-quatre', 'heures et quarante minutes.', 'On met un trait d\'union entre les nombres plus petits que cent, et « vingt » n\'est pas multiplié : vingt-quatre.', ['vingt quatre', 'vingts-quatre', 'vint-quatre']),
     N('a8-esp-108', 1, T, 'Ce satellite fait le tour de la Terre en', '90', 'quatre-vingt-dix', 'minutes environ.', '« Vingt » est suivi de « dix » : il ne termine pas le nombre et ne prend donc pas de s, quatre-vingt-dix.', ['quatre-vingts-dix', 'quatre-vingt-dixs', 'quatres-vingt-dix']),
-    N('a8-esp-109', 1, T, 'L\'observatoire du Pic du Midi se trouve à près de', '2 900', 'deux mille neuf cents', 'mètres d\'altitude.', '« Mille » ne prend jamais de s. « Cent », multiplié par neuf et à la fin du nombre, prend un s.', ['deux milles neuf cents', 'deux mille neuf cent', 'deux milles neuf cent']),
+    N('a8-esp-109', 1, T, 'Le planétarium de notre ville peut accueillir', '300', 'trois cents', 'visiteurs.', '« Cent » est multiplié par trois et termine le nombre : il prend un s, trois cents.', ['trois cent', 'troi cents', 'trois cens']),
     N('a8-esp-110', 1, T, 'Notre classe a lâché', '21', 'vingt et un', 'petits ballons pour la fête de l\'espace.', 'Dans « vingt et un », le petit mot « et » remplace le trait d\'union, et « vingt » n\'est pas multiplié : pas de s.', ['vingts et un', 'vint et un', 'vingts-et-un']),
 
     // Palier 2 : saisie, nombres courants avec vingt, cent et mille
@@ -196,13 +196,13 @@
     // Palier 4 : saisie, pièges (vingt et cent devant mille, et un, soixante et onze)
     N('a8-esp-401', 4, T, 'La Lune se trouve à environ', '384 000', 'trois cent quatre-vingt-quatre mille', 'kilomètres de la Terre.', '« Cent » et « vingt » sont suivis d\'autres nombres : pas de s. « Mille » ne prend jamais de s.'),
     N('a8-esp-402', 4, T, 'Ce soir, le planétarium accueille', '201', 'deux cent un', 'élèves.', '« Cent » est multiplié par deux, mais suivi de « un » : il ne prend pas de s, et on n\'ajoute pas « et ».'),
-    N('a8-esp-403', 4, T, 'En', '2026', 'deux mille vingt-six', ', notre club d\'astronomie fête ses cinquante ans.', '« Mille » ne prend jamais de s, et un trait d\'union relie « vingt » et « six » : deux mille vingt-six.'),
+    N('a8-esp-403', 4, T, 'Chaque année, plus de', '200 000', 'deux cent mille', 'curieux visitent le musée de l\'espace.', 'Piège : « cent » est multiplié par deux, mais il est suivi de « mille » : il ne finit pas le nombre, donc pas de s. « Mille » reste invariable.'),
     N('a8-esp-404', 4, T, 'Le satellite prend', '80 000', 'quatre-vingt mille', 'photos de la Terre chaque année.', 'Piège : devant « mille », « vingt » ne termine pas le nombre. Il ne prend donc pas de s, quatre-vingt mille.'),
     N('a8-esp-405', 4, T, 'Le diamètre de Jupiter atteint environ', '140 000', 'cent quarante mille', 'kilomètres.', 'On n\'écrit pas « un » devant « cent », « cent » est suivi d\'un nombre, et « mille » est invariable.'),
-    N('a8-esp-406', 4, T, 'La Terre tourne autour du Soleil en', '365', 'trois cent soixante-cinq', 'jours et six heures environ.', '« Cent » est suivi de « soixante-cinq » : il ne prend pas de s. Un trait d\'union relie « soixante » et « cinq ».'),
+    N('a8-esp-406', 4, T, 'Pour voir les comètes, ouvre ton livre à la page', '280', 'deux cent quatre-vingt', '.', 'Piège : ici le nombre donne un rang, la deux cent quatre-vingtième page. « Cent » et « vingt » ne prennent alors pas de s.'),
     N('a8-esp-407', 4, T, 'Cette étoile se trouve à', '71', 'soixante et onze', 'années-lumière de nous.', 'Comme « vingt et un », on écrit « soixante et onze » avec « et », sans trait d\'union.'),
-    N('a8-esp-408', 4, T, 'Les ingénieurs vérifient', '1 600', 'mille six cents', 'pièces de la sonde.', 'Pas de « un » devant « mille ». « Cent », multiplié par six, termine le nombre : il prend un s, six cents.'),
-    N('a8-esp-409', 4, T, 'Uranus met', '84', 'quatre-vingt-quatre', 'ans à faire le tour du Soleil.', '« Vingt » est suivi de « quatre » : il ne termine pas le nombre, donc pas de s, quatre-vingt-quatre.'),
+    N('a8-esp-408', 4, T, 'Les ingénieurs vérifient', '21 600', 'vingt et un mille six cents', 'pièces de la sonde.', '« Vingt et un » s\'écrit avec « et », « mille » ne prend jamais de s, et « cent », multiplié par six et à la fin, prend un s.'),
+    N('a8-esp-409', 4, T, 'Le vieux télescope de l\'observatoire fête cette année ses', '91', 'quatre-vingt-onze', 'ans.', 'Piège : on dit « soixante et onze », mais « quatre-vingt-onze », sans « et ». « Vingt » est suivi de « onze » : pas de s.'),
     N('a8-esp-410', 4, T, 'Le télescope spatial Hubble part en orbite en', '1990', 'mille neuf cent quatre-vingt-dix', '.', '« Cent » et « vingt » sont suivis d\'autres nombres : aucun des deux ne prend de s. « Mille » reste invariable.')
   ]);
 })();

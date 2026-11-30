@@ -21,14 +21,14 @@
 
     // Palier 2 : saisie, sujet clair
     E('a5-ani-201', 2, T, 'En octobre, les oies sauvages sont', 'arriver', 'arrivées', 'dans les marais.', 'Le sujet « les oies sauvages » est féminin pluriel : avec « être », le participe prend -es, arrivées.'),
-    E('a5-ani-202', 2, T, 'Ce matin, le coq est', 'sortir', 'sorti', 'le premier du poulailler.', 'Le sujet « le coq » est masculin singulier : avec « être », le participe reste « sorti », sans e ni s.'),
+    E('a5-ani-202', 2, T, 'Ce matin, le coq de la ferme voisine est', 'sortir', 'sorti', 'le premier du poulailler.', 'Le sujet est « le coq », masculin singulier, et non « la ferme voisine » : le participe reste « sorti », sans e ni s.'),
     E('a5-ani-203', 2, T, 'Trois poussins sont', 'naître', 'nés', 'dans la couveuse de notre classe.', 'Le sujet « trois poussins » est masculin pluriel : le participe de « naître » est « né », et il prend un s, nés.'),
     E('a5-ani-204', 2, T, 'La jument est', 'aller', 'allée', 'boire à la rivière avec son poulain.', 'Qui est-ce qui est allé boire ? « La jument », féminin singulier : avec « être », le participe prend un e, allée.'),
-    E('a5-ani-205', 2, T, 'Les lionnes sont', 'rester', 'restées', 'à l\'ombre des acacias tout l\'après-midi.', 'Le sujet « les lionnes » est féminin pluriel : avec « être », on ajoute -es au participe, restées.'),
-    E('a5-ani-206', 2, T, 'Hier soir, le hérisson est', 'venir', 'venu', 'manger les croquettes du jardin.', 'Le sujet « le hérisson » est masculin singulier : avec « être », le participe de « venir » reste « venu ».'),
+    E('a5-ani-205', 2, T, 'Les lionnes de la troupe sont', 'rester', 'restées', 'à l\'ombre des acacias tout l\'après-midi.', 'Le sujet est « les lionnes », féminin pluriel ; « de la troupe » ne fait que les préciser. On ajoute -es au participe, restées.'),
+    E('a5-ani-206', 2, T, 'Hier soir, le hérisson est encore', 'venir', 'venu', 'manger les croquettes du jardin.', 'Même avec « encore » entre « est » et le participe, on accorde avec le sujet « le hérisson », masculin singulier : venu.'),
     E('a5-ani-207', 2, T, 'Mes deux tantes sont', 'devenir', 'devenues', 'soigneuses dans un parc animalier.', 'Le sujet « mes deux tantes » est féminin pluriel : avec « être », le participe prend -es, devenues.'),
-    E('a5-ani-208', 2, T, 'Les marmottes sont', 'entrer', 'entrées', 'dans leur terrier pour dormir tout l\'hiver.', 'Qui est-ce qui est entré ? « Les marmottes », féminin pluriel : avec « être », le participe prend -es, entrées.'),
-    E('a5-ani-209', 2, T, 'Le petit lézard est', 'monter', 'monté', 'sur le mur chaud au soleil de midi.', 'Le sujet « le petit lézard » est masculin singulier : avec « être », le participe reste « monté ».'),
+    E('a5-ani-208', 2, T, 'Dès les premiers froids, les marmottes sont', 'entrer', 'entrées', 'dans leur terrier pour hiberner jusqu\'au printemps.', 'Qui est-ce qui est entré ? « Les marmottes », féminin pluriel, et non « les premiers froids » : le participe prend -es, entrées.'),
+    E('a5-ani-209', 2, T, 'Le petit lézard des murailles est', 'monter', 'monté', 'sur le mur chaud au soleil de midi.', 'Le sujet est « le petit lézard », masculin singulier, et non « les murailles » : le participe reste « monté ».'),
     E('a5-ani-210', 2, T, 'La tortue de mer est', 'retourner', 'retournée', 'pondre sur la plage où elle a vu le jour.', 'Le sujet « la tortue de mer » est féminin singulier : avec « être », on ajoute un e au participe, retournée.'),
 
     // Palier 3 : sujet plus loin, « tu », « vous », « je » dont le genre se lit ailleurs
@@ -39,7 +39,7 @@
     E('a5-ani-305', 3, T, 'La harde de biches est', 'sortir', 'sortie', 'du bois au lever du jour.', 'Le sujet est « la harde », pas « biches » : il est féminin singulier, donc le participe prend un seul e, sortie.'),
     E('a5-ani-306', 3, T, 'Le troupeau de vaches est', 'descendre', 'descendu', 'des alpages à la fin de l\'été.', 'Le sujet est « le troupeau », masculin singulier, pas « vaches » : le participe reste « descendu ».'),
     E('a5-ani-307', 3, T, 'Les longues plumes du paon sont', 'tomber', 'tombées', 'pendant sa mue, à la fin de l\'été.', 'Qui est-ce qui est tombé ? « Les longues plumes », pas « le paon » : féminin pluriel, donc tombées.'),
-    E('a5-ani-308', 3, T, 'Une fois leurs plumes poussées, les jeunes manchots sont', 'partir', 'partis', 'vers la mer pour la première fois.', 'Le sujet « les jeunes manchots » est masculin pluriel : avec « être », le participe prend un s, partis.'),
+    E('a5-ani-308', 3, T, 'Les loutres ? Elles sont', 'revenir', 'revenues', 'dans la rivière depuis que l\'eau est redevenue propre.', '« Elles » reprend « les loutres », féminin pluriel : avec « être », le participe prend -es, revenues.'),
     E('a5-ani-309', 3, T, 'Paul et Hugo, vous êtes', 'aller', 'allés', 'donner du foin aux lapins de la ferme ?', '« Vous » désigne Paul et Hugo, deux garçons : avec « être », le participe est au masculin pluriel, allés.'),
     E('a5-ani-310', 3, T, 'La longue file de fourmis est', 'retourner', 'retournée', 'à la fourmilière avant la pluie.', 'Le sujet est « la longue file », pas « fourmis » : il est féminin singulier, donc retournée.'),
 
@@ -51,7 +51,7 @@
     E('a5-ani-405', 4, T, 'Nous, les filles de la classe, nous sommes', 'monter', 'montées', 'sur la colline pour voir passer les grues.', '« Nous » désigne « les filles de la classe », féminin pluriel : avec « être », le participe prend -es, montées.'),
     E('a5-ani-406', 4, T, 'Après un long voyage, une bande de grues cendrées est', 'arriver', 'arrivée', 'au lac du Der.', 'Le sujet est « une bande », féminin singulier, et non « grues » : le verbe « est » le confirme, donc arrivée.'),
     E('a5-ani-407', 4, T, 'Le vétérinaire, que les fermières attendaient, est', 'arriver', 'arrivé', 'avant midi.', 'Le sujet est « le vétérinaire », masculin singulier, pas « les fermières » : le participe reste « arrivé ».'),
-    E('a5-ani-408', 4, T, 'Après six mois, les bébés kangourous sont', 'sortir', 'sortis', 'de la poche de leur mère pour la première fois.', 'Le sujet « les bébés kangourous » est masculin pluriel, même si l\'on parle de leur mère : le participe s\'écrit « sortis ».'),
+    E('a5-ani-408', 4, T, 'C\'est la plus jeune des louves qui est', 'sortir', 'sortie', 'la première de la tanière.', '« Qui » remplace « la plus jeune », féminin singulier, et non « les louves » : le participe prend un seul e, sortie.'),
     E('a5-ani-409', 4, T, 'Au printemps, la famille d\'ours bruns est', 'sortir', 'sortie', 'de sa tanière.', 'Le sujet est « la famille », féminin singulier, et non « ours » : avec « être », le participe prend un e, sortie.'),
     E('a5-ani-410', 4, T, 'La vétérinaire et ses deux assistantes sont', 'venir', 'venues', 'soigner la patte du poney.', 'Le sujet réunit trois femmes, « la vétérinaire » et « ses deux assistantes » : le participe va au féminin pluriel, venues.'),
   ]);
@@ -71,9 +71,9 @@
 
     // Palier 2 : saisie, toujours sans accord
     H('a6-ani-201', 2, T, 'Tout l\'été, les abeilles ont', 'fabriquer', 'fabriqué', 'du miel doré.', 'Avec « avoir », on cherche « quoi ? » : « du miel », placé après. Pas d\'accord avec « les abeilles » : fabriqué.'),
-    H('a6-ani-202', 2, T, 'La chatte de Lina a', 'dormir', 'dormi', 'toute la matinée au soleil.', 'Avec « avoir », pas d\'accord avec le sujet « la chatte » : le participe de « dormir » reste « dormi ».'),
+    H('a6-ani-202', 2, T, 'La chatte de Lina a longtemps', 'dormir', 'dormi', 'au soleil ce matin.', 'Même avec « longtemps » entre « a » et le participe, pas d\'accord avec le sujet « la chatte » : dormi.'),
     H('a6-ani-203', 2, T, 'Des biologistes ont', 'découvrir', 'découvert', 'une nouvelle espèce de grenouille.', 'Ont découvert quoi ? « Une nouvelle espèce », placée après « avoir » : le participe ne s\'accorde pas, découvert.'),
-    H('a6-ani-204', 2, T, 'Les chevreuils ont', 'courir', 'couru', 'dans la clairière au petit matin.', 'Avec « avoir », le participe ne s\'accorde pas avec le sujet « les chevreuils » : il reste « couru ».'),
+    H('a6-ani-204', 2, T, 'Au petit matin, les chevreuils ont souvent', 'courir', 'couru', 'dans cette clairière.', 'Avec « avoir », le participe ne s\'accorde pas avec le sujet « les chevreuils », même séparé par « souvent » : couru.'),
     H('a6-ani-205', 2, T, 'La soigneuse a', 'donner', 'donné', 'un biberon au petit girafon.', 'A donné quoi ? « Un biberon », après le verbe. Avec « avoir », pas d\'accord avec « la soigneuse » : donné.'),
     H('a6-ani-206', 2, T, 'Les écoliers ont', 'peindre', 'peint', 'des nichoirs pour les mésanges du jardin.', 'Ont peint quoi ? « Des nichoirs », placés après « avoir » : le participe de « peindre » reste « peint ».'),
     H('a6-ani-207', 2, T, 'À la nuit tombée, le hibou a', 'ouvrir', 'ouvert', 'ses grands yeux ronds.', 'A ouvert quoi ? « Ses grands yeux », placés après le verbe : avec « avoir », pas d\'accord, ouvert.'),
@@ -98,11 +98,11 @@
     H('a6-ani-402', 4, T, 'Les vaches, c\'est Paul qui les a', 'traire', 'traites', 'ce matin.', '« Les » remplace « les vaches », placé avant « avoir » : on accorde avec elles, pas avec Paul. Féminin pluriel, traites.'),
     H('a6-ani-403', 4, T, 'La petite chèvre que mes sœurs ont', 'soigner', 'soignée', 'gambade de nouveau dans le pré.', '« Que » remplace « la petite chèvre », féminin singulier : on n\'accorde pas avec le sujet « mes sœurs ». Donc soignée.'),
     H('a6-ani-404', 4, T, 'Les vers de terre, la taupe les a', 'trouver', 'trouvés', 'en creusant ses galeries.', '« Les » remplace « les vers de terre », masculin pluriel, placé avant : on n\'accorde pas avec « la taupe ». Trouvés.'),
-    H('a6-ani-405', 4, T, 'Les deux cartes que la maîtresse a', 'afficher', 'affichées', 'montrent le trajet des cigognes.', '« Que » remplace « les deux cartes », féminin pluriel, placé avant « avoir » : on écrit affichées, pas « affiché ».'),
+    H('a6-ani-405', 4, T, 'Des noisettes, l\'écureuil en a', 'cacher', 'caché', 'des dizaines sous la mousse.', 'Piège : le pronom « en », même placé avant « avoir », n\'entraîne pas l\'accord. Le participe reste « caché ».'),
     H('a6-ani-406', 4, T, 'Ce terrier, les lapins l\'ont', 'creuser', 'creusé', 'sous la haie.', '« L\' » remplace « ce terrier », masculin singulier, et non « les lapins » : le participe reste « creusé ».'),
-    H('a6-ani-407', 4, T, 'Les tortues que le vétérinaire a', 'examiner', 'examinées', 'sont en pleine forme.', '« Que » remplace « les tortues », féminin pluriel, placé avant « avoir » : on accorde avec elles, examinées.'),
+    H('a6-ani-407', 4, T, 'Quels oiseaux as-tu', 'voir', 'vus', 'ce matin près de l\'étang ?', 'Tu as vu quoi ? « Quels oiseaux », placé avant le verbe dans la question : masculin pluriel, donc vus.'),
     H('a6-ani-408', 4, T, 'La chouette effraie que Léo a', 'photographier', 'photographiée', 'hier vit dans la grange.', 'Léo a photographié quoi ? « Que », mis pour « la chouette effraie », placé avant : féminin singulier, photographiée.'),
-    H('a6-ani-409', 4, T, 'Ces glands, le geai les a', 'enterrer', 'enterrés', 'au pied du chêne pour l\'hiver.', '« Les » remplace « ces glands », masculin pluriel, placé avant « avoir » : le participe prend un s, enterrés.'),
+    H('a6-ani-409', 4, T, 'Les longs mois que la marmotte a', 'dormir', 'dormi', 'dans son terrier sont enfin terminés.', 'Piège : ici, « que » répond à « combien de temps ? », pas à « quoi ? ». « Dormir » n\'a pas de COD : pas d\'accord, dormi.'),
     H('a6-ani-410', 4, T, 'Les petites mésanges, nous les avons', 'apercevoir', 'aperçues', 'autour du nichoir.', '« Les » remplace « les petites mésanges », placé avant « avoir » : féminin pluriel. Le participe s\'écrit « aperçues ».'),
   ]);
 
@@ -145,15 +145,15 @@
 
     // Palier 4 : couleurs composées et pièges
     K('a7-ani-401', 4, T, 'Les martins-pêcheurs ont des plumes', 'bleu vif', 'bleu vif', 'sur le dos.', '« Bleu vif » est une couleur faite de deux mots : elle ne s\'accorde pas, même avec « des plumes ».'),
-    K('a7-ani-402', 4, T, 'Au printemps, les jeunes pousses que broutent les chevreuils sont', 'vert clair', 'vert clair', '.', '« Vert clair » est une couleur faite de deux mots : aucun accord, même avec « les jeunes pousses ».'),
+    K('a7-ani-402', 4, T, 'Les libellules ont des ailes aux reflets', 'bleu-vert', 'bleu-vert', 'qui scintillent au-dessus de l\'étang.', '« Bleu-vert » associe deux couleurs en un mot composé : il reste invariable, même avec « des reflets ».'),
     K('a7-ani-403', 4, T, 'Les huskys ont souvent des yeux', 'bleu clair', 'bleu clair', 'très perçants.', '« Bleu clair » est une couleur faite de deux mots : elle reste invariable, même avec « des yeux ».'),
     K('a7-ani-404', 4, T, 'Les aras ont des ailes', 'rouge vif', 'rouge vif', 'bordées de bleu.', '« Rouge vif » est une couleur faite de deux mots : elle ne s\'accorde pas avec « des ailes ».'),
     K('a7-ani-405', 4, T, 'Les tourterelles ont des plumes', 'gris perle', 'gris perle', 'très douces.', '« Gris perle » est une couleur faite de deux mots : aucun accord, même avec « des plumes ».'),
     K('a7-ani-406', 4, T, 'Les pies ont des plumes', 'noir', 'noires', 'et blanches.', 'Deux couleurs simples reliées par « et » : chacune s\'accorde avec « des plumes », féminin pluriel. Donc noires.'),
-    K('a7-ani-407', 4, T, 'Les vaches normandes ont des taches', 'marron', 'marron', 'sur le dos et la tête.', 'Piège : « marron » vient du nom d\'un fruit. Il reste invariable, même avec « des taches » au féminin pluriel.'),
+    K('a7-ani-407', 4, T, 'La cigogne blanche a le bec et les pattes', 'rouge', 'rouges', 'bien visibles dans le pré.', '« Rouge » qualifie à la fois « le bec » et « les pattes » : couleur simple, il s\'accorde au pluriel, rouges.'),
     K('a7-ani-408', 4, T, 'En été, les feuilles de chêne que mangent les chenilles sont', 'vert foncé', 'vert foncé', '.', '« Vert foncé » est une couleur faite de deux mots : elle ne s\'accorde pas, même avec « les feuilles ».'),
     K('a7-ani-409', 4, T, 'Les cochons de la ferme ont des oreilles', 'rose', 'roses', 'et pointues.', 'Piège : « rose » vient d\'une fleur, mais s\'accorde quand même. Avec « des oreilles », il prend un s.'),
-    K('a7-ani-410', 4, T, 'En changeant de couleur, le caméléon montre des taches', 'orange', 'orange', 'sur ses flancs.', 'Piège : « orange » vient du nom d\'un fruit. Il reste invariable, même avec « des taches » au pluriel.'),
+    K('a7-ani-410', 4, T, 'Au coucher du soleil, le pelage des renards prend des reflets', 'orangé', 'orangés', 'magnifiques.', 'Piège : « orangé » n\'est pas le nom du fruit, c\'est un adjectif dérivé. Il s\'accorde : des reflets orangés.'),
   ]);
 
   LettresBank.add('acc-8', [
@@ -175,16 +175,16 @@
     N('a8-ani-203', 2, T, 'La ferme pédagogique accueille', '80', 'quatre-vingts', 'enfants chaque semaine.', '« Vingt » est multiplié par quatre et termine le nombre : il prend un s, quatre-vingts.'),
     N('a8-ani-204', 2, T, 'Le soigneur prépare', '500', 'cinq cents', 'grammes de fruits pour le petit singe.', '« Cent » est multiplié par cinq et termine le nombre : il prend un s, cinq cents.'),
     N('a8-ani-205', 2, T, 'L\'apicultrice s\'occupe de', '21', 'vingt et un', 'ruches dans son verger.', 'Avec « et », on ne met pas de traits d\'union entre les mots, et « vingt » reste sans s : vingt et un.'),
-    N('a8-ani-206', 2, T, 'Le troupeau de rennes compte', '300', 'trois cents', 'bêtes au pelage épais.', '« Cent » est multiplié par trois et finit le nombre : on lui ajoute un s, trois cents.'),
+    N('a8-ani-206', 2, T, 'Le troupeau de rennes compte', '95', 'quatre-vingt-quinze', 'bêtes au pelage épais.', '« Vingt » est suivi de « quinze » : il ne termine pas le nombre, donc pas de s, quatre-vingt-quinze.'),
     N('a8-ani-207', 2, T, 'Cette réserve abrite', '1200', 'mille deux cents', 'flamants roses.', '« Mille » ne change jamais. « Cent », multiplié par deux, termine le nombre : il prend un s.'),
-    N('a8-ani-208', 2, T, 'Certains colibris battent des ailes environ', '80', 'quatre-vingts', 'fois par seconde.', '« Vingt » est multiplié par quatre et termine le nombre : il prend un s. On écrit « quatre-vingts fois ».'),
+    N('a8-ani-208', 2, T, 'La ferme pédagogique de notre village héberge', '180', 'cent quatre-vingts', 'animaux.', '« Cent » seul n\'est pas multiplié : pas de s. « Vingt », multiplié par quatre, termine le nombre : quatre-vingts.'),
     N('a8-ani-209', 2, T, 'Le parc compte', '600', 'six cents', 'arbres où nichent les oiseaux.', '« Cent » est multiplié par six et termine le nombre : il prend un s, six cents.'),
     N('a8-ani-210', 2, T, 'La colonie de notre vivarium compte environ', '2000', 'deux mille', 'fourmis.', '« Mille » ne prend jamais de s, même multiplié par deux : on écrit « deux mille ».'),
 
     // Palier 3 : vingt et cent suivis d'un autre nombre, mille au milieu
     N('a8-ani-301', 3, T, 'Cette année, le refuge a trouvé une famille pour', '83', 'quatre-vingt-trois', 'chiens.', '« Vingt » est suivi de « trois » : il ne termine pas le nombre, donc pas de s, quatre-vingt-trois.'),
     N('a8-ani-302', 3, T, 'La grande bergerie abrite', '205', 'deux cent cinq', 'moutons.', '« Cent » est suivi de « cinq » : il ne termine pas le nombre, donc il reste sans s, deux cent cinq.'),
-    N('a8-ani-303', 3, T, 'Cette semaine, les vaches de la ferme ont donné', '3000', 'trois mille', 'litres de lait.', '« Mille » ne prend jamais de s : on écrit « trois mille », sans s à la fin.'),
+    N('a8-ani-303', 3, T, 'Cette semaine, les vaches de la ferme ont donné', '6500', 'six mille cinq cents', 'litres de lait.', '« Mille » ne prend jamais de s. « Cent », multiplié par cinq, termine le nombre : il prend un s, cinq cents.'),
     N('a8-ani-304', 3, T, 'Chaque jour, le zoo nourrit', '480', 'quatre cent quatre-vingts', 'animaux.', '« Cent » est suivi d\'autres nombres : pas de s. « Vingt », multiplié par quatre, finit le nombre : il prend un s.'),
     N('a8-ani-305', 3, T, 'Ce mois-ci, la vétérinaire a fait', '92', 'quatre-vingt-douze', 'visites dans les fermes.', '« Vingt » est suivi de « douze » : il ne termine pas le nombre, donc pas de s, quatre-vingt-douze.'),
     N('a8-ani-306', 3, T, 'Cette année, le centre a soigné', '1300', 'mille trois cents', 'oiseaux sauvages.', '« Mille » reste invariable. « Cent », multiplié par trois, termine le nombre : il prend un s.'),
@@ -199,8 +199,8 @@
     N('a8-ani-403', 4, T, 'Ce printemps, l\'élevage a vu éclore', '381', 'trois cent quatre-vingt-un', 'poussins.', 'Après « quatre-vingt », on n\'écrit pas « et » : quatre-vingt-un. « Cent » et « vingt » ne finissent pas le nombre.'),
     N('a8-ani-404', 4, T, 'Chaque matin,', '5600', 'cinq mille six cents', 'abeilles sortent de cette ruche.', '« Mille » ne prend jamais de s. « Cent », multiplié par six, termine le nombre : il prend un s.'),
     N('a8-ani-405', 4, T, 'Certaines années, sur un étang de Camargue, plus de', '20 000', 'vingt mille', 'flamants roses viennent nicher.', 'Piège : « vingt » n\'est multiplié par rien, et « mille » ne change jamais. On écrit « vingt mille », sans s.'),
-    N('a8-ani-406', 4, T, 'Les enfants ont compté', '280', 'deux cent quatre-vingts', 'graines de tournesol dans la mangeoire.', '« Cent » est suivi d\'autres nombres : pas de s. « Vingt », multiplié par quatre, finit le nombre : il prend un s.'),
-    N('a8-ani-407', 4, T, 'En une semaine, cette cigogne a parcouru', '900', 'neuf cents', 'kilomètres.', '« Cent » est multiplié par neuf et termine le nombre : il prend un s. On écrit « neuf cents ».'),
+    N('a8-ani-406', 4, T, 'Cette grande grotte abrite environ', '80 000', 'quatre-vingt mille', 'chauves-souris.', 'Piège : « vingt » est suivi de « mille », il ne termine donc pas le nombre. Pas de s : quatre-vingt mille.'),
+    N('a8-ani-407', 4, T, 'Lors de la grande migration du Serengeti, près de', '2 000 000', 'deux millions', 'd\'animaux traversent la savane.', 'Piège : « million » est un nom, comme « millier », et non un adjectif numéral : il prend un s, deux millions.'),
     N('a8-ani-408', 4, T, 'Le grand parc ornithologique compte', '1081', 'mille quatre-vingt-un', 'oiseaux.', 'Après « quatre-vingt », pas de « et » : quatre-vingt-un. « Vingt » est suivi de « un », donc il reste sans s.'),
     N('a8-ani-409', 4, T, 'Les bénévoles ont aidé', '4280', 'quatre mille deux cent quatre-vingts', 'crapauds à traverser la route.', '« Mille » ne change pas, « cent » est suivi d\'autres nombres : pas de s. « Quatre-vingts » finit le nombre : un s.'),
     N('a8-ani-410', 4, T, 'Chaque automne, plus de', '200 000', 'deux cent mille', 'grues cendrées traversent la France.', 'Piège : « cent » est suivi de « mille », il ne termine donc pas le nombre et reste sans s. « Mille » ne change pas.'),

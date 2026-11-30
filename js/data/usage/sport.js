@@ -38,8 +38,8 @@
     M('u1-spo-304', 3, T, 'La skieuse porte un bandeau sur le', 'fron…', 'front', 'pour garder ses oreilles au chaud.', 'Pense à « frontal », comme une lampe frontale : on y entend le t. « Front » finit par un t muet.'),
     M('u1-spo-305', 3, T, 'Après une heure de nage, le nageur arrive au', 'bou…', 'bout', 'de son entraînement.', 'Pense au verbe « aboutir » : on y entend le t. Le mot « bout » finit donc par un t muet.'),
     M('u1-spo-306', 3, T, 'Le public est', 'surpri…', 'surpris', 'par le saut du jeune champion.', 'Au féminin, on dit « surprise » : on entend le s, qui chante « z ». « Surpris » garde un s muet.'),
-    M('u1-spo-307', 3, T, 'La patineuse fait un mouvement très', 'élégan…', 'élégant', 'sur la glace.', 'Au féminin, on dit « élégante » : le t s\'entend. Le mot « élégant » garde donc un t muet à la fin.'),
-    M('u1-spo-308', 3, T, 'Le basketteur réussit un tir', 'puissan…', 'puissant', 'depuis très loin.', 'Au féminin, on dit « puissante » : on y entend le t. Le mot « puissant » finit donc par un t muet.'),
+    M('u1-spo-307', 3, T, 'Après une belle remontée, la cycliste termine au premier', 'ran…', 'rang', '.', 'Pense à « ranger » et à « rangée » : on y entend le g. Le mot « rang » finit donc par un g muet, pas par un t.'),
+    M('u1-spo-308', 3, T, 'Le marathonien est un coureur de', 'fon…', 'fond', 'très endurant.', 'Pense à « profond » et à « profondeur » : on y entend le d. Le mot « fond » finit donc par un d muet.'),
     M('u1-spo-309', 3, T, 'L\'arbitre donne un petit coup de', 'siffle…', 'sifflet', 'pour lancer le match.', 'Pense au verbe « siffloter » : on y entend le t. Le mot « sifflet » finit donc par un t muet.'),
     M('u1-spo-310', 3, T, 'Au basket, le ballon fait un grand', 'rebon…', 'rebond', 'sur le panneau.', 'Pense au verbe « rebondir » : on y entend le d. Le mot « rebond » finit donc par un d muet, pas un t.'),
 
@@ -51,7 +51,7 @@
     M('u1-spo-405', 4, T, 'Depuis la rentrée, la jeune nageuse fait de grands', 'progrè…', 'progrès', '.', 'Piège ! Pense au verbe « progresser » : on y entend le s. « Progrès » finit donc par un s muet, pas un t.'),
     M('u1-spo-406', 4, T, 'Après le match, les joueurs boivent un verre de', 'siro…', 'sirop', 'bien frais.', 'Piège ! « Siroter » a un t, mais « sirop » finit par un p muet. C\'est un mot à mémoriser.'),
     M('u1-spo-407', 4, T, 'Le nageur tend les', 'bra…', 'bras', 'devant lui pour glisser dans l\'eau.', 'Piège ! Pense à « brassard » : on y entend le s. Même pour un seul bras, le mot finit par un s muet.'),
-    M('u1-spo-408', 4, T, 'Sur la rivière, nous pagayons dans un petit', 'cano…', 'canot', 'rouge.', 'Pense à « canotage », la promenade en canot : on y entend le t. « Canot » finit donc par un t muet.'),
+    M('u1-spo-408', 4, T, 'Dans ce tournoi de tennis, Hugo est le grand', 'favor…', 'favori', 'de tous les journalistes.', 'Piège ! Au féminin, on dit « favorite », mais le masculin « favori » n\'a pas de t muet. À mémoriser !'),
     M('u1-spo-409', 4, T, 'Le skieur serre son bâton dans son', 'poin…', 'poing', '.', 'Piège ! Pense à « poignet » et à « poignée » : on y entend le g. « Poing » finit donc par un g muet.'),
     M('u1-spo-410', 4, T, 'La cavalière lance son cheval au', 'galo…', 'galop', 'dans la grande prairie.', 'Piège ! Pense au verbe « galoper » : on y entend le p. « Galop » finit donc par un p muet, pas un t.')
   ]);
@@ -87,7 +87,7 @@
     D('u2-spo-303', 3, T, 'L\'arbitre va', 'a…order', 'accorder', 'un penalty à notre équipe.', 'Au début du mot, ac- double souvent le c : accorder, comme accomplir et accélérer.'),
     D('u2-spo-304', 3, T, 'Au fil des tournois, la judoka va', 'a…umuler', 'accumuler', 'les médailles.', 'Au début du mot, ac- double souvent le c : accumuler, comme accorder et accompagner.'),
     D('u2-spo-305', 3, T, 'L\'', 'e…ectif', 'effectif', 'de notre club compte vingt joueurs.', 'Au début du mot, ef- double le f : effectif, comme effet et effort.'),
-    D('u2-spo-306', 3, T, 'Dans la dernière montée, le cycliste fait un gros', 'e…ort', 'effort', '.', 'Au début du mot, ef- double le f : effort, comme effet et effacer.'),
+    D('u2-spo-306', 3, T, 'Le tir puissant du footballeur', 'e…leure', 'effleure', 'le poteau avant de sortir.', 'Au début du mot, ef- double le f : effleurer, comme effort et effacer. Le verbe le garde une fois conjugué.'),
     D('u2-spo-307', 3, T, 'Pour sortir de la piscine, le nageur monte à l\'', 'éche…e', 'échelle', '.', 'Le mot « échelle » finit par -elle : on double le l, comme dans « semelle » et « selle ».'),
     D('u2-spo-308', 3, T, 'Après le match, chaque joueur mange une', 'assie…e', 'assiette', 'de pâtes.', 'La fin -ette double le t : assiette, comme chaussette. On entend « è » devant les deux t.'),
     D('u2-spo-309', 3, T, 'Au loin, on voit la', 'silhoue…e', 'silhouette', 'du coureur qui arrive.', 'La fin -ette double le t : silhouette, comme pirouette. On entend « è » devant les deux t.'),
@@ -103,7 +103,7 @@
     D('u2-spo-407', 4, T, 'Au rugby, il faut', 'a…latir', 'aplatir', 'le ballon derrière la ligne pour marquer un essai.', 'Piège ! « Aplatir », c\'est rendre plat. Il ne prend qu\'un p, malgré son début en ap-.'),
     D('u2-spo-408', 4, T, 'Au basket, les joueurs défendent en', 'zo…e', 'zone', '.', 'Piège ! Ce n\'est pas la fin -onne : « zone » ne prend qu\'un n, comme « téléphone ».'),
     D('u2-spo-409', 4, T, 'Après la course, un bon massage aide à', 'a…aiser', 'apaiser', 'les muscles.', 'Piège ! « Apaiser » est une exception : il ne prend qu\'un p, malgré son début en ap-.'),
-    D('u2-spo-410', 4, T, 'Au parc, Noah lance un ballon', 'ova…e', 'ovale', 'à son père.', 'Piège ! On entend « a » avant le l : ce n\'est pas la fin -elle. « Ovale » s\'écrit avec un seul l.')
+    D('u2-spo-410', 4, T, 'Avant la finale, les joueuses chantent l\'hymne', 'natio…al', 'national', 'en se tenant par l\'épaule.', 'Piège ! On double le n dans « championne » et « traditionnel », mais « national » n\'en prend qu\'un, comme « nation ».')
   ]);
 
   LettresBank.add('us-3', [
@@ -135,12 +135,12 @@
     A('u3-spo-301', 3, T, 'Ce footballeur est', 'cél…bre', 'célèbre', 'dans le monde entier.', 'Coupe : cé-lè-bre. Devant la syllabe « bre » au e muet, on écrit è, comme dans « zèbre ».'),
     A('u3-spo-302', 3, T, 'La skieuse a eu une longue', 'carri…re', 'carrière', 'pleine de victoires.', 'Coupe : car-riè-re. Devant la syllabe « re » au e muet, on écrit è, comme dans « barrière ».'),
     A('u3-spo-303', 3, T, 'L\'entraîneur montre la bonne', 'mani…re', 'manière', 'de tenir le guidon.', 'Coupe : ma-niè-re. Devant la syllabe « re » au e muet, on écrit è, comme dans « lumière ».'),
-    A('u3-spo-304', 3, T, 'La gymnaste est très', 'fi…re', 'fière', 'de sa médaille d\'argent.', 'Coupe : fiè-re. Devant la syllabe « re » au e muet, on écrit è, comme dans « père ».'),
+    A('u3-spo-304', 3, T, 'Le jury admire la', 'lég…reté', 'légèreté', 'de la gymnaste sur la poutre.', 'Coupe : lé-gè-re-té. Devant la syllabe « re » au e muet, on écrit è ; les e qui finissent leur syllabe en « é » prennent un accent aigu.'),
     A('u3-spo-305', 3, T, 'Ce joueur est', 'honn…te', 'honnête', ': il reconnaît sa faute devant l\'arbitre.', 'C\'est un mot à mémoriser : « honnête » porte un accent circonflexe sur le e, comme « tête ».'),
     A('u3-spo-306', 3, T, 'Au premier', 'arr…t', 'arrêt', ', le cycliste remplit sa gourde.', 'L\'accent circonflexe remplace un ancien s : on le retrouve dans « arrestation », de la même famille.'),
-    A('u3-spo-307', 3, T, 'Après la piscine, il faut une tenue', 's…che', 'sèche', 'et bien chaude.', 'Coupe : sè-che. Devant la syllabe « che » au e muet, on écrit è, comme dans « flèche ».'),
+    A('u3-spo-307', 3, T, 'Dans la dernière ligne droite, la coureuse', 'accél…re', 'accélère', 'encore.', 'Coupe : ac-cé-lè-re. Devant la syllabe « re » au e muet, on écrit è, alors que l\'infinitif « accélérer » garde é.'),
     A('u3-spo-308', 3, T, 'Pour réussir un saut, il faut', 'rép…ter', 'répéter', 'souvent le même mouvement.', 'Coupe : ré-pé-ter. Chaque e qui finit sa syllabe et se dit « é » prend un accent aigu.'),
-    A('u3-spo-309', 3, T, 'Le capitaine soulève le', 'troph…e', 'trophée', 'sous les applaudissements.', 'Coupe : tro-phée. Le e finit la syllabe et se dit « é » : il prend un accent aigu.'),
+    A('u3-spo-309', 3, T, 'L\'arbitre est', 'sév…re', 'sévère', 'mais juste avec les deux équipes.', 'Coupe : sé-vè-re. Le premier e finit sa syllabe : é. Le second est devant la syllabe « re » au e muet : è.'),
     A('u3-spo-310', 3, T, 'Ce surfeur adore les sensations', 'extr…mes', 'extrêmes', '.', 'C\'est un mot à mémoriser : « extrême » porte un accent circonflexe sur le e, comme « honnête ».'),
 
     // Palier 4 : pièges, le e suivi d'une consonne dans sa syllabe n'a pas d'accent
@@ -148,11 +148,11 @@
     A('u3-spo-402', 4, T, 'Les joueurs entrent sur le', 't…rrain', 'terrain', 'en courant.', 'Piège ! Coupe : ter-rain. Le e est suivi du r dans sa syllabe : pas d\'accent, même si on entend « è ».'),
     A('u3-spo-403', 4, T, 'Au saut à la', 'p…rche', 'perche', ', l\'athlète s\'envole très haut.', 'Piège ! Coupe : per-che. Le e est suivi du r, prononcé dans la même syllabe : pas d\'accent.'),
     A('u3-spo-404', 4, T, 'Le samedi, Inès joue au', 't…nnis', 'tennis', 'avec sa cousine.', 'Piège ! Le e est suivi de deux n : pas besoin d\'accent. « Tennis » s\'écrit sans accent.'),
-    A('u3-spo-405', 4, T, 'Avant la course, Malik enlève sa', 'v…ste', 'veste', 'de survêtement.', 'Piège ! Coupe : ves-te. Le e est suivi du s dans sa syllabe : pas d\'accent, alors que « vêtement » en a un.'),
-    A('u3-spo-406', 4, T, 'Mon cousin pratique l\'', '…scrime', 'escrime', 'avec un masque blanc.', 'Piège ! On entend « è », mais le e est suivi du s dans la syllabe es- : « escrime » n\'a pas d\'accent.'),
+    A('u3-spo-405', 4, T, 'Notre gardienne de but a des', 'réfl…xes', 'réflexes', 'très rapides.', 'Piège ! Le premier e finit sa syllabe : é. Le second est suivi du x, qui compte pour deux lettres : pas d\'accent, même si on entend « è ».'),
+    A('u3-spo-406', 4, T, 'Au rugby, notre ailier aplatit le ballon et marque un', '…ssai', 'essai', '.', 'Piège ! On entend « é », mais le e est suivi de deux s : es-sai. Devant une consonne double, pas d\'accent.'),
     A('u3-spo-407', 4, T, 'Le coach propose un', '…xercice', 'exercice', 'pour muscler les jambes.', 'Piège ! Le premier e est suivi du x, qui compte pour deux lettres : « exercice » s\'écrit sans accent.'),
     A('u3-spo-408', 4, T, 'En', 'hiv…r', 'hiver', ', toute la famille part faire du ski.', 'Piège ! Coupe : hi-ver. Le e est suivi du r, prononcé dans la même syllabe : pas d\'accent.'),
-    A('u3-spo-409', 4, T, 'Le judoka répète le même', 'g…ste', 'geste', 'cent fois.', 'Piège ! Coupe : ges-te. Le e est suivi du s dans sa syllabe : pas d\'accent, même si on entend « è ».'),
+    A('u3-spo-409', 4, T, 'Au basket, Malik dribble entre ses jambes avec une grande', 'd…xtérité', 'dextérité', '.', 'Piège ! Coupe : dex-té-ri-té. Le premier e est suivi du x : pas d\'accent. Le deuxième finit sa syllabe : é.'),
     A('u3-spo-410', 4, T, 'Après la natation, Emma s\'essuie avec sa', 's…rviette', 'serviette', 'rayée.', 'Piège ! Coupe : ser-viet-te. Le premier e est suivi du r dans sa syllabe : pas d\'accent.')
   ]);
 
@@ -186,12 +186,12 @@
     B('u4-spo-302', 3, T, 'Sous la pluie, le coureur porte une cape', 'i…perméable', 'imperméable', '.', 'Devant le p, on écrit m au lieu de n : imperméable, comme impeccable.'),
     B('u4-spo-303', 3, T, 'L\'arbitre répète la règle pour que tout le monde puisse la', 'co…prendre', 'comprendre', '.', 'Devant le p, on écrit m au lieu de n : comprendre, comme composer.'),
     B('u4-spo-304', 3, T, 'Pour', 'co…pléter', 'compléter', 'l\'équipe, il manque encore un gardien.', 'Devant le p, on écrit m au lieu de n : compléter, comme comprendre.'),
-    B('u4-spo-305', 3, T, 'Après le match, les joueurs aident à', 'e…piler', 'empiler', 'les plots.', 'Devant le p, on écrit m au lieu de n : empiler, comme une empreinte.'),
+    B('u4-spo-305', 3, T, 'Au début de la seconde période, le', 're…plaçant', 'remplaçant', 'entre enfin sur le terrain.', 'Devant le p, on écrit m au lieu de n : remplaçant, de la famille de « remplacer » et de « place ».'),
     B('u4-spo-306', 3, T, 'Le joueur de rugby va', 'e…poigner', 'empoigner', 'le ballon à deux mains.', 'Devant le p, on écrit m au lieu de n : empoigner, comme empiler.'),
     B('u4-spo-307', 3, T, 'Au judo, Sami réussit à', 'i…obiliser', 'immobiliser', 'son partenaire au sol.', 'Devant le m, on écrit m au lieu de n : immobiliser, avec deux m, comme emmener.'),
     B('u4-spo-308', 3, T, 'Le grimpeur range bien sa corde pour ne pas l\'', 'e…êler', 'emmêler', '.', 'Devant le m, on écrit m au lieu de n : emmêler, avec deux m, comme emmener.'),
-    B('u4-spo-309', 3, T, 'En', 'septe…bre', 'septembre', ', je retourne au club de basket.', 'Devant le b, on écrit m au lieu de n : septembre, comme novembre.'),
-    B('u4-spo-310', 3, T, 'Les deux coéquipières échangent un regard', 'co…plice', 'complice', '.', 'Devant le p, on écrit m au lieu de n : complice, comme un compliment.'),
+    B('u4-spo-309', 3, T, 'Le drapeau aux cinq anneaux est le', 'sy…bole', 'symbole', 'des Jeux.', 'Devant le b, on écrit m, même après un y : symbole, comme olympique.'),
+    B('u4-spo-310', 3, T, 'Ce gardien est', 'a…bidextre', 'ambidextre', ': il lance aussi bien de la main gauche que de la droite.', 'Devant le b, on écrit m au lieu de n : ambidextre (ambi- veut dire « les deux »), comme l\'ambiance.'),
 
     // Palier 4 : pièges (n devant les autres lettres, et l'exception bonbon)
     B('u4-spo-401', 4, T, 'Après l\'entraînement, le coach offre un', 'bo…bon', 'bonbon', 'à chaque enfant.', 'Piège ! « Bonbon » est une exception : il garde son n devant le b. C\'est un mot à mémoriser.'),
@@ -199,10 +199,10 @@
     B('u4-spo-403', 4, T, 'Cette saison, notre équipe de volley est', 'i…vincible', 'invincible', '.', 'Piège ! Devant le v, on écrit n, pas m : invincible. Le m ne va que devant m, b et p.'),
     B('u4-spo-404', 4, T, 'Le marathon demande beaucoup d\'', 'e…durance', 'endurance', '.', 'Piège ! Devant le d, on écrit n : endurance, comme « endormir ». Le m ne va que devant m, b et p.'),
     B('u4-spo-405', 4, T, 'Le', 'plo…geon', 'plongeon', 'de Clara fait à peine une éclaboussure.', 'Piège ! Devant le g, on écrit n : un plongeon. Le m ne va que devant m, b et p.'),
-    B('u4-spo-406', 4, T, 'Notre classe participe au', 'co…cours', 'concours', 'de saut en hauteur.', 'Piège ! Devant le c, on écrit n : un concours, comme une rencontre. Pas de m ici !'),
+    B('u4-spo-406', 4, T, 'Notre équipe a perdu la finale ;', 'néa…moins', 'néanmoins', ', elle a très bien joué.', 'Piège ! « Néanmoins » est une exception : il garde un n devant le m. C\'est un mot à mémoriser, comme « bonbon ».'),
     B('u4-spo-407', 4, T, 'Mon frère veut s\'', 'i…scrire', 'inscrire', 'au club de natation.', 'Piège ! Devant le s, on écrit n, pas m : inscrire. Le m ne va que devant m, b et p.'),
-    B('u4-spo-408', 4, T, 'Le nageur parcourt une', 'lo…gueur', 'longueur', 'de bassin en crawl.', 'Piège ! Pense à « long » : devant le g, on écrit n. Le m ne va que devant m, b et p.'),
+    B('u4-spo-408', 4, T, 'Dès le coup d\'envoi, notre équipe prend la', 'mai…mise', 'mainmise', 'sur le ballon.', 'Piège ! « Mainmise », c\'est la main qu\'on met sur quelque chose : main + mise. Le n de « main » reste devant le m.'),
     B('u4-spo-409', 4, T, 'Avant le match, chaque joueuse va', 'e…filer', 'enfiler', 'son maillot.', 'Piège ! Devant le f, on écrit n, pas m : enfiler. Le m ne va que devant m, b et p.'),
-    B('u4-spo-410', 4, T, 'Les coureurs suivent un', 'se…tier', 'sentier', 'à travers la forêt.', 'Piège ! Devant le t, on écrit n : un sentier. Le m ne va que devant m, b et p.')
+    B('u4-spo-410', 4, T, 'Pris à', 'contrete…ps', 'contretemps', ', le défenseur ne peut pas arrêter l\'attaquant.', 'Piège ! Dans « contretemps », on n\'entend pas le p, mais il est là : devant lui, on écrit m, comme dans « le temps ».')
   ]);
 })();

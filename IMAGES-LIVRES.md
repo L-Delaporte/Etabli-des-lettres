@@ -1,6 +1,6 @@
 # Couvertures de la librairie — prompts pour Nano Banana
 
-135 couvertures, une par livre du catalogue (`js/data/livres.js`). Tant qu'une couverture manque, le site affiche une couverture dessinée (dégradé et emoji).
+139 couvertures, une par livre du catalogue (`js/data/livres.js`). Tant qu'une couverture manque, le site affiche une couverture dessinée (dégradé et emoji).
 
 **Mode d'emploi**
 1. Un prompt = une image. Colle **le style commun C** puis la scène du livre.
@@ -17,7 +17,7 @@
 
 > Style : illustration de couverture de livre jeunesse, gouache et encre, traits doux, couleurs riches mais harmonieuses, lumière douce et chaude, légère texture de papier. Composition verticale lisible, sujet principal au centre, haut et bas de l'image plus calmes. Pas de texte, pas de lettres lisibles, pas de chiffres, pas de logo, pas de cadre. Ambiance bienveillante et merveilleuse qui donne envie d'ouvrir le livre.
 
-## Littérature française (47)
+## Littérature française (51)
 
 | # | Fichier | Livre | Scène |
 |---|---|---|---|
@@ -48,26 +48,30 @@
 | 25 | `livre-sorciere-mouffetard.png` | *La Sorcière de la rue Mouffetard* (Pierre Gripari) | Une rue en pente de Paris avec ses marchés et ses étals de fruits, une silhouette de sorcière drôle qui fait ses courses avec un cabas, chats sur les toits. |
 | 26 | `livre-roman-renart.png` | *Le Roman de Renart* (Auteurs anonymes) | Un renard roux malicieux en habit médiéval qui fait une révérence devant un lion couronné sur un trône de bois, un loup et un coq autour, style d'enluminure. |
 | 27 | `livre-yvain.png` | *Yvain ou le Chevalier au lion* (Chrétien de Troyes) | Un chevalier à l'armure étincelante qui chevauche dans une forêt médiévale, un lion majestueux marchant fidèlement à ses côtés, une fontaine enchantée au loin. |
-| 28 | `livre-contes-perrault.png` | *Contes* (Charles Perrault) | Un chat en bottes et chapeau à plume qui salue sur un chemin, un carrosse en forme de citrouille au loin et un château endormi sous les ronces fleuries. |
-| 29 | `livre-belle-bete.png` | *La Belle et la Bête* (Jeanne-Marie Leprince de Beaumont) | Le grand escalier d'un château enchanté éclairé de chandelles, une rose rouge sous une cloche de verre, un livre ouvert et un miroir magique. Aucun personnage. |
-| 30 | `livre-contes-aulnoy.png` | *Contes de fées* (Madame d'Aulnoy) | Un oiseau bleu royal qui s'envole d'une fenêtre de tour, une chatte blanche couronnée sur un coussin de velours, un palais de fées au loin. |
-| 31 | `livre-gargantua.png` | *Gargantua* (François Rabelais) | Un géant jovial attablé devant un banquet immense, entouré de minuscules convives, une abbaye Renaissance aux tours élégantes au loin. |
-| 32 | `livre-amours-ronsard.png` | *Odes et Amours* (Pierre de Ronsard) | Une rose épanouie au petit matin dans un jardin de la Renaissance, rosée sur les pétales, un château de la Loire au loin. |
-| 33 | `livre-essais-montaigne.png` | *Essais* (Michel de Montaigne) | Une bibliothèque ronde dans une tour de château, des poutres au plafond, un fauteuil près de la fenêtre ouverte sur les vignes du Périgord. |
-| 34 | `livre-tartuffe.png` | *Le Tartuffe* (Molière) | Un salon bourgeois du XVIIe siècle, une table recouverte d'un tapis jusqu'au sol, un pied qui dépasse dessous, un rideau de théâtre rouge. |
-| 35 | `livre-misanthrope.png` | *Le Misanthrope* (Molière) | Un salon élégant du XVIIe siècle plein d'éventails et de perruques, une chaise vide tournée vers la fenêtre, un ruban vert posé dessus. |
-| 36 | `livre-caracteres.png` | *Les Caractères* (Jean de La Bruyère) | Une galerie de miroirs du XVIIe siècle où des silhouettes variées se reflètent : un bavard, un distrait avec un seul gant, un vaniteux au grand chapeau, traits de caricature douce. |
-| 37 | `livre-jeu-amour-hasard.png` | *Le Jeu de l'amour et du hasard* (Marivaux) | Deux costumes, un de maîtresse et un de servante, échangés sur deux cintres dans un jardin du XVIIIe siècle, un masque de comédie posé au pied. |
-| 38 | `livre-zadig.png` | *Zadig* (Voltaire) | Des traces de pattes de chienne et de sabots de cheval dans le sable, près d'une haie, une ville antique de Babylone aux remparts bleus au loin. |
-| 39 | `livre-mariage-figaro.png` | *Le Mariage de Figaro* (Beaumarchais) | Une chambre de château andalou du XVIIIe siècle, un fauteuil derrière lequel dépasse un ruban, une guitare et une couronne de fleurs de mariée. |
-| 40 | `livre-jacques-fataliste.png` | *Jacques le fataliste et son maître* (Denis Diderot) | Deux cavaliers, un maître et son valet, sur une route de campagne sinueuse du XVIIIe siècle, une auberge au loin, ciel changeant. |
-| 41 | `livre-histoires-naturelles.png` | *Histoires naturelles* (Jules Renard) | Un jardin de campagne où se croisent un escargot, un papillon, un lézard et un paon, dessinés comme de petites vignettes pleines d'esprit. |
-| 42 | `livre-chez-swann.png` | *Du côté de chez Swann* (Marcel Proust) | Une tasse de thé fumante et une madeleine sur une soucoupe, une fenêtre ouverte sur une allée d'aubépines en fleurs et un clocher de village. |
-| 43 | `livre-knock.png` | *Knock ou le Triomphe de la médecine* (Jules Romains) | Un cabinet de médecin de campagne des années 1920, un stéthoscope, une grande affiche anatomique sans texte et une file de villageois en bonne santé à la porte. |
-| 44 | `livre-regain.png` | *Regain* (Jean Giono) | Un village de pierre de Haute-Provence sur une colline, des champs de blé qui reverdissent autour, une charrue et un puits, lumière d'été. |
-| 45 | `livre-terre-hommes.png` | *Terre des hommes* (Antoine de Saint-Exupéry) | Un petit avion postal des années 1930 qui survole des montagnes enneigées et un désert de dunes au crépuscule, une étoile qui brille. |
-| 46 | `livre-reveries.png` | *Les Rêveries du promeneur solitaire* (Jean-Jacques Rousseau) | Une barque immobile sur un lac suisse au soleil couchant, une petite île boisée, un herbier ouvert et un chapeau de paille posés sur la rive. |
-| 47 | `livre-memoires-hadrien.png` | *Mémoires d'Hadrien* (Marguerite Yourcenar) | Une villa romaine aux colonnades au bord d'un bassin, des cyprès et des statues, une tablette de cire et un stylet sur un banc de marbre, lumière dorée. |
+| 28 | `livre-perceval.png` | *Perceval ou le Conte du Graal* (Chrétien de Troyes) | Un jeune garçon en tunique simple, un javelot de chasse à la main, qui lève des yeux émerveillés vers un château aux tours dorées au-dessus d'une rivière, une coupe lumineuse rayonnant à une fenêtre. |
+| 29 | `livre-erec-enide.png` | *Érec et Énide* (Chrétien de Troyes) | Un chevalier et une dame à cheval côte à côte sur un chemin de forêt fleuri, des bannières de tournoi et un château royal au loin, dans une lumière de printemps. |
+| 30 | `livre-lancelot.png` | *Lancelot ou le Chevalier de la charrette* (Chrétien de Troyes) | Un chevalier en armure qui avance avec courage sur un pont étroit et brillant comme une lame, au-dessus d'une rivière tumultueuse, une tour mystérieuse sur l'autre rive dans la brume. |
+| 31 | `livre-cliges.png` | *Cligès* (Chrétien de Troyes) | Une haute tour secrète dans un verger fleuri, avec une porte cachée et un jardin enclos, des coupoles byzantines dorées à l'horizon. Aucun personnage. |
+| 32 | `livre-contes-perrault.png` | *Contes* (Charles Perrault) | Un chat en bottes et chapeau à plume qui salue sur un chemin, un carrosse en forme de citrouille au loin et un château endormi sous les ronces fleuries. |
+| 33 | `livre-belle-bete.png` | *La Belle et la Bête* (Jeanne-Marie Leprince de Beaumont) | Le grand escalier d'un château enchanté éclairé de chandelles, une rose rouge sous une cloche de verre, un livre ouvert et un miroir magique. Aucun personnage. |
+| 34 | `livre-contes-aulnoy.png` | *Contes de fées* (Madame d'Aulnoy) | Un oiseau bleu royal qui s'envole d'une fenêtre de tour, une chatte blanche couronnée sur un coussin de velours, un palais de fées au loin. |
+| 35 | `livre-gargantua.png` | *Gargantua* (François Rabelais) | Un géant jovial attablé devant un banquet immense, entouré de minuscules convives, une abbaye Renaissance aux tours élégantes au loin. |
+| 36 | `livre-amours-ronsard.png` | *Odes et Amours* (Pierre de Ronsard) | Une rose épanouie au petit matin dans un jardin de la Renaissance, rosée sur les pétales, un château de la Loire au loin. |
+| 37 | `livre-essais-montaigne.png` | *Essais* (Michel de Montaigne) | Une bibliothèque ronde dans une tour de château, des poutres au plafond, un fauteuil près de la fenêtre ouverte sur les vignes du Périgord. |
+| 38 | `livre-tartuffe.png` | *Le Tartuffe* (Molière) | Un salon bourgeois du XVIIe siècle, une table recouverte d'un tapis jusqu'au sol, un pied qui dépasse dessous, un rideau de théâtre rouge. |
+| 39 | `livre-misanthrope.png` | *Le Misanthrope* (Molière) | Un salon élégant du XVIIe siècle plein d'éventails et de perruques, une chaise vide tournée vers la fenêtre, un ruban vert posé dessus. |
+| 40 | `livre-caracteres.png` | *Les Caractères* (Jean de La Bruyère) | Une galerie de miroirs du XVIIe siècle où des silhouettes variées se reflètent : un bavard, un distrait avec un seul gant, un vaniteux au grand chapeau, traits de caricature douce. |
+| 41 | `livre-jeu-amour-hasard.png` | *Le Jeu de l'amour et du hasard* (Marivaux) | Deux costumes, un de maîtresse et un de servante, échangés sur deux cintres dans un jardin du XVIIIe siècle, un masque de comédie posé au pied. |
+| 42 | `livre-zadig.png` | *Zadig* (Voltaire) | Des traces de pattes de chienne et de sabots de cheval dans le sable, près d'une haie, une ville antique de Babylone aux remparts bleus au loin. |
+| 43 | `livre-mariage-figaro.png` | *Le Mariage de Figaro* (Beaumarchais) | Une chambre de château andalou du XVIIIe siècle, un fauteuil derrière lequel dépasse un ruban, une guitare et une couronne de fleurs de mariée. |
+| 44 | `livre-jacques-fataliste.png` | *Jacques le fataliste et son maître* (Denis Diderot) | Deux cavaliers, un maître et son valet, sur une route de campagne sinueuse du XVIIIe siècle, une auberge au loin, ciel changeant. |
+| 45 | `livre-histoires-naturelles.png` | *Histoires naturelles* (Jules Renard) | Un jardin de campagne où se croisent un escargot, un papillon, un lézard et un paon, dessinés comme de petites vignettes pleines d'esprit. |
+| 46 | `livre-chez-swann.png` | *Du côté de chez Swann* (Marcel Proust) | Une tasse de thé fumante et une madeleine sur une soucoupe, une fenêtre ouverte sur une allée d'aubépines en fleurs et un clocher de village. |
+| 47 | `livre-knock.png` | *Knock ou le Triomphe de la médecine* (Jules Romains) | Un cabinet de médecin de campagne des années 1920, un stéthoscope, une grande affiche anatomique sans texte et une file de villageois en bonne santé à la porte. |
+| 48 | `livre-regain.png` | *Regain* (Jean Giono) | Un village de pierre de Haute-Provence sur une colline, des champs de blé qui reverdissent autour, une charrue et un puits, lumière d'été. |
+| 49 | `livre-terre-hommes.png` | *Terre des hommes* (Antoine de Saint-Exupéry) | Un petit avion postal des années 1930 qui survole des montagnes enneigées et un désert de dunes au crépuscule, une étoile qui brille. |
+| 50 | `livre-reveries.png` | *Les Rêveries du promeneur solitaire* (Jean-Jacques Rousseau) | Une barque immobile sur un lac suisse au soleil couchant, une petite île boisée, un herbier ouvert et un chapeau de paille posés sur la rive. |
+| 51 | `livre-memoires-hadrien.png` | *Mémoires d'Hadrien* (Marguerite Yourcenar) | Une villa romaine aux colonnades au bord d'un bassin, des cyprès et des statues, une tablette de cire et un stylet sur un banc de marbre, lumière dorée. |
 
 ## Mythes et épopées (10)
 

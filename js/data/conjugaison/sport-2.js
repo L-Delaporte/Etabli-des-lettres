@@ -15,7 +15,7 @@
     C('c5-spo-105', 1, T, 'Dimanche dernier, ma cousine a', 'remporter', 'remporté', 'une médaille d\'or au judo.', '« Dimanche dernier » et l\'auxiliaire « a » : passé composé. Le participe des verbes en -er finit par -é : remporté.', ['remporter', 'remportait', 'remportez']),
     C('c5-spo-106', 1, T, 'L\'hiver dernier, vous avez', 'choisir', 'choisi', 'le stage de ski de fond dans les Vosges.', 'Après « vous avez », il faut le participe passé. Au féminin, « choisie » : rien ne s\'entend après le i, donc choisi.', ['choisis', 'choisit', 'choisir']),
     C('c5-spo-107', 1, T, 'Ce matin, tu as', 'mettre', 'mis', 'ton casque avant de monter sur ton vélo.', 'Après « tu as », c\'est le participe passé. Au féminin on dit « mise » : on entend le s, donc on écrit mis.', ['mit', 'mi', 'mettre']),
-    C('c5-spo-108', 1, T, 'Hier, à l\'entraînement de basket, les joueurs ont', 'lancer', 'lancé', 'des centaines de ballons vers le panier.', '« Hier » et l\'auxiliaire « ont » : passé composé. Verbe en -er : le participe finit par -é, sans cédille devant é.', ['lancer', 'lançaient', 'lancez']),
+    C('c5-spo-108', 1, T, 'Hier, les joueurs ont', 'lancer', 'lancé', 'le ballon vers le panier.', '« Hier » et l\'auxiliaire « ont » : passé composé. Verbe en -er : le participe finit par -é, sans cédille devant é.', ['lancer', 'lançaient', 'lancez']),
     C('c5-spo-109', 1, T, 'Mercredi dernier, l\'entraîneur a', 'ouvrir', 'ouvert', 'la nouvelle salle d\'escalade du club.', 'Après l\'auxiliaire « a », c\'est le participe passé. « Ouvrir » a un participe irrégulier en -ert : ouvert.', ['ouvri', 'ouvrit', 'ouvrir']),
     C('c5-spo-110', 1, T, 'À la mi-temps du match d\'hier, tu as', 'boire', 'bu', 'une grande gourde d\'eau fraîche.', '« Le match d\'hier » et « tu as » : passé composé. « Boire » a un participe passé très court en -u : bu.', ['bus', 'but', 'boire']),
 
@@ -37,7 +37,7 @@
     C('c5-spo-303', 3, T, 'Hier, notre équipe a', 'recevoir', 'reçu', 'la coupe des mains du maire.', '« Hier » et « a » : passé composé. « Recevoir » fait reçu, en -u, avec une cédille pour garder le son [s].'),
     C('c5-spo-304', 3, T, 'L\'hiver dernier, j\'ai', 'découvrir', 'découvert', 'le ski de fond dans le Jura.', '« L\'hiver dernier » et « j\'ai » : passé composé. Comme « ouvrir », « découvrir » a un participe en -ert : découvert.'),
     C('c5-spo-305', 3, T, 'Hier, les bénévoles ont', 'construire', 'construit', 'un podium en bois pour la remise des médailles.', 'Après « ont », le participe passé. Au féminin on dit « construite » : on entend le t, donc construit.'),
-    C('c5-spo-306', 3, T, 'Hier, avant le match, l\'arbitre a', 'vérifier', 'vérifié', 'les crampons de chaque joueur.', '« Hier » et « a » : passé composé. « Vérifier » est un verbe en -er : le participe finit par -é, après le i.'),
+    C('c5-spo-306', 3, T, 'Hier soir, après trois heures de piste, les skieuses du club sont', 'descendre', 'descendues', 'au chalet en chantant.', 'Sans complément direct, « descendre » se conjugue avec être : on accorde avec le sujet, loin du verbe. « Les skieuses » : féminin pluriel, descendues.'),
     C('c5-spo-307', 3, T, 'Hier après-midi, mes amies sont', 'aller', 'allées', 'au mur d\'escalade du gymnase.', '« Aller » se conjugue avec être : on accorde avec le sujet. « Mes amies » est féminin pluriel : allées.'),
     C('c5-spo-308', 3, T, 'Le mois dernier, mon cousin a', 'rejoindre', 'rejoint', 'l\'équipe de basket de son collège.', 'Après « a », le participe passé. Au féminin on dit « rejointe » : on entend le t, donc rejoint, en -int.'),
     C('c5-spo-309', 3, T, 'Hier, nous avons', 'offrir', 'offert', 'un bouquet à notre professeure de natation.', '« Hier » et « nous avons » : passé composé. « Offrir » a un participe irrégulier en -ert : offert.'),
@@ -45,15 +45,15 @@
 
     // Palier 4 : saisie, pièges
     C('c5-spo-401', 4, T, 'Hier matin, les skieuses sont', 'monter', 'montées', 'au sommet en télésiège.', 'Ici « monter » n\'a pas de complément direct : il prend être et s\'accorde. « Les skieuses » : féminin pluriel, montées.'),
-    C('c5-spo-402', 4, T, 'L\'été dernier, ma tante a', 'atteindre', 'atteint', 'le sommet du mont Blanc avec un guide.', '« L\'été dernier » et « a » : passé composé. Au féminin on dit « atteinte » : on entend le t, donc atteint.'),
-    C('c5-spo-403', 4, T, 'Hier, nous avons', 'apercevoir', 'aperçu', 'une championne de vélo pendant son entraînement.', '« Hier » et « avons » : passé composé. Comme « recevoir », on écrit aperçu, en -u, avec une cédille.'),
-    C('c5-spo-404', 4, T, 'Pendant la course d\'hier, vous avez', 'parcourir', 'parcouru', 'dix kilomètres en moins d\'une heure.', '« La course d\'hier » et « vous avez » : passé composé. Comme « courir », un seul r et la fin en -u : parcouru.'),
+    C('c5-spo-402', 4, T, 'L\'été dernier, après cinq heures de marche, les deux alpinistes ont', 'atteindre', 'atteint', 'le sommet du mont Blanc.', 'Piège : le sujet est au pluriel, mais avec l\'auxiliaire avoir, le participe ne s\'accorde pas avec le sujet : atteint, sans s.'),
+    C('c5-spo-403', 4, T, 'Ce matin, les skieuses ont', 'monter', 'monté', 'leurs skis jusqu\'au chalet.', 'Piège : ici « monter » a un complément direct (leurs skis). Il prend avoir, et le participe ne s\'accorde pas avec le sujet : monté.'),
+    C('c5-spo-404', 4, T, 'Pendant le trail d\'hier, Chloé et ses amies ont', 'parcourir', 'parcouru', 'vingt kilomètres dans la forêt.', 'Avec avoir, pas d\'accord avec le sujet, même féminin pluriel. Comme « courir », un seul r et la fin en -u : parcouru.'),
     C('c5-spo-405', 4, T, 'Ce matin, Inès et Manon sont', 'venir', 'venues', 'encourager leur frère au tournoi de judo.', '« Venir » se conjugue avec être : on accorde avec « Inès et Manon », féminin pluriel, donc venues.'),
-    C('c5-spo-406', 4, T, 'Hier, le capitaine a', 'permettre', 'permis', 'à chaque joueur de tirer un penalty.', '« Hier » et « a » : passé composé. Au féminin on dit « permise » : on entend le s, donc permis.'),
-    C('c5-spo-407', 4, T, 'L\'année dernière, mon club a', 'inscrire', 'inscrit', 'vingt nouveaux nageurs à la compétition.', 'Après « a », le participe passé. Au féminin on dit « inscrite » : on entend le t, donc inscrit.'),
+    C('c5-spo-406', 4, T, 'Hier, la victoire de nos basketteuses, obtenue à la dernière seconde, a', 'permettre', 'permis', 'à l\'équipe de jouer la finale régionale.', 'Le sujet « la victoire » est féminin, mais avec avoir le participe ne s\'accorde pas avec lui : permis, et non « permise ».'),
+    C('c5-spo-407', 4, T, 'Hier, Lucas et ses trois sœurs sont', 'partir', 'partis', 'tôt pour le cross du collège.', 'Avec être, on accorde avec tout le sujet : un garçon et des filles, le masculin pluriel l\'emporte, donc partis.'),
     C('c5-spo-408', 4, T, 'Dimanche dernier, après la course, les cyclistes ont', 'rire', 'ri', 'en voyant leurs maillots couverts de boue.', '« Dimanche dernier » et « ont » : passé composé. « Rire » a un participe en -i, sans lettre muette : ri.'),
     C('c5-spo-409', 4, T, 'Hier soir, nos joueuses de basket sont', 'rentrer', 'rentrées', 'très fières de leur victoire.', 'Sans complément direct, « rentrer » prend être et s\'accorde : « nos joueuses », féminin pluriel, donc rentrées.'),
-    C('c5-spo-410', 4, T, 'La semaine dernière, l\'arbitre a', 'interrompre', 'interrompu', 'le match pendant cinq minutes à cause de la pluie.', '« La semaine dernière » et « a » : passé composé. « Interrompre » a un participe en -u : interrompu.')
+    C('c5-spo-410', 4, T, 'Hier soir, au bord du bassin, sont', 'arriver', 'arrivées', 'les nageuses de l\'équipe de France.', 'Le sujet est placé après le verbe : qui est arrivé ? « Les nageuses ». Avec être, on accorde : féminin pluriel, arrivées.')
   ]);
 
   LettresBank.add('conj-6', [
@@ -97,13 +97,13 @@
     D('c6-spo-401', 4, T, 'Demain, quand tu nageras ton premier cinquante mètres, je', 'être', 'serai', 'au bord du bassin.', '« Quand tu nageras » est au futur : c\'est certain, donc futur aussi. Avec « je », le futur finit par -rai, sans s.'),
     D('c6-spo-402', 4, T, 'Si j\'avais plus de souffle, je', 'courir', 'courrais', 'le marathon avec mon père.', '« Si j\'avais » : conditionnel, donc -rais avec un s. « Courir » prend deux r : je courrais.'),
     D('c6-spo-403', 4, T, 'Quand tu viendras au club, je te', 'montrer', 'montrerai', 'ma nouvelle prise de judo.', '« Quand tu viendras » est au futur : l\'action est sûre, c\'est le futur. Avec « je », -rai, sans s.'),
-    D('c6-spo-404', 4, T, 'Si je savais skier, je', 'dévaler', 'dévalerais', 'la piste verte avec toi.', '« Si je savais » est à l\'imparfait : c\'est une condition, donc conditionnel. Avec « je », -rais avec un s.'),
+    D('c6-spo-404', 4, T, 'Si, un jour, je savais skier aussi bien que toi, je', 'dévaler', 'dévalerais', 'la piste noire sans trembler.', '« Si je savais » est à l\'imparfait, même loin du verbe : c\'est une condition, donc conditionnel. Avec « je », -rais avec un s.'),
     D('c6-spo-405', 4, T, 'Quand je serai grand, je', 'participer', 'participerai', 'au Tour de France à vélo.', '« Quand je serai grand » est au futur : le second verbe aussi. Avec « je », le futur finit par -rai, sans s.'),
-    D('c6-spo-406', 4, T, 'Si j\'étais l\'arbitre, je', 'donner', 'donnerais', 'un carton jaune à ce joueur.', '« Si j\'étais » est à l\'imparfait : conditionnel. Avec « je », on écrit -rais avec un s : je donnerais.'),
+    D('c6-spo-406', 4, T, 'Je', 'donner', 'donnerais', 'un carton jaune à ce joueur si j\'étais l\'arbitre du match.', 'La condition « si j\'étais » arrive après le verbe : il faut lire toute la phrase. C\'est le conditionnel : -rais avec un s.'),
     D('c6-spo-407', 4, T, 'Quand la piscine rouvrira, l\'été prochain, je m\'', 'inscrire', 'inscrirai', 'au cours de plongeon.', '« Quand la piscine rouvrira » est au futur : c\'est prévu, donc futur. Avec « je », la terminaison est -rai, sans s.'),
-    D('c6-spo-408', 4, T, 'Si j\'avais un panier dans mon jardin, je', 'lancer', 'lancerais', 'des ballons tous les soirs.', '« Si j\'avais » est à l\'imparfait : conditionnel. Avec « je », la terminaison est -rais, avec un s.'),
+    D('c6-spo-408', 4, T, 'Hier, j\'ai promis à mon entraîneur que je', 'venir', 'viendrais', 'à chaque séance de natation.', '« J\'ai promis » est au passé : un futur vu depuis le passé s\'écrit au conditionnel. Avec « je », -rais avec un s : viendrais.'),
     D('c6-spo-409', 4, T, 'Samedi prochain, quand l\'arbitre sifflera le début du match, je', 'tirer', 'tirerai', 'le premier penalty.', '« Quand l\'arbitre sifflera » est au futur : le second verbe aussi. Avec « je », le futur finit par -rai, sans s.'),
-    D('c6-spo-410', 4, T, 'Si je recevais une médaille, je l\'', 'accrocher', 'accrocherais', 'au-dessus de mon lit.', '« Si je recevais » est à l\'imparfait : conditionnel. Avec « je », la terminaison est -rais, avec un s.')
+    D('c6-spo-410', 4, T, 'Au cas où la piscine fermerait cet été, je', 'nager', 'nagerais', 'au lac avec mon club.', '« Au cas où » imagine une situation incertaine : on emploie le conditionnel. Avec « je », la terminaison est -rais, avec un s.')
   ]);
 
   LettresBank.add('conj-7', [
@@ -138,7 +138,7 @@
     O('c7-spo-304', 3, T, '', 'faire', 'Faites', 'dix longueurs de bassin, puis vous pourrez jouer.', '« Vous pourrez » : on parle à « vous ». « Faire » est irrégulier : vous faites, donc faites.'),
     O('c7-spo-305', 3, T, '', 'être', 'Soyons', 'fiers de notre équipe : elle a tout donné !', '« Notre équipe » : l\'ordre s\'adresse à nous. « Être » fait soyons avec « nous », avec un y.'),
     O('c7-spo-306', 3, T, '', 'aller', 'Va', 'chercher les ballons dans le local, Samir, s\'il te plaît.', 'On parle à Samir (« s\'il te plaît ») : impératif avec « tu ». « Aller » s\'écrit comme un verbe en -er : va, sans s.'),
-    O('c7-spo-307', 3, T, '', 'venir', 'Venez', 'voir notre course de vélo dimanche : vous serez nos supporters !', '« Vous serez » : on parle à « vous ». Impératif de « venir » avec « vous », terminaison -ez : venez.'),
+    O('c7-spo-307', 3, T, '', 'ouvrir', 'Ouvre', 'bien les yeux pendant la descente, Léo : la piste est pleine de bosses.', 'On parle à Léo : impératif avec « tu ». « Ouvrir » se conjugue comme un verbe en -er (tu ouvres) : pas de s, ouvre.'),
     O('c7-spo-308', 3, T, '', 'avoir', 'Aie', 'le courage de demander conseil à ton entraîneur, Jade.', 'On parle à Jade (« ton entraîneur ») : impératif avec « tu ». « Avoir » est irrégulier : aie, sans s.'),
     O('c7-spo-309', 3, T, '', 'savoir', 'Sachez', 'que la piscine ferme à dix-neuf heures, chers nageurs.', 'On parle aux nageurs : impératif avec « vous ». « Savoir » est irrégulier : sache, sachons, sachez.'),
     O('c7-spo-310', 3, T, '', 'offrir', 'Offre', 'ce bouquet à la gagnante, Lou : elle le mérite.', 'On parle à Lou : impératif avec « tu ». « Offrir » se conjugue comme un verbe en -er (tu offres) : pas de s, offre.'),
@@ -152,7 +152,7 @@
     O('c7-spo-406', 4, T, 'Ces barres de céréales sont pour l\'équipe :', 'prendre', 'prends', '-en deux, Lina, avant la course.', 'On parle à Lina : impératif avec « tu ». « Prendre » garde toujours son s, devant « en » aussi : prends-en.'),
     O('c7-spo-407', 4, T, '', 'envoyer', 'Envoie', 'le ballon vers l\'aile gauche, Nathan !', 'On parle à Nathan : impératif avec « tu ». « Envoyer » est un verbe en -er : envoie, avec un i et sans s.'),
     O('c7-spo-408', 4, T, 'Tu as aimé ce tournoi de basket ?', 'parler', 'parles', '-en à tes amis du club !', 'Devant « en », un verbe en -er prend un s pour la liaison : parles-en. Sans « en », on écrit « parle ».'),
-    O('c7-spo-409', 4, T, '', 'remplir', 'Remplissez', 'vos gourdes à la fontaine avant la course, les coureurs.', 'On parle aux coureurs (« vos gourdes ») : impératif avec « vous ». « Remplir » fait comme « finir » : -issez.'),
+    O('c7-spo-409', 4, T, '', 'asseoir', 'Assieds', '-toi sur le banc, Ethan, et reprends ton souffle.', 'On parle à Ethan : impératif avec « tu ». « S\'asseoir » est irrégulier : assieds-toi (on admet aussi assois-toi).', { variants: ['Assois'] }),
     O('c7-spo-410', 4, T, '', 'dire', 'Dites', 'bravo à vos adversaires après chaque match, les joueurs.', 'On parle aux joueurs (« vos adversaires ») : impératif avec « vous ». « Dire » est irrégulier : dites, comme « vous dites ».')
   ]);
 
@@ -190,7 +190,7 @@
     S('c8-spo-306', 3, T, 'Alors l\'équipe', 'vouloir', 'voulut', 'fêter sa victoire avec tous les supporters.', '« Alors » : action terminée, passé simple. « Vouloir » fait voulut avec « elle », en -ut.'),
     S('c8-spo-307', 3, T, 'Soudain, les skieuses', 'apercevoir', 'aperçurent', 'le sommet au soleil et poussèrent un cri de joie.', '« Poussèrent » est au passé simple. « Apercevoir » fait -urent avec « elles », avec une cédille : aperçurent.'),
     S('c8-spo-308', 3, T, 'Ce soir-là, l\'entraîneur', 'écrire', 'écrivit', 'une belle lettre à chaque joueur de l\'équipe.', '« Ce soir-là » : action terminée, passé simple. « Écrire » prend un v : il écrivit, en -it.'),
-    S('c8-spo-309', 3, T, 'Tout à coup, nous', 'descendre', 'descendîmes', 'la piste à toute allure en riant.', '« Tout à coup » : passé simple. Avec « nous », « descendre » fait -îmes, avec un accent circonflexe.'),
+    S('c8-spo-309', 3, T, 'Dans la descente, tout à coup, nous', 'devoir', 'dûmes', 'freiner : un troupeau de moutons traversait la route.', '« Tout à coup » : action brève, passé simple. « Devoir » fait nous dûmes, en -ûmes, avec un accent circonflexe.'),
     S('c8-spo-310', 3, T, 'Alors les spectateurs', 'lire', 'lurent', 'le score sur le grand tableau et applaudirent.', '« Applaudirent » est au passé simple, ce verbe aussi. « Lire » fait lurent avec « ils », en -urent.'),
 
     // Palier 4 : saisie, venir, tenir, être, avoir, faire

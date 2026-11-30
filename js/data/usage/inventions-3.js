@@ -48,7 +48,7 @@
     O('u9-inv-303', 3, T, 'Internet est un immense', 'rés…', 'réseau', 'qui relie des ordinateurs du monde entier.', 'Réseau est un nom masculin qui finit par le son « o » : il s\'écrit -eau. Au pluriel : des réseaux.'),
     O('u9-inv-304', 3, T, 'Le soudeur allume son', 'chalum…', 'chalumeau', 'pour assembler deux tubes d\'acier.', 'Chalumeau est un nom masculin : le son « o » de la fin s\'écrit -eau, comme dans marteau.'),
     O('u9-inv-305', 3, T, 'La caméra enregistre une', 'vidé…', 'vidéo', 'du premier vol du drone.', 'Vidéo est un nom féminin : à part l\'eau et la peau, un nom féminin ne finit pas en -eau. On écrit un simple o, comme radio.'),
-    O('u9-inv-306', 3, T, 'À la fin du calcul, le compteur de la machine revient à', 'zér…', 'zéro', '.', 'Zéro finit par un simple o, sans lettre muette. C\'est un petit mot à mémoriser : z-é-r-o.'),
+    O('u9-inv-306', 3, T, 'Enfant, Thomas Pesquet rêvait de devenir', 'astron…te', 'astronaute', '; il a ensuite vécu plusieurs mois dans la Station spatiale internationale.', 'Astronaute vient du grec « nautês », le marin, comme « nautique » et « Argonautes » : au milieu du mot, on écrit au.'),
     O('u9-inv-307', 3, T, 'L\'électricien monte sur un', 'escab…', 'escabeau', 'pour changer l\'ampoule du plafond.', 'Escabeau est un nom masculin qui finit par « o » : on écrit -eau, comme un bureau ou un tableau.'),
     O('u9-inv-308', 3, T, 'Après cent réglages, le prototype n\'a plus aucun', 'déf…t', 'défaut', '.', 'Défaut s\'écrit avec au, comme « faute », un mot cousin. Le t muet est déjà là : écris au juste devant.'),
     O('u9-inv-309', 3, T, 'L\'inventeur colle le dernier', 'morc…', 'morceau', 'de sa maquette.', 'Morceau est un nom masculin : le son « o » final s\'écrit -eau. Pense à « morceler », qui garde le e.'),
@@ -64,7 +64,7 @@
     O('u9-inv-407', 4, T, 'Par le', 'hubl…t', 'hublot', 'du sous-marin, on observe les poissons.', 'Piège : ici, le son « o » s\'écrit avec un simple o, suivi d\'un t muet, comme dans robot ou escargot.'),
     O('u9-inv-408', 4, T, 'Ce robot', '…tonome', 'autonome', 'trouve tout seul la prise pour se recharger.', 'Piège : trois sons « o », deux graphies ! Le mot commence par « auto » (au), puis les deux autres « o » s\'écrivent avec un simple o.'),
     O('u9-inv-409', 4, T, 'Les ouvriers grimpent sur l\'', 'échaf…dage', 'échafaudage', 'pour assembler la charpente de la tour.', 'Échafaudage est un mot long à mémoriser : le son « o » s\'y écrit au, comme dans le verbe « échafauder ».'),
-    O('u9-inv-410', 4, T, 'Léonard de Vinci observait le vol des', 'ois…x', 'oiseaux', 'pour dessiner ses machines volantes.', 'Un oiseau finit par -eau, comme un bateau. Au pluriel, les mots en -eau prennent un x : des oiseaux.')
+    O('u9-inv-410', 4, T, 'Léonard de Vinci observait le vol des', 'ois…x', 'oiseaux', 'pour dessiner ses machines volantes.', 'Piège : ne l\'écris pas comme des chevaux ! Au singulier, on a déjà -eau, un oiseau, comme un bateau : on garde le e et on ajoute un x, des oiseaux.')
   ]);
 
   LettresBank.add('us-10', [
@@ -109,12 +109,12 @@
     L('u10-inv-402', 4, T, 'Ce', 'rec…', 'recueil', 'rassemble les plus beaux dessins de Léonard de Vinci.', 'Piège : après c, les lettres s\'inversent : -ueil, pour que le c sonne « k ». Un recueil, sans e final.'),
     L('u10-inv-403', 4, T, 'Ce', 'portef…', 'portefeuille', 'malin sonne quand on l\'oublie sur la table.', 'Piège : c\'est un nom masculin, mais il garde la fin longue -euille, car il contient le mot « feuille ».'),
     L('u10-inv-404', 4, T, 'Dans le verger, une machine', 'cu…', 'cueille', 'les pommes une à une.', 'Piège : c\'est un verbe, donc fin longue. Et après c, on écrit -ueille pour garder le son « k » : elle cueille.'),
-    L('u10-inv-405', 4, T, 'L\'inventeur', 'f…', 'fouille', 'dans sa caisse pour trouver le bon tournevis.', 'C\'est un verbe : il fouille. Pour les verbes, on écrit toujours la fin longue : -ouille.'),
-    L('u10-inv-406', 4, T, 'Sans mode d\'emploi, la jeune mécanicienne se', 'débr…', 'débrouille', 'très bien.', 'C\'est un verbe : elle se débrouille. Quel que soit le sujet, un verbe garde la fin longue -ouille.'),
+    L('u10-inv-405', 4, T, 'Après sa longue journée à l\'usine, l\'inventrice', 'trav…', 'travaille', 'encore tard sur ses plans.', 'Piège : on entend la même chose que dans « le travail », mais ici c\'est le verbe, conjugué avec « l\'inventrice » : elle travaille, avec la fin longue -aille.'),
+    L('u10-inv-406', 4, T, 'Pour souder sans danger, la professeure nous', 'cons…', 'conseille', 'de toujours porter des gants épais.', 'Piège : « nous » n\'est pas le sujet, c\'est « la professeure ». Ici, c\'est le verbe conseiller, donc la fin longue -eille, et non le nom « un conseil ».'),
     L('u10-inv-407', 4, T, 'Cette', 'vi…', 'vieille', 'machine à écrire fonctionne parfaitement.', 'Piège : vieille est un adjectif féminin, accordé avec « machine » : il prend la fin longue -eille.'),
     L('u10-inv-408', 4, T, 'Le jeune inventeur présente sa machine sans le moindre', 'org…', 'orgueil', '.', 'Piège : après g, on écrit -ueil et non -euil, pour garder le g dur. « Le moindre » annonce un nom masculin.'),
-    L('u10-inv-409', 4, T, 'Un code secret', 'verr…', 'verrouille', 'la porte du laboratoire.', 'C\'est un verbe : le code verrouille. Il vient du nom « un verrou », mais le verbe prend la fin longue -ouille.'),
-    L('u10-inv-410', 4, T, 'Un jet d\'eau', 'm…', 'mouille', 'la pièce de métal pour la refroidir.', 'C\'est un verbe : le jet d\'eau mouille. Les verbes prennent toujours la fin longue, ici -ouille.')
+    L('u10-inv-409', 4, T, 'Ce panneau solaire produit davantage d\'électricité par une journée bien', 'ensol…', 'ensoleillée', '.', 'Piège : « soleil » a la fin courte, mais dès qu\'une terminaison suit, on écrit -eill- avec deux l : ensoleillée, comme réveil et réveiller.'),
+    L('u10-inv-410', 4, T, 'Dès que son réveil sonne, le petit robot domestique se', 'rév…', 'réveille', 'et allume la cafetière.', 'Piège : deux mots de la même famille dans la phrase ! « Son réveil » est un nom masculin, fin courte ; « il se réveille » est un verbe, fin longue -eille.')
   ]);
 
   LettresBank.add('us-11', [
@@ -123,7 +123,7 @@
     I('u11-inv-102', 1, T, 'Sans électricité, cette usine ne pourrait', 'jam…', 'jamais', 'tourner.', 'Jamais finit par -ais, avec un s muet qui ne s\'entend pas. Ce mot invariable ne change jamais !', ['jamai', 'jamait', 'jamès']),
     I('u11-inv-103', 1, T, 'Léonard de Vinci a dessiné', 'beauc…', 'beaucoup', 'de machines dans ses carnets.', 'Beaucoup est fait de « beau » et de « coup » : il garde le p muet de « coup ». Il ne prend jamais de s.', ['beaucou', 'beaucoups', 'bocoup']),
     I('u11-inv-104', 1, T, 'Les savants ont cherché', 'longtem…', 'longtemps', 'avant de fabriquer une pile.', 'Longtemps est fait de « long » et de « temps » : il garde le p et le s muets du mot « temps ».', ['longtemp', 'longtems', 'longtant']),
-    I('u11-inv-105', 1, T, 'L\'ampoule figure', 'parm…', 'parmi', 'les inventions les plus utiles.', 'Piège : parmi finit par un simple i, sans s ni t. Ne le range pas avec jamais et toujours !', ['parmis', 'parmit', 'parmie']),
+    I('u11-inv-105', 1, T, 'Ce robot sait marcher ; il sait', 'au…', 'aussi', 'parler.', 'Aussi s\'écrit avec deux s et finit par un simple i. Ce mot invariable ne change jamais.', ['ausi', 'aussie', 'aussit']),
     I('u11-inv-106', 1, T, 'On imprime des livres en Europe', 'depui…', 'depuis', 'plus de cinq cents ans.', 'Depuis est fait de « de » et de « puis » : il garde le s muet de « puis ». Il ne change jamais.', ['depui', 'depuit', 'depuie']),
     I('u11-inv-107', 1, T, 'L\'imprimeur encre d\'abord les lettres ;', 'ensui…', 'ensuite', 'il presse le papier.', 'Ensuite est fait de « en » et de « suite » : il finit par -te. Ce mot invariable ne prend pas de s.', ['ensuit', 'ensuitte', 'ensuites']),
     I('u11-inv-108', 1, T, 'L\'aspirateur robot nettoie le salon', 'pend…', 'pendant', 'notre absence.', 'Pendant finit par -ant avec un t muet, comme maintenant. Range-le avec les mots invariables en t.', ['pandant', 'pendent', 'pendan']),
@@ -158,7 +158,7 @@
     I('u11-inv-401', 4, T, 'Grâce au moteur électrique, ce bus roule', 'désorm…', 'désormais', 'sans fumée.', 'Désormais veut dire « à partir de maintenant ». Il se termine par -ais, avec un s muet, comme jamais.'),
     I('u11-inv-402', 4, T, 'Un inventeur doit', 'quelquef…', 'quelquefois', 'tout recommencer avec patience.', 'Piège : quelquefois s\'écrit en un seul mot, sans s à « quelque », et garde le s final de « fois ».'),
     I('u11-inv-403', 4, T, 'La pile de Volta était très simple ;', 'cepend…', 'cependant', 'elle a ouvert la voie à l\'électricité.', 'Dans cependant, on retrouve « pendant » : même fin en -ant avec un t muet. Le début s\'écrit ce.'),
-    I('u11-inv-404', 4, T, 'Cette montre est minuscule ;', 'pourt…', 'pourtant', 'elle contient plus de cent pièces.', 'Pourtant est fait de « pour » et de « tant » : il finit par -ant avec un t muet, en un seul mot.'),
+    I('u11-inv-404', 4, T, 'Au concours, le jury a classé la pile de Volta', 'parm…', 'parmi', 'les inventions les plus utiles de son siècle.', 'Piège : parmi finit par un simple i, sans s ni t, même devant un pluriel. Ne le range pas avec jamais et toujours !'),
     I('u11-inv-405', 4, T, 'On appuie sur le bouton et', 'aussit…', 'aussitôt', 'l\'écran s\'allume.', 'Aussitôt réunit « aussi » et « tôt » : deux s, un accent circonflexe sur le o et un t muet à la fin.'),
     I('u11-inv-406', 4, T, 'L\'horloger montre', 'volonti…', 'volontiers', 'son atelier aux enfants du quartier.', 'Piège : volontiers finit par un s muet, même au singulier. Il veut dire « avec plaisir » et ne change jamais.'),
     I('u11-inv-407', 4, T, 'Le robot est tombé deux fois ;', 'néanmoin…', 'néanmoins', 'l\'équipe garde le sourire.', 'Néanmoins finit comme « moins », par un s muet. Autre piège : il garde son n devant le m, c\'est une exception.'),
@@ -213,7 +213,7 @@
     Sa('u12-inv-406', 4, T, 'L\'arbitre lance son', '…ronomètre', 'chronomètre', 'dès que les robots s\'élancent.', 'Piège : on entend « k », mais ce mot savant s\'écrit ch. Il vient du grec « chrono », le temps.'),
     Ti('u12-inv-407', 4, T, 'La', 'ten…', 'tension', 'électrique se mesure en volts, du nom du savant Volta.', 'Piège : tension est à mémoriser. Elle finit par -sion, comme pension, et non par -tion comme attention.'),
     Ob('u12-inv-408', 4, T, 'Le menuisier serre la planche dans un', 'ét…', 'étau', 'avant de la scier.', 'Piège : étau finit par -au, sans e, comme tuyau. Au pluriel, il prend un x : des étaux.'),
-    Ai('u12-inv-409', 4, T, 'L\'inventeur transporte tout un', 'attir…', 'attirail', 'de pinces et de tournevis.', 'Avec « un », la fin est courte : un attirail, avec -ail, sans e final. Il s\'écrit aussi avec deux t.'),
+    Ai('u12-inv-409', 4, T, 'Grâce à la lumière tournante du phare, le navire évite de justesse un dangereux', 'éc…', 'écueil', '.', 'Piège : après c, on écrit -ueil et non -euil, pour garder le son « k » : un écueil, comme un accueil. Un écueil est un rocher caché sous l\'eau.'),
     In('u12-inv-410', 4, T, 'Ce robot danseur est', 'vrai…', 'vraiment', 'amusant à regarder.', 'Piège : vraiment vient de « vrai » et s\'écrit sans e avant -ment. Les adverbes en -ment sont invariables.')
   ]);
 })();

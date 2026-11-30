@@ -24,7 +24,7 @@
     SS('h9-oce-103', 1, T, '', 'Sans', 'masque, on distingue mal les poissons sous l\'eau.', 'On peut dire le contraire, « avec un masque » : « sans » est le contraire de « avec ». On écrit « sans ».'),
     SS('h9-oce-104', 1, T, 'Quand la marée monte, le crabe', 's\'en', 'va vite vers son trou.', 'Avec « je », on dirait « je m\'en vais » : c\'est le verbe « s\'en aller ». On écrit donc « s\'en ».'),
     SS('h9-oce-105', 1, T, 'Ce plongeur a vu une raie manta et il', 's\'en', 'souvient encore.', 'Avec « je », on dirait « je m\'en souviens » : il se souvient de cela. On écrit donc « s\'en ».'),
-    SS('h9-oce-106', 1, T, 'Le pêcheur a trouvé une vieille bouée et il', 's\'en', 'sert comme décoration.', 'Avec « je », on dirait « je m\'en sers » : c\'est le verbe « se servir de ». On écrit donc « s\'en ».'),
+    SS('h9-oce-106', 1, T, 'Le pêcheur trouve une bouée et il', 's\'en', 'sert.', 'Avec « je », on dirait « je m\'en sers » : c\'est le verbe « se servir de ». On écrit donc « s\'en ».'),
     SS('h9-oce-107', 1, T, 'Sur le pont du bateau, Noé', 'sent', 'le vent salé sur son visage.', 'On peut dire « Noé sentait le vent salé » : c\'est le verbe sentir. On écrit donc « sent ».'),
     SS('h9-oce-108', 1, T, 'Cette plage', 'sent', 'bon les algues et le sel marin.', 'On peut dire « cette plage sentait bon » : c\'est le verbe sentir, conjugué avec « elle ». On écrit « sent ».'),
     SS('h9-oce-109', 1, T, 'Ce phare a plus de', 'cent', 'marches à monter jusqu\'à la lampe.', 'On compte les marches du phare : plus de 100. C\'est le nombre « cent », qui s\'écrit avec un c.'),
@@ -32,7 +32,7 @@
 
     // Palier 2 : saisie dans / d'en / dent
     DD('h9-oce-201', 2, T, 'Le poisson-clown se cache', 'dans', 'les tentacules de son anémone.', '« dans » dit où se cache le poisson : à l\'intérieur des tentacules. Aucun verbe ne suit, donc pas « d\'en ».'),
-    DD('h9-oce-202', 2, T, 'La marée haute reviendra', 'dans', 'six heures environ.', '« dans » dit dans combien de temps la marée reviendra. Aucun verbe ne suit : ce n\'est pas « d\'en ».'),
+    DD('h9-oce-202', 2, T, 'D\'après le calendrier des marées affiché au port, la mer haute reviendra', 'dans', 'six heures environ.', '« dans » dit dans combien de temps la mer reviendra. Aucun verbe ne suit : ce n\'est pas « d\'en ».'),
     DD('h9-oce-203', 2, T, '', 'Dans', 'la cale du bateau, on range les filets et les cordes.', '« Dans » dit où l\'on range les filets : à l\'intérieur de la cale. On ne peut pas dire « de cela ».'),
     DD('h9-oce-204', 2, T, 'Le plongeur glisse son appareil photo', 'dans', 'une pochette étanche.', '« dans » dit où va l\'appareil : à l\'intérieur de la pochette. Un nom suit, pas un verbe : c\'est « dans ».'),
     DD('h9-oce-205', 2, T, 'Les coquillages sont si jolis que Léa a envie', 'd\'en', 'ramasser un panier entier.', '« d\'en ramasser » veut dire « ramasser de ces coquillages » : « d\'en » est suivi du verbe ramasser.'),
@@ -46,11 +46,11 @@
     SS('h9-oce-301', 3, T, 'Les baleines voyagent des milliers de kilomètres', 'sans', 'presque rien manger.', '« sans presque rien manger » veut dire « en ne mangeant presque rien ». Avec « je », pas de « m\'en » possible : c\'est « sans ».'),
     SS('h9-oce-302', 3, T, 'Le bernard-l\'ermite trouve un coquillage vide et il', 's\'en', 'fait une nouvelle maison.', 'Avec « je », on dirait « je m\'en fais une maison » : c\'est « se » + « en ». On écrit « s\'en ».'),
     SS('h9-oce-303', 3, T, 'Le plongeur', 'sent', 'l\'eau devenir plus fraîche en descendant.', 'On peut dire « le plongeur sentait l\'eau devenir fraîche » : c\'est le verbe sentir. On écrit « sent ».'),
-    SS('h9-oce-304', 3, T, 'Ce récif s\'étend sur plus de', 'cent', 'kilomètres le long de la côte.', '« cent » est le nombre 100 : on mesure la longueur du récif en kilomètres. On écrit « cent ».'),
-    SS('h9-oce-305', 3, T, 'Le sable est tout chaud et Malo', 's\'en', 'remplit les mains.', 'Avec « je », on dirait « je m\'en remplis les mains » : c\'est « se » + « en ». On écrit donc « s\'en ».'),
-    DD('h9-oce-306', 3, T, 'Le phare se dresse', 'dans', 'la brume du matin.', '« dans » dit où se dresse le phare : au milieu de la brume. Aucun verbe ne suit, donc ce n\'est pas « d\'en ».'),
+    SS('h9-oce-304', 3, T, 'Ce vieux phare, battu par les tempêtes depuis plus de', 'cent', 'ans, guide encore les marins.', '« cent » est le nombre 100 : on compte les années. On ne peut ni le conjuguer ni dire « avec ans » : c\'est « cent ».'),
+    SS('h9-oce-305', 3, T, 'Le sable est si doux que Malo, accroupi au bord de l\'eau,', 's\'en', 'remplit les mains.', 'Le sujet « Malo » est loin du trou. Avec « je », on dirait « je m\'en remplis les mains » : c\'est « s\'en ».'),
+    DD('h9-oce-306', 3, T, 'C\'est', 'dans', 'la brume épaisse du petit matin que le phare se dresse, immobile.', 'Le lieu est mis en avant par « c\'est… que ». « dans » dit où se dresse le phare : un nom suit, pas un verbe.'),
     DD('h9-oce-307', 3, T, 'Ces coquillages sont magnifiques, mais il est interdit', 'd\'en', 'emporter dans cette réserve.', '« d\'en emporter » veut dire « emporter de ces coquillages » : « d\'en » est suivi du verbe emporter.'),
-    DD('h9-oce-308', 3, T, 'Le guide nous montre une', 'dent', 'de requin fossile trouvée sur la plage.', '« une dent de requin » est un nom : on pourrait dire « des dents de requin ». On écrit « dent ».'),
+    DD('h9-oce-308', 3, T, 'Ce rocher pointu, qui sort de l\'eau comme une', 'dent', ', inquiète les marins depuis des siècles.', '« une dent » est un nom, ici au sens figuré : le rocher a la forme d\'une dent. On pourrait dire « des dents ».'),
     DD('h9-oce-309', 3, T, 'Les tortues marines reviennent pondre', 'dans', 'le sable de la plage où elles sont nées.', '« dans » dit où les tortues pondent : à l\'intérieur du sable. Un nom suit, pas un verbe : c\'est « dans ».'),
     DD('h9-oce-310', 3, T, 'Le vieux gardien du phare a mille souvenirs et il ne se lasse pas', 'd\'en', 'raconter.', '« d\'en raconter » veut dire « raconter de ces souvenirs » : « d\'en » est suivi du verbe raconter.'),
 
@@ -82,27 +82,27 @@
 
     // Palier 2 : saisie près / prêt / prête / prêts
     PR('h10-oce-201', 2, T, 'Les phoques se reposent sur les rochers', 'près', 'du phare.', '« près du phare » veut dire « pas loin du phare ». « prête du phare » n\'a pas de sens : c\'est « près ».'),
-    PR('h10-oce-202', 2, T, 'Notre bateau navigue tout', 'près', 'de la côte.', 'Le bateau n\'est pas loin de la côte. On ne peut pas dire « prête de la côte » : on écrit « près ».'),
+    PR('h10-oce-202', 2, T, 'Poussé par une brise légère, notre bateau navigue tout', 'près', 'de la côte.', 'Le bateau n\'est pas loin de la côte. On ne peut pas dire « prête de la côte » : on écrit « près ».'),
     PR('h10-oce-203', 2, T, 'Le plongeur reste', 'près', 'de son binôme pendant toute la plongée.', 'Il reste « pas loin » de son binôme. Au féminin, « prête de son binôme » ne veut rien dire : c\'est « près ».'),
     PR('h10-oce-204', 2, T, '', 'Près', 'des récifs, l\'eau est claire et pleine de couleurs.', '« Près des récifs » veut dire « pas loin des récifs ». On ne peut pas dire « prête des récifs » : c\'est « près ».'),
-    PR('h10-oce-205', 2, T, 'Le capitaine est', 'prêt', 'à lever l\'ancre.', 'Pour une femme, on dirait « elle est prête » : le mot veut dire « préparé ». Le capitaine est un homme : « prêt ».'),
+    PR('h10-oce-205', 2, T, 'Après avoir écouté la météo marine, le capitaine est', 'prêt', 'à lever l\'ancre.', 'Pour une femme, on dirait « elle est prête » : le mot veut dire « préparé ». Le capitaine est un homme : « prêt ».'),
     PR('h10-oce-206', 2, T, 'Le voilier est', 'prêt', 'pour la grande course autour du monde.', '« prêt » veut dire « préparé » : on dirait « la barque est prête ». Le voilier est masculin : « prêt ».'),
     PR('h10-oce-207', 2, T, 'Emma enfile sa combinaison : elle est', 'prête', 'pour sa première plongée.', '« prête » veut dire « préparée » : Emma est une fille, alors on accorde au féminin.'),
     PR('h10-oce-208', 2, T, 'La baleine est', 'prête', 'à partir vers les mers chaudes pour l\'hiver.', 'La baleine est « préparée » à partir : le mot s\'accorde, et « baleine » est féminin. On écrit « prête ».'),
-    PR('h10-oce-209', 2, T, 'Les matelots sont', 'prêts', 'à hisser les voiles.', '« prêts » veut dire « préparés ». Il y a plusieurs matelots : on accorde au masculin pluriel.'),
+    PR('h10-oce-209', 2, T, 'Sur le pont du grand voilier, les matelots sont', 'prêts', 'à hisser les voiles.', '« prêts » veut dire « préparés ». Le sujet est « les matelots », pas « le voilier » : on accorde au masculin pluriel.'),
     PR('h10-oce-210', 2, T, 'Nos masques et nos tubas sont', 'prêts', ': on peut aller explorer le récif !', 'Les masques et les tubas sont « préparés » : le mot s\'accorde au masculin pluriel. On écrit « prêts ».'),
 
     // Palier 3 : saisie, 5 mes / mais / met / mets puis 5 près / prêt
-    MM('h10-oce-301', 3, T, 'Le pêcheur', 'met', 'ses casiers à l\'eau tôt le matin.', 'On peut dire « le pêcheur mettait ses casiers » : c\'est le verbe mettre. Avec « il », on écrit « met ».'),
-    MM('h10-oce-302', 3, T, 'J\'ai rangé', 'mes', 'coquillages dans une jolie boîte en bois.', 'Ce sont mes coquillages, les miens : au singulier, on dirait « mon coquillage ». On écrit « mes ».'),
-    MM('h10-oce-303', 3, T, 'Le poulpe n\'a pas d\'os,', 'mais', 'il est très fort.', 'On peut dire « pourtant il est très fort » : les deux idées s\'opposent. On écrit donc « mais ».'),
-    MM('h10-oce-304', 3, T, 'Je', 'mets', 'les plus beaux coquillages sur le rebord de ma fenêtre.', 'On peut dire « je mettais les coquillages » : c\'est le verbe mettre avec « je ». On écrit « mets ».'),
-    MM('h10-oce-305', 3, T, 'Le phare est vieux,', 'mais', 'sa lumière porte encore très loin.', 'On peut dire « pourtant sa lumière porte loin » : le phare est vieux, et il éclaire bien. C\'est « mais ».'),
-    PR('h10-oce-306', 3, T, 'Les bateaux de pêche dorment', 'près', 'du quai, à l\'abri du vent.', 'Les bateaux sont « pas loin » du quai. On ne peut pas dire « prête du quai » : on écrit « près ».'),
-    PR('h10-oce-307', 3, T, 'Toute l\'équipe est', 'prête', 'pour observer les baleines.', 'L\'équipe est « préparée » : le mot s\'accorde, et « équipe » est féminin. On écrit « prête ».'),
-    PR('h10-oce-308', 3, T, 'Les deux dauphins sont', 'prêts', 'à sauter au-dessus des vagues.', 'Les dauphins sont « préparés » à sauter : le mot s\'accorde au masculin pluriel. On écrit « prêts ».'),
-    PR('h10-oce-309', 3, T, 'Le crabe se cache', 'près', 'd\'un rocher couvert d\'algues.', 'Le crabe n\'est « pas loin » du rocher. « prête d\'un rocher » n\'a pas de sens : on écrit « près ».'),
-    PR('h10-oce-310', 3, T, 'Mon frère est', 'prêt', 'à plonger du haut du ponton.', 'Pour une sœur, on dirait « elle est prête » : le mot veut dire « préparé ». Pour un frère : « prêt ».'),
+    MM('h10-oce-301', 3, T, 'Avant de partir, le pêcheur vérifie ses casiers et les', 'met', 'dans sa barque.', '« les » remplace « ses casiers » : on peut dire « il les mettait ». C\'est le verbe mettre avec « il » : « met ».'),
+    MM('h10-oce-302', 3, T, 'Ces coquillages nacrés, ce sont', 'mes', 'plus belles trouvailles de l\'été.', 'Un adjectif s\'intercale. Au singulier, on dirait « ma plus belle trouvaille » : ce sont les miennes, « mes ».'),
+    MM('h10-oce-303', 3, T, 'Le récif n\'abrite pas seulement des poissons,', 'mais', 'aussi des tortues et des requins.', '« pas seulement… mais aussi » ajoute une idée. On ne peut pas dire « mettait aussi » : c\'est le mot de liaison « mais ».'),
+    MM('h10-oce-304', 3, T, 'Avant d\'aller sur la plage,', 'mets', 'ta casquette et de la crème solaire !', 'C\'est un ordre donné à « tu », sans sujet écrit : à plusieurs, on dirait « mettez ». Le verbe mettre s\'écrit « mets ».'),
+    MM('h10-oce-305', 3, T, 'Les phoques sont maladroits sur le sable,', 'mais', 'une fois dans l\'eau, ils nagent avec une grâce étonnante.', 'On peut dire « pourtant, une fois dans l\'eau, ils nagent » : les idées s\'opposent. On écrit « mais ».'),
+    PR('h10-oce-306', 3, T, 'Une baleine bleue adulte peut mesurer à peu', 'près', 'trente mètres de long.', '« à peu près » veut dire « environ ». On ne peut pas dire « à peu prête » : le mot ne s\'accorde pas, c\'est « près ».'),
+    PR('h10-oce-307', 3, T, 'L\'équipe de biologistes, après des mois de préparation, est enfin', 'prête', 'à observer les baleines.', 'Le sujet est « l\'équipe », féminin singulier, et pas « biologistes » ni « mois ». Elle est « préparée » : « prête ».'),
+    PR('h10-oce-308', 3, T, 'Le dauphin et son petit, côte à côte, sont', 'prêts', 'à bondir au-dessus des vagues.', 'Deux sujets, « le dauphin » et « son petit » : ils sont « préparés ». On accorde au masculin pluriel, « prêts ».'),
+    PR('h10-oce-309', 3, T, 'Le plongeur s\'approche lentement pour observer de', 'près', 'la pieuvre cachée.', '« de près » veut dire « à faible distance ». Le mot ne s\'accorde pas avec « pieuvre » : on écrit « près ».'),
+    PR('h10-oce-310', 3, T, 'Gonflé, chargé et bien amarré, le canot de sauvetage est', 'prêt', 'à partir.', 'Le canot est « préparé » : on dirait « la barque est prête ». « canot » est masculin singulier : « prêt ».'),
 
     // Palier 4 : pièges, les deux cartes mélangées
     MM('h10-oce-401', 4, T, 'Je mets mes palmes,', 'mais', 'la mer est encore trop agitée.', 'On peut dire « pourtant la mer est agitée » : c\'est « mais ». Les mots « mets » et « mes » d\'avant sont d\'autres sosies.'),
@@ -110,9 +110,9 @@
     MM('h10-oce-403', 4, T, 'Tu mets le seau dans le coffre, mais où sont', 'mes', 'pelles ?', '« mes pelles » : ce sont les miennes. Au singulier, on dirait « ma pelle ». Ce n\'est pas le verbe mettre.'),
     PR('h10-oce-404', 4, T, 'Le bateau est tout près du port, et l\'équipage est', 'prêt', 'à débarquer.', 'On dirait « l\'équipe est prête » : le mot veut dire « préparé ». Le « près » d\'avant veut dire « pas loin ».'),
     PR('h10-oce-405', 4, T, 'Prêts à partir, les plongeurs attendent', 'près', 'du bateau.', '« près du bateau » veut dire « pas loin du bateau » : il ne s\'accorde pas. Le « Prêts » du début veut dire préparés.'),
-    PR('h10-oce-406', 4, T, 'Lina, qui a enfilé sa combinaison et ses palmes, est enfin', 'prête', 'à plonger.', 'Le sujet « Lina » est loin du trou. Elle est « préparée », et c\'est une fille : on accorde, « prête ».'),
-    PR('h10-oce-407', 4, T, 'Les marins, qui reviennent d\'une longue pêche, sont', 'prêts', 'à se reposer.', 'Le sujet « les marins » est loin du trou. Ils sont « préparés » : masculin pluriel, on écrit « prêts ».'),
-    MM('h10-oce-408', 4, T, 'Tu nages près de moi et tu', 'mets', 'ton masque sur ton front.', 'Avec « tu », on peut dire « tu mettais ton masque » : c\'est le verbe mettre. On écrit « mets ».'),
+    PR('h10-oce-406', 4, T, 'Vite, le ferry est', 'près', 'de partir : montons à bord !', '« près de partir » veut dire « sur le point de partir ». On est « prêt à » quelque chose : devant « de », c\'est « près ».'),
+    PR('h10-oce-407', 4, T, 'Ma sœur et mon cousin sont', 'prêts', 'pour la plongée de nuit.', 'Une fille et un garçon : quand les sujets mélangent les genres, on accorde au masculin pluriel. On écrit « prêts ».'),
+    MM('h10-oce-408', 4, T, 'Où', 'mets', '-tu tes palmes après la plongée ?', 'Le sujet « tu » est après le verbe. On peut dire « où mettais-tu tes palmes ? » : verbe mettre avec « tu », « mets ».'),
     MM('h10-oce-409', 4, T, 'Les mouettes volent près du phare,', 'mais', 'elles ne s\'en approchent pas trop.', 'On peut dire « pourtant elles ne s\'en approchent pas » : les idées s\'opposent. On écrit « mais ».'),
     MM('h10-oce-410', 4, T, 'Prêt ou pas, je pars avec', 'mes', 'amis voir les dauphins.', '« mes amis » : ce sont les miens, au singulier « mon ami ». Le « Prêt » du début est un autre sosie.')
   ]);
@@ -126,16 +126,16 @@
     QO('h11-oce-105', 1, T, '', 'Quoique', 'le récif paraisse calme, des milliers d\'animaux y vivent.', 'On peut dire « Bien que le récif paraisse calme » : même sens. On écrit donc « quoique » en un mot.'),
     QO('h11-oce-106', 1, T, '', 'Quoi que', 'tu trouves dans les flaques, remets-le doucement dans l\'eau.', 'Cela veut dire « peu importe ce que tu trouves ». « Bien que tu trouves dans les flaques » n\'a pas de sens : deux mots.'),
     QO('h11-oce-107', 1, T, '', 'Quoi que', 'nous fassions, la marée remonte toujours.', 'Cela veut dire « peu importe ce que nous faisons ». On ne peut pas dire « Bien que nous fassions » : deux mots.'),
-    QO('h11-oce-108', 1, T, 'Notre guide a toujours une réponse,', 'quoi que', 'nous lui demandions sur les baleines.', 'Cela veut dire « peu importe ce que nous demandons ». « bien que nous lui demandions » n\'a pas de sens ici.'),
+    QO('h11-oce-108', 1, T, 'Notre guide sait répondre,', 'quoi que', 'nous lui demandions.', 'Cela veut dire « peu importe ce que nous demandons ». « bien que nous lui demandions » n\'a pas de sens ici.'),
     QO('h11-oce-109', 1, T, '', 'Quoi que', 'tu en penses, les requins-baleines sont inoffensifs.', 'Cela veut dire « peu importe ce que tu en penses ». « Bien que tu en penses » ne marche pas : en deux mots.'),
     QO('h11-oce-110', 1, T, 'Pendant la plongée,', 'quoi que', 'tu croises, admire-le sans le toucher.', 'Cela veut dire « peu importe ce que tu croises ». On ne peut pas dire « bien que tu croises » : deux mots.'),
 
     // Palier 2 : saisie quelque / quelques / quel que / quelle que
     QL('h11-oce-201', 2, T, 'Le crabe cache', 'quelque', 'chose sous son rocher.', 'Devant le nom « chose », on écrit « quelque » en un seul mot. Il n\'y a pas « soit » après : pas « quel que ».'),
     QL('h11-oce-202', 2, T, 'Les baleines restent', 'quelque', 'temps dans la baie avant de repartir.', '« quelque temps » veut dire « un certain temps » : devant un nom singulier, un seul mot, sans s.'),
-    QL('h11-oce-203', 2, T, 'Nous avons ramassé', 'quelques', 'coquillages sur la plage.', '« quelques » veut dire « un petit nombre de » : « coquillages » est au pluriel, donc un s.'),
-    QL('h11-oce-204', 2, T, '', 'Quelques', 'dauphins sautent à côté du voilier.', 'Il y a un petit nombre de dauphins : devant un nom au pluriel, on écrit « quelques » en un mot, avec un s.'),
-    QL('h11-oce-205', 2, T, 'Le phare se trouve à', 'quelques', 'kilomètres du port.', '« quelques kilomètres » : un petit nombre de kilomètres. Devant ce nom pluriel, on écrit « quelques ».'),
+    QL('h11-oce-203', 2, T, 'Pendant la marée basse, nous avons ramassé', 'quelques', 'coquillages nacrés près des rochers.', '« quelques » veut dire « un petit nombre de » : « coquillages » est au pluriel, donc un s.'),
+    QL('h11-oce-204', 2, T, 'Ce matin,', 'quelques', 'jeunes dauphins sont venus jouer à côté du voilier.', 'Un adjectif s\'intercale : un petit nombre de « jeunes dauphins », au pluriel. On écrit « quelques » avec un s.'),
+    QL('h11-oce-205', 2, T, 'Depuis la falaise, on aperçoit', 'quelques', 'grands voiliers qui filent vers le large.', 'Un petit nombre de « grands voiliers », au pluriel : on écrit « quelques » en un mot, avec un s.'),
     QL('h11-oce-206', 2, T, '', 'Quel que', 'soit le temps, le gardien allume le phare.', 'Devant « soit », on écrit en deux mots. « le temps » est masculin singulier : on écrit « quel que ».'),
     QL('h11-oce-207', 2, T, 'Les tortues marines retrouvent leur plage,', 'quel que', 'soit le chemin parcouru.', 'Devant « soit », deux mots. « le chemin » est masculin singulier : on écrit « quel que », sans e.'),
     QL('h11-oce-208', 2, T, '', 'Quelle que', 'soit la saison, ce récif reste plein de couleurs.', 'Devant « soit », deux mots. « la saison » est féminin singulier : on accorde, « quelle que ».'),
@@ -143,16 +143,16 @@
     QL('h11-oce-210', 2, T, 'Les baleines à bosse chantent,', 'quelle que', 'soit l\'heure du jour.', 'Devant « soit », deux mots. « l\'heure » est un nom féminin singulier : on écrit « quelle que ».'),
 
     // Palier 3 : saisie, 5 quoique / quoi que puis 5 quelque / quel que
-    QO('h11-oce-301', 3, T, 'Nous irons voir les phares,', 'quoique', 'le ciel soit un peu gris.', 'On peut dire « bien que le ciel soit un peu gris » : même sens. On écrit « quoique » en un seul mot.'),
+    QO('h11-oce-301', 3, T, 'Le bébé phoque,', 'quoique', 'encore maladroit, plonge déjà avec sa mère.', 'On peut dire « bien qu\'encore maladroit » : c\'est « quoique » en un mot, même sans verbe juste après.'),
     QO('h11-oce-302', 3, T, '', 'Quoi que', 'dise la météo, Lola a préparé son sac de plage.', 'Cela veut dire « peu importe ce que dit la météo ». « Bien que dise la météo » n\'a pas de sens : deux mots.'),
-    QO('h11-oce-303', 3, T, 'Les coquillages sont nombreux ici,', 'quoique', 'la plage soit petite.', 'On peut dire « bien que la plage soit petite » : le sens ne change pas. On écrit « quoique » en un mot.'),
+    QO('h11-oce-303', 3, T, 'Des centaines de coquillages couvrent cette crique,', 'quoique', 'les vagues en emportent chaque jour.', 'On peut dire « bien que les vagues en emportent » : le sens ne change pas. On écrit « quoique » en un mot.'),
     QO('h11-oce-304', 3, T, 'Mon frère adore la plongée,', 'quoique', 'l\'eau lui semble souvent froide.', 'On peut remplacer par « bien que » : « bien que l\'eau lui semble froide ». On écrit « quoique » en un mot.'),
     QO('h11-oce-305', 3, T, 'Garde ton calme sous l\'eau,', 'quoi que', 'tu découvres au fond.', 'Cela veut dire « peu importe ce que tu découvres ». « bien que tu découvres au fond » ne marche pas : deux mots.'),
     QL('h11-oce-306', 3, T, 'Ma sœur a caché un trésor', 'quelque', 'part sur la plage.', 'Devant le nom « part », un seul mot sans s : « quelque part » veut dire « à un endroit ». Pas de « soit » après.'),
-    QL('h11-oce-307', 3, T, 'Le guide nous montre', 'quelques', 'étoiles de mer dans une flaque.', '« quelques étoiles de mer » : un petit nombre d\'étoiles. Devant ce nom au pluriel, on écrit « quelques ».'),
+    QL('h11-oce-307', 3, T, 'Au fond d\'une flaque, le guide nous montre', 'quelques', 'minuscules étoiles de mer orange cachées sous les algues.', 'Le nom est loin : un petit nombre de « minuscules étoiles de mer », au pluriel. On écrit « quelques ».'),
     QL('h11-oce-308', 3, T, '', 'Quel que', 'soit ton âge, tu peux apprendre à nager avec un masque.', 'Devant « soit », deux mots. « ton âge » est masculin singulier : on écrit « quel que », sans e.'),
     QL('h11-oce-309', 3, T, 'Le phare guide les bateaux,', 'quelle que', 'soit la météo.', 'Devant « soit », on écrit en deux mots. « la météo » est féminin singulier : on accorde, « quelle que ».'),
-    QL('h11-oce-310', 3, T, 'Il reste', 'quelques', 'places à bord du bateau pour voir les baleines.', 'Il reste un petit nombre de places : devant ce nom au pluriel, on écrit « quelques » en un mot.'),
+    QL('h11-oce-310', 3, T, 'Les', 'quelques', 'phoques que nous avons vus dormaient sur la digue.', 'Après « les », le mot veut dire « le petit nombre de » : « phoques » est au pluriel. On écrit « quelques ».'),
 
     // Palier 4 : pièges, les deux cartes mélangées
     QL('h11-oce-401', 4, T, 'Quoique la mer soit agitée, nous verrons', 'quelques', 'dauphins.', '« quelques dauphins » : un petit nombre de dauphins, en un mot avec un s. Le « Quoique » du début est un autre sosie.'),
@@ -162,8 +162,8 @@
     QL('h11-oce-405', 4, T, 'Ces deux plongeurs reviendront demain,', 'quelle que', 'soit la couleur du ciel.', 'Devant « soit », deux mots. On accorde avec « la couleur », féminin singulier, pas avec « plongeurs » : « quelle que ».'),
     QO('h11-oce-406', 4, T, 'Le capitaine sourit,', 'quoique', 'le vent souffle fort et que la pluie tombe.', 'On peut dire « bien que le vent souffle fort » : le sens reste le même. On écrit « quoique » en un mot.'),
     QL('h11-oce-407', 4, T, 'La tortue marine, qui vient de très loin, retrouve sa plage,', 'quel que', 'soit le temps qu\'il fait.', 'Devant « soit », deux mots. On accorde avec « le temps », masculin, et pas avec « la tortue » : « quel que ».'),
-    QO('h11-oce-408', 4, T, '', 'Quoi que', 'tu entendes dire sur les pieuvres, elles sont très intelligentes.', 'Cela veut dire « peu importe ce que tu entends dire ». On ne peut pas mettre « Bien que » ici : deux mots.'),
-    QL('h11-oce-409', 4, T, 'Nous partirons voir les baleines dans', 'quelques', 'jours, quel que soit le temps.', '« quelques jours » : un petit nombre de jours, en un mot avec un s. Le « quel que » d\'après est devant « soit ».'),
+    QO('h11-oce-408', 4, T, 'Dans la réserve naturelle, on ne ramasse pas', 'quoi que', 'ce soit.', '« quoi que ce soit » veut dire « n\'importe quoi ». « bien que ce soit » n\'a pas de sens ici : en deux mots.'),
+    QL('h11-oce-409', 4, T, 'Ce vieux phare de granit veille sur la côte depuis', 'quelque', 'deux cents ans.', 'Devant un nombre, le mot veut dire « environ » : il ne s\'accorde pas, même devant « ans ». Pas de s.'),
     QO('h11-oce-410', 4, T, 'Le phare tourne,', 'quoique', 'quelques nuages le cachent.', 'On peut dire « bien que quelques nuages le cachent » : c\'est « quoique » en un mot, suivi de « quelques ».')
   ]);
 
@@ -181,7 +181,7 @@
     ME('h12-oce-110', 1, T, 'J\'aime nager,', 'mais', 'je préfère observer les poissons.', 'On peut dire « pourtant je préfère observer » : les deux idées s\'opposent. On écrit « mais ».'),
 
     // Palier 2 : saisie, autres cartes
-    PP('h12-oce-201', 2, T, 'Le poulpe', 'peut', 'changer de couleur en un instant.', 'On peut dire « le poulpe pouvait changer de couleur » : c\'est le verbe pouvoir, on écrit « peut ».'),
+    PP('h12-oce-201', 2, T, 'Pour échapper à ses ennemis, le poulpe', 'peut', 'changer de couleur en un instant.', 'On peut dire « le poulpe pouvait changer de couleur » : c\'est le verbe pouvoir, on écrit « peut ».'),
     TT('h12-oce-202', 2, T, 'Les baleines à bosse reviennent ici', 'tous', 'les hivers.', 'Devant « les hivers », nom masculin pluriel, on écrit « tous » avec un s.'),
     PT('h12-oce-203', 2, T, 'Ce soir, le soleil se couche', 'plus tôt', 'qu\'hier sur le port.', 'On peut dire le contraire, « plus tard qu\'hier » : on parle de l\'heure. On écrit « plus tôt » en deux mots.'),
     QQ('h12-oce-204', 2, T, '', 'Quand', 'la marée descend, les crabes sortent de leur trou.', 'On peut dire « Lorsque la marée descend » : on parle du moment. On écrit donc « quand ».'),
@@ -190,16 +190,16 @@
     QE('h12-oce-207', 2, T, '', 'Quelle', 'belle vague arrive vers les surfeurs !', '« vague » est un nom féminin singulier : on écrit « quelle ». « Qu\'il belle vague » n\'a pas de sens.'),
     NY('h12-oce-208', 2, T, 'Ce rocher est glissant : Léo', 'n\'y', 'monte pas.', 'On peut dire « Léo ne monte pas là, sur ce rocher » : c\'est « ne » + « y ». On écrit « n\'y ».'),
     SN('h12-oce-209', 2, T, 'La lumière du phare tourne', 'sans', 'arrêt toute la nuit.', 'Le contraire serait « avec des arrêts » : « sans » est le contraire de « avec ». On écrit donc « sans ».'),
-    DN('h12-oce-210', 2, T, 'Les poissons nagent', 'dans', 'le bleu du lagon.', '« dans » dit où nagent les poissons : à l\'intérieur du lagon. Aucun verbe ne suit : ce n\'est pas « d\'en ».'),
+    DN('h12-oce-210', 2, T, 'Des centaines de petits poissons argentés nagent', 'dans', 'le bleu du lagon.', '« dans » dit où nagent les poissons : à l\'intérieur du lagon. Aucun verbe ne suit : ce n\'est pas « d\'en ».'),
 
     // Palier 3 : saisie, cas un peu plus fins
     LA('h12-oce-301', 3, T, 'Ce coquillage, Lucie', 'l\'a', 'trouvé sous une algue.', 'On peut dire « Lucie l\'avait trouvé » : c\'est « le » + le verbe avoir. On écrit « l\'a ».'),
-    A('h12-oce-302', 3, T, 'Le bateau rentre au port', 'à', 'la fin de la journée.', 'On ne peut pas dire « avait la fin de la journée » : ce n\'est pas le verbe avoir. C\'est « à » avec un accent.'),
+    A('h12-oce-302', 3, T, 'Le chalutier a mis le cap sur le port', 'à', 'la tombée de la nuit.', 'Le « a » de « a mis » est le verbe avoir. Ici, « avait la tombée de la nuit » n\'a pas de sens : c\'est « à ».'),
     OU('h12-oce-303', 3, T, 'Voici la plage', 'où', 'pondent les tortues marines.', '« où » indique un lieu, la plage. On ne peut pas dire « ou bien pondent » : on met un accent.'),
     LR('h12-oce-304', 3, T, 'Les marins aiment les dauphins et', 'leur', 'parlent doucement.', 'Devant le verbe « parlent », on peut dire « lui parlent » : « leur » ne prend alors jamais de s.'),
-    SO('h12-oce-305', 3, T, 'Le phoque lisse', 'son', 'pelage au soleil.', 'On peut dire « mon pelage » : le pelage est au phoque. On ne peut pas dire « étaient pelage » : c\'est « son ».'),
-    ON('h12-oce-306', 3, T, '', 'On', 'entend les vagues depuis la chambre.', 'On peut dire « Il entend les vagues » : c\'est « on », sans t. « Avaient entend » n\'a pas de sens.'),
-    QU('h12-oce-307', 3, T, 'Nous plongeons,', 'quoique', 'l\'eau soit encore fraîche.', 'On peut dire « bien que l\'eau soit fraîche » : le sens reste le même. On écrit « quoique » en un mot.'),
+    SO('h12-oce-305', 3, T, 'Le phoque et', 'son', 'petit se chauffent au soleil sur la digue.', 'On peut dire « mon petit » : le petit est au phoque. « étaient petit » n\'a pas de sens : c\'est « son ».'),
+    ON('h12-oce-306', 3, T, '', 'On', 'n\'aperçoit aucun bateau dans la brume.', 'On peut dire « Il n\'aperçoit aucun bateau » : c\'est « on ». Le « n\' » de la négation ne change rien.'),
+    QU('h12-oce-307', 3, T, 'Les surfeurs restent à l\'eau,', 'quoique', 'les vagues, ce matin, soient bien petites.', 'Un groupe de mots s\'intercale. On peut dire « bien que les vagues soient petites » : c\'est « quoique ».'),
     QK('h12-oce-308', 3, T, '', 'Quel que', 'soit le vent, les mouettes planent au-dessus du port.', 'Devant « soit », deux mots. « le vent » est masculin singulier : on écrit « quel que », sans e.'),
     NY('h12-oce-309', 3, T, 'Cette petite île n\'a', 'ni', 'port ni phare.', 'Le « ne » est déjà dans « n\'a ». Ici, le mot relie deux choses absentes, le port et le phare : c\'est « ni ».'),
     TT('h12-oce-310', 3, T, 'Le gardien a nettoyé', 'toute', 'la lanterne du phare.', '« la lanterne » est un nom féminin singulier : on écrit « toute », avec un e et sans s.'),

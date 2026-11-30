@@ -36,23 +36,23 @@
     S('u5-myt-302', 3, T, 'Persée', 're…oit', 'reçoit', 'un bouclier brillant de la part d\'Athéna.', 'Devant o, le c ferait « k ». Il faut une cédille pour garder le son « s » de recevoir : il reçoit.'),
     S('u5-myt-303', 3, T, 'Les Grecs racontent la', 'nai…ance', 'naissance', 'd\'Apollon sur l\'île de Délos.', 'On entend « s » entre deux voyelles : il faut deux s. Avec un seul s, on lirait « nèzance ».'),
     S('u5-myt-304', 3, T, 'Le dieu égyptien Khonsu porte un', 'croi…ant', 'croissant', 'de lune sur la tête.', 'On entend « s » entre deux voyelles : il faut deux s. Avec un seul s, on lirait « croizant ».'),
-    S('u5-myt-305', 3, T, 'Quand Perséphone revient, la belle', 'sai…on', 'saison', 'des fleurs commence.', 'Le deuxième s est entre deux voyelles : il chante « z », un seul suffit. Le premier est au début du mot.'),
+    S('u5-myt-305', 3, T, 'Grâce à Déméter, les fruits', 'mûri…ent', 'mûrissent', 'sous le soleil de l\'été.', 'On entend « s » entre deux voyelles : il faut deux s, comme dans « ils grandissent ». Avec un seul, on lirait « mûrizent ».'),
     S('u5-myt-306', 3, T, 'Thor', 'lan…ait', 'lançait', 'son marteau, qui revenait toujours dans sa main.', 'Devant a, le c ferait « k ». Pour garder le son « s » de lancer, on met une cédille : il lançait.'),
     S('u5-myt-307', 3, T, 'Artémis', 'care…e', 'caresse', 'doucement la tête d\'une biche.', 'On entend « s » entre deux voyelles : il faut deux s. Avec un seul s, on lirait « carèze ».'),
-    S('u5-myt-308', 3, T, 'Éole, le maître des vents, envoie une douce', 'bri…e', 'brise', 'aux marins.', 'On entend « z » entre deux voyelles : un seul s suffit. Avec deux s, on lirait « brisse ».'),
+    S('u5-myt-308', 3, T, 'Pandore, trop', 'curieu…e', 'curieuse', ', soulève le couvercle de la jarre ; au fond, il reste l\'espérance.', 'On entend « z » entre deux voyelles : un seul s, comme dans tous les féminins en -euse : curieuse, heureuse.'),
     S('u5-myt-309', 3, T, 'Héraclès porte une lourde', 'ma…ue', 'massue', 'en bois d\'olivier.', 'On entend « s » entre deux voyelles : il faut deux s. Avec un seul s, on lirait « mazue ».'),
-    S('u5-myt-310', 3, T, 'Jason dit', 'mer…i', 'merci', 'à la déesse Héra pour son aide.', 'Devant i, le c fait « s » tout seul : merci. Pas de cédille devant e, i, y.'),
+    S('u5-myt-310', 3, T, 'Héraclès accomplit douze travaux, chacun plus difficile que le', 'pré…édent', 'précédent', '.', 'Devant é, le c fait « s » tout seul : précédent, de la famille de « précéder ». Pas de cédille devant e, i, y.'),
 
     // Palier 4 : pièges, une lettre de plus change tout
     S('u5-myt-401', 4, T, 'Ulysse est connu pour sa', 'ru…e', 'ruse', 'et son intelligence.', 'Piège ! On entend « z » : un seul s. Avec deux s, on écrirait « russe », un tout autre mot.'),
-    S('u5-myt-402', 4, T, 'Sur son métier, Athéna fabrique un', 'ti…u', 'tissu', 'aux mille couleurs.', 'Piège ! On entend « s » entre deux voyelles : deux s, comme dans « tisser ». Avec un seul, on lirait « tizu ».'),
-    S('u5-myt-403', 4, T, 'Héphaïstos travaille le métal d\'une', 'fa…on', 'façon', 'incroyable.', 'Piège ! Devant o, le c ferait « k ». Il faut une cédille pour entendre « s » : une façon.'),
-    S('u5-myt-404', 4, T, 'Apollon tire à l\'arc avec beaucoup d\'', 'adre…e', 'adresse', '.', 'Piège ! On entend « s » entre deux voyelles : deux s. Avec un seul, on lirait « adrèze ».'),
-    S('u5-myt-405', 4, T, 'Le', 'vai…eau', 'vaisseau', 'Argo emporte Jason et ses amis sur la mer.', 'Piège ! On entend « s » entre deux voyelles : deux s. Avec un seul, on lirait « vaizeau ».'),
-    S('u5-myt-406', 4, T, 'La sage Athéna a très souvent', 'rai…on', 'raison', '.', 'Piège ! On entend « z » entre deux voyelles : un seul s. Deux s feraient le son « s ».'),
+    S('u5-myt-402', 4, T, 'Pour le', 'de…ert', 'dessert', ', Léa goûte un gâteau au miel, comme ceux qu\'on offrait aux dieux grecs.', 'Piège ! On entend « s » : deux s, un dessert. Avec un seul s et un accent, on écrirait « désert », une étendue de sable.'),
+    S('u5-myt-403', 4, T, 'Du bateau, les marins d\'Ulysse', 'aper…evaient', 'apercevaient', 'enfin les côtes d\'Ithaque.', 'Piège ! Devant e, le c fait déjà « s » : pas de cédille. On en met une seulement devant a, o, u : il aperçoit.'),
+    S('u5-myt-404', 4, T, 'Asclépios, le fils d\'Apollon, savait même', 're…usciter', 'ressusciter', 'les morts.', 'Piège ! On entend « s » après re- : il faut deux s. Plus loin, le son « s » s\'écrit sc, comme dans « science ».'),
+    S('u5-myt-405', 4, T, 'Chaque soir, nous', 'commen…ions', 'commencions', 'un nouveau chapitre de l\'Odyssée.', 'Piège ! Devant i, le c fait déjà « s » : pas de cédille, même si l\'on écrit « nous commençons » devant o.'),
+    S('u5-myt-406', 4, T, 'Sous un', 'para…ol', 'parasol', ', Inès lit la légende d\'Icare et de son père Dédale.', 'Piège ! Un seul s entre deux voyelles, et pourtant on entend « s » : c\'est « para » + « sol », le soleil, comme dans « tournesol ».'),
     S('u5-myt-407', 4, T, 'Zeus est', 'a…is', 'assis', 'sur un trône d\'or.', 'Piège ! On entend « s » entre deux voyelles : deux s. Avec un seul, on lirait « azi ».'),
-    S('u5-myt-408', 4, T, 'Le dieu nordique Ullr', 'gli…e', 'glisse', 'sur la neige avec ses skis.', 'Piège ! On entend « s » entre deux voyelles : deux s. Avec un seul, on lirait « glize ».'),
-    S('u5-myt-409', 4, T, 'Les Muses chantent avec', 'plai…ir', 'plaisir', 'pour les dieux.', 'Piège ! On entend « z » entre deux voyelles : un seul s, comme dans « une rose ».'),
+    S('u5-myt-408', 4, T, 'Triton, mi-homme mi-', 'poi…on', 'poisson', ', souffle dans un coquillage pour calmer la mer.', 'Piège ! On entend « s » : deux s, un poisson. Avec un seul s, on entendrait « z » et on écrirait « poison », un tout autre mot.'),
+    S('u5-myt-409', 4, T, 'Icare', 'dé…obéit', 'désobéit', 'à son père et vole trop près du soleil.', 'Piège ! Après dé-, un seul s entre deux voyelles chante « z » : désobéir, comme « désordre ». Deux s feraient « s ».'),
     S('u5-myt-410', 4, T, 'Ariane, la', 'prince…e', 'princesse', 'de Crète, aide Thésée à sortir du labyrinthe.', 'Piège ! Le c fait « s » devant e, mais à la fin on entend « s » entre deux voyelles : il faut deux s.')
   ]);
 
@@ -86,24 +86,24 @@
     G('u6-myt-302', 3, T, 'Les dauphins de Poséidon font de joyeux', 'plon…ons', 'plongeons', '.', 'Devant o, le g serait dur. Pour garder le son doux de plonger, on glisse un e : des plongeons.'),
     G('u6-myt-303', 3, T, 'Au retour de Perséphone, chaque', 'bour…on', 'bourgeon', 's\'ouvre au soleil.', 'Devant o, le g serait dur. Pour entendre le son doux, on glisse un e : un bourgeon, comme un pigeon.'),
     G('u6-myt-304', 3, T, 'Zeus et Hermès,', 'dé…isés', 'déguisés', 'en voyageurs, frappent chez Philémon et Baucis.', 'Devant i, le g serait doux. Pour garder le son dur, on ajoute un u : déguisés.'),
-    G('u6-myt-305', 3, T, 'Chaque matin, Éos colore le ciel d\'une lumière', 'oran…ée', 'orangée', '.', 'Devant é, le g est doux comme un j : orangée. Pense à « orange », qui garde le g.'),
-    G('u6-myt-306', 3, T, 'La lyre d\'Apollon ressemble un peu à une petite', '…itare', 'guitare', '.', 'Devant i, le g serait doux. Pour garder le son dur, on ajoute un u : une guitare, l\'exemple de la carte.'),
+    G('u6-myt-305', 3, T, 'Le dieu marin Protée échappe à Ménélas en', 'chan…ant', 'changeant', 'sans cesse de forme.', 'Devant a, le g serait dur. Pour garder le son doux de changer, on glisse un e : en changeant.'),
+    G('u6-myt-306', 3, T, 'Les Argonautes', 'vo…aient', 'voguaient', 'vers la lointaine Colchide pour trouver la Toison d\'or.', 'Le verbe est « voguer » : son u reste dans toutes les formes, même devant a, où le g serait dur sans lui : ils voguaient.'),
     G('u6-myt-307', 3, T, 'Hélios', 'diri…ait', 'dirigeait', 'son char doré à travers le ciel.', 'Devant a, le g serait dur. Pour garder le son doux de diriger, on glisse un e : il dirigeait.'),
     G('u6-myt-308', 3, T, 'Les jeunes Grecs s\'entraînaient au', '…ymnase', 'gymnase', 'chaque matin.', 'Devant y, le g est doux comme un j : un gymnase. C\'est un mot à mémoriser, il vient du grec.'),
     G('u6-myt-309', 3, T, 'Bastet est une déesse', 'é…yptienne', 'égyptienne', 'à tête de chat.', 'Devant y, le g est doux comme un j : égyptienne. Pense à « l\'Égypte », qui garde le g.'),
-    G('u6-myt-310', 3, T, 'Le mont Olympe se trouve dans une', 'ré…ion', 'région', 'du nord de la Grèce.', 'Devant i, le g est doux comme un j : une région. Le j n\'est pas utile ici.'),
+    G('u6-myt-310', 3, T, 'Sur le dos de Pégase, Bellérophon s\'élève à une hauteur', 'verti…ineuse', 'vertigineuse', '.', 'Devant i, le g est doux comme un j : vertigineuse, de la famille de « vertige ». Le j n\'est pas utile ici.'),
 
     // Palier 4 : pièges, le u muet et le e qui ne s'entend pas
     G('u6-myt-401', 4, T, 'La magicienne Circé agite sa', 'ba…ette', 'baguette', '.', 'Piège ! On n\'entend pas le u, mais il est indispensable : sans lui, on lirait « bajette ».'),
     G('u6-myt-402', 4, T, 'Yggdrasil est un frêne', '…igantesque', 'gigantesque', 'qui relie tous les mondes.', 'Piège ! On entend « ji », mais c\'est un g, doux devant i. Pense à « un géant », de la même famille.'),
     G('u6-myt-403', 4, T, 'Heimdall, le', '…etteur', 'guetteur', 'des dieux, surveille le pont arc-en-ciel.', 'Piège ! Devant e, le g serait doux. Le u muet garde le son dur : un guetteur, celui qui guette.'),
     G('u6-myt-404', 4, T, 'Hébé offre une', 'gor…ée', 'gorgée', 'de nectar à chaque dieu.', 'Piège ! Le premier g est dur devant o, le second est doux devant é : une gorgée, sans u.'),
-    G('u6-myt-405', 4, T, 'Athéna est une déesse très', 'intelli…ente', 'intelligente', '.', 'Piège ! On entend « j », mais devant e le g fait ce son tout seul : intelligente.'),
+    G('u6-myt-405', 4, T, 'Athéna, déesse du tissage, manie l\'', 'ai…ille', 'aiguille', 'avec beaucoup d\'adresse.', 'Piège ! Ici, le u se prononce : ai-gu-ille. On écrit pourtant gu devant i, comme dans « guide ».'),
     G('u6-myt-406', 4, T, 'Les Argonautes aiment', 'navi…er', 'naviguer', 'sur la mer.', 'Piège ! On n\'entend pas le u, mais sans lui on lirait « navijer ». Il garde le g dur devant e.'),
     G('u6-myt-407', 4, T, 'On peut', 'distin…er', 'distinguer', 'Athéna grâce à sa chouette.', 'Piège ! Le u ne s\'entend pas, mais il garde le g dur devant e. Sans lui, on lirait « distinjer ».'),
     G('u6-myt-408', 4, T, 'Athéna', 'encoura…ait', 'encourageait', 'Ulysse pendant son long voyage.', 'Piège ! Devant a, le g serait dur. On glisse un e muet pour garder le son doux d\'encourager.'),
     G('u6-myt-409', 4, T, 'Le dieu marin Triton a une queue de poisson et une grande', 'na…oire', 'nageoire', '.', 'Piège ! Devant o, le g serait dur. On glisse un e pour garder le son doux de nager : une nageoire.'),
-    G('u6-myt-410', 4, T, 'Sur l\'Olympe, les dieux', 'man…aient', 'mangeaient', 'de l\'ambroisie.', 'Piège ! Devant a, le g serait dur. On glisse un e qui ne s\'entend pas : ils mangeaient.')
+    G('u6-myt-410', 4, T, 'Au club de natation, nous', 'na…ions', 'nagions', 'aussi vite que les dauphins de Poséidon.', 'Piège ! Devant i, le g est déjà doux : pas de e, même si l\'on écrit « nous nageons » devant o.')
   ]);
 
   LettresBank.add('us-7', [
@@ -134,11 +134,11 @@
     // Palier 3 : saisie, mots savants plus longs
     K('u7-myt-301', 3, T, 'Thot, le dieu des scribes, invente les', 'hiérogl…phes', 'hiéroglyphes', '.', 'Le son « i » s\'écrit y dans ce mot grec, qui garde aussi le ph : des hiéroglyphes.'),
     K('u7-myt-302', 3, T, 'Un', 'ar…éologue', 'archéologue', 'découvre une statue de la déesse Isis.', 'Dans ce mot savant, ch se prononce « k » : un archéologue. Pense à « archéologie ».'),
-    K('u7-myt-303', 3, T, 'Les', '…abitants', 'habitants', 'd\'Asgard sont les dieux nordiques.', 'Habitant commence par un h muet : on dit « l\'habitant ». Pense au verbe « habiter ».'),
+    K('u7-myt-303', 3, T, 'Daphné changée en laurier : voilà une', 'métamor…ose', 'métamorphose', 'racontée par le poète Ovide.', 'Le son « f » s\'écrit ph dans ce mot grec qui veut dire « changement de forme ». Pense à « se métamorphoser ».'),
     K('u7-myt-304', 3, T, 'Les enfants écoutent l\'histoire de Thor avec', 'en…ousiasme', 'enthousiasme', '.', 'Le son « t » s\'écrit th dans ce mot grec, qui voulait dire « avoir un dieu en soi ».'),
     K('u7-myt-305', 3, T, 'À la', 'biblio…èque', 'bibliothèque', ', Léo emprunte un livre de mythes grecs.', 'Le son « t » s\'écrit th dans ce mot grec : une bibliothèque. C\'est un mot à mémoriser.'),
     K('u7-myt-306', 3, T, 'Les', 'c…clopes', 'cyclopes', 'forgent la foudre de Zeus.', 'Le son « i » s\'écrit y dans ce mot grec : un cyclope. Le c fait « s » devant y.'),
-    K('u7-myt-307', 3, T, 'Chaque soir, le char d\'Hélios disparaît à l\'', '…orizon', 'horizon', '.', 'Horizon commence par un h muet : on fait l\'élision, l\'horizon. Pense à « horizontal ».'),
+    K('u7-myt-307', 3, T, 'Le nom du dieu grec du sommeil a donné le mot', '…pnose', 'hypnose', '.', 'Ce mot savant combine deux lettres grecques : un h muet, puis un y pour le son « i », comme dans Hypnos, le dieu du sommeil.'),
     K('u7-myt-308', 3, T, 'Héphaïstos maîtrise la', 'te…nique', 'technique', 'du métal.', 'Dans ce mot savant, ch se prononce « k » : la technique. Pense à « technicien ».'),
     K('u7-myt-309', 3, T, 'Niké, la déesse de la victoire, accompagne chaque', 'triom…e', 'triomphe', '.', 'Le son « f » s\'écrit ph dans ce mot à mémoriser : un triomphe. Pense à « triompher ».'),
     K('u7-myt-310', 3, T, 'Ce soir, un', 'or…estre', 'orchestre', 'joue une musique sur Orphée.', 'Dans ce mot savant, ch se prononce « k » : un orchestre. C\'est l\'exemple de la carte.'),
@@ -146,13 +146,13 @@
     // Palier 4 : pièges, h aspiré et ch [k]
     K('u7-myt-401', 4, T, 'Sur de vieux tableaux, Bragi, le dieu de la poésie, joue de la', '…arpe', 'harpe', '.', 'Piège ! Le h ne se prononce pas, mais il est aspiré : on dit « la harpe », sans apostrophe.'),
     K('u7-myt-402', 4, T, 'Près de la statue d\'Apollon, une', 'or…idée', 'orchidée', 'fleurit dans le jardin.', 'Piège ! Ici, ch se prononce « k » : une orchidée est un mot savant, comme un orchestre.'),
-    K('u7-myt-403', 4, T, 'Zeus récompense les', '…ôtes', 'hôtes', 'qui accueillent bien les voyageurs.', 'Piège ! Hôte commence par un h muet : on dit « l\'hôte ». Pense à « l\'hôtel », de la même famille.'),
-    K('u7-myt-404', 4, T, 'Les Athéniens rendent', '…ommage', 'hommage', 'à Athéna par une grande fête.', 'Piège ! Hommage commence par un h muet, comme « homme », de la même famille.'),
+    K('u7-myt-403', 4, T, 'Atalante, rapide et courageuse, est une grande', '…éroïne', 'héroïne', 'des mythes grecs.', 'Piège ! On dit « le héros » (h aspiré), mais « l\'héroïne » (h muet). Les deux mots gardent pourtant leur h.'),
+    K('u7-myt-404', 4, T, 'Héraclès doit vaincre l\'', '…ydre', 'hydre', 'de Lerne, un serpent à plusieurs têtes.', 'Piège ! Deux lettres grecques se suivent : un h muet, puis un y. Le mot vient du grec « hydor », l\'eau : l\'hydre vit dans un marais.'),
     K('u7-myt-405', 4, T, 'Au', 'l…cée', 'lycée', ', Léa étudie les mythes de la Grèce antique.', 'Piège ! Le son « i » s\'écrit y : le mot vient du Lycée, un lieu d\'Athènes près d\'un temple d\'Apollon.'),
     K('u7-myt-406', 4, T, 'À Olympie, le vainqueur reçoit une couronne d\'olivier en guise de', 'tro…ée', 'trophée', '.', 'Piège ! Le son « f » s\'écrit ph dans ce mot venu du grec : un trophée. C\'est un mot à mémoriser.'),
     K('u7-myt-407', 4, T, 'Dans la vallée, l\'', 'é…o', 'écho', 'de la flûte de Pan résonne longtemps.', 'Piège ! Ici, ch se prononce « k » : un écho. C\'est aussi le nom d\'une nymphe grecque.'),
-    K('u7-myt-408', 4, T, 'Protée, le dieu marin, garde les', '…oques', 'phoques', 'de Poséidon.', 'Piège ! Le son « f » s\'écrit ph dans ce mot à mémoriser : un phoque.'),
-    K('u7-myt-409', 4, T, 'Le mythe de Perséphone explique le', 'c…cle', 'cycle', 'des saisons.', 'Piège ! Le son « i » s\'écrit y dans ce mot grec : un cycle, comme une bicyclette.'),
+    K('u7-myt-408', 4, T, 'Les neuf Muses chantent en', '…œur', 'chœur', 'pour Apollon.', 'Piège ! Ici, ch se prononce « k » : chanter en chœur, c\'est chanter ensemble, comme une chorale. Le cœur est un autre mot.'),
+    K('u7-myt-409', 4, T, 'Une', 'ps…ologue', 'psychologue', 'écoute les enfants qui ont des soucis et les aide.', 'Piège ! Le son « i » s\'écrit y, puis ch se prononce « k » : psy-cho-logue. Le mot vient de Psyché, « l\'âme » en grec.'),
     K('u7-myt-410', 4, T, 'Pour la fête de l\'Olympe, la Muse de la danse invente une', '…orégraphie', 'chorégraphie', '.', 'Piège ! Ici, ch se prononce « k », comme dans « chorale », et le son « f » s\'écrit ph.')
   ]);
 
@@ -188,21 +188,21 @@
     N('u8-myt-304', 3, T, 'La', 'conclu…ion', 'conclusion', 'de ce mythe est très heureuse.', 'On entend « zion » : c\'est -sion avec un seul s. Pense à « conclure », sans t.'),
     N('u8-myt-305', 3, T, '« Un vrai dédale » est une', 'expre…ion', 'expression', 'venue des mythes grecs.', 'Expression se retient avec deux s, comme « impression », un nom courant de la carte.'),
     N('u8-myt-306', 3, T, 'En', 'récita…ion', 'récitation', ', Tom dit un poème sur Orphée.', 'Pense au verbe « réciter » : on y voit le t. On écrit donc récitation.'),
-    N('u8-myt-307', 3, T, 'L\'', 'appari…ion', 'apparition', 'd\'Iris dans le ciel forme un arc-en-ciel.', '-tion est la fin la plus fréquente : une apparition, comme une addition.'),
+    N('u8-myt-307', 3, T, 'Dédale et Icare réussissent une audacieuse', 'éva…ion', 'évasion', 'hors du labyrinthe grâce à leurs ailes.', 'On entend « zion » : c\'est -sion avec un seul s, même si le verbe est « s\'évader », avec un d.'),
     N('u8-myt-308', 3, T, 'Le centaure Chiron s\'occupe de l\'', 'éduca…ion', 'éducation', 'de jeunes héros.', 'Pense à « éducateur » : on y voit le t. On écrit donc éducation.'),
     N('u8-myt-309', 3, T, 'Le navire Argo part en', 'explora…ion', 'exploration', 'vers des terres lointaines.', 'Pense à « explorateur » : on y voit le t. On écrit donc exploration.'),
-    N('u8-myt-310', 3, T, 'Comme le faucon, le dieu Horus a une', 'vi…ion', 'vision', 'perçante.', 'On entend « zion » : c\'est -sion avec un seul s, comme « la télévision ».'),
+    N('u8-myt-310', 3, T, 'À Delphes, la Pythie annonce les', 'prédic…ions', 'prédictions', 'du dieu Apollon.', 'Après le son « k » du c, on écrit -tion : une prédiction, comme une direction ou une action.'),
 
     // Palier 4 : pièges, les noms à retenir
     N('u8-myt-401', 4, T, 'Chaque jour, les dieux nordiques ont une', 'discu…ion', 'discussion', 'sous le frêne Yggdrasil.', 'Piège ! « Discuter » a un t, mais on écrit discussion, avec deux s. C\'est un nom de la carte à retenir.'),
-    N('u8-myt-402', 4, T, 'La statue géante de Zeus à Olympie fait une forte', 'impre…ion', 'impression', '.', 'Piège ! Impression est un nom très courant en -ssion, à retenir : c\'est l\'exemple de la carte.'),
+    N('u8-myt-402', 4, T, 'Méfiant, Zeus observe le rusé Prométhée avec', 'suspi…ion', 'suspicion', '.', 'Piège ! Ni -tion ni -sion : suspicion s\'écrit -cion, une rare exception. Pense à « suspicieux ».'),
     N('u8-myt-403', 4, T, 'Ce livre aide à la', 'compréhen…ion', 'compréhension', 'des mythes nordiques.', 'Piège ! Pense à « compréhensible » : on y voit le s. On écrit donc compréhension, avec un seul s.'),
     N('u8-myt-404', 4, T, 'Une', 'émi…ion', 'émission', 'de radio raconte les douze travaux d\'Héraclès.', 'Piège ! Le verbe est « émettre ». Avec les verbes en -mettre, on écrit -ssion : une émission.'),
-    N('u8-myt-405', 4, T, 'Avant le contrôle, Inès fait une', 'révi…ion', 'révision', 'sur les dieux grecs.', 'Piège ! On entend « zion » : c\'est -sion avec un seul s. Pense à « réviser », sans t.'),
+    N('u8-myt-405', 4, T, 'Le mythe de Perséphone explique la', 'succe…ion', 'succession', 'des saisons.', 'Piège ! Pense au verbe « succéder » : comme « concéder » donne « concession », il donne un nom en -ssion.'),
     N('u8-myt-406', 4, T, 'Le marteau de Thor est sa', 'posse…ion', 'possession', 'la plus précieuse.', 'Piège ! Pense à « posséder », qui a déjà deux s. On entend « s » entre deux voyelles : possession.'),
     N('u8-myt-407', 4, T, 'Artémis vise toujours avec une grande', 'préci…ion', 'précision', '.', 'Piège ! On entend « zion » : -sion avec un seul s. Pense à « précise », qui a aussi un s.'),
-    N('u8-myt-408', 4, T, 'Prométhée a une bonne', 'inten…ion', 'intention', ': aider les humains.', 'Piège ! On entend « s », mais c\'est -tion, la fin la plus fréquente, comme dans « attention ».'),
+    N('u8-myt-408', 4, T, 'Devant Thèbes, la Sphinge pose une', 'ques…ion', 'question', 'difficile à Œdipe.', 'Piège ! Après s, le t de -tion se prononce vraiment « t » : une question, comme la digestion.'),
     N('u8-myt-409', 4, T, 'Ulysse trouve toujours une', 'solu…ion', 'solution', 'astucieuse.', 'Piège ! On entend « sion », mais c\'est -tion, la fin la plus fréquente : une solution, comme une addition.'),
-    N('u8-myt-410', 4, T, 'Sur cette', 'illustra…ion', 'illustration', ', Thor tient son marteau magique.', 'Piège ! Pense à « illustrateur » : on y voit le t. On écrit donc illustration.')
+    N('u8-myt-410', 4, T, 'Pour les Vikings, le frêne Yggdrasil assure la', 'conne…ion', 'connexion', 'entre les neuf mondes.', 'Piège ! Malgré « connecter », ce n\'est ni -tion ni -sion : on écrit -xion, comme « réflexion ».')
   ]);
 })();

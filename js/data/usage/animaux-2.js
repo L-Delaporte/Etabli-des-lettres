@@ -34,13 +34,13 @@
     // Palier 3 : saisie, plusieurs graphies possibles
     S('u5-ani-301', 3, T, 'Le perroquet répète sa', 'le…on', 'leçon', 'devant les enfants ravis.', 'Devant o, le c ferait « k ». Il faut une cédille pour garder le son « s » : une leçon.'),
     S('u5-ani-302', 3, T, 'La loutre', 'gli…e', 'glisse', 'sur la berge boueuse comme sur un toboggan.', 'On entend « s » entre deux voyelles : il faut deux s. Avec un seul s, on lirait « glize ».'),
-    S('u5-ani-303', 3, T, 'Le chien reste', 'a…is', 'assis', 'devant sa gamelle.', 'Le premier « s » est entre deux voyelles : on le double. Le s final, lui, est muet.'),
-    S('u5-ani-304', 3, T, 'Les canards barbotent dans le', 'ba…in', 'bassin', 'du jardin public.', 'On entend « s » entre deux voyelles : il faut deux s. Avec un seul s, on lirait « bazin ».'),
+    S('u5-ani-303', 3, T, 'Avant l\'hiver, les écureuils', 'amon…ellent', 'amoncellent', 'des noisettes dans le creux d\'un vieux chêne.', 'Devant e, le c fait « s » tout seul : ils amoncellent. Pense à « un monceau », de la même famille.'),
+    S('u5-ani-304', 3, T, 'Au premier signe de danger, les jeunes gazelles', 'bondi…ent', 'bondissent', 'dans les hautes herbes.', 'On entend « s » entre deux voyelles : il faut deux s, comme dans « elles grandissent ». Avec un seul s, on lirait « bondizent ».'),
     S('u5-ani-305', 3, T, 'L\'éléphant s\'asperge de', 'pou…ière', 'poussière', 'pour protéger sa peau.', 'On entend « s » entre deux voyelles : on double le s. Pense à « pousser », qui en a deux aussi.'),
-    S('u5-ani-306', 3, T, 'Le chat sent les objets avec ses longues', 'mou…taches', 'moustaches', '.', 'Le s est suivi d\'une consonne, le t : un seul s suffit pour faire « s ».'),
+    S('u5-ani-306', 3, T, 'Le jeune lion s\'approche de la proie avec une grande', 'pruden…e', 'prudence', ', les oreilles couchées.', 'Devant e, le c fait « s » tout seul : la prudence, comme la patience. Pas besoin de cédille.'),
     S('u5-ani-307', 3, T, 'Le renard de la fable rêve d\'un beau', 'rai…in', 'raisin', 'bien mûr.', 'On entend « z » entre deux voyelles : un seul s, comme dans « une maison ».'),
     S('u5-ani-308', 3, T, 'Nous', 'avan…ons', 'avançons', 'à petits pas vers les biches.', 'Devant o, le c ferait « k ». La cédille garde le son « s » d\'avancer : nous avançons.'),
-    S('u5-ani-309', 3, T, 'La', '…igogne', 'cigogne', 'revient chaque printemps sur le même toit.', 'Devant i, le c fait « s » : une cigogne. C\'est un mot à mémoriser, comme une cigale.'),
+    S('u5-ani-309', 3, T, 'L\'ours polaire est une', 'espè…e', 'espèce', 'menacée par la fonte de la banquise.', 'Devant e, le c fait « s » tout seul : une espèce. Ni double s ni cédille : un c suffit, comme dans « une pièce ».'),
     S('u5-ani-310', 3, T, 'Le chant du', 'ro…ignol', 'rossignol', 'résonne dans la forêt le soir.', 'On entend « s » entre deux voyelles : il faut deux s. Avec un seul s, on lirait « rozignol ».'),
 
     // Palier 4 : pièges, une lettre de plus et le mot change
@@ -49,10 +49,10 @@
     S('u5-ani-403', 4, T, 'Le lynx est un', 'cou…in', 'cousin', 'sauvage du chat de la maison.', 'Piège ! On entend « z » : un seul s. Avec deux s, on écrirait « coussin », celui du canapé.'),
     S('u5-ani-404', 4, T, 'Le pingouin du zoo joue avec un', 'gla…on', 'glaçon', '.', 'Piège ! Glace s\'écrit avec un c, mais devant o, il faut une cédille pour garder le « s ».'),
     S('u5-ani-405', 4, T, 'Nous', 'pla…ons', 'plaçons', 'de la paille fraîche dans la niche.', 'Piège ! Placer s\'écrit avec un c, mais devant o, il faut une cédille : nous plaçons.'),
-    S('u5-ani-406', 4, T, 'Le chiot a', 're…u', 'reçu', 'un gros os pour son anniversaire.', 'Piège ! Devant u, le c ferait « k ». Il faut une cédille pour garder le son « s » : reçu.'),
-    S('u5-ani-407', 4, T, 'Le chiot mâchouille ma', 'chau…ette', 'chaussette', 'rayée.', 'Piège ! Le « s » est entre deux voyelles : il faut deux s. Pense à « chausser », de la même famille.'),
+    S('u5-ani-406', 4, T, 'Après des heures de marche, les explorateurs', 'aper…urent', 'aperçurent', 'enfin le gorille au cœur de la forêt.', 'Piège ! Au passé simple d\'apercevoir, le c arrive devant u et ferait « k ». La cédille garde le son « s » : ils aperçurent.'),
+    S('u5-ani-407', 4, T, 'Le papillon se pose sur le cœur d\'un', 'tourne…ol', 'tournesol', 'pour y butiner.', 'Piège ! Le s est entre deux voyelles et fait pourtant « s » avec un seul s : tournesol est formé de « tourne » et de « sol », le soleil.'),
     S('u5-ani-408', 4, T, 'Le loup', 're…emble', 'ressemble', 'beaucoup à un grand chien.', 'Piège ! Après « re », on entend « s » entre deux voyelles : il faut deux s, comme dans « ressortir ».'),
-    S('u5-ani-409', 4, T, 'Léa', 'de…ine', 'dessine', 'un hérisson sur son cahier.', 'Piège ! On entend « s » entre deux voyelles : il faut deux s. Avec un seul s, on lirait « dezine ».'),
+    S('u5-ani-409', 4, T, 'Pendant la canicule, le vieux chat somnole à l\'ombre du', 'para…ol', 'parasol', '.', 'Piège ! Entre deux voyelles, on entend « s » avec un seul s : parasol vient de « para » et de « sol », le soleil. Le mot garde le s de sol.'),
     S('u5-ani-410', 4, T, 'Le chat se lave d\'une drôle de', 'fa…on', 'façon', '.', 'Piège ! Devant o, le c ferait « k », comme dans « faucon ». La cédille garde le son « s ».')
   ]);
 
@@ -87,21 +87,21 @@
     G('u6-ani-303', 3, T, 'La grenouille fait un', 'plon…on', 'plongeon', 'dans l\'eau de la mare.', 'Devant o, le g serait dur. On glisse un e pour garder le son doux, comme dans « plonger ».'),
     G('u6-ani-304', 3, T, 'La vache mâchouille une', 'mar…erite', 'marguerite', 'blanche.', 'Devant e, le g serait doux. On entend un g dur : il faut un u, une marguerite.'),
     G('u6-ani-305', 3, T, 'Les moutons rentrent à la', 'ber…erie', 'bergerie', 'avant la nuit.', 'Devant e, le g est doux tout seul : la bergerie. Pense au « berger », qui s\'écrit pareil.'),
-    G('u6-ani-306', 3, T, 'Les abeilles ont un', 'langa…e', 'langage', 'fait de petites danses.', 'On entend « je » à la fin : devant e, le g est doux tout seul. Un langage, comme un nuage.'),
-    G('u6-ani-307', 3, T, 'Une', 'mésan…e', 'mésange', 'bleue se pose sur la fenêtre.', 'On entend « je » : devant e, le g est doux tout seul. Une mésange, comme un ange.'),
-    G('u6-ani-308', 3, T, 'Le cavalier tient son cheval par la', 'lon…e', 'longe', '.', 'On entend « je » : devant e, le g est doux tout seul. La longe, c\'est la corde du cheval.'),
+    G('u6-ani-306', 3, T, 'Chaque matin, les dauphins du large', 'navi…ent', 'naviguent', 'en petits groupes le long des côtes.', 'Devant e, le g serait doux. On entend un g dur : il faut un u, comme dans l\'infinitif « naviguer ».'),
+    G('u6-ani-307', 3, T, 'Après la tempête, les mouettes', 'volti…aient', 'voltigeaient', 'au-dessus des vagues écumantes.', 'Devant a, le g serait dur. On glisse un e pour garder le son doux de voltiger : elles voltigeaient.'),
+    G('u6-ani-308', 3, T, 'Perché dans son arbre, le koala', 'di…ère', 'digère', 'lentement les feuilles d\'eucalyptus.', 'Devant è, le g est doux tout seul : il digère, comme la digestion. Pas de u, sinon on lirait « diguère ».'),
     G('u6-ani-309', 3, T, 'Le fourmilier est un grand', 'man…eur', 'mangeur', 'de fourmis.', 'Devant eu, le g reste doux grâce au e : un mangeur, comme manger.'),
     G('u6-ani-310', 3, T, 'Au zoo, nous achetons les billets au', '…ichet', 'guichet', 'de l\'entrée.', 'Devant i, le g serait doux. Pour entendre un g dur, on ajoute un u : le guichet.'),
 
     // Palier 4 : pièges, le u muet et le e muet
-    G('u6-ani-401', 4, T, 'Le pigeon voyageur porte une', 'ba…e', 'bague', 'à la patte.', 'Piège ! On n\'entend pas le u, mais il est indispensable : sans lui, on lirait « baje ».'),
+    G('u6-ani-401', 4, T, 'Avec son bec de canard, l\'ornithorynque reste un animal', 'intri…ant', 'intrigant', 'pour les scientifiques.', 'Piège ! L\'adjectif s\'écrit sans u : intrigant. Devant a, le g est dur tout seul. Seule la forme verbale garde le u : « en intriguant ».'),
     G('u6-ani-402', 4, T, 'Le chien de berger', 'diri…ait', 'dirigeait', 'le troupeau vers le pré.', 'Piège ! Devant a, le g serait dur. On glisse un e pour garder le son doux de diriger.'),
     G('u6-ani-403', 4, T, 'Ne', 'bou…ons', 'bougeons', 'plus : le cerf nous regarde.', 'Piège ! Devant o, le g serait dur. On glisse un e pour garder le son doux de bouger : nous bougeons.'),
     G('u6-ani-404', 4, T, 'Le faon se repose sous les', 'fou…ères', 'fougères', 'de la forêt.', 'Piège ! Devant è, le g est doux tout seul : des fougères. Pas de u, sinon on lirait « fouguères ».'),
-    G('u6-ani-405', 4, T, 'Le perroquet croque une', 'fi…e', 'figue', 'bien mûre.', 'Piège ! On entend un g dur devant e : il faut un u muet. Sans lui, on lirait « fije ».'),
+    G('u6-ani-405', 4, T, 'À l\'automne, le', '…ai', 'geai', 'des chênes cache des glands pour l\'hiver.', 'Piège ! On entend « jé », mais l\'oiseau s\'écrit g, e, a, i : le e muet garde le g doux devant a. Sans lui, on lirait « gai ».'),
     G('u6-ani-406', 4, T, 'Le poisson rouge agite ses', 'na…oires', 'nageoires', 'orange.', 'Piège ! Devant o, le g serait dur. On glisse un e muet pour garder le son doux de nager.'),
     G('u6-ani-407', 4, T, 'Les pigeons dorment au chaud dans le', 'pi…onnier', 'pigeonnier', '.', 'Piège ! Devant o, le g serait dur. On garde le e muet de pigeon pour que le g reste doux.'),
-    G('u6-ani-408', 4, T, 'Nous', 'ran…ons', 'rangeons', 'les seaux de grain dans la grange.', 'Piège ! Devant o, le g serait dur. On glisse un e pour garder le son doux de ranger : nous rangeons.'),
+    G('u6-ani-408', 4, T, 'Immobile sur sa branche, le caméléon se confond avec les feuilles : nous le', 'distin…ons', 'distinguons', 'à peine.', 'Piège ! Ici, pas de e à glisser : le g doit rester dur. Le verbe distinguer garde son u, même devant o : nous distinguons.'),
     G('u6-ani-409', 4, T, 'Le chiot', 'man…a', 'mangea', 'toute sa pâtée en une minute.', 'Piège ! Devant a, le g serait dur. On glisse un e pour garder le son doux de manger : il mangea.'),
     G('u6-ani-410', 4, T, 'Le chaton,', 'intri…é', 'intrigué', ', renifle la carapace de la tortue.', 'Piège ! Devant é, le g serait doux. Pour garder le g dur, on ajoute un u, comme dans « une intrigue ».')
   ]);
@@ -182,12 +182,12 @@
     N('u8-ani-210', 2, T, 'L\'aigle a une', 'vi…ion', 'vision', 'excellente, même de très haut.', 'On entend « zion » : c\'est -sion avec un seul s. Pense à « visible » ou « visuel ».'),
 
     // Palier 3 : saisie, les trois fins
-    N('u8-ani-301', 3, T, 'Les oies volent dans la', 'direc…ion', 'direction', 'du sud.', 'Pense à « directeur » et à « direct » : on y voit le t. On écrit donc direction.'),
+    N('u8-ani-301', 3, T, 'L\'', 'extinc…ion', 'extinction', 'menace aujourd\'hui de nombreuses espèces de grenouilles.', 'Après le son « k », on écrit -tion, comme dans « une action » : une extinction.'),
     N('u8-ani-302', 3, T, 'Les rayures du zèbre créent une', 'illu…ion', 'illusion', 'qui trompe les mouches.', 'On entend « zion » : c\'est -sion avec un seul s, comme une décision.'),
     N('u8-ani-303', 3, T, 'Les perruches ont une longue', 'discu…ion', 'discussion', 'sur leur perchoir.', 'Discussion fait partie des noms courants en -ssion de la carte : on les retient par cœur.'),
     N('u8-ani-304', 3, T, 'Le grand cerf fait une forte', 'impre…ion', 'impression', 'aux visiteurs.', 'Impression fait partie des noms courants en -ssion de la carte : on la retient par cœur.'),
-    N('u8-ani-305', 3, T, 'Le chaton part en', 'explora…ion', 'exploration', 'dans le jardin.', 'Pense à « explorateur », de la même famille : on y entend le t. On écrit donc exploration.'),
-    N('u8-ani-306', 3, T, 'Le castor termine la', 'construc…ion', 'construction', 'de son barrage.', 'Pense à « constructeur », de la même famille : on y entend le t. On écrit donc construction.'),
+    N('u8-ani-305', 3, T, 'Chez les orques, la', 'transmi…ion', 'transmission', 'des techniques de chasse passe des mères aux petits.', 'Le verbe est « transmettre ». Avec les verbes en -mettre, on écrit -ssion : la transmission.'),
+    N('u8-ani-306', 3, T, 'Sur la côte bretonne, l\'', 'éro…ion', 'érosion', 'des falaises menace les nids des macareux.', 'On entend « zion » : c\'est -sion avec un seul s, comme une décision. Pense au verbe « éroder ».'),
     N('u8-ani-307', 3, T, 'Le perroquet fait une', 'imita…ion', 'imitation', 'parfaite de la sonnette.', 'Pense à « imitateur », de la même famille : on y entend le t. On écrit donc imitation.'),
     N('u8-ani-308', 3, T, 'Le martin-pêcheur plonge avec une grande', 'préci…ion', 'précision', '.', 'On entend « zion » : c\'est -sion avec un seul s. Pense à « précis » et « préciser ».'),
     N('u8-ani-309', 3, T, 'Soigneur au zoo, c\'est une belle', 'profe…ion', 'profession', '.', 'Profession se retient avec ses deux s : pense à « professeur », qui en a deux aussi.'),
@@ -196,13 +196,13 @@
     // Palier 4 : pièges, les noms à retenir
     N('u8-ani-401', 4, T, 'Le zoo est une belle', 'occa…ion', 'occasion', 'de voir des girafes.', 'Piège ! On entend « zion » : c\'est -sion avec un seul s. Deux s feraient le son « s ».'),
     N('u8-ani-402', 4, T, 'La vétérinaire signe l\'', 'admi…ion', 'admission', 'du jeune hérisson au centre de soins.', 'Piège ! Le verbe est « admettre ». Avec les verbes en -mettre, on écrit -ssion.'),
-    N('u8-ani-403', 4, T, 'La naissance du poulain donne une grande', 'émo…ion', 'émotion', 'à toute la ferme.', 'Piège ! On entend « s », mais pense à « émotif », de la même famille : on y entend le t. On écrit donc émotion.'),
-    N('u8-ani-404', 4, T, 'Pendant la', 'récréa…ion', 'récréation', ', nous observons les moineaux.', 'Piège ! On entend « s », mais c\'est -tion, la fin la plus fréquente. C\'est l\'exemple de la carte.'),
-    N('u8-ani-405', 4, T, 'Le bébé panda est la grande', 'attrac…ion', 'attraction', 'du zoo.', 'Piège ! Pense à « attractif » : on y entend le t. On écrit donc attraction.'),
+    N('u8-ani-403', 4, T, 'Pendant que le premier chaton fait', 'diver…ion', 'diversion', ', le second s\'empare de la pelote.', 'Piège ! Après un r, on trouve ici -sion : faire diversion. Pense à « divers » et « diversité », qui gardent le s.'),
+    N('u8-ani-404', 4, T, 'Chaque soir, l\'éléphanteau réclame sa', 'por…ion', 'portion', 'de lait à la soigneuse.', 'Piège ! Après un r, on pourrait attendre -sion comme dans « excursion », mais portion s\'écrit -tion, la fin la plus fréquente. Il faut le retenir.'),
+    N('u8-ani-405', 4, T, 'Pour observer les blaireaux sans les effrayer, il faut une grande', 'discré…ion', 'discrétion', '.', 'Piège ! On entend « s », mais pense à l\'adjectif « discret », qui finit par un t : on écrit donc discrétion.'),
     N('u8-ani-406', 4, T, 'Fais la', 'descrip…ion', 'description', 'de ton animal préféré.', 'Piège ! Le verbe « décrire » n\'a pas de t, mais on dit « descriptif » : description.'),
     N('u8-ani-407', 4, T, 'Ce vieux chien a une', 'expre…ion', 'expression', 'très douce.', 'Piège ! Expression se retient avec deux s, comme « impression », un nom courant de la carte.'),
     N('u8-ani-408', 4, T, 'Le lièvre et le lapin se ressemblent : évite la', 'confu…ion', 'confusion', '.', 'Piège ! On entend « zion » : c\'est -sion avec un seul s, comme une décision.'),
     N('u8-ani-409', 4, T, 'Pendant les vacances, notre chien part en', 'pen…ion', 'pension', '.', 'Piège ! Après le n, un seul s suffit pour faire « s », comme dans « une danse ». Pension est un mot à mémoriser.'),
-    N('u8-ani-410', 4, T, 'Le cheval reçoit sa', 'ra…ion', 'ration', 'd\'avoine chaque matin.', 'Piège ! On entend « rassion », mais c\'est -tion, la fin la plus fréquente : la ration.')
+    N('u8-ani-410', 4, T, 'La soigneuse regarde le faon blessé avec beaucoup de', 'compa…ion', 'compassion', '.', 'Piège ! Le verbe « compatir » a un t, mais le nom s\'écrit avec deux s : la compassion, comme la passion.')
   ]);
 })();

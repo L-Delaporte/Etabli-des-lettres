@@ -44,27 +44,27 @@
 
     // Palier 3 : saisie, mots plus longs, la famille est à chercher
     O('u9-spo-301', 3, T, 'Au saut en', 'h…teur', 'hauteur', ', Zoé passe la barre sans la toucher.', 'Pense à « haut » et à « haute » : le son « o » s\'y écrit au. « Hauteur » garde les mêmes lettres.'),
-    O('u9-spo-302', 3, T, 'L\'athlète fait tourner le', 'mart…', 'marteau', 'avant de le lancer.', 'Le marteau est un nom masculin qui finit par le son « o » : il prend -eau, comme un bateau.'),
+    O('u9-spo-302', 3, T, 'À la pétanque, Mamie tire un', 'carr…', 'carreau', 'parfait : sa boule prend la place de celle de l\'adversaire.', 'Un carreau est un nom masculin qui finit par le son « o » : il prend -eau, comme un bateau. Au pluriel : des carreaux.'),
     O('u9-spo-303', 3, T, 'Clara lance son', 'javel…t', 'javelot', 'très loin dans la pelouse.', 'Le son « o » s\'écrit ici avec un simple o, suivi d\'un t muet. C\'est un mot à mémoriser, comme un robot.'),
     O('u9-spo-304', 3, T, 'Chaque joueur reçoit un', 'maill…t', 'maillot', 'neuf avec son numéro.', 'On écrit o suivi d\'un t muet, comme dans « javelot ». Pas de -eau : ce n\'est pas la fin du mot.'),
     O('u9-spo-305', 3, T, 'Le joueur a commis une', 'f…te', 'faute', ', alors l\'arbitre siffle.', 'Au milieu du mot, le son « o » s\'écrit au, comme dans « fautif ». On ne met presque jamais -eau au milieu d\'un mot.'),
     O('u9-spo-306', 3, T, 'Au club de', 's…vetage', 'sauvetage', ', on apprend à aider un nageur.', 'Pense au verbe « sauver » : il s\'écrit avec au. Le mot « sauvetage » garde donc au au début.'),
     O('u9-spo-307', 3, T, 'Après le marathon, les coureurs ont droit à un jour de', 'rep…s', 'repos', '.', 'Pense au verbe « se reposer » : on y entend le s. Le son « o » s\'écrit avec un simple o.'),
     O('u9-spo-308', 3, T, 'Pendant le concours, la cavalière passe au', 'tr…t', 'trot', 'devant les juges.', 'Pense au verbe « trotter » : on y retrouve le o et le t. Le mot « trot » finit donc par un t muet.'),
-    O('u9-spo-309', 3, T, 'Pour courir, Malik porte un', 'band…', 'bandeau', 'autour de la tête.', 'Un bandeau est un nom masculin qui finit par le son « o » : il prend -eau. Au pluriel : des bandeaux.'),
-    O('u9-spo-310', 3, T, 'Les scouts descendent la rivière sur un', 'rad…', 'radeau', 'en bois.', 'Le mot « radeau » est masculin et finit par le son « o » : on écrit -eau, comme bateau.'),
+    O('u9-spo-309', 3, T, 'Avant l\'épreuve, chaque athlète consacre vingt minutes à l\'', 'éch…ffement', 'échauffement', 'de ses muscles.', 'Cherche la famille : « chaud », « chauffer ». Le son « o » s\'y écrit au, et « échauffement » garde les mêmes lettres.'),
+    O('u9-spo-310', 3, T, 'Avant le départ de la régate, la skippeuse consulte la', 'mét…', 'météo', 'pour connaître la force du vent.', '« La météo » est un nom féminin, le début du mot « météorologie » : il ne finit pas par -eau, mais par un simple o, comme la radio.'),
 
     // Palier 4 : saisie, avec des pièges (noms féminins, pluriels en -x)
     O('u9-spo-401', 4, T, 'Au soleil, la skieuse protège sa', 'p…', 'peau', 'avec de la crème.', 'Piège : « la peau » est féminin, et pourtant il finit par -eau. C\'est une des deux exceptions avec « l\'eau ».'),
     O('u9-spo-402', 4, T, 'En', '…tomne', 'automne', ', le club de foot reprend les matchs.', 'Le son « o » du début s\'écrit au, comme dans « automnal ». C\'est un mot à mémoriser, avec son m muet.'),
     O('u9-spo-403', 4, T, 'Le gymnaste se tient immobile aux', 'ann…x', 'anneaux', '.', 'Un anneau finit par -eau, et les mots en -eau font leur pluriel en x : des anneaux, comme des bateaux.'),
     O('u9-spo-404', 4, T, 'Les', 'chev…x', 'chevaux', 'sautent les barrières du parcours.', 'Piège : un cheval, des chevaux. Au pluriel, la fin -al devient -aux : le son « o » s\'écrit au, puis un x.'),
-    O('u9-spo-405', 4, T, 'La nageuse bat un', 'nouv…', 'nouveau', 'record du monde.', 'Un record est masculin : on écrit « nouveau », avec -eau, comme un bateau. Au féminin, on dirait « nouvelle ».'),
+    O('u9-spo-405', 4, T, 'Avant l\'étape, le mécanicien colle un', 'boy…', 'boyau', 'neuf sur la roue de la coureuse.', 'Piège : « un boyau » est masculin, et pourtant il finit par -au, sans e, comme un tuyau ou un noyau. Au pluriel : des boyaux.'),
     O('u9-spo-406', 4, T, 'Le judoka serre la ceinture de son', 'kimon…', 'kimono', 'blanc.', 'Les deux sons « o » de « kimono » s\'écrivent avec un simple o. C\'est un mot japonais à mémoriser.'),
-    O('u9-spo-407', 4, T, 'Une championne allume le', 'flamb…', 'flambeau', 'des jeux Olympiques.', 'Un flambeau est un nom masculin qui finit par le son « o » : il prend -eau. Pense à « flamber ».'),
+    O('u9-spo-407', 4, T, 'Quand il pleut, le cours de badminton a lieu sous le', 'pré…', 'préau', 'de l\'école.', 'Piège : « un préau » est masculin, mais il finit par -au, sans e. C\'est un mot à mémoriser, comme un boyau.'),
     O('u9-spo-408', 4, T, 'Sur le podium, les trois gagnantes prennent la', 'p…se', 'pose', 'pour la photo.', 'Piège : « la pause » sert à s\'arrêter. Ici, on prend une position, comme dans « poser » : on écrit o.'),
     O('u9-spo-409', 4, T, 'Dans un dernier', 'surs…t', 'sursaut', ', le coureur passe la ligne en tête.', 'On y lit le mot « saut », avec au et un t muet. Pense à « sauter » : la famille garde les mêmes lettres.'),
-    O('u9-spo-410', 4, T, 'En patinage, Léo et Sarah forment un', 'du…', 'duo', 'très élégant.', '« Duo » finit par un simple o, comme vélo. Pas de -eau ici : c\'est un mot à mémoriser, comme trio.')
+    O('u9-spo-410', 4, T, 'Dans le gymnase vide, les encouragements des joueuses résonnent comme un long', 'éch…', 'écho', '.', 'Piège : « un écho » est masculin, mais il ne finit pas par -eau. C\'est un mot venu du grec, écrit avec ch et un simple o.')
   ]);
 
   LettresBank.add('us-10', [
@@ -98,8 +98,8 @@
     L('u10-spo-303', 3, T, 'Arthur', 'fou…', 'fouille', 'son sac pour trouver ses lunettes de natation.', 'C\'est le verbe « fouiller » : pour un verbe, la fin est toujours longue, il fouille, comme dans la carte.'),
     L('u10-spo-304', 3, T, 'Avant de plonger, le nageur se', 'mou…', 'mouille', 'la nuque.', 'C\'est le verbe « mouiller » : un verbe prend toujours la fin longue, -ouille, il se mouille.'),
     L('u10-spo-305', 3, T, 'Le patineur', 'émerv…', 'émerveille', 'le public avec sa figure.', 'C\'est le verbe « émerveiller », de la famille de « merveille » : un verbe prend la fin longue.'),
-    L('u10-spo-306', 3, T, 'À la piscine, Sam nage comme une', 'grenou…', 'grenouille', '.', 'On dit « une grenouille » : avec « une », la fin est longue, -ouille. C\'est un exemple de la carte.'),
-    L('u10-spo-307', 3, T, 'Une', 'patrou…', 'patrouille', 'de pisteurs prépare les pistes de ski.', 'On dit « une patrouille » : avec « une », la fin est longue, -ouille, comme une grenouille.'),
+    L('u10-spo-306', 3, T, 'Chaque matin du stage, l\'entraîneur', 'rév…', 'réveille', 'les joueurs à sept heures.', 'Ici, ce n\'est pas le nom « un réveil », mais le verbe « réveiller » : un verbe prend toujours la fin longue, il réveille.'),
+    L('u10-spo-307', 3, T, 'Chaque soir, les pisteurs', 'patrou…', 'patrouillent', 'sur les pistes pour vérifier que personne n\'est resté en haut.', 'C\'est le verbe « patrouiller » : un verbe prend toujours la fin longue, puis -ent au pluriel : ils patrouillent.'),
     L('u10-spo-308', 3, T, 'Avant le match, les joueurs mangent des', 'nou…s', 'nouilles', '.', 'On dit « une nouille » : avec « une », la fin est longue, -ouille. Au pluriel, on ajoute un s.'),
     L('u10-spo-309', 3, T, 'Pendant la course d\'orientation, Léa saute les', 'brouss…s', 'broussailles', '.', 'On dit « une broussaille » : avec « une », la fin est longue, -aille. Au pluriel, on ajoute un s.'),
     L('u10-spo-310', 3, T, 'Ce stage propose un large', 'évent…', 'éventail', 'de sports d\'hiver.', 'On dit « un éventail » : avec « un », la fin est courte, -ail, sans e à la fin.'),
@@ -109,12 +109,12 @@
     L('u10-spo-402', 4, T, 'Notre équipe', 'acc…', 'accueille', 'les joueurs de la ville voisine.', 'Double piège : -ueil après le c, et la fin longue, car c\'est le verbe « accueillir » : elle accueille.'),
     L('u10-spo-403', 4, T, 'Pour payer la piscine, Papa sort son', 'portef…', 'portefeuille', '.', 'Piège : on dit « un portefeuille », mais il garde la fin longue -euille, car il contient le mot « feuille ».'),
     L('u10-spo-404', 4, T, 'Pour fêter la victoire, chacun déguste un', 'millef…', 'millefeuille', '.', 'Piège : « un millefeuille » est masculin, mais il garde la fin longue, car il est fait de « feuilles ».', { variants: ['mille-feuille'] }),
-    L('u10-spo-405', 4, T, 'Le mercredi, ma petite sœur va au cours d\'', 'év…', 'éveil', 'sportif.', 'On dit « un éveil » : avec « un », la fin est courte, -eil, comme un réveil, de la même famille.'),
+    L('u10-spo-405', 4, T, 'Le', 'vi…', 'vieil', 'entraîneur du club fête trente ans de passion pour le rugby.', 'Piège : devant un nom masculin qui commence par une voyelle, « vieux » devient « vieil », avec la fin courte. Au féminin, on écrit vieille.'),
     L('u10-spo-406', 4, T, 'Pendant le footing en forêt, un', 'écur…', 'écureuil', 'traverse le chemin.', 'On dit « un écureuil » : avec « un », la fin est courte, -euil, sans e. Le c n\'est pas juste devant.'),
-    L('u10-spo-407', 4, T, 'Au bord de la piste de ski, Zoé aperçoit un', 'chevr…', 'chevreuil', '.', 'On dit « un chevreuil » : avec « un », la fin est courte, -euil, sans e à la fin, comme un fauteuil.'),
+    L('u10-spo-407', 4, T, 'Voici un conseil de championne : je te', 'cons…', 'conseille', 'de bien dormir la veille du match.', 'Piège : le nom « un conseil » a la fin courte, mais ici c\'est le verbe « conseiller » : je te conseille, avec la fin longue.'),
     L('u10-spo-408', 4, T, 'Je n\'ai jamais vu une course', 'par…', 'pareille', '!', 'Le mot va avec « une course », au féminin : la fin est longue, -eille. Au masculin, on dirait pareil.'),
     L('u10-spo-409', 4, T, 'Après la randonnée, Rose', 'cu…', 'cueille', 'des myrtilles.', 'Double piège : -ueil après le c, et la fin longue du verbe « cueillir » : elle cueille.'),
-    L('u10-spo-410', 4, T, 'Dans le vestiaire, les sacs forment une drôle de', 'paga…', 'pagaille', '.', 'On dit « une pagaille » : avec « une », la fin est longue, -aille, comme une paille.')
+    L('u10-spo-410', 4, T, 'Pour ses dix ans, Léo reçoit un', 'rec…', 'recueil', 'de photos de tous ses matchs de handball.', 'Piège : après un c, on écrit -ueil et non -euil, comme dans « accueil ». C\'est « un recueil », donc la fin courte.')
   ]);
 
   LettresBank.add('us-11', [
@@ -158,7 +158,7 @@
     I('u11-spo-401', 4, T, 'L\'équipe perdait,', 'cepend…', 'cependant', 'elle a gagné à la fin.', '« Cependant » finit par -ant avec un t muet, comme « pendant », qu\'on lit à l\'intérieur.'),
     I('u11-spo-402', 4, T, 'Cette nageuse est', 'tellem…', 'tellement', 'rapide !', '« Tellement » s\'écrit avec deux l et finit par -ment, avec un t muet. Il ne change jamais.'),
     I('u11-spo-403', 4, T, 'Mon frère aime', 'aut…', 'autant', 'le football que le basket.', '« Autant » s\'écrit au, puis -tant avec un t muet. Piège : ce n\'est pas « au temps ».'),
-    I('u11-spo-404', 4, T, 'Les vacances de ski commencent', 'bient…', 'bientôt', '.', '« Bientôt » s\'écrit bien + tôt, avec un ô et un t muet. C\'est un mot à retenir.'),
+    I('u11-spo-404', 4, T, 'Le car part dans dix minutes : les skieurs seront', 'bient…', 'bientôt', 'sur les pistes.', 'Piège : « bientôt » (dans peu de temps) s\'écrit en un seul mot, avec un ô et un t muet. En deux mots, « bien tôt » veut dire « très tôt ».'),
     I('u11-spo-405', 4, T, 'Ce soir, je préfère nager', 'plut…', 'plutôt', 'que courir.', '« Plutôt » s\'écrit plus + tôt, en un seul mot, avec un ô. Il ne prend pas de s.'),
     I('u11-spo-406', 4, T, 'Tu as', 'dé…', 'déjà', 'fini ton échauffement ?', 'Piège : « déjà » prend deux accents, un é au début et un à à la fin. Il ne change jamais.'),
     I('u11-spo-407', 4, T, 'Le club ouvre', 'désorm…', 'désormais', 'le dimanche matin.', '« Désormais » finit par -ais, avec un s muet, comme « jamais ». On lit d\'ailleurs « mais » à la fin du mot.'),
@@ -201,19 +201,19 @@
     G12('u12-spo-306', 3, T, 'Le gardien doit', 'déga…er', 'dégager', 'le ballon très vite.', 'Devant e, le g est doux comme un j : on écrit « dégager », sans u, comme le verbe nager.'),
     V12('u12-spo-307', 3, T, 'Notre entraîneuse invente un nouveau', 's…stème', 'système', 'de jeu.', 'Le son « i » s\'écrit ici y, une lettre venue du grec. Pense à « systématique » : le y reste.'),
     N12('u12-spo-308', 3, T, 'Toute l\'équipe fête sa', 'qualifica…', 'qualification', 'pour la finale.', 'La fin la plus fréquente est -tion, avec un t qui se prononce « s », comme la récréation.'),
-    L12('u12-spo-309', 3, T, 'À la mi-temps, Léo boit son jus avec une', 'pa…', 'paille', '.', 'On dit « une paille » : avec « une », la fin est longue, -aille. C\'est l\'exemple de la carte.'),
+    L12('u12-spo-309', 3, T, 'Au refuge, les alpinistes', 'somm…', 'sommeillent', 'quelques heures avant l\'ascension du sommet.', 'Ce n\'est pas le nom « un sommeil », mais le verbe « sommeiller » : un verbe prend la fin longue, puis -ent au pluriel.'),
     I12('u12-spo-310', 3, T, 'Juste', 'apr…', 'après', 'la course, les athlètes s\'étirent.', '« Après » finit par -ès, avec un accent grave et un s muet. C\'est un mot qui ne change jamais.'),
 
     // Palier 4 : saisie, avec des pièges de chaque carte
     M12('u12-spo-401', 4, T, 'Ce joueur de rugby est vraiment', 'costau…', 'costaud', '.', 'Piège : au féminin, on dit « costaude », avec un d. Le mot finit donc par un d muet, et non par un t.'),
-    M12('u12-spo-402', 4, T, 'Le poids de la lanceuse paraît', 'lour…', 'lourd', ', mais elle le soulève sans peine.', 'Au féminin, on dit « lourde » : le d se réveille. Le mot « lourd » finit donc par un d muet.'),
+    M12('u12-spo-402', 4, T, 'Après sa victoire, la boxeuse lève le', 'poin…', 'poing', 'vers le public.', 'Piège : ce n\'est pas « le point » du score. Pense à « poignet » et à « poignée » : le poing finit par un g muet.'),
     D12('u12-spo-403', 4, T, 'Tout le stade se lève pour', 'a…laudir', 'applaudir', 'les joueuses.', 'Au début du mot, ap- double souvent le p : apporter, applaudir. Attention, apercevoir n\'en a qu\'un.'),
-    D12('u12-spo-404', 4, T, 'Au tennis, il faut', 'fra…er', 'frapper', 'la balle au bon moment.', 'On écrit deux p, comme dans « une frappe ». La consonne double ne change pas le son du p.'),
+    D12('u12-spo-404', 4, T, 'Du haut de la piste, la skieuse', 'a…erçoit', 'aperçoit', 'enfin la ligne d\'arrivée.', 'Piège : malgré son début en ap-, comme apporter, « apercevoir » ne prend qu\'un seul p. C\'est une exception à retenir.'),
     A12('u12-spo-405', 4, T, 'Avant la randonnée, mets de la', 'cr…me', 'crème', 'solaire sur ton nez.', 'Piège : on écrit è et non ê. Coupe en syllabes : crè-me ; devant le e muet, c\'est un accent grave.'),
     S12('u12-spo-406', 4, T, 'Dans la montée, le cycliste doit', 'pou…er', 'pousser', 'fort sur les pédales.', 'Piège : avec un seul s, on lirait « pouzer ». Entre deux voyelles, il faut deux s pour entendre « s ».'),
     V12('u12-spo-407', 4, T, 'Les joueurs entrent dans ce stade', 'm…ique', 'mythique', 'sous les applaudissements.', 'Pense à « mythe » et à « mythologie » : le y et le th se retrouvent dans toute la famille.'),
     N12('u12-spo-408', 4, T, 'Avant la finale, la joueuse reste calme malgré la', 'pre…', 'pression', '.', 'Piège : « pression » prend -ssion, comme « impression », un mot de la carte. Pense à « presser ».'),
-    O12('u12-spo-409', 4, T, 'Notre tenue de gymnastique est', 'm…ve', 'mauve', 'et blanche.', 'Au milieu du mot, le son « o » s\'écrit ici au, comme dans « jaune ». C\'est un mot à mémoriser.'),
+    O12('u12-spo-409', 4, T, 'Après le match, le jardinier arrose la pelouse avec un long', 'tuy…', 'tuyau', '.', 'Piège : « un tuyau » est masculin, mais il finit par -au, sans e, comme un boyau. Au pluriel : des tuyaux.'),
     I12('u12-spo-410', 4, T, 'Les nageurs plongent,', 'pui…', 'puis', 'ils filent jusqu\'au mur.', 'Piège : « puis » finit par un s qu\'on n\'entend jamais, comme « depuis », qui le contient.')
   ]);
 })();

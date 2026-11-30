@@ -20,20 +20,20 @@
     P('a1-ani-110', 1, T, 'Les chatons inventent sans cesse de nouveaux', 'jeu', 'jeux', 'avec une pelote de laine.', 'Après « de nouveaux », le nom est au pluriel : « jeu » finit par -eu, il prend un x.', ['jeus', 'jeu', 'jeuxs']),
 
     // Palier 2 : saisie, s régulier, -eau, -eu, -au, et l'exception pneus
-    P('a1-ani-201', 2, T, 'Les', 'écureuil', 'écureuils', 'cachent des noisettes pour l\'hiver.', 'Après « les », le nom est au pluriel : « écureuil » prend un s, des écureuils.'),
+    P('a1-ani-201', 2, T, 'Avant les premiers froids, les jeunes', 'écureuil', 'écureuils', 'cachent des noisettes au creux des arbres.', '« Jeunes » s\'intercale, mais c\'est « les » qui commande : « écureuil » prend un s, des écureuils.'),
     P('a1-ani-202', 2, T, 'Le berger compte ses', 'agneau', 'agneaux', 'avant de rentrer à la bergerie.', 'Après « ses », il y a plusieurs agneaux : les noms en -eau prennent un x au pluriel.'),
-    P('a1-ani-203', 2, T, 'Dans la mare, des', 'têtard', 'têtards', 'deviennent peu à peu des grenouilles.', 'Après « des », le nom est au pluriel : on ajoute un s, des têtards.'),
+    P('a1-ani-203', 2, T, 'Dans l\'eau tiède de la mare, des dizaines de', 'têtard', 'têtards', 'deviennent peu à peu de petites grenouilles.', '« Des dizaines de » annonce un pluriel : on ajoute un s, des têtards.'),
     P('a1-ani-204', 2, T, 'Le soigneur arrose les éléphants avec de longs', 'tuyau', 'tuyaux', '.', 'Après « de longs », le nom est au pluriel : les noms en -au prennent un x, des tuyaux.'),
     P('a1-ani-205', 2, T, 'Le tracteur de la ferme roule sur quatre énormes', 'pneu', 'pneus', 'pleins de boue.', '« Quatre » annonce un pluriel : « pneu » est une exception en -eu qui prend un s, des pneus.'),
     P('a1-ani-206', 2, T, 'Les', 'chameau', 'chameaux', 'peuvent rester longtemps sans boire dans le désert.', 'Après « les », le nom est au pluriel : « chameau » finit par -eau, il prend un x.'),
     P('a1-ani-207', 2, T, 'Mon oncle emmène ses', 'neveu', 'neveux', 'observer les biches à l\'aube.', 'Après « ses », il y a plusieurs neveux : les noms en -eu prennent un x au pluriel.'),
-    P('a1-ani-208', 2, T, 'Au printemps, les', 'hirondelle', 'hirondelles', 'reviennent d\'Afrique.', 'Après « les », le nom est au pluriel : on ajoute un s à la fin, des hirondelles.'),
-    P('a1-ani-209', 2, T, 'Les', 'manchot', 'manchots', 'se serrent les uns contre les autres pour garder la chaleur.', 'Après « les », le nom est au pluriel : « manchot » prend un s, des manchots.'),
+    P('a1-ani-208', 2, T, 'Au retour des beaux jours, les premières', 'hirondelle', 'hirondelles', 'regagnent leur nid sous le toit de la grange.', '« Premières » s\'intercale, mais c\'est « les » qui commande : on ajoute un s, des hirondelles.'),
+    P('a1-ani-209', 2, T, 'Sur la banquise glacée, les jeunes', 'manchot', 'manchots', 'se serrent les uns contre les autres pour garder la chaleur.', '« Jeunes » s\'intercale, mais c\'est « les » qui commande : « manchot » prend un s, des manchots.'),
     P('a1-ani-210', 2, T, 'Dans les champs labourés, les', 'corbeau', 'corbeaux', 'cherchent des graines.', 'Après « les », le nom est au pluriel : « corbeau » finit par -eau, il prend un x.'),
 
     // Palier 3 : saisie, -al, -ail, -ou, noms invariables
     P('a1-ani-301', 3, T, 'Dans la savane, les', 'chacal', 'chacals', 'sortent surtout à la tombée de la nuit.', 'Après « les », pluriel : « chacal » fait partie des rares noms en -al qui prennent un s.'),
-    P('a1-ani-302', 3, T, 'Au haras, la vétérinaire examine les dents des', 'cheval', 'chevaux', '.', 'Après « des », le nom est au pluriel : « cheval » finit par -al, il devient « chevaux ».'),
+    P('a1-ani-302', 3, T, 'À l\'animalerie, le soigneur range la nourriture des poissons dans de grands', 'bocal', 'bocaux', 'en verre.', 'Après « de grands », le nom est au pluriel : « bocal » finit par -al, il devient « bocaux ».'),
     P('a1-ani-303', 3, T, 'Les', 'hibou', 'hiboux', 'voient très bien dans la pénombre.', '« Hibou » est l\'un des sept noms en -ou qui prennent un x au pluriel : des hiboux.'),
     P('a1-ani-304', 3, T, 'Le singe cherche des', 'pou', 'poux', 'dans la fourrure de son petit.', 'Après « des », pluriel : « pou » fait partie des sept noms en -ou qui prennent un x.'),
     P('a1-ani-305', 3, T, 'La chèvre grimpe agilement sur les', 'caillou', 'cailloux', 'de la colline.', 'Après « les », pluriel : « caillou » est l\'un des sept noms en -ou qui prennent un x.'),
@@ -44,15 +44,15 @@
     P('a1-ani-310', 3, T, 'Le fermier ouvre les', 'portail', 'portails', 'pour faire sortir les vaches.', 'Après « les », pluriel : « portail » est un nom en -ail qui prend simplement un s.'),
 
     // Palier 4 : saisie, pièges (nombres, petit mot éloigné, œil, chaque, aucun)
-    P('a1-ani-401', 4, T, 'Plusieurs', 'chevreau', 'chevreaux', 'gambadent dans le pré de la ferme.', '« Plusieurs » annonce un pluriel : « chevreau » finit par -eau, il prend un x.'),
+    P('a1-ani-401', 4, T, 'Au parc animalier, plusieurs', 'émeu', 'émeus', 'picorent des graines près de l\'enclos des kangourous.', '« Plusieurs » annonce un pluriel : « émeu » fait exception parmi les noms en -eu, il prend un s, comme « pneu ».'),
     P('a1-ani-402', 4, T, 'Le hibou ouvre grand ses deux', 'œil', 'yeux', 'dans le noir.', 'Après « ses deux », pluriel : « œil » change complètement et devient « yeux ».'),
     P('a1-ani-403', 4, T, 'Les très vieilles', 'tortue', 'tortues', 'des Galápagos peuvent vivre plus d\'un siècle.', 'Le petit mot « les » est loin, mais il commande : « tortue » est au pluriel, avec un s.'),
     P('a1-ani-404', 4, T, 'Dans la volière, aucun', 'perroquet', 'perroquet', 'ne reste silencieux bien longtemps.', 'Après « aucun », le nom reste au singulier : on pense à chaque perroquet un par un.'),
-    P('a1-ani-405', 4, T, 'Quelques', 'lézard', 'lézards', 'se chauffent au soleil sur le muret.', '« Quelques » annonce un pluriel : le nom prend un s, des lézards.'),
-    P('a1-ani-406', 4, T, 'Dans le panier, la chatte veille sur ses cinq', 'chaton', 'chatons', 'endormis.', 'Après « ses cinq », il y a plusieurs chatons : le nom prend un s au pluriel.'),
-    P('a1-ani-407', 4, T, 'Ces jolis petits', 'canard', 'canards', 'suivent la cane jusqu\'à l\'étang.', 'Le petit mot « ces » est un peu loin, mais il commande : « canard » prend un s.'),
+    P('a1-ani-405', 4, T, 'Dans les grandes plaines d\'Amérique du Nord broute un immense troupeau de', 'bison', 'bisons', '.', '« Un » va avec « troupeau » ; un troupeau compte forcément plusieurs bisons : le nom prend un s.'),
+    P('a1-ani-406', 4, T, 'La plupart des', 'koala', 'koalas', 'passent presque toute la journée à dormir.', '« La » va avec « plupart » ; « la plupart des » annonce plusieurs koalas : le nom prend un s.'),
+    P('a1-ani-407', 4, T, 'À la ferme pédagogique, tout', 'visiteur', 'visiteur', 'peut caresser les chèvres naines.', 'Ici, « tout » veut dire « chaque » : on pense à un seul visiteur, le nom reste au singulier.'),
     P('a1-ani-408', 4, T, 'Les deux énormes', 'rhinocéros', 'rhinocéros', 'se roulent dans la boue.', '« Rhinocéros » finit déjà par un s : même après « les deux », il ne change pas.'),
-    P('a1-ani-409', 4, T, 'Le chiot pose la tête sur les', 'genou', 'genoux', 'de sa maîtresse.', 'Après « les », pluriel : « genou » est l\'un des sept noms en -ou qui prennent un x.'),
+    P('a1-ani-409', 4, T, 'Dans sa cage, l\'un de mes', 'cobaye', 'cobayes', 'dort au creux de la paille.', '« L\'un » désigne un seul animal, mais il est choisi parmi « mes cobayes » : après « mes », le nom est au pluriel.'),
     P('a1-ani-410', 4, T, 'Chaque année, des milliers de', 'gnou', 'gnous', 'traversent la savane du Serengeti.', '« Des milliers de » annonce un pluriel : « gnou » n\'est pas dans la liste des sept, il prend un s.')
   ]);
 
@@ -67,17 +67,17 @@
     A('a2-ani-107', 1, T, 'Le perroquet', 'bavard', 'bavard', 'répète les mots de ses maîtres.', 'L\'adjectif parle de « le perroquet » (masculin singulier) : il reste tel quel, bavard.', ['bavarde', 'bavards', 'bavardes']),
     A('a2-ani-108', 1, T, 'La chouette a des yeux', 'rond', 'ronds', 'et immenses.', 'L\'adjectif parle de « des yeux » (masculin pluriel) : on ajoute un s, ronds.', ['rond', 'ronde', 'rondes']),
     A('a2-ani-109', 1, T, 'Les brebis ont une toison', 'chaud', 'chaude', 'pour passer l\'hiver.', 'L\'adjectif parle de « une toison » (féminin singulier) : on ajoute un e, chaude.', ['chaud', 'chauds', 'chaudes']),
-    A('a2-ani-110', 1, T, 'Les fourmis avancent en', 'long', 'longues', 'files vers la fourmilière.', 'L\'adjectif parle de « files » (féminin pluriel) : on ajoute -ues, longues.', ['long', 'longue', 'longs']),
+    A('a2-ani-110', 1, T, 'Les fourmis avancent en files', 'serré', 'serrées', 'vers la fourmilière.', 'L\'adjectif parle de « files » (féminin pluriel) : on ajoute -es, serrées.', ['serré', 'serrée', 'serrés']),
 
     // Palier 2 : saisie, féminin en +e, pluriel en +s
     A('a2-ani-201', 2, T, 'Les guépards sont des coureurs', 'rapide', 'rapides', '.', 'L\'adjectif parle de « des coureurs » (masculin pluriel) : on ajoute un s, rapides.'),
     A('a2-ani-202', 2, T, 'La tortue est une marcheuse', 'lent', 'lente', 'mais très patiente.', 'L\'adjectif parle de « une marcheuse » (féminin singulier) : on ajoute un e, lente.'),
-    A('a2-ani-203', 2, T, 'Mon chat dort sur une couverture', 'bleu', 'bleue', 'près du radiateur.', 'L\'adjectif parle de « une couverture » (féminin singulier) : on ajoute un e, bleue.'),
+    A('a2-ani-203', 2, T, 'Mon chat dort sur une couverture de laine', 'bleu', 'bleue', 'près du radiateur.', '« De laine » s\'intercale : l\'adjectif parle de « une couverture » (féminin singulier), on ajoute un e, bleue.'),
     A('a2-ani-204', 2, T, 'Les hirondelles ont une queue', 'fourchu', 'fourchue', '.', 'L\'adjectif parle de « une queue » (féminin singulier) : on ajoute un e, fourchue.'),
     A('a2-ani-205', 2, T, 'Les zèbres ont des rayures', 'noir', 'noires', 'et blanches.', 'L\'adjectif parle de « des rayures » (féminin pluriel) : on ajoute -es, noires.'),
     A('a2-ani-206', 2, T, 'La coccinelle a une carapace', 'arrondi', 'arrondie', 'avec des points noirs.', 'L\'adjectif parle de « une carapace » (féminin singulier) : on ajoute un e, arrondie.'),
     A('a2-ani-207', 2, T, 'Le cerf porte des bois', 'puissant', 'puissants', 'sur la tête.', 'L\'adjectif parle de « des bois » (masculin pluriel) : on ajoute un s, puissants.'),
-    A('a2-ani-208', 2, T, 'La jument galope dans une prairie', 'vert', 'verte', '.', 'L\'adjectif parle de « une prairie » (féminin singulier) : on ajoute un e, verte.'),
+    A('a2-ani-208', 2, T, 'Au petit matin, la jument galope dans une prairie encore toute', 'vert', 'verte', 'de rosée.', '« Encore toute » s\'intercale : l\'adjectif parle de « une prairie » (féminin singulier), on ajoute un e, verte.'),
     A('a2-ani-209', 2, T, 'Les castors ont des dents', 'solide', 'solides', 'pour ronger le bois.', 'L\'adjectif parle de « des dents » (féminin pluriel) : « solide » a déjà un e, on ajoute un s.'),
     A('a2-ani-210', 2, T, 'Ma cousine monte une ponette', 'gourmand', 'gourmande', 'qui adore les pommes.', 'L\'adjectif parle de « une ponette » (féminin singulier) : on ajoute un e, gourmande.'),
 
@@ -120,16 +120,16 @@
     V('a3-ani-110', 1, T, 'On', 'écouter', 'écoute', 'le chant du rossignol.', 'Le sujet « on » se conjugue comme « il » : le verbe finit par -e, on écoute.', ['écoutes', 'écoutent', 'écouter']),
 
     // Palier 2 : saisie, verbes en -er avec tous les sujets
-    V('a3-ani-201', 2, T, 'Je', 'donner', 'donne', 'des graines aux mésanges en hiver.', 'Le sujet est « je » : un verbe en -er finit par -e au présent, je donne.'),
+    V('a3-ani-201', 2, T, 'Je ne', 'donner', 'donne', 'jamais de pain aux canards de l\'étang.', '« Ne » s\'intercale, mais le sujet reste « je » : un verbe en -er finit par -e au présent, je donne.'),
     V('a3-ani-202', 2, T, 'Tu', 'installer', 'installes', 'un nichoir dans le jardin.', 'Le sujet est « tu » : au présent, le verbe prend un s, tu installes.'),
-    V('a3-ani-203', 2, T, 'Le hérisson', 'fouiller', 'fouille', 'les feuilles mortes avec son museau.', '« Le hérisson » est au singulier, comme « il » : le verbe finit par -e, il fouille.'),
+    V('a3-ani-203', 2, T, 'Le jeune hérisson affamé', 'fouiller', 'fouille', 'les feuilles mortes avec son museau.', 'Le sujet « le jeune hérisson affamé » est au singulier, comme « il » : le verbe finit par -e, il fouille.'),
     V('a3-ani-204', 2, T, 'Elle', 'préparer', 'prépare', 'le biberon du petit agneau.', 'Le sujet est « elle », au singulier : le verbe finit par -e, elle prépare.'),
     V('a3-ani-205', 2, T, 'Nous', 'compter', 'comptons', 'les oiseaux du jardin pour une grande enquête.', 'Le sujet est « nous » : au présent, le verbe finit par -ons, nous comptons.'),
     V('a3-ani-206', 2, T, 'Vous', 'admirer', 'admirez', 'les papillons de la serre tropicale.', 'Le sujet est « vous » : au présent, le verbe finit par -ez, vous admirez.'),
     V('a3-ani-207', 2, T, 'Les lapins', 'creuser', 'creusent', 'des terriers sous la prairie.', '« Les lapins » est au pluriel, comme « ils » : le verbe prend -ent, ils creusent.'),
-    V('a3-ani-208', 2, T, 'Les araignées', 'tisser', 'tissent', 'des toiles entre les branches.', '« Les araignées » est au pluriel, comme « elles » : le verbe prend -ent.'),
+    V('a3-ani-208', 2, T, 'Dans la haie, les petites araignées', 'tisser', 'tissent', 'patiemment leurs toiles entre les branches.', 'Le sujet « les petites araignées » est au pluriel, comme « elles » : le verbe prend -ent.'),
     V('a3-ani-209', 2, T, 'Ce soir, on', 'guetter', 'guette', 'le passage des chouettes.', 'Le sujet « on » se conjugue comme « il » : le verbe finit par -e, on guette.'),
-    V('a3-ani-210', 2, T, 'Les cigognes', 'voyager', 'voyagent', 'jusqu\'en Afrique pour l\'hiver.', '« Les cigognes » est au pluriel, comme « elles » : le verbe prend -ent, elles voyagent.'),
+    V('a3-ani-210', 2, T, 'Chaque automne, les cigognes blanches', 'voyager', 'voyagent', 'jusqu\'en Afrique pour passer l\'hiver.', 'Le sujet « les cigognes blanches » est au pluriel, comme « elles » : le verbe prend -ent, elles voyagent.'),
 
     // Palier 3 : saisie, verbes fréquents des 2e et 3e groupes
     V('a3-ani-301', 3, T, 'Les chenilles', 'grandir', 'grandissent', 'vite en mangeant des feuilles.', '« Les chenilles » est au pluriel : « grandir » devient « grandissent », avec -issent.'),
@@ -163,7 +163,7 @@
     C('a4-ani-103', 1, T, 'Les fourmis', 'transporter', 'transportent', 'des miettes jusqu\'à la fourmilière.', '« Les fourmis » est au pluriel, comme « elles » : le verbe prend -ent.', ['transporte', 'transportes', 'transporter']),
     C('a4-ani-104', 1, T, 'Mon perroquet', 'siffler', 'siffle', 'quand je rentre de l\'école.', 'Le sujet « mon perroquet » est au singulier, comme « il » : le verbe finit par -e.', ['siffles', 'sifflent', 'siffler']),
     C('a4-ani-105', 1, T, 'La ferme de mes grands-parents compte de nombreux', 'cochon', 'cochons', '.', '« De nombreux » annonce un pluriel : le nom prend un s, des cochons.', ['cochon', 'cochonx', 'cochonent']),
-    C('a4-ani-106', 1, T, 'Une', 'gros', 'grosse', 'chenille grignote une feuille de chou.', 'L\'adjectif parle de « une chenille » (féminin singulier) : on double le s et on ajoute un e.', ['gros', 'grosses', 'grose']),
+    C('a4-ani-106', 1, T, 'Une chenille', 'vert', 'verte', 'grignote une feuille de chou.', 'L\'adjectif parle de « une chenille » (féminin singulier) : on ajoute un e, verte.', ['vert', 'verts', 'vertes']),
     C('a4-ani-107', 1, T, 'Nous', 'remplir', 'remplissons', 'la mangeoire de graines de tournesol.', 'Le sujet est « nous » : « remplir » donne « nous remplissons », avec -issons.', ['remplit', 'remplissent', 'remplir']),
     C('a4-ani-108', 1, T, 'Les', 'renardeau', 'renardeaux', 'jouent devant le terrier.', 'Après « les », pluriel : « renardeau » finit par -eau, il prend un x.', ['renardeaus', 'renardeau', 'renardeauxs']),
     C('a4-ani-109', 1, T, 'Les libellules ont des ailes', 'transparent', 'transparentes', '.', 'L\'adjectif parle de « des ailes » (féminin pluriel) : on ajoute -es, transparentes.', ['transparent', 'transparente', 'transparents']),
@@ -172,11 +172,11 @@
     // Palier 2 : saisie, groupes nominaux complets
     C('a4-ani-201', 2, T, 'Les', 'petit', 'petits', 'chatons jouent avec une pelote de laine.', 'L\'adjectif parle de « les chatons » (masculin pluriel) : on ajoute un s, petits.'),
     C('a4-ani-202', 2, T, 'Une chouette', 'curieux', 'curieuse', 'observe les promeneurs depuis sa branche.', 'L\'adjectif parle de « une chouette » (féminin singulier) : -eux devient -euse.'),
-    C('a4-ani-203', 2, T, 'Des', 'papillon', 'papillons', 'multicolores volent au-dessus des lavandes.', 'Après « des », le nom est au pluriel : on ajoute un s, des papillons.'),
-    C('a4-ani-204', 2, T, 'Le chien de berger rassemble les', 'mouton', 'moutons', 'dociles dans l\'enclos.', 'Après « les », le nom est au pluriel : on ajoute un s, les moutons.'),
+    C('a4-ani-203', 2, T, 'Des centaines de', 'papillon', 'papillons', 'multicolores volent au-dessus des lavandes.', '« Des centaines de » annonce un pluriel : on ajoute un s, des papillons.'),
+    C('a4-ani-204', 2, T, 'Le chien de berger rassemble les vieux', 'mouton', 'moutons', 'dociles dans l\'enclos.', '« Vieux » s\'intercale, mais c\'est « les » qui commande : on ajoute un s, les moutons.'),
     C('a4-ani-205', 2, T, 'Cette', 'grand', 'grande', 'girafe atteint les feuilles les plus hautes.', 'L\'adjectif parle de « cette girafe » (féminin singulier) : on ajoute un e, grande.'),
     C('a4-ani-206', 2, T, 'Ces', 'joli', 'jolies', 'mésanges viennent picorer sur le balcon.', 'L\'adjectif parle de « ces mésanges » (féminin pluriel) : on ajoute -es, jolies.'),
-    C('a4-ani-207', 2, T, 'Les', 'poulain', 'poulains', 'curieux s\'approchent de la barrière.', 'Après « les », le nom est au pluriel : on ajoute un s, les poulains.'),
+    C('a4-ani-207', 2, T, 'Les jeunes', 'poulain', 'poulains', 'curieux s\'approchent de la barrière du pré.', '« Jeunes » s\'intercale, mais c\'est « les » qui commande : on ajoute un s, les poulains.'),
     C('a4-ani-208', 2, T, 'La lionne promène ses', 'lionceau', 'lionceaux', 'joueurs dans les hautes herbes.', 'Après « ses », il y a plusieurs petits : « lionceau » finit par -eau, il prend un x.'),
     C('a4-ani-209', 2, T, 'Les cigognes', 'blanc', 'blanches', 'construisent d\'énormes nids sur les toits.', 'L\'adjectif parle de « les cigognes » (féminin pluriel) : « blanc » devient « blanches ».'),
     C('a4-ani-210', 2, T, 'Le fermier trait ses vaches', 'patient', 'patientes', 'chaque matin.', 'L\'adjectif parle de « ses vaches » (féminin pluriel) : on ajoute -es, patientes.'),

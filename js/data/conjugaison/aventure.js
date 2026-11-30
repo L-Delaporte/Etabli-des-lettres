@@ -8,14 +8,14 @@
 
   LettresBank.add('conj-1', [
     // Palier 1 : QCM, verbes en -er
-    P('c1-ave-101', 1, T, 'En ce moment, nous', 'commencer', 'commençons', 'l\'ascension de la montagne.', '« En ce moment » indique le présent. Avec « nous », on écrit -ons et on ajoute une cédille pour garder le son [s].', ['commencons', 'commencez', 'commence']),
-    P('c1-ave-102', 1, T, 'Autour du feu de camp, nous', 'manger', 'mangeons', 'en ce moment une soupe aux légumes.', '« En ce moment » indique le présent. Avec « nous », -ons ; on garde le e après le g pour le son [ʒ] : nous mangeons.', ['mangons', 'mangez', 'mangent']),
+    P('c1-ave-101', 1, T, 'En ce moment, nous', 'marcher', 'marchons', 'vers la montagne.', '« En ce moment » indique le présent. Avec « nous », un verbe en -er prend la terminaison -ons : nous marchons.', ['marchez', 'marchent', 'marche']),
+    P('c1-ave-102', 1, T, 'Maintenant, nous', 'chanter', 'chantons', 'autour du feu de camp.', '« Maintenant » indique le présent. Avec « nous », un verbe en -er prend la terminaison -ons : nous chantons.', ['chantez', 'chantent', 'chante']),
     P('c1-ave-103', 1, T, 'Maintenant, je', 'traverser', 'traverse', 'le pont de lianes avec prudence.', '« Maintenant » indique le présent. Avec « je », un verbe en -er prend la terminaison -e : je traverse.', ['traverses', 'traversent', 'traversais']),
     P('c1-ave-104', 1, T, 'À présent, tu', 'grimper', 'grimpes', 'sur le gros rocher pour voir la vallée.', '« À présent » indique le présent. Avec « tu », un verbe en -er prend la terminaison -es : tu grimpes.', ['grimpe', 'grimpent', 'grimpez']),
     P('c1-ave-105', 1, T, 'En ce moment, le guide', 'montrer', 'montre', 'le sentier qui mène à la cascade.', '« En ce moment » indique le présent. Avec « il » (le guide), un verbe en -er prend la terminaison -e.', ['montres', 'montrent', 'montrer']),
     P('c1-ave-106', 1, T, 'Maintenant, vous', 'ramer', 'ramez', 'de toutes vos forces sur le radeau.', '« Maintenant » indique le présent. Avec « vous », un verbe en -er prend la terminaison -ez : vous ramez.', ['rames', 'rament', 'ramer']),
-    P('c1-ave-107', 1, T, 'Pendant que nous parlons, les explorateurs', 'dessiner', 'dessinent', 'une carte de l\'île.', '« Pendant que nous parlons » situe l\'action maintenant : c\'est le présent. Avec « ils » (les explorateurs), -ent.', ['dessine', 'dessines', 'dessinons']),
-    P('c1-ave-108', 1, T, 'Nos lampes sont allumées : nous', 'avancer', 'avançons', 'lentement dans la grotte.', '« Sont » est au présent : l\'action se passe maintenant. Avec « nous », -ons, et une cédille pour garder le son [s].', ['avancons', 'avancez', 'avancent']),
+    P('c1-ave-107', 1, T, 'En ce moment, les explorateurs', 'dessiner', 'dessinent', 'une carte de l\'île.', '« En ce moment » indique le présent. Avec « ils » (les explorateurs), un verbe en -er prend la terminaison -ent.', ['dessine', 'dessines', 'dessinons']),
+    P('c1-ave-108', 1, T, 'Avec nos lampes, nous', 'explorer', 'explorons', 'maintenant la grotte.', '« Maintenant » indique le présent. Avec « nous », un verbe en -er prend la terminaison -ons : nous explorons.', ['explorez', 'explorent', 'explore']),
     P('c1-ave-109', 1, T, 'Depuis ce matin, les aventuriers', 'chercher', 'cherchent', 'le coffre caché sur l\'île.', '« Depuis ce matin » : l\'action a commencé et dure encore, c\'est le présent. Avec « ils », la terminaison est -ent.', ['cherche', 'cherches', 'cherchons']),
     P('c1-ave-110', 1, T, 'Le soir tombe : Léa', 'allumer', 'allume', 'la lanterne du campement.', '« Tombe » est au présent : les deux actions ont lieu en même temps. Avec « elle » (Léa), -e : elle allume.', ['allumes', 'allument', 'allumé']),
     // Palier 2 : saisie, verbes en -er et verbes comme « finir »
@@ -48,9 +48,9 @@
     P('c1-ave-405', 4, T, 'Avec le talkie-walkie, tu', 'envoyer', 'envoies', 'en ce moment un message au guide.', '« En ce moment » indique le présent. « Envoyer » change le y en i devant un e muet : tu envoies.'),
     P('c1-ave-406', 4, T, 'Avec ces bambous et ces lianes, vous', 'faire', 'faites', 'en ce moment un radeau solide.', '« En ce moment » indique le présent. « Faire » est irrégulier : on écrit « vous faites », jamais « vous faisez ».'),
     P('c1-ave-407', 4, T, 'Quand le guide montre la carte, vous', 'dire', 'dites', 'ensemble : « En route ! »', '« Montre » est au présent : même moment. Avec « vous », « dire » donne « vous dites », pas « vous disez ».'),
-    P('c1-ave-408', 4, T, 'Maintenant, les randonneurs', 'aller', 'vont', 'vers le refuge de montagne.', '« Maintenant » indique le présent. « Aller » est irrégulier : avec « ils », on écrit « ils vont ».'),
-    P('c1-ave-409', 4, T, 'Pendant que nous dormons, les grillons', 'faire', 'font', 'un joli concert autour du campement.', '« Dormons » est au présent : c\'est le même moment. Avec « ils » (les grillons), « faire » donne « font ».'),
-    P('c1-ave-410', 4, T, 'Grâce à cette lampe frontale qui brille, je', 'pouvoir', 'peux', 'lire la carte dans la grotte.', '« Brille » est au présent : même moment. Avec « je », « pouvoir » donne « je peux », avec un x.')
+    P('c1-ave-408', 4, T, 'En ce moment, au-dessus du campement,', 'briller', 'brillent', 'des milliers d\'étoiles.', '« En ce moment » indique le présent. Le sujet est après le verbe : qui brille ? des milliers d\'étoiles, donc « elles » : -ent.'),
+    P('c1-ave-409', 4, T, 'En ce moment, les grillons cachés près de la tente nous', 'empêcher', 'empêchent', 'de dormir.', '« En ce moment » : présent. « Nous » est le complément ; qui empêche de dormir ? les grillons, donc « ils » : -ent.'),
+    P('c1-ave-410', 4, T, 'Avec du fil et une aiguille, tu', 'coudre', 'couds', 'en ce moment la toile déchirée de la tente.', '« En ce moment » indique le présent. « Coudre » garde son d avec « tu » et prend un s : tu couds.')
   ]);
 
   LettresBank.add('conj-2', [
@@ -85,7 +85,7 @@
     I('c2-ave-306', 3, T, 'À cette époque, vous', 'étudier', 'étudiiez', 'les cartes avant chaque expédition.', '« À cette époque » : imparfait. Radical étudi- et terminaison -iez : il faut deux i, vous étudiiez.'),
     I('c2-ave-307', 3, T, 'Autrefois, vous', 'nettoyer', 'nettoyiez', 'vos bottes à la rivière chaque soir.', '« Autrefois » : imparfait. Radical nettoy- et terminaison -iez : on écrit un y puis un i, vous nettoyiez.'),
     I('c2-ave-308', 3, T, 'Chaque été, il y a longtemps, les enfants', 'plonger', 'plongeaient', 'dans le lac de montagne.', '« Chaque été, il y a longtemps » : imparfait. Avec « ils », -aient ; devant le a, on garde le e : plongeaient.'),
-    I('c2-ave-309', 3, T, 'Quand mon oncle était explorateur, il', 'avoir', 'avait', 'toujours une boussole dans sa poche.', '« Quand mon oncle était explorateur » : imparfait. Radical av- et terminaison -ait avec « il ».'),
+    I('c2-ave-309', 3, T, 'Autrefois, les voyageurs', 'payer', 'payaient', 'le passeur avec des coquillages.', '« Autrefois » : imparfait. Pars de « nous payons » : on garde le y du radical pay- et on ajoute -aient.'),
     I('c2-ave-310', 3, T, 'À cette époque, nous', 'envoyer', 'envoyions', 'des cartes postales depuis chaque campement.', '« À cette époque » : imparfait. Radical envoy- et terminaison -ions : un y puis un i, nous envoyions.'),
     // Palier 4 : saisie, pièges
     I('c2-ave-401', 4, T, 'Chaque été, quand j\'étais petit, ma cousine et moi', 'explorer', 'explorions', 'les grottes de la falaise.', '« Chaque été » : habitude passée, imparfait. « Ma cousine et moi », c\'est « nous » : la terminaison est -ions.'),
@@ -97,7 +97,7 @@
     I('c2-ave-407', 4, T, 'Quand j\'étais petit, sur ce sentier', 'passer', 'passaient', 'chaque jour des marchands et leurs ânes.', '« Quand j\'étais petit » : imparfait. Le sujet est après le verbe : qui passait ? des marchands, donc -aient.'),
     I('c2-ave-408', 4, T, 'Autrefois, la vieille boussole de mon grand-père', 'indiquer', 'indiquait', 'toujours le nord sans erreur.', '« Autrefois » : imparfait. Qui indiquait le nord ? la boussole, pas le grand-père : « elle », -ait.'),
     I('c2-ave-409', 4, T, 'À cette époque, le sac des explorateurs', 'peser', 'pesait', 'plus de vingt kilos.', '« À cette époque » : imparfait. Qui pesait ? le sac, pas les explorateurs : « il », donc la terminaison -ait.'),
-    I('c2-ave-410', 4, T, 'Chaque soir, quand j\'étais en colonie, je', 'noter', 'notais', 'les noms des oiseaux de la forêt.', '« Chaque soir, quand j\'étais en colonie » : habitude passée, imparfait. Avec « je », la terminaison est -ais.')
+    I('c2-ave-410', 4, T, 'Quand nous campions dans la forêt, nous', 'surveiller', 'surveillions', 'le feu à tour de rôle.', '« Campions » est à l\'imparfait. Radical surveill- et terminaison -ions : on entend mal le i, mais il faut l\'écrire.')
   ]);
 
   LettresBank.add('conj-3', [
@@ -143,7 +143,7 @@
     F('c3-ave-406', 4, T, 'Demain, à notre arrivée, vous nous', 'montrer', 'montrerez', 'le chemin de la cascade, puis nous pique-niquerons.', '« Demain » et « nous pique-niquerons » : futur. Le sujet est « vous » ; « nous » est le complément : -ez.'),
     F('c3-ave-407', 4, T, 'L\'été prochain, quand vous viendrez, nous vous', 'emmener', 'emmènerons', 'jusqu\'au campement des bergers.', '« Quand vous viendrez » : futur. Le sujet est « nous » : -ons. « Emmener » prend un accent grave : emmènerons.'),
     F('c3-ave-408', 4, T, 'Dès demain, je', 'tenir', 'tiendrai', 'le carnet de bord de l\'expédition, et tu le liras le soir.', '« Dès demain » et « tu le liras » : futur certain. « Tenir » devient tiendr- et, avec « je », -ai sans s.'),
-    F('c3-ave-409', 4, T, 'Quand nous serons au sommet, nous', 'admirer', 'admirerons', 'le lever du soleil.', '« Quand nous serons au sommet » parle de l\'avenir : futur. Avec « nous », -ons : admirerons.'),
+    F('c3-ave-409', 4, T, 'Quand nous serons au sommet, nous', 'cueillir', 'cueillerons', 'des myrtilles sauvages.', '« Quand nous serons au sommet » : futur. « Cueillir » fait son futur comme un verbe en -er : cueillerons, pas « cueillirons ».'),
     F('c3-ave-410', 4, T, 'Demain, quand nous atteindrons le bout du sentier, mes amis et moi', 'installer', 'installerons', 'le campement.', '« Quand nous atteindrons » : futur. « Mes amis et moi », c\'est « nous » : la terminaison est -ons.')
   ]);
 
@@ -183,13 +183,13 @@
     E('c4-ave-310', 3, T, 'En ce moment, vous', 'chercher', 'cherchez', 'ensemble le trésor caché dans la jungle.', '« En ce moment » et le sujet « vous » : présent. Remplace par « vous prenez » pour vérifier : -ez.'),
     // Palier 4 : saisie, les quatre formes et des pièges
     E('c4-ave-401', 4, T, 'Il a traversé le gué sans', 'mouiller', 'mouiller', 'ses chaussures.', 'Après la préposition « sans », le verbe est à l\'infinitif : remplace par « vendre », c\'est -er.'),
-    E('c4-ave-402', 4, T, 'Quand vous arrivez au refuge, vous', 'saluer', 'saluez', 'les autres randonneurs.', 'Avec « vous », le verbe au présent finit par -ez : remplace par « vous prenez » pour vérifier.'),
-    E('c4-ave-403', 4, T, 'Autrefois, le vieux marin', 'guider', 'guidait', 'les voyageurs jusqu\'à l\'île.', '« Autrefois » indique l\'imparfait : remplace par « vendait ». Avec « il », la terminaison est -ait.'),
+    E('c4-ave-402', 4, T, 'Chaque matin, vous, les randonneurs du refuge,', 'saluer', 'saluez', 'les bergers croisés en chemin.', 'Le sujet « vous » est séparé du verbe par « les randonneurs du refuge » : remplace par « vous prenez », c\'est -ez.'),
+    E('c4-ave-403', 4, T, 'Autrefois, le vieux marin qui vivait près du port', 'guider', 'guidait', 'les voyageurs jusqu\'à l\'île.', 'Le sujet « le vieux marin » est loin du verbe. « Autrefois » : imparfait, remplace par « vendait » : -ait.'),
     E('c4-ave-404', 4, T, 'Le guide a soigneusement', 'enrouler', 'enroulé', 'la longue corde d\'escalade.', 'Le mot « soigneusement » sépare « a » du verbe, mais c\'est le participe passé : remplace par « vendu », c\'est -é.'),
     E('c4-ave-405', 4, T, 'Vous allez', 'adorer', 'adorer', 'cette grotte remplie de cristaux.', 'Après « vous allez », le second verbe reste à l\'infinitif, pas -ez : remplace par « vendre », c\'est -er.'),
     E('c4-ave-406', 4, T, 'Chaque soir, depuis la tente où vous dormez, vous', 'écouter', 'écoutez', 'les bruits de la jungle.', '« Où vous dormez » est au présent, avec le sujet « vous » : remplace par « vous prenez », c\'est -ez.'),
-    E('c4-ave-407', 4, T, 'Quand il était petit, Paul', 'rêver', 'rêvait', 'de devenir explorateur.', '« Quand il était petit » indique l\'imparfait : remplace par « vendait ». Avec « il », -ait.'),
-    E('c4-ave-408', 4, T, 'Nous avons', 'contourner', 'contourné', 'le marais pour rejoindre le sentier.', 'Après « avons » (verbe avoir), c\'est le participe passé : remplace par « vendu », c\'est -é.'),
+    E('c4-ave-407', 4, T, 'Avant la randonnée, le guide nous a', 'conseiller', 'conseillé', 'de partir tôt.', 'Le mot « nous » sépare « a » du verbe, mais c\'est bien le participe passé : remplace par « vendu », c\'est -é.'),
+    E('c4-ave-408', 4, T, 'Au loin, nous entendons les loups', 'hurler', 'hurler', 'dans la nuit.', 'Après « nous entendons les loups », le verbe est à l\'infinitif : remplace par « mordre », c\'est -er.'),
     E('c4-ave-409', 4, T, 'Léa veut aller', 'pêcher', 'pêcher', 'des truites dans le torrent.', 'Deux verbes se suivent après « veut » : « aller » puis « pêcher », qui reste à l\'infinitif. Remplace par « vendre ».'),
     E('c4-ave-410', 4, T, 'Pendant l\'expédition de l\'an dernier, chaque matin, elle', 'noter', 'notait', 'la météo dans son carnet.', '« L\'an dernier, chaque matin » : une habitude passée, c\'est l\'imparfait. Remplace par « vendait » : -ait.')
   ]);

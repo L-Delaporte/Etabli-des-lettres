@@ -35,13 +35,13 @@
     M('u1-mys-301', 3, T, 'Très', 'adroi…', 'adroit', ', Sam ouvre le cadenas à code du premier coup.', 'Au féminin, on dit « adroite » : on entend le t. Le mot « adroit » garde donc un t muet à la fin.'),
     M('u1-mys-302', 3, T, 'La loupe a glissé sous le', 'matela…', 'matelas', 'du lit superposé.', 'Pense à « matelassé », comme un tissu rembourré : on y entend le s. « Matelas » finit donc par un s muet.'),
     M('u1-mys-303', 3, T, 'Sur la porte, une empreinte brille dans le', 'verni…', 'vernis', 'encore frais.', 'Pense à « vernissage », le jour où l\'on montre des tableaux : on y entend le s. « Vernis » garde un s muet.'),
-    M('u1-mys-304', 3, T, 'Grand-mère retrouve ses aiguilles à', 'trico…', 'tricot', 'derrière le canapé.', 'Pense au verbe « tricoter » : on y entend le t. Le mot « tricot » finit donc par un t muet.'),
+    M('u1-mys-304', 3, T, 'Après cette longue matinée d\'enquête, les détectives ont un solide', 'appéti…', 'appétit', '.', 'Pense à « appétissant », qui donne envie de manger : on y entend le t. « Appétit » finit donc par un t muet.'),
     M('u1-mys-305', 3, T, 'Des traces de', 'chocola…', 'chocolat', 'mènent jusqu\'à la chambre de mon petit frère.', 'Pense à « chocolatier » ou à « chocolaté » : on y entend le t. Le mot « chocolat » finit donc par un t muet.'),
     M('u1-mys-306', 3, T, 'Qui a déposé ce', 'bouque…', 'bouquet', 'de fleurs devant la porte ?', 'Pense à « bouquetière », la vendeuse de fleurs : on y entend le t. Le mot « bouquet » finit par un t muet.'),
     M('u1-mys-307', 3, T, 'Le poney disparu revient au', 'galo…', 'galop', 'vers son écurie.', 'Pense au verbe « galoper » : on y entend le p. Le mot « galop » finit donc par un p muet.'),
     M('u1-mys-308', 3, T, 'L\'enquêteur arrive en', 'retar…', 'retard', ', mais il apporte un nouvel indice.', 'Pense au verbe « retarder » : on y entend le d. Le mot « retard » finit donc par un d muet, pas par un t.'),
     M('u1-mys-309', 3, T, 'Les éclaireurs installent leur', 'cam…', 'camp', 'près de la rivière avant le jeu de piste.', 'Pense au verbe « camper » : on y entend le p. Le mot « camp » finit donc par un p muet.'),
-    M('u1-mys-310', 3, T, 'Léo est', 'surpri…', 'surpris', ': le coffre au trésor était sous son lit !', 'Au féminin, on dit « surprise » : on entend le s, qui chante « z ». Le mot « surpris » garde donc un s muet.'),
+    M('u1-mys-310', 3, T, 'Avec ses haies et ses cabanes, ce jardin est un véritable', 'paradi…', 'paradis', 'pour les enquêteurs.', 'Pense à « paradisiaque », qui veut dire « merveilleux » : on y entend le s. Le mot « paradis » garde donc un s muet.'),
 
     // Palier 4 : saisie, pièges (famille trompeuse, deux lettres muettes, aucune lettre muette)
     M('u1-mys-401', 4, T, 'L\'enquêtrice offre un verre de', 'siro…', 'sirop', 'de menthe au témoin.', 'Piège ! « Siroter » fait penser à un t, mais « sirop » finit par un p muet. C\'est un mot à mémoriser.'),
@@ -49,10 +49,10 @@
     M('u1-mys-403', 4, T, 'Dans ce jeu, le', 'suspe…', 'suspect', 'porte un chapeau à plumes.', 'Piège ! Il y a deux lettres muettes. Pense à « suspecter » : on y entend le c et le t.'),
     M('u1-mys-404', 4, T, 'Le vieux coffre est aussi lourd que du', 'plom…', 'plomb', '.', 'Piège ! Pense à « plombier » : on y entend le b. Le mot « plomb » finit donc par un b muet.'),
     M('u1-mys-405', 4, T, 'Le chien Pistache est le', 'héro…', 'héros', 'de cette enquête.', 'Piège ! On dit « héroïne », sans s, mais « héros » finit par un s muet, même au singulier. À mémoriser !'),
-    M('u1-mys-406', 4, T, 'Les enquêteurs sont tous d\'', 'accor…', 'accord', 'pour suivre la piste du jardin.', 'Pense au verbe « accorder » : on y entend le d. Le mot « accord » finit donc par un d muet, pas par un t.'),
-    M('u1-mys-407', 4, T, 'Le', 'diaman…', 'diamant', 'disparu brillait au fond de l\'aquarium !', 'Pense à « diamantaire », celui qui taille les diamants : on y entend le t. Le mot « diamant » a un t muet.'),
-    M('u1-mys-408', 4, T, 'Le facteur tient le colis mystère sous son', 'bra…', 'bras', 'droit.', 'Pense à « brassard » ou à « embrasser » : on y entend le s. Le mot « bras » finit donc par un s muet.'),
-    M('u1-mys-409', 4, T, 'Dans le grenier, Paul trouve une petite cuillère en', 'argen…', 'argent', '.', 'Pense à « argenté » ou à « argenterie » : on y entend le t. Le mot « argent » finit donc par un t muet.'),
+    M('u1-mys-406', 4, T, 'De tous les déguisements du club, ce chapeau à plumes reste mon accessoire', 'favor…', 'favori', '.', 'Piège ! Au féminin, on dit « favorite », avec un t, mais le masculin « favori » n\'a aucune lettre muette. À mémoriser !'),
+    M('u1-mys-407', 4, T, 'Pour remercier le témoin, l\'inspectrice lui offre un grand verre de', 'ju…', 'jus', 'd\'orange.', 'Piège ! « Juteux » fait penser à un t, mais « jus » finit par un s muet. Ici, la famille trompe : à mémoriser.'),
+    M('u1-mys-408', 4, T, 'Au fond du vieux', 'pui…', 'puits', 'du château, le seau remonte un coffret rouillé.', 'Piège ! Il y a deux lettres muettes, t et s. Pense à « puisatier », celui qui creuse les puits : on y entend le s. Le t est à mémoriser.'),
+    M('u1-mys-409', 4, T, 'Dans le coffre à jouets, il manque le', 'lou…', 'loup', 'en peluche de ma petite sœur.', 'Piège ! Le féminin « louve » ne fait pas entendre de p, et pourtant « loup » finit par un p muet. C\'est un mot à mémoriser.'),
     M('u1-mys-410', 4, T, 'Le dessinateur fait un', 'croqui…', 'croquis', 'rapide de la cabane.', 'Piège ! Aucun mot de la famille ne fait entendre le s de « croquis ». C\'est un mot à mémoriser.')
   ]);
 
@@ -99,8 +99,8 @@
     D('u2-mys-403', 4, T, 'Le maire va', 'ho…orer', 'honorer', 'les jeunes enquêteurs avec une médaille.', 'Piège ! « Honorer » n\'a qu\'un n, alors que « honneur » en prend deux. C\'est à mémoriser.'),
     D('u2-mys-404', 4, T, 'Le coffre-fort émet un signal', 'so…ore', 'sonore', 'quand on trouve le bon code.', 'Piège ! « Sonner » prend deux n, mais « sonore » n\'en a qu\'un. C\'est un mot à mémoriser.'),
     D('u2-mys-405', 4, T, 'La collection de timbres est enfin', 'complè…e', 'complète', '.', 'Piège ! Avec l\'accent grave sur le è, on n\'écrit qu\'un t : complète, comme « une comète ».'),
-    D('u2-mys-406', 4, T, 'Ma sœur', 'cade…e', 'cadette', 'a trouvé le premier indice.', 'Pense au masculin « cadet » : au féminin, on double le t, donc « cadette ». On entend « è » devant les deux t.'),
-    D('u2-mys-407', 4, T, 'Le code secret est gravé sur la', 'colo…e', 'colonne', 'de pierre.', 'La fin -onne double le n : une colonne, comme une couronne. Le premier o, lui, reste seul.'),
+    D('u2-mys-406', 4, T, 'Le', 'télépho…e', 'téléphone', 'de l\'inspectrice sonne enfin : c\'est le témoin qu\'elle attendait !', 'Piège ! Ce n\'est pas la fin -onne : « téléphone » se termine par -phone, avec un seul n, comme « microphone ».'),
+    D('u2-mys-407', 4, T, 'Une berceuse fredonnée tout bas suffit à', 'a…aiser', 'apaiser', 'le chien qui aboie devant la porte.', 'Piège ! « Apaiser » vient de « la paix » : un seul p, malgré son début en ap-. La famille du mot explique l\'exception.'),
     D('u2-mys-408', 4, T, 'Le chien', 'fidè…e', 'fidèle', 'suit la piste jusqu\'au bout.', 'Piège ! Avec l\'accent grave sur le è, on n\'écrit qu\'un l : fidèle. Pense aussi à « la fidélité ».'),
     D('u2-mys-409', 4, T, 'Le gros dictionnaire va', 'a…latir', 'aplatir', 'la carte froissée du trésor.', 'Piège ! « Aplatir » vient de « plat » : un seul p, malgré son début en ap-. C\'est un mot à mémoriser.'),
     D('u2-mys-410', 4, T, 'Un', 'a…robate', 'acrobate', 'du cirque a retrouvé la mascotte perdue.', 'Piège ! « Acrobate » n\'a qu\'un c, malgré son début en ac-. C\'est un mot à mémoriser.')
@@ -146,14 +146,14 @@
     // Palier 4 : saisie, pièges (pas d'accent devant deux consonnes ou une consonne prononcée)
     A('u3-mys-401', 4, T, 'Le message est écrit à l\'encre', 'v…rte', 'verte', '.', 'Piège ! On entend « è », mais le e est suivi de r et t dans la même syllabe : ver-te, sans accent.'),
     A('u3-mys-402', 4, T, 'Une', 'l…ttre', 'lettre', 'sans signature arrive chez Zoé.', 'Piège ! On entend « è », mais le e est suivi de deux t : « lettre » ne prend pas d\'accent.'),
-    A('u3-mys-403', 4, T, 'La bouteille au message flotte sur la', 'm…r', 'mer', '.', 'Piège ! Le r se prononce dans la même syllabe que le e : « mer » ne prend pas d\'accent.'),
+    A('u3-mys-403', 4, T, 'Pour ouvrir le coffre, Zoé doit d\'abord réussir un', '…xercice', 'exercice', 'de logique.', 'Piège ! On entend « è », mais le e est suivi d\'un x, qui compte pour deux consonnes : « exercice » s\'écrit sans accent.'),
     A('u3-mys-404', 4, T, 'Le passage secret commence sous l\'', '…scalier', 'escalier', 'de la cave.', 'Piège ! On entend « è », mais le e est suivi de s et c : es-ca-lier ne prend pas d\'accent.'),
     A('u3-mys-405', 4, T, 'La clé tourne enfin dans la', 's…rrure', 'serrure', '.', 'Piège ! Le e est suivi de deux r : « serrure » ne prend pas d\'accent, comme « belle » et « lettre ».'),
     A('u3-mys-406', 4, T, 'Une empreinte de botte est cachée dans l\'', 'h…rbe', 'herbe', 'haute.', 'Piège ! Le e est suivi de r et b : her-be. Le r se prononce dans la syllabe, donc pas d\'accent.'),
     A('u3-mys-407', 4, T, 'Les enquêteurs s\'assoient en', 'c…rcle', 'cercle', 'autour de la carte.', 'Piège ! Le e est suivi de r et c : cer-cle. Le r se prononce dans la syllabe, donc pas d\'accent.'),
     A('u3-mys-408', 4, T, 'Une', 'p…rle', 'perle', 'brille au fond du coquillage.', 'Piège ! Le e est suivi de r et l : per-le. Le r se prononce dans la syllabe, donc pas d\'accent.'),
     A('u3-mys-409', 4, T, 'Le garde', 'for…stier', 'forestier', 'montre aux enfants la cabane cachée.', 'Piège ! Ici, l\'ancien s est revenu : « forestier » n\'a pas d\'accent, alors que « forêt » en a un.'),
-    A('u3-mys-410', 4, T, 'Le perroquet tient la clé dans son', 'b…c', 'bec', '.', 'Piège ! Le c se prononce dans la même syllabe que le e : « bec » ne prend pas d\'accent, comme « sec ».')
+    A('u3-mys-410', 4, T, 'Les collégiens organisent le grand jeu de piste dans la cour du', 'coll…ge', 'collège', '.', 'Piège ! « Collégien » prend un é, mais « collège » prend un è : devant la syllabe « ge » au e muet, on écrit è.')
   ]);
 
   LettresBank.add('us-4', [
@@ -202,7 +202,7 @@
     B('u4-mys-406', 4, T, 'L\'', 'i…specteur', 'inspecteur', 'examine la poignée de la porte.', 'Piège ! La lettre suivante est un s, pas m, b ou p : on écrit donc n, comme dans « ensemble ».'),
     B('u4-mys-407', 4, T, 'Le jeune', 'e…quêteur', 'enquêteur', 'note tout dans son carnet.', 'Piège ! La lettre suivante est un q, pas m, b ou p : on écrit donc n, comme dans « une montagne ».'),
     B('u4-mys-408', 4, T, 'Les traces mènent au milieu d\'un', 'cha…p', 'champ', 'de blé.', 'Piège ! On n\'entend pas le p, mais il est bien là : on écrit donc m devant lui, comme dans « le camp ».'),
-    B('u4-mys-409', 4, T, 'Le gardien du musée est très', 'sy…pathique', 'sympathique', 'avec les jeunes enquêteurs.', 'Devant le p, on écrit m au lieu de n : sympathique. Ici, le son « in » s\'écrit ym, comme dans « symbole ».'),
+    B('u4-mys-409', 4, T, 'Allongés dans l\'herbe, les enquêteurs admirent des étoiles', 'i…ombrables', 'innombrables', '.', 'Piège ! Devant un n, on garde n : in + nombrables donne deux n. Plus loin, « nombre » prend bien un m devant le b.'),
     B('u4-mys-410', 4, T, 'Le faux détective a une barbe collée sous le', 'me…ton', 'menton', '.', 'Piège ! La lettre suivante est un t, pas m, b ou p : on écrit donc n, comme dans « un enfant ».')
   ]);
 })();

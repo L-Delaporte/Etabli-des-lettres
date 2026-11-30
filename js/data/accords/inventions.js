@@ -22,14 +22,14 @@
     // Palier 2 : saisie, s régulier, -eau, -eu, -au, et les exceptions pneus, landaus
     P('a1-inv-201', 2, T, 'John Boyd Dunlop met au point des', 'pneu', 'pneus', 'remplis d\'air pour les vélos.', 'Après « des », le nom est au pluriel : « pneu » prend un s, c\'est une exception des mots en -eu.'),
     P('a1-inv-202', 2, T, 'Un capteur surveille les', 'niveau', 'niveaux', 'd\'eau du bassin.', 'Après « les », le nom est au pluriel : les mots en -eau prennent un x, « niveaux ».'),
-    P('a1-inv-203', 2, T, 'Le chimiste range ses', 'tube', 'tubes', 'sur une étagère.', 'Le petit mot « ses » annonce plusieurs tubes : le nom prend un s.'),
+    P('a1-inv-203', 2, T, 'Le chimiste range soigneusement ses petits', 'tube', 'tubes', 'à essai sur une étagère.', 'Le petit mot « ses » est séparé du nom par « petits », mais il annonce toujours plusieurs tubes : le nom prend un s.'),
     P('a1-inv-204', 2, T, 'Au XIXe siècle, les', 'bateau', 'bateaux', 'à vapeur traversent l\'océan.', 'Après « les », le nom est au pluriel : « bateau » finit par -eau, il prend un x.'),
     P('a1-inv-205', 2, T, 'Les', 'feu', 'feux', 'tricolores règlent la circulation des voitures.', 'Après « les », le nom est au pluriel : « feu » finit par -eu, il prend un x, « feux ».'),
-    P('a1-inv-206', 2, T, 'L\'inventrice dessine ses', 'plan', 'plans', 'dans un grand cahier.', 'Le petit mot « ses » annonce le pluriel : on ajoute un s à « plan ».'),
+    P('a1-inv-206', 2, T, 'L\'inventrice dessine tous ses premiers', 'plan', 'plans', 'dans un grand cahier quadrillé.', 'Le petit mot « ses » annonce le pluriel, même avec « premiers » entre les deux : on ajoute un s à « plan ».'),
     P('a1-inv-207', 2, T, 'Autrefois, les', 'landau', 'landaus', 'des bébés avaient de très grandes roues.', 'Après « les », le nom est au pluriel : « landau » prend un s, c\'est une exception des mots en -au.'),
     P('a1-inv-208', 2, T, 'Les physiciens étudient les', 'noyau', 'noyaux', 'des atomes.', 'Après « les », le nom est au pluriel : « noyau » finit par -au, il prend un x, « noyaux ».'),
-    P('a1-inv-209', 2, T, 'Le grand-père de Léa répare des', 'horloge', 'horloges', 'dans son atelier.', 'Le petit mot « des » annonce plusieurs horloges : le nom prend un s.'),
-    P('a1-inv-210', 2, T, 'Les', 'écran', 'écrans', 'des téléphones réagissent au toucher du doigt.', 'Après « les », le nom est au pluriel : on ajoute un s à « écran ».'),
+    P('a1-inv-209', 2, T, 'Le grand-père de Léa répare patiemment les anciennes', 'horloge', 'horloges', 'du village.', 'Le petit mot « les » est séparé du nom par « anciennes », mais il annonce plusieurs horloges : le nom prend un s.'),
+    P('a1-inv-210', 2, T, 'Les grands', 'écran', 'écrans', 'tactiles des téléphones réagissent au toucher du doigt.', 'Après « les grands », le nom est au pluriel : on ajoute un s à « écran ».'),
 
     // Palier 3 : saisie, -al, -ail, -ou, et les noms en s, x ou z
     P('a1-inv-301', 3, T, 'Les', 'travail', 'travaux', 'de Marie Curie portent sur la radioactivité.', 'Après « les », le nom est au pluriel : « travail » fait partie des mots en -ail qui deviennent -aux.'),
@@ -37,23 +37,23 @@
     P('a1-inv-303', 3, T, 'Les', 'rail', 'rails', 'guident les roues du train.', 'Après « les », le nom est au pluriel : « rail » n\'est pas une exception, il prend un simple s.'),
     P('a1-inv-304', 3, T, 'Ce petit robot de jardin ramasse les', 'caillou', 'cailloux', 'de l\'allée.', 'Après « les », le nom est au pluriel : « caillou » est l\'un des 7 mots en -ou qui prennent un x.'),
     P('a1-inv-305', 3, T, 'La machine trie les', 'écrou', 'écrous', 'et les vis.', 'Après « les », le nom est au pluriel : « écrou » n\'est pas parmi les 7 mots en -ou avec x, il prend un s.'),
-    P('a1-inv-306', 3, T, 'Le fondeur fait fondre les', 'métal', 'métaux', 'dans un four très chaud.', 'Après « les », le nom est au pluriel : « métal » finit par -al, il devient « métaux ».'),
+    P('a1-inv-306', 3, T, 'L\'horloger décore les cadrans de ses montres avec des', 'émail', 'émaux', 'colorés.', 'Après « des », le nom est au pluriel : « émail » fait partie des sept mots en -ail qui deviennent -aux, comme « travail » et « vitrail ».'),
     P('a1-inv-307', 3, T, 'Les', 'prix', 'prix', 'Nobel récompensent de grandes découvertes.', 'Après « les », le nom est au pluriel, mais « prix » finit déjà par un x : il ne change pas.'),
     P('a1-inv-308', 3, T, 'Les robots de la classe ont des', 'nez', 'nez', 'qui clignotent.', 'Après « des », le nom est au pluriel, mais « nez » finit par un z : il reste le même.'),
     P('a1-inv-309', 3, T, 'Plusieurs', 'festival', 'festivals', 'présentent les robots des collèges.', 'Après « plusieurs », le nom est au pluriel : « festival » est une exception des mots en -al, il prend un s.'),
     P('a1-inv-310', 3, T, 'La joaillière fabrique des', 'bijou', 'bijoux', 'avec une imprimante 3D.', 'Après « des », le nom est au pluriel : « bijou » est l\'un des 7 mots en -ou qui prennent un x.'),
 
     // Palier 4 : saisie, pièges (nombres, petit mot éloigné, œil, chaque, aucun)
-    P('a1-inv-401', 4, T, 'Ce robot possède trois', 'roue', 'roues', 'et un bras articulé.', 'Le nombre « trois » annonce plusieurs roues : le nom se met au pluriel avec un s.'),
+    P('a1-inv-401', 4, T, 'Depuis l\'Antiquité, plus d\'un', 'inventeur', 'inventeur', 'a rêvé de voler comme un oiseau.', 'Piège : « plus d\'un » fait penser à plusieurs personnes, mais le nom suit « un » : plus d\'un inventeur, au singulier, comme le verbe « a ».'),
     P('a1-inv-402', 4, T, 'Les très anciens', 'moulin', 'moulins', 'à vent tournent encore aux Pays-Bas.', 'Le petit mot « les » est loin, mais il commande toujours : « moulin » prend un s.'),
     P('a1-inv-403', 4, T, 'Le robot ouvre ses deux', 'œil', 'yeux', 'lumineux.', 'Après « ses deux », le nom est au pluriel : « œil » change complètement et devient « yeux ».'),
     P('a1-inv-404', 4, T, 'Aucun', 'fil', 'fil', 'ne dépasse du boîtier.', 'Le petit mot « aucun » veut dire « pas un seul » : le nom reste au singulier, « fil ».'),
-    P('a1-inv-405', 4, T, 'Chaque', 'inventeur', 'inventeur', 'note ses idées dans un carnet.', 'Le petit mot « chaque » parle des inventeurs un par un : le nom reste au singulier.'),
-    P('a1-inv-406', 4, T, 'Plusieurs', 'inventrice', 'inventrices', 'célèbres figurent dans notre manuel.', 'Le mot « plusieurs » annonce le pluriel : « inventrice » prend un s.'),
-    P('a1-inv-407', 4, T, 'Quelques', 'outil', 'outils', 'suffisent pour monter ce petit moteur.', 'Le mot « quelques » annonce plusieurs outils : le nom se met au pluriel avec un s.'),
+    P('a1-inv-405', 4, T, 'Chacun des', 'inventeur', 'inventeurs', 'note ses idées dans un carnet.', '« Chacun » est au singulier, mais le nom suit « des » : chacun des inventeurs, donc « inventeurs » au pluriel.'),
+    P('a1-inv-406', 4, T, 'Une dizaine de', 'chercheur', 'chercheurs', 'travaillent sur ce nouveau satellite.', 'Le mot « une » ne compte pas ici : une dizaine, c\'est environ dix chercheurs, donc le nom est au pluriel.'),
+    P('a1-inv-407', 4, T, 'Le robot humanoïde plie ses deux', 'genou', 'genoux', 'pour s\'asseoir.', 'Deux indices à combiner : « ses deux » annonce le pluriel, et « genou » est l\'un des sept mots en -ou qui prennent un x.'),
     P('a1-inv-408', 4, T, 'Les nouvelles et puissantes', 'batterie', 'batteries', 'durent plus longtemps.', 'Le petit mot « les » est loin devant, après deux adjectifs, mais il commande : « batterie » prend un s.'),
-    P('a1-inv-409', 4, T, 'Mes deux vieux', 'microscope', 'microscopes', 'fonctionnent encore très bien.', 'Après « mes deux vieux », le nom est au pluriel : « microscope » prend un s.'),
-    P('a1-inv-410', 4, T, 'L\'écriture de Louis Braille utilise six', 'point', 'points', 'en relief.', 'Le nombre « six » annonce plusieurs points : le nom se met au pluriel avec un s.')
+    P('a1-inv-409', 4, T, 'Ce petit moteur électrique fait trois mille', 'tour', 'tours', 'par minute.', '« Mille » ne prend jamais de s, mais il annonce trois mille tours : c\'est le nom « tour » qui se met au pluriel.'),
+    P('a1-inv-410', 4, T, 'L\'ouvrière remplit un petit sac de', 'clou', 'clous', 'pour la machine.', '« Un » parle du sac, pas des clous : un sac contient beaucoup de clous, donc le pluriel. Et « clou » n\'est pas parmi les sept mots en -ou avec x.')
   ]);
 
   LettresBank.add('acc-2', [
@@ -94,11 +94,11 @@
     A('a2-inv-310', 3, T, 'Les élèves présentent des projets', 'génial', 'géniaux', 'au concours de sciences.', 'L\'adjectif parle de « des projets » (masculin pluriel) : « génial » finit par -al, il devient « géniaux ».'),
 
     // Palier 4 : saisie, pièges (attribut, adjectif loin, adjectif avant le nom, masculin et féminin)
-    A('a2-inv-401', 4, T, 'Cette nouvelle batterie semble', 'puissant', 'puissante', '.', 'Après « semble », l\'adjectif parle de « cette batterie » (féminin singulier) : on ajoute un e.'),
+    A('a2-inv-401', 4, T, 'Le robot recharge sa batterie en une heure et', 'demi', 'demie', '.', 'Placé après le nom, « demi » s\'accorde en genre avec « heure » (féminin) : une heure et demie, mais jamais de s.'),
     A('a2-inv-402', 4, T, 'Le soir, les rues deviennent', 'lumineux', 'lumineuses', 'grâce aux lampadaires.', 'Après « deviennent », l\'adjectif parle de « les rues » (féminin pluriel) : « lumineux » devient « lumineuses ».'),
     A('a2-inv-403', 4, T, 'Les inventrices sont', 'fier', 'fières', 'de ce prototype.', 'Après « sont », l\'adjectif parle de « les inventrices » (féminin pluriel) : « fier » devient « fières ».'),
     A('a2-inv-404', 4, T, 'Les lunettes de soudure de mon oncle sont', 'épais', 'épaisses', '.', 'L\'adjectif est loin, mais il parle de « les lunettes » (féminin pluriel), pas de l\'oncle : « épaisses ».'),
-    A('a2-inv-405', 4, T, 'Ma sœur programme de', 'joli', 'jolies', 'guirlandes électriques.', 'L\'adjectif est placé avant le nom, mais il parle de « guirlandes » (féminin pluriel) : on ajoute un e et un s.'),
+    A('a2-inv-405', 4, T, 'Les voyants', 'orange', 'orange', 'du robot s\'allument quand il parle.', 'Piège : « orange » est d\'abord le nom d\'un fruit. Les adjectifs de couleur tirés d\'un nom restent invariables : des voyants orange (sauf rose et mauve, par exemple).'),
     A('a2-inv-406', 4, T, 'Ce laboratoire possède de', 'grand', 'grandes', 'cuves en verre.', 'L\'adjectif est placé avant le nom « cuves » (féminin pluriel) : on ajoute un e et un s.'),
     A('a2-inv-407', 4, T, 'Le marteau et la pince sont', 'lourd', 'lourds', '.', 'Un nom masculin et un nom féminin ensemble : l\'adjectif se met au masculin pluriel, « lourds ».'),
     A('a2-inv-408', 4, T, 'Dans sa boîte à outils, la clé et le tournevis sont', 'neuf', 'neufs', '.', '« La clé » (féminin) et « le tournevis » (masculin) sont les chefs : l\'attribut se met au masculin pluriel, « neufs ».'),
@@ -120,16 +120,16 @@
     V('a3-inv-110', 1, T, 'Les élèves', 'mesurer', 'mesurent', 'la tension de la pile.', '« Les élèves » est au pluriel, on peut dire « ils » : le verbe prend -ent, ils mesurent.', ['mesure', 'mesures', 'mesurer']),
 
     // Palier 2 : saisie, verbes en -er avec tous les sujets
-    V('a3-inv-201', 2, T, 'Je', 'réparer', 'répare', 'la sonnette de mon vélo.', 'Avec le sujet « je », un verbe en -er se termine par un e au présent : je répare.'),
+    V('a3-inv-201', 2, T, 'Je ne', 'gaspiller', 'gaspille', 'jamais les piles de ma lampe de poche.', 'Le petit mot « ne » se glisse entre le sujet et le verbe, mais le sujet reste « je » : je gaspille, avec un e.'),
     V('a3-inv-202', 2, T, 'Tu', 'imprimer', 'imprimes', 'ton exposé sur Marie Curie.', 'Avec le sujet « tu », le verbe prend un s au présent : tu imprimes.'),
-    V('a3-inv-203', 2, T, 'Le médecin', 'écouter', 'écoute', 'le cœur avec un stéthoscope.', 'Le sujet « le médecin » est au singulier, on peut dire « il » : il écoute, avec un e.'),
+    V('a3-inv-203', 2, T, 'Grâce au stéthoscope inventé par Laennec, le médecin', 'écouter', 'écoute', 'les battements du cœur.', 'Le sujet « le médecin » est au singulier, on peut dire « il » : il écoute, avec un e.'),
     V('a3-inv-204', 2, T, 'Elle', 'allumer', 'allume', 'sa lampe à dynamo en tournant la manivelle.', 'Avec le sujet « elle », un verbe en -er se termine par un e au présent : elle allume.'),
     V('a3-inv-205', 2, T, 'On', 'gonfler', 'gonfle', 'le ballon météo avec de l\'hélium.', 'Le sujet « on » se conjugue comme « il » : le verbe se termine par un e, on gonfle.'),
     V('a3-inv-206', 2, T, 'Nous', 'calculer', 'calculons', 'la vitesse du petit train.', 'Avec le sujet « nous », le verbe se termine par -ons au présent : nous calculons.'),
     V('a3-inv-207', 2, T, 'Vous', 'utiliser', 'utilisez', 'une boussole pour trouver le nord.', 'Avec le sujet « vous », le verbe se termine par -ez au présent : vous utilisez.'),
     V('a3-inv-208', 2, T, 'Dans ce laboratoire, ils', 'tester', 'testent', 'un nouveau vaccin.', 'Le sujet « ils » est au pluriel : le verbe prend -ent, ils testent.'),
     V('a3-inv-209', 2, T, 'Elles', 'fabriquer', 'fabriquent', 'du papier avec de vieux journaux.', 'Le sujet « elles » est au pluriel : le verbe prend -ent, elles fabriquent.'),
-    V('a3-inv-210', 2, T, 'Les ordinateurs', 'stocker', 'stockent', 'des milliers de photos.', '« Les ordinateurs » est au pluriel, on peut dire « ils » : le verbe prend -ent, ils stockent.'),
+    V('a3-inv-210', 2, T, 'Les disques durs de nos ordinateurs', 'stocker', 'stockent', 'des milliers de photos.', '« Les disques durs » est au pluriel, on peut dire « ils » : le verbe prend -ent, ils stockent.'),
 
     // Palier 3 : saisie, verbes fréquents des 2e et 3e groupes
     V('a3-inv-301', 3, T, 'Les inventeurs', 'réfléchir', 'réfléchissent', 'longtemps avant de construire.', '« Les inventeurs » est au pluriel, on peut dire « ils » : comme finir, ils réfléchissent.'),
@@ -152,8 +152,8 @@
     V('a3-inv-406', 4, T, 'Ces ampoules, l\'inventrice les', 'tester', 'teste', 'une par une.', '« les » n\'est pas le sujet : c\'est « l\'inventrice » qui teste, au singulier, donc pas de -ent.'),
     V('a3-inv-407', 4, T, 'Les ingénieurs qui', 'construire', 'construisent', 'les fusées travaillent en équipe.', '« qui » remplace « les ingénieurs », au pluriel : le verbe prend -ent, ils construisent.'),
     V('a3-inv-408', 4, T, 'J\'admire les robots qui', 'danser', 'dansent', 'sur la scène.', '« qui » remplace « les robots », au pluriel : ce sont eux qui dansent, pas « je », donc -ent.'),
-    V('a3-inv-409', 4, T, 'Thomas et Inès', 'assembler', 'assemblent', 'un petit moteur électrique.', 'Deux sujets, « Thomas et Inès », on peut dire « ils » : le verbe prend -ent.'),
-    V('a3-inv-410', 4, T, 'Pierre et Marie Curie', 'étudier', 'étudient', 'ensemble les minéraux dans un petit laboratoire.', 'Deux sujets, « Pierre et Marie Curie », on peut dire « ils » : le verbe prend -ent, ils étudient.')
+    V('a3-inv-409', 4, T, 'Ton amie et toi', 'programmer', 'programmez', 'le robot pour qu\'il danse.', 'Piège : « ton amie et toi », c\'est « vous ». Le verbe se termine donc par -ez, et non -ent : vous programmez.'),
+    V('a3-inv-410', 4, T, 'Mon frère et moi', 'souder', 'soudons', 'les fils du circuit électrique.', 'Piège : « mon frère et moi », c\'est « nous ». Le verbe se termine donc par -ons, et non -ent : nous soudons.')
   ]);
 
   LettresBank.add('acc-4', [
@@ -201,7 +201,7 @@
     C('a4-inv-405', 4, T, 'Les robots que fabrique mon frère', 'marcher', 'marchent', 'sans fil.', 'Ce n\'est pas « mon frère » qui marche, ce sont « les robots » : sujet au pluriel, donc -ent.'),
     C('a4-inv-406', 4, T, 'Sur l\'établi', 'attendre', 'attendent', 'des boulons et des vis.', 'Le sujet est après le verbe : qui attend ? « des boulons et des vis », au pluriel, donc -ent.'),
     C('a4-inv-407', 4, T, 'Aucune', 'erreur', 'erreur', 'ne bloque le programme.', 'Le petit mot « aucune » veut dire « pas une seule » : le nom reste au singulier, comme le verbe.'),
-    C('a4-inv-408', 4, T, 'Ma tante répare une', 'vieux', 'vieille', 'radio grise.', 'Les adjectifs parlent de « une radio » (féminin singulier) : « vieux » devient « vieille ».'),
+    C('a4-inv-408', 4, T, 'Ma tante répare un', 'vieux', 'vieil', 'appareil photo.', 'Piège : « appareil » est masculin, mais il commence par une voyelle. Devant lui, « vieux » devient « vieil » : un vieil appareil.'),
     C('a4-inv-409', 4, T, 'Les panneaux qui couvrent le toit de l\'école', 'produire', 'produisent', 'de l\'électricité.', 'Qui produit ? « les panneaux », au pluriel, et non le toit ou l\'école : le verbe prend -ent.'),
     C('a4-inv-410', 4, T, 'Ces piles, nous les', 'recharger', 'rechargeons', 'chaque soir.', '« les » n\'est pas le sujet : le sujet est « nous », donc la terminaison -ons : nous rechargeons.')
   ]);
