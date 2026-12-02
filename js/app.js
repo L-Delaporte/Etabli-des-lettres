@@ -1069,6 +1069,12 @@
   const livreById = id => LIVRES().find(b => b.id === id);
   /** Le livre a-t-il une fiche complète (déjà chargée, ou dans son fichier js/data/fiches/<id>.js) ? */
   const hasFiche = b => !!(b.fiche || window.LettresBank.ficheSrc(b.id));
+  // Portrait d'un personnage du début, s'il a été dessiné (js/data/portraits.js + img_versions.js)
+  const portrait = (id, nom) => {
+    const slug = ((window.LETTRES_PORTRAITS || {})[id] || {})[nom];
+    const f = slug && `personnages/${id}-${slug}.webp`;
+    return f && (window.LETTRES_IMG_V || {})[f] ? `img/${f}` : null;
+  };
   const genreOf = id => (window.LETTRES_GENRES || []).find(g => g.id === id);
   const niveauLabel = id => ((window.LETTRES_NIVEAUX || []).find(n => n.id === id) || {}).label || '';
   const STATUTS = { envie: '🔖 À lire', encours: '📖 En cours', lu: '✅ Lu' };
@@ -1226,7 +1232,9 @@
         h('ul', { class: 'tips-list' }, f.avant.conseils.map(c => h('li', { text: c }))),
         h('h3', { class: 'mt', text: 'Les personnages du début' }),
         h('div', { class: 'people' }, f.avant.personnages.map(p => h('div', { class: 'person' },
-          h('div', { class: 'pic', 'aria-hidden': 'true', text: p.emoji || '👤' }),
+          portrait(id, p.nom)
+            ? h('div', { class: 'pic has-img' }, h('img', { src: portrait(id, p.nom), alt: `Portrait imaginé : ${p.nom}`, loading: 'lazy', width: '320', height: '320' }))
+            : h('div', { class: 'pic', 'aria-hidden': 'true', text: p.emoji || '👤' }),
           h('div', { class: 'bd' }, h('div', { class: 'nm', text: p.nom }), h('div', { class: 'al', text: p.alias }), p.role)))),
         f.avant.glossaire && f.avant.glossaire.length ? h('div', {}, h('h3', { class: 'mt', text: 'Les mots à connaître' }),
           h('dl', { class: 'glossary' }, f.avant.glossaire.flatMap(g => [h('dt', { text: g.mot }), h('dd', { text: g.def })]))) : null)],
