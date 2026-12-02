@@ -34,6 +34,10 @@
 .book-cover.has-img .bc-a { position: absolute; top: 10px; left: 16px; right: 8px; }
 .book-cover.has-img .bc-t { padding: 0 10px 12px 16px; }
 .book-cover .bc-sp { flex: 1; }
+/* Vraie couverture d'une édition ancienne : affichée telle quelle, sans titre posé dessus (il est déjà à côté) */
+.book-cover.is-real { padding: 0; background: #2a211a; }
+.book-cover.is-real::before { z-index: 1; }
+.couv-credit a { color: inherit; }
 
 /* Catalogue */
 .book-rayon { margin-bottom: 30px; }

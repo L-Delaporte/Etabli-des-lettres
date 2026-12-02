@@ -1076,13 +1076,16 @@
   const AGE_TRANCHES = [['8', 0, 10, '8 à 10 ans'], ['10', 10, 12, '10 à 12 ans'], ['12', 12, 15, '12 à 15 ans'], ['15', 15, 18, '15 à 18 ans'], ['18', 18, 99, '18 ans et plus']];
 
   /**
-   * Couverture : illustration originale (img/livres/<id>, jamais une couverture d'édition) avec l'auteur et
-   * le titre posés dessus ; en attendant l'illustration, couverture dessinée (dégradé et emoji).
+   * Couverture : vraie couverture d'une édition ancienne du domaine public (b.couv, crédit sur la fiche), affichée
+   * telle quelle ; sinon illustration originale (img/livres/<id>) avec l'auteur et le titre posés dessus ;
+   * en attendant l'illustration, couverture dessinée (dégradé et emoji).
    */
   function bookCover(b, big) {
+    const img = b.img ? h('img', { class: 'bc-img', src: `${b.img}${big ? '' : '-mini'}.webp`, alt: '', width: big ? '400' : '200', height: big ? '600' : '300', loading: 'lazy' }) : null;
+    if (b.couv) return h('div', { class: `book-cover is-real${big ? ' big' : ''}`, 'aria-hidden': 'true' }, img);
     const cls = `book-cover cov-${b.couleur || 1}${big ? ' big' : ''}${b.img ? ' has-img' : ''}`;
     return h('div', { class: cls, 'aria-hidden': 'true' },
-      b.img ? h('img', { class: 'bc-img', src: `${b.img}${big ? '' : '-mini'}.webp`, alt: '', width: big ? '400' : '200', height: big ? '600' : '300', loading: 'lazy' }) : null,
+      img,
       h('span', { class: 'bc-a', text: b.auteur }),
       b.img ? h('span', { class: 'bc-sp' }) : h('span', { class: 'bc-e', text: b.emoji || '📖' }),
       h('span', { class: 'bc-t', text: b.titre }));
@@ -1187,7 +1190,9 @@
         statusBtns,
         h('p', { class: 'small muted', text: b.droits === 'public'
           ? 'Ce livre appartient au domaine public : on le trouve gratuitement en bibliothèque et en ligne.'
-          : 'Ce livre est encore protégé par le droit d\'auteur : emprunte-le en bibliothèque ou au CDI.' })));
+          : 'Ce livre est encore protégé par le droit d\'auteur : emprunte-le en bibliothèque ou au CDI.' }),
+        b.couv ? h('p', { class: 'small muted couv-credit' }, `Image : ${b.couv.texte} · `,
+          h('a', { href: b.couv.lien, target: '_blank', rel: 'noopener noreferrer', text: 'Wikimedia Commons' })) : null));
 
     const review = mine && mine.statut === 'lu' ? reviewCard(b, mine) : null;
 
