@@ -1070,7 +1070,7 @@
   const romain = n => ({ antiquite: 'Antiquité', 'moyen-age': 'Moyen Âge', 16: 'XVIe s.', 17: 'XVIIe s.', 18: 'XVIIIe s.', 19: 'XIXe s.', 20: 'XXe s.', 21: 'XXIe s.' })[n] || `${n}e s.`;
   // Centres d'intérêt de l'élève → genres de la librairie (pour « Choisis pour toi »)
   const INTEREST_GENRES = { espace: 'sciences', inventions: 'sciences', animaux: 'nature', oceans: 'aventure', aventure: 'aventure',
-    voyages: 'voyages', mystere: 'mystere', mythes: 'imaginaire', sport: 'amitie', cuisine: 'humour' };
+    voyages: 'voyages', mystere: 'mystere', mythes: 'imaginaire', sport: 'amitie', cuisine: 'humour', histoire: 'aventure' };
   const livresFilter = { rayon: '', age: '', genre: '', niveau: '' };
   // Tranches d'âge du filtre, d'après l'âge conseillé (« dès … ans ») : [valeur, de, jusqu'à (exclu), libellé]
   const AGE_TRANCHES = [['8', 0, 10, '8 à 10 ans'], ['10', 10, 12, '10 à 12 ans'], ['12', 12, 15, '12 à 15 ans'], ['15', 15, 18, '15 à 18 ans'], ['18', 18, 99, '18 ans et plus']];

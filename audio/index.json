@@ -1922,5 +1922,197 @@
  "d-inv-t12-4": {
   "hash": "04d486c953b1",
   "segments": 22
+ },
+ "d-his-01": {
+  "hash": "78a20123d785",
+  "segments": 7
+ },
+ "d-his-02": {
+  "hash": "8be9f36dfbe6",
+  "segments": 7
+ },
+ "d-his-03": {
+  "hash": "1615dba93126",
+  "segments": 13
+ },
+ "d-his-04": {
+  "hash": "1faf8bd3307c",
+  "segments": 8
+ },
+ "d-his-05": {
+  "hash": "74c91a927a15",
+  "segments": 15
+ },
+ "d-his-06": {
+  "hash": "62c1c7d8d7be",
+  "segments": 17
+ },
+ "d-his-t01-1": {
+  "hash": "6af622e493a4",
+  "segments": 6
+ },
+ "d-his-t01-2": {
+  "hash": "b178490d09be",
+  "segments": 6
+ },
+ "d-his-t01-3": {
+  "hash": "fdf8a9c7cbcc",
+  "segments": 6
+ },
+ "d-his-t01-4": {
+  "hash": "49d93563a875",
+  "segments": 6
+ },
+ "d-his-t02-3": {
+  "hash": "23b954bb3469",
+  "segments": 7
+ },
+ "d-his-t02-4": {
+  "hash": "3b975fc89644",
+  "segments": 9
+ },
+ "d-his-t03-1": {
+  "hash": "a8abd761877a",
+  "segments": 8
+ },
+ "d-his-t03-2": {
+  "hash": "bd782adabbc6",
+  "segments": 7
+ },
+ "d-his-t03-3": {
+  "hash": "96385cdac362",
+  "segments": 9
+ },
+ "d-his-t03-4": {
+  "hash": "1d873c9aa511",
+  "segments": 10
+ },
+ "d-his-t04-1": {
+  "hash": "3865b2adb3da",
+  "segments": 10
+ },
+ "d-his-t04-2": {
+  "hash": "59718dcbf7b6",
+  "segments": 8
+ },
+ "d-his-t04-3": {
+  "hash": "b61a669cb54d",
+  "segments": 12
+ },
+ "d-his-t04-4": {
+  "hash": "953fe57aac95",
+  "segments": 9
+ },
+ "d-his-t05-1": {
+  "hash": "a1d11727da3a",
+  "segments": 10
+ },
+ "d-his-t05-2": {
+  "hash": "f5a19e80a289",
+  "segments": 11
+ },
+ "d-his-t05-3": {
+  "hash": "43cc14b05ddc",
+  "segments": 12
+ },
+ "d-his-t05-4": {
+  "hash": "3be40ac97da9",
+  "segments": 13
+ },
+ "d-his-t06-3": {
+  "hash": "cea6e745e864",
+  "segments": 12
+ },
+ "d-his-t06-4": {
+  "hash": "4fe1bba8c3f9",
+  "segments": 13
+ },
+ "d-his-t07-1": {
+  "hash": "aa441150831c",
+  "segments": 16
+ },
+ "d-his-t07-2": {
+  "hash": "6d51ef23a1ba",
+  "segments": 12
+ },
+ "d-his-t07-3": {
+  "hash": "5f66a4c1af12",
+  "segments": 14
+ },
+ "d-his-t07-4": {
+  "hash": "d091b5f76e31",
+  "segments": 14
+ },
+ "d-his-t08-1": {
+  "hash": "bcd90730e780",
+  "segments": 15
+ },
+ "d-his-t08-2": {
+  "hash": "b515514631f2",
+  "segments": 14
+ },
+ "d-his-t08-3": {
+  "hash": "108f3c64d848",
+  "segments": 15
+ },
+ "d-his-t08-4": {
+  "hash": "4935527f1b21",
+  "segments": 17
+ },
+ "d-his-t09-1": {
+  "hash": "40d8534c0e44",
+  "segments": 15
+ },
+ "d-his-t09-2": {
+  "hash": "a2bd08836be4",
+  "segments": 15
+ },
+ "d-his-t09-3": {
+  "hash": "402c1b85fd28",
+  "segments": 15
+ },
+ "d-his-t09-4": {
+  "hash": "2f9adcfd6e40",
+  "segments": 15
+ },
+ "d-his-t10-3": {
+  "hash": "0b4fcc7eabd2",
+  "segments": 15
+ },
+ "d-his-t10-4": {
+  "hash": "55d6f3da1819",
+  "segments": 20
+ },
+ "d-his-t11-1": {
+  "hash": "564380f9060d",
+  "segments": 21
+ },
+ "d-his-t11-2": {
+  "hash": "d8ccdf70e550",
+  "segments": 20
+ },
+ "d-his-t11-3": {
+  "hash": "7322d2148eba",
+  "segments": 18
+ },
+ "d-his-t11-4": {
+  "hash": "3cc773e4207a",
+  "segments": 20
+ },
+ "d-his-t12-1": {
+  "hash": "4f50b464af18",
+  "segments": 19
+ },
+ "d-his-t12-2": {
+  "hash": "9eae32bc1764",
+  "segments": 21
+ },
+ "d-his-t12-3": {
+  "hash": "5bae9349efa2",
+  "segments": 20
+ },
+ "d-his-t12-4": {
+  "hash": "ec4ce36a7f75",
+  "segments": 23
  }
 }

@@ -12,7 +12,7 @@ const WORDS = {
   1: [22, 32], 2: [20, 45], 3: [34, 46], 4: [40, 52], 5: [46, 58], 6: [40, 70],
   7: [56, 70], 8: [62, 78], 9: [68, 86], 10: [65, 110], 11: [82, 102], 12: [90, 115]
 };
-const CODES = { espace: 'esp', animaux: 'ani', sport: 'spo', oceans: 'oce', aventure: 'ave', mystere: 'mys', mythes: 'myt', cuisine: 'cui', voyages: 'voy', inventions: 'inv' };
+const CODES = { espace: 'esp', animaux: 'ani', sport: 'spo', oceans: 'oce', aventure: 'ave', mystere: 'mys', mythes: 'myt', cuisine: 'cui', voyages: 'voy', inventions: 'inv', histoire: 'his' };
 /** Anciennes dictées (niveaux 1 à 3) : rangées dans les terres 2, 6 et 10. */
 const LEVEL_TERRE = { 1: 2, 2: 6, 3: 10 };
 

@@ -16,7 +16,8 @@ window.LETTRES_INTERESTS = [
   { id: 'mythes', label: 'Mythes et héros', emoji: '🏛️' },
   { id: 'cuisine', label: 'Cuisine', emoji: '🍰' },
   { id: 'voyages', label: 'Voyages', emoji: '✈️' },
-  { id: 'inventions', label: 'Inventions', emoji: '💡' }
+  { id: 'inventions', label: 'Inventions', emoji: '💡' },
+  { id: 'histoire', label: 'Histoire', emoji: '📜' }
 ];
 
 window.LETTRES_RAYONS = [
