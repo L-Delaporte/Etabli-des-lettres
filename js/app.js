@@ -13,6 +13,11 @@
   // ---------------------------------------------------------------------------------------------
   // Outils
   // ---------------------------------------------------------------------------------------------
+  /** Adresse d'une image du site avec son empreinte (js/data/img_versions.js) : une image remplacée s'affiche aussitôt. */
+  function imgSrc(src) {
+    const v = /^img\/[^?]+$/.test(src) && (window.LETTRES_IMG_V || {})[src.slice(4)];
+    return v ? `${src}?v=${v}` : src;
+  }
   function h(tag, attrs, ...children) {
     const el = document.createElement(tag);
     Object.entries(attrs || {}).forEach(([k, v]) => {
@@ -20,6 +25,7 @@
       if (k === 'class') el.className = v;
       else if (k === 'text') el.textContent = v;
       else if (k.startsWith('on')) el.addEventListener(k.slice(2), v);
+      else if (k === 'src' && tag === 'img') el.setAttribute(k, imgSrc(v));
       else el.setAttribute(k, v === true ? '' : v);
     });
     children.flat().forEach(c => {
@@ -237,7 +243,7 @@
       h('div', { class: 'section-head' }, h('h2', { text: 'Mes points à travailler' }), h('a', { class: 'small', href: '#/carnet', text: 'Tout le carnet →' })),
       h('div', { class: 'gaps' }, gapCards(3)),
       LIVRES().length ? h('div', { class: 'section-head' }, h('h2', { text: 'En vitrine à la librairie' }), h('a', { class: 'small', href: '#/livres', text: 'Tous les livres →' })) : null,
-      LIVRES().length ? h('div', { class: 'book-grid vitrine' }, LIVRES().filter(b => b.fiche).concat(LIVRES().filter(b => !b.fiche)).slice(0, 6).map(b => bookTile(b))) : null);
+      LIVRES().length ? h('div', { class: 'book-grid vitrine' }, LIVRES().filter(hasFiche).concat(LIVRES().filter(b => !hasFiche(b))).slice(0, 6).map(b => bookTile(b))) : null);
   }
 
   // ---------------------------------------------------------------------------------------------
@@ -1061,6 +1067,8 @@
   // ---------------------------------------------------------------------------------------------
   const LIVRES = () => window.LETTRES_LIVRES || [];
   const livreById = id => LIVRES().find(b => b.id === id);
+  /** Le livre a-t-il une fiche complète (déjà chargée, ou dans son fichier js/data/fiches/<id>.js) ? */
+  const hasFiche = b => !!(b.fiche || window.LettresBank.ficheSrc(b.id));
   const genreOf = id => (window.LETTRES_GENRES || []).find(g => g.id === id);
   const niveauLabel = id => ((window.LETTRES_NIVEAUX || []).find(n => n.id === id) || {}).label || '';
   const STATUTS = { envie: '🔖 À lire', encours: '📖 En cours', lu: '✅ Lu' };
@@ -1161,8 +1169,13 @@
       grid);
   }
 
-  function renderLivre(id) {
+  function renderLivre(id, tried) {
     const b = livreById(id);
+    // Fiche dans son propre fichier : on la charge, puis on affiche (sans elle si le chargement échoue, hors ligne)
+    if (b && !b.fiche && !tried && window.LettresBank.ficheSrc(id)) {
+      window.LettresBank.loadFiches([id]).then(() => { if (location.hash === `#/livre/${id}`) renderLivre(id, true); });
+      return;
+    }
     const d = S.load();
     const mine = d.livres[id];
     const f = b.fiche;
@@ -1339,9 +1352,16 @@
     ].map(([ic, nm, goal, have, need]) => h('span', { class: 'bdg' + (have >= need ? '' : ' off'), title: goal },
       h('i', { text: ic }), have >= need ? nm : `${nm} · ${Math.min(have, need)}/${need}`));
   }
-  function renderEtagere() {
+  function renderEtagere(tried) {
     const d = S.load();
     const entries = Object.entries(d.livres).map(([id, m]) => ({ b: livreById(id), m })).filter(x => x.b);
+    // Les cartes d'auteur sont dans les fiches : charger celles des livres dont le quiz est réussi
+    const need = entries.filter(x => x.m.quiz && !x.b.fiche && window.LettresBank.ficheSrc(x.b.id)).map(x => x.b.id);
+    if (need.length && !tried) {
+      const here = location.hash;
+      window.LettresBank.loadFiches(need).then(() => { if (location.hash === here) renderEtagere(true); });
+      return;
+    }
     const by = st => entries.filter(x => x.m.statut === st);
     const lus = by('lu').map(x => x.b);
     const cartes = entries.filter(x => x.m.quiz && x.b.fiche && x.b.fiche.carte);

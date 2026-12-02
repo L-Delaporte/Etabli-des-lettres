@@ -61,7 +61,7 @@ L.filter(b => b.fiche).forEach(b => {
   check(f.apres.aime.length >= 2 && f.apres.pasaime.length >= 2, `${k} : 2 recommandations « aimé » et 2 « pas pour moi »`);
   check(f.quiz.length >= 3 && f.quiz.every(q => str(q.q, 10, 160) && q.choix.length === 4 && new Set(q.choix).size === 4
     && Number.isInteger(q.ok) && q.ok >= 0 && q.ok < 4), `${k} : quiz (4 choix distincts, une bonne réponse)`);
-  check(f.carte && str(f.carte.nom, 2, 60) && /^\d{4}-\d{4}$|^né en \d{4}$/.test(f.carte.dates) && str(f.carte.fait, 30, 220), `${k} : carte d'auteur`);
+  check(f.carte && str(f.carte.nom, 2, 60) && /^\d{3,4}-\d{4}$|^née? en \d{4}$|siècle|^vers |av\. J\.-C\./.test(f.carte.dates) && f.carte.dates.length <= 40 && str(f.carte.fait, 30, 220), `${k} : carte d'auteur`);
 });
 
 // Étagère : un fichier importé fabriqué est nettoyé

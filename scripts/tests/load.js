@@ -34,6 +34,15 @@ function loadSite() {
     vm.runInContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel });
     ctx.LettresBank._loaded[f.src] = Promise.resolve();
   }
+  // Fiches complètes des livres, chargées à l'ouverture du livre sur le site : les tests les chargent toutes
+  // (tous les fichiers du dossier, même ceux pas encore listés dans manifest.js : build_versions --check le signale)
+  const ficheDir = path.join(ROOT, 'js', 'data', 'fiches');
+  for (const f of fs.existsSync(ficheDir) ? fs.readdirSync(ficheDir).filter(x => x.endsWith('.js')).sort() : []) {
+    const rel = `js/data/fiches/${f}`;
+    vm.runInContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel });
+    const src = (ctx.LETTRES_FICHES || {})[f.slice(0, -3)];
+    if (src) ctx.LettresBank._loaded[src] = Promise.resolve();
+  }
   return ctx;
 }
 

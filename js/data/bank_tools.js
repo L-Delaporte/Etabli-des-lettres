@@ -115,6 +115,23 @@ window.LettresBank = {
       document.head.appendChild(s);
     }))));
   },
+  /**
+   * Fiche complète d'un livre, dans son propre fichier js/data/fiches/<id>.js, chargé à l'ouverture du livre
+   * (window.LETTRES_FICHES, dans manifest.js, donne l'adresse versionnée de chaque fiche).
+   */
+  fiche(id, data) {
+    const b = (window.LETTRES_LIVRES || []).find(x => x.id === id);
+    if (b) b.fiche = data;
+  },
+  ficheSrc(id) {
+    return (window.LETTRES_FICHES || {})[id] || null;
+  },
+  /** Charge les fiches des livres donnés (ceux qui n'en ont pas encore) ; ne rejette jamais. */
+  loadFiches(ids) {
+    const files = ids.map(id => (window.LETTRES_LIVRES || []).find(x => x.id === id))
+      .filter(b => b && !b.fiche && this.ficheSrc(b.id)).map(b => ({ src: this.ficheSrc(b.id) }));
+    return files.length ? this.loadFiles(files).catch(() => {}) : Promise.resolve();
+  },
   add(terreId, items) {
     (window.LETTRES_BANK[terreId] = window.LETTRES_BANK[terreId] || []).push(...items);
   }

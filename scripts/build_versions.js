@@ -36,7 +36,7 @@ const lazyFiles = LAZY_DIRS.flatMap(d => {
   const ctx = { console, localStorage: { getItem: k => store.get(k) || null, setItem: (k, v) => store.set(k, v), removeItem: k => store.delete(k) } };
   ctx.window = ctx;
   vm.createContext(ctx);
-  const eager = [...src.matchAll(/<script src="([^"?]+)/g)].map(m => m[1]).filter(f => !/app\.js$|theme\.js$|manifest\.js$/.test(f));
+  const eager = [...src.matchAll(/<script src="([^"?]+)/g)].map(m => m[1]).filter(f => !/app\.js$|theme\.js$|manifest\.js$|img_versions\.js$/.test(f));
   eager.forEach(rel => vm.runInContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel }));
   const entries = lazyFiles.map(rel => {
     const before = Object.fromEntries(Object.entries(ctx.LETTRES_BANK || {}).map(([k, v]) => [k, v.length]));
@@ -45,14 +45,41 @@ const lazyFiles = LAZY_DIRS.flatMap(d => {
     const theme = path.basename(rel, '.js').replace(/-\d+$/, '');
     return { src: `${rel}?v=${hash(rel)}`, theme, terres };
   });
+  // Fiches complètes des livres : un fichier par livre, chargé à l'ouverture du livre
+  const ficheDir = path.join(ROOT, 'js', 'data', 'fiches');
+  const fiches = fs.existsSync(ficheDir) ? fs.readdirSync(ficheDir).filter(f => f.endsWith('.js')).sort() : [];
   const manifest = '/** Généré par scripts/build_versions.js : ne pas éditer. Fichiers de phrases chargés à la demande. */\n' +
-    'window.LETTRES_FILES = [\n' + entries.map(e => `  ${JSON.stringify(e)}`).join(',\n') + '\n];\n';
+    'window.LETTRES_FILES = [\n' + entries.map(e => `  ${JSON.stringify(e)}`).join(',\n') + '\n];\n' +
+    '/** Fiches complètes des livres, chargées à l\'ouverture du livre. */\n' +
+    'window.LETTRES_FICHES = {\n' + fiches.map(f => `  ${JSON.stringify(f.slice(0, -3))}: ${JSON.stringify(`js/data/fiches/${f}?v=${hash(`js/data/fiches/${f}`)}`)}`).join(',\n') + '\n};\n';
   const mPath = path.join(ROOT, 'js', 'data', 'manifest.js');
   if (!fs.existsSync(mPath) || fs.readFileSync(mPath, 'utf8') !== manifest) {
     outdated.push('js/data/manifest.js');
     if (!CHECK_ONLY) fs.writeFileSync(mPath, manifest);
   }
 }
+// 0 bis. Empreinte de chaque image : le site ajoute `?v=` aux adresses img/… (fonction h de js/app.js), pour
+//        qu'une image remplacée (même nom de fichier) s'affiche tout de suite, sans attendre l'expiration du cache.
+const imgHash = rel => hash(rel).slice(0, 8);
+const allImages = [];
+(function walk(dir) {
+  for (const e of fs.readdirSync(path.join(ROOT, dir), { withFileTypes: true })) {
+    const rel = `${dir}/${e.name}`;
+    if (e.isDirectory()) walk(rel);
+    else if (/\.(webp|png|jpg|svg)$/.test(e.name)) allImages.push(rel);
+  }
+})('img');
+allImages.sort();
+{
+  const map = '/** Généré par scripts/build_versions.js : ne pas éditer. Empreinte de chaque image (img/…), pour le cache. */\n' +
+    'window.LETTRES_IMG_V = {\n' + allImages.map(rel => `  ${JSON.stringify(rel.slice(4))}: '${imgHash(rel)}'`).join(',\n') + '\n};\n';
+  const vPath = path.join(ROOT, 'js', 'data', 'img_versions.js');
+  if (!fs.existsSync(vPath) || fs.readFileSync(vPath, 'utf8') !== map) {
+    outdated.push('js/data/img_versions.js');
+    if (!CHECK_ONLY) fs.writeFileSync(vPath, map);
+  }
+}
+
 const assets = [];
 const out = src.replace(ASSET_RE, (m, pre, rel, post) => {
   if (!fs.existsSync(path.join(ROOT, rel))) {
@@ -81,7 +108,9 @@ const images = [];
 
 // Polices principales (sous-ensemble latin) ; les autres se mettent en cache à leur premier usage
 const fonts = fs.readdirSync(path.join(ROOT, 'fonts')).filter(f => /-latin\.woff2$/.test(f)).sort().map(f => `fonts/${f}`);
-const precache = ['./', './index.html', './manifest.json', ...assets.map(u => './' + u), ...images.sort().map(u => './' + u), ...fonts.map(u => './' + u)];
+// Les vignettes sont pré-cachées sous l'adresse versionnée que le site demande
+const imgUrl = rel => /^img\/.*\.webp$/.test(rel) ? `${rel}?v=${imgHash(rel)}` : rel;
+const precache = ['./', './index.html', './manifest.json', ...assets.map(u => './' + u), ...images.sort().map(u => './' + imgUrl(u)), ...fonts.map(u => './' + u)];
 const swPath = path.join(ROOT, 'sw.js');
 const sw = fs.readFileSync(swPath, 'utf8');
 const listJs = '[\n' + precache.map(u => `  '${u}'`).join(',\n') + '\n]';
