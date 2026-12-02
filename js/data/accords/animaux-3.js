@@ -155,7 +155,7 @@
     W('a11-ani-310', 3, T, 'Les', 'pique-bœuf', 'pique-bœufs', 'se perchent sur le dos des buffles.', '« Pique » est un verbe : il ne change pas. Seul le nom « bœuf » prend un s, des pique-bœufs.'),
 
     // Palier 4 : saisie, pièges
-    W('a11-ani-401', 4, T, 'La vétérinaire veille sur les', 'nouveau-né', 'nouveau-nés', 'de la bergerie.', 'Piège : « nouveau » veut dire « nouvellement » et ne change pas. Seul « né » prend un s, des nouveau-nés.'),
+    W('a11-ani-401', 4, T, 'La vétérinaire veille sur les', 'nouveau-né', 'nouveau-nés', 'de la bergerie.', 'Piège : « nouveau » veut dire « nouvellement » (nés depuis peu) et ne change pas. Seul « né » prend un s, des nouveau-nés.'),
     W('a11-ani-402', 4, T, 'Mes deux', 'arrière-grand-mère', 'arrière-grands-mères', 'ont toujours eu des chats.', '« Arrière » ne change pas ; « grand » et « mère » prennent un s. On admet aussi « arrière-grand-mères ».', { variants: ['arrière-grand-mères'] }),
     W('a11-ani-403', 4, T, 'Les petits cochons ont tous la queue en', 'tire-bouchon', 'tire-bouchon', '.', 'Piège : chaque cochon a une seule queue, roulée comme un tire-bouchon. Le mot reste au singulier.'),
     W('a11-ani-404', 4, T, 'Chaque', 'rouge-gorge', 'rouge-gorge', 'défend son coin de jardin en chantant.', 'Piège : après « chaque », le nom reste au singulier. On écrit donc « rouge-gorge », sans s.'),
@@ -214,6 +214,6 @@
     S('a12-ani-407', 4, T, 'Les deux soigneurs se sont', 'téléphoner', 'téléphoné', 'pour annoncer la naissance du zèbre.', 'Piège : on téléphone À quelqu\'un. « Se » n\'est pas ce qu\'on téléphone : le participe ne s\'accorde pas.'),
     E('a12-ani-408', 4, T, 'Hier soir, dans la bergerie du voisin, sont', 'naître', 'nés', 'trois agneaux et une petite chevrette.', 'Piège : le sujet est après le verbe, « trois agneaux et une chevrette ». Masculin et féminin ensemble : masculin pluriel, nés.'),
     P('a12-ani-409', 4, T, 'Les hiboux ont de grands', 'œil', 'yeux', 'qui voient dans le noir.', 'Piège : après « de grands », le nom est au pluriel, et « œil » change complètement : il devient « yeux ».'),
-    Z('a12-ani-410', 4, T, 'Chaque matin, les vétérinaires du zoo visitent les', 'nouveau-né', 'nouveau-nés', 'de la nurserie.', 'Piège : « nouveau » veut dire « nouvellement » et ne change pas. Seul « né » prend un s.'),
+    Z('a12-ani-410', 4, T, 'Chaque matin, les vétérinaires du zoo visitent les', 'nouveau-né', 'nouveau-nés', 'de la nurserie.', 'Piège : « nouveau » veut dire « nouvellement » (nés depuis peu) et ne change pas. Seul « né » prend un s.'),
   ]);
 })();

@@ -155,7 +155,7 @@
 
     // Palier 4 (saisie) : pièges
     D('a11-his-401', 4, T, 'Mes', 'arrière-grand-parent', 'arrière-grands-parents', 'ont découvert la télévision en couleur en 1967.', '« Arrière » est un petit mot qui ne change pas ; « grand » et « parent » prennent un s : arrière-grands-parents.'),
-    D('a11-his-402', 4, T, 'Dans les villages d\'autrefois, on fête le baptême des', 'nouveau-né', 'nouveau-nés', 'par un grand repas.', '« Nouveau » veut dire ici « nouvellement » : il ne change pas. Seul « né » prend un s : des nouveau-nés.'),
+    D('a11-his-402', 4, T, 'Dans les villages d\'autrefois, on fête le baptême des', 'nouveau-né', 'nouveau-nés', 'par un grand repas.', '« Nouveau » veut dire ici « nouvellement » (nés depuis peu) : il ne change pas. Seul « né » prend un s : des nouveau-nés.'),
     D('a11-his-403', 4, T, 'Offerte par la France en 1886, la statue de la Liberté de Bartholdi se dresse non loin des', 'gratte-ciel', 'gratte-ciel', 'de New York.', '« Gratte » vient du verbe « gratter » et il n\'y a qu\'un ciel : rien ne change. On admet aussi gratte-ciels.', { variants: ['gratte-ciels'] }),
     D('a11-his-404', 4, T, 'Au Moyen Âge, les marchands rangent leurs pièces dans des aumônières, les ancêtres de nos', 'porte-monnaie', 'porte-monnaie', '.', '« Porte » vient du verbe « porter » et ne change pas ; « monnaie » reste au singulier. On admet aussi porte-monnaies.', { variants: ['porte-monnaies'] }),
     D('a11-his-405', 4, T, 'Dans leurs chansons, les troubadours célèbrent leurs', 'bien-aimé', 'bien-aimées', ', les dames de leur cœur.', '« Bien » est un adverbe qui ne change jamais ; « aimé » s\'accorde avec « les dames », féminin pluriel : bien-aimées.'),

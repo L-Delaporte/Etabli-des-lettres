@@ -155,7 +155,7 @@
 
     // Palier 4 : saisie, pièges
     W('a11-esp-401', 4, T, 'Les deux', 'arrière-grand-père', 'arrière-grands-pères', 'de Lucas ont vu les premiers pas sur la Lune à la télévision.', '« Arrière » ne change jamais ; « grand » (adjectif) et « père » (nom) prennent un s : arrière-grands-pères.'),
-    W('a11-esp-402', 4, T, 'À la maternité de Kourou, les', 'nouveau-né', 'nouveau-nés', 'reçoivent un doudou en forme de fusée.', 'Ici, « nouveau » veut dire « nouvellement » : c\'est un adverbe, il ne change pas. Seul « né » prend un s.'),
+    W('a11-esp-402', 4, T, 'À la maternité de Kourou, les', 'nouveau-né', 'nouveau-nés', 'reçoivent un doudou en forme de fusée.', 'Ici, « nouveau » veut dire « nouvellement » (nés depuis peu) : c\'est un adverbe, il ne change pas. Seul « né » prend un s.'),
     W('a11-esp-403', 4, T, 'La tour de l\'observatoire a trois', 'œil-de-bœuf', 'œils-de-bœuf', 'pour éclairer l\'escalier.', 'Pour cette petite fenêtre ronde, « œil » devient « œils », et non « yeux » ; « de bœuf » ne change pas.'),
     W('a11-esp-404', 4, T, 'Les visiteurs ont deux', 'laissez-passer', 'laissez-passer', 'pour entrer dans la salle de contrôle.', '« Laissez-passer » est fait de deux verbes : il ne change jamais, même après « deux ».'),
     W('a11-esp-405', 4, T, 'Les', 'va-et-vient', 'va-et-vient', 'des vaisseaux entre la Terre et la station sont de plus en plus nombreux.', '« Va-et-vient » est fait de deux verbes reliés par « et » : il ne change jamais, même après « les ».'),

@@ -155,7 +155,7 @@
 
     // Palier 4 (saisie) : pièges
     D('a11-myt-401', 4, T, 'Gaïa et Ouranos sont les', 'arrière-grand-parent', 'arrière-grands-parents', 'du dieu Apollon.', '« Arrière » est un petit mot qui ne change pas ; « grand » et « parent » prennent un s : arrière-grands-parents.'),
-    D('a11-myt-402', 4, T, 'La déesse Hathor, qui veille sur les mères, accueille avec joie les', 'nouveau-né', 'nouveau-nés', '.', '« Nouveau » veut dire ici « nouvellement » : il ne change pas. Seul « né » prend un s : des nouveau-nés.'),
+    D('a11-myt-402', 4, T, 'La déesse Hathor, qui veille sur les mères, accueille avec joie les', 'nouveau-né', 'nouveau-nés', '.', '« Nouveau » veut dire ici « nouvellement » (nés depuis peu) : il ne change pas. Seul « né » prend un s : des nouveau-nés.'),
     D('a11-myt-403', 4, T, 'À New York, une statue d\'Atlas portant le ciel se dresse au pied des', 'gratte-ciel', 'gratte-ciel', '.', '« Gratte » vient du verbe « gratter » et il n\'y a qu\'un ciel : rien ne change. On admet aussi gratte-ciels.', { variants: ['gratte-ciels'] }),
     D('a11-myt-404', 4, T, 'À Athènes, les boutiques vendent des', 'porte-monnaie', 'porte-monnaie', 'décorés de la chouette d\'Athéna.', '« Porte » vient du verbe « porter » et ne change pas ; « monnaie » reste au singulier. On admet aussi porte-monnaies.', { variants: ['porte-monnaies'] }),
     D('a11-myt-405', 4, T, 'Eurydice et Psyché sont les', 'bien-aimé', 'bien-aimées', 'd\'Orphée et d\'Éros.', '« Bien » est un adverbe qui ne change jamais ; « aimé » s\'accorde avec Eurydice et Psyché, féminin pluriel : bien-aimées.'),

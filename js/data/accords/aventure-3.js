@@ -135,7 +135,7 @@
     Z('a11-ave-310', 3, T, 'Sur les cartes anciennes, on voit des', 'rose des vents', 'roses des vents', 'aux couleurs vives.', 'Seul « rose » prend un s ; « des vents » est déjà au pluriel et ne change pas. On écrit « roses des vents ».'),
     // Palier 4 : saisie, pièges
     Z('a11-ave-401', 4, T, 'Deux', 'arc-en-ciel', 'arcs-en-ciel', 'enjambent la cascade de la jungle.', 'Seul « arc » prend un s : il y a deux arcs, mais un seul ciel. On écrit « arcs-en-ciel ».'),
-    Z('a11-ave-402', 4, T, 'Dans la grotte, les deux ourses veillent sur leurs', 'nouveau-né', 'nouveau-nés', '.', 'Ici, « nouveau » veut dire « nouvellement » et ne change pas. Seul « né » prend un s : des nouveau-nés.'),
+    Z('a11-ave-402', 4, T, 'Dans la grotte, les deux ourses veillent sur leurs', 'nouveau-né', 'nouveau-nés', '.', 'Ici, « nouveau » veut dire « nouvellement » (nés depuis peu) et ne change pas. Seul « né » prend un s : des nouveau-nés.'),
     Z('a11-ave-403', 4, T, 'Au sommet, les grimpeurs posent leurs', 'sac à dos', 'sacs à dos', 'contre un rocher.', 'Seul « sac » prend un s : chacun porte son sac sur son dos. On écrit « sacs à dos ».'),
     Z('a11-ave-404', 4, T, 'Le capitaine du radeau fait des', 'aller-retour', 'allers-retours', 'entre les deux rives.', 'Deux noms : un aller et un retour. Les deux mots prennent un s, des allers-retours.'),
     Z('a11-ave-405', 4, T, 'Les nomades traversent le désert sur des', 'pur-sang', 'pur-sang', 'arabes.', '« Pur-sang » veut dire « cheval de sang pur » : le mot ne change pas, des pur-sang. Depuis 1990, on admet aussi pur-sangs.', { variants: ['pur-sangs'] }),

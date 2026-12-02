@@ -155,7 +155,7 @@
     M('a11-oce-407', 4, T, 'Ce musée expose des', 'chef-d\'œuvre', 'chefs-d\'œuvre', 'de peintres de marine.', 'Seul « chef » prend un s : chaque chef-d\'œuvre est une seule œuvre, donc « œuvre » reste au singulier.'),
     M('a11-oce-408', 4, T, 'Les', 'œil-de-bœuf', 'œils-de-bœuf', 'du phare laissent entrer la lumière.', 'Ces petites fenêtres rondes font « œils », et non « yeux » ; « de bœuf » reste au singulier.'),
     M('a11-oce-409', 4, T, 'Les marins gardent plusieurs', 'porte-bonheur', 'porte-bonheur', 'à bord.', 'Ils portent le bonheur : « porte » est un verbe et rien ne change. Depuis 1990, « porte-bonheurs » est admis.', { variants: ['porte-bonheurs'] }),
-    M('a11-oce-410', 4, T, 'Les', 'nouveau-né', 'nouveau-nés', 'des phoques restent près de leur mère.', 'Ici, « nouveau » veut dire « nouvellement » et ne change pas ; seul « né » prend un s : des nouveau-nés.')
+    M('a11-oce-410', 4, T, 'Les', 'nouveau-né', 'nouveau-nés', 'des phoques restent près de leur mère.', 'Ici, « nouveau » veut dire « nouvellement » (nés depuis peu) et ne change pas ; seul « né » prend un s : des nouveau-nés.')
   ]);
 
   LettresBank.add('acc-12', [
