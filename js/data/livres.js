@@ -485,8 +485,8 @@ window.LETTRES_LIVRES = [
 // Couvertures illustrées (lot 1 du 30/11, toutes à refaire plus tard ou à remplacer par les vraies couvertures).
 // Ces livres n'ont pas d'image : leur couverture générée contenait un faux texte lisible. Ils gardent la couverture dessinée.
 (function () {
-  const SANS_IMAGE = ['botchan', 'charlie-chocolaterie', 'contes-irlande', 'memoires-ane', 'importance-constant',
-    'livre-the', 'histoires-naturelles', 'mariage-figaro', 'contes-grimm'];
+  // (botchan, charlie-chocolaterie, contes-irlande, importance-constant et livre-the ont été refaits dans le lot du 02/12)
+  const SANS_IMAGE = ['memoires-ane', 'histoires-naturelles', 'mariage-figaro', 'contes-grimm'];
   window.LETTRES_LIVRES.forEach(function (b) {
     if (!b.img && SANS_IMAGE.indexOf(b.id) < 0) b.img = 'img/livres/' + b.id;
   });
@@ -574,4 +574,16 @@ window.LETTRES_LIVRES = [
     {"id":"festin-babette","titre":"Le Festin de Babette","auteur":"Karen Blixen","annee":"1950","date":1950,"pays":"Danemark","rayon":"monde","age":16,"niveau":"intermediaire","heures":2,"genres":["amitie","voyages"],"droits":"protege","couleur":8,"emoji":"🍷","pitch":"Dans un village de pêcheurs au fond d'un fjord norvégien, deux vieilles demoiselles accueillent une Française venue de Paris. Des années plus tard, elle leur demande la permission de préparer un dîner."},
     {"id":"messire-thadee","titre":"Messire Thadée","auteur":"Adam Mickiewicz","annee":"1834","date":1834,"pays":"Pologne","rayon":"monde","age":16,"niveau":"ambitieux","heures":12,"genres":["poesie","nature","humour"],"droits":"public","couleur":3,"emoji":"🍂","pitch":"En 1811, dans un manoir de Lituanie, on chasse l'ours, on cueille des champignons, on se querelle pour un vieux château. La grande épopée en vers de la Pologne, pleine de forêts, de festins et de malice."}
   );
+})();
+
+// Couvertures illustrées du lot du 02/12/2026 pour les livres du 01/12 (les autres recevront une vraie couverture ancienne).
+(function () {
+  const AVEC_IMAGE = ['derborence', 'regrets', 'livre-ami', 'voyages-zigzag', 'perrichon', 'contes-tanglewood',
+    'dieux-irlande', 'kojiki', 'saga-erik', 'popol-vuh', 'samguk-yusa', 'legendes-sioux', 'mythes-maoris',
+    'contes-nemcova', 'contes-slovaques', 'contes-italiens', 'restaurant-commandes', 'contes-estoniens', 'spriditis',
+    'contes-bretons', 'contes-grand-mere', 'boite-malachite', 'contes-islandais', 'winnie', 'deux-lotte', 'ronya',
+    'swami', 'lettre-roi', 'soirees-dikanka', 'enfance-tolstoi', 'wang-wei', 'festin-babette', 'messire-thadee'];
+  window.LETTRES_LIVRES.forEach(function (b) {
+    if (!b.img && AVEC_IMAGE.indexOf(b.id) >= 0) b.img = 'img/livres/' + b.id;
+  });
 })();
