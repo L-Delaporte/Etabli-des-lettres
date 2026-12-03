@@ -576,6 +576,53 @@ window.LETTRES_LIVRES = [
   );
 })();
 
+// Lot du 03/12/2026 : 18 livres validés par le propriétaire (Verne, Pagnol, Dumas et Tolkien en tête), même charte.
+(function () {
+  const add = (rayon, list) => list.forEach(b => window.LETTRES_LIVRES.push(Object.assign({ rayon }, b)));
+  add('francais', [
+    { id: 'chateau-mere', titre: 'Le Château de ma mère', auteur: 'Marcel Pagnol', annee: '1957', pays: 'France', age: 11, niveau: 'intermediaire', heures: 4, genres: ['humour', 'nature', 'amitie'], droits: 'protege', couleur: 6, emoji: '🏰',
+      pitch: 'Le petit Marcel retrouve les collines de Provence et s\'y fait un ami pour la vie, Lili des Bellons. Chasse, garrigue et longues marches en famille : la suite de La Gloire de mon père, avec la même lumière.' },
+    { id: 'sans-famille', titre: 'Sans famille', auteur: 'Hector Malot', annee: '1878', pays: 'France', age: 11, niveau: 'intermediaire', heures: 12, genres: ['aventure', 'voyages', 'amitie'], droits: 'public', couleur: 2, emoji: '🎻',
+      pitch: 'Rémi, huit ans, part sur les routes de France avec un vieux musicien ambulant, un singe et trois chiens savants. De ville en ville, il apprend à lire, à jouer de la harpe et à ne jamais baisser les bras. Un grand roman d\'amitié et de courage.' },
+    { id: 'vendredi', titre: 'Vendredi ou la Vie sauvage', auteur: 'Michel Tournier', annee: '1971', pays: 'France', age: 11, niveau: 'facile', heures: 3, genres: ['aventure', 'nature', 'amitie'], droits: 'protege', couleur: 3, emoji: '🏝️',
+      pitch: 'Robinson, naufragé sur une île déserte, s\'efforce d\'y recréer la vie bien rangée qu\'il a laissée en Angleterre. L\'arrivée de Vendredi va tout bousculer. Une robinsonnade joyeuse où c\'est le « sauvage » qui donne des leçons.' },
+    { id: 'michel-strogoff', titre: 'Michel Strogoff', auteur: 'Jules Verne', annee: '1876', pays: 'France', age: 12, niveau: 'intermediaire', heures: 10, genres: ['aventure', 'voyages'], droits: 'public', couleur: 5, emoji: '🗺️',
+      pitch: 'Courrier du tsar, Michel Strogoff doit porter un message secret de Moscou jusqu\'au fond de la Sibérie, à travers steppes, fleuves et forêts. Un voyage de plusieurs milliers de kilomètres, l\'un des Verne les plus palpitants.' },
+    { id: 'chantefables', titre: 'Chantefables et Chantefleurs', auteur: 'Robert Desnos', annee: '1944', pays: 'France', age: 8, niveau: 'facile', heures: 1, genres: ['poesie', 'humour', 'nature'], droits: 'protege', couleur: 8, emoji: '🐜',
+      pitch: 'Une fourmi géante, un pélican, un brochet, des fleurs qui parlent : de petits poèmes à dire et à chanter, pleins de jeux de mots et de fantaisie. La poésie la plus joyeuse qui soit.' },
+    { id: 'souvenirs-entomologiques', titre: 'Souvenirs entomologiques', auteur: 'Jean-Henri Fabre', annee: '1879-1907', date: 1879, pays: 'France', age: 13, niveau: 'intermediaire', heures: 6, genres: ['sciences', 'nature'], droits: 'public', couleur: 4, emoji: '🪲',
+      pitch: 'Dans son jardin de Provence, un savant observe pendant des heures le scarabée sacré, la mante religieuse ou la cigale, et raconte ce qu\'il voit comme une aventure. La science des insectes, écrite comme un roman.' },
+    { id: 'monte-cristo', titre: 'Le Comte de Monte-Cristo', auteur: 'Alexandre Dumas', annee: '1844', pays: 'France', age: 14, niveau: 'ambitieux', heures: 30, genres: ['aventure', 'mystere'], droits: 'public', couleur: 1, emoji: '💎',
+      pitch: 'Le jeune marin Edmond Dantès est enfermé à tort au château d\'If, au large de Marseille. Un vieux prisonnier va lui ouvrir l\'esprit et lui confier un secret. Amitié, injustice, évasion et trésor : l\'un des plus grands romans d\'aventure jamais écrits.' }
+  ]);
+  add('monde', [
+    { id: 'tom-sawyer', titre: 'Les Aventures de Tom Sawyer', auteur: 'Mark Twain', annee: '1876', pays: 'États-Unis', age: 11, niveau: 'intermediaire', heures: 6, genres: ['aventure', 'humour', 'amitie'], droits: 'public', couleur: 7, emoji: '🛶',
+      pitch: 'Tom Sawyer préfère l\'école buissonnière, les radeaux et les jeux de pirates aux leçons de sa tante Polly. Avec son ami Huckleberry Finn, il passe un été d\'aventures au bord du Mississippi. Drôle, malicieux et plein de soleil.' },
+    { id: 'matilda', titre: 'Matilda', auteur: 'Roald Dahl', annee: '1988', pays: 'Pays de Galles', age: 9, niveau: 'facile', heures: 3, genres: ['humour', 'imaginaire'], droits: 'protege', couleur: 5, emoji: '📚',
+      pitch: 'Matilda lit des livres entiers à quatre ans, mais ses parents ne s\'en aperçoivent même pas. À l\'école, elle trouve une institutrice qui la comprend et découvre un don étonnant. Un hommage drôle et tendre à la lecture.' },
+    { id: 'bon-gros-geant', titre: 'Le Bon Gros Géant', auteur: 'Roald Dahl', annee: '1982', pays: 'Pays de Galles', age: 9, niveau: 'facile', heures: 3, genres: ['imaginaire', 'humour', 'amitie'], droits: 'protege', couleur: 2, emoji: '🌙',
+      pitch: 'Une nuit, la petite Sophie est emportée par un géant. Mais celui-ci est doux, végétarien et souffle de beaux rêves dans les chambres des enfants. Une amitié improbable et une langue inventée irrésistible.' },
+    { id: 'charlotte', titre: 'Le Petit Monde de Charlotte', auteur: 'E. B. White', annee: '1952', pays: 'États-Unis', age: 9, niveau: 'facile', heures: 3, genres: ['nature', 'amitie'], droits: 'protege', couleur: 3, emoji: '🕸️',
+      pitch: 'Dans une ferme américaine, Wilbur le petit cochon se lie d\'amitié avec Charlotte, une araignée très savante qui tisse sa toile au-dessus de lui. Un classique sur l\'amitié, la ferme et le fil des saisons.' },
+    { id: 'black-beauty', titre: 'Black Beauty', auteur: 'Anna Sewell', annee: '1877', pays: 'Angleterre', age: 10, niveau: 'intermediaire', heures: 5, genres: ['nature', 'amitie'], droits: 'public', couleur: 8, emoji: '🐎',
+      pitch: 'Un beau cheval noir raconte lui-même sa vie dans l\'Angleterre du XIXe siècle, de la prairie de son enfance aux rues de Londres. Un roman qui a appris à des générations de lecteurs à respecter les animaux.' },
+    { id: 'petite-princesse', titre: 'La Petite Princesse', auteur: 'Frances Hodgson Burnett', annee: '1905', pays: 'Angleterre', age: 10, niveau: 'intermediaire', heures: 5, genres: ['amitie', 'imaginaire'], droits: 'public', couleur: 6, emoji: '👑',
+      pitch: 'Sara Crewe arrive des Indes dans un pensionnat de Londres. Elle a une imagination sans limites et se promet de rester une princesse dans son cœur, quoi qu\'il arrive. Par l\'autrice du Jardin secret.' },
+    { id: 'marcovaldo', titre: 'Marcovaldo ou les Saisons en ville', auteur: 'Italo Calvino', annee: '1963', pays: 'Italie', age: 11, niveau: 'facile', heures: 3, genres: ['humour', 'nature', 'poesie'], droits: 'protege', couleur: 4, emoji: '🍄',
+      pitch: 'Marcovaldo, ouvrier dans une grande ville italienne, guette la nature partout : des champignons près d\'un arrêt de tram, un lapin, la neige. Vingt petites histoires drôles et poétiques, au fil des saisons.' },
+    { id: 'platero', titre: 'Platero et moi', auteur: 'Juan Ramón Jiménez', annee: '1914', pays: 'Espagne', age: 12, niveau: 'intermediaire', heures: 3, genres: ['poesie', 'nature'], droits: 'protege', couleur: 7, emoji: '🌼',
+      pitch: 'Dans un village blanc d\'Andalousie, un poète se promène avec Platero, son petit âne doux comme du coton. De courts chapitres en prose poétique, pleins de lumière, de fleurs et de tendresse.' },
+    { id: 'train-voie-lactee', titre: 'Train de nuit dans la Voie lactée', auteur: 'Kenji Miyazawa', annee: '1934', pays: 'Japon', age: 12, niveau: 'intermediaire', heures: 2, genres: ['imaginaire', 'poesie', 'amitie'], droits: 'public', couleur: 1, emoji: '🚂',
+      pitch: 'Le soir de la fête des étoiles, le jeune Giovanni monte avec son ami Campanella dans un train qui file à travers la Voie lactée. Un voyage onirique entre gares de cristal et champs d\'étoiles, par l\'auteur du Restaurant aux nombreuses commandes.' },
+    { id: 'seigneur-anneaux', titre: 'Le Seigneur des anneaux', auteur: 'J. R. R. Tolkien', annee: '1954-1955', date: 1954, pays: 'Angleterre', age: 13, niveau: 'ambitieux', heures: 40, genres: ['imaginaire', 'aventure', 'amitie'], droits: 'protege', couleur: 5, emoji: '🗡️',
+      pitch: 'Le hobbit Frodon hérite de l\'anneau magique que Bilbon avait rapporté de son voyage. Avec ses amis de la Comté, il quitte sa maison pour un long voyage à travers la Terre du Milieu. La grande épopée qui fait suite au Hobbit.' }
+  ]);
+  add('contes', [
+    { id: 'petit-cheval-bossu', titre: 'Le Petit Cheval bossu', auteur: 'Piotr Erchov', annee: '1834', pays: 'Russie', age: 10, niveau: 'facile', heures: 2, genres: ['contes', 'poesie', 'humour'], droits: 'public', couleur: 2, emoji: '🐴',
+      pitch: 'Ivan, le cadet qu\'on prend pour un nigaud, capture une jument magique qui lui donne un petit cheval bossu aux grandes oreilles. Ce compagnon malin l\'aide à accomplir les missions impossibles du tsar. Un conte russe en vers, plein d\'entrain.' }
+  ]);
+})();
+
 // Couvertures illustrées du lot du 02/12/2026 pour les livres du 01/12 (les autres recevront une vraie couverture ancienne).
 (function () {
   const AVEC_IMAGE = ['derborence', 'regrets', 'livre-ami', 'voyages-zigzag', 'perrichon', 'contes-tanglewood',
