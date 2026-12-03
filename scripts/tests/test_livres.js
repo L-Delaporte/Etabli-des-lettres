@@ -89,6 +89,31 @@ L.filter(b => b.fiche).forEach(b => {
   });
 }
 
+// Pages d'auteur : une par auteur connu, avec tous ses livres du catalogue et des liens valides
+{
+  const B = W.LettresBank;
+  const parNom = {};
+  L.filter(b => !/^Auteurs? anonymes?$/.test(b.auteur)).forEach(b => (parNom[B.auteurId(b.auteur)] = parNom[B.auteurId(b.auteur)] || []).push(b));
+  Object.keys(B.auteurs).forEach(id => check(parNom[id], `auteur ${id} : aucun livre au catalogue`));
+  Object.entries(parNom).forEach(([id, livres]) => {
+    const a = B.auteurs[id];
+    check(a, `auteur ${id} : page manquante (js/data/auteurs/${id}.js)`);
+    check(str(a.nom, 2, 80) && str(a.dates, 4, 60) && str(a.pays, 2, 40), `auteur ${id} : nom, dates, pays`);
+    const bio = a.bio.join(' ');
+    check(a.bio.length >= 1 && a.bio.length <= 4 && bio.length >= 250 && bio.length <= 1100, `auteur ${id} : biographie (${bio.length} caractères)`);
+    check(typeof a.complet === 'boolean', `auteur ${id} : complet`);
+    a.livres.forEach(l => {
+      check(Array.isArray(l) && str(l[0], 1, 90) && str(l[1], 1, 30), `auteur ${id} : titre et année (${l})`);
+      if (l[2] !== undefined) check(livres.some(b => b.id === l[2] && b.annee === l[1]), `auteur ${id} : ${l[2]} n'est pas son livre, ou l'année diffère du catalogue`);
+    });
+    livres.forEach(b => check(a.livres.filter(l => l[2] === b.id).length === 1, `auteur ${id} : ${b.id} doit apparaître une fois`));
+    check(new Set(a.livres.map(l => l[0])).size === a.livres.length, `auteur ${id} : titre en double`);
+    const pic = fs.existsSync(path.join(ROOT, 'img', 'auteurs', id + '.webp'));
+    check(pic === !!a.photo, `auteur ${id} : portrait et crédit vont ensemble`);
+    if (a.photo) check(str(a.photo.texte, 5, 260) && /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/.test(a.photo.lien), `auteur ${id} : crédit`);
+  });
+}
+
 // Étagère : un fichier importé fabriqué est nettoyé
 {
   S.reset();

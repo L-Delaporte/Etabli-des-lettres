@@ -43,6 +43,11 @@ function loadSite() {
     const src = (ctx.LETTRES_FICHES || {})[f.slice(0, -3)];
     if (src) ctx.LettresBank._loaded[src] = Promise.resolve();
   }
+  const auteurDir = path.join(ROOT, 'js', 'data', 'auteurs');
+  for (const f of fs.existsSync(auteurDir) ? fs.readdirSync(auteurDir).filter(x => x.endsWith('.js')).sort() : []) {
+    const rel = `js/data/auteurs/${f}`;
+    vm.runInContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel });
+  }
   return ctx;
 }
 

@@ -132,6 +132,25 @@ window.LettresBank = {
       .filter(b => b && !b.fiche && this.ficheSrc(b.id)).map(b => ({ src: this.ficheSrc(b.id) }));
     return files.length ? this.loadFiles(files).catch(() => {}) : Promise.resolve();
   },
+  /**
+   * Fiche d'un auteur, dans son propre fichier js/data/auteurs/<identifiant>.js, chargé à l'ouverture de sa page.
+   * L'identifiant se déduit du nom affiché dans le catalogue (« Jules Verne » → jules-verne).
+   */
+  auteurs: {},
+  auteurId(nom) {
+    return nom.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/œ/gi, 'oe').replace(/ø/gi, 'o').replace(/ł/gi, 'l')
+      .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  },
+  auteur(id, data) {
+    this.auteurs[id] = data;
+  },
+  auteurSrc(id) {
+    const all = window.LETTRES_AUTEURS || {};
+    return Object.prototype.hasOwnProperty.call(all, id) ? all[id] : null;
+  },
+  loadAuteur(id) {
+    return this.loadFiles([{ src: this.auteurSrc(id) }]);
+  },
   add(terreId, items) {
     (window.LETTRES_BANK[terreId] = window.LETTRES_BANK[terreId] || []).push(...items);
   }

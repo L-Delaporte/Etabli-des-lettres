@@ -1108,12 +1108,20 @@
       b.img ? h('span', { class: 'bc-sp' }) : h('span', { class: 'bc-e', text: b.emoji || '📖' }),
       h('span', { class: 'bc-t', text: b.titre }));
   }
+  /** Nom d'un auteur : lien vers sa page quand elle existe (les auteurs anonymes n'en ont pas). */
+  function auteurLink(nom, attrs) {
+    const id = window.LettresBank.auteurId(nom);
+    return window.LettresBank.auteurSrc(id)
+      ? h('a', { ...attrs, class: `auteur-link ${(attrs && attrs.class) || ''}`.trim(), href: `#/auteur/${id}`, text: nom })
+      : h('span', { class: attrs && attrs.class, text: nom });
+  }
+  // Toute la vignette mène au livre (lien du titre étendu en CSS), sauf le nom de l'auteur, qui mène à sa page
   function bookTile(b, extra) {
     const mine = S.load().livres[b.id];
-    return h('a', { class: 'book-tile', href: `#/livre/${b.id}` },
+    return h('div', { class: 'book-tile' },
       bookCover(b),
-      h('div', { class: 'bt-t', text: b.titre }),
-      h('div', { class: 'bt-a', text: b.auteur }),
+      h('a', { class: 'bt-t card-link', href: `#/livre/${b.id}`, text: b.titre }),
+      auteurLink(b.auteur, { class: 'bt-a' }),
       extra || (mine ? h('div', { class: 'bt-s', text: STATUTS[mine.statut] }) : h('div', { class: 'bt-s muted', text: `dès ${b.age} ans` })));
   }
   function setLivre(id, fn) {
@@ -1179,6 +1187,40 @@
       grid);
   }
 
+  /** Page d'un auteur : portrait, courte biographie, livres et années de parution. */
+  function renderAuteur(id) {
+    const a = window.LettresBank.auteurs[id];
+    if (!a) {
+      const here = location.hash;
+      setScreen('livres', h('div', { class: 'card empty', role: 'status', text: 'Chargement de la page de l\'auteur…' }));
+      window.LettresBank.loadAuteur(id).then(() => { if (location.hash === here && window.LettresBank.auteurs[id]) renderAuteur(id); },
+        () => { if (location.hash === here) setScreen('livres', h('div', { class: 'card empty' }, 'Impossible de charger cette page. Vérifie ta connexion, puis ', h('a', { href: here, text: 'réessaie', onclick: e => { e.preventDefault(); renderAuteur(id); } }), '.')); });
+      return;
+    }
+    const pic = `auteurs/${id}.webp`;
+    const hasPic = !!(window.LETTRES_IMG_V || {})[pic];
+    setScreen('livres',
+      livreRetour ? h('p', { class: 'livre-retour' }, h('a', { class: 'btn sm', href: livreRetour, text: '↩ Reprendre mon exercice' })) : null,
+      h('div', { class: 'auteur-head' },
+        hasPic ? h('img', { class: 'auteur-pic', src: `img/${pic}`, alt: `Portrait : ${a.nom}`, width: '400', height: '480' })
+          : h('div', { class: 'auteur-pic none', 'aria-hidden': 'true', text: '✒️' }),
+        h('div', {},
+          h('div', { class: 'eyebrow', text: 'Portrait' }),
+          h('h1', { class: 'work-title', text: a.nom }),
+          h('p', { class: 'work-author', text: [a.dates, a.pays].filter(Boolean).join(' · ') }),
+          ...a.bio.map(p => h('p', { text: p })),
+          hasPic && a.photo ? h('p', { class: 'small muted couv-credit' }, `Image : ${a.photo.texte} · `,
+            h('a', { href: a.photo.lien, target: '_blank', rel: 'noopener noreferrer', text: 'Wikimedia Commons' })) : null)),
+      h('section', { class: 'card mt' },
+        h('h2', { text: a.complet ? 'Ses livres' : 'Ses principaux livres' }),
+        h('ul', { class: 'auteur-livres' }, a.livres.map(([titre, annee, livre]) => {
+          const b = livre && livreById(livre);
+          return h('li', { class: b ? 'on' : null }, h('span', { class: 'al-an', text: annee }),
+            b ? h('a', { class: 'card-link', href: `#/livre/${b.id}` }, h('b', { text: titre }), h('span', { class: 'small', text: ' 📖 sur le site' })) : h('span', { text: titre }));
+        }))),
+      h('p', { class: 'center mt' }, h('a', { class: 'small', href: '#/livres', text: '← Toute la librairie' })));
+  }
+
   function renderLivre(id, tried) {
     const b = livreById(id);
     // Fiche dans son propre fichier : on la charge, puis on affiche (sans elle si le chargement échoue, hors ligne)
@@ -1203,7 +1245,7 @@
       h('div', {},
         h('div', { class: 'eyebrow', text: b.genres.map(g => (genreOf(g) || {}).label).filter(Boolean).join(' · ') }),
         h('h1', { class: 'work-title', text: b.titre }),
-        h('p', { class: 'work-author', text: `${b.auteur} · ${b.pays}` }),
+        h('p', { class: 'work-author' }, auteurLink(b.auteur), ` · ${b.pays}`),
         h('p', { class: 'lead', text: b.pitch }),
         h('div', { class: 'facts' },
           h('div', { class: 'fact' }, h('small', { text: 'Âge' }), h('b', { text: `dès ${b.age} ans` })),
@@ -1289,8 +1331,8 @@
     return h('div', { class: 'reco-col' }, h('h3', { text: title }), (list || []).map(r => {
       const o = livreById(r.id);
       if (!o) return null;
-      return h('a', { class: 'reco', href: `#/livre/${o.id}` }, bookCover(o),
-        h('div', {}, h('b', { text: `${o.titre} · ${o.auteur}` }), h('span', { text: r.pourquoi })));
+      return h('div', { class: 'reco' }, bookCover(o),
+        h('div', {}, h('b', {}, h('a', { class: 'card-link', href: `#/livre/${o.id}`, text: o.titre }), ' · ', auteurLink(o.auteur)), h('span', { text: r.pourquoi })));
     }));
   }
 
@@ -1364,7 +1406,7 @@
         h('div', {},
           h('div', { class: 'eyebrow', text: 'Un livre de la librairie' }),
           h('h2', { text: b.titre }),
-          h('p', { class: 'work-author', text: `${b.auteur} · ${b.pays} · ${b.annee}` }),
+          h('p', { class: 'work-author' }, auteurLink(b.auteur, { onclick: () => { livreRetour = location.hash; close(); } }), ` · ${b.pays} · ${b.annee}`),
           h('p', { class: 'lp-facts small muted', text: `Dès ${b.age} ans · ${niveauLabel(b.niveau)} · ≈ ${b.heures} h de lecture` }))),
       h('p', { class: 'lead', text: b.pitch }),
       more,
@@ -1409,7 +1451,8 @@
     if (!c) return null;
     return h('div', { class: `author-card cov-${b.couleur || 1}` },
       h('div', { class: 'ac-top', text: romain(siecle(b)) }),
-      h('div', { class: 'ac-nm', text: c.nom }),
+      h('div', { class: 'ac-nm' }, window.LettresBank.auteurSrc(window.LettresBank.auteurId(b.auteur))
+        ? h('a', { href: `#/auteur/${window.LettresBank.auteurId(b.auteur)}`, text: c.nom }) : c.nom),
       h('div', { class: 'ac-dt', text: c.dates }),
       h('p', { class: 'ac-ft', text: c.fait }));
   }
@@ -1486,7 +1529,7 @@
       h('h2', { class: 'mt', text: 'Ma frise des siècles' }),
       h('div', { class: 'timeline' }, centuries.map(c => {
         const auteurs = [...new Set(lus.filter(b => siecle(b) === c).map(b => b.auteur))];
-        return h('div', { class: 'cent' + (auteurs.length ? ' has' : '') }, h('b', { text: romain(c) }), auteurs.length ? auteurs.join(', ') : 'à découvrir');
+        return h('div', { class: 'cent' + (auteurs.length ? ' has' : '') }, h('b', { text: romain(c) }), auteurs.length ? auteurs.flatMap((a, i) => [i ? ', ' : null, auteurLink(a)]) : 'à découvrir');
       })),
       h('h2', { class: 'mt', text: 'Mes badges de lecteur' }),
       h('div', { class: 'badges' }, readerBadges(lus, cartes.length)),
@@ -1521,7 +1564,7 @@
     const parts = (location.hash.replace(/^#\/?/, '') || '').split('/');
     const [name, arg] = parts;
     const st = E.state;
-    if (name !== 'livre') livreRetour = null;
+    if (name !== 'livre' && name !== 'auteur') livreRetour = null;
     if (name !== 'dictee') releaseAudio();
     // Les phrases d'une terre (ou d'une route, pour une quête) se chargent à la demande
     const need = ['terre', 'test', 'gardien'].includes(name) ? E.missingFor([arg])
@@ -1582,6 +1625,9 @@
     else if (name === 'livre') {
       if (!livreById(arg)) { location.hash = '#/livres'; return; }
       renderLivre(arg);
+    } else if (name === 'auteur') {
+      if (!window.LettresBank.auteurSrc(arg)) { location.hash = '#/livres'; return; }
+      renderAuteur(arg);
     } else if (name === 'etagere') renderEtagere();
     else if (name === 'astuces') renderAstuces();
     else if (name === 'carnet') renderCarnet();

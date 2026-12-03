@@ -45,9 +45,18 @@
 .lib-top > div:first-child { flex: 1 1 420px; min-width: 0; }
 .lib-top h1 { font-size: 2.2rem; }
 .book-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 22px 18px; }
-.book-tile { display: flex; flex-direction: column; gap: 4px; color: inherit; text-decoration: none; min-width: 0; }
+.book-tile { position: relative; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+/* Le lien du titre couvre toute la carte ; le nom de l'auteur reste cliquable par-dessus */
+.card-link { color: inherit; text-decoration: none; }
+.card-link::after { content: ""; position: absolute; inset: 0; z-index: 2; border-radius: inherit; }
+.card-link:focus-visible { outline: none; }
+.card-link:focus-visible::after { outline: 3px solid var(--accent); outline-offset: 2px; }
+.auteur-link { position: relative; z-index: 3; color: inherit; text-decoration: none; }
+.auteur-link:hover, .auteur-link:focus-visible { text-decoration: underline; }
+.book-tile .bt-a { align-self: flex-start; padding: 2px 0; }
+.book-tile a.bt-a { text-decoration: underline dotted; text-underline-offset: 3px; }
 .book-tile .book-cover { transition: transform .15s; }
-.book-tile:hover .book-cover, .book-tile:focus-visible .book-cover { transform: translateY(-3px); }
+.book-tile:hover .book-cover, .book-tile:focus-within .book-cover { transform: translateY(-3px); }
 .book-tile .bt-t { font: 600 1rem/1.2 var(--serif); margin-top: 6px; overflow-wrap: break-word; hyphens: auto; }
 .book-cover .bc-t { hyphens: auto; }
 .book-tile .bt-a { font-size: .82rem; color: var(--muted); }
@@ -90,14 +99,14 @@
 .passage-quote .pq { font: italic 600 1.35rem var(--serif); margin: 0 0 4px; }
 .recos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .reco-col h3 { display: flex; align-items: center; gap: 8px; }
-.reco { display: flex; gap: 12px; align-items: flex-start; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px; margin-bottom: 10px; color: inherit; text-decoration: none; }
+.reco { position: relative; display: flex; gap: 12px; align-items: flex-start; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px; margin-bottom: 10px; color: inherit; text-decoration: none; }
 .reco:hover { border-color: var(--ink); }
 .reco .book-cover { flex: none; width: 52px; padding: 4px 4px 4px 8px; }
 .reco .book-cover .bc-a, .reco .book-cover .bc-t { display: none; }
 .reco .book-cover .bc-e { font-size: 1.3rem; margin: auto; }
 .reco .book-cover::before { width: 4px; }
 .reco b { display: block; font-family: var(--serif); font-weight: 600; }
-.reco span { font-size: .88rem; color: var(--muted); }
+.reco div > span { font-size: .88rem; color: var(--muted); }
 .quiz { border-top: 1px solid var(--line); padding-top: 18px; }
 .quiz-q p { font-weight: 600; margin-bottom: 8px; }
 .quiz-choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-bottom: 14px; }
@@ -187,3 +196,20 @@
 .livre-pop .lp-more p { margin: 0; }
 .livre-pop .ex-actions { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 10px; }
 @media (max-width: 520px) { .livre-pop .lp-head .book-cover { width: 72px; } }
+
+/* Page d'un auteur */
+.work-author .auteur-link { text-decoration: underline; text-underline-offset: 3px; }
+.author-card .ac-nm a { color: inherit; }
+.auteur-head { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 32px; align-items: start; margin-top: 26px; }
+.auteur-pic { width: 100%; height: auto; aspect-ratio: 5 / 6; object-fit: cover; border-radius: 14px; box-shadow: var(--cover-shadow); }
+.auteur-pic.none { display: grid; place-items: center; font-size: 4rem; background: var(--gold-soft); box-shadow: none; }
+.auteur-livres { list-style: none; padding: 0; margin: 0; }
+.auteur-livres li { position: relative; display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 12px; padding: 9px 6px; border-bottom: 1px solid var(--line); }
+.auteur-livres li:last-child { border-bottom: 0; }
+.auteur-livres li.on:hover { background: var(--gold-soft); }
+.auteur-livres .small { white-space: nowrap; }
+.auteur-livres .al-an { color: var(--muted); font-variant-numeric: tabular-nums; }
+@media (max-width: 820px) {
+  .auteur-head { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .auteur-pic { width: 160px; }
+}

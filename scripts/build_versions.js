@@ -48,10 +48,15 @@ const lazyFiles = LAZY_DIRS.flatMap(d => {
   // Fiches complètes des livres : un fichier par livre, chargé à l'ouverture du livre
   const ficheDir = path.join(ROOT, 'js', 'data', 'fiches');
   const fiches = fs.existsSync(ficheDir) ? fs.readdirSync(ficheDir).filter(f => f.endsWith('.js')).sort() : [];
+  // Fiches des auteurs : un fichier par auteur, chargé à l'ouverture de sa page
+  const auteurDir = path.join(ROOT, 'js', 'data', 'auteurs');
+  const auteurs = fs.existsSync(auteurDir) ? fs.readdirSync(auteurDir).filter(f => f.endsWith('.js')).sort() : [];
   const manifest = '/** Généré par scripts/build_versions.js : ne pas éditer. Fichiers de phrases chargés à la demande. */\n' +
     'window.LETTRES_FILES = [\n' + entries.map(e => `  ${JSON.stringify(e)}`).join(',\n') + '\n];\n' +
     '/** Fiches complètes des livres, chargées à l\'ouverture du livre. */\n' +
-    'window.LETTRES_FICHES = {\n' + fiches.map(f => `  ${JSON.stringify(f.slice(0, -3))}: ${JSON.stringify(`js/data/fiches/${f}?v=${hash(`js/data/fiches/${f}`)}`)}`).join(',\n') + '\n};\n';
+    'window.LETTRES_FICHES = {\n' + fiches.map(f => `  ${JSON.stringify(f.slice(0, -3))}: ${JSON.stringify(`js/data/fiches/${f}?v=${hash(`js/data/fiches/${f}`)}`)}`).join(',\n') + '\n};\n' +
+    '/** Fiches des auteurs, chargées à l\'ouverture de leur page. */\n' +
+    'window.LETTRES_AUTEURS = {\n' + auteurs.map(f => `  ${JSON.stringify(f.slice(0, -3))}: ${JSON.stringify(`js/data/auteurs/${f}?v=${hash(`js/data/auteurs/${f}`)}`)}`).join(',\n') + '\n};\n';
   const mPath = path.join(ROOT, 'js', 'data', 'manifest.js');
   if (!fs.existsSync(mPath) || fs.readFileSync(mPath, 'utf8') !== manifest) {
     outdated.push('js/data/manifest.js');

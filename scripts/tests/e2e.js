@@ -370,6 +370,23 @@ const nextQ = `document.querySelector('.ex-actions .btn').click(), true`;
     await sleep(1200);
   });
 
+  await step('Pages d\'auteur : lien depuis un livre et depuis une vignette, livres cliquables', async () => {
+    await ev(`location.hash = '#/livre/vingt-mille-lieues'`);
+    await waitFor('!!document.querySelector(".work-author .auteur-link")');
+    await ev(`document.querySelector('.work-author .auteur-link').click(), true`);
+    await waitFor('location.hash === "#/auteur/jules-verne" && document.querySelectorAll(".auteur-livres li").length >= 10');
+    await shot('10-auteur');
+    await ev(`document.querySelector('.auteur-livres a[href="#/livre/tour-du-monde"]').click(), true`);
+    await waitFor('location.hash === "#/livre/tour-du-monde" && !!document.querySelector(".work-title")');
+    // Vignette : le clic sur la couverture ouvre le livre, le clic sur le nom ouvre l'auteur
+    await ev(`location.hash = '#/livres'`);
+    await waitFor('!!document.querySelector(".book-list .book-tile")');
+    const cibles = await ev(`(() => { const t = document.querySelector('.book-list .book-tile'); t.scrollIntoView({ block: 'center', behavior: 'instant' });
+      const at = e => { const r = e.getBoundingClientRect(); const x = document.elementFromPoint(r.left + Math.min(12, r.width / 2), r.top + r.height / 2); return (x.closest('a') || x).getAttribute('href') || ''; };
+      return [at(t.querySelector('.book-cover')), at(t.querySelector('.bt-a'))]; })()`);
+    if (!/^#\/livre\//.test(cibles[0]) || !/^#\/auteur\//.test(cibles[1])) throw new Error('zones cliquables : ' + cibles);
+  });
+
   await step('Mobile (390 px) et sombre : pas de débordement, barre d\'onglets en bas', async () => {
     await send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-color-scheme', value: 'dark' }] });
     // Rien ne sort de l'écran ni de sa carte (ex. : un mot long dans un bouton de réponse)
@@ -378,7 +395,7 @@ const nextQ = `document.querySelector('.ex-actions .btn').click(), true`;
       const c = e.parentElement && e.parentElement.closest('.card'); return !!c && r.right > c.getBoundingClientRect().right + 1;
     }).slice(0, 3).map(e => e.tagName + '.' + e.className + ' « ' + e.textContent.trim().slice(0, 30) + ' »'); })()`;
     await ev(`LettresStorage.update(d => { d.routes.vocabulaire = Math.max(d.routes.vocabulaire || 0, 400); return d; }), true`);
-    for (const r of ['#/', '#/rayon/homophones', '#/terre/homo-1', '#/terre/voc-2', '#/carnet', '#/astuces', '#/reglages', '#/livres', '#/livre/vingt-mille-lieues', '#/etagere']) {
+    for (const r of ['#/', '#/rayon/homophones', '#/terre/homo-1', '#/terre/voc-2', '#/carnet', '#/astuces', '#/reglages', '#/livres', '#/livre/vingt-mille-lieues', '#/auteur/jules-verne', '#/etagere']) {
       await send('Emulation.setDeviceMetricsOverride', { width: 390, height: 844, deviceScaleFactor: 1, mobile: true });
       await ev(`location.hash = '${r}'`); await sleep(r.startsWith('#/terre') ? 1500 : 300);
       const w = await ev('document.documentElement.scrollWidth');
