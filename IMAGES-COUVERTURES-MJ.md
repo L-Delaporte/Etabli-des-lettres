@@ -1,6 +1,6 @@
 # Couvertures Midjourney : un prompt par livre
 
-270 couvertures, toutes dans le style de l'essai du 03/12/2026. Le site pose lui-même l'auteur (en haut) et le titre (en bas) sur l'image : **aucun texte dans l'image**.
+269 couvertures, toutes dans le style de l'essai du 03/12/2026. Le site pose lui-même l'auteur (en haut) et le titre (en bas) sur l'image : **aucun texte dans l'image**.
 
 **Mode d'emploi**
 1. Copie un prompt tel quel dans Midjourney (il contient déjà le style, le format 2:3 et la référence de style).
@@ -8,7 +8,7 @@
 3. Laisse les images dans **Téléchargements** et préviens-moi quand un lot est prêt : je les convertis (400 × 600 et miniature), je les range et je les branche sur le site. Tu peux avancer par lots, dans n'importe quel ordre.
 4. Si une variante contient du texte, des lettres ou un personnage qui ressemble trop à une adaptation connue, relance avec 🔄 ou demande-moi une autre scène.
 
-## Littérature française (86)
+## Littérature française (85)
 
 **1. Vingt mille lieues sous les mers** (Jules Verne)
 
@@ -484,43 +484,37 @@ Corked glass bottle with a rolled paper inside drifting on sunlit waves, an eleg
 Riveted Victorian projectile capsule with round portholes floating above the cratered surface of the Moon, three small faces looking out in wonder, a blue Earth far away, calm starry sky above, pale lunar plain below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
 ```
 
-**80. L'École des Robinsons** (Jules Verne)
-
-```
-Elegant dancing master in a worn tailcoat and a young man building a hut inside a giant hollow sequoia tree, tropical beach nearby, parrots watching, calm bright sky above, smooth sand below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
-```
-
-**81. Le Temps des secrets** (Marcel Pagnol)
+**80. Le Temps des secrets** (Marcel Pagnol)
 
 ```
 Provence hillside in high summer, a boy in short trousers carrying a wooden sword bowing to a proud little girl on a stone wall, cicadas, thyme and pine trees, calm blue sky above, golden grass below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
 ```
 
-**82. Vingt Ans après** (Alexandre Dumas)
+**81. Vingt Ans après** (Alexandre Dumas)
 
 ```
 Four older musketeers with grey in their beards meeting on horseback at a Paris square at dawn, blue and crimson cloaks, hats raised in greeting, calm rosy sky above, quiet cobblestones below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
 ```
 
-**83. La Tulipe noire** (Alexandre Dumas)
+**82. La Tulipe noire** (Alexandre Dumas)
 
 ```
 Single deep purple-black tulip in a blue and white Delft pot on a stone windowsill, Dutch windmills and canals beyond, soft morning light, calm cloudy sky above, plain stone ledge below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
 ```
 
-**84. Les Vacances du petit Nicolas** (René Goscinny et Jean-Jacques Sempé)
+**83. Les Vacances du petit Nicolas** (René Goscinny et Jean-Jacques Sempé)
 
 ```
 Cheerful group of French schoolboys in 1960s swimsuits running across a wide beach with a bucket, a ball and a shrimp net, striped beach tents, calm blue sky above, smooth sand below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
 ```
 
-**85. L'Avare** (Molière)
+**84. L'Avare** (Molière)
 
 ```
 Thin old man in a black seventeenth-century coat hugging a small wooden chest of gold coins in a candlelit garden, peering over his shoulder, theatre curtain at the side, calm dark sky above, bare ground below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
 ```
 
-**86. L'Aiguille creuse** (Maurice Leblanc)
+**85. L'Aiguille creuse** (Maurice Leblanc)
 
 ```
 Tall white needle-shaped sea rock beside chalk cliffs at sunset, a gentleman in a top hat and cape looking at it from the cliff path, a small sailing boat, calm golden sky above, quiet sea below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border

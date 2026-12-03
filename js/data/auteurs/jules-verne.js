@@ -27,7 +27,7 @@ LettresBank.auteur('jules-verne', {
     ['Un capitaine de quinze ans', '1878'],
     ['Les Cinq Cents Millions de la Bégum', '1879'],
     ['Les Tribulations d\'un Chinois en Chine', '1879'],
-    ['L\'École des Robinsons', '1882', 'ecole-robinsons'],
+    ['L\'École des Robinsons', '1882'],
     ['Le Rayon vert', '1882', 'rayon-vert'],
     ['Mathias Sandorf', '1885'],
     ['Robur le Conquérant', '1886'],

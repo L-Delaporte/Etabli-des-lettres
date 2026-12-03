@@ -43,7 +43,7 @@ LettresBank.fiche('temps-secrets', {
       { id: 'livre-ami', pourquoi: 'Un autre écrivain se souvient avec malice du petit garçon qu\'il était, à Paris cette fois.' }
     ],
     pasaime: [
-      { id: 'ecole-robinsons', pourquoi: 'Envie d\'action ? Un jeune homme rêve de voyages et se retrouve sur une île.' },
+      { id: 'ile-tresor', pourquoi: 'Besoin de mouvement ? Jim découvre une carte et part en mer chercher un trésor.' },
       { id: 'perrichon', pourquoi: 'Trop long ? Une pièce de théâtre courte, où un voyage à la montagne tourne à la comédie.' }
     ]
   },
