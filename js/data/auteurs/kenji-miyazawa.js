@@ -15,6 +15,6 @@ LettresBank.auteur('kenji-miyazawa', {
     ['Le Restaurant aux nombreuses commandes', '1924', 'restaurant-commandes'],
     ['Printemps et Ashura', '1924'],
     ['Train de nuit dans la Voie lactée', '1934', 'train-voie-lactee'],
-    ['Gauche le violoncelliste', '1934']
+    ['Gauche le violoncelliste', '1934', 'gauche-violoncelliste']
   ]
 });

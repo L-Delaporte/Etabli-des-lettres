@@ -25,7 +25,7 @@ LettresBank.auteur('moliere', {
     ['Le Médecin malgré lui', '1666'],
     ['Amphitryon', '1668'],
     ['George Dandin ou le Mari confondu', '1668'],
-    ['L\'Avare', '1668'],
+    ['L\'Avare', '1668', 'avare'],
     ['Monsieur de Pourceaugnac', '1669'],
     ['Le Bourgeois gentilhomme', '1670', 'bourgeois'],
     ['Les Fourberies de Scapin', '1671', 'fourberies-scapin'],

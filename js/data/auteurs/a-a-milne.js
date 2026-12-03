@@ -19,7 +19,7 @@ LettresBank.auteur('a-a-milne', {
     ['A Gallery of Children', '1925'],
     ['Winnie l\'ourson', '1926', 'winnie'],
     ['Now We Are Six', '1927'],
-    ['La Maison de l\'ours Winnie', '1928'],
+    ['La Maison d\'un ours-comme-ça', '1928', 'maison-winnie'],
     ['Toad of Toad Hall', '1930'],
     ['Two People', '1931'],
     ['Quatre jours d\'aventure', '1933'],

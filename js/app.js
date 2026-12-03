@@ -746,17 +746,19 @@
     const plain = DX.parse(x.text).plain;
     const segs = DX.segments(plain);
     let voice = voicePref(), speed = speedPref(), cur = 0; // cur : groupe en cours (1…n), 0 avant le début
+    let last = 0; // dernière lecture lancée : numéro du groupe, ou 0 pour le texte entier
 
     const status = h('p', { class: 'dx-status', 'aria-live': 'polite' });
     const nowPlaying = on => { app.querySelector('.dx-player').classList.toggle('playing', on); };
     const playFull = () => {
+      last = 0;
       nowPlaying(true);
       status.textContent = 'Lecture du texte en entier…';
       play(audioUrl(x.id, voice, 'full'), plain, speed, () => { nowPlaying(false); status.textContent = cur ? `Groupe ${cur} / ${segs.length}` : 'Quand tu es prêt, lance le premier groupe.'; });
     };
     const playSeg = n => {
       if (n < 1 || n > segs.length) return;
-      cur = n;
+      cur = last = n;
       nowPlaying(true);
       status.textContent = `Groupe ${cur} / ${segs.length}`;
       nextBtn.textContent = cur >= segs.length ? 'Fin ✓' : 'Suivant ▶';
@@ -773,8 +775,11 @@
 
     const voiceChips = h('div', { class: 'chips', role: 'group', 'aria-label': 'Voix' }, VOICES.map(v => h('button', {
       class: 'chip-toggle', type: 'button', 'aria-pressed': v.id === voice ? 'true' : 'false', text: v.label, onclick: ev => {
+        if (voice === v.id) return;
         voice = v.id; setPref('lettres_dictee_voix', v.id);
         ev.currentTarget.parentNode.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b === ev.currentTarget ? 'true' : 'false'));
+        // La nouvelle voix s'entend tout de suite : elle reprend ce qui était en cours
+        if (last) playSeg(last); else playFull();
       }
     })));
     const speedOut = h('output', { text: `×${speed.toFixed(1).replace('.', ',')}` });
@@ -1133,24 +1138,72 @@
     });
   }
 
-  function renderLivres() {
+  // Le même ordre toute la journée, un autre le lendemain : les livres moins connus passent aussi en tête de rangée
+  const JOUR = Math.floor(Date.now() / 864e5);
+  const melange = id => { let x = JOUR; for (const c of id) x = Math.imul(x ^ c.charCodeAt(0), 2654435761) >>> 0; return (x ^ (x >>> 15)) >>> 0; };
+  const RANGEE_MAX = 18;
+
+  /** Catégories de la librairie : une rangée chacune, et une page complète (#/livres/<id>). */
+  function categories() {
+    const d = S.load();
+    const wanted = new Set((d.user.interests || []).map(i => INTEREST_GENRES[i]).filter(Boolean));
+    const all = LIVRES();
+    const recents = new Set(all.slice(-35).map(b => b.id));
+    return [
+      { id: 'mes-lectures', label: '📖 Reprends ta lecture', test: b => d.livres[b.id] && d.livres[b.id].statut !== 'lu' },
+      { id: 'pour-toi', label: '💛 Choisis pour toi', test: b => b.genres.some(g => wanted.has(g)) && !d.livres[b.id] },
+      { id: 'nouveautes', label: '🆕 Nouveaux sur les étagères', test: b => recents.has(b.id) },
+      { id: 'une-soiree', label: '🌙 À lire en une soirée', test: b => b.heures <= 2 },
+      ...(window.LETTRES_GENRES || []).map(g => ({ id: g.id, label: `${g.emoji} ${g.label}`, test: b => b.genres.includes(g.id) })),
+      { id: 'grands-classiques', label: '🏔️ Pour lecteurs ambitieux', test: b => b.niveau === 'ambitieux' }
+    ];
+  }
+  const dansAge = b => { const t = AGE_TRANCHES.find(x => x[0] === livresFilter.age); return !t || (b.age >= t[1] && b.age < t[2]); };
+
+  /** Une rangée qui défile : au doigt sur téléphone, avec les flèches sur ordinateur. */
+  function bookRow(cat, list, total) {
+    const track = h('div', { class: 'row-track' }, list.map(b => bookTile(b)),
+      total > list.length ? h('a', { class: 'row-more', href: `#/livres/${cat.id}` }, h('b', { text: 'Tout voir' }), h('span', { text: `${total} livres` })) : null);
+    const go = dir => track.scrollBy({ left: dir * track.clientWidth * 0.85, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    const prev = h('button', { class: 'row-nav prev', type: 'button', 'aria-label': `${cat.label} : livres précédents`, text: '‹', onclick: () => go(-1) });
+    const next = h('button', { class: 'row-nav next', type: 'button', 'aria-label': `${cat.label} : livres suivants`, text: '›', onclick: () => go(1) });
+    const sync = () => { prev.hidden = track.scrollLeft < 8; next.hidden = track.scrollLeft + track.clientWidth > track.scrollWidth - 8; };
+    track.addEventListener('scroll', sync, { passive: true });
+    requestAnimationFrame(sync);
+    return h('section', { class: 'book-row' },
+      h('div', { class: 'row-head' }, h('h2', { text: cat.label }),
+        total > list.length ? h('a', { class: 'small', href: `#/livres/${cat.id}`, text: 'Tout voir', 'aria-label': `Tout voir : ${cat.label}` }) : null),
+      h('div', { class: 'row-wrap' }, prev, track, next));
+  }
+
+  /** Toute une catégorie, des plus jeunes lecteurs aux plus grands. */
+  function renderCategorie(cat) {
+    const list = LIVRES().filter(b => cat.test(b) && dansAge(b)).sort((a, z) => a.age - z.age || dateOf(a) - dateOf(z));
+    const age = AGE_TRANCHES.find(t => t[0] === livresFilter.age);
+    setScreen('livres',
+      h('p', { class: 'livre-retour' }, h('a', { class: 'btn sm', href: '#/livres', text: '← Toute la librairie' })),
+      h('h1', { class: 'work-title', text: cat.label }),
+      h('p', { class: 'small muted', text: plural(list.length, 'livre') + (age ? ` · ${age[3]}` : '') }),
+      list.length ? h('div', { class: 'book-grid' }, list.map(b => bookTile(b))) : h('div', { class: 'card empty', text: 'Aucun livre ici pour le moment.' }));
+  }
+
+  function renderLivres(catId) {
+    const cat = catId && categories().find(c => c.id === catId);
+    if (cat) { renderCategorie(cat); return; }
     const d = S.load();
     const all = LIVRES();
     const mine = Object.keys(d.livres).filter(livreById);
-    const wanted = new Set((d.user.interests || []).map(i => INTEREST_GENRES[i]).filter(Boolean));
-    const pourToi = all.filter(b => b.genres.some(g => wanted.has(g)) && !d.livres[b.id]).slice(0, 6);
 
     const grid = h('div', { class: 'book-list' });
-    const count = h('p', { class: 'small muted', role: 'status' });
+    const count = h('span', { class: 'small muted', role: 'status' });
     function draw() {
       const f = livresFilter;
-      const tranche = AGE_TRANCHES.find(t => t[0] === f.age);
       const list = all.filter(b => (!f.rayon || b.rayon === f.rayon)
-        && (!f.genre || b.genres.includes(f.genre)) && (!f.niveau || b.niveau === f.niveau)
-        && (!tranche || (b.age >= tranche[1] && b.age < tranche[2])));
+        && (!f.genre || b.genres.includes(f.genre)) && (!f.niveau || b.niveau === f.niveau) && dansAge(b));
+      count.textContent = `${plural(list.length, 'livre')} sur ${all.length}`;
       if (!list.length) grid.replaceChildren(h('div', { class: 'card empty', text: 'Aucun livre pour ces critères. Essaie d\'en retirer un.' }));
-      else {
-        // Rangés par rayon, du plus ancien au plus récent dans chaque rayon
+      else if (f.rayon || f.genre || f.niveau) {
+        // Filtre précis : tous les résultats, par rayon, du plus ancien au plus récent
         const byDate = (a, z) => dateOf(a) - dateOf(z);
         grid.replaceChildren(...(window.LETTRES_RAYONS_LIVRES || []).map(r => {
           const inR = list.filter(b => b.rayon === r.id).sort(byDate);
@@ -1158,8 +1211,17 @@
             h('h3', { class: 'rayon-title' }, `${r.emoji} ${r.label}`, h('span', { class: 'small muted', text: ` · ${inR.length}` })),
             h('div', { class: 'book-grid' }, inR.map(b => bookTile(b)))) : null;
         }).filter(Boolean));
+      } else {
+        // Rangées : chacune montre d'abord des livres que les rangées du dessus n'ont pas encore montrés
+        const vus = new Set();
+        grid.replaceChildren(...categories().map(c => {
+          const inC = list.filter(c.test);
+          if (!inC.length) return null;
+          const show = inC.map(b => [vus.has(b.id) ? 1 : 0, melange(b.id), b]).sort((a, z) => a[0] - z[0] || a[1] - z[1]).slice(0, RANGEE_MAX).map(x => x[2]);
+          show.forEach(b => vus.add(b.id));
+          return bookRow(c, show, inC.length);
+        }).filter(Boolean));
       }
-      count.textContent = `${plural(list.length, 'livre')} sur ${all.length}`;
     }
     function chipRow(label, key, options) {
       const row = h('div', { class: 'filter-row' }, h('span', { class: 'fl', text: label }));
@@ -1171,19 +1233,17 @@
     }
     draw();
 
+    const plus = h('details', { class: 'filters-plus' }, h('summary', { text: 'Plus de filtres' }),
+      chipRow('Rayon', 'rayon', (window.LETTRES_RAYONS_LIVRES || []).map(r => [r.id, `${r.emoji} ${r.label}`])),
+      chipRow('Envie', 'genre', (window.LETTRES_GENRES || []).map(g => [g.id, `${g.emoji} ${g.label}`])),
+      chipRow('Difficulté', 'niveau', (window.LETTRES_NIVEAUX || []).map(n => [n.id, n.label])));
+    plus.open = !!(livresFilter.rayon || livresFilter.genre || livresFilter.niveau);
     setScreen('livres',
       h('div', { class: 'lib-top' },
-        h('div', {}, h('div', { class: 'eyebrow', text: 'La librairie' }), h('h1', { text: 'Des livres qui donnent envie de lire' }),
-          h('p', { class: 'lead muted', text: 'Des œuvres choisies pour leur écriture et le plaisir qu\'elles donnent. Pour chacune : l\'auteur et l\'histoire du livre, de quoi bien démarrer sans rien dévoiler, puis des idées pour la suite.' })),
+        h('div', {}, h('div', { class: 'eyebrow' }, 'La librairie · ', count), h('h1', { text: 'Des livres qui donnent envie de lire' })),
         h('a', { class: 'btn', href: '#/etagere', text: `📚 Mon étagère${mine.length ? ` (${mine.length})` : ''}` })),
-      pourToi.length ? h('div', { class: 'section-head' }, h('h2', { text: 'Choisis pour toi' }), h('span', { class: 'small muted', text: 'd\'après tes centres d\'intérêt' })) : null,
-      pourToi.length ? h('div', { class: 'book-grid' }, pourToi.map(b => bookTile(b))) : null,
-      h('div', { class: 'section-head' }, h('h2', { text: 'Tous les livres' }), count),
-      h('div', { class: 'card filters' },
-        chipRow('Rayon', 'rayon', (window.LETTRES_RAYONS_LIVRES || []).map(r => [r.id, `${r.emoji} ${r.label}`])),
-        chipRow('Âge', 'age', AGE_TRANCHES.map(([v, , , label]) => [v, label])),
-        chipRow('Envie', 'genre', (window.LETTRES_GENRES || []).map(g => [g.id, `${g.emoji} ${g.label}`])),
-        chipRow('Difficulté', 'niveau', (window.LETTRES_NIVEAUX || []).map(n => [n.id, n.label]))),
+      h('div', { class: 'lib-filters' },
+        chipRow('Âge', 'age', AGE_TRANCHES.map(([v, , , label]) => [v, label])), plus),
       grid);
   }
 
@@ -1621,7 +1681,7 @@
       if (!E.isTerreOpen(arg)) { location.hash = '#/rayon/dictees'; return; }
       renderSalle(arg);
     } else if (name === 'dictee') { releaseAudio(); renderDictee(arg); }
-    else if (name === 'livres') renderLivres();
+    else if (name === 'livres') renderLivres(arg);
     else if (name === 'livre') {
       if (!livreById(arg)) { location.hash = '#/livres'; return; }
       renderLivre(arg);

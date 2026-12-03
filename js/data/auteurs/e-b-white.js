@@ -16,6 +16,6 @@ LettresBank.auteur('e-b-white', {
     ['Here Is New York', '1949'],
     ['Le Petit Monde de Charlotte', '1952', 'charlotte'],
     ['The Elements of Style, avec William Strunk Jr.', '1959'],
-    ['La Trompette magique', '1970']
+    ['La Trompette magique', '1970', 'trompette-magique']
   ]
 });

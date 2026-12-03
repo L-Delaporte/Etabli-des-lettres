@@ -4,7 +4,16 @@
  * Un lien n'a sa place ici que si le second livre continue vraiment le premier (mêmes personnages ou même cadre).
  */
 window.LETTRES_SUITES = [
-  ['gloire-pere', 'chateau-mere'],
+  ['gloire-pere', 'chateau-mere', 'temps-secrets'],
+  ['terre-lune', 'autour-lune'],
+  ['capitaine-grant', 'ile-mysterieuse'],
+  ['trois-mousquetaires', 'vingt-ans-apres'],
+  ['winnie', 'maison-winnie'],
+  ['petit-nicolas', 'vacances-nicolas'],
+  ['moumines', 'moumine-hiver'],
+  ['narnia', 'prince-caspian'],
+  ['harry-potter', 'hp-chambre-secrets'],
+  ['anne-pignons', 'anne-avonlea'],
   ['hobbit', 'seigneur-anneaux'],
   ['alice', 'miroir'],
   ['barbier-seville', 'mariage-figaro'],

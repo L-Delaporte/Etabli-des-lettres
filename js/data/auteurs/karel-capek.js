@@ -16,7 +16,7 @@ LettresBank.auteur('karel-capek', {
     ['La Fabrique d\'absolu', '1922'],
     ['L\'Affaire Makropoulos', '1922'],
     ['Lettres d\'Angleterre', '1924'],
-    ['L\'Année du jardinier', '1929'],
+    ['L\'Année du jardinier', '1929', 'annee-jardinier'],
     ['Sept contes pas comme les autres', '1932'],
     ['Récits apocryphes', '1932'],
     ['Dachenka ou la Vie d\'un chiot', '1933', 'dachenka'],

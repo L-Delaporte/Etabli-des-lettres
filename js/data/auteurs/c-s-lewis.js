@@ -19,7 +19,7 @@ LettresBank.auteur('c-s-lewis', {
     ['Perelandra', '1943'],
     ['Cette hideuse puissance', '1945'],
     ['Le Lion, la Sorcière blanche et l\'Armoire magique', '1950', 'narnia'],
-    ['Le Prince Caspian', '1951'],
+    ['Le Prince Caspian', '1951', 'prince-caspian'],
     ['L\'Odyssée du Passeur d\'Aurore', '1952'],
     ['Le Fauteuil d\'argent', '1953'],
     ['Le Cheval et son écuyer', '1954'],

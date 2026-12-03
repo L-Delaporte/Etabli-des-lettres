@@ -12,7 +12,7 @@ LettresBank.auteur('j-k-rowling', {
   complet: false,
   livres: [
     ['Harry Potter à l\'école des sorciers', '1997', 'harry-potter'],
-    ['Harry Potter et la Chambre des secrets', '1998'],
+    ['Harry Potter et la Chambre des secrets', '1998', 'hp-chambre-secrets'],
     ['Harry Potter et le Prisonnier d\'Azkaban', '1999'],
     ['Harry Potter et la Coupe de feu', '2000'],
     ['Le Quidditch à travers les âges', '2001'],

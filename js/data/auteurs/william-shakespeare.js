@@ -22,7 +22,7 @@ LettresBank.auteur('william-shakespeare', {
     ['Henri V', 'vers 1599'],
     ['Comme il vous plaira', 'vers 1599'],
     ['Hamlet', 'vers 1600'],
-    ['La Nuit des rois', 'vers 1601'],
+    ['La Nuit des rois', 'vers 1601', 'nuit-rois'],
     ['Othello', 'vers 1604'],
     ['Le Roi Lear', 'vers 1605'],
     ['Macbeth', 'vers 1606'],

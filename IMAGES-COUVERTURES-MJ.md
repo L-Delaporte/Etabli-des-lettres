@@ -1,6 +1,6 @@
 # Couvertures Midjourney : un prompt par livre
 
-240 couvertures, toutes dans le style de l'essai du 03/12/2026. Le site pose lui-même l'auteur (en haut) et le titre (en bas) sur l'image : **aucun texte dans l'image**.
+270 couvertures, toutes dans le style de l'essai du 03/12/2026. Le site pose lui-même l'auteur (en haut) et le titre (en bas) sur l'image : **aucun texte dans l'image**.
 
 **Mode d'emploi**
 1. Copie un prompt tel quel dans Midjourney (il contient déjà le style, le format 2:3 et la référence de style).
@@ -8,7 +8,7 @@
 3. Laisse les images dans **Téléchargements** et préviens-moi quand un lot est prêt : je les convertis (400 × 600 et miniature), je les range et je les branche sur le site. Tu peux avancer par lots, dans n'importe quel ordre.
 4. Si une variante contient du texte, des lettres ou un personnage qui ressemble trop à une adaptation connue, relance avec 🔄 ou demande-moi une autre scène.
 
-## Littérature française (77)
+## Littérature française (86)
 
 **1. Vingt mille lieues sous les mers** (Jules Verne)
 
@@ -472,6 +472,60 @@ Sacred scarab beetle rolling its ball across warm Provence soil in the foregroun
 Rocky island fortress off Marseille at sunrise, round stone towers rising above the waves, a small fishing boat with a white sail nearby, coastal hills far behind, calm sky above, blue sea below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
 ```
 
+**78. Les Enfants du capitaine Grant** (Jules Verne)
+
+```
+Corked glass bottle with a rolled paper inside drifting on sunlit waves, an elegant steam yacht with white sails on the horizon, seabirds gliding, calm wide sky above, gentle blue water below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
+**79. Autour de la Lune** (Jules Verne)
+
+```
+Riveted Victorian projectile capsule with round portholes floating above the cratered surface of the Moon, three small faces looking out in wonder, a blue Earth far away, calm starry sky above, pale lunar plain below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
+**80. L'École des Robinsons** (Jules Verne)
+
+```
+Elegant dancing master in a worn tailcoat and a young man building a hut inside a giant hollow sequoia tree, tropical beach nearby, parrots watching, calm bright sky above, smooth sand below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
+**81. Le Temps des secrets** (Marcel Pagnol)
+
+```
+Provence hillside in high summer, a boy in short trousers carrying a wooden sword bowing to a proud little girl on a stone wall, cicadas, thyme and pine trees, calm blue sky above, golden grass below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
+**82. Vingt Ans après** (Alexandre Dumas)
+
+```
+Four older musketeers with grey in their beards meeting on horseback at a Paris square at dawn, blue and crimson cloaks, hats raised in greeting, calm rosy sky above, quiet cobblestones below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
+**83. La Tulipe noire** (Alexandre Dumas)
+
+```
+Single deep purple-black tulip in a blue and white Delft pot on a stone windowsill, Dutch windmills and canals beyond, soft morning light, calm cloudy sky above, plain stone ledge below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
+**84. Les Vacances du petit Nicolas** (René Goscinny et Jean-Jacques Sempé)
+
+```
+Cheerful group of French schoolboys in 1960s swimsuits running across a wide beach with a bucket, a ball and a shrimp net, striped beach tents, calm blue sky above, smooth sand below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
+**85. L'Avare** (Molière)
+
+```
+Thin old man in a black seventeenth-century coat hugging a small wooden chest of gold coins in a candlelit garden, peering over his shoulder, theatre curtain at the side, calm dark sky above, bare ground below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
+**86. L'Aiguille creuse** (Maurice Leblanc)
+
+```
+Tall white needle-shaped sea rock beside chalk cliffs at sunset, a gentleman in a top hat and cape looking at it from the cliff path, a small sailing boat, calm golden sky above, quiet sea below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
 ## Mythes et épopées (28)
 
 **1. L'Odyssée** (Homère)
@@ -642,7 +696,7 @@ Emu and kookaburra beneath a gum tree at sunrise in the red Australian bush, kan
 Carved bone fish hook on a long line pulling a green island up out of the Pacific Ocean, a wooden canoe with a carved prow riding the waves, wide sky above, deep blue sea below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
 ```
 
-## Contes, fables et légendes (38)
+## Contes, fables et légendes (39)
 
 **1. Fables** (Jean de La Fontaine)
 
@@ -872,7 +926,13 @@ Humpbacked little horse with long ears trotting beside a young peasant in a red 
 Small shaggy troll child with a tail holding the hand of a kind farm woman in a headscarf, walking along a mossy path through a deep Swedish pine forest, golden light between the trunks, calm misty treetops above, soft moss below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
 ```
 
-## Romans du monde (97)
+**39. Gauche le violoncelliste** (Kenji Miyazawa)
+
+```
+Young Japanese cellist practising at night in a small old mill house, a cuckoo, a little tanuki and a field mouse listening around him, warm lamp light, calm starry window above, plain wooden floor below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
+## Romans du monde (117)
 
 **1. L'Île au trésor** (Robert Louis Stevenson)
 
@@ -1454,5 +1514,125 @@ Whimsical Victorian crew in a small wooden ship reaching a misty island, a beard
 
 ```
 Giant tangled ball of red yarn rolling down a mountain path at sunset, two small travellers with walking sticks following the thread as it loops into knots around little houses and trees, calm golden sky above, smooth path below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
+**98. Lettres du Père Noël** (J. R. R. Tolkien)
+
+```
+Friendly polar bear tumbling down snowy steps with an armful of wrapped presents, a white-bearded old man in red laughing at the door of a snow house, green northern lights, calm night sky above, smooth snow below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
+**99. Roverandom** (J. R. R. Tolkien)
+
+```
+Tiny white and black toy-sized dog riding on the back of a great white gull along a silver moonlit path over the sea, the full Moon ahead, calm night sky above, quiet waves below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
+**100. Le Fermier Gilles de Ham** (J. R. R. Tolkien)
+
+```
+Stout red-bearded farmer with a grey mare and a small worried dog facing a large sly green dragon across a village bridge, thatched cottages, calm summer sky above, quiet meadow below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
+**101. La Maison d'un ours-comme-ça** (A. A. Milne)
+
+```
+Small house built of sticks at the edge of a snowy pine wood, a grey donkey, a round honey-coloured bear and a tiny pink piglet admiring it, soft snowflakes, calm pale sky above, smooth snow below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
+**102. Un hiver dans la vallée de Moumine** (Tove Jansson)
+
+```
+Small round white troll creature with a long soft snout standing alone on a snow-covered wooden porch, lantern glowing in blue winter twilight, silent fir trees, calm dark sky above, untouched snow below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
+**103. Nous, les enfants du village Boucan** (Astrid Lindgren)
+
+```
+Three red Swedish farmhouses in a row on a hill, children passing a basket on a string between two upstairs windows, a big lime tree, calm summer sky above, flowery meadow below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
+**104. James et la Grosse Pêche** (Roald Dahl)
+
+```
+Enormous ripe peach floating high above the ocean, carried by hundreds of white seagulls on silk threads, a small boy and a friendly grasshopper sitting on top, calm sky above, quiet sea below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
+**105. Jim Bouton et Lucas le chauffeur de locomotive** (Michael Ende)
+
+```
+Small round steam locomotive with a happy chimney sailing on the sea like a boat, a boy in a blue cap and a sooty engine driver on its roof, a tiny island with two hills behind, calm sky above, smooth waves below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
+**106. La Trompette magique** (E. B. White)
+
+```
+White trumpeter swan with a shining brass trumpet hanging from its neck on a quiet forest lake at sunrise, reeds and mist, a boy watching from the shore, calm golden sky above, still water below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
+**107. Le Prince Caspian** (C. S. Lewis)
+
+```
+Young prince with an ivory horn standing in a moonlit forest clearing among talking badgers, fauns and a brave mouse with a tiny sword, ancient ruined castle behind, calm night sky above, quiet grass below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
+**108. Harry Potter et la Chambre des secrets** (J. K. Rowling)
+
+```
+Old pale blue car flying through moonlit clouds toward a distant castle with glowing windows on a cliff, two small boys inside, a white owl alongside, calm night sky above, soft clouds below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
+**109. Anne d'Avonlea** (Lucy Maud Montgomery)
+
+```
+Young red-haired schoolteacher in a 1900s blouse walking with laughing pupils along a red dirt lane in autumn, maple trees in full colour, white schoolhouse, calm sky above, fallen leaves below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
+**110. La Classe volante** (Erich Kästner)
+
+```
+Five schoolboys in 1930s coats and scarves standing under a street lamp in falling snow, an old green railway carriage turned into a cosy home behind them, calm evening sky above, smooth snow below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
+**111. Le Petit Lord Fauntleroy** (Frances Hodgson Burnett)
+
+```
+Golden-haired boy in a black velvet suit holding the hand of a stern old earl with a cane on the steps of an English castle, a huge friendly mastiff beside them, calm sky above, wide lawn below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
+**112. Le Grillon du foyer** (Charles Dickens)
+
+```
+Tiny glowing cricket on a warm brick hearth beside a singing copper kettle, a cradle and a snoozing dog in firelight, snowy cottage window behind, calm shadowy beams above, plain hearthstone below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
+**113. Le Chien des Baskerville** (Arthur Conan Doyle)
+
+```
+Lonely English moor at dusk with a great dark hound silhouetted on a rocky tor, a detective in a long coat holding a lantern on the path, rising mist, calm grey sky above, quiet heather below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
+**114. David Copperfield** (Charles Dickens)
+
+```
+Upturned old boat used as a cosy house on an English beach, smoke rising from its chimney, a small boy and an old fisherman walking toward it, calm pearly sky above, smooth wet sand below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
+**115. La Nuit des rois** (William Shakespeare)
+
+```
+Young woman disguised as a page in a feathered cap standing on a moonlit garden terrace by the sea, musicians playing lutes behind her, lanterns in the trees, calm night sky above, plain stone terrace below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
+**116. Raison et Sentiments** (Jane Austen)
+
+```
+Two sisters in Regency dresses on a windy green hill, one calm with a book, the other running with her bonnet flying, a small stone cottage in the valley, calm cloudy sky above, soft grass below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
+**117. L'Année du jardinier** (Karel Čapek)
+
+```
+Comical gardener kneeling among bright flower beds, tangled up in his own garden hose that sprays water like a fountain, watering cans and seed packets around, calm spring sky above, dark tidy soil below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
 ```
 

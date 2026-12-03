@@ -12,7 +12,7 @@ LettresBank.auteur('lucy-maud-montgomery', {
   complet: false,
   livres: [
     ['Anne… la maison aux pignons verts', '1908', 'anne-pignons'],
-    ['Anne d\'Avonlea', '1909'],
+    ['Anne d\'Avonlea', '1909', 'anne-avonlea'],
     ['Kilmeny du vieux verger', '1910'],
     ['La Conteuse', '1911'],
     ['Chroniques d\'Avonlea', '1912'],

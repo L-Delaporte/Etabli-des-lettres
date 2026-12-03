@@ -21,7 +21,7 @@ LettresBank.auteur('arthur-conan-doyle', {
     ['Les Mémoires de Sherlock Holmes', '1894'],
     ['Jim Harrison, boxeur', '1896'],
     ['Les Exploits du brigadier Gérard', '1896'],
-    ['Le Chien des Baskerville', '1902'],
+    ['Le Chien des Baskerville', '1902', 'baskerville'],
     ['Les Aventures du brigadier Gérard', '1903'],
     ['Le Retour de Sherlock Holmes', '1905'],
     ['Sir Nigel', '1906'],

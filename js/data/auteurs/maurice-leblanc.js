@@ -14,7 +14,7 @@ LettresBank.auteur('maurice-leblanc', {
     ['Voici des ailes !', '1898'],
     ['Arsène Lupin, gentleman cambrioleur', '1907', 'arsene-lupin'],
     ['Arsène Lupin contre Herlock Sholmès', '1908'],
-    ['L\'Aiguille creuse', '1909'],
+    ['L\'Aiguille creuse', '1909', 'aiguille-creuse'],
     ['813', '1910'],
     ['Le Bouchon de cristal', '1912'],
     ['Les Confidences d\'Arsène Lupin', '1913'],

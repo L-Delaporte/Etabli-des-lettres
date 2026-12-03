@@ -12,7 +12,7 @@ LettresBank.auteur('roald-dahl', {
   complet: false,
   livres: [
     ['Les Gremlins', '1943'],
-    ['James et la Grosse Pêche', '1961'],
+    ['James et la Grosse Pêche', '1961', 'james-peche'],
     ['Charlie et la chocolaterie', '1964', 'charlie-chocolaterie'],
     ['Le Doigt magique', '1966'],
     ['Fantastique Maître Renard', '1970'],

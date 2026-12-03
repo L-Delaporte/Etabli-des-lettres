@@ -10,7 +10,7 @@ LettresBank.auteur('michael-ende', {
   ],
   complet: false,
   livres: [
-    ['Jim Bouton et Lucas le chauffeur de locomotive', '1960'],
+    ['Jim Bouton et Lucas le chauffeur de locomotive', '1960', 'jim-bouton'],
     ['Jim Bouton et les Terribles 13', '1962'],
     ['Tranquilla Trampeltreu', '1972'],
     ['Momo', '1973', 'momo'],

@@ -15,7 +15,7 @@ LettresBank.auteur('astrid-lindgren', {
     ['Fifi Brindacier', '1945', 'fifi-brindacier'],
     ['Fifi princesse', '1946'],
     ['L\'As des détectives', '1946'],
-    ['Nous, les enfants du village Boucan', '1947'],
+    ['Nous, les enfants du village Boucan', '1947', 'village-boucan'],
     ['Fifi à Couricoura', '1948'],
     ['Kati en Amérique', '1950'],
     ['Kati à Paris', '1953'],

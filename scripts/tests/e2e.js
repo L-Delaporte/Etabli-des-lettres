@@ -233,6 +233,16 @@ const nextQ = `document.querySelector('.ex-actions .btn').click(), true`;
     await waitFor('!!document.querySelector("textarea.dx-copy")');
     const audio = await ev(`fetch('audio/${id}/jessica-1.mp3').then(r => r.ok && r.headers.get('content-type'))`);
     if (!audio || !/audio|mpeg/.test(audio)) throw new Error('audio du premier groupe introuvable : ' + audio);
+    // Changer de voix s'entend tout de suite
+    await ev(`(() => { const p = HTMLMediaElement.prototype, o = p.play; p.play = function () { window.__media = this; return o.call(this).catch(e => { if (e.name !== 'NotAllowedError') throw e; }); };
+      if (window.speechSynthesis) { const sp = speechSynthesis.speak.bind(speechSynthesis); speechSynthesis.speak = u => { window.__secours = true; sp(u); }; } return true; })()`);
+    await ev(`(() => { window.__urls = []; const f = window.fetch; window.fetch = (u, o) => { window.__urls.push(String(u)); return f(u, o); }; return true; })()`);
+    await ev(`[...document.querySelectorAll('.dx-nav button')].pop().click(), true`);
+    await ev(`[...document.querySelectorAll('.dx-settings .chip-toggle')].find(b => b.textContent === 'Pierre').click(), true`);
+    await waitFor(`window.__urls.some(u => /pierre-1\\.mp3/.test(u))`);
+    // L'enregistrement est vraiment chargé par le lecteur (une règle media-src trop stricte le remplaçait par la voix du navigateur)
+    await waitFor('window.__media && window.__media.readyState >= 2 && !window.__media.error && /^blob:/.test(window.__media.currentSrc)');
+    if (await ev('window.__secours')) throw new Error('voix du navigateur utilisée à la place du fichier enregistré');
     const before = await ev('LettresStorage.load().user.trophies');
     // Copie avec une confusion et / est (si le texte en contient) et un accent oublié
     await ev(`(() => { const p = LettresDictee.parse(LettresEngine.findDictee('${id}').text).plain;
@@ -309,14 +319,22 @@ const nextQ = `document.querySelector('.ex-actions .btn').click(), true`;
     await ev(`location.hash = '#/livres'`);
     await waitFor('document.querySelectorAll(".book-list .book-tile").length >= 60');
     const all = await ev('document.querySelectorAll(".book-list .book-tile").length');
-    if (await ev('document.querySelectorAll(".book-rayon").length') !== 4) throw new Error('4 rayons attendus');
+    const rows = await ev('document.querySelectorAll(".book-row").length');
+    if (rows < 10) throw new Error('rangées : ' + rows);
+    // Une rangée défile avec sa flèche, et « Tout voir » ouvre la catégorie entière
+    await ev(`document.querySelector('.book-row .row-nav.next:not([hidden])').click(), true`);
+    await waitFor('[...document.querySelectorAll(".row-track")].some(t => t.scrollLeft > 20)');
+    await ev(`location.hash = '#/livres/humour'`);
+    await waitFor('document.querySelectorAll(".book-grid .book-tile").length === LETTRES_LIVRES.filter(b => b.genres.includes("humour")).length');
+    await ev(`location.hash = '#/livres'`);
+    await waitFor('!!document.querySelector(".book-row")');
     await ev(`[...document.querySelectorAll('.filter-row button')].find(b => /Théâtre/.test(b.textContent)).click(), true`); await sleep(100);
     const theatre = await ev('document.querySelectorAll(".book-list .book-tile").length');
     if (!(theatre >= 1 && theatre < all)) throw new Error(`filtre Théâtre : ${theatre} sur ${all}`);
     await ev(`[...document.querySelectorAll('.filter-row button')].find(b => /Théâtre/.test(b.textContent)).closest('.filter-row').querySelector('button').click(), true`);
     await ev(`[...document.querySelectorAll('.filter-row button')].find(b => /18 ans et plus/.test(b.textContent)).click(), true`); await sleep(100);
     const adultes = await ev(`[...document.querySelectorAll('.book-list .book-tile')].length`);
-    if (!adultes || adultes !== await ev(`LETTRES_LIVRES.filter(b => b.age >= 18).length`)) throw new Error('filtre 18 ans et plus : ' + adultes);
+    if (!adultes || await ev(`[...document.querySelectorAll('.book-list .card-link')].some(a => LETTRES_LIVRES.find(b => '#/livre/' + b.id === a.getAttribute('href')).age < 18)`)) throw new Error('filtre 18 ans et plus : ' + adultes);
     await ev(`[...document.querySelectorAll('.filter-row button')].find(b => /18 ans et plus/.test(b.textContent)).closest('.filter-row').querySelector('button').click(), true`);
     await ev(`location.hash = '#/livre/vingt-mille-lieues'`);
     await waitFor('document.querySelectorAll(".steps button").length === 4');
@@ -390,8 +408,8 @@ const nextQ = `document.querySelector('.ex-actions .btn').click(), true`;
   await step('Mobile (390 px) et sombre : pas de débordement, barre d\'onglets en bas', async () => {
     await send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-color-scheme', value: 'dark' }] });
     // Rien ne sort de l'écran ni de sa carte (ex. : un mot long dans un bouton de réponse)
-    const overflow = `(() => { const W = document.documentElement.clientWidth; return [...document.querySelectorAll('main *')].filter(e => {
-      const r = e.getBoundingClientRect(); if (!r.width || e.closest('.steps')) return false; if (r.right > W + 1) return true;
+    const overflow = `(() => { const W = document.documentElement.clientWidth; const dansDefilement = e => { for (let p = e.parentElement; p && p.tagName !== 'MAIN'; p = p.parentElement) if (/auto|scroll/.test(getComputedStyle(p).overflowX) && p.getBoundingClientRect().right <= W + 1) return true; return false; }; return [...document.querySelectorAll('main *')].filter(e => {
+      const r = e.getBoundingClientRect(); if (!r.width || e.closest('.steps') || dansDefilement(e)) return false; if (r.right > W + 1) return true;
       const c = e.parentElement && e.parentElement.closest('.card'); return !!c && r.right > c.getBoundingClientRect().right + 1;
     }).slice(0, 3).map(e => e.tagName + '.' + e.className + ' « ' + e.textContent.trim().slice(0, 30) + ' »'); })()`;
     await ev(`LettresStorage.update(d => { d.routes.vocabulaire = Math.max(d.routes.vocabulaire || 0, 400); return d; }), true`);

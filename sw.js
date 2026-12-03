@@ -7,7 +7,7 @@
  *
  * NE PAS éditer à la main la liste ci-dessous ni CACHE_NAME : lancer `node scripts/build_versions.js`.
  */
-const CACHE_NAME = 'etabli-lettres-df4338fe3c';
+const CACHE_NAME = 'etabli-lettres-253d015894';
 const RUNTIME_CACHE = 'etabli-lettres-ressources';
 
 // @precache-start
@@ -18,18 +18,18 @@ const PRECACHE_URLS = [
   './js/theme.js?v=dd0d98108d',
   './css/fonts.css?v=02a9e537e6',
   './css/app.css?v=1f65faaf57',
-  './css/livres.css?v=43d0f5eaf2',
+  './css/livres.css?v=3862630506',
   './js/checker.js?v=7f015bad0c',
   './js/data/taxonomy.js?v=4558c498f8',
   './js/data/astuces.js?v=0141799705',
   './js/data/routes.js?v=22d2d60704',
   './js/data/cosmetics.js?v=f76d925cb8',
-  './js/data/livres.js?v=017bdcabb9',
+  './js/data/livres.js?v=0fe544db57',
   './js/data/portraits.js?v=8f454bea95',
-  './js/data/liens_livres.js?v=32290c74f5',
+  './js/data/liens_livres.js?v=d457ce6daa',
   './js/data/refs_livres.js?v=1fe914f79c',
   './js/data/bank_tools.js?v=34cc5bcf49',
-  './js/data/manifest.js?v=96f629d364',
+  './js/data/manifest.js?v=fb863a072b',
   './js/data/img_versions.js?v=8bedc7a8f0',
   './js/data/bank_homo1.js?v=1fab9ffd4b',
   './js/data/bank_homo2.js?v=21ef99eeff',
@@ -47,7 +47,7 @@ const PRECACHE_URLS = [
   './js/dictee.js?v=9e58bc0aca',
   './js/storage.js?v=384663e036',
   './js/engine.js?v=282737ceae',
-  './js/app.js?v=fc59c0a1dd',
+  './js/app.js?v=dd04722f32',
   './img/gardiens/acc-01-mini.webp?v=d8ad5fc0',
   './img/gardiens/acc-02-mini.webp?v=e9653276',
   './img/gardiens/acc-03-mini.webp?v=c68cd2cc',

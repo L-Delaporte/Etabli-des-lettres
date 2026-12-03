@@ -13,6 +13,7 @@ const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
 const csp = (html.match(/http-equiv="Content-Security-Policy" content="([^"]+)"/) || [])[1] || '';
 if (!/script-src 'self'(;|$)/.test(csp)) errors.push('index.html : script-src doit être limité à \'self\'');
 if (!/style-src 'self'(;|$)/.test(csp)) errors.push('index.html : style-src doit être limité à \'self\'');
+if (!/media-src 'self' blob:(;|$)/.test(csp)) errors.push('index.html : media-src doit permettre blob: (audio des dictées)');
 if (/<script(?![^>]*\bsrc=)[^>]*>/.test(html)) errors.push('index.html : script en ligne');
 if (/<style/.test(html)) errors.push('index.html : balise <style>');
 if (/\sstyle="/.test(html)) errors.push('index.html : attribut style');

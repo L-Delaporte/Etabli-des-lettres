@@ -14,7 +14,7 @@ LettresBank.auteur('frances-hodgson-burnett', {
     ['La Fille à Lowrie', '1877'],
     ['Une nièce d\'Amérique', '1881'],
     ['Entre deux présidences', '1883'],
-    ['Le Petit Lord Fauntleroy', '1886'],
+    ['Le Petit Lord Fauntleroy', '1886', 'petit-lord'],
     ['A Lady of Quality', '1896'],
     ['La Petite Princesse', '1905', 'petite-princesse'],
     ['Le Jardin secret', '1911', 'jardin-secret'],

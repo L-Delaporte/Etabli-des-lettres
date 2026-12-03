@@ -21,7 +21,7 @@ LettresBank.auteur('marcel-pagnol', {
     ['Judas', '1955'],
     ['La Gloire de mon père', '1957', 'gloire-pere'],
     ['Le Château de ma mère', '1957', 'chateau-mere'],
-    ['Le Temps des secrets', '1960'],
+    ['Le Temps des secrets', '1960', 'temps-secrets'],
     ['L\'Eau des collines (Jean de Florette et Manon des sources)', '1963'],
     ['Le Masque de fer', '1965'],
     ['Le Temps des amours', '1977']

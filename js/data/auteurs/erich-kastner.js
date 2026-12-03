@@ -14,7 +14,7 @@ LettresBank.auteur('erich-kastner', {
     ['Émile et les Détectives', '1929', 'emile-detectives'],
     ['Petit Point et ses amis', '1931'],
     ['Le 35 mai', '1931'],
-    ['La Classe volante', '1933'],
+    ['La Classe volante', '1933', 'classe-volante'],
     ['Trois hommes dans la neige', '1934'],
     ['Émile et les Trois Jumeaux', '1934'],
     ['La Miniature volée', '1935'],

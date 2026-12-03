@@ -17,7 +17,7 @@ LettresBank.auteur('tove-jansson', {
     ['Les Mémoires de Papa Moumine', '1950'],
     ['Que crois-tu qu\'il arriva ?', '1952'],
     ['L\'Été dramatique de Moumine', '1954'],
-    ['Un hiver dans la vallée de Moumine', '1957'],
+    ['Un hiver dans la vallée de Moumine', '1957', 'moumine-hiver'],
     ['Qui va rassurer Tounet ?', '1960'],
     ['Contes de la vallée de Moumine', '1962'],
     ['Papa Moumine et la mer', '1965'],

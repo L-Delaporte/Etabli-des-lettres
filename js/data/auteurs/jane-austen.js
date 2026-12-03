@@ -11,7 +11,7 @@ LettresBank.auteur('jane-austen', {
   ],
   complet: false,
   livres: [
-    ['Raison et Sentiments', '1811'],
+    ['Raison et Sentiments', '1811', 'raison-sentiments'],
     ['Orgueil et Préjugés', '1813', 'orgueil-prejuges'],
     ['Mansfield Park', '1814'],
     ['Emma', '1815'],

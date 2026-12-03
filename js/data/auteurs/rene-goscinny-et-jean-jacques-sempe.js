@@ -13,7 +13,7 @@ LettresBank.auteur('rene-goscinny-et-jean-jacques-sempe', {
   livres: [
     ['Le Petit Nicolas', '1960', 'petit-nicolas'],
     ['Les Récrés du petit Nicolas', '1961'],
-    ['Les Vacances du petit Nicolas', '1962'],
+    ['Les Vacances du petit Nicolas', '1962', 'vacances-nicolas'],
     ['Le Petit Nicolas et les Copains', '1963'],
     ['Joachim a des ennuis (Le Petit Nicolas a des ennuis)', '1964'],
     ['Histoires inédites du petit Nicolas', '2004'],
