@@ -40,7 +40,8 @@ LettresBank.fiche('nils', {
     ],
     aime: [
       { id: 'livre-jungle', pourquoi: 'Des animaux qui parlent, qui ont leurs propres lois, et un enfant qui apprend à vivre parmi eux.' },
-      { id: 'patins-argent', pourquoi: 'Un autre voyage à travers un pays du Nord, les Pays-Bas, au fil des canaux gelés.' }
+      { id: 'patins-argent', pourquoi: 'Un autre voyage à travers un pays du Nord, les Pays-Bas, au fil des canaux gelés.' },
+      { id: 'trolls-hommes', pourquoi: 'Retrouve les lutins et les légendes suédoises de la même autrice.' }
     ],
     pasaime: [
       { id: 'kachtanka', pourquoi: 'Trop long ? Une histoire courte et tendre, celle d\'une petite chienne perdue dans une grande ville.' },

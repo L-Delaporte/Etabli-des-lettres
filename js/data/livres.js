@@ -764,6 +764,13 @@ window.LETTRES_LIVRES = [
   });
 })();
 
+// Selma Lagerlöf (03/12/2026) : trois livres de plus, à la demande du propriétaire.
+window.LETTRES_LIVRES.push(
+  {"id":"gosta-berling","titre":"La Légende de Gösta Berling","auteur":"Selma Lagerlöf","annee":"1891","date":1891,"pays":"Suède","rayon":"monde","age":16,"niveau":"ambitieux","heures":12,"genres":["aventure","imaginaire"],"droits":"public","couleur":1,"emoji":"🛷","pitch":"Un pasteur déchu, douze Cavaliers fêtards et une maîtresse de forges au caractère de fer : au bord d'un lac suédois, une année de bals, de traîneaux et de légendes. Le premier roman, flamboyant, de l'autrice de Nils Holgersson."},
+  {"id":"marbacka","titre":"Mårbacka : souvenirs d'enfance","auteur":"Selma Lagerlöf","annee":"1922","date":1922,"pays":"Suède","rayon":"monde","age":12,"niveau":"intermediaire","heures":6,"genres":["voyages","nature"],"droits":"protege","couleur":3,"emoji":"🏡","pitch":"Une ferme suédoise, une grand-mère conteuse, un voyage en bateau vers la mer : Selma Lagerlöf raconte la maison où elle a appris à aimer les histoires. Des souvenirs tendres et drôles, à lire par petits morceaux."},
+  {"id":"trolls-hommes","titre":"Des trolls et des hommes","auteur":"Selma Lagerlöf","annee":"1915-1921","date":1915,"pays":"Suède","rayon":"contes","age":12,"niveau":"intermediaire","heures":4,"genres":["contes","imaginaire","nature"],"droits":"protege","couleur":5,"emoji":"🧌","pitch":"Une fermière élève un petit troll, un lutin veille sur un manoir, une vachère doit faire preuve de courage. Des légendes des forêts suédoises, qui parlent surtout de bonté et de ce qui nous rend humains."}
+);
+
 // Couvertures Midjourney (décision du 03/12/2026) : toutes les couvertures passent à ce style, uniforme, avec l'auteur
 // et le titre posés par le site. Elles remplacent la vraie couverture ancienne ou l'illustration précédente.
 // Liste tenue par consignes-redaction/integrer_couvertures_mj.py.

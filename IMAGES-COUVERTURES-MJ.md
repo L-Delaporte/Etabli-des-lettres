@@ -1,6 +1,6 @@
 # Couvertures Midjourney : un prompt par livre
 
-235 couvertures, toutes dans le style de l'essai du 03/12/2026. Le site pose lui-même l'auteur (en haut) et le titre (en bas) sur l'image : **aucun texte dans l'image**.
+238 couvertures, toutes dans le style de l'essai du 03/12/2026. Le site pose lui-même l'auteur (en haut) et le titre (en bas) sur l'image : **aucun texte dans l'image**.
 
 **Mode d'emploi**
 1. Copie un prompt tel quel dans Midjourney (il contient déjà le style, le format 2:3 et la référence de style).
@@ -642,7 +642,7 @@ Emu and kookaburra beneath a gum tree at sunrise in the red Australian bush, kan
 Carved bone fish hook on a long line pulling a green island up out of the Pacific Ocean, a wooden canoe with a carved prow riding the waves, wide sky above, deep blue sea below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
 ```
 
-## Contes, fables et légendes (37)
+## Contes, fables et légendes (38)
 
 **1. Fables** (Jean de La Fontaine)
 
@@ -866,7 +866,13 @@ Tiny glowing windows set in mossy lava rocks, homes of hidden folk under green n
 Humpbacked little horse with long ears trotting beside a young peasant in a red shirt across a moonlit Russian field, a firebird feather glowing in the grass, onion domes far away, starry sky above. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
 ```
 
-## Romans du monde (93)
+**38. Des trolls et des hommes** (Selma Lagerlöf)
+
+```
+Small shaggy troll child with a tail holding the hand of a kind farm woman in a headscarf, walking along a mossy path through a deep Swedish pine forest, golden light between the trunks, calm misty treetops above, soft moss below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
+## Romans du monde (95)
 
 **1. L'Île au trésor** (Robert Louis Stevenson)
 
@@ -1424,5 +1430,17 @@ Lantern-lit night train gliding across the Milky Way on rails of light, fields o
 
 ```
 Plain gold ring resting on a mossy stone at the edge of a quiet country road that winds away through rolling green hills toward distant blue mountains, autumn trees, calm sky above, road below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
+**94. La Légende de Gösta Berling** (Selma Lagerlöf)
+
+```
+Horse-drawn sleigh racing across a frozen Swedish lake at dusk, a black horse with flying mane, a cloaked young man holding the reins, warm lit manor windows on the far shore, snowy spruce forest, calm violet sky above, smooth snow below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
+**95. Mårbacka : souvenirs d'enfance** (Selma Lagerlöf)
+
+```
+Red wooden Swedish farmhouse with white window frames on a summer morning, a grandmother on a garden bench telling stories to small children gathered around her, birch trees, calm pale sky above, quiet meadow below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
 ```
 
