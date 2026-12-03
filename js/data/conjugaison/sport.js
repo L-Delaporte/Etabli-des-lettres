@@ -22,7 +22,7 @@
     // Palier 2 : saisie, verbes en -er et verbes comme « finir »
     P('c1-spo-201', 2, T, 'Grâce au sport, les enfants', 'grandir', 'grandissent', 'en bonne santé.', '« Grandir » se conjugue comme « finir » : au présent avec « ils », la terminaison est -issent.'),
     P('c1-spo-202', 2, T, 'Après l\'entraînement, je', 'finir', 'finis', 'toujours par des étirements, car ils me font du bien.', '« Ils me font du bien » est au présent. Avec « je », « finir » se termine par -is : je finis.'),
-    P('c1-spo-203', 2, T, 'Le gardien', 'bondir', 'bondit', 'et attrape le ballon au vol.', '« Bondir » se conjugue comme « finir » : au présent avec « il », la terminaison est -it.'),
+    P('c1-spo-203', 2, T, 'Le jeune d\'Artagnan', 'bondir', 'bondit', 'et croise le fer.', '« Bondir » se conjugue comme « finir » : au présent avec « il », la terminaison est -it.'),
     P('c1-spo-204', 2, T, 'Regarde : nous', 'choisir', 'choisissons', 'les maillots bleus pour le tournoi !', '« Regarde » montre que c\'est maintenant : présent. « Choisir » fait comme « finir » : avec « nous », -issons.'),
     P('c1-spo-205', 2, T, 'Vous', 'réussir', 'réussissez', 'vos plongeons du grand tremplin, car vous vous entraînez beaucoup.', '« Vous vous entraînez » est au présent. « Réussir » se conjugue comme « finir » : avec « vous », -issez.'),
     P('c1-spo-206', 2, T, 'Tu', 'ralentir', 'ralentis', 'dans les virages de la piste cyclable : tu es prudent !', '« Tu es » est au présent, donc ce verbe aussi. « Ralentir » se conjugue comme « finir » : avec « tu », -is.'),
@@ -159,7 +159,7 @@
   LettresBank.add('conj-4', [
     // Palier 1 : QCM, les quatre formes
     E('c4-spo-101', 1, T, 'Le gardien va', 'plonger', 'plonger', 'sur sa gauche.', 'Après le verbe « aller », le second verbe reste à l\'infinitif : remplace par « vendre », c\'est -er.', ['plongé', 'plongeait', 'plongez']),
-    E('c4-spo-102', 1, T, 'Hier, la nageuse a', 'gagner', 'gagné', 'la course de cent mètres.', 'Après « a » (le verbe avoir), on met le participe passé : remplace par « vendu », c\'est -é.', ['gagner', 'gagnait', 'gagnez']),
+    E('c4-spo-102', 1, T, 'Hier, l\'équipe Robin des Bois a', 'gagner', 'gagné', 'le concours de tir à l\'arc.', 'Après « a » (le verbe avoir), on met le participe passé : remplace par « vendu », c\'est -é.', ['gagner', 'gagnait', 'gagnez']),
     E('c4-spo-103', 1, T, 'Autrefois, mon grand-père', 'skier', 'skiait', 'tout l\'hiver.', '« Autrefois » annonce l\'imparfait : remplace par « vendait ». Avec « il », on écrit -ait.', ['skier', 'skié', 'skiez']),
     E('c4-spo-104', 1, T, 'Vous', 'grimper', 'grimpez', 'très vite sur le mur d\'escalade.', 'Avec « vous » au présent, c\'est -ez : remplace par « vous prenez » pour vérifier.', ['grimper', 'grimpé', 'grimpait']),
     E('c4-spo-105', 1, T, 'Elle s\'entraîne tous les jours pour', 'progresser', 'progresser', 'au saut en hauteur.', 'Après la préposition « pour », le verbe reste à l\'infinitif : remplace par « vendre », c\'est -er.', ['progressé', 'progressait', 'progressez']),
@@ -170,7 +170,7 @@
     E('c4-spo-110', 1, T, 'Tu as', 'lancer', 'lancé', 'le poids très loin.', 'Après « as » (le verbe avoir), on met le participe passé : remplace par « vendu », c\'est -é.', ['lancer', 'lançais', 'lancez']),
 
     // Palier 2 : saisie, -er ou -é
-    E('c4-spo-201', 2, T, 'Le cycliste a', 'réparer', 'réparé', 'sa chaîne au bord de la route.', 'Après « a » (le verbe avoir), c\'est le participe passé : on dirait « vendu », donc -é.'),
+    E('c4-spo-201', 2, T, 'Tom, qui lit Les Patins d\'argent, a', 'réparer', 'réparé', 'ses vieux patins.', 'Après « a » (le verbe avoir), c\'est le participe passé : on dirait « vendu », donc -é.'),
     E('c4-spo-202', 2, T, 'Les enfants veulent', 'essayer', 'essayer', 'le nouveau trampoline.', 'Après le verbe « vouloir », le second verbe reste à l\'infinitif : on dirait « vendre », donc -er.'),
     E('c4-spo-203', 2, T, 'Hier, nous avons', 'regarder', 'regardé', 'la finale de rugby à la télévision.', 'Après « avons » (le verbe avoir), c\'est le participe passé : on dirait « vendu », donc -é.'),
     E('c4-spo-204', 2, T, 'Le nageur apprend à', 'respirer', 'respirer', 'sous l\'eau.', 'Après la préposition « à », le verbe reste à l\'infinitif : on dirait « vendre », donc -er.'),

@@ -70,7 +70,7 @@
   LettresBank.add('gram-6', [
     // Palier 1 : COD ou COI ? (un petit mot à, de… ou rien)
     I('g6-oce-101', 1, T, 'Dans « Les enfants obéissent [au moniteur de plongée] », ' + FCT, COI, [COD, SUJ, CCL], 'On obéit à quelqu\'un : « au » contient le petit mot « à ». On peut dire « ils lui obéissent » : c\'est un COI.'),
-    I('g6-oce-102', 1, T, 'Dans « Le vieux marin parle [à son perroquet] sur le pont », ' + FCT, COI, [COD, SUJ, CCL], 'Il parle à qui ? à son perroquet. Le petit mot « à » relie le verbe au complément : c\'est un COI.'),
+    I('g6-oce-102', 1, T, 'Dans « Long John Silver parle [à son perroquet] sur le pont », ' + FCT, COI, [COD, SUJ, CCL], 'Il parle à qui ? à son perroquet. Le petit mot « à » relie le verbe au complément : c\'est un COI.'),
     I('g6-oce-103', 1, T, 'Dans « Ma tante pilote [un bateau de pêche] », ' + FCT, COD, [COI, SUJ, CCL], 'Ma tante pilote quoi ? un bateau de pêche. Aucun petit mot après le verbe : « elle le pilote », c\'est un COD.'),
     I('g6-oce-104', 1, T, 'Dans « Le dauphin ressemble [à un gros poisson] », ' + FCT, COI, [COD, SUJ, CCL], 'Il ressemble à quoi ? à un gros poisson. Le groupe commence par « à » : c\'est un COI. Pourtant, le dauphin est un mammifère !'),
     I('g6-oce-105', 1, T, 'Dans « Le gardien du phare écrit [à sa petite-fille] », ' + FCT, COI, [COD, SUJ, CCT], 'Il écrit à qui ? à sa petite-fille. On peut dire « il lui écrit » : c\'est un COI, avec le petit mot « à ».'),
@@ -121,7 +121,7 @@
     K('g7-oce-103', 1, T, 'Dans « La tortue marine nage [avec grâce] entre les algues », à quelle question répond le groupe entre crochets ?', 'comment ?', sauf('comment ?', Q7), 'La tortue nage comment ? avec grâce. Ce groupe dit de quelle manière elle nage : c\'est la manière.'),
     K('g7-oce-104', 1, T, 'Dans « [À cause du brouillard], le bateau avance lentement », à quelle question répond le groupe entre crochets ?', 'pourquoi ?', sauf('pourquoi ?', Q7), 'Pourquoi le bateau avance-t-il lentement ? à cause du brouillard. Ce groupe donne la cause.'),
     K('g7-oce-105', 1, T, 'Dans « [Sur le récif], des poissons colorés se cachent », à quelle question répond le groupe entre crochets ?', 'où ?', sauf('où ?', Q7), 'Les poissons se cachent où ? sur le récif. On peut supprimer ce groupe : c\'est un complément de lieu.'),
-    K('g7-oce-106', 1, T, 'Dans « Le voilier glisse [sans bruit] sur l\'eau du lagon », à quelle question répond le groupe entre crochets ?', 'comment ?', sauf('comment ?', Q7), 'Le voilier glisse comment ? sans bruit. Ce groupe dit de quelle façon il glisse : c\'est la manière.'),
+    K('g7-oce-106', 1, T, 'Dans « Le Nautilus glisse [sans bruit] sous la surface de la mer », à quelle question répond le groupe entre crochets ?', 'comment ?', sauf('comment ?', Q7), 'Le Nautilus glisse comment ? sans bruit. Ce groupe dit de quelle façon il glisse : c\'est la manière.'),
     K('g7-oce-107', 1, T, 'Dans « Nous plongeons [chaque samedi] avec le club de la ville », à quelle question répond le groupe entre crochets ?', 'quand ?', sauf('quand ?', Q7), 'Nous plongeons quand ? chaque samedi. Ce groupe donne le moment : c\'est un complément de temps.'),
     K('g7-oce-108', 1, T, 'Dans « [Grâce à la marée haute], le gros bateau sort du port », à quelle question répond le groupe entre crochets ?', 'pourquoi ?', sauf('pourquoi ?', Q7), 'Pourquoi le bateau peut-il sortir ? grâce à la marée haute. « Grâce à » annonce une cause.'),
     K('g7-oce-109', 1, T, 'Dans « Le gardien allume la lampe du phare [au coucher du soleil] », à quelle question répond le groupe entre crochets ?', 'quand ?', sauf('quand ?', Q7), 'Il allume la lampe quand ? au coucher du soleil. Ce groupe donne le moment : c\'est le temps.'),
@@ -163,7 +163,7 @@
 
   LettresBank.add('gram-8', [
     // Palier 1 : attribut après être, sembler, paraître, devenir, rester, ou COD après un verbe d'action
-    A('g8-oce-101', 1, T, 'Dans « La mer reste [calme] toute la journée », ' + FMT, ATT, [COD, SUJ, CCT], 'Après le verbe « rester », ce mot dit comment est le sujet : la mer = calme. C\'est un attribut du sujet.'),
+    A('g8-oce-101', 1, T, 'Dans « Autour de l\'île de Robinson Crusoé, la mer reste [calme] », ' + FMT, ATT, [COD, SUJ, CCT], 'Après le verbe « rester », ce mot dit comment est le sujet : la mer = calme. C\'est un attribut du sujet.'),
     A('g8-oce-102', 1, T, 'Dans « Ce jeune dauphin semble [très joueur] », ' + FCT, ATT, [COD, SUJ, CCL], 'Après le verbe « sembler », ce groupe dit comment est le dauphin : le dauphin = très joueur. C\'est un attribut.'),
     A('g8-oce-103', 1, T, 'Dans « Le phare de l\'île est [blanc et rouge] », ' + FCT, ATT, [COD, SUJ, CCL], 'Après le verbe « être », ce groupe dit comment est le phare : le phare = blanc et rouge. C\'est un attribut.'),
     A('g8-oce-104', 1, T, 'Dans « Les plongeurs regardent [une tortue marine] », ' + FCT, COD, [ATT, SUJ, CCL], '« Regarder » n\'est pas un verbe d\'état. Les plongeurs ne sont pas la tortue : on dit « ils la regardent », c\'est un COD.'),

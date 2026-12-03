@@ -19,7 +19,7 @@
 
   LettresBank.add('us-9', [
     // Palier 1 : QCM, des noms masculins en -eau et quelques mots très connus
-    O('u9-oce-101', 1, T, 'Le petit', 'bat…', 'bateau', 'rentre au port avant la nuit.', 'Un bateau est un nom masculin, et -eau finit très souvent les noms masculins : un bateau, un oiseau.', ['batau', 'bato', 'batot']),
+    O('u9-oce-101', 1, T, 'Dans Le Robinson suisse, le père fabrique un', 'bat…', 'bateau', '.', 'Un bateau est un nom masculin, et -eau finit très souvent les noms masculins : un bateau, un oiseau.', ['batau', 'bato', 'batot']),
     O('u9-oce-102', 1, T, 'Tom porte un', 'chap…', 'chapeau', 'de paille sur la plage.', 'Un chapeau est un nom masculin qui finit par le son « o » : on écrit -eau, comme dans un bateau.', ['chapau', 'chapo', 'chapot']),
     O('u9-oce-103', 1, T, 'Le garçon remplit son', 's…', 'seau', 'avec de l\'eau de mer.', 'Un seau est un nom masculin : il finit par -eau, comme un bateau. Au pluriel, on écrit des seaux.', ['sau', 'so', 'seaut']),
     O('u9-oce-104', 1, T, 'Un poisson', 'j…ne', 'jaune', 'nage entre les coraux.', 'Pense au verbe « jaunir » : le son « o » de « jaune » s\'écrit au dans toute la famille du mot.', ['jone', 'jeaune', 'jône']),
@@ -122,7 +122,7 @@
     I('u11-oce-101', 1, T, 'Le gardien du phare est', 'toujour…', 'toujours', 'de bonne humeur.', '« Toujours » est un mot invariable : il finit toujours par un s, comme « jamais » et « depuis ».', ['toujour', 'toujourt', 'toujoure']),
     I('u11-oce-102', 1, T, 'Il y a', 'beauc…', 'beaucoup', 'de coquillages sur la plage.', '« Beaucoup » est un mot invariable : il finit par un p muet, comme « trop ». Retiens-le par cœur.', ['beaucou', 'beaucout', 'beaucoupe']),
     I('u11-oce-103', 1, T, 'Lina n\'oublie', 'jama…', 'jamais', 'son masque de plongée.', '« Jamais » est un mot invariable : il finit par -ais, avec un s muet. Il ne change jamais.', ['jamai', 'jamait', 'jamès']),
-    I('u11-oce-104', 1, T, 'Les dauphins nagent', 'souven…', 'souvent', 'près du bateau.', '« Souvent » est un mot invariable : il finit par -ent, avec un t muet, comme « pendant ».', ['souven', 'souvant', 'souvend']),
+    I('u11-oce-104', 1, T, 'Robinson Crusoé guette', 'souven…', 'souvent', 'les bateaux.', '« Souvent » est un mot invariable : il finit par -ent, avec un t muet, comme « pendant ».', ['souven', 'souvant', 'souvend']),
     I('u11-oce-105', 1, T, 'Une petite étoile de mer se cache', 'parm…', 'parmi', 'les galets.', '« Parmi » est un mot invariable qui n\'a jamais de s, alors que « jamais » en a un. À retenir !', ['parmis', 'parmit', 'parmie']),
     I('u11-oce-106', 1, T, 'Tom chante', 'pend…', 'pendant', 'toute la balade en bateau.', '« Pendant » est un mot invariable : il s\'écrit avec en puis an, et finit par un t muet.', ['pendan', 'pendent', 'pendand']),
     I('u11-oce-107', 1, T, 'Ce gros coquillage est', 'tr…', 'trop', 'lourd pour Malo.', '« Trop » est un mot invariable : il finit par un p muet, comme « beaucoup ». Retiens-le par cœur.', ['tro', 'trot', 'trôt']),
@@ -173,7 +173,7 @@
     Do('u12-oce-102', 1, T, 'Le goéland plonge pour', 'a…raper', 'attraper', 'un poisson.', 'Au début du mot, at- double souvent la consonne, comme ap- et ac- : attraper, attendre, attacher.', ['atraper', 'attrapper', 'atrapper']),
     Ac('u12-oce-103', 1, T, 'Un', 'p…lican', 'pélican', 'pêche avec son grand bec.', 'Coupe en syllabes : pé-li-can. Le e finit la syllabe et se dit « é » : il prend un accent aigu.', ['pèlican', 'pelican', 'pêlican']),
     Mb('u12-oce-104', 1, T, 'L\'', 'a…poule', 'ampoule', 'du phare éclaire très loin.', 'Regarde la lettre qui suit : c\'est un p. Devant m, b ou p, on écrit m au lieu de n : une ampoule.', ['anpoule', 'enpoule', 'empoule']),
-    Ss('u12-oce-105', 1, T, 'Le capitaine regarde sa', 'bou…ole', 'boussole', 'pour trouver le nord.', 'Entre deux voyelles, on entend « s » : il faut deux s. Avec un seul s, on lirait « bouzole ».', ['bousole', 'bouçole', 'boucole']),
+    Ss('u12-oce-105', 1, T, 'Le capitaine Nemo regarde sa', 'bou…ole', 'boussole', 'pour guider le Nautilus.', 'Entre deux voyelles, on entend « s » : il faut deux s. Avec un seul s, on lirait « bouzole ».', ['bousole', 'bouçole', 'boucole']),
     Gu('u12-oce-106', 1, T, 'Les enfants marchent sur la', 'di…e', 'digue', 'du port.', 'Devant e, le g devient doux. Pour garder le son dur de « digue », on ajoute un u : gu, comme une bague.', ['dige', 'digge', 'dighe']),
     Sa('u12-oce-107', 1, T, 'Un', 'dau…in', 'dauphin', 'saute hors de l\'eau.', 'Le mot « dauphin » vient du grec ancien : le son « f » s\'y écrit ph, comme dans « phare ».', ['daufin', 'dauffin', 'dôphin']),
     Ti('u12-oce-108', 1, T, 'Lina adore les cours de', 'nata…', 'natation', '.', 'La fin la plus fréquente est -tion : la natation, la récréation. Le t s\'y prononce « s ».', ['natassion', 'natasion', 'natacion']),

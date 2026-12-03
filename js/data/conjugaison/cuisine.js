@@ -20,7 +20,7 @@
     P('c1-cui-110', 1, T, 'En ce moment, au jardin, nous', 'partager', 'partageons', 'les sandwichs et les tomates.', 'Avec « nous », le présent prend -ons ; après le g, on garde un e pour le son [j] : nous partageons.', ['partagons', 'partageont', 'partage']),
 
     // Palier 2 : saisie, verbes en -er et verbes comme « finir »
-    P('c1-cui-201', 2, T, 'En ce moment, le pâtissier', 'remplir', 'remplit', 'des choux avec de la crème à la vanille.', '« En ce moment » indique le présent. « Remplir » se conjugue comme « finir » : avec « il », on écrit -it.'),
+    P('c1-cui-201', 2, T, 'En ce moment, Willy Wonka', 'remplir', 'remplit', 'des chocolats avec de la crème à la vanille.', '« En ce moment » indique le présent. « Remplir » se conjugue comme « finir » : avec « il », on écrit -it.'),
     P('c1-cui-202', 2, T, 'Aujourd\'hui, nous', 'garnir', 'garnissons', 'les tartelettes de framboises fraîches.', '« Garnir » est du 2e groupe, comme « finir » : avec « nous », on ajoute -iss- puis -ons.'),
     P('c1-cui-203', 2, T, 'En ce moment, les pêches', 'mûrir', 'mûrissent', 'doucement dans la corbeille de fruits.', 'Le sujet « les pêches » est au pluriel. « Mûrir » fait comme « finir » : la terminaison est -issent.'),
     P('c1-cui-204', 2, T, 'Avant de les équeuter, chaque fois, je', 'laver', 'lave', 'soigneusement les fraises du jardin.', 'C\'est une habitude au présent. « Équeuter » est à l\'infinitif après « de » ; avec « je », « laver » prend -e, sans s : je lave.'),
@@ -58,7 +58,7 @@
 
   LettresBank.add('conj-2', [
     // Palier 1 : QCM, verbes en -er à toutes les personnes
-    I('c2-cui-101', 1, T, 'Autrefois, ma grand-mère', 'cuisiner', 'cuisinait', 'sur une vieille cuisinière à bois.', '« Autrefois » indique un passé qui durait : c\'est l\'imparfait. Avec « ma grand-mère » (elle) : -ait.', ['cuisinais', 'cuisine', 'cuisinera']),
+    I('c2-cui-101', 1, T, 'Autrefois, dans son chalet, le grand-père de Heidi', 'cuisiner', 'cuisinait', 'sur un feu de bois.', '« Autrefois » indique un passé qui durait : c\'est l\'imparfait. Avec « le grand-père » (il) : -ait.', ['cuisinais', 'cuisine', 'cuisinera']),
     I('c2-cui-102', 1, T, 'Quand j\'étais petit, je', 'lécher', 'léchais', 'toujours la cuillère du gâteau.', '« Quand j\'étais petit » montre une habitude passée : l\'imparfait. Avec « je », la terminaison est -ais.', ['léchait', 'lèche', 'lécherai']),
     I('c2-cui-103', 1, T, 'À cette époque, nous', 'récolter', 'récoltions', 'les tomates du jardin chaque soir d\'été.', '« À cette époque » montre un passé qui se répétait : l\'imparfait. Avec « nous », la terminaison est -ions.', ['récoltons', 'récoltiez', 'récolterons']),
     I('c2-cui-104', 1, T, 'Autrefois, les boulangers', 'porter', 'portaient', 'le pain dans les fermes en charrette.', '« Autrefois » indique une habitude passée : l\'imparfait. Avec « les boulangers » (ils), c\'est -aient.', ['portait', 'portent', 'porteront']),
@@ -111,7 +111,7 @@
     F('c3-cui-101', 1, T, 'Demain, quand tu rentreras, je', 'cuisiner', 'cuisinerai', 'un gratin de courgettes.', '« Quand tu rentreras » est au futur, donc « cuisiner » aussi : on garde l\'infinitif et on ajoute -ai avec « je ».', ['cuisinerais', 'cuisine', 'cuisinera']),
     F('c3-cui-102', 1, T, 'L\'été prochain, nous', 'planter', 'planterons', 'des tomates sur le balcon.', '« L\'été prochain » annonce le futur : l\'infinitif « planter » suivi de -ons avec « nous ».', ['planterions', 'plantons', 'planterez']),
     F('c3-cui-103', 1, T, 'Quand tu viendras chez nous, tu', 'goûter', 'goûteras', 'la tarte aux mirabelles de Mamie.', '« Quand tu viendras » est au futur, donc « goûter » aussi : l\'infinitif suivi de -as avec « tu ».', ['goûterais', 'goûtes', 'goûtera']),
-    F('c3-cui-104', 1, T, 'Lorsque la table sera prête, les invités', 'arriver', 'arriveront', 'pour le grand repas.', '« Sera » est au futur, donc « arriver » aussi. Avec « les invités » (ils), on ajoute -ont à l\'infinitif.', ['arriveraient', 'arrivent', 'arrivera']),
+    F('c3-cui-104', 1, T, 'Lorsque le thé sera prêt, les nains', 'arriver', 'arriveront', 'chez Bilbon pour le goûter.', '« Sera » est au futur, donc « arriver » aussi. Avec « les nains » (ils), on ajoute -ont à l\'infinitif.', ['arriveraient', 'arrivent', 'arrivera']),
     F('c3-cui-105', 1, T, 'Demain, vous', 'décorer', 'décorerez', 'la pièce montée avec des fleurs en sucre.', '« Demain » annonce le futur : l\'infinitif « décorer » suivi de -ez avec « vous ».', ['décoreriez', 'décorez', 'décorerons']),
     F('c3-cui-106', 1, T, 'Demain, le boulanger', 'façonner', 'façonnera', 'des croissants pour la fête de l\'école.', '« Demain » annonce le futur. Avec « le boulanger » (il), on ajoute -a.', ['façonnerait', 'façonne', 'façonneras']),
     F('c3-cui-107', 1, T, 'Quand nous fêterons la fin de l\'année, j\'', 'apporter', 'apporterai', 'un gâteau pour la classe.', '« Quand nous fêterons » est au futur, donc « apporter » aussi : l\'infinitif suivi de -ai avec « je ».', ['apporterais', 'apporte', 'apportera']),

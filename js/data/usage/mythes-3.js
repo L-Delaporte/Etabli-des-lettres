@@ -20,7 +20,7 @@
   LettresBank.add('us-9', [
     // Palier 1 : QCM, -eau des noms masculins, au et o bien connus
     O('u9-myt-101', 1, T, 'Jason et les Argonautes naviguent sur un grand', 'bat…', 'bateau', 'nommé Argo.', 'C\'est un nom masculin qui finit par le son « o » : comme oiseau ou chapeau, il s\'écrit avec -eau.', ['bato', 'batau', 'bateaut']),
-    O('u9-myt-102', 1, T, 'Le dieu Hermès porte un', 'chap…', 'chapeau', 'orné de deux petites ailes.', 'Pense à « chapelier », celui qui fait les chapeaux : la famille garde le e. On écrit donc -eau.', ['chapo', 'chapau', 'chapot']),
+    O('u9-myt-102', 1, T, 'Le magicien Gandalf porte un grand', 'chap…', 'chapeau', 'bleu et pointu.', 'Pense à « chapelier », celui qui fait les chapeaux : la famille garde le e. On écrit donc -eau.', ['chapo', 'chapau', 'chapot']),
     O('u9-myt-103', 1, T, 'Le phénix est un', 'ois…', 'oiseau', 'de légende aux plumes rouge et or.', 'Un nom masculin qui finit par le son « o » s\'écrit très souvent -eau. Pense aussi à « oiselet ».', ['oisau', 'oiso', 'oiseaut']),
     O('u9-myt-104', 1, T, 'Le dieu Éole offre à Ulysse un', 'cad…', 'cadeau', 'étonnant.', 'Cadeau est un nom masculin qui finit par le son « o » : on l\'écrit -eau, comme un gâteau.', ['cado', 'cadau', 'cadot']),
     O('u9-myt-105', 1, T, 'La déesse Sif a des cheveux d\'un', 'j…ne', 'jaune', 'éclatant.', 'Au milieu du mot, le son « o » s\'écrit ici au, comme dans « sauce ». Retiens : j-au-ne.', ['jone', 'jeaune', 'jône']),
@@ -169,7 +169,7 @@
 
   LettresBank.add('us-12', [
     // Palier 1 : QCM, une carte par question
-    Mu('u12-myt-101', 1, T, 'Le Sphinx de Gizeh est si', 'gran…', 'grand', 'qu\'il dépasse les palmiers.', 'Au féminin, on dit « grande » : on y entend le d. Le mot « grand » finit donc par un d muet.', ['gran', 'grant', 'grans']),
+    Mu('u12-myt-101', 1, T, 'Ilia de Mourom devient le plus', 'gran…', 'grand', 'héros de Kiev.', 'Au féminin, on dit « grande » : on y entend le d. Le mot « grand » finit donc par un d muet.', ['gran', 'grant', 'grans']),
     Do('u12-myt-102', 1, T, 'La déesse Bastet a la tête d\'une', 'cha…e', 'chatte', '.', 'Pense au masculin « chat » : au féminin, le t se double, comme cadet, cadette. On écrit chatte.', ['chate', 'châte', 'chatt']),
     Ac('u12-myt-103', 1, T, 'Râ est le dieu égyptien de la', 'lumi…re', 'lumière', 'et du soleil.', 'Coupe : lu-miè-re. Devant la syllabe « re » au e muet, on écrit è, comme dans « rivière ».', ['lumiére', 'lumiere', 'lumiêre']),
     Mb('u12-myt-104', 1, T, 'Sous un olivier, Athéna se repose à l\'', 'o…bre', 'ombre', '.', 'Devant le b, on écrit m au lieu de n : l\'ombre, comme le nombre. Les lèvres se ferment.', ['onbre', 'ombe', 'hombre']),

@@ -64,6 +64,31 @@ L.filter(b => b.fiche).forEach(b => {
   check(f.carte && str(f.carte.nom, 2, 60) && /^\d{3,4}-\d{4}$|^née? en \d{4}$|siècle|^vers |av\. J\.-C\./.test(f.carte.dates) && f.carte.dates.length <= 40 && str(f.carte.fait, 30, 220), `${k} : carte d'auteur`);
 });
 
+// Suites (js/data/liens_livres.js) : livres du catalogue, pas de doublon ni de livre qui se suit lui-même
+{
+  const S2 = W.LETTRES_SUITES || [];
+  check(Array.isArray(S2) && S2.length >= 1, 'suites : liste présente');
+  const vus = new Set();
+  S2.forEach(s => {
+    check(Array.isArray(s) && s.length >= 2 && s.every(id => ids.has(id)), `suite ${s} : livres du catalogue`);
+    check(new Set(s).size === s.length, `suite ${s} : un livre en double`);
+    s.slice(0, -1).forEach((id, i) => { const k = `${id}>${s[i + 1]}`; check(!vus.has(k), `suite ${k} en double`); vus.add(k); });
+  });
+}
+
+// « En savoir plus » (js/data/refs_livres.js) : chaque phrase existe, chaque livre aussi
+{
+  const R = W.LETTRES_REFS_LIVRES || {};
+  const items = new Set();
+  Object.values(W.LETTRES_BANK || {}).forEach(list => list.forEach(it => items.add(it.id)));
+  (W.LETTRES_DICTEES || []).forEach(d => items.add(d.id));
+  check(Object.keys(R).length >= 100, 'refs : au moins 100 phrases reliées à un livre');
+  Object.entries(R).forEach(([k, v]) => {
+    check(items.has(k), `refs : phrase ${k} introuvable`);
+    check(ids.has(v), `refs : ${k} renvoie à un livre absent (${v})`);
+  });
+}
+
 // Étagère : un fichier importé fabriqué est nettoyé
 {
   S.reset();

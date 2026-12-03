@@ -20,7 +20,7 @@
     C('c5-mys-110', 1, T, 'Avant-hier, grand-mère a', 'cacher', 'caché', 'un trésor de bonbons dans le jardin.', '« Avant-hier » et l\'auxiliaire « a » forment le passé composé. Remplace par « vendu » : participe en -é.', ['cacher', 'cachait', 'cachez']),
 
     // Palier 2 : saisie, participes en -é, -i et -u
-    C('c5-mys-201', 2, T, 'Hier, le détective a', 'photographier', 'photographié', 'chaque trace de pas dans la neige.', '« Hier » et « a » annoncent le passé composé. Le verbe finit par -er : le participe passé finit par -é.'),
+    C('c5-mys-201', 2, T, 'Hier, Zoé a', 'photographier', 'photographié', 'chaque trace de pas, en digne élève de Rouletabille.', '« Hier » et « a » annoncent le passé composé. Le verbe finit par -er : le participe passé finit par -é.'),
     C('c5-mys-202', 2, T, 'Ce midi, Léon a', 'entendre', 'entendu', 'un grattement derrière la bibliothèque : c\'était le hamster !', 'Après l\'auxiliaire « a », le participe passé. « Entendre » fait « entendu », en -u, comme « vendre » donne « vendu ».'),
     C('c5-mys-203', 2, T, 'Mardi dernier, vous avez', 'coller', 'collé', 'les morceaux de la carte au trésor.', '« Mardi dernier » et « vous avez » forment le passé composé : participe en -é, et non -ez du présent.'),
     C('c5-mys-204', 2, T, 'Ce matin, j\'ai', 'perdre', 'perdu', 'ma loupe, et toute la famille a mené l\'enquête.', '« Ce matin » et « j\'ai » forment le passé composé. Le participe de « perdre » est « perdu », en -u.'),
@@ -71,7 +71,7 @@
 
     // Palier 2 : saisie, verbes en -er, -ir et -re
     D('c6-mys-201', 2, T, 'Si nous avions un chien pisteur, il', 'suivre', 'suivrait', 'la trace du lapin perdu.', '« Si nous avions » est à l\'imparfait : conditionnel. « Suivre » perd son e : suivr- + -ait, il suivrait.'),
-    D('c6-mys-202', 2, T, 'Si j\'étais détective, je', 'résoudre', 'résoudrais', 'toutes les énigmes du quartier.', '« Si j\'étais » est à l\'imparfait : conditionnel. On enlève le e de « résoudre », puis -ais : résoudrais.'),
+    D('c6-mys-202', 2, T, 'Si j\'étais Sherlock Holmes, je', 'résoudre', 'résoudrais', 'toutes les énigmes du quartier.', '« Si j\'étais » est à l\'imparfait : conditionnel. On enlève le e de « résoudre », puis -ais : résoudrais.'),
     D('c6-mys-203', 2, T, 'Si vous lisiez la lettre à l\'envers, vous', 'comprendre', 'comprendriez', 'le message caché.', '« Si vous lisiez » : imparfait, donc conditionnel. Avec « vous », comprendr- + -iez : vous comprendriez.'),
     D('c6-mys-204', 2, T, 'Si Malo avait le temps, il', 'finir', 'finirait', 'son grand puzzle mystère avant ce soir.', '« Si Malo avait » est à l\'imparfait : conditionnel. On garde l\'infinitif « finir » et on ajoute -ait.'),
     D('c6-mys-205', 2, T, 'Si tu tournais la clé deux fois, tu', 'entendre', 'entendrais', 'un petit déclic.', '« Si tu tournais » est à l\'imparfait : conditionnel. Avec « tu », entendr- + -ais : tu entendrais.'),
@@ -160,7 +160,7 @@
     // Palier 1 : QCM, verbes en -er au passé simple
     S('c8-mys-101', 1, T, 'Soudain, l\'enquêtrice', 'remarquer', 'remarqua', 'une trace de peinture bleue sur la porte.', '« Soudain » marque une action courte et terminée : passé simple. Avec « elle », un verbe en -er finit par -a.', ['remarquait', 'remarquat', 'remarquèrent']),
     S('c8-mys-102', 1, T, 'Ce jour-là, les enfants', 'trouver', 'trouvèrent', 'enfin la clé sous le pot de fleurs.', '« Ce jour-là » annonce une action terminée du récit : passé simple. Avec « ils », un verbe en -er prend -èrent.', ['trouva', 'trouvaient', 'trouvérent']),
-    S('c8-mys-103', 1, T, 'Tout à coup, le détective', 'lever', 'leva', 'sa loupe et sourit.', '« Tout à coup » montre une action soudaine : passé simple. Avec « il », un verbe en -er finit par -a.', ['levait', 'levat', 'levèrent']),
+    S('c8-mys-103', 1, T, 'Tout à coup, Sherlock Holmes', 'lever', 'leva', 'sa loupe et sourit.', '« Tout à coup » montre une action soudaine : passé simple. Avec « il », un verbe en -er finit par -a.', ['levait', 'levat', 'levèrent']),
     S('c8-mys-104', 1, T, 'Alors Margot', 'soulever', 'souleva', 'le couvercle de la vieille malle.', '« Alors » lance une nouvelle action du récit : passé simple. Avec « Margot » (elle), verbe en -er : -a.', ['soulevait', 'soulevat', 'soulevèrent']),
     S('c8-mys-105', 1, T, 'Soudain, les deux amies', 'éclater', 'éclatèrent', 'de rire : le bruit venait du hamster !', '« Soudain » annonce une action brève : passé simple. Avec « les deux amies » (elles), on écrit -èrent.', ['éclata', 'éclataient', 'éclatérent']),
     S('c8-mys-106', 1, T, 'Ce matin-là, je', 'ramasser', 'ramassai', 'un ticket, puis je le montrai.', '« Puis je le montrai » montre une suite d\'actions au passé simple. Avec « je », un verbe en -er prend -ai.', ['ramassais', 'ramassa', 'ramassas']),

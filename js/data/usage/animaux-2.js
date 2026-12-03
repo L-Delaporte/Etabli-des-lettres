@@ -12,7 +12,7 @@
     S('u5-ani-102', 1, T, 'Un petit', 'oi…eau', 'oiseau', 'construit son nid dans la haie.', 'On entend « z » entre deux voyelles : un seul s suffit, comme dans « une rose ».', ['oisseau', 'oiceau', 'oizeau']),
     S('u5-ani-103', 1, T, 'Le jeune', 'gar…on', 'garçon', 'donne une carotte au poney.', 'Devant o, le c ferait « k ». Pour garder le son « s », on lui met une cédille : un garçon.', ['garcon', 'garsson', 'garson']),
     S('u5-ani-104', 1, T, 'Un', '…ygne', 'cygne', 'blanc glisse sur le lac du parc.', 'Devant y, le c fait « s ». Cygne est un mot à mémoriser : c\'est l\'exemple de la carte.', ['signe', 'sygne', 'cigne']),
-    S('u5-ani-105', 1, T, 'La soigneuse passe la', 'bro…e', 'brosse', 'sur le dos du cheval.', 'On entend « s » entre deux voyelles : il faut deux s. Avec un seul s, on lirait « broze ».', ['brose', 'broce', 'brosce']),
+    S('u5-ani-105', 1, T, 'Le palefrenier passe la', 'bro…e', 'brosse', 'sur le dos de Black Beauty.', 'On entend « s » entre deux voyelles : il faut deux s. Avec un seul s, on lirait « broze ».', ['brose', 'broce', 'brosce']),
     S('u5-ani-106', 1, T, 'Une', 'lima…e', 'limace', 'grignote une feuille de laitue.', 'Devant e, le c fait « s » tout seul : une limace, comme une glace. Pas besoin de cédille.', ['limasse', 'limase', 'limaçe']),
     S('u5-ani-107', 1, T, 'Le manchot avance en se dandinant sur la', 'gla…e', 'glace', '.', 'Devant e, le c fait déjà « s » : une glace. La cédille ne sert que devant a, o, u.', ['glasse', 'glase', 'glaçe']),
     S('u5-ani-108', 1, T, 'Le lièvre laisse des', 'tra…es', 'traces', 'dans la neige fraîche.', 'Devant e, le c fait « s » : des traces. Pense au verbe « tracer », qui garde le c.', ['trasses', 'trases', 'traçes']),
@@ -110,7 +110,7 @@
     // Palier 1 : QCM, h, ph, th, y ou ch
     K('u7-ani-101', 1, T, 'Le', 'dau…in', 'dauphin', 'saute hors de l\'eau en sifflant.', 'Le son « f » s\'écrit ici ph, une lettre savante venue du grec. Dauphin est un mot à mémoriser.', ['daufin', 'dauffin', 'dauphain']),
     K('u7-ani-102', 1, T, 'Le', '…oque', 'phoque', 'se repose sur un rocher au soleil.', 'Le son « f » s\'écrit ph dans ce mot savant. Retiens-le avec « dauphin », un autre animal marin.', ['foque', 'ffoque', 'fhoque']),
-    K('u7-ani-103', 1, T, 'Le', '…ibou', 'hibou', 'ouvre ses grands yeux ronds dans la nuit.', 'On ne l\'entend pas, mais hibou commence par un h. Ce h empêche la liaison : on dit « les hiboux » sans « z ».', ['ibou', 'hybou', 'hibout']),
+    K('u7-ani-103', 1, T, 'Winnie l\'ourson rend visite à son ami le', '…ibou', 'hibou', '.', 'On ne l\'entend pas, mais hibou commence par un h. Ce h empêche la liaison : on dit « les hiboux » sans « z ».', ['ibou', 'hybou', 'hibout']),
     K('u7-ani-104', 1, T, 'Les grenouilles de la mare chantent comme un', 'or…estre', 'orchestre', '.', 'Dans ce mot savant, le son « k » s\'écrit ch. La carte le cite : un orchestre, une chorale.', ['orquestre', 'orkestre', 'orcestre']),
     K('u7-ani-105', 1, T, 'Le', 'p…on', 'python', 's\'enroule autour d\'une grosse branche.', 'Deux lettres savantes : y pour « i » et th pour « t ». Python est un mot à mémoriser.', ['piton', 'pyton', 'pithon']),
     K('u7-ani-106', 1, T, 'Mon', '…amster', 'hamster', 'remplit ses joues de graines.', 'Hamster commence par un h qu\'on n\'entend pas. Ce h empêche la liaison : on dit « les hamsters » sans « z ».', ['amster', 'ahmster', 'hammster']),
@@ -159,7 +159,7 @@
   LettresBank.add('us-8', [
     // Palier 1 : QCM, -tion, -ssion ou -sion
     N('u8-ani-101', 1, T, 'La', 'protec…ion', 'protection', 'des animaux sauvages est l\'affaire de tous.', 'Pense à « protecteur », de la même famille : on y entend le t. On écrit donc protection.', ['protecsion', 'protecssion', 'proteccion']),
-    N('u8-ani-102', 1, T, 'Le lapin écoute avec', 'atten…ion', 'attention', 'le moindre bruit.', 'Pense à « attentif », de la même famille : on y entend le t. On écrit donc attention.', ['attension', 'attenssion', 'attencion']),
+    N('u8-ani-102', 1, T, 'Mowgli écoute avec', 'atten…ion', 'attention', 'les leçons de Baloo.', 'Pense à « attentif », de la même famille : on y entend le t. On écrit donc attention.', ['attension', 'attenssion', 'attencion']),
     N('u8-ani-103', 1, T, 'Le soigneur nous donne la', 'permi…ion', 'permission', 'de nourrir les chèvres.', 'Le verbe est « permettre ». Avec les verbes en -mettre, on écrit -ssion : la permission.', ['permition', 'permision', 'permicion']),
     N('u8-ani-104', 1, T, 'Nous regardons une', 'émi…ion', 'émission', 'sur les ours polaires.', 'Le verbe est « émettre ». Avec les verbes en -mettre, on écrit -ssion : une émission.', ['émition', 'émision', 'émicion']),
     N('u8-ani-105', 1, T, 'Ce soir, on voit des lions à la', 'télévi…ion', 'télévision', '.', 'On entend « zion » : c\'est -sion avec un seul s, comme dans l\'exemple de la carte.', ['télévition', 'télévission', 'télévizion']),

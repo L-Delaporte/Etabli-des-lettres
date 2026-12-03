@@ -58,7 +58,7 @@
 
   LettresBank.add('us-6', [
     // Palier 1 : QCM, g dur ou g doux selon la lettre qui suit
-    G('u6-esp-101', 1, T, 'Notre Soleil fait partie d\'une', '…alaxie', 'galaxie', 'appelée la Voie lactée.', 'Devant le a, le g est dur : une galaxie. Pas besoin d\'ajouter un u, il ne sert que devant e ou i.', ['jalaxie', 'gualaxie', 'ghalaxie']),
+    G('u6-esp-101', 1, T, 'Dans Train de nuit dans la Voie lactée, deux amis traversent notre', '…alaxie', 'galaxie', '.', 'Devant le a, le g est dur : une galaxie. Pas besoin d\'ajouter un u, il ne sert que devant e ou i.', ['jalaxie', 'gualaxie', 'ghalaxie']),
     G('u6-esp-102', 1, T, 'La fusée traverse un gros', 'nua…e', 'nuage', 'blanc.', 'Devant le e, le g est doux comme un j : un nuage. Les mots en -age s\'écrivent avec g, jamais avec j.', ['nuaje', 'nuague', 'nuagge']),
     G('u6-esp-103', 1, T, 'Le', 'voya…e', 'voyage', 'vers la Lune dure trois jours.', 'Devant le e, le g chante « j » : un voyage. Pense à « voyageur », qui garde le g.', ['voyaje', 'voyague', 'voyagge']),
     G('u6-esp-104', 1, T, 'Le', '…ide', 'guide', 'de l\'observatoire nous montre les étoiles.', 'Devant le i, le g serait doux : « gide » se lirait « jide ». Le u garde le g dur : un guide.', ['gide', 'gyde', 'jide']),
@@ -84,13 +84,13 @@
     // Palier 3 : saisie, e ou u à glisser
     G('u6-esp-301', 3, T, 'Une', '…irlande', 'guirlande', 'd\'étoiles brille au-dessus de l\'observatoire.', 'Le u garde le g dur devant le i : une guirlande. Sans lui, on lirait « jirlande ».'),
     G('u6-esp-302', 3, T, 'Le Soleil se couche : le ciel devient', 'oran…e', 'orange', '.', 'Devant le e, le g est doux comme un j : orange. Pense à « orangé », qui garde le g.'),
-    G('u6-esp-303', 3, T, 'Sur sa carte, le pilote note la latitude et la', 'lon…itude', 'longitude', 'du point d\'atterrissage.', 'Devant le i, le g est doux comme un j : longitude. On écrit g, et non j, comme dans « gigantesque ».'),
+    G('u6-esp-303', 3, T, 'Sur sa carte, le Gun-Club note la latitude et la', 'lon…itude', 'longitude', 'de son canon géant.', 'Devant le i, le g est doux comme un j : longitude. On écrit g, et non j, comme dans « gigantesque ».'),
     G('u6-esp-304', 3, T, 'Depuis la cabine, nous', 'diri…ons', 'dirigeons', 'la fusée vers la Lune.', 'Pour garder le g doux devant le o, on glisse un e : nous dirigeons, comme nous mangeons.'),
     G('u6-esp-305', 3, T, 'Hier, l\'astronaute', 'ran…ait', 'rangeait', 'ses outils dans un tiroir.', 'Devant le a, on glisse un e pour garder le g doux : il rangeait, du verbe ranger.'),
     G('u6-esp-306', 3, T, 'La sonde', 'plon…ait', 'plongeait', 'doucement vers Jupiter.', 'Pour garder le son « j » devant le a, on ajoute un e : elle plongeait, du verbe plonger.'),
     G('u6-esp-307', 3, T, 'Pendant les longs mois de la mission, les astronautes', 'parta…aient', 'partageaient', 'tous leurs repas.', 'Devant le a, on glisse un e pour garder le g doux : ils partageaient, du verbe partager.'),
     G('u6-esp-308', 3, T, 'Dans la station, une machine fabrique l\'', 'oxy…ène', 'oxygène', 'que respirent les astronautes.', 'Devant le è, le g est doux comme un j : l\'oxygène. Ce son s\'écrit g, et non j, dans ce mot savant.'),
-    G('u6-esp-309', 3, T, 'L\'astronaute, un peu', 'fati…é', 'fatigué', ', s\'endort dans son sac de couchage.', 'Sans u, on lirait « fatijé ». Le u garde le g dur devant le é : fatigué.'),
+    G('u6-esp-309', 3, T, 'Le Petit Prince, un peu', 'fati…é', 'fatigué', ', s\'endort loin de sa planète.', 'Sans u, on lirait « fatijé ». Le u garde le g dur devant le é : fatigué.'),
     G('u6-esp-310', 3, T, 'Soudain, une comète à la longue chevelure', 'sur…issait', 'surgissait', 'derrière la Lune.', 'Devant le i, le g est doux comme un j : elle surgissait, du verbe surgir. Aucun e n\'est à glisser devant i.'),
 
     // Palier 4 : pièges (u muet mais indispensable, e glissé, g déjà dur)

@@ -26,7 +26,7 @@
     M('a9-esp-106', 1, T, 'La fusée emporte', 'tout', 'tous', 'les colis pour la station.', '« Tout » est devant le nom « les colis », masculin pluriel : il s\'accorde avec lui et devient « tous ».', ['tout', 'toute', 'toutes']),
     M('a9-esp-107', 1, T, 'Mars et la Terre ne tournent pas à la', 'même', 'même', 'vitesse autour du Soleil.', 'Ici, « même » veut dire « pareille » et se place devant le nom « vitesse », au singulier : il ne prend pas de s.', ['mêmes', 'mème', 'meme']),
     M('a9-esp-108', 1, T, 'Ce soir, la pleine Lune éclaire', 'tout', 'tout', 'le jardin de l\'observatoire.', '« Tout » est devant le nom « le jardin », masculin singulier : il garde sa forme de départ, « tout ».', ['tous', 'toute', 'toutes']),
-    M('a9-esp-109', 1, T, 'Mes cousins et moi regardons les', 'même', 'mêmes', 'vidéos sur les volcans de Mars.', 'Ici, « même » veut dire « pareil » et se place devant le nom « vidéos », au pluriel : il prend un s, mêmes.', ['même', 'mêmmes', 'mèmes']),
+    M('a9-esp-109', 1, T, 'Mes cousins et moi regardons les', 'même', 'mêmes', 'dessins du Petit Prince.', 'Ici, « même » veut dire « pareil » et se place devant le nom « dessins », au pluriel : il prend un s, mêmes.', ['même', 'mêmmes', 'mèmes']),
     M('a9-esp-110', 1, T, 'Ce documentaire raconte', 'tout', 'toute', 'l\'histoire de la conquête spatiale.', '« Tout » est devant le nom « l\'histoire », féminin singulier : il s\'accorde avec lui et prend un e, toute.', ['tout', 'tous', 'toutes']),
 
     // Palier 2 : saisie, cas simples
@@ -126,7 +126,7 @@
     W('a11-esp-106', 1, T, 'Ces photos de nébuleuses sont de vrais', 'chef-d\'œuvre', 'chefs-d\'œuvre', '.', 'Un chef-d\'œuvre est le plus beau travail d\'un artiste : seul « chef » prend un s, « d\'œuvre » ne change pas.', ['chef-d\'œuvres', 'chefs-d\'œuvres', 'chef-d\'œuvre']),
     W('a11-esp-107', 1, T, 'Le documentaire sur Mars a des', 'sous-titre', 'sous-titres', 'en plusieurs langues.', '« Sous » est un petit mot qui ne change jamais ; seul le nom « titre » prend un s après « des ».', ['sous-titre', 'sou-titres', 'sous-titrent']),
     W('a11-esp-108', 1, T, 'Les roches rapportées de la Lune sont rangées dans des', 'coffre-fort', 'coffres-forts', '.', '« Coffre » est un nom et « fort » un adjectif : les deux mots prennent un s au pluriel.', ['coffre-forts', 'coffres-fort', 'coffre-fort']),
-    W('a11-esp-109', 1, T, 'Ma grand-mère montre la Lune à ses', 'petit-enfant', 'petits-enfants', 'dans sa lunette.', '« Petit » est un adjectif et « enfant » un nom : les deux mots prennent un s après « ses ».', ['petit-enfants', 'petits-enfant', 'petit-enfant']),
+    W('a11-esp-109', 1, T, 'Ma grand-mère lit De la Terre à la Lune à ses', 'petit-enfant', 'petits-enfants', '.', '« Petit » est un adjectif et « enfant » un nom : les deux mots prennent un s après « ses ».', ['petit-enfants', 'petits-enfant', 'petit-enfant']),
     W('a11-esp-110', 1, T, 'Comme dans les', 'sous-marin', 'sous-marins', ', les astronautes vivent longtemps dans un petit espace.', '« Sous » ne change jamais ; « marin » est un adjectif qui devient un nom : lui seul prend un s.', ['sous-marin', 'sou-marins', 'sous-marrins']),
 
     // Palier 2 : saisie, noms courants
@@ -168,7 +168,7 @@
 
   LettresBank.add('acc-12', [
     // Palier 1 : QCM, toutes les cartes
-    P('a12-esp-101', 1, T, 'Les anneaux de Saturne sont faits de milliards de', 'morceau', 'morceaux', 'de glace.', '« Milliards de » annonce beaucoup de morceaux, donc le pluriel, et les noms en -eau prennent un x : un morceau, des morceaux.', ['morceau', 'morceaus', 'morceauxs']),
+    P('a12-esp-101', 1, T, 'Micromégas admire les anneaux de Saturne, faits de milliards de', 'morceau', 'morceaux', 'de glace.', '« Milliards de » annonce beaucoup de morceaux, donc le pluriel, et les noms en -eau prennent un x : un morceau, des morceaux.', ['morceau', 'morceaus', 'morceauxs']),
     A('a12-esp-102', 1, T, 'Uranus est une planète très', 'froid', 'froide', 'et très penchée sur le côté.', 'L\'adjectif parle de « une planète », féminin singulier : on ajoute un e, froide.', ['froid', 'froids', 'froides']),
     V('a12-esp-103', 1, T, 'Chaque soir, mes parents et moi', 'regarder', 'regardons', 'la Lune depuis le balcon.', 'Le sujet « mes parents et moi » veut dire « nous » : au présent, le verbe prend -ons, nous regardons.', ['regardent', 'regarde', 'regardez']),
     E('a12-esp-104', 1, T, 'Les sondes jumelles sont', 'partir', 'parties', 'vers les confins du système solaire.', 'Avec « être », le participe s\'accorde avec le sujet « les sondes jumelles », féminin pluriel : parties.', ['partis', 'partie', 'partir']),

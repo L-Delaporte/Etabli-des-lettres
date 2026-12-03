@@ -11,7 +11,7 @@
     S('u5-inv-101', 1, T, 'Cette', 'bro…e', 'brosse', 'à dents électrique tourne toute seule.', 'On entend « s » entre deux voyelles : il faut deux s. Avec un seul s, on lirait « broze », comme une rose.', ['brose', 'broce', 'broçe']),
     S('u5-inv-102', 1, T, 'Le congélateur fabrique des', 'gla…ons', 'glaçons', 'en quelques heures.', 'Devant le o, le c a besoin d\'une cédille pour faire « s » : des glaçons. Sans elle, on lirait « glakons ».', ['glacons', 'glasons', 'glassons']),
     S('u5-inv-103', 1, T, 'Le bras du robot', 'po…e', 'pose', 'chaque vis à sa place.', 'On entend « z » entre deux voyelles : un seul s suffit, comme dans « une rose ». Poser, posé, même famille.', ['posse', 'poce', 'poçe']),
-    S('u5-inv-104', 1, T, 'L\'inventrice trouve une nouvelle', 'fa…on', 'façon', 'de recycler le plastique.', 'Devant le o, le c prend une cédille pour garder le son « s » : une façon. Sans elle, on dirait « fakon ».', ['facon', 'fason', 'fasson']),
+    S('u5-inv-104', 1, T, 'Willy Wonka trouve une nouvelle', 'fa…on', 'façon', 'de fabriquer des bonbons.', 'Devant le o, le c prend une cédille pour garder le son « s » : une façon. Sans elle, on dirait « fakon ».', ['facon', 'fason', 'fasson']),
     S('u5-inv-105', 1, T, 'Ce petit robot aide les ouvriers à', 'pou…er', 'pousser', 'les chariots lourds.', 'On entend « s » entre deux voyelles : on double le s. Avec un seul s, on lirait « pouzer ».', ['pouser', 'poucer', 'pouçer']),
     S('u5-inv-106', 1, T, 'Les frères Lumière ont présenté le', '…inéma', 'cinéma', 'au public en 1895.', 'Le c fait « s » devant e, i, y : le cinéma, comme une cerise. C\'est un mot à mémoriser, sans cédille devant le i.', ['sinéma', 'ssinéma', 'çinéma']),
     S('u5-inv-107', 1, T, 'Dans cette', 'u…ine', 'usine', ', des machines assemblent les vélos.', 'On entend « z » entre deux voyelles : un seul s suffit, comme dans « une rose » ou « un oiseau ».', ['ussine', 'ucine', 'uçine']),
@@ -32,7 +32,7 @@
     S('u5-inv-210', 2, T, 'En 1926, Robert Goddard lance la première', 'fu…ée', 'fusée', 'à carburant liquide.', 'On entend « z » entre deux voyelles : un seul s suffit, comme dans « une rose ».'),
 
     // Palier 3 : saisie, tous les cas mêlés
-    S('u5-inv-301', 3, T, 'Après vingt essais, l\'ingénieure finit par', 'réu…ir', 'réussir', 'son expérience.', 'On entend « s » entre deux voyelles : il faut deux s. Réussite, même famille, toujours avec ss.'),
+    S('u5-inv-301', 3, T, 'Après des mois de calculs, le Gun-Club espère', 'réu…ir', 'réussir', 'son tir vers la Lune.', 'On entend « s » entre deux voyelles : il faut deux s. Réussite, même famille, toujours avec ss.'),
     S('u5-inv-302', 3, T, 'Le robot nettoie toute la', 'surfa…e', 'surface', 'du panneau solaire.', 'Le c fait « s » devant e, i, y : une surface. Devant le e final, le c n\'a pas besoin de cédille.'),
     S('u5-inv-303', 3, T, 'Au bout de son long fil, ce drone de pêche descend un', 'hame…on', 'hameçon', 'sans abîmer le poisson.', 'Devant le o, le c prend une cédille pour faire « s » : un hameçon. Sans elle, on lirait « hamekon ».'),
     S('u5-inv-304', 3, T, 'Ce jouet saute très haut grâce à un', 're…ort', 'ressort', 'caché.', 'On entend « s » entre deux voyelles : il faut deux s. Avec un seul s, on lirait « rezor ».'),
@@ -203,6 +203,6 @@
     N('u8-inv-407', 4, T, 'Dans le four, la', 'fu…ion', 'fusion', 'du métal demande une forte chaleur.', 'On entend « zion » : c\'est -sion avec un seul s. Pense au verbe « fusionner », avec le même s.'),
     N('u8-inv-408', 4, T, 'Sur le chantier, le marteau-piqueur fonctionne par', 'percu…ion', 'percussion', '.', 'Percussion est un mot à retenir : on entend « s » et on écrit deux s, comme dans discussion.'),
     N('u8-inv-409', 4, T, 'L\'aimant crée une force d\'', 'attrac…ion', 'attraction', 'sur le fer.', 'Pense à « attractif », avec un t : on écrit une attraction, avec -tion après le c.'),
-    N('u8-inv-410', 4, T, 'Ce ballon gonflé à l\'hélium réussit son', 'ascen…ion', 'ascension', 'jusqu\'à trois mille mètres.', 'Ascension s\'écrit -sion après le n, avec sc au milieu : un mot à retenir. Pense à « ascenseur », de la même famille.')
+    N('u8-inv-410', 4, T, 'Le ballon du docteur Fergusson réussit son', 'ascen…ion', 'ascension', 'au-dessus de l\'Afrique.', 'Ascension s\'écrit -sion après le n, avec sc au milieu : un mot à retenir. Pense à « ascenseur », de la même famille.')
   ]);
 })();

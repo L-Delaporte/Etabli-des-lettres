@@ -19,7 +19,7 @@
 
   LettresBank.add('acc-9', [
     // Palier 1 : QCM, « tout » devant un nom, « même » au sens de « pareil » ou « aussi »
-    M('a9-mys-101', 1, T, 'Le détective cherche la clé pendant', 'tout', 'toute', 'la soirée.', '« Tout » est devant le nom « la soirée », féminin singulier : il s\'accorde avec lui et devient « toute ».', ['tout', 'toutes', 'tous']),
+    M('a9-mys-101', 1, T, 'Sherlock Holmes cherche un indice pendant', 'tout', 'toute', 'la soirée.', '« Tout » est devant le nom « la soirée », féminin singulier : il s\'accorde avec lui et devient « toute ».', ['tout', 'toutes', 'tous']),
     M('a9-mys-102', 1, T, 'Le club des enquêteurs se réunit', 'tout', 'tous', 'les mercredis dans la cabane.', '« Tout » est devant « les mercredis », masculin pluriel : il s\'accorde et s\'écrit « tous ».', ['tout', 'toutes', 'toute']),
     M('a9-mys-103', 1, T, 'Inès a résolu', 'tout', 'toutes', 'les énigmes du vieux livre.', '« Tout » est devant « les énigmes », féminin pluriel : il prend la marque du féminin et du pluriel, « toutes ».', ['tout', 'tous', 'toute']),
     M('a9-mys-104', 1, T, 'Lila a lu', 'tout', 'tout', 'le journal pour trouver un indice.', '« Tout » est devant « le journal », masculin singulier : il ne change pas, on écrit « tout le journal ».', ['tous', 'toute', 'toutes']),
@@ -27,7 +27,7 @@
     M('a9-mys-106', 1, T, 'Tom et Lou suivent la', 'même', 'même', 'piste depuis ce matin.', '« Même » veut dire « pareille » et parle de « la piste », au singulier : il ne prend pas de s.', ['mêmes', 'mème', 'meme']),
     M('a9-mys-107', 1, T, '', 'même', 'Même', 'les parents participent au jeu de piste.', 'Ici, « même » veut dire « aussi » : il ne change pas, même devant un nom au pluriel comme « les parents ».', ['Mêmes', 'Mème', 'Meme']),
     M('a9-mys-108', 1, T, 'Le code secret du coffre change', 'tout', 'tous', 'les trois jours.', '« Tout » est devant « les trois jours », masculin pluriel : il s\'accorde et devient « tous ».', ['tout', 'toutes', 'toute']),
-    M('a9-mys-109', 1, T, 'Nous cherchons le livre disparu dans', 'tout', 'toute', 'la bibliothèque.', '« Tout » est devant « la bibliothèque », féminin singulier : il prend un e, « toute la bibliothèque ».', ['tout', 'toutes', 'tous']),
+    M('a9-mys-109', 1, T, 'Nous cherchons Le Mystère de la chambre jaune dans', 'tout', 'toute', 'la bibliothèque.', '« Tout » est devant « la bibliothèque », féminin singulier : il prend un e, « toute la bibliothèque ».', ['tout', 'toutes', 'tous']),
     M('a9-mys-110', 1, T, 'Les enquêtrices posent les', 'même', 'mêmes', 'questions à chaque témoin.', '« Même » est devant le nom « questions » et veut dire « pareilles » : il s\'accorde au pluriel, mêmes.', ['même', 'mème', 'mèmes']),
 
     // Palier 2 : saisie, « tout » devant un nom, « même » pareil ou aussi
@@ -127,7 +127,7 @@
     W('a11-mys-106', 1, T, 'Au bord de l\'étang, Lou compte trois', 'poisson-chat', 'poissons-chats', 'endormis.', 'Deux noms : « poisson » et « chat » prennent tous les deux un s, des poissons-chats.', ['poisson-chats', 'poissons-chat', 'poisson-chat']),
     W('a11-mys-107', 1, T, 'Dans le jardin, Lou observe trois', 'rouge-gorge', 'rouges-gorges', 'sur la clôture.', 'Un adjectif, « rouge », et un nom, « gorge » : les deux mots prennent un s, des rouges-gorges.', ['rouge-gorges', 'rouges-gorge', 'rouge-gorge']),
     W('a11-mys-108', 1, T, 'Le club organise deux', 'pique-nique', 'pique-niques', 'pour fêter les énigmes résolues.', '« Pique » vient du verbe piquer et ne change pas ; « nique » prend un s : des pique-niques.', ['piques-niques', 'pique-nique', 'piques-nique']),
-    W('a11-mys-109', 1, T, 'Mes deux', 'grand-père', 'grands-pères', 'adorent les romans policiers.', 'Un adjectif, « grand », et un nom, « père » : les deux mots prennent un s, des grands-pères.', ['grand-pères', 'grands-père', 'grand-père']),
+    W('a11-mys-109', 1, T, 'Mes deux', 'grand-père', 'grands-pères', 'adorent les aventures d\'Arsène Lupin.', 'Un adjectif, « grand », et un nom, « père » : les deux mots prennent un s, des grands-pères.', ['grand-pères', 'grands-père', 'grand-père']),
     W('a11-mys-110', 1, T, 'Le gagnant du jeu de piste reçoit un', 'casse-tête', 'casse-tête', 'en bois.', 'Le petit mot « un » annonce un seul objet : le nom composé reste au singulier, un casse-tête.', ['casse-têtes', 'casses-têtes', 'casses-tête']),
 
     // Palier 2 : saisie, nom + nom, adjectif + nom, verbe + nom

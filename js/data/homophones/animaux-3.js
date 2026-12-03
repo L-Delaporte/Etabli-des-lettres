@@ -78,7 +78,7 @@
     MM('h10-ani-107', 1, T, 'Chaque soir, la fermière', 'met', 'les poules à l\'abri dans le poulailler.', 'On peut dire « la fermière mettait les poules à l\'abri » : c\'est le verbe mettre. On écrit « met ».'),
     MM('h10-ani-108', 1, T, 'Tu', 'mets', 'tes bottes pour aller voir les cochons.', 'On peut dire « tu mettais tes bottes » : c\'est le verbe mettre. Avec « tu », on écrit « mets ».'),
     MM('h10-ani-109', 1, T, '', 'Mes', 'chats dorment au soleil, et mon chien aussi.', 'On peut dire « mon chat », comme « mon chien » : ce sont les chats à moi, les miens. On écrit « mes ».'),
-    MM('h10-ani-110', 1, T, 'Le kiwi est un oiseau,', 'mais', 'il ne sait pas voler.', 'On peut dire « c\'est un oiseau, pourtant il ne sait pas voler » : les idées s\'opposent. C\'est « mais ».'),
+    MM('h10-ani-110', 1, T, 'Black Beauty est un cheval,', 'mais', 'c\'est lui qui raconte sa vie.', 'On peut dire « c\'est un cheval, pourtant c\'est lui qui raconte sa vie » : les idées s\'opposent. C\'est « mais ».'),
 
     // Palier 2 : saisie près / prêt / prête / prêts
     PR('h10-ani-201', 2, T, 'Les hirondelles font leur nid', 'près', 'du toit de la grange.', '« Près de » veut dire « pas loin de » : le nid est proche du toit. On ne peut pas dire « prête » : c\'est « près ».'),
@@ -119,7 +119,7 @@
 
   LettresBank.add('homo-11', [
     // Palier 1 : QCM quoique / quoi que
-    QO('h11-ani-101', 1, T, '', 'Quoique', 'le paresseux soit lent, il grimpe bien.', 'On peut dire « bien que le paresseux soit lent » : le sens ne change pas. On écrit « quoique », en un mot.'),
+    QO('h11-ani-101', 1, T, '', 'Quoique', 'Winnie l\'ourson ait peu de cervelle, il est gentil.', 'On peut dire « bien que Winnie l\'ourson ait peu de cervelle » : le sens ne change pas. On écrit « quoique », en un mot.'),
     QO('h11-ani-102', 1, T, '', 'Quoi que', 'tu lui donnes, ma chèvre le goûte.', 'Cela veut dire « n\'importe quelle chose que tu lui donnes ». « Bien que » ne marche pas : c\'est « quoi que ».'),
     QO('h11-ani-103', 1, T, 'Le hérisson sort la nuit,', 'quoique', 'sa vue soit faible.', 'On peut dire « bien que sa vue soit faible » : le sens reste le même. On écrit « quoique », en un mot.'),
     QO('h11-ani-104', 1, T, 'Mon chien me fait la fête,', 'quoi que', 'je fasse.', 'Il me fait la fête, peu importe ce que je fais. « Bien que je fasse » n\'a pas de sens : c\'est « quoi que ».'),
@@ -174,7 +174,7 @@
     S('h12-ani-103', 1, T, 'Les marmottes', 'sont', 'sorties de leur terrier.', 'On peut dire « les marmottes étaient sorties » : c\'est le verbe être. On écrit « sont ».'),
     O('h12-ani-104', 1, T, 'Au zoo,', 'on', 'nourrit les manchots avec des poissons.', 'On peut dire « au zoo, il nourrit les manchots » : le mot désigne quelqu\'un. On écrit « on », sans t.'),
     U('h12-ani-105', 1, T, 'Au goûter, le cochon d\'Inde mange une carotte', 'ou', 'une pomme.', 'On peut dire « une carotte ou bien une pomme » : c\'est un choix. On écrit « ou », sans accent.'),
-    C('h12-ani-106', 1, T, 'Le chat', 'se', 'lave avec sa langue.', 'Avec « je », on dirait « je me lave » : c\'est le verbe « se laver ». On écrit « se ».'),
+    C('h12-ani-106', 1, T, 'Le Petit Monde de Charlotte', 'se', 'passe à la ferme.', 'C\'est le verbe « se passer » : on dirait « l\'histoire se passe à la ferme ». On écrit « se ».'),
     L('h12-ani-107', 1, T, 'Pose le seau', 'là', ', à côté de l\'abreuvoir.', 'On peut dire « pose le seau ici » : le mot indique un lieu. On écrit « là », avec un accent.'),
     R('h12-ani-108', 1, T, 'Les oiseaux nourrissent', 'leurs', 'petits dans le nid.', 'Chaque couple d\'oiseaux a plusieurs petits : devant ce nom au pluriel, on écrit « leurs », avec un s.'),
     XP('h12-ani-109', 1, T, 'En hiver, les poules se couchent', 'plus tôt', 'qu\'en été.', 'On peut dire « plus tard qu\'en été » : la phrase garde un sens, celui du moment. On écrit « plus tôt ».'),

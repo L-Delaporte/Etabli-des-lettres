@@ -109,7 +109,7 @@
   LettresBank.add('homo-7', [
     // Palier 1 : QCM tout / tous / toute / toutes
     TT('h7-myt-101', 1, T, 'Zeus règne sur', 'tous', 'les dieux de l\'Olympe.', 'Le nom « dieux » est masculin pluriel, avec « les » devant : on écrit « tous les dieux ».'),
-    TT('h7-myt-102', 1, T, 'Le messager Hermès connaît', 'tous', 'les chemins du monde.', '« Les chemins » est un nom masculin pluriel : on écrit « tous », avec un s.'),
+    TT('h7-myt-102', 1, T, 'Sun Wukong, le Roi des singes, connaît', 'tous', 'les chemins du ciel.', '« Les chemins » est un nom masculin pluriel : on écrit « tous », avec un s.'),
     TT('h7-myt-103', 1, T, 'Le dieu Thor protège', 'tous', 'les habitants de Midgard, le monde des humains.', 'Devant « les habitants », un nom masculin pluriel, on écrit « tous » avec un s.'),
     TT('h7-myt-104', 1, T, 'Les deux corbeaux d\'Odin survolent', 'tout', 'le monde chaque jour.', '« Le monde » est masculin singulier, avec « le » devant : on écrit « tout », sans s.'),
     TT('h7-myt-105', 1, T, 'Prométhée a offert le feu à', 'tout', 'le peuple des humains.', '« Le peuple » est un nom masculin singulier : on écrit « tout le peuple », sans s et sans e.'),
@@ -159,7 +159,7 @@
   LettresBank.add('homo-8', [
     // Palier 1 : QCM peu / peut / peux
     PP('h8-myt-101', 1, T, 'Le phénix', 'peut', 'renaître de ses cendres.', 'On peut dire « le phénix pouvait renaître » : c\'est le verbe pouvoir, donc « peut ».'),
-    PP('h8-myt-102', 1, T, 'Grâce à ses sandales ailées, Hermès', 'peut', 'voler au-dessus des mers.', 'On peut dire « Hermès pouvait voler » : c\'est le verbe pouvoir avec « il », donc « peut ».'),
+    PP('h8-myt-102', 1, T, 'Grâce à son kantele, le barde Väinämöinen', 'peut', 'enchanter le monde entier.', 'On peut dire « Väinämöinen pouvait enchanter » : c\'est le verbe pouvoir avec « il », donc « peut ».'),
     PP('h8-myt-103', 1, T, 'Le dieu Thor', 'peut', 'faire gronder le tonnerre avec son marteau.', 'On peut dire « Thor pouvait faire gronder le tonnerre » : c\'est le verbe pouvoir, donc « peut ».'),
     PP('h8-myt-104', 1, T, 'Depuis son trône, Odin', 'peut', 'voir tous les mondes.', 'On peut dire « Odin pouvait voir » : c\'est le verbe pouvoir avec « il », on écrit « peut ».'),
     PP('h8-myt-105', 1, T, 'Le dieu Pan dort un', 'peu', 'chaque jour à midi.', '« Pan dort un pouvait » n\'a pas de sens. Ici, le mot veut dire « pas beaucoup » : on écrit « peu ».'),

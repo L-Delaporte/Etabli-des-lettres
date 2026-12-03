@@ -8,7 +8,7 @@
 
   LettresBank.add('conj-1', [
     // Palier 1 : QCM, verbes en -er, dont -cer et -ger avec nous
-    P('c1-mys-101', 1, T, 'En ce moment, l\'enquêtrice', 'observer', 'observe', 'les traces sous sa loupe.', '« En ce moment » indique le présent. Avec « l\'enquêtrice » (elle), un verbe en -er prend -e : elle observe.', ['observes', 'observent', 'observait']),
+    P('c1-mys-101', 1, T, 'En ce moment, Sherlock Holmes', 'observer', 'observe', 'les traces sous sa loupe.', '« En ce moment » indique le présent. Avec « Sherlock Holmes » (il), un verbe en -er prend -e : il observe.', ['observes', 'observent', 'observait']),
     P('c1-mys-102', 1, T, 'Chaque soir, nous', 'tracer', 'traçons', 'un plan du quartier.', 'C\'est une habitude au présent. Avec « nous », on ajoute -ons et une cédille garde le son [s] : nous traçons.', ['tracons', 'traçont', 'trace']),
     P('c1-mys-103', 1, T, 'Aujourd\'hui, tu', 'chercher', 'cherches', 'la clé du coffre dans le grenier.', '« Aujourd\'hui » indique le présent. Avec « tu », un verbe en -er prend la terminaison -es : tu cherches.', ['cherche', 'cherchent', 'cherchez']),
     P('c1-mys-104', 1, T, 'Depuis ce matin, nous', 'partager', 'partageons', 'les indices avec toute la classe.', 'Avec « nous », le présent prend -ons ; on garde le e après le g pour entendre « je » : nous partageons.', ['partagons', 'partageont', 'partage']),
@@ -70,7 +70,7 @@
     I('c2-mys-110', 1, T, 'Lorsque nous habitions à la mer, nous', 'ramasser', 'ramassions', 'des coquillages pour décorer notre cabane secrète.', '« Lorsque nous habitions » indique un passé qui durait : imparfait. Avec « nous », la terminaison est -ions.', ['ramassons', 'ramassiez', 'ramasserons']),
 
     // Palier 2 : saisie, verbes des 2e et 3e groupes
-    I('c2-mys-201', 2, T, 'Autrefois, le vieux jardinier', 'connaître', 'connaissait', 'tous les passages secrets du château.', '« Autrefois » indique un état qui durait : imparfait. On part de « nous connaissons » : il connaissait, avec -ait.'),
+    I('c2-mys-201', 2, T, 'Autrefois, le vieux jardinier', 'connaître', 'connaissait', 'toutes les aventures d\'Arsène Lupin.', '« Autrefois » indique un état qui durait : imparfait. On part de « nous connaissons » : il connaissait, avec -ait.'),
     I('c2-mys-202', 2, T, 'Quand il était petit, Hugo', 'finir', 'finissait', 'toujours ses énigmes avant le goûter.', '« Quand il était petit » montre une habitude passée : imparfait. On part de « nous finissons » : il finissait.'),
     I('c2-mys-203', 2, T, 'À cette époque, nous', 'prendre', 'prenions', 'le train pour rejoindre le club d\'enquête.', '« À cette époque » indique une habitude passée : imparfait. On part de « nous prenons » : nous prenions.'),
     I('c2-mys-204', 2, T, 'Autrefois, du haut de la tour, les gardiens', 'voir', 'voyaient', 'tout le village.', '« Autrefois » indique un état qui durait : imparfait. On part de « nous voyons » : ils voyaient, avec un y.'),
@@ -158,7 +158,7 @@
 
   LettresBank.add('conj-4', [
     // Palier 1 : QCM, les quatre formes
-    E('c4-mys-101', 1, T, 'Le détective va', 'examiner', 'examiner', 'la serrure avec sa loupe.', 'Après le verbe « aller », le second verbe reste à l\'infinitif : on peut dire « va vendre », donc -er.', ['examiné', 'examinait', 'examinez']),
+    E('c4-mys-101', 1, T, 'Rouletabille va', 'examiner', 'examiner', 'la serrure de la chambre jaune.', 'Après le verbe « aller », le second verbe reste à l\'infinitif : on peut dire « va vendre », donc -er.', ['examiné', 'examinait', 'examinez']),
     E('c4-mys-102', 1, T, 'Hier, Clara a', 'trouver', 'trouvé', 'un message sous la porte.', 'Après l\'auxiliaire « avoir » (a), on écrit le participe passé : on peut dire « a vendu », donc -é.', ['trouver', 'trouvait', 'trouvez']),
     E('c4-mys-103', 1, T, 'Autrefois, le gardien', 'fermer', 'fermait', 'le musée à clé chaque soir.', '« Autrefois » indique une habitude passée : imparfait. On dirait « il vendait », donc -ait.', ['fermer', 'fermé', 'fermez']),
     E('c4-mys-104', 1, T, 'En ce moment, avec vos loupes, vous', 'observer', 'observez', 'chaque détail de la photo.', '« En ce moment » montre le présent. Avec « vous », la terminaison est -ez : on dirait « vous prenez ».', ['observer', 'observé', 'observiez']),

@@ -16,7 +16,7 @@
     CS('h5-his-106', 1, T, "Dans", "ces", "jardins-là, Le Nôtre a tracé de longues allées.", "On montre des jardins précis, ceux-là. Au singulier, on dirait « ce jardin-là » : c'est donc « ces »."),
     CS('h5-his-107', 1, T, "Regarde cette grande tour de fer :", "c'est", "la tour Eiffel !", "On peut dire « cela est la tour Eiffel » : on présente le monument, c'est donc « c'est »."),
     CS('h5-his-108', 1, T, "", "C'est", "en Chine que le papier a été inventé.", "On peut dire « cela est en Chine que le papier a été inventé » : on présente un pays, donc « c'est »."),
-    CS('h5-his-109', 1, T, "Pour la foire du village, le jongleur", "s'est", "déguisé en roi.", "Avec « je », on dirait « je me suis déguisé » : c'est le verbe « se déguiser », donc « s'est »."),
+    CS('h5-his-109', 1, T, "Dans Le Prince et le Pauvre, Tom", "s'est", "habillé en prince.", "Avec « je », on dirait « je me suis habillé » : c'est le verbe « s'habiller », donc « s'est »."),
     CS('h5-his-110', 1, T, "Pour la fête du château, la princesse", "s'est", "habillée de soie.", "C'est le verbe « s'habiller » : avec « je », on dirait « je me suis habillé ». On écrit « s'est »."),
 
     // Palier 2 : saisie c'est / s'est / sait / ses
@@ -108,7 +108,7 @@
 
   LettresBank.add('homo-7', [
     // Palier 1 : QCM tout / tous / toute / toutes
-    TT('h7-his-101', 1, T, "Le roi Louis XIV invite", "tous", "les courtisans à une fête.", "Le nom « courtisans » est masculin pluriel, avec « les » devant : on écrit « tous les courtisans »."),
+    TT('h7-his-101', 1, T, "Monsieur Jourdain écoute", "tous", "les conseils de ses maîtres.", "Le nom « conseils » est masculin pluriel, avec « les » devant : on écrit « tous les conseils »."),
     TT('h7-his-102', 1, T, "Le moine recopie", "tous", "les livres de l'abbaye.", "« Les livres » est un nom masculin pluriel : on écrit « tous », avec un s."),
     TT('h7-his-103', 1, T, "L'école de Jules Ferry accueille", "tous", "les élèves du village.", "Devant « les élèves », ici au masculin pluriel, on écrit « tous » avec un s."),
     TT('h7-his-104', 1, T, "Le train traverse", "tout", "le pays en une journée.", "« Le pays » est masculin singulier, avec « le » devant : on écrit « tout », sans s."),
@@ -160,7 +160,7 @@
     // Palier 1 : QCM peu / peut / peux
     PP('h8-his-101', 1, T, "La montgolfière", "peut", "monter très haut dans le ciel.", "On peut dire « la montgolfière pouvait monter » : c'est le verbe pouvoir, donc « peut »."),
     PP('h8-his-102', 1, T, "Grâce au train, on", "peut", "voyager bien plus vite.", "On peut dire « on pouvait voyager » : c'est le verbe pouvoir avec « on », donc « peut »."),
-    PP('h8-his-103', 1, T, "Le chevalier", "peut", "entrer au château par le pont-levis.", "On peut dire « le chevalier pouvait entrer » : c'est le verbe pouvoir, donc « peut »."),
+    PP('h8-his-103', 1, T, "Dans La Gloire de mon père, Marcel", "peut", "courir les collines.", "On peut dire « Marcel pouvait courir » : c'est le verbe pouvoir, donc « peut »."),
     PP('h8-his-104', 1, T, "Du haut de la tour Eiffel, on", "peut", "voir tout Paris.", "On peut dire « on pouvait voir » : c'est le verbe pouvoir avec « on », on écrit « peut »."),
     PP('h8-his-105', 1, T, "Le moine copiste parle", "peu", "pendant son travail.", "« Le moine parle pouvait » n'a pas de sens. Ici, le mot veut dire « pas beaucoup » : on écrit « peu »."),
     PP('h8-his-106', 1, T, "Les premiers avions volaient très", "peu", "de temps.", "On ne peut pas dire « très pouvait ». Le mot veut dire « pas beaucoup » : on écrit « peu »."),

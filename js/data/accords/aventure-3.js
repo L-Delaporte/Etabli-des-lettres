@@ -15,7 +15,7 @@
     M('a9-ave-106', 1, T, 'Le campement dort', 'tout', 'tout', 'entier sous un ciel plein d\'étoiles.', 'Devant l\'adjectif « entier », « tout » veut dire « complètement ». Il parle du « campement », masculin singulier : tout.', ['toute', 'tous', 'toutes']),
     M('a9-ave-107', 1, T, 'Pendant', 'tout', 'tout', 'le voyage, Lina garde sa boussole dans sa poche.', '« Tout » est devant « le voyage », un nom masculin singulier : il reste « tout », sans e ni s.', ['toute', 'tous', 'toutes']),
     M('a9-ave-108', 1, T, 'Mon frère et moi suivons le', 'même', 'même', 'sentier que les guides.', '« Même » veut dire « pareil » et va avec « le sentier », au singulier : il ne prend pas de s.', ['mêmes', 'meme', 'mêmme']),
-    M('a9-ave-109', 1, T, 'Sur le radeau,', 'tout', 'tous', 'les rameurs avancent au même rythme.', '« Tout » est devant « les rameurs », un nom masculin pluriel : il s\'accorde avec lui et s\'écrit « tous ».', ['tout', 'toute', 'toutes']),
+    M('a9-ave-109', 1, T, 'Sur le radeau de Tom Sawyer,', 'tout', 'tous', 'les rameurs avancent au même rythme.', '« Tout » est devant « les rameurs », un nom masculin pluriel : il s\'accorde avec lui et s\'écrit « tous ».', ['tout', 'toute', 'toutes']),
     M('a9-ave-110', 1, T, 'La grotte est', 'tout', 'toute', 'petite, mais ses parois brillent de cristaux.', 'Devant « petite », « tout » veut dire « très ». « Petite » est féminin et commence par une consonne : on écrit « toute ».', ['tout', 'tous', 'toutes']),
     // Palier 2 : saisie, « tout » et « même » devant un nom
     M('a9-ave-201', 2, T, 'Les explorateurs traversent', 'tout', 'toute', 'cette immense jungle humide en trois longues journées.', '« Tout » va avec le nom « jungle », même si « cette immense » s\'intercale : féminin singulier, toute.'),
@@ -54,7 +54,7 @@
 
   LettresBank.add('acc-10', [
     // Palier 1 : QCM, accord avec le sujet
-    R('a10-ave-101', 1, T, 'Au campement, les explorateurs se sont', 'réveiller', 'réveillés', 'avec le chant des oiseaux.', 'Verbe en « se » : le participe s\'accorde avec le sujet « les explorateurs », masculin pluriel. On ajoute un s.', ['réveillé', 'réveillées', 'réveiller']),
+    R('a10-ave-101', 1, T, 'Au campement, Bilbon et les nains se sont', 'réveiller', 'réveillés', 'avec le chant des oiseaux.', 'Verbe en « se » : le participe s\'accorde avec le sujet « Bilbon et les nains », masculin pluriel. On ajoute un s.', ['réveillé', 'réveillées', 'réveiller']),
     R('a10-ave-102', 1, T, 'La petite Inès s\'est', 'cacher', 'cachée', 'derrière un grand rocher pour jouer.', 'Le participe s\'accorde avec le sujet « la petite Inès », féminin singulier : on ajoute un e, cachée.', ['caché', 'cachés', 'cacher']),
     R('a10-ave-103', 1, T, 'Les perroquets se sont', 'envoler', 'envolés', 'au-dessus de la jungle.', 'Qui est-ce qui s\'est envolé ? « Les perroquets », masculin pluriel : le participe prend un s, envolés.', ['envolé', 'envolées', 'envoler']),
     R('a10-ave-104', 1, T, 'Mes deux sœurs se sont', 'amuser', 'amusées', 'à construire un radeau.', 'Le participe s\'accorde avec le sujet « mes deux sœurs », féminin pluriel : on ajoute -es, amusées.', ['amusé', 'amusés', 'amuser']),
@@ -183,7 +183,7 @@
     S('a12-ave-209', 2, T, 'Les mouettes se sont', 'poser', 'posées', 'sur le mât du radeau.', 'Verbe en « se » : le participe s\'accorde avec le sujet « les mouettes », féminin pluriel, posées.'),
     X('a12-ave-210', 2, T, 'Ses deux', 'petite-fille', 'petites-filles', 'partent explorer la grotte avec lui.', 'Un adjectif et un nom : « petite » et « fille » prennent tous les deux un s, des petites-filles.'),
     // Palier 3 : saisie, cas plus difficiles
-    P('a12-ave-301', 3, T, 'Les explorateurs dessinent tous les', 'détail', 'détails', 'de la carte au trésor.', 'Après « les », le nom est au pluriel : « détail » fait partie des mots en -ail qui prennent un s.'),
+    P('a12-ave-301', 3, T, 'Jim Hawkins observe tous les', 'détail', 'détails', 'de la carte au trésor.', 'Après « les », le nom est au pluriel : « détail » fait partie des mots en -ail qui prennent un s.'),
     A('a12-ave-302', 3, T, 'L\'eau de la source est', 'frais', 'fraîche', 'et très pure.', 'L\'adjectif parle de « l\'eau », féminin singulier : « frais » devient « fraîche » au féminin.'),
     V('a12-ave-303', 3, T, 'Les guides de la vallée', 'connaître', 'connaissent', 'chaque sentier.', 'Le sujet est « les guides », au pluriel, et non « la vallée » : ils connaissent, avec -ent.'),
     E('a12-ave-304', 3, T, 'Mes amies et moi, trois exploratrices, nous sommes', 'revenir', 'revenues', 'au campement avant la nuit.', '« Nous », ce sont « trois exploratrices », féminin pluriel : avec « être », le participe s\'écrit revenues.'),

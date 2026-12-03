@@ -119,9 +119,9 @@
 
   LettresBank.add('gram-7', [
     // Palier 1 : quelle question pose-t-on ?
-    C('g7-inv-101', 1, T, 'Dans « [Dans son atelier], l\'horloger répare une montre », quelle question permet de trouver ce complément ?', 'où ?', sauf(Q7, 'où ?'), 'L\'horloger répare une montre où ? dans son atelier. Ce groupe dit le lieu : on le trouve avec « où ? ».'),
-    C('g7-inv-102', 1, T, 'Dans « [Le mardi], le club de robotique se réunit », quelle question permet de trouver ce complément ?', 'quand ?', sauf(Q7, 'quand ?'), 'Le club se réunit quand ? le mardi. Ce groupe dit le moment : on le trouve avec « quand ? ».'),
-    C('g7-inv-103', 1, T, 'Dans « Le petit robot traverse la pièce [doucement] », quelle question permet de trouver ce complément ?', 'comment ?', sauf(Q7, 'comment ?'), 'Le robot traverse la pièce comment ? doucement. Ce mot dit la manière : on le trouve avec « comment ? ».'),
+    C('g7-inv-101', 1, T, 'Dans « [Dans le Nautilus], le capitaine Nemo étudie la mer », quelle question permet de trouver ce complément ?', 'où ?', sauf(Q7, 'où ?'), 'Le capitaine Nemo étudie la mer où ? dans le Nautilus. Ce groupe dit le lieu : on le trouve avec « où ? ».'),
+    C('g7-inv-102', 1, T, 'Dans « [Le mardi], le club lit De la Terre à la Lune », quelle question permet de trouver ce complément ?', 'quand ?', sauf(Q7, 'quand ?'), 'Le club lit quand ? le mardi. Ce groupe dit le moment : on le trouve avec « quand ? ».'),
+    C('g7-inv-103', 1, T, 'Dans « Le docteur Fergusson survole l\'Afrique [doucement] », quelle question permet de trouver ce complément ?', 'comment ?', sauf(Q7, 'comment ?'), 'Il survole l\'Afrique comment ? doucement. Ce mot dit la manière : on le trouve avec « comment ? ».'),
     C('g7-inv-104', 1, T, 'Dans « [À cause de la panne], l\'usine s\'arrête une heure », quelle question permet de trouver ce complément ?', 'pourquoi ?', sauf(Q7, 'pourquoi ?'), 'Pourquoi l\'usine s\'arrête-t-elle ? à cause de la panne. « à cause de » annonce une cause : « pourquoi ? ».'),
     C('g7-inv-105', 1, T, 'Dans « Les apprentis travaillent [dans le laboratoire] », quelle question permet de trouver ce complément ?', 'où ?', sauf(Q7, 'où ?'), 'Les apprentis travaillent où ? dans le laboratoire. Ce groupe dit le lieu : on le trouve avec « où ? ».'),
     C('g7-inv-106', 1, T, 'Dans « [Au XVe siècle], l\'imprimerie se répand en Europe », quelle question permet de trouver ce complément ?', 'quand ?', sauf(Q7, 'quand ?'), 'L\'imprimerie se répand quand ? au XVe siècle, c\'est-à-dire entre 1401 et 1500. Ce groupe dit le moment.'),

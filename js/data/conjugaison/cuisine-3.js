@@ -32,7 +32,7 @@
 
     // Palier 2 : saisie
     Q('c9-cui-201', 2, T, 'Quand nous sommes arrivés au marché, les fermiers', B, 'avaient', 'déjà installé leurs cagettes de légumes.', '« Quand nous sommes arrivés » : l\'installation a eu lieu avant, plus-que-parfait. « Installer » prend avoir : ils avaient.'),
-    Q('c9-cui-202', 2, T, 'Pour la fête de samedi, tout était prêt : la veille, maman', B, 'avait', 'commandé un grand gâteau.', '« La veille » : la commande a précédé la fête, c\'est le plus-que-parfait. « Commander » prend avoir : elle avait.'),
+    Q('c9-cui-202', 2, T, 'Pour la fête de samedi, tout était prêt : la veille, le grand-père de Heidi', B, 'avait', 'préparé un fromage de chèvre.', '« La veille » : le fromage a été préparé avant la fête, c\'est le plus-que-parfait. « Préparer » prend avoir : il avait.'),
     Q('c9-cui-203', 2, T, 'Quand je suis arrivée chez ma tante, elle', B, 'était', 'partie chercher des croissants.', 'Elle est partie avant mon arrivée : plus-que-parfait. « Partir » est un verbe de mouvement : être, et « partie » s\'accorde.'),
     Q('c9-cui-204', 2, T, 'Lorsque nous avons goûté le chili, tu', B, 'avais', 'déjà ajouté une pincée de cumin.', 'Le cumin a été ajouté avant la dégustation : plus-que-parfait. « Ajouter » prend avoir, avec « tu » : tu avais.'),
     Q('c9-cui-205', 2, T, 'Quand la cloche du goûter a sonné, les élèves', B, 'étaient', 'déjà sortis dans la cour avec leurs pommes.', 'Les élèves sont sortis avant la cloche : plus-que-parfait. « Sortir » est un verbe de mouvement : être, ils étaient.'),
@@ -84,7 +84,7 @@
     J('c10-cui-201', 2, T, 'Il faut que j\'', 'émincer', 'émince', 'les poivrons en fines lanières.', 'Après « il faut que », c\'est le subjonctif. Avec « je », un verbe en -er prend la terminaison -e : que j\'émince.'),
     J('c10-cui-202', 2, T, 'Mon grand-père veut que tu', 'choisir', 'choisisses', 'les plus belles pêches.', 'Après « veut que », c\'est le subjonctif. « Choisir » garde -iss-, et avec « tu », -es : que tu choisisses.'),
     J('c10-cui-203', 2, T, 'Il faut que la pâte', 'reposer', 'repose', 'une heure au frais.', 'Après « il faut que », c\'est le subjonctif. Avec « la pâte » (elle), un verbe en -er prend -e : qu\'elle repose.'),
-    J('c10-cui-204', 2, T, 'Je voudrais que ma sœur', 'préparer', 'prépare', 'des crêpes pour le goûter.', 'Après « je voudrais que », c\'est le subjonctif. Avec « ma sœur » (elle), la terminaison est -e : qu\'elle prépare.'),
+    J('c10-cui-204', 2, T, 'Je voudrais que ma sœur', 'préparer', 'prépare', 'un goûter de hobbit.', 'Après « je voudrais que », c\'est le subjonctif. Avec « ma sœur » (elle), la terminaison est -e : qu\'elle prépare.'),
     J('c10-cui-205', 2, T, 'Il faut que les gâteaux', 'refroidir', 'refroidissent', 'avant d\'ajouter le glaçage.', 'Après « il faut que », c\'est le subjonctif. « Refroidir » garde -iss-, et avec « ils », -ent : refroidissent.'),
     J('c10-cui-206', 2, T, 'Ma tante veut que je', 'savoir', 'sache', 'préparer une vraie pâte brisée.', 'Après « veut que », c\'est le subjonctif. « Savoir » change de radical : que je sache, avec la terminaison -e.'),
     J('c10-cui-207', 2, T, 'Pour que les invités', 'trouver', 'trouvent', 'le buffet joli, nous décorons la table.', '« Pour que » est suivi du subjonctif. Avec « les invités » (ils), un verbe en -er prend -ent : qu\'ils trouvent.'),
@@ -183,7 +183,7 @@
     // Palier 2 : saisie
     N('c12-cui-201', 2, T, 'Nous mangeons nos glaces en', 'flâner', 'flânant', 'sur le port.', 'Après « en », c\'est un gérondif : le participe présent est invariable et se termine par -ant : en flânant.'),
     P('c12-cui-202', 2, T, 'En ce moment, vous', 'dire', 'dites', 'que cette tarte est la meilleure !', '« En ce moment » indique le présent. « Dire » est irrégulier avec « vous » : vous dites (et non « disez »).'),
-    I('c12-cui-203', 2, T, 'Quand j\'étais petit, j\'', 'adorer', 'adorais', 'les tartines de miel.', '« Quand j\'étais petit » montre une habitude passée : c\'est l\'imparfait. Avec « je », la terminaison est -ais.'),
+    I('c12-cui-203', 2, T, 'Quand j\'étais petit, j\'', 'adorer', 'adorais', 'le miel, comme Winnie l\'ourson.', '« Quand j\'étais petit » montre une habitude passée : c\'est l\'imparfait. Avec « je », la terminaison est -ais.'),
     F('c12-cui-204', 2, T, 'L\'été prochain, mes cousins', 'faire', 'feront', 'des confitures d\'abricots avec nous.', '« L\'été prochain » indique le futur. « Faire » change de radical : ils feront, avec la terminaison -ont.'),
     C('c12-cui-205', 2, T, 'Ce matin, nous avons', 'ouvrir', 'ouvert', 'une grenade pour la première fois.', 'Après « nous avons », c\'est le participe passé. « Ouvrir » fait « ouvert », avec -ert, sans accord.'),
     D('c12-cui-206', 2, T, 'À ta place, j\'', 'ajouter', 'ajouterais', 'un peu de miel dans ce yaourt.', '« À ta place » donne un conseil : c\'est le conditionnel. Avec « je », la terminaison est -rais : j\'ajouterais.'),

@@ -70,8 +70,8 @@
     D('c6-inv-110', 1, T, 'Mon frère', 'adorer', 'adorerait', 'piloter un drone, si papa le permettait.', '« Si papa le permettait » est à l\'imparfait : le verbe principal est au conditionnel. Avec « il », c\'est -rait.', ['adorera', 'adorerais', 'adoreraient']),
 
     // Palier 2 : saisie, verbes des 2e et 3e groupes
-    D('c6-inv-201', 2, T, 'Si j\'avais plus de temps, je', 'finir', 'finirais', 'ma maquette de locomotive ce soir.', '« Si j\'avais » est à l\'imparfait : conditionnel. On garde l\'infinitif « finir » et on ajoute -ais : finirais.'),
-    D('c6-inv-202', 2, T, 'Si nous étions inventeurs, nous', 'construire', 'construirions', 'une machine à ranger les chambres.', 'Après « si nous étions » (imparfait), conditionnel. On enlève le e de « construire » et on ajoute -ions.'),
+    D('c6-inv-201', 2, T, 'Si j\'avais plus de temps, je', 'finir', 'finirais', 'ma maquette du Nautilus ce soir.', '« Si j\'avais » est à l\'imparfait : conditionnel. On garde l\'infinitif « finir » et on ajoute -ais : finirais.'),
+    D('c6-inv-202', 2, T, 'Si nous étions inventeurs comme Willy Wonka, nous', 'construire', 'construirions', 'une machine à inventer des bonbons.', 'Après « si nous étions » (imparfait), conditionnel. On enlève le e de « construire » et on ajoute -ions.'),
     D('c6-inv-203', 2, T, 'Si tu étais au laboratoire, tu', 'mettre', 'mettrais', 'une blouse et des lunettes de protection.', '« Si tu étais » est à l\'imparfait : conditionnel. « Mettre » perd son e final : tu mettrais, avec -rais.'),
     D('c6-inv-204', 2, T, 'Si l\'imprimerie n\'existait pas, on', 'écrire', 'écrirait', 'encore tous les livres à la main.', 'Après « si » et l\'imparfait « n\'existait pas », on met le conditionnel. Avec « on », la terminaison est -rait.'),
     D('c6-inv-205', 2, T, 'Si vous lisiez ce livre sur Léonard de Vinci, vous', 'apprendre', 'apprendriez', 'tout sur ses machines volantes.', '« Si vous lisiez » est à l\'imparfait : conditionnel. On enlève le e d\'« apprendre » et on ajoute -iez.'),
@@ -173,7 +173,7 @@
     S('c8-inv-201', 2, T, 'Soudain, le robot', 'saisir', 'saisit', 'la balle et la lança dans le panier.', '« Soudain » et « lança » montrent le passé simple. « Saisir » se conjugue comme « finir » : il saisit, avec -it.'),
     S('c8-inv-202', 2, T, 'En 1800, Alessandro Volta', 'construire', 'construisit', 'la première pile électrique et la présenta aux savants.', 'Le récit enchaîne des actions finies (« présenta ») : passé simple. « Construire » donne il construisit, en -it.'),
     S('c8-inv-203', 2, T, 'Tout à coup, les visiteurs', 'applaudir', 'applaudirent', 'le petit robot, qui fit une révérence.', '« Tout à coup » et « fit » racontent des actions soudaines : passé simple. Avec « ils », « applaudir » prend -irent.'),
-    S('c8-inv-204', 2, T, 'Ce matin-là, l\'inventrice', 'prendre', 'prit', 'son carnet et dessina une machine volante.', '« Ce matin-là » et « dessina » racontent des actions finies : passé simple. « Prendre » fait il prit, en -it.'),
+    S('c8-inv-204', 2, T, 'Ce matin-là, le docteur Fergusson', 'prendre', 'prit', 'son carnet et dessina son grand ballon.', '« Ce matin-là » et « dessina » racontent des actions finies : passé simple. « Prendre » fait il prit, en -it.'),
     S('c8-inv-205', 2, T, 'Alors j\'', 'ouvrir', 'ouvris', 'la boîte et découvris un robot tout neuf.', '« Alors » et « découvris » montrent une suite d\'actions : passé simple. Avec « je », « ouvrir » fait j\'ouvris.'),
     S('c8-inv-206', 2, T, 'Soudain, les élèves', 'sortir', 'sortirent', 'de l\'atelier et lancèrent une fusée à eau.', '« Soudain » et « lancèrent » montrent le passé simple. Avec « ils », « sortir » prend la terminaison -irent.'),
     S('c8-inv-207', 2, T, 'Le 28 décembre 1895, le public', 'voir', 'vit', 'les films des frères Lumière et s\'émerveilla.', 'Une date précise et « s\'émerveilla » au passé simple : récit d\'actions finies. « Voir » fait il vit.'),

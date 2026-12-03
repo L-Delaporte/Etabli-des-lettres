@@ -10,7 +10,7 @@
     // Palier 1 : QCM ces / ses / c'est / s'est
     CS('h5-oce-101', 1, T, 'La tortue marine agite', 'ses', 'nageoires et sa petite queue pour avancer.', 'On dirait « sa nageoire », comme « sa petite queue » : ce sont les nageoires de la tortue, les siennes. C\'est « ses ».'),
     CS('h5-oce-102', 1, T, 'Le plongeur vérifie', 'ses', 'bouteilles et son masque.', 'Au singulier, on dirait « sa bouteille », comme « son masque » : elles sont au plongeur. On écrit « ses ».'),
-    CS('h5-oce-103', 1, T, 'Le capitaine plie', 'ses', 'cartes marines et range sa boussole.', 'On peut dire « sa carte », comme « sa boussole » : ce sont les cartes du capitaine, les siennes. C\'est « ses ».'),
+    CS('h5-oce-103', 1, T, 'Le capitaine Nemo plie', 'ses', 'cartes marines et range sa boussole.', 'On peut dire « sa carte », comme « sa boussole » : ce sont les cartes du capitaine, les siennes. C\'est « ses ».'),
     CS('h5-oce-104', 1, T, 'Regarde', 'ces', 'coquillages-ci : ils ont la forme d\'un éventail.', 'On montre des coquillages précis, ceux-ci. Au singulier, on dirait « ce coquillage-ci » : c\'est « ces ».'),
     CS('h5-oce-105', 1, T, '', 'Ces', 'bateaux-là partent pêcher avant le lever du soleil.', 'On montre des bateaux précis, ceux-là. Au singulier, on dirait « ce bateau-là » : on écrit donc « ces ».'),
     CS('h5-oce-106', 1, T, 'Regarde', 'ces', 'grands jets d\'eau : des baleines !', 'On montre les jets d\'eau du doigt : au singulier, on dirait « ce grand jet d\'eau ». C\'est donc « ces ».'),
@@ -109,7 +109,7 @@
   LettresBank.add('homo-7', [
     // Palier 1 : QCM tout / tous / toute / toutes
     TT('h7-oce-101', 1, T, 'Le gardien a nettoyé', 'tout', 'le phare.', 'Le nom « phare » est masculin singulier (« le phare ») : on écrit « tout », sans s.'),
-    TT('h7-oce-102', 1, T, 'Notre bateau a navigué', 'tout', 'le week-end le long de la côte.', '« Le week-end » est masculin singulier : on écrit « tout le week-end », sans e ni s.'),
+    TT('h7-oce-102', 1, T, 'Au bord de la mer, j\'ai lu L\'Île au trésor', 'tout', 'le week-end.', '« Le week-end » est masculin singulier : on écrit « tout le week-end », sans e ni s.'),
     TT('h7-oce-103', 1, T, '', 'Tous', 'les dauphins du groupe nagent ensemble.', '« Les dauphins » est masculin pluriel : on écrit « tous », avec un s.'),
     TT('h7-oce-104', 1, T, 'Le marin vérifie ses filets', 'tous', 'les matins.', '« Les matins » est masculin pluriel : on écrit « tous les matins », avec un s.'),
     TT('h7-oce-105', 1, T, 'Avec son masque, Léo observe', 'tous', 'les poissons du récif.', '« Les poissons » est masculin pluriel : on écrit « tous », avec un s.'),
@@ -162,7 +162,7 @@
     PP('h8-oce-102', 1, T, 'Le vieux phare reçoit', 'peu', 'de visiteurs en hiver.', '« Reçoit pouvait de visiteurs » n\'a pas de sens : le mot veut dire « pas beaucoup ». On écrit « peu ».'),
     PP('h8-oce-103', 1, T, 'Près du bord, l\'eau est', 'peu', 'profonde : on voit le sable.', '« Est pouvait profonde » ne marche pas : le mot veut dire « pas très ». On écrit « peu ».'),
     PP('h8-oce-104', 1, T, 'Attends un', 'peu', ': le dauphin va bientôt remonter respirer.', '« Un pouvait » n\'a pas de sens : « un peu » veut dire « pas longtemps ». On écrit « peu ».'),
-    PP('h8-oce-105', 1, T, 'Un dauphin', 'peut', 'rester plusieurs minutes sous l\'eau sans respirer.', 'On peut dire « un dauphin pouvait rester » : c\'est le verbe pouvoir, avec « il ». On écrit « peut ».'),
+    PP('h8-oce-105', 1, T, 'La Petite Fille de la mer', 'peut', 'nager avec un poulpe, un crabe et un poisson.', 'On peut dire « la petite fille pouvait nager » : c\'est le verbe pouvoir, avec « elle ». On écrit « peut ».'),
     PP('h8-oce-106', 1, T, 'Une baleine à bosse', 'peut', 'chanter pendant des heures.', 'On peut dire « une baleine pouvait chanter » : c\'est le verbe pouvoir. On écrit « peut ».'),
     PP('h8-oce-107', 1, T, 'Le bateau', 'peut', 'enfin partir : la marée est haute.', 'On peut dire « le bateau pouvait partir » : c\'est le verbe pouvoir, avec « il ». On écrit « peut ».'),
     PP('h8-oce-108', 1, T, 'Je', 'peux', 'retenir ma respiration pendant trente secondes.', 'On peut dire « je pouvais retenir » : c\'est le verbe pouvoir. Avec « je », on écrit « peux ».'),

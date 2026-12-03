@@ -33,14 +33,14 @@
 
     // Palier 3 : saisie, la famille est un peu moins évidente
     M('u1-oce-301', 3, T, 'Quand le jour décline, les chalutiers chargés de poissons regagnent lentement le', 'por…', 'port', 'de pêche.', 'Pense à « portuaire », qui parle du port : on y entend le t. Le mot « port » finit donc par un t muet.'),
-    M('u1-oce-302', 3, T, 'Pour saisir un crabe, la pieuvre déroule ses huit', 'bra…', 'bras', 'couverts de ventouses.', 'Pense à la « brasse », la nage où l\'on tend les bras : on y entend le s. « Bras » finit par un s muet.'),
+    M('u1-oce-302', 3, T, 'Le poulpe, ami de La Petite Fille de la mer, déroule ses huit', 'bra…', 'bras', 'couverts de ventouses.', 'Pense à la « brasse », la nage où l\'on tend les bras : on y entend le s. « Bras » finit par un s muet.'),
     M('u1-oce-303', 3, T, 'Ce matin, sur la baie encore endormie, flotte un brouillard', 'épai…', 'épais', 'qui cache les voiliers.', 'Pense au féminin « épaisse » ou à « épaisseur » : on y entend le s. Le mot « épais » finit donc par un s muet.'),
     M('u1-oce-304', 3, T, 'Le plongeur attache une ceinture de', 'plom…', 'plomb', 'autour de sa taille.', 'Pense au « plombier » ou au verbe « plomber » : on y entend le b. Le mot « plomb » finit par un b muet.'),
     M('u1-oce-305', 3, T, 'Repéré par les océanographes, un', 'mon…', 'mont', 'sous-marin se dresse à des milliers de mètres de profondeur.', 'Pense à « montagne » ou au verbe « monter » : on y entend le t. Le mot « mont » finit donc par un t muet.'),
     M('u1-oce-306', 3, T, 'L\'espace d\'un', 'instan…', 'instant', ', la baleine dévoile son immense nageoire caudale.', 'Pense à « instantané », ce qui se fait en un instant : on y entend le t. « Instant » finit par un t muet.'),
     M('u1-oce-307', 3, T, 'L\'', 'éléphan…', 'éléphant', 'de mer se repose sur la plage.', 'Pense au petit de l\'éléphant, « l\'éléphanteau » : on y entend le t. « Éléphant » finit par un t muet.'),
     M('u1-oce-308', 3, T, 'Sur la promenade, le', 'marchan…', 'marchand', 'de glaces, coiffé d\'un chapeau de paille, attend les baigneurs.', 'Pense à « marchande » ou à « marchandise » : on y entend le d. « Marchand » finit donc par un d muet.'),
-    M('u1-oce-309', 3, T, 'Armés de brosses, les matelots récurent avec soin le', 'pon…', 'pont', 'du navire.', 'Pense au « ponton », où l\'on attache les bateaux : on y entend le t. Le mot « pont » finit par un t muet.'),
+    M('u1-oce-309', 3, T, 'Sur l\'Hispaniola, Jim Hawkins aide les matelots à récurer le', 'pon…', 'pont', 'du navire.', 'Pense au « ponton », où l\'on attache les bateaux : on y entend le t. Le mot « pont » finit par un t muet.'),
     M('u1-oce-310', 3, T, 'En nageant, le dauphin montre la nageoire de son', 'do…', 'dos', '.', 'Pense au « dossier » de la chaise, où l\'on pose son dos : on y entend le s. « Dos » finit par un s muet.'),
 
     // Palier 4 : pièges (abri, favori, paix) et mots à mémoriser
@@ -51,7 +51,7 @@
     M('u1-oce-405', 4, T, 'Le', 'poi…', 'poids', 'd\'une baleine bleue peut dépasser cent tonnes.', 'C\'est un mot à mémoriser : « poids » prend un d et un s muets. Ne le confonds pas avec le « pois », le petit légume.'),
     M('u1-oce-406', 4, T, 'Loin des filets et des hélices, les tortues marines nagent en', 'pai…', 'paix', 'dans la baie protégée.', 'Piège ! Dans « paisible », on entend un s qui se dit « z », mais « paix » s\'écrit avec un x muet. C\'est un mot à mémoriser.'),
     M('u1-oce-407', 4, T, 'Un banc de', 'haren…s', 'harengs', 'brille sous la surface de l\'eau.', 'Aucun mot de la famille n\'aide : c\'est à mémoriser. « Hareng » finit par -ng, comme « rang » ou « étang ».'),
-    M('u1-oce-408', 4, T, 'Par le', 'hublo…', 'hublot', ', Tom voit passer des poissons de toutes les couleurs.', 'C\'est un mot à mémoriser : « hublot » finit par un t muet, comme « matelot », un autre mot de marin.'),
+    M('u1-oce-408', 4, T, 'Par le', 'hublo…', 'hublot', 'du Nautilus, Aronnax admire des poissons de toutes les couleurs.', 'C\'est un mot à mémoriser : « hublot » finit par un t muet, comme « matelot », un autre mot de marin.'),
     M('u1-oce-409', 4, T, 'Un', 'goélan…', 'goéland', 'se pose sur le toit du phare.', 'Aucun mot de la famille n\'aide ici : c\'est à mémoriser. « Goéland » finit par un d muet, comme « grand ».'),
     M('u1-oce-410', 4, T, 'Le', 'homar…', 'homard', 'avance lentement avec ses grosses pinces.', 'C\'est un mot à mémoriser : « homard » finit par -ard avec un d muet, comme « canard » ou « renard ».')
   ]);

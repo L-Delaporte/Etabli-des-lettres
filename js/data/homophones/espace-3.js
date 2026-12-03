@@ -62,7 +62,7 @@
     MM('h10-esp-103', 1, T, 'Avec', 'mes', 'jumelles, je vois les cratères de la Lune.', 'Les jumelles sont à moi, ce sont les miennes, comme « ma lunette ». Devant ce nom au pluriel, c\'est « mes ».'),
     MM('h10-esp-104', 1, T, 'La fusée est prête,', 'mais', 'le vent est trop fort pour décoller.', 'On peut dire « la fusée est prête, pourtant le vent est trop fort » : deux idées s\'opposent, c\'est « mais ».'),
     MM('h10-esp-105', 1, T, 'Vénus est très brillante,', 'mais', 'on ne la voit jamais en pleine nuit.', 'On peut dire « pourtant on ne la voit jamais » : les deux idées s\'opposent. On écrit donc « mais ».'),
-    MM('h10-esp-106', 1, T, 'Le Soleil paraît petit,', 'mais', 'il est bien plus grand que la Terre.', 'On peut dire « pourtant il est bien plus grand » : petit et grand s\'opposent. On écrit « mais ».'),
+    MM('h10-esp-106', 1, T, 'Le projet du Gun-Club paraît fou,', 'mais', 'toute l\'Amérique s\'enthousiasme.', 'On peut dire « pourtant toute l\'Amérique s\'enthousiasme » : les idées s\'opposent. On écrit « mais ».'),
     MM('h10-esp-107', 1, T, 'L\'astronaute', 'met', 'ses gants avant de sortir de la station.', 'On peut dire « l\'astronaute mettait ses gants » : c\'est le verbe mettre avec « il », donc « met ».'),
     MM('h10-esp-108', 1, T, 'Papa', 'met', 'le télescope sur le balcon pour observer Saturne.', 'On peut dire « Papa mettait le télescope » : c\'est le verbe mettre. Avec « il », on écrit « met ».'),
     MM('h10-esp-109', 1, T, 'Je', 'mets', 'mon bonnet avant d\'aller voir les étoiles.', 'On peut dire « je mettais mon bonnet » : c\'est le verbe mettre. Avec « je », on écrit « mets ».'),
@@ -171,9 +171,9 @@
   LettresBank.add('homo-12', [
     // Palier 1
     ZA('h12-esp-101', 1, T, 'La navette', 'a', 'atterri sur une longue piste.', 'On peut dire « la navette avait atterri » : c\'est le verbe avoir. On écrit donc « a », sans accent.'),
-    ZE('h12-esp-102', 1, T, 'Neptune', 'est', 'une planète bleue et très froide.', 'On peut dire « Neptune était une planète bleue » : c\'est le verbe être. On écrit donc « est ».'),
+    ZE('h12-esp-102', 1, T, 'La planète du Petit Prince', 'est', 'minuscule.', 'On peut dire « sa planète était minuscule » : c\'est le verbe être. On écrit donc « est ».'),
     ZS('h12-esp-103', 1, T, 'Les étoiles', 'sont', 'plus nombreuses loin des villes.', 'On peut dire « les étoiles étaient plus nombreuses » : c\'est le verbe être. On écrit donc « sont ».'),
-    ZO('h12-esp-104', 1, T, 'Les enfants', 'ont', 'fabriqué une fusée en papier.', 'On peut dire « les enfants avaient fabriqué une fusée » : c\'est le verbe avoir. On écrit « ont ».'),
+    ZO('h12-esp-104', 1, T, 'Micromégas et son ami de Saturne', 'ont', 'découvert la Terre.', 'On peut dire « Micromégas et son ami avaient découvert la Terre » : c\'est le verbe avoir. On écrit « ont ».'),
     ZU('h12-esp-105', 1, T, 'Tu préfères observer la Lune', 'ou', 'les étoiles ?', 'On peut dire « la Lune ou bien les étoiles » : c\'est un choix. On écrit « ou », sans accent.'),
     ZC('h12-esp-106', 1, T, 'Le chat de l\'observatoire', 'se', 'cache sous le télescope.', 'Avec « je », on dirait « je me cache » : c\'est le verbe « se cacher ». On écrit donc « se ».'),
     ZX('h12-esp-107', 1, T, 'Nous avons observé', 'toutes', 'les planètes visibles ce mois-ci.', 'Le mot est devant « les planètes », un nom féminin pluriel : on écrit « toutes », avec un e et un s.'),

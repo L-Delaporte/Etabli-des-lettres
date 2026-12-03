@@ -75,7 +75,7 @@
 
   LettresBank.add('gram-6', [
     // Palier 1 : COD ou COI ? (un petit mot à, de, ou rien du tout)
-    I('g6-his-101', 1, T, 'Dans « Au château, tous les serviteurs obéissent [au seigneur] », ' + FCT, COI, sauf(F6, COI), 'Ils obéissent à qui ? au seigneur. « au » veut dire « à le » : il relie le verbe au complément. C\'est un COI.'),
+    I('g6-his-101', 1, T, 'Dans « À Sherwood, les compagnons obéissent [à Robin des Bois] », ' + FCT, COI, sauf(F6, COI), 'Ils obéissent à qui ? à Robin des Bois. Le petit mot « à » relie le verbe au complément. C\'est un COI.'),
     I('g6-his-102', 1, T, 'Dans « Le jeune apprenti écoute [le maître verrier] avec attention », ' + FCT, COD, sauf(F6, COD), 'L\'apprenti écoute qui ? le maître verrier. Pas de petit mot après le verbe : « il l\'écoute ». C\'est un COD.'),
     I('g6-his-103', 1, T, 'Dans « Pendant son long voyage en Chine, Marco Polo pense souvent [à sa ville de Venise] », ' + FCT, COI, sauf(F6, COI), 'Marco Polo pense à quoi ? à sa ville de Venise. Le petit mot « à » l\'introduit : c\'est un COI.'),
     I('g6-his-104', 1, T, 'Dans « Sur le port, les Vikings parlent [du voyage de Leif Erikson] », ' + FCT, COI, sauf(F6, COI), 'Ils parlent de quoi ? du voyage de Leif Erikson. « du » veut dire « de le » : le complément est relié par « de ». C\'est un COI.'),
@@ -124,7 +124,7 @@
     // Palier 1 : lieu, temps, manière ou cause ?
     K('g7-his-101', 1, T, 'Dans « [Dans la grotte de Lascaux], les hommes préhistoriques peignent des animaux », ' + FCT, LIEU, sauf(F7, LIEU), 'Ils peignent des animaux où ? dans la grotte de Lascaux. Ce groupe dit le lieu.'),
     K('g7-his-102', 1, T, 'Dans « [Chaque été], le Tour de France traverse les villages », ' + FCT, TEMPS, sauf(F7, TEMPS), 'Le Tour de France traverse les villages quand ? chaque été. Ce groupe dit le moment : c\'est un CC de temps.'),
-    K('g7-his-103', 1, T, 'Dans « Le train à vapeur traverse la campagne [avec un grand bruit] », ' + FCT, MAN, sauf(F7, MAN), 'Le train traverse la campagne comment ? avec un grand bruit. Ce groupe dit la manière.'),
+    K('g7-his-103', 1, T, 'Dans « Monsieur Jourdain apprend le menuet [avec un grand sérieux] », ' + FCT, MAN, sauf(F7, MAN), 'Monsieur Jourdain apprend le menuet comment ? avec un grand sérieux. Ce groupe dit la manière.'),
     K('g7-his-104', 1, T, 'Dans « Les Français admirent Louis Pasteur [pour ses découvertes] », ' + FCT, CAUSE, sauf(F7, CAUSE), 'Pourquoi les Français admirent-ils Pasteur ? pour ses découvertes. Ce groupe dit la cause.'),
     K('g7-his-105', 1, T, 'Dans « [Au bord de la Loire], le château d\'Amboise accueille la cour du roi », ' + FCT, LIEU, sauf(F7, LIEU), 'Le château accueille la cour où ? au bord de la Loire. On peut le supprimer : c\'est un CC de lieu.'),
     K('g7-his-106', 1, T, 'Dans « [En 1889], la tour Eiffel accueille ses premiers visiteurs », ' + FCT, TEMPS, sauf(F7, TEMPS), 'La tour accueille ses premiers visiteurs quand ? en 1889. Ce groupe dit le moment : c\'est un CC de temps.'),
@@ -171,7 +171,7 @@
     // Palier 1 : être, sembler, paraître, devenir, rester, ou un verbe d'action
     A('g8-his-101', 1, T, 'Dans « Le premier train à vapeur est [rapide] pour son époque », ' + FCM, ATT, sauf(F8, ATT), 'Après le verbe « être », le mot dit comment est le train : train = rapide. C\'est un attribut du sujet.'),
     A('g8-his-102', 1, T, 'Dans « Avec le temps, Lutèce devient [la grande ville de Paris] », ' + FCT, ATT, sauf(F8, ATT), 'Avec « devenir », on peut mettre = : Lutèce = la grande ville de Paris. C\'est un attribut du sujet.'),
-    A('g8-his-103', 1, T, 'Dans « Avec sa longue barbe blanche, le druide paraît [très savant] », ' + FCT, ATT, sauf(F8, ATT), 'Après « paraît », le groupe dit comment est le druide : druide = très savant. C\'est un attribut du sujet.'),
+    A('g8-his-103', 1, T, 'Dans « Avec son chapeau à panache, Cyrano paraît [très fier] », ' + FCT, ATT, sauf(F8, ATT), 'Après « paraît », le groupe dit comment est Cyrano : Cyrano = très fier. C\'est un attribut du sujet.'),
     A('g8-his-104', 1, T, 'Dans « Encore adolescent, Louis Braille invente [une écriture pour les aveugles] », ' + FCT, COD, sauf(F8, COD), '« inventer » n\'est pas un verbe d\'état : Louis Braille n\'est pas une écriture. Il invente quoi ? C\'est un COD.'),
     A('g8-his-105', 1, T, 'Dans « Les vitraux de Chartres restent [lumineux] depuis des siècles », ' + FCM, ATT, sauf(F8, ATT), 'Après « restent », le mot dit comment sont les vitraux : vitraux = lumineux. C\'est un attribut du sujet.'),
     A('g8-his-106', 1, T, 'Dans « Sur le célèbre tableau de Léonard de Vinci, la Joconde semble [souriante] », ' + FCM, ATT, sauf(F8, ATT), 'Après « semble », le mot dit comment est la Joconde : Joconde = souriante. C\'est un attribut du sujet.'),

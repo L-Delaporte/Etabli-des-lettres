@@ -58,7 +58,7 @@
 
   LettresBank.add('acc-6', [
     // Palier 1 : QCM, la réponse à « quoi ? » est après le verbe, ou il n'y en a pas : pas d'accord
-    H('a6-esp-101', 1, T, 'Hier soir, Léa a', 'observer', 'observé', 'les anneaux de Saturne au télescope.', 'Avec « avoir », on ne regarde pas le sujet. Léa a observé quoi ? « les anneaux », placé après : pas d\'accord.', ['observée', 'observés', 'observer']),
+    H('a6-esp-101', 1, T, 'Hier soir, Léa a', 'observer', 'observé', 'Saturne, où s\'arrête Micromégas.', 'Avec « avoir », on ne regarde pas le sujet. Léa a observé quoi ? « Saturne », placé après : pas d\'accord.', ['observée', 'observés', 'observer']),
     H('a6-esp-102', 1, T, 'Les astronautes ont', 'réparer', 'réparé', 'le bras robotique de la station.', 'Ils ont réparé quoi ? « le bras robotique », placé après le verbe : avec « avoir », le participe ne s\'accorde pas.', ['réparés', 'réparée', 'réparer']),
     H('a6-esp-103', 1, T, 'Ma sœur a', 'dessiner', 'dessiné', 'une carte du ciel pour son exposé.', 'Elle a dessiné quoi ? « une carte », placée après le verbe : avec « avoir », le participe reste « dessiné ».', ['dessinée', 'dessinés', 'dessiner']),
     H('a6-esp-104', 1, T, 'Les élèves ont', 'construire', 'construit', 'une fusée à eau dans la cour.', 'Ils ont construit quoi ? « une fusée », placée après : avec « avoir », pas d\'accord, on écrit « construit ».', ['construite', 'construits', 'construire']),
@@ -78,7 +78,7 @@
     H('a6-esp-206', 2, T, 'Aujourd\'hui, la station spatiale a', 'faire', 'fait', 'environ seize fois le tour de la Terre.', 'Elle a fait quoi ? « le tour de la Terre », placé après le verbe : avec « avoir », pas d\'accord, on écrit « fait ».'),
     H('a6-esp-207', 2, T, 'Pendant les vacances, elles ont', 'voir', 'vu', 'une éclipse de Soleil.', 'Elles ont vu quoi ? « une éclipse », placée après le verbe : avec « avoir », le participe reste « vu ».'),
     H('a6-esp-208', 2, T, 'Les fusées ont', 'transporter', 'transporté', 'des vivres jusqu\'à la station.', 'Elles ont transporté quoi ? « des vivres », placés après le verbe : avec « avoir », le participe ne change pas.'),
-    H('a6-esp-209', 2, T, 'Ma grand-mère a', 'lire', 'lu', 'un livre passionnant sur les planètes.', 'Elle a lu quoi ? « un livre », placé après le verbe : avec « avoir », on n\'accorde pas avec le sujet, on écrit « lu ».'),
+    H('a6-esp-209', 2, T, 'Ma grand-mère a', 'lire', 'lu', 'un livre passionnant : De la Terre à la Lune.', 'Elle a lu quoi ? « un livre », placé après le verbe : avec « avoir », on n\'accorde pas avec le sujet, on écrit « lu ».'),
     H('a6-esp-210', 2, T, 'La sonde New Horizons a', 'mettre', 'mis', 'plus de neuf ans pour atteindre Pluton.', 'La sonde a mis quoi ? « plus de neuf ans », placé après le verbe : avec « avoir », le participe reste « mis ».'),
 
     // Palier 3 : saisie, la réponse à « quoi ? » est placée avant (que, la, l', les) : accord
@@ -86,7 +86,7 @@
     H('a6-esp-302', 3, T, 'La fusée que les élèves ont', 'construire', 'construite', 'monte à vingt mètres de haut.', 'Ils ont construit quoi ? « que », qui remplace « la fusée », placé avant : accord au féminin singulier.'),
     H('a6-esp-303', 3, T, 'Cette comète, je l\'ai', 'voir', 'vue', 'grâce au télescope de mon oncle.', 'J\'ai vu quoi ? « l\' », qui remplace « cette comète », placé avant : accord au féminin singulier, vue.'),
     H('a6-esp-304', 3, T, 'Les photos de Mars, Léo les a', 'imprimer', 'imprimées', 'pour décorer sa chambre.', 'Léo a imprimé quoi ? « les », qui remplace « les photos », placé avant : accord au féminin pluriel.'),
-    H('a6-esp-305', 3, T, 'Les planètes que tu as', 'dessiner', 'dessinées', 'sont très ressemblantes.', 'Tu as dessiné quoi ? « que », qui remplace « les planètes », placé avant : accord au féminin pluriel, dessinées.'),
+    H('a6-esp-305', 3, T, 'Les planètes que tu as', 'dessiner', 'dessinées', 'ressemblent à celles du Petit Prince.', 'Tu as dessiné quoi ? « que », qui remplace « les planètes », placé avant : accord au féminin pluriel, dessinées.'),
     H('a6-esp-306', 3, T, 'Le satellite que les ingénieurs ont', 'lancer', 'lancé', 'observe les nuages.', 'Ils ont lancé quoi ? « que », c\'est-à-dire « le satellite », masculin singulier : le participe reste « lancé ».'),
     H('a6-esp-307', 3, T, 'Les cailloux lunaires que les astronautes ont', 'rapporter', 'rapportés', 'sont au musée.', 'Ils ont rapporté quoi ? « que », c\'est-à-dire « les cailloux », placé avant : accord au masculin pluriel.'),
     H('a6-esp-308', 3, T, 'La station spatiale, nous l\'avons', 'apercevoir', 'aperçue', 'au-dessus de l\'école.', 'Nous avons aperçu quoi ? « l\' », qui remplace « la station », placé avant : accord au féminin singulier.'),

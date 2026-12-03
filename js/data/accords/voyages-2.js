@@ -8,7 +8,7 @@
 
   LettresBank.add('acc-5', [
     // Palier 1 : QCM, sujet simple juste avant « être »
-    E('a5-voy-101', 1, T, 'Le train de nuit est', 'arriver', 'arrivé', 'à Vienne à sept heures du matin.', 'Le sujet « le train de nuit » est masculin singulier : avec « être », le participe reste « arrivé », sans e ni s.', ['arrivée', 'arrivés', 'arriver']),
+    E('a5-voy-101', 1, T, 'Le train de Michel Strogoff est', 'arriver', 'arrivé', 'à Nijni-Novgorod, sur la Volga.', 'Le sujet « le train de Michel Strogoff » est masculin singulier : avec « être », le participe reste « arrivé », sans e ni s.', ['arrivée', 'arrivés', 'arriver']),
     E('a5-voy-102', 1, T, 'Nos deux valises sont', 'rester', 'restées', 'à la consigne de la gare toute la journée.', 'Qui est-ce qui est resté ? « Nos deux valises », féminin pluriel : avec « être », le participe prend -es, restées.', ['resté', 'restés', 'rester']),
     E('a5-voy-103', 1, T, 'Ma cousine est', 'partir', 'partie', 'en randonnée dans les Pyrénées.', 'Le sujet « ma cousine » est féminin singulier : avec « être », le participe prend un e, partie.', ['parti', 'parties', 'partir']),
     E('a5-voy-104', 1, T, 'Les touristes allemands sont', 'monter', 'montés', 'en haut de la tour Eiffel.', 'Le sujet « les touristes allemands » est masculin pluriel : avec « être », le participe prend un s, montés.', ['monté', 'montées', 'monter']),
@@ -62,7 +62,7 @@
     H('a6-voy-102', 1, T, 'Mes cousines ont', 'prendre', 'pris', 'le train pour Barcelone.', 'Avec « avoir », jamais d\'accord avec le sujet. Elles ont pris quoi ? « Le train », placé après : pas d\'accord.', ['prises', 'prise', 'prendre']),
     H('a6-voy-103', 1, T, 'Maman a', 'acheter', 'acheté', 'une carte de la ville à la gare.', 'Maman a acheté quoi ? « Une carte », placée après le verbe : avec « avoir », le participe ne s\'accorde pas.', ['achetée', 'achetés', 'acheter']),
     H('a6-voy-104', 1, T, 'Les pilotes ont', 'atterrir', 'atterri', 'sans secousse à Montréal.', 'Avec « avoir », on ne s\'accorde pas avec « les pilotes », et rien ne répond à « quoi ? » : atterri, sans s.', ['atterris', 'atterrie', 'atterrit']),
-    H('a6-voy-105', 1, T, 'Pendant la randonnée, Julie a', 'marcher', 'marché', 'le long de la rivière.', 'Avec « avoir », pas d\'accord avec le sujet « Julie », et rien ne répond à « quoi ? » : le participe reste marché.', ['marchée', 'marchés', 'marcher']),
+    H('a6-voy-105', 1, T, 'Comme Stevenson avec Modestine, Julie a', 'marcher', 'marché', 'dans les Cévennes.', 'Avec « avoir », pas d\'accord avec le sujet « Julie », et rien ne répond à « quoi ? » : le participe reste marché.', ['marchée', 'marchés', 'marcher']),
     H('a6-voy-106', 1, T, 'Les voyageurs ont', 'admirer', 'admiré', 'les fjords depuis le pont du bateau.', 'Ils ont admiré quoi ? « Les fjords », placés après le verbe : avec « avoir », le participe ne s\'accorde pas.', ['admirés', 'admirée', 'admirer']),
     H('a6-voy-107', 1, T, 'Lucas a', 'écrire', 'écrit', 'une carte postale à sa grand-mère.', 'Lucas a écrit quoi ? « Une carte postale », placée après : avec « avoir », pas d\'accord, on écrit « écrit ».', ['écrite', 'écrits', 'écrire']),
     H('a6-voy-108', 1, T, 'Ma sœur a', 'photographier', 'photographié', 'les moulins de Kinderdijk, aux Pays-Bas.', 'Elle a photographié quoi ? « Les moulins », placés après le verbe : avec « avoir », pas d\'accord.', ['photographiée', 'photographiés', 'photographier']),
@@ -86,7 +86,7 @@
     H('a6-voy-302', 3, T, 'La valise que j\'ai', 'prendre', 'prise', 'a quatre roues.', 'J\'ai pris quoi ? « Que », qui remplace « la valise », placé avant le verbe : accord au féminin singulier.'),
     H('a6-voy-303', 3, T, 'Ces monuments, nous les avons', 'visiter', 'visités', 'avec un guide passionné.', 'Nous avons visité quoi ? « Les », qui remplace « ces monuments », placé avant : accord au masculin pluriel.'),
     H('a6-voy-304', 3, T, 'Les photos que papa a', 'faire', 'faites', 'au Grand Canyon sont superbes.', 'Papa a fait quoi ? « Que », c\'est-à-dire « les photos », placé avant : accord au féminin pluriel, faites.'),
-    H('a6-voy-305', 3, T, 'Cette ville, je l\'ai', 'découvrir', 'découverte', 'grâce à une amie italienne.', 'J\'ai découvert quoi ? « L\' », qui remplace « cette ville », placé avant : accord au féminin singulier.'),
+    H('a6-voy-305', 3, T, 'Cette ville de Suède, je l\'ai', 'découvrir', 'découverte', 'grâce à Nils Holgersson.', 'J\'ai découvert quoi ? « L\' », qui remplace « cette ville », placé avant : accord au féminin singulier.'),
     H('a6-voy-306', 3, T, 'Les montagnes que nous avons', 'gravir', 'gravies', 'dominent la vallée de Chamonix.', 'Nous avons gravi quoi ? « Que », c\'est-à-dire « les montagnes », placé avant : accord au féminin pluriel.'),
     H('a6-voy-307', 3, T, 'Les billets d\'avion, maman les a', 'réserver', 'réservés', 'il y a trois mois.', 'Maman a réservé quoi ? « Les », qui remplace « les billets », placé avant : accord au masculin pluriel.'),
     H('a6-voy-308', 3, T, 'Le train que nous avons', 'prendre', 'pris', 'traverse les Alpes suisses.', 'Nous avons pris quoi ? « Que », c\'est-à-dire « le train », placé avant : accord au masculin singulier, pris.'),

@@ -111,7 +111,7 @@
   LettresBank.add('gram-10', [
     // Palier 1 : repérer le pronom relatif et son antécédent tout proche
     R('g10-esp-101', 1, T, 'Quel est le pronom relatif dans la phrase [L\'astronaute qui répare l\'antenne sourit à la caméra] ?', 'qui', sauf(PR, 'qui'), '« qui » suit le nom « astronaute » et le reprend : c\'est le pronom relatif. Les autres mots ne sont pas dans la phrase.'),
-    R('g10-esp-102', 1, T, 'Quel est le pronom relatif dans la phrase [La planète que je préfère a de beaux anneaux] ?', 'que', sauf(PR, 'que'), '« que » se trouve juste après le nom « planète » et le reprend : c\'est le pronom relatif de la phrase.'),
+    R('g10-esp-102', 1, T, 'Quel est le pronom relatif dans la phrase [La planète que Micromégas visite a de beaux anneaux] ?', 'que', sauf(PR, 'que'), '« que » se trouve juste après le nom « planète » et le reprend : c\'est le pronom relatif de la phrase.'),
     R('g10-esp-103', 1, T, 'Quel est le pronom relatif dans la phrase [Voici l\'observatoire où travaille ma tante] ?', 'où', sauf(PR, 'où'), '« où » reprend le nom « observatoire » et dit le lieu : c\'est le pronom relatif. Il porte un accent, à la différence de « ou » (ou bien).'),
     R('g10-esp-104', 1, T, 'Quel est le pronom relatif dans la phrase [La comète dont tout le monde parle passera ce soir] ?', 'dont', sauf(PR, 'dont'), '« dont » reprend le nom « comète » : on parle de la comète. C\'est le pronom relatif de la phrase.'),
     R('g10-esp-105', 1, T, 'Quel est le pronom relatif dans la phrase [Nous saluons les astronautes qui reviennent de la station] ?', 'qui', sauf(PR, 'qui'), '« qui » est placé juste après le nom « astronautes » et le reprend : c\'est le pronom relatif.'),
@@ -157,7 +157,7 @@
 
   LettresBank.add('gram-11', [
     // Palier 1 : cas nets
-    V('g11-esp-101', 1, T, 'Dans « La fusée monte [très] haut dans le ciel », quelle est la nature du mot entre crochets ?', ADV, sauf(INV, ADV), '« très » ne change jamais et nuance le mot « haut » : elle monte haut, et même très haut. C\'est un adverbe.'),
+    V('g11-esp-101', 1, T, 'Dans « Le Petit Prince vit sur une planète [très] petite », quelle est la nature du mot entre crochets ?', ADV, sauf(INV, ADV), '« très » ne change jamais et nuance le mot « petite » : une planète petite, et même très petite. C\'est un adverbe.'),
     V('g11-esp-102', 1, T, 'Dans « Les astronautes travaillent [dans] la station spatiale », quelle est la nature du mot entre crochets ?', PREP, sauf(INV, PREP), '« dans » introduit le groupe « la station spatiale » pour dire où ils travaillent : c\'est une préposition.'),
     V('g11-esp-103', 1, T, 'Dans « Saturne est belle, [mais] Jupiter est plus grosse », quelle est la nature du mot entre crochets ?', CCOO, sauf(INV, CCOO), '« mais » est le premier mot de « Mais où est donc Ornicar ? » : il relie deux propositions. C\'est une conjonction de coordination.'),
     V('g11-esp-104', 1, T, 'Dans « Nous sortirons [quand] la nuit sera noire », quelle est la nature du mot entre crochets ?', CSUB, sauf(INV, CSUB), '« quand » introduit la proposition « quand la nuit sera noire » : c\'est une conjonction de subordination.'),
@@ -206,7 +206,7 @@
     // Palier 1
     M.nat('g12-esp-101', 1, T, 'Dans « Une comète brillante traverse le ciel d\'hiver », quelle est la nature du mot [brillante] ?', 'adjectif', sauf(NAT, 'adjectif'), '« brillante » décrit le nom « comète » et s\'accorde avec lui : un astre brillant, une comète brillante. C\'est un adjectif.'),
     M.suj('g12-esp-102', 1, T, 'Dans « Chaque nuit, un petit satellite clignote dans le ciel », quel est le sujet du verbe [clignote] ?', 'un petit satellite', ['chaque nuit', 'le ciel', 'dans le ciel'], 'Qui est-ce qui clignote ? Un petit satellite. Le sujet est placé juste avant le verbe : c\'est lui qui fait l\'action.'),
-    M.typ('g12-esp-103', 1, T, 'Quel est le type de cette phrase : [Quelle planète est la plus proche du Soleil ?]', 'interrogative', sauf(TYP, 'interrogative'), 'La phrase pose une question et se termine par un point d\'interrogation : elle est interrogative.'),
+    M.typ('g12-esp-103', 1, T, 'Quel est le type de cette phrase : [Avez-vous lu Train de nuit dans la Voie lactée ?]', 'interrogative', sauf(TYP, 'interrogative'), 'La phrase pose une question et se termine par un point d\'interrogation : elle est interrogative.'),
     M.det('g12-esp-104', 1, T, 'Dans « Mon cousin a une fusée en papier et il [la] lance », quelle est la nature du mot entre crochets ?', 'pronom', ['déterminant', 'nom', 'adverbe'], '« la » est collé au verbe « lance » et remplace « une fusée en papier » : c\'est un pronom.'),
     M.cod('g12-esp-105', 1, T, 'Dans « L\'ingénieur vérifie [les moteurs] avant le départ », quelle est la fonction du groupe entre crochets ?', COD, sauf(F5, COD), 'L\'ingénieur vérifie quoi ? les moteurs. On peut dire « il les vérifie » : ce groupe est le COD du verbe.'),
     M.coi('g12-esp-106', 1, T, 'Dans « Les astronautes parlent [à leurs familles] chaque dimanche », quelle est la fonction du groupe entre crochets ?', COI, sauf(F6, COI), 'Ils parlent à qui ? à leurs familles. Le petit mot « à » est là, et on dit « ils leur parlent » : c\'est un COI.'),

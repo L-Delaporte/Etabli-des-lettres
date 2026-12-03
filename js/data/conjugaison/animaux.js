@@ -21,7 +21,7 @@
 
     // Palier 2 : saisie, verbes en -er et verbes comme « finir »
     P('c1-ani-201', 2, T, 'Aujourd\'hui encore, chaque printemps, les hirondelles', 'bâtir', 'bâtissent', 'un nid de boue sous le toit de la grange.', '« Aujourd\'hui encore » montre le présent. « Bâtir » se conjugue comme « finir » : avec « elles », le présent fait -issent.'),
-    P('c1-ani-202', 2, T, 'Le petit veau', 'grandir', 'grandit', 'vite, car il boit le lait de sa mère.', '« Il boit » est au présent, donc ce verbe aussi. « Grandir » se conjugue comme « finir » : avec « il », -it.'),
+    P('c1-ani-202', 2, T, 'Dans la jungle, Mowgli', 'grandir', 'grandit', 'vite, et il joue avec les louveteaux.', '« Il joue » est au présent, donc ce verbe aussi. « Grandir » se conjugue comme « finir » : avec « il », -it.'),
     P('c1-ani-203', 2, T, 'Au refuge, vous', 'nourrir', 'nourrissez', 'les chevreaux au biberon : regardez comme ils sont contents !', '« Regardez » et « ils sont » montrent le présent. « Nourrir » se conjugue comme « finir » : avec « vous », -issez.'),
     P('c1-ani-204', 2, T, 'En ce moment, nous', 'remplir', 'remplissons', 'les abreuvoirs d\'eau fraîche.', 'Remplir se conjugue comme « finir » : avec « nous », le présent fait -issons, nous remplissons.'),
     P('c1-ani-205', 2, T, 'Tu', 'caresser', 'caresses', 'doucement le chaton qui ronronne sur tes genoux.', 'Avec « tu », le présent d\'un verbe en -er se termine par -es, jamais par -e seul : tu caresses.'),
@@ -59,7 +59,7 @@
   LettresBank.add('conj-2', [
     // Palier 1 : QCM, verbes en -er à toutes les personnes
     I('c2-ani-101', 1, T, 'Autrefois, les paysans', 'labourer', 'labouraient', 'les champs avec des bœufs.', '« Autrefois » indique une habitude passée : c\'est l\'imparfait. Avec « les paysans » (ils), la terminaison est -aient.', ['labourait', 'labourent', 'laboureront']),
-    I('c2-ani-102', 1, T, 'Quand j\'étais petite, je', 'garder', 'gardais', 'les oies de ma grand-mère.', '« Quand j\'étais petite » montre une habitude passée : c\'est l\'imparfait. Avec « je », la terminaison est -ais.', ['gardait', 'garde', 'garderai']),
+    I('c2-ani-102', 1, T, 'Quand j\'étais petite, je', 'garder', 'gardais', 'les oies en rêvant de Nils Holgersson.', '« Quand j\'étais petite » montre une habitude passée : c\'est l\'imparfait. Avec « je », la terminaison est -ais.', ['gardait', 'garde', 'garderai']),
     I('c2-ani-103', 1, T, 'À cette époque, tu', 'promener', 'promenais', 'le chien de la voisine chaque soir.', 'Avec « à cette époque », on parle d\'une habitude passée : c\'est l\'imparfait. Avec « tu », on écrit -ais.', ['promenait', 'promènes', 'promèneras']),
     I('c2-ani-104', 1, T, 'Il y a longtemps, la cigogne', 'nicher', 'nichait', 'chaque printemps sur le clocher du village.', '« Il y a longtemps » et « chaque printemps » montrent une habitude passée. Avec « la cigogne » (elle) : -ait.', ['nichaient', 'niche', 'nichera']),
     I('c2-ani-105', 1, T, 'Quand nous étions enfants, nous', 'câliner', 'câlinions', 'les agneaux de la bergerie.', 'Une habitude d\'enfance appelle l\'imparfait. Avec « nous », la terminaison est -ions : nous câlinions.', ['câlinaient', 'câlinons', 'câlinerons']),
@@ -171,7 +171,7 @@
 
     // Palier 2 : saisie, -er contre -é
     E('c4-ani-201', 2, T, 'Cet après-midi, nous allons enfin', 'baigner', 'baigner', 'le chien, qui adore l\'eau.', '« Enfin » s\'intercale, mais c\'est « allons » qui commande : on dirait « nous allons enfin vendre », donc -er.'),
-    E('c4-ani-202', 2, T, 'Hier soir, Lucas a longuement', 'brosser', 'brossé', 'la crinière de sa jument.', '« Longuement » s\'intercale après l\'auxiliaire « avoir » (« a ») : on dirait « a longuement vendu », donc -é.'),
+    E('c4-ani-202', 2, T, 'Hier soir, le palefrenier a longuement', 'brosser', 'brossé', 'la crinière de Black Beauty.', '« Longuement » s\'intercale après l\'auxiliaire « avoir » (« a ») : on dirait « a longuement vendu », donc -é.'),
     E('c4-ani-203', 2, T, 'Avant les premiers froids, le hérisson doit vite', 'trouver', 'trouver', 'un abri sec sous les feuilles.', '« Vite » s\'intercale, mais après « doit », le verbe reste à l\'infinitif : on dirait « doit vite vendre », donc -er.'),
     E('c4-ani-204', 2, T, 'Les soigneurs ont', 'préparer', 'préparé', 'des fruits pour les singes.', 'Après l\'auxiliaire « avoir » (« ont »), on écrit le participe passé : on dirait « ont vendu », donc -é.'),
     E('c4-ani-205', 2, T, 'Le soir, mon chat adore', 'grimper', 'grimper', 'tout en haut de l\'armoire pour surveiller la maison.', 'Après « adore », le second verbe reste à l\'infinitif : on dirait « adore vendre », donc -er.'),

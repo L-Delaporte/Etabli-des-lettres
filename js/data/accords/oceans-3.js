@@ -19,7 +19,7 @@
 
   LettresBank.add('acc-9', [
     // Palier 1 : QCM, « tout » devant un nom ou un adjectif simple, « même » pareil ou aussi
-    O('a9-oce-101', 1, T, 'Les dauphins jouent dans la baie pendant', 'tout', 'toute', 'la matinée.', 'Devant « la matinée », nom féminin singulier, « tout » s\'accorde et prend un e : toute la matinée.', ['tout', 'tous', 'toutes']),
+    O('a9-oce-101', 1, T, 'Les amis de la Petite Fille de la mer jouent pendant', 'tout', 'toute', 'la matinée.', 'Devant « la matinée », nom féminin singulier, « tout » s\'accorde et prend un e : toute la matinée.', ['tout', 'tous', 'toutes']),
     O('a9-oce-102', 1, T, 'Le gardien du phare allume sa lampe', 'tout', 'tous', 'les soirs.', 'Devant « les soirs », nom masculin pluriel, « tout » s\'accorde et devient « tous » : tous les soirs.', ['tout', 'toute', 'toutes']),
     O('a9-oce-103', 1, T, 'À marée basse,', 'tout', 'toutes', 'les flaques abritent de petits crabes.', 'Devant « les flaques », nom féminin pluriel, « tout » s\'accorde : on écrit toutes les flaques.', ['tout', 'tous', 'toute']),
     O('a9-oce-104', 1, T, 'Les deux tortues marines pondent sur la', 'même', 'même', 'plage chaque année.', '« Même » veut dire « pareille » et parle de « la plage », au singulier : il ne prend pas de s.', ['mêmes', 'mème', 'mêmme']),
@@ -27,7 +27,7 @@
     O('a9-oce-106', 1, T, '', 'même', 'Même', 'les petits enfants peuvent observer les baleines depuis le bateau.', 'Ici, « même » veut dire « aussi » : il ne change jamais, même devant « les petits enfants ».', ['Mêmes', 'Mème', 'Mêmme']),
     O('a9-oce-107', 1, T, 'Le jeune dauphin est', 'tout', 'tout', 'fier de son premier saut.', 'Devant l\'adjectif « fier », « tout » veut dire « très » ; avec « le jeune dauphin », masculin singulier, il reste « tout ».', ['toute', 'tous', 'toutes']),
     O('a9-oce-108', 1, T, 'La petite tortue avance', 'tout', 'toute', 'seule vers la mer.', '« Seule » est un adjectif féminin qui commence par une consonne : devant lui, « tout » devient « toute ».', ['tout', 'tous', 'toutes']),
-    O('a9-oce-109', 1, T, 'Le capitaine connaît', 'tout', 'tout', 'le récif comme sa poche.', 'Devant « le récif », nom masculin singulier, « tout » ne prend ni e ni s : tout le récif.', ['toute', 'tous', 'toutes']),
+    O('a9-oce-109', 1, T, 'Le capitaine Nemo connaît', 'tout', 'tout', 'le récif comme sa poche.', 'Devant « le récif », nom masculin singulier, « tout » ne prend ni e ni s : tout le récif.', ['toute', 'tous', 'toutes']),
     O('a9-oce-110', 1, T, 'Les marins sortent en mer', 'même', 'même', 'les jours de pluie.', '« Même » veut dire « aussi » devant « les jours de pluie » : dans ce sens, il ne change pas.', ['mêmes', 'mème', 'mêmme']),
     // Palier 2 : saisie, « tout » devant un nom, « même » pareil ou aussi
     O('a9-oce-201', 2, T, 'Le phare clignote', 'tout', 'toute', 'la nuit pour guider les bateaux.', 'Devant « la nuit », nom féminin singulier, « tout » s\'accorde et prend un e : toute la nuit.'),
@@ -186,7 +186,7 @@
     E('a12-oce-302', 3, T, 'Nous, les filles du club, nous sommes', 'monter', 'montées', 'en haut du phare.', '« Nous », ce sont les filles du club, féminin pluriel : avec « être », le participe prend -es.'),
     K('a12-oce-303', 3, T, 'Le soir, la mer prend des reflets', 'violet', 'violets', 'magnifiques.', '« Violet » est une couleur simple : elle s\'accorde avec « des reflets », masculin pluriel, et prend un s.'),
     N('a12-oce-304', 3, T, 'Cette année, la réserve marine a compté', '3 200', 'trois mille deux cents', 'nids de tortues sur ses plages.', '« Mille » ne change jamais ; « cent » est multiplié par deux et finit le nombre : il prend un s.'),
-    W('a12-oce-305', 3, T, 'À côté du paquebot, le petit voilier semble', 'tout', 'tout', 'minuscule.', 'Devant l\'adjectif « minuscule », « tout » veut dire « très » ; avec « le petit voilier », il reste « tout ».'),
+    W('a12-oce-305', 3, T, 'À côté du Nautilus, le petit voilier semble', 'tout', 'tout', 'minuscule.', 'Devant l\'adjectif « minuscule », « tout » veut dire « très » ; avec « le petit voilier », il reste « tout ».'),
     S('a12-oce-306', 3, T, 'Les sœurs Lefèvre se sont', 'apercevoir', 'aperçues', 'qu\'un dauphin suivait leur bateau.', 'Le sujet « les sœurs Lefèvre » est féminin pluriel : « aperçu » prend -es, elles se sont aperçues.'),
     D('a12-oce-307', 3, T, 'Nos', 'arrière-grand-père', 'arrière-grands-pères', 'étaient gardiens de phare.', '« Arrière » ne change jamais ; « grand » et « père » prennent un s : nos arrière-grands-pères.'),
     V('a12-oce-308', 3, T, 'Ta sœur et toi', 'plonger', 'plongez', 'souvent dans cette crique.', '« Ta sœur et toi », c\'est « vous » : au présent, le verbe prend -ez, vous plongez.'),

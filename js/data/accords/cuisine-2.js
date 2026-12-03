@@ -22,7 +22,7 @@
     // Palier 2 : saisie, sujet clair, verbes de mouvement et d'état
     E('a5-cui-201', 2, T, 'Hier, Clara est', 'aller', 'allée', 'acheter du pain à la boulangerie.', 'Le sujet « Clara » est une fille, féminin singulier : avec « être », le participe prend un e, allée.'),
     E('a5-cui-202', 2, T, 'Les fraises du jardin sont', 'arriver', 'arrivées', 'à maturité au mois de juin.', 'Le sujet « les fraises » est féminin pluriel : avec « être », le participe prend -es, arrivées.'),
-    E('a5-cui-203', 2, T, 'Le vieux pâtissier du village est', 'descendre', 'descendu', 'à la cave chercher du chocolat.', 'Qui est-ce qui est descendu ? « Le vieux pâtissier du village », masculin singulier : le participe s\'écrit « descendu ».'),
+    E('a5-cui-203', 2, T, 'Bilbon le hobbit est', 'descendre', 'descendu', 'à la cave chercher à boire pour les nains.', 'Qui est-ce qui est descendu ? « Bilbon le hobbit », masculin singulier : le participe s\'écrit « descendu ».'),
     E('a5-cui-204', 2, T, 'Sous un torchon, les crêpes sont', 'rester', 'restées', 'tièdes jusqu\'au goûter.', 'Le sujet « les crêpes » est féminin pluriel : avec « être », on ajoute -es au participe, restées.'),
     E('a5-cui-205', 2, T, 'Dimanche dernier, mes grands-parents de Valence sont', 'venir', 'venus', 'déguster une paella à la maison.', 'Le sujet est « mes grands-parents de Valence », masculin pluriel : avec « être », le participe prend un s, venus.'),
     E('a5-cui-206', 2, T, 'La soupe de potiron est', 'devenir', 'devenue', 'le plat préféré de mon petit frère.', 'Le sujet « la soupe de potiron » est féminin singulier : avec « être », le participe prend un e, devenue.'),
@@ -61,12 +61,12 @@
     H('a6-cui-101', 1, T, 'Ce matin, Lina a', 'préparer', 'préparé', 'une tarte aux prunes.', 'Lina a préparé quoi ? « une tarte », placée après le verbe : avec « avoir », le participe ne s\'accorde pas.', ['préparée', 'préparés', 'préparer']),
     H('a6-cui-102', 1, T, 'Les boulangers ont', 'pétrir', 'pétri', 'la pâte avant l\'aube.', 'Ils ont pétri quoi ? « la pâte », placée après : avec « avoir », pas d\'accord avec le sujet, on écrit « pétri ».', ['pétris', 'pétrie', 'pétrir']),
     H('a6-cui-103', 1, T, 'Mamie a', 'cuire', 'cuit', 'des confitures de fraises dans une grande bassine.', 'Elle a cuit quoi ? « des confitures », placées après le verbe : avec « avoir », le participe reste « cuit ».', ['cuite', 'cuites', 'cuire']),
-    H('a6-cui-104', 1, T, 'Mes cousines ont', 'goûter', 'goûté', 'les beignets aux pommes.', 'Avec « avoir », on n\'accorde pas avec le sujet « mes cousines ». Elles ont goûté quoi ? La réponse vient après.', ['goûtées', 'goûtés', 'goûter']),
+    H('a6-cui-104', 1, T, 'Mes cousines ont', 'goûter', 'goûté', 'les bonbons de Willy Wonka.', 'Avec « avoir », on n\'accorde pas avec le sujet « mes cousines ». Elles ont goûté quoi ? La réponse vient après.', ['goûtées', 'goûtés', 'goûter']),
     H('a6-cui-105', 1, T, 'Le chef a', 'choisir', 'choisi', 'des herbes fraîches au marché.', 'Il a choisi quoi ? « des herbes fraîches », placées après le verbe : avec « avoir », pas d\'accord, choisi.', ['choisie', 'choisis', 'choisir']),
     H('a6-cui-106', 1, T, 'Nous avons', 'manger', 'mangé', 'un couscous aux sept légumes.', 'Nous avons mangé quoi ? « un couscous », placé après le verbe : avec « avoir », le participe ne change pas.', ['mangés', 'mangées', 'manger']),
     H('a6-cui-107', 1, T, 'Le pâtissier a', 'mettre', 'mis', 'du sucre glace sur les gaufres.', 'Il a mis quoi ? « du sucre glace », placé après : avec « avoir », pas d\'accord. Le participe de « mettre » est « mis ».', ['mise', 'mit', 'mettre']),
     H('a6-cui-108', 1, T, 'Les enfants ont', 'éplucher', 'épluché', 'les carottes pour la soupe.', 'Ils ont épluché quoi ? « les carottes », placées après le verbe : avec « avoir », le participe reste « épluché ».', ['épluchés', 'épluchées', 'éplucher']),
-    H('a6-cui-109', 1, T, 'Pour la fête des voisins, ma sœur a', 'cuisiner', 'cuisiné', 'toute la journée.', 'Il n\'y a pas de réponse à « quoi ? », et avec « avoir » on n\'accorde pas avec le sujet : on écrit « cuisiné ».', ['cuisinée', 'cuisinés', 'cuisiner']),
+    H('a6-cui-109', 1, T, 'Dans Le Festin de Babette, la cuisinière a', 'cuisiner', 'cuisiné', 'toute la journée.', 'Il n\'y a pas de réponse à « quoi ? », et avec « avoir » on n\'accorde pas avec le sujet : on écrit « cuisiné ».', ['cuisinée', 'cuisinés', 'cuisiner']),
     H('a6-cui-110', 1, T, 'Au marché, papa a', 'prendre', 'pris', 'trois melons bien mûrs.', 'Il a pris quoi ? « trois melons », placés après le verbe : avec « avoir », pas d\'accord. Le participe est « pris ».', ['prit', 'prise', 'prendre']),
 
     // Palier 2 : saisie, pas d'accord (réponse à « quoi ? » après le verbe, ou absente)

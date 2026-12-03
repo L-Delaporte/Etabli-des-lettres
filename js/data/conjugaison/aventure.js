@@ -22,7 +22,7 @@
     P('c1-ave-201', 2, T, 'En ce moment, tu', 'remplir', 'remplis', 'ta gourde à la source.', '« En ce moment » indique le présent. « Remplir » se conjugue comme « finir » : avec « tu », -is.'),
     P('c1-ave-202', 2, T, 'Pendant que la nuit tombe, les explorateurs', 'bâtir', 'bâtissent', 'une cabane en bois.', '« Tombe » est au présent : même moment. « Bâtir » se conjugue comme « finir » : avec « ils », -issent.'),
     P('c1-ave-203', 2, T, 'Maintenant, nous', 'choisir', 'choisissons', 'le sentier le plus court.', '« Maintenant » indique le présent. « Choisir » se conjugue comme « finir » : avec « nous », -issons.'),
-    P('c1-ave-204', 2, T, 'À présent, le radeau', 'glisser', 'glisse', 'doucement sur la rivière.', '« À présent » indique le présent. Avec « il » (le radeau), un verbe en -er prend la terminaison -e.'),
+    P('c1-ave-204', 2, T, 'À présent, le radeau de Tom Sawyer', 'glisser', 'glisse', 'sur le Mississippi.', '« À présent » indique le présent. Avec « il » (le radeau), un verbe en -er prend la terminaison -e.'),
     P('c1-ave-205', 2, T, 'Vous', 'franchir', 'franchissez', 'en ce moment le col de la montagne.', '« En ce moment » indique le présent. « Franchir » se conjugue comme « finir » : avec « vous », -issez.'),
     P('c1-ave-206', 2, T, 'Maintenant, j\'', 'attacher', 'attache', 'la corde au tronc d\'un arbre.', '« Maintenant » indique le présent. Avec « je », un verbe en -er prend la terminaison -e : j\'attache.'),
     P('c1-ave-207', 2, T, 'Les perroquets crient pendant que nous', 'installer', 'installons', 'le campement.', '« Crient » est au présent et l\'action se passe en même temps : présent. Avec « nous », -ons.'),
@@ -104,7 +104,7 @@
     // Palier 1 : QCM, verbes en -er
     F('c3-ave-101', 1, T, 'Demain, nous', 'explorer', 'explorerons', 'la grotte aux stalactites.', '« Demain » indique le futur. On garde l\'infinitif « explorer » et, avec « nous », on ajoute -ons.', ['explorerions', 'exploreront', 'explorerez']),
     F('c3-ave-102', 1, T, 'L\'été prochain, je', 'camper', 'camperai', 'au bord d\'un lac de montagne.', '« L\'été prochain » indique le futur. Infinitif « camper » et, avec « je », -ai, sans s.', ['camperais', 'campera', 'camperas']),
-    F('c3-ave-103', 1, T, 'Bientôt, tu', 'trouver', 'trouveras', 'le coffre caché sous le vieux chêne.', '« Bientôt » indique le futur. On garde l\'infinitif « trouver » et, avec « tu », on ajoute -as.', ['trouverais', 'trouvera', 'trouverez']),
+    F('c3-ave-103', 1, T, 'Bientôt, comme Jim Hawkins, tu', 'trouver', 'trouveras', 'la carte d\'une île au trésor.', '« Bientôt » indique le futur. On garde l\'infinitif « trouver » et, avec « tu », on ajoute -as.', ['trouverais', 'trouvera', 'trouverez']),
     F('c3-ave-104', 1, T, 'Demain matin, le guide', 'préparer', 'préparera', 'les sacs de l\'expédition.', '« Demain matin » indique le futur. On garde l\'infinitif « préparer » et, avec « il », on ajoute -a.', ['préparerait', 'prépareras', 'prépareront']),
     F('c3-ave-105', 1, T, 'Dans dix ans, vous', 'guider', 'guiderez', 'vos propres expéditions.', '« Dans dix ans » indique le futur. On garde l\'infinitif « guider » et, avec « vous », on ajoute -ez.', ['guideriez', 'guiderons', 'guideront']),
     F('c3-ave-106', 1, T, 'La semaine prochaine, les explorateurs', 'escalader', 'escaladeront', 'le volcan endormi.', '« La semaine prochaine » indique le futur. Infinitif « escalader » et, avec « ils », on ajoute -ont.', ['escaladeraient', 'escaladera', 'escaladerons']),
@@ -162,7 +162,7 @@
     // Palier 2 : saisie, -er ou -é
     E('c4-ave-201', 2, T, 'Au réveil, Zoé a', 'plier', 'plié', 'la tente en quelques minutes.', 'Après « a » (verbe avoir), c\'est le participe passé : remplace par « vendu », c\'est -é.'),
     E('c4-ave-202', 2, T, 'Nous allons', 'longer', 'longer', 'la falaise jusqu\'à la crique.', 'Après le verbe « aller », le second verbe reste à l\'infinitif : remplace par « vendre », c\'est -er.'),
-    E('c4-ave-203', 2, T, 'Les explorateurs ont', 'repérer', 'repéré', 'des traces de jaguar dans la boue.', 'Après « ont » (verbe avoir), c\'est le participe passé : remplace par « vendu », c\'est -é.'),
+    E('c4-ave-203', 2, T, 'Dans Deux ans de vacances, les écoliers ont', 'repérer', 'repéré', 'une grotte pour s\'abriter.', 'Après « ont » (verbe avoir), c\'est le participe passé : remplace par « vendu », c\'est -é.'),
     E('c4-ave-204', 2, T, 'Il faut', 'emporter', 'emporter', 'assez d\'eau pour la randonnée.', 'Après « il faut », le verbe reste à l\'infinitif : remplace par « vendre », c\'est -er.'),
     E('c4-ave-205', 2, T, 'Avant de', 'quitter', 'quitter', 'le campement, nous éteignons le feu.', 'Après la préposition « de », le verbe est à l\'infinitif : remplace par « vendre », c\'est -er.'),
     E('c4-ave-206', 2, T, 'Hier soir, tu as', 'raconter', 'raconté', 'ton aventure dans la grotte.', 'Après « as » (verbe avoir), c\'est le participe passé : remplace par « vendu », c\'est -é.'),

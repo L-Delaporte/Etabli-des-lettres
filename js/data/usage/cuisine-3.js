@@ -22,7 +22,7 @@
     O('u9-cui-101', 1, T, 'Pour couper le pain, papa prend un grand', 'cout…', 'couteau', 'à dents.', 'Un nom masculin qui finit par le son « o » s\'écrit très souvent -eau : un couteau, comme un bateau.', ['coutau', 'couto', 'couteaut']),
     O('u9-cui-102', 1, T, 'Je coupe une', 't…mate', 'tomate', 'bien rouge pour la salade.', 'Au milieu d\'un mot, le son « o » s\'écrit le plus souvent avec un simple o : to-ma-te. C\'est l\'exemple de la carte.', ['taumate', 'teaumate', 'thomate']),
     O('u9-cui-103', 1, T, 'Le soir, je bois un verre de lait', 'ch…d', 'chaud', 'avec du miel.', 'Au féminin, on dit « chaude » : on entend le d et on garde au. Le mot « chaud » s\'écrit donc au, puis un d muet.', ['chod', 'cheaud', 'chôd']),
-    O('u9-cui-104', 1, T, 'Chaque invité reçoit un', 'morc…', 'morceau', 'de tarte aux pommes.', 'Morceau est un nom masculin qui finit par le son « o » : il s\'écrit -eau. Au pluriel, il prend un x : des morceaux.', ['morcau', 'morço', 'morceo']),
+    O('u9-cui-104', 1, T, 'Charlie croque un', 'morc…', 'morceau', 'de sa tablette Willy Wonka.', 'Morceau est un nom masculin qui finit par le son « o » : il s\'écrit -eau. Au pluriel, il prend un x : des morceaux.', ['morcau', 'morço', 'morceo']),
     O('u9-cui-105', 1, T, 'Dans la soupe, mamie met un', 'poir…', 'poireau', 'et deux pommes de terre.', 'On dit « un poireau » : c\'est un nom masculin qui finit par le son « o », donc on écrit -eau.', ['poirau', 'poiro', 'poireaut']),
     O('u9-cui-106', 1, T, 'Sur la pizza, je pose une', '…live', 'olive', 'noire au milieu.', 'Olive commence par un simple o, comme orange ou omelette. Pense à « l\'huile d\'olive » écrite sur la bouteille.', ['aulive', 'eaulive', 'holive']),
     O('u9-cui-107', 1, T, 'Au Japon, on mange souvent du', 's…mon', 'saumon', 'cru sur une boulette de riz.', 'Dans la première syllabe, le son « o » s\'écrit ici au, comme dans « sauce » : sau-mon. C\'est un mot à mémoriser.', ['somon', 'seaumon', 'sômon']),
@@ -120,7 +120,7 @@
   LettresBank.add('us-11', [
     // Palier 1 : QCM, les invariables de la carte
     I('u11-cui-101', 1, T, 'Le dimanche, mamie prépare', 'toujour…', 'toujours', 'une tarte pour le dessert.', 'Toujours est invariable : il finit par un s muet, même au singulier. Range-le avec « jamais » et « depuis ».', ['toujour', 'toujourt', 'toujoure']),
-    I('u11-cui-102', 1, T, 'Je ne refuse', 'jam…', 'jamais', 'une part de gâteau au chocolat.', 'Jamais finit par -ais, avec un s muet. C\'est un mot invariable de la carte, à ranger avec « toujours ».', ['jamai', 'jamait', 'jamès']),
+    I('u11-cui-102', 1, T, 'Le géant Gargantua ne refuse', 'jam…', 'jamais', 'un bon repas.', 'Jamais finit par -ais, avec un s muet. C\'est un mot invariable de la carte, à ranger avec « toujours ».', ['jamai', 'jamait', 'jamès']),
     I('u11-cui-103', 1, T, 'Il y a', 'beauc…', 'beaucoup', 'de fruits sur l\'étal du marchand.', 'Beaucoup commence comme « beau » et finit par un p muet, comme « trop ». Il ne prend jamais de s.', ['beaucou', 'beaucout', 'bocoup']),
     I('u11-cui-104', 1, T, 'La confiture doit cuire', 'longtem…', 'longtemps', 'à feu doux.', 'Longtemps est fait de « long » et de « temps » : il garde le p et le s muets du mot « temps ».', ['longtemp', 'longtems', 'lontemps']),
     I('u11-cui-105', 1, T, 'Je cherche la fraise la plus rouge', 'parm…', 'parmi', 'toutes celles du panier.', 'Parmi finit par un simple i, sans s ni t. C\'est un mot invariable de la carte : il ne change jamais.', ['parmis', 'parmit', 'parmie']),
@@ -169,7 +169,7 @@
 
   LettresBank.add('us-12', [
     // Palier 1 : QCM, une carte différente par question
-    Mu('u12-cui-101', 1, T, 'Au petit-déjeuner, je verse du', 'lai…', 'lait', 'froid sur mes céréales.', 'Pense à « laitier » et à « laitage » : on y entend le t. Le mot « lait » finit donc par un t muet.', ['laid', 'lais', 'lai']),
+    Mu('u12-cui-101', 1, T, 'Chez son grand-père, Heidi boit le', 'lai…', 'lait', 'frais des chèvres.', 'Pense à « laitier » et à « laitage » : on y entend le t. Le mot « lait » finit donc par un t muet.', ['laid', 'lais', 'lai']),
     Do('u12-cui-102', 1, T, 'Dans ma tablette de chocolat, je croque une', 'noise…e', 'noisette', 'entière.', 'La finale -ette double le t : une noisette, c\'est une petite noix. On écrit deux t, puis un e.', ['noisete', 'noisète', 'noisètte']),
     Ac('u12-cui-103', 1, T, 'Pour la', 'f…te', 'fête', 'de l\'école, chaque famille apporte un gâteau.', 'L\'accent circonflexe remplace un ancien s : on le retrouve dans « festin » et « festival ». On écrit fête.', ['fète', 'féte', 'fette']),
     Mb('u12-cui-104', 1, T, 'Je pose une', 'fra…boise', 'framboise', 'sur chaque petit gâteau.', 'Devant le b, on écrit m au lieu de n : fram-boi-se. Les lèvres se ferment pour dire m, puis b.', ['franboise', 'frenboise', 'fremboise']),

@@ -21,7 +21,7 @@
 
     // Palier 2 : saisie, avoir ou être à toutes les personnes
     Q('c9-ani-201', 2, T, 'Quand Léo a enfin regardé dans le nichoir du jardin, les mésanges', EA, 'avaient', 'pondu cinq minuscules œufs tachetés.', 'La ponte a eu lieu avant que Léo regarde : plus-que-parfait. « Pondre » prend avoir ; avec « elles », l\'imparfait fait -aient : elles avaient.'),
-    Q('c9-ani-202', 2, T, 'Au moment où nous sommes arrivés à la ferme, le vieux coq', EA, 'avait', 'chanté au moins trois fois.', 'Le coq a chanté avant notre arrivée : plus-que-parfait. « Chanter » prend avoir ; avec « il », -ait : il avait chanté.'),
+    Q('c9-ani-202', 2, T, 'Au moment où nous sommes arrivés à la ferme, le coq Chantecler', EA, 'avait', 'chanté au moins trois fois.', 'Le coq a chanté avant notre arrivée : plus-que-parfait. « Chanter » prend avoir ; avec « il », -ait : il avait chanté.'),
     Q('c9-ani-203', 2, T, 'Quand la soigneuse est venue avec les bambous, les deux pandas roux', EA, 'étaient', 'tranquillement descendus de leur arbre.', 'Ils sont descendus avant sa venue : plus-que-parfait. « Descendre » prend ici être ; avec « ils », -aient : ils étaient descendus.'),
     Q('c9-ani-204', 2, T, 'Lorsque le vétérinaire a téléphoné, vous', EA, 'aviez', 'soigneusement préparé la cage de transport du chat.', 'L\'action était finie avant l\'appel : plus-que-parfait. « Préparer » prend avoir ; avec « vous », l\'imparfait fait -iez : vous aviez.'),
     Q('c9-ani-205', 2, T, 'Quand tu es arrivée au bord de l\'étang, la cane', EA, 'était', 'partie se cacher dans les roseaux de l\'autre rive.', 'La cane est partie avant ton arrivée. « Partir » prend être, d\'où « partie » au féminin ; avec « elle », -ait : elle était.'),
@@ -60,7 +60,7 @@
     // Palier 1 : QCM, verbes en -er et verbes très courants après « il faut que », « je veux que », « pour que »
     J('c10-ani-101', 1, T, 'Il faut que tu', 'donner', 'donnes', 'de l\'eau fraîche au lapin chaque matin.', '« Il faut que » demande le subjonctif. Avec « tu », un verbe en -er prend -es : que tu donnes.', ['donnais', 'donneras', 'donnez']),
     J('c10-ani-102', 1, T, 'Le vétérinaire veut que nous', 'surveiller', 'surveillions', 'le poulain toute la nuit.', '« Veut que » demande le subjonctif. Avec « nous », la terminaison est -ions, et non -ons : que nous surveillions.', ['surveillons', 'surveillerons', 'surveilliez']),
-    J('c10-ani-103', 1, T, 'Il faut que le chien', 'être', 'soit', 'vacciné avant le départ en vacances.', '« Il faut que » demande le subjonctif. Le verbe être est irrégulier : qu\'il soit, avec -t à la 3e personne.', ['est', 'sera', 'sois']),
+    J('c10-ani-103', 1, T, 'Il faut que la petite Dachenka', 'être', 'soit', 'sage pendant que son maître la dessine.', '« Il faut que » demande le subjonctif. Le verbe être est irrégulier : qu\'elle soit, avec -t à la 3e personne.', ['est', 'sera', 'sois']),
     J('c10-ani-104', 1, T, 'Je veux que vous', 'venir', 'veniez', 'voir les cigognes sur le clocher.', '« Je veux que » demande le subjonctif. Avec « vous », la terminaison est -iez : que vous veniez.', ['venez', 'viendrez', 'venions']),
     J('c10-ani-105', 1, T, 'Pour que les chevreaux', 'grandir', 'grandissent', 'bien, le fermier leur donne du lait.', '« Pour que » exprime un but et demande le subjonctif. « Grandir » est comme « finir » : qu\'ils grandissent.', ['grandiront', 'grandissaient', 'grandisse']),
     J('c10-ani-106', 1, T, 'Il faut que j\'', 'aller', 'aille', 'nourrir les poules avant l\'école.', '« Il faut que » demande le subjonctif. « Aller » est irrégulier : que j\'aille, avec -e et sans s.', ['vais', 'irai', 'ailles']),
@@ -171,7 +171,7 @@
 
   LettresBank.add('conj-12', [
     // Palier 1 : QCM, un temps par phrase
-    Pr('c12-ani-101', 1, T, 'En ce moment, les hérissons', 'chercher', 'cherchent', 'un abri de feuilles pour l\'hiver.', '« En ce moment » indique le présent. Avec « les hérissons » (ils), un verbe en -er prend -ent : ils cherchent.', ['cherche', 'cherchaient', 'chercheront']),
+    Pr('c12-ani-101', 1, T, 'En ce moment, dans Le Vent dans les saules, la Taupe et le Rat', 'chercher', 'cherchent', 'un coin pour pique-niquer.', '« En ce moment » indique le présent. Avec « la Taupe et le Rat » (ils), un verbe en -er prend -ent : ils cherchent.', ['cherche', 'cherchaient', 'chercheront']),
     Im('c12-ani-102', 1, T, 'Quand mon grand-père était petit, il', 'garder', 'gardait', 'les oies de la ferme chaque été.', '« Quand il était petit » et « chaque été » : une habitude passée, c\'est l\'imparfait. Avec « il », -ait.', ['garde', 'gardera', 'gardais']),
     Fu('c12-ani-103', 1, T, 'L\'été prochain, quand nous irons en Camargue, nous', 'voir', 'verrons', 'des flamants roses.', '« L\'été prochain » et « nous irons » annoncent le futur. « Voir » change de radical : nous verrons, avec -ons.', ['voyons', 'verrions', 'verront']),
     E('c12-ani-104', 1, T, 'Ce matin, le soigneur va', 'peigner', 'peigner', 'la crinière du poney.', 'Après le verbe « aller » (va), le second verbe reste à l\'infinitif : remplace par « vendre », c\'est -er.', ['peigné', 'peignait', 'peignez']),

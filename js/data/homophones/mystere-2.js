@@ -14,7 +14,7 @@
     CS('h5-mys-104', 1, T, '', 'Ces', 'trois clés-là ouvrent sans doute le coffre du grenier.', 'On montre des clés précises, celles-là. Au singulier, on dirait « cette clé-là » : on écrit donc « ces ».'),
     CS('h5-mys-105', 1, T, 'Qui a dessiné', 'ces', 'flèches que tu vois là, sur le mur ?', 'On montre les flèches qu\'on voit là. Au singulier, on dirait « cette flèche » : c\'est « ces ».'),
     CS('h5-mys-106', 1, T, 'Maëlle colle', 'ses', 'indices dans son cahier, un par page.', 'On peut dire « son indice », comme « son cahier » : ce sont les indices de Maëlle, les siens. On écrit « ses ».'),
-    CS('h5-mys-107', 1, T, 'La trace de farine le prouve :', 'c\'est', 'le chat qui a goûté la tarte !', 'On peut dire « cela est le chat qui a goûté la tarte » : on présente quelqu\'un, c\'est donc « c\'est ».'),
+    CS('h5-mys-107', 1, T, 'Ce gentleman cambrioleur toujours élégant,', 'c\'est', 'Arsène Lupin !', 'On peut dire « cela est Arsène Lupin » : on présente quelqu\'un, c\'est donc « c\'est ».'),
     CS('h5-mys-108', 1, T, '', 'C\'est', 'dans le vieux puits que se cache la dernière énigme.', 'On peut dire « cela est dans le vieux puits que… » : la phrase présente un lieu, on écrit « c\'est ».'),
     CS('h5-mys-109', 1, T, 'Le message à la craie', 's\'est', 'effacé sous la pluie, sauf une lettre.', 'Avec « je », on dirait « je me suis effacé » : c\'est le verbe « s\'effacer », donc « s\'est ».'),
     CS('h5-mys-110', 1, T, 'Ce matin, le petit chien de Lola', 's\'est', 'faufilé sous l\'escalier secret.', 'C\'est le verbe « se faufiler » : on dirait « je me suis faufilé ». On écrit donc « s\'est ».'),
@@ -109,7 +109,7 @@
   LettresBank.add('homo-7', [
     // Palier 1 : QCM tout / tous / toute / toutes
     TT('h7-mys-101', 1, T, 'Les enquêteurs ont examiné', 'tous', 'les tiroirs du bureau.', '« Les tiroirs » est un nom masculin pluriel, avec « les » devant : on écrit « tous les tiroirs ».'),
-    TT('h7-mys-102', 1, T, 'Le club de détectives se retrouve', 'tous', 'les mercredis après l\'école.', 'Devant « les mercredis », un nom masculin pluriel, on écrit « tous » avec un s.'),
+    TT('h7-mys-102', 1, T, 'Le club de détectives lit', 'tous', 'les mercredis une enquête de Sherlock Holmes.', 'Devant « les mercredis », un nom masculin pluriel, on écrit « tous » avec un s.'),
     TT('h7-mys-103', 1, T, '', 'Tous', 'les indices mènent au vieux kiosque du parc.', '« Les indices » est masculin pluriel, avec « les » devant : on écrit « tous les indices ».'),
     TT('h7-mys-104', 1, T, 'Nina a fouillé', 'tout', 'le grenier pour retrouver sa poupée.', '« Le grenier » est un nom masculin singulier : on écrit « tout le grenier », sans s et sans e.'),
     TT('h7-mys-105', 1, T, '', 'Tout', 'le village parle du chapeau disparu de la mairie.', '« Le village » est masculin singulier, avec « le » devant : on écrit « tout ».'),
@@ -162,7 +162,7 @@
     PP('h8-mys-102', 1, T, 'Les indices de cette énigme sont', 'peu', 'nombreux, alors ouvre l\'œil.', 'Cela veut dire « pas très nombreux » : « sont pouvait nombreux » ne veut rien dire. C\'est « peu ».'),
     PP('h8-mys-103', 1, T, 'Encore un', 'peu', 'de patience : le code va apparaître !', '« Un peu de patience » veut dire « un petit peu ». Ce n\'est pas le verbe pouvoir : on écrit « peu ».'),
     PP('h8-mys-104', 1, T, 'Ce vieux plan est', 'peu', 'lisible, mais on devine une croix.', 'Cela veut dire « pas très lisible » : « le plan est pouvait lisible » n\'a pas de sens. On écrit « peu ».'),
-    PP('h8-mys-105', 1, T, 'Le détective', 'peut', 'reconnaître une écriture en un coup d\'œil.', 'On peut dire « le détective pouvait reconnaître » : c\'est le verbe pouvoir, donc « peut ».'),
+    PP('h8-mys-105', 1, T, 'Lu à voix haute, Le Fantôme de Canterville', 'peut', 'faire rire toute la classe.', 'On peut dire « ce livre pouvait faire rire » : c\'est le verbe pouvoir, donc « peut ».'),
     PP('h8-mys-106', 1, T, 'Avec ce code, on', 'peut', 'ouvrir le coffre de la bibliothèque.', 'On peut dire « on pouvait ouvrir le coffre » : c\'est le verbe pouvoir avec « on », donc « peut ».'),
     PP('h8-mys-107', 1, T, 'Ma cousine', 'peut', 'déchiffrer le morse sans regarder la grille.', 'On peut dire « ma cousine pouvait déchiffrer » : c\'est le verbe pouvoir avec « elle », donc « peut ».'),
     PP('h8-mys-108', 1, T, 'Si tu', 'peux', ', apporte ta lampe de poche pour explorer la cave.', 'On peut dire « si tu pouvais » : c\'est le verbe pouvoir. Avec « tu », on écrit « peux », avec un x.'),

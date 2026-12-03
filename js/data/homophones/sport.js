@@ -9,7 +9,7 @@
   LettresBank.add('homo-1', [
     // Palier 1 : QCM a / à / as / ah
     A('h1-spo-101', 1, T, 'La nageuse', 'a', 'battu son record personnel.'),
-    A('h1-spo-102', 1, T, 'Notre club de rugby', 'a', 'gagné le tournoi régional.'),
+    A('h1-spo-102', 1, T, 'Robin des Bois', 'a', 'participé à un concours de tir à l\'arc.'),
     A('h1-spo-103', 1, T, 'L\'arbitre', 'a', 'sifflé la fin de la première mi-temps.'),
     A('h1-spo-104', 1, T, 'Le départ de la course est donné', 'à', 'neuf heures précises.'),
     A('h1-spo-105', 1, T, 'Mon frère joue', 'à', 'la pétanque avec notre grand-père.'),
@@ -55,7 +55,7 @@
   LettresBank.add('homo-2', [
     // Palier 1 : QCM son / sont / on / ont
     S('h2-spo-101', 1, T, 'Les vestiaires', 'sont', 'juste à côté du gymnase.'),
-    S('h2-spo-102', 1, T, 'Les deux équipes', 'sont', 'à égalité à la mi-temps.'),
+    S('h2-spo-102', 1, T, 'Hans Brinker et Gretel', 'sont', 'sur les canaux gelés.'),
     S('h2-spo-103', 1, T, 'La skieuse ajuste', 'son', 'casque avant la descente.'),
     S('h2-spo-104', 1, T, 'Chaque coureur accroche', 'son', 'dossard sur son maillot.'),
     O('h2-spo-105', 1, T, 'Au club de judo,', 'on', 'salue toujours le tatami.'),
@@ -108,7 +108,7 @@
     C('h3-spo-106', 1, T, 'Regarde', 'ce', 'plongeur, il fait un saut parfait !'),
     C('h3-spo-107', 1, T, 'J\'ai acheté', 'ce', 'vélo pour faire le tour du lac.'),
     C('h3-spo-108', 1, T, 'Les joueuses', 'se', 'passent le ballon très vite.'),
-    C('h3-spo-109', 1, T, 'Avant la course, le coureur', 'se', 'concentre en silence.'),
+    C('h3-spo-109', 1, T, 'Phileas Fogg', 'se', 'lance dans une course autour du monde.'),
     C('h3-spo-110', 1, T, 'Le gymnaste', 'se', 'suspend aux anneaux.'),
 
     // Palier 2 : ou / où, saisie

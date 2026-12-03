@@ -121,7 +121,7 @@
   LettresBank.add('gram-10', [
     // Palier 1 : repérer le pronom relatif et son antécédent tout proche
     R('g10-his-101', 1, T, 'Quel est le pronom relatif dans la phrase [Le château qui domine la Loire s\'appelle Amboise] ?', 'qui', sauf(PR, 'qui'), '« qui » suit le nom « château » et le reprend : c\'est le pronom relatif. Les autres mots ne sont pas dans la phrase.'),
-    R('g10-his-102', 1, T, 'Quel est le pronom relatif dans la phrase [Le tableau que Léonard apporte en France s\'appelle la Joconde] ?', 'que', sauf(PR, 'que'), '« que » vient juste après le nom « tableau » et le reprend : c\'est le pronom relatif de la phrase.'),
+    R('g10-his-102', 1, T, 'Quel est le pronom relatif dans la phrase [La troupe que suit Sigognac joue dans toute la France] ?', 'que', sauf(PR, 'que'), '« que » vient juste après le nom « troupe » et le reprend : c\'est le pronom relatif de la phrase.'),
     R('g10-his-103', 1, T, 'Quel est le pronom relatif dans la phrase [Versailles est le palais où vit la cour de Louis XIV] ?', 'où', sauf(PR, 'où'), '« où » reprend le nom « palais » et indique le lieu : c\'est le pronom relatif. Il porte un accent, comme le « où » du lieu.'),
     R('g10-his-104', 1, T, 'Quel est le pronom relatif dans la phrase [L\'invention dont Niépce est fier s\'appelle la photographie] ?', 'dont', sauf(PR, 'dont'), '« dont » reprend le nom « invention » : Niépce est fier de cette invention. C\'est le pronom relatif de la phrase.'),
     R('g10-his-105', 1, T, 'Quel est le pronom relatif dans la phrase [Les voyageurs admirent la Grande Muraille qui serpente sur les montagnes] ?', 'qui', sauf(PR, 'qui'), '« qui » est placé juste après le nom « Grande Muraille » et le reprend : c\'est la muraille qui serpente sur les montagnes.'),
@@ -168,7 +168,7 @@
   LettresBank.add('gram-11', [
     // Palier 1 : cas nets
     V('g11-his-101', 1, T, 'Dans « Le Concorde vole [très] haut dans le ciel », ' + NMOT, ADV, sauf(INV, ADV), '« très » ne change jamais et nuance le mot « haut » : il vole haut, et même très haut. C\'est un adverbe.'),
-    V('g11-his-102', 1, T, 'Dans « Le jongleur danse [sur] la place du marché », ' + NMOT, PREP, sauf(INV, PREP), '« sur » introduit le groupe « la place du marché » pour dire où il danse : c\'est une préposition.'),
+    V('g11-his-102', 1, T, 'Dans « Le corbeau de La Fontaine se pose [sur] une branche », ' + NMOT, PREP, sauf(INV, PREP), '« sur » introduit le groupe « une branche » pour dire où il se pose : c\'est une préposition.'),
     V('g11-his-103', 1, T, 'Dans « La grotte est sombre, [mais] les peintures brillent sous la lampe », ' + NMOT, CCOO, sauf(INV, CCOO), '« mais » est le premier mot de « Mais où est donc Ornicar ? » : il relie deux propositions. Conjonction de coordination.'),
     V('g11-his-104', 1, T, 'Dans « Les Japonais pique-niquent [quand] les cerisiers fleurissent », ' + NMOT, CSUB, sauf(INV, CSUB), '« quand » introduit la proposition « quand les cerisiers fleurissent » : c\'est une conjonction de subordination.'),
     V('g11-his-105', 1, T, 'Dans « Le petit copiste trace [lentement] chaque lettre », ' + NMOT, ADV, sauf(INV, ADV), '« lentement » ne change jamais et précise le verbe « trace » : il trace comment ? lentement. C\'est un adverbe.'),
@@ -216,7 +216,7 @@
     // Palier 1
     M.nat('g12-his-101', 1, T, 'Dans « Un petit cheval jaune galope sur la paroi de Lascaux », quelle est la nature du mot [jaune] ?', 'adjectif', sauf(NAT, 'adjectif'), '« jaune » décrit le nom « cheval » et s\'accorde avec lui : un cheval jaune, des chevaux jaunes. C\'est un adjectif.'),
     M.suj('g12-his-102', 1, T, 'Dans « Une foule joyeuse se presse au pied de la tour Eiffel », quel est le sujet du verbe [se presse] ?', 'une foule joyeuse', ['la tour Eiffel', 'le pied de la tour Eiffel', 'le pied'], 'On dit « C\'est une foule joyeuse qui se presse ». Le sujet est placé juste avant le verbe.'),
-    M.typ('g12-his-103', 1, T, 'Quel est le type de cette phrase : [Qui a inventé l\'imprimerie en Europe ?]', 'interrogative', sauf(TYP, 'interrogative'), 'La phrase pose une question et se termine par un point d\'interrogation : elle est interrogative.'),
+    M.typ('g12-his-103', 1, T, 'Quel est le type de cette phrase : [Sur quel navire Edmond Dantès revient-il à Marseille ?]', 'interrogative', sauf(TYP, 'interrogative'), 'La phrase pose une question et se termine par un point d\'interrogation : elle est interrogative.'),
     M.det('g12-his-104', 1, T, 'Dans « Le moine prend son livre et il [le] range sur l\'étagère », ' + NMOT, 'pronom', sauf(DP, 'pronom'), '« le » est collé au verbe « range » et remplace « son livre » : c\'est un pronom.'),
     M.cod('g12-his-105', 1, T, 'Dans « Les Mayas observent [les étoiles] avec patience », ' + FGRP, COD, sauf(F5, COD), 'Les Mayas observent quoi ? les étoiles. On peut dire « ils les observent » : ce groupe est le COD du verbe.'),
     M.coi('g12-his-106', 1, T, 'Dans « Les élèves d\'Athènes parlent [à leur maître] sous les oliviers », ' + FGRP, COI, sauf(F6, COI), 'Ils parlent à qui ? à leur maître. Le groupe commence par « à », et on dit « ils lui parlent » : c\'est un COI.'),

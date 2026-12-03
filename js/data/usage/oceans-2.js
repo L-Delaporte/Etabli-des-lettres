@@ -9,7 +9,7 @@
   LettresBank.add('us-5', [
     // Palier 1 : QCM, s ou ss entre deux voyelles, c et ç bien audibles
     S('u5-oce-101', 1, T, 'Le petit', 'poi…on', 'poisson', 'nage entre les coraux.', 'On entend « s » entre deux voyelles : il faut deux s. Avec un seul s, on lirait « poison », un tout autre mot.', ['poison', 'poiçon', 'poicon']),
-    S('u5-oce-102', 1, T, 'Les', 'oi…eaux', 'oiseaux', 'de mer volent au-dessus des vagues.', 'Entre deux voyelles, un seul s chante « z » : oi-seau. On entend bien « z », donc un seul s suffit.', ['oisseaux', 'oizeaux', 'oiceaux']),
+    S('u5-oce-102', 1, T, 'Sur l\'île de Kensuké, les', 'oi…eaux', 'oiseaux', 'de mer survolent les vagues.', 'Entre deux voyelles, un seul s chante « z » : oi-seau. On entend bien « z », donc un seul s suffit.', ['oisseaux', 'oizeaux', 'oiceaux']),
     S('u5-oce-103', 1, T, 'Une légère', 'bri…e', 'brise', 'fait danser les voiles du bateau.', 'On entend « z » entre les voyelles i et e : un seul s suffit, comme dans « une rose ».', ['brisse', 'brize', 'brice']),
     S('u5-oce-104', 1, T, 'La', 'mou…e', 'mousse', 'blanche des vagues couvre le sable.', 'On entend « s » entre deux voyelles : on double le s. Avec un seul s, on lirait « mouze ».', ['mouse', 'mouce', 'mouçe']),
     S('u5-oce-105', 1, T, 'Les phoques jouent dans le grand', 'ba…in', 'bassin', 'de l\'aquarium.', 'Entre a et i, on entend « s » : il faut deux s. Avec un seul s, on lirait « bazin ».', ['basin', 'bacin', 'baçin']),
@@ -196,13 +196,13 @@
     // Palier 4 : pièges (noms courants en -ssion, -sion après n et r)
     N('u8-oce-401', 4, T, 'Hugo a une vraie', 'pa…ion', 'passion', 'pour les bateaux à voile.', 'Piège ! Pas de verbe en -mettre ici, mais « passion » prend -ssion. C\'est un nom très courant à retenir.'),
     N('u8-oce-402', 4, T, 'La plongée près du récif laisse une forte', 'impre…ion', 'impression', '.', 'Piège ! Ce nom très courant prend -ssion. Retiens-le avec « passion » et « discussion ».'),
-    N('u8-oce-403', 4, T, 'Après la sortie en mer, la classe a une', 'discu…ion', 'discussion', 'sur les baleines.', 'Piège ! « Discuter » a un t, mais le nom prend -ssion. C\'est un mot à mémoriser.'),
+    N('u8-oce-403', 4, T, 'Après la lecture du Robinson suisse, la classe a une', 'discu…ion', 'discussion', 'sur les naufrages.', 'Piège ! « Discuter » a un t, mais le nom prend -ssion. C\'est un mot à mémoriser.'),
     N('u8-oce-404', 4, T, '« Être comme un poisson dans l\'eau » est une', 'expre…ion', 'expression', 'amusante.', 'Piège ! Pense à « expressif », avec deux s : le nom prend aussi -ssion.'),
     N('u8-oce-405', 4, T, 'Plus tard, Jules veut faire de la plongée sa', 'profe…ion', 'profession', '.', 'Piège ! Pense à « professeur », avec deux s : le nom prend aussi -ssion.'),
     N('u8-oce-406', 4, T, 'Nous lisons une', 'ver…ion', 'version', 'courte de l\'histoire du vieux marin.', 'Piège ! Après la lettre r, on écrit souvent -sion avec un seul s, comme dans « une excursion ».'),
     N('u8-oce-407', 4, T, 'Les', 'dimen…ions', 'dimensions', 'de la baleine bleue sont étonnantes.', 'Piège ! Ici, c\'est -sion avec un seul s, comme dans « une pension », et non -tion. C\'est à mémoriser.'),
     N('u8-oce-408', 4, T, 'Sous l\'eau, le poisson plat donne l\'', 'illu…ion', 'illusion', 'd\'être un caillou.', 'On entend « zion » : c\'est -sion avec un seul s, comme dans « décision ». Attention aux deux l.'),
     N('u8-oce-409', 4, T, 'Sur le bateau, Inès joue des', 'percu…ions', 'percussions', 'pour les passagers.', 'Piège ! « Percuter » a un t, mais le nom prend -ssion. C\'est un mot à mémoriser.'),
-    N('u8-oce-410', 4, T, 'Après une longue', 'réfle…ion', 'réflexion', ', la capitaine décide de contourner l\'île par le nord.', 'Piège ! Ici, ni -tion ni -sion : le son « ksion » s\'écrit -xion, comme dans « connexion ». C\'est un mot à mémoriser.')
+    N('u8-oce-410', 4, T, 'Après une longue', 'réfle…ion', 'réflexion', ', Robinson Crusoé décide de construire un bateau pour quitter son île.', 'Piège ! Ici, ni -tion ni -sion : le son « ksion » s\'écrit -xion, comme dans « connexion ». C\'est un mot à mémoriser.')
   ]);
 })();

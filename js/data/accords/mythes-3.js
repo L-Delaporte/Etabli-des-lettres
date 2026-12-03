@@ -18,7 +18,7 @@
 
   LettresBank.add('acc-9', [
     // Palier 1 (QCM) : tout devant un nom ou un adjectif, même « pareil » ou « aussi »
-    M('a9-myt-101', 1, T, 'Hélios conduit son char de feu dans le ciel pendant', 'tout', 'toute', 'la journée.', '« Tout » accompagne « la journée », un nom féminin singulier : il s\'accorde avec lui et devient « toute ».', ['tout', 'tous', 'toutes']),
+    M('a9-myt-101', 1, T, 'Sur son nuage magique, Sun Wukong vole dans le ciel pendant', 'tout', 'toute', 'la journée.', '« Tout » accompagne « la journée », un nom féminin singulier : il s\'accorde avec lui et devient « toute ».', ['tout', 'tous', 'toutes']),
     M('a9-myt-102', 1, T, 'Les neuf Muses n\'ont pas les', 'même', 'mêmes', 'talents : l\'une aime l\'histoire, l\'autre la danse.', 'Ici « mêmes » veut dire « pareils » et parle du nom « talents », au pluriel : il prend un s.', ['même', 'mèmes', 'memes']),
     M('a9-myt-103', 1, T, '', 'tout', 'Tous', 'les dieux de l\'Olympe se réunissent pour le grand banquet.', '« Tous » accompagne « les dieux », un nom masculin pluriel annoncé par « les » : il s\'écrit avec un s.', ['Tout', 'Toute', 'Toutes']),
     M('a9-myt-104', 1, T, '', 'même', 'Même', 'les géants admirent la force du dieu Thor.', 'Ici « même » veut dire « aussi » : placé devant « les géants », il ne change pas et ne prend pas de s.', ['Mêmes', 'Mème', 'Mèmes']),
@@ -206,7 +206,7 @@
     // Palier 4 (saisie) : pièges de toutes les cartes
     H12('a12-myt-401', 4, T, 'Les deux corbeaux d\'Odin ? Le dieu les a', 'installer', 'installés', 'sur ses épaules.', 'Il a installé qui ? « les », mis pour « les corbeaux », placé avant « avoir » : le participe s\'accorde, installés.'),
     E12('a12-myt-402', 4, T, 'Après bien des aventures, Persée et Andromède sont', 'retourner', 'retournés', 'ensemble en Grèce.', 'Avec « être », le sujet réunit un homme et une femme : le participe se met au masculin pluriel, retournés.'),
-    C12('a12-myt-403', 4, T, 'Au sommet de l\'Olympe', 'vivre', 'vivent', 'les douze grands dieux.', 'Qui est-ce qui vit ? « Les douze grands dieux », placés après le verbe : il est au pluriel, vivent.'),
+    C12('a12-myt-403', 4, T, 'Dans des terriers confortables', 'vivre', 'vivent', 'les hobbits, comme Bilbon.', 'Qui est-ce qui vit ? « Les hobbits », placés après le verbe : il est au pluriel, vivent.'),
     N12('a12-myt-404', 4, T, 'Les Égyptiens racontent l\'histoire d\'Isis et d\'Osiris depuis plus de', '4000', 'quatre mille', 'ans.', 'Contrairement à « cent » et « vingt », « mille » ne prend jamais de s, même multiplié par quatre : quatre mille.'),
     K12('a12-myt-405', 4, T, 'Sur notre fresque, Isis porte une robe rouge et des sandales', 'or', 'or', 'qui brillent.', '« Or » est le nom d\'un métal devenu couleur : il ne s\'accorde pas, même avec « des sandales ».'),
     R12('a12-myt-406', 4, T, 'Apollon et Hermès se sont', 'échanger', 'échangé', 'une lyre et un troupeau de vaches.', 'Ils ont échangé quoi ? « une lyre et un troupeau », placés après le verbe : pas d\'accord, échangé.'),

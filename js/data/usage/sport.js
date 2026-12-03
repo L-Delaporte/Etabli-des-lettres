@@ -12,7 +12,7 @@
     M('u1-spo-102', 1, T, 'Le capitaine de l\'équipe est toujours', 'sourian…', 'souriant', 'avant le match.', 'Au féminin, on dit « souriante » : le t s\'entend. Le mot « souriant » garde donc un t muet à la fin.', ['sourians', 'souriand', 'sourian']),
     M('u1-spo-103', 1, T, 'Pour s\'échauffer, le nageur commence par un crawl très', 'len…', 'lent', '.', 'Au féminin, on dit « lente » : on y entend le t. Le mot « lent » finit donc par un t muet.', ['lend', 'lens', 'len']),
     M('u1-spo-104', 1, T, 'Pour une balade à vélo, ce chemin bien', 'pla…', 'plat', 'est parfait.', 'Au féminin, on dit « plate » : le t s\'entend. Le mot « plat » garde donc un t muet à la fin.', ['plas', 'plad', 'pla']),
-    M('u1-spo-105', 1, T, 'Le cycliste est', 'prê…', 'prêt', 'pour le départ de la course.', 'Au féminin, on dit « prête » : on entend le t. Le mot « prêt » finit donc par un t muet.', ['prês', 'prêd', 'prê']),
+    M('u1-spo-105', 1, T, 'Phileas Fogg est', 'prê…', 'prêt', 'pour sa course autour du monde.', 'Au féminin, on dit « prête » : on entend le t. Le mot « prêt » finit donc par un t muet.', ['prês', 'prêd', 'prê']),
     M('u1-spo-106', 1, T, 'Le skieur descend la piste du slalom', 'géan…', 'géant', 'avec élégance.', 'Au féminin, on dit « géante » : le t s\'entend. Le mot « géant » garde donc un t muet à la fin.', ['géans', 'géand', 'géan']),
     M('u1-spo-107', 1, T, 'Ce joueur de basket est un', 'excellen…', 'excellent', 'passeur.', 'Au féminin, on dit « excellente » : on y entend le t. Le mot « excellent » finit donc par un t muet.', ['excellens', 'excellend', 'excellen']),
     M('u1-spo-108', 1, T, 'Sur le podium, le nageur reçoit un trophée', 'brillan…', 'brillant', '.', 'Au féminin, on dit « brillante » : le t s\'entend. Le mot « brillant » garde donc un t muet à la fin.', ['brillans', 'brilland', 'brillan']),
@@ -51,7 +51,7 @@
     M('u1-spo-405', 4, T, 'Depuis la rentrée, la jeune nageuse fait de grands', 'progrè…', 'progrès', '.', 'Piège ! Pense au verbe « progresser » : on y entend le s. « Progrès » finit donc par un s muet, pas un t.'),
     M('u1-spo-406', 4, T, 'Après le match, les joueurs boivent un verre de', 'siro…', 'sirop', 'bien frais.', 'Piège ! « Siroter » a un t, mais « sirop » finit par un p muet. C\'est un mot à mémoriser.'),
     M('u1-spo-407', 4, T, 'Le nageur tend les', 'bra…', 'bras', 'devant lui pour glisser dans l\'eau.', 'Piège ! Pense à « brassard » : on y entend le s. Même pour un seul bras, le mot finit par un s muet.'),
-    M('u1-spo-408', 4, T, 'Dans ce tournoi de tennis, Hugo est le grand', 'favor…', 'favori', 'de tous les journalistes.', 'Piège ! Au féminin, on dit « favorite », mais le masculin « favori » n\'a pas de t muet. À mémoriser !'),
+    M('u1-spo-408', 4, T, 'Au concours de tir à l\'arc, Robin des Bois est le grand', 'favor…', 'favori', 'de tous les archers.', 'Piège ! Au féminin, on dit « favorite », mais le masculin « favori » n\'a pas de t muet. À mémoriser !'),
     M('u1-spo-409', 4, T, 'Le skieur serre son bâton dans son', 'poin…', 'poing', '.', 'Piège ! Pense à « poignet » et à « poignée » : on y entend le g. « Poing » finit donc par un g muet.'),
     M('u1-spo-410', 4, T, 'La cavalière lance son cheval au', 'galo…', 'galop', 'dans la grande prairie.', 'Piège ! Pense au verbe « galoper » : on y entend le p. « Galop » finit donc par un p muet, pas un t.')
   ]);
@@ -139,7 +139,7 @@
     A('u3-spo-305', 3, T, 'Ce joueur est', 'honn…te', 'honnête', ': il reconnaît sa faute devant l\'arbitre.', 'C\'est un mot à mémoriser : « honnête » porte un accent circonflexe sur le e, comme « tête ».'),
     A('u3-spo-306', 3, T, 'Au premier', 'arr…t', 'arrêt', ', le cycliste remplit sa gourde.', 'L\'accent circonflexe remplace un ancien s : on le retrouve dans « arrestation », de la même famille.'),
     A('u3-spo-307', 3, T, 'Dans la dernière ligne droite, la coureuse', 'accél…re', 'accélère', 'encore.', 'Coupe : ac-cé-lè-re. Devant la syllabe « re » au e muet, on écrit è, alors que l\'infinitif « accélérer » garde é.'),
-    A('u3-spo-308', 3, T, 'Pour réussir un saut, il faut', 'rép…ter', 'répéter', 'souvent le même mouvement.', 'Coupe : ré-pé-ter. Chaque e qui finit sa syllabe et se dit « é » prend un accent aigu.'),
+    A('u3-spo-308', 3, T, 'Pour bien manier la rapière, d\'Artagnan doit', 'rép…ter', 'répéter', 'souvent le même geste.', 'Coupe : ré-pé-ter. Chaque e qui finit sa syllabe et se dit « é » prend un accent aigu.'),
     A('u3-spo-309', 3, T, 'L\'arbitre est', 'sév…re', 'sévère', 'mais juste avec les deux équipes.', 'Coupe : sé-vè-re. Le premier e finit sa syllabe : é. Le second est devant la syllabe « re » au e muet : è.'),
     A('u3-spo-310', 3, T, 'Ce surfeur adore les sensations', 'extr…mes', 'extrêmes', '.', 'C\'est un mot à mémoriser : « extrême » porte un accent circonflexe sur le e, comme « honnête ».'),
 

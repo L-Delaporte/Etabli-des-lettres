@@ -81,7 +81,7 @@
     A('a2-oce-302', 3, T, 'Le club de plongée achète une bouteille', 'neuf', 'neuve', 'pour chaque élève.', 'L\'adjectif parle de « une bouteille » (féminin singulier) : « neuf » devient « neuve ».'),
     A('a2-oce-303', 3, T, 'Une brise', 'léger', 'légère', 'pousse le voilier vers le large.', 'L\'adjectif parle de « une brise » (féminin singulier) : « léger » devient « légère », avec un accent grave.'),
     A('a2-oce-304', 3, T, 'Le marin raconte une', 'ancien', 'ancienne', 'légende du port.', 'L\'adjectif parle de « une légende » (féminin singulier) : « ancien » devient « ancienne », on double le n.'),
-    A('a2-oce-305', 3, T, 'Les poissons', 'tropical', 'tropicaux', 'du récif brillent de mille couleurs.', 'L\'adjectif parle de « les poissons » (masculin pluriel) : « tropical » devient « tropicaux ».'),
+    A('a2-oce-305', 3, T, 'Les poissons', 'tropical', 'tropicaux', 'du récif brillent devant les hublots du Nautilus.', 'L\'adjectif parle de « les poissons » (masculin pluriel) : « tropical » devient « tropicaux ».'),
     A('a2-oce-306', 3, T, 'Sur la plage, on sent une', 'doux', 'douce', 'chaleur sous les pieds.', 'L\'adjectif parle de « une chaleur » (féminin singulier) : « doux » devient « douce ».'),
     A('a2-oce-307', 3, T, 'Les baleines parcourent de', 'long', 'longues', 'distances chaque année.', 'L\'adjectif parle de « distances » (féminin pluriel) : « long » devient « longues », avec un u.'),
     A('a2-oce-308', 3, T, 'Une', 'gentil', 'gentille', 'monitrice nous apprend à plonger.', 'L\'adjectif parle de « une monitrice » (féminin singulier) : « gentil » devient « gentille ».'),
@@ -102,7 +102,7 @@
 
   LettresBank.add('acc-3', [
     // Palier 1 : QCM, sujet juste devant le verbe
-    V('a3-oce-101', 1, T, 'Les dauphins', 'nager', 'nagent', 'autour du voilier.', 'Le sujet « les dauphins » est au pluriel, comme « ils » : le verbe prend -ent.', ['nage', 'nages', 'nager']),
+    V('a3-oce-101', 1, T, 'Les dauphins', 'nager', 'nagent', 'autour du Nautilus.', 'Le sujet « les dauphins » est au pluriel, comme « ils » : le verbe prend -ent.', ['nage', 'nages', 'nager']),
     V('a3-oce-102', 1, T, 'La pieuvre', 'changer', 'change', 'de couleur pour se cacher.', 'Le sujet « la pieuvre » est au singulier, comme « elle » : le verbe finit par -e.', ['changes', 'changent', 'changer']),
     V('a3-oce-103', 1, T, 'Tu', 'ramasser', 'ramasses', 'des coquillages pour ta collection.', 'Avec le sujet « tu », le verbe en -er prend un s à la fin : tu ramasses.', ['ramasse', 'ramassent', 'ramasser']),
     V('a3-oce-104', 1, T, 'Nous', 'observer', 'observons', 'les poissons avec un masque.', 'Avec le sujet « nous », le verbe se termine par -ons : nous observons.', ['observe', 'observent', 'observer']),
@@ -119,7 +119,7 @@
     V('a3-oce-204', 2, T, 'On', 'pêcher', 'pêche', 'des crevettes à marée basse.', 'Le sujet « on » se conjugue comme « il » : le verbe finit par -e, on pêche.'),
     V('a3-oce-205', 2, T, 'Nous', 'longer', 'longeons', 'la côte en kayak.', 'Avec le sujet « nous », le verbe prend -ons, et on garde le e après le g : nous longeons.'),
     V('a3-oce-206', 2, T, 'Vous', 'explorer', 'explorez', 'les grottes sous-marines de la baie.', 'Avec le sujet « vous », le verbe se termine par -ez : vous explorez.'),
-    V('a3-oce-207', 2, T, 'Au départ de la course, les marins', 'hisser', 'hissent', 'la grande voile du bateau.', 'Le sujet « les marins » est au pluriel, comme « ils » : le verbe prend -ent, même si on ne l\'entend pas.'),
+    V('a3-oce-207', 2, T, 'Dans L\'Île au trésor, les marins', 'hisser', 'hissent', 'la grande voile du bateau.', 'Le sujet « les marins » est au pluriel, comme « ils » : le verbe prend -ent, même si on ne l\'entend pas.'),
     V('a3-oce-208', 2, T, 'Dans la flaque, les deux sœurs', 'compter', 'comptent', 'les étoiles de mer.', 'Le sujet « les deux sœurs » est au pluriel, comme « elles » : le verbe prend -ent, même si on ne l\'entend pas.'),
     V('a3-oce-209', 2, T, 'La marée', 'monter', 'monte', 'très vite dans la baie.', 'Le sujet « la marée » est au singulier, comme « elle » : le verbe finit par -e.'),
     V('a3-oce-210', 2, T, 'Les océanographes', 'étudier', 'étudient', 'les courants de l\'Atlantique.', 'Le sujet « les océanographes » est au pluriel, comme « ils » : le verbe prend -ent.'),

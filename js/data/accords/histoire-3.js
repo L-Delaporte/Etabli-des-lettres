@@ -18,7 +18,7 @@
 
   LettresBank.add('acc-9', [
     // Palier 1 (QCM) : tout devant un nom ou un adjectif, même « pareil » ou « aussi »
-    M('a9-his-101', 1, T, 'Au château fort, les musiciens jouent', 'tout', 'toute', 'la soirée pour le banquet.', '« Tout » accompagne « la soirée », un nom féminin singulier : il s\'accorde avec lui et devient « toute ».', ['tout', 'tous', 'toutes']),
+    M('a9-his-101', 1, T, 'À Camelot, les musiciens du roi Arthur jouent', 'tout', 'toute', 'la soirée pour le banquet.', '« Tout » accompagne « la soirée », un nom féminin singulier : il s\'accorde avec lui et devient « toute ».', ['tout', 'tous', 'toutes']),
     M('a9-his-102', 1, T, 'Les deux bâtisseurs n\'ont pas les', 'même', 'mêmes', 'outils : l\'un taille la pierre, l\'autre le bois.', 'Ici « mêmes » veut dire « pareils » et parle du nom « outils », au pluriel : il prend un s.', ['même', 'mèmes', 'memes']),
     M('a9-his-103', 1, T, '', 'tout', 'Tous', 'les enfants de France vont à l\'école grâce aux lois de Jules Ferry.', '« Tous » accompagne « les enfants », un nom masculin pluriel annoncé par « les » : il s\'écrit avec un s.', ['Tout', 'Toute', 'Toutes']),
     M('a9-his-104', 1, T, '', 'même', 'Même', 'les petits Romains apprennent à écrire sur des tablettes de cire.', 'Ici « même » veut dire « aussi » : placé devant « les petits Romains », il ne change pas et ne prend pas de s.', ['Mêmes', 'Mème', 'Mèmes']),
@@ -100,7 +100,7 @@
     R('a10-his-306', 3, T, 'En juillet, la petite ville tout entière s\'est', 'réjouir', 'réjouie', 'du passage du Tour de France.', 'Qui s\'est réjoui ? « La petite ville », féminin singulier : le participe prend un e, réjouie.'),
     R('a10-his-307', 3, T, 'Pour la fête médiévale, Hugo et son cousin Malo se sont', 'déguiser', 'déguisés', 'en bâtisseurs de cathédrales.', 'Le sujet « Hugo et son cousin Malo » est masculin pluriel : le participe prend un s, déguisés.'),
     R('a10-his-308', 3, T, 'La gare d\'Orsay, construite pour l\'Exposition de 1900, s\'est', 'transformer', 'transformée', 'en musée.', 'Le sujet est « la gare », féminin singulier, et non « musée » : le participe prend un e, transformée.'),
-    R('a10-his-309', 3, T, 'Hier, mon cousin et moi, nous nous sommes', 'plonger', 'plongés', 'dans un livre sur les châteaux forts.', '« Nous » désigne « mon cousin et moi » : avec un garçon dans le groupe, le participe est au masculin pluriel.'),
+    R('a10-his-309', 3, T, 'Hier, mon cousin et moi, nous nous sommes', 'plonger', 'plongés', 'dans Les Trois Mousquetaires.', '« Nous » désigne « mon cousin et moi » : avec un garçon dans le groupe, le participe est au masculin pluriel.'),
     R('a10-his-310', 3, T, 'Grâce à l\'imprimerie, les idées nouvelles de la Renaissance se sont', 'répandre', 'répandues', 'dans toute l\'Europe.', 'Le sujet « les idées » est féminin pluriel : le participe « répandu » prend -es, répandues.'),
 
     // Palier 4 (saisie) : les pièges de la carte
@@ -113,7 +113,7 @@
     R('a10-his-407', 4, T, 'Les visiteuses se sont', 'apercevoir', 'aperçues', 'de la beauté des vitraux de la Sainte-Chapelle.', '« S\'apercevoir de » s\'emploie toujours avec « se » : le participe s\'accorde avec « les visiteuses », aperçues.'),
     R('a10-his-408', 4, T, 'Pasteur et ses collaborateurs se sont', 'rendre', 'rendu', 'compte que de minuscules êtres vivants font fermenter le jus de raisin.', 'Ils ont rendu quoi ? « compte », placé après le verbe : le participe ne s\'accorde pas, rendu.'),
     R('a10-his-409', 4, T, 'Les épices que les marchands des foires se sont', 'procurer', 'procurées', 'viennent de très loin.', 'Ils ont procuré quoi ? « que », mis pour « les épices », placé avant : le participe s\'accorde, procurées.'),
-    R('a10-his-410', 4, T, 'Les deux amies se sont', 'promettre', 'promis', 'de visiter ensemble les châteaux de la Loire.', 'On promet À quelqu\'un : « se » ne répond pas à « quoi ? », la promesse vient après. Pas d\'accord, promis.')
+    R('a10-his-410', 4, T, 'Les deux amies se sont', 'promettre', 'promis', 'de lire ensemble Cyrano de Bergerac.', 'On promet À quelqu\'un : « se » ne répond pas à « quoi ? », la promesse vient après. Pas d\'accord, promis.')
   ]);
 
   LettresBank.add('acc-11', [

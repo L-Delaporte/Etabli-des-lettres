@@ -110,7 +110,7 @@
 
   LettresBank.add('gram-10', [
     // Palier 1 : repérer le pronom relatif et son antécédent tout proche
-    R('g10-mys-101', 1, T, 'Quel est le pronom relatif dans la phrase [Le détective qui porte un chapeau salue les enfants] ?', 'qui', autres(PR, 'qui'), '« qui » suit le nom « détective » et le reprend : c\'est le pronom relatif. Les autres mots ne sont pas dans la phrase.'),
+    R('g10-mys-101', 1, T, 'Quel est le pronom relatif dans la phrase [Le détective qui habite Baker Street joue du violon] ?', 'qui', autres(PR, 'qui'), '« qui » suit le nom « détective » et le reprend : c\'est le pronom relatif. Les autres mots ne sont pas dans la phrase.'),
     R('g10-mys-102', 1, T, 'Quel est le pronom relatif dans la phrase [L\'énigme que je préfère parle d\'un perroquet] ?', 'que', autres(PR, 'que'), '« que » se trouve juste après le nom « énigme » et le reprend : c\'est le pronom relatif de la phrase.'),
     R('g10-mys-103', 1, T, 'Quel est le pronom relatif dans la phrase [Voici le tiroir où dort la vieille clé] ?', 'où', autres(PR, 'où'), '« où » reprend le nom « tiroir » et dit le lieu : la clé dort dans le tiroir. C\'est le pronom relatif.'),
     R('g10-mys-104', 1, T, 'Quel est le pronom relatif dans la phrase [Le trésor dont rêvent les enfants est bien caché] ?', 'dont', autres(PR, 'dont'), '« dont » reprend le nom « trésor » : les enfants rêvent du trésor. C\'est le pronom relatif de la phrase.'),
@@ -158,7 +158,7 @@
   LettresBank.add('gram-11', [
     // Palier 1 : cas nets
     V('g11-mys-101', 1, T, 'Dans « Ce coffre est [très] lourd pour deux enfants », quelle est la nature du mot entre crochets ?', ADV, autres(INV, ADV), '« très » ne change jamais et nuance l\'adjectif « lourd » : lourd, et même très lourd. C\'est un adverbe.'),
-    V('g11-mys-102', 1, T, 'Dans « La clé dort [sous] le paillasson de l\'entrée », quelle est la nature du mot entre crochets ?', PREP, autres(INV, PREP), '« sous » introduit le groupe « le paillasson de l\'entrée » pour dire où dort la clé : c\'est une préposition.'),
+    V('g11-mys-102', 1, T, 'Dans « Le Fantôme de Canterville rôde [sous] les toits », quelle est la nature du mot entre crochets ?', PREP, autres(INV, PREP), '« sous » introduit le groupe « les toits » pour dire où rôde le fantôme : c\'est une préposition.'),
     V('g11-mys-103', 1, T, 'Dans « Le code est court, [mais] personne ne le devine », quelle est la nature du mot entre crochets ?', CCOO, autres(INV, CCOO), '« mais » est le premier mot de « Mais où est donc Ornicar ? » : il relie deux propositions. Conjonction de coordination.'),
     V('g11-mys-104', 1, T, 'Dans « Nous partirons [quand] le plan sera recopié », quelle est la nature du mot entre crochets ?', CSUB, autres(INV, CSUB), '« quand » introduit la proposition « quand le plan sera recopié » : c\'est une conjonction de subordination.'),
     V('g11-mys-105', 1, T, 'Dans « Inès tourne [doucement] la poignée de la malle », quelle est la nature du mot entre crochets ?', ADV, autres(INV, ADV), '« doucement » ne change jamais et précise le verbe « tourne » : elle tourne comment ? doucement. C\'est un adverbe.'),
@@ -206,7 +206,7 @@
     // Palier 1
     M.nat('g12-mys-101', 1, T, 'Dans « Un perroquet bavard répète le mot de passe », quelle est la nature du mot [bavard] ?', 'adjectif', autres(NAT, 'adjectif'), '« bavard » décrit le nom « perroquet » et s\'accorde avec lui : une perruche bavarde. C\'est un adjectif.'),
     M.suj('g12-mys-102', 1, T, 'Dans « Chaque soir, une petite lanterne brille sur le rebord », quel est le sujet du verbe [brille] ?', 'une petite lanterne', ['chaque soir', 'le rebord', 'sur le rebord'], 'On dit « C\'est une petite lanterne qui brille ». Le sujet est placé juste avant le verbe.'),
-    M.typ('g12-mys-103', 1, T, 'Quel est le type de cette phrase : [Qui a déplacé le pot de confiture ?]', 'interrogative', autres(TYP, 'interrogative'), 'La phrase pose une question avec « Qui » et se termine par un point d\'interrogation : elle est interrogative.'),
+    M.typ('g12-mys-103', 1, T, 'Quel est le type de cette phrase : [Qui a lu les aventures d\'Arsène Lupin ?]', 'interrogative', autres(TYP, 'interrogative'), 'La phrase pose une question avec « Qui » et se termine par un point d\'interrogation : elle est interrogative.'),
     M.det('g12-mys-104', 1, T, 'Dans « Ma sœur trouve une bille et elle [la] glisse dans sa poche », quelle est la nature du mot entre crochets ?', 'pronom', ['déterminant', 'nom', 'adverbe'], '« la » est collé au verbe « glisse » et remplace « une bille » : c\'est un pronom.'),
     M.cod('g12-mys-105', 1, T, 'Dans « La gardienne compte [les tableaux] avant la fermeture », quelle est la fonction du groupe entre crochets ?', COD, autres(F5, COD), 'La gardienne compte quoi ? les tableaux. On peut dire « elle les compte » : ce groupe est le COD du verbe.'),
     M.coi('g12-mys-106', 1, T, 'Dans « Les détectives écrivent [à leurs amis] chaque semaine », quelle est la fonction du groupe entre crochets ?', COI, autres(F6, COI), 'Ils écrivent à qui ? à leurs amis. Le petit mot « à » est là, et on dit « ils leur écrivent » : c\'est un COI.'),

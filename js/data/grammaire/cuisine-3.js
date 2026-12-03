@@ -119,7 +119,7 @@
   LettresBank.add('gram-10', [
     // Palier 1 : le pronom relatif, puis l'antécédent tout proche
     R('g10-cui-101', 1, T, 'Quel est le pronom relatif dans la phrase [Le boulanger qui pétrit la pâte chante dès le matin] ?', 'qui', autres(PR, 'qui'), '« qui » suit le nom « boulanger » et le reprend : c\'est le pronom relatif. Les trois autres ne sont pas dans la phrase.'),
-    R('g10-cui-102', 1, T, 'Quel est le pronom relatif dans la phrase [La confiture que je préfère contient des abricots] ?', 'que', autres(PR, 'que'), '« que » est placé juste après le nom « confiture » et le reprend : je préfère cette confiture. C\'est le pronom relatif.'),
+    R('g10-cui-102', 1, T, 'Quel est le pronom relatif dans la phrase [Le chocolat que fabrique Willy Wonka contient des surprises] ?', 'que', autres(PR, 'que'), '« que » est placé juste après le nom « chocolat » et le reprend : Willy Wonka fabrique ce chocolat. C\'est le pronom relatif.'),
     R('g10-cui-103', 1, T, 'Quel est le pronom relatif dans la phrase [Voici le marché où mon père achète ses légumes] ?', 'où', autres(PR, 'où'), '« où » reprend le nom « marché » et indique le lieu : mon père achète ses légumes au marché. C\'est le pronom relatif.'),
     R('g10-cui-104', 1, T, 'Quel est le pronom relatif dans la phrase [La tarte dont tout le monde raffole vient de cette boulangerie] ?', 'dont', autres(PR, 'dont'), '« dont » reprend le nom « tarte » : tout le monde raffole de la tarte. C\'est le pronom relatif de la phrase.'),
     R('g10-cui-105', 1, T, 'Quel est le pronom relatif dans la phrase [Nous remercions la fermière qui vend ces bons œufs] ?', 'qui', autres(PR, 'qui'), '« qui » vient juste après le nom « fermière » et le reprend : c\'est elle qui vend les œufs. C\'est le pronom relatif.'),
@@ -166,7 +166,7 @@
   LettresBank.add('gram-11', [
     // Palier 1 : cas nets
     V('g11-cui-101', 1, T, 'Dans « Cette brioche est [très] moelleuse ce matin », ' + NATM, ADV, autres(INV, ADV), '« très » ne change jamais et nuance l\'adjectif « moelleuse » : il dit à quel point. C\'est un adverbe.'),
-    V('g11-cui-102', 1, T, 'Dans « Les pommes de terre cuisent [dans] une grande marmite », ' + NATM, PREP, autres(INV, PREP), '« dans » introduit le groupe « une grande marmite » pour dire où elles cuisent : c\'est une préposition.'),
+    V('g11-cui-102', 1, T, 'Dans « Les plats du Festin de Babette cuisent [dans] de grandes marmites », ' + NATM, PREP, autres(INV, PREP), '« dans » introduit le groupe « de grandes marmites » pour dire où ils cuisent : c\'est une préposition.'),
     V('g11-cui-103', 1, T, 'Dans « Le citron est acide, [mais] l\'orange est sucrée », ' + NATM, CCOO, autres(INV, CCOO), '« mais » est le premier mot de « Mais où est donc Ornicar ? » : il relie deux propositions. Conjonction de coordination.'),
     V('g11-cui-104', 1, T, 'Dans « Nous passerons à table [quand] le gratin sera doré », ' + NATM, CSUB, autres(INV, CSUB), '« quand » introduit la proposition « quand le gratin sera doré » : c\'est une conjonction de subordination.'),
     V('g11-cui-105', 1, T, 'Dans « Le caramel brunit [lentement] au fond de la casserole », ' + NATM, ADV, autres(INV, ADV), '« lentement » ne change jamais et précise le verbe « brunit » : il brunit comment ? lentement. C\'est un adverbe.'),
@@ -214,7 +214,7 @@
     // Palier 1 : une carte par question, cas nets
     M.nat('g12-cui-101', 1, T, 'Dans « Une soupe onctueuse fume dans les bols », quelle est la nature du mot [onctueuse] ?', 'adjectif', autres(NAT, 'adjectif'), '« onctueuse » décrit le nom « soupe » et s\'accorde avec lui : un velouté onctueux, une soupe onctueuse. Adjectif.'),
     M.suj('g12-cui-102', 1, T, 'Dans « Le marchand de fruits s\'installe sur la place », quel est le sujet du verbe [s\'installe] ?', 'le marchand de fruits', ['la place', 'les fruits', 'sur la place'], 'On dit « C\'est le marchand de fruits qui s\'installe ». Le sujet est placé juste avant le verbe.'),
-    M.typ('g12-cui-103', 1, T, 'Quel est le type de cette phrase : [Combien de pommes faut-il pour cette compote ?]', 'interrogative', autres(TYP, 'interrogative'), 'La phrase pose une question avec « Combien » et se termine par un point d\'interrogation : elle est interrogative.'),
+    M.typ('g12-cui-103', 1, T, 'Quel est le type de cette phrase : [Combien de gâteaux Gargantua mange-t-il au goûter ?]', 'interrogative', autres(TYP, 'interrogative'), 'La phrase pose une question avec « Combien » et se termine par un point d\'interrogation : elle est interrogative.'),
     M.det('g12-cui-104', 1, T, 'Dans « Ma voisine cueille une figue et elle [la] partage avec moi », ' + NATM, 'pronom', autres(DP, 'pronom'), '« la » est collé au verbe « partage » et remplace « une figue » : c\'est un pronom, pas un déterminant.'),
     M.cod('g12-cui-105', 1, T, 'Dans « Le crémier emballe [un morceau de beurre] dans du papier », ' + FCT, COD, [SUJ, ATT, CCL], 'Le crémier emballe quoi ? un morceau de beurre. On peut dire « il l\'emballe » : ce groupe est le COD du verbe.'),
     M.coi('g12-cui-106', 1, T, 'Dans « Les enfants pensent [au goûter d\'anniversaire] toute la journée », ' + FCT, COI, [COD, SUJ, CCT], 'Ils pensent à quoi ? au goûter. Dans « au », il y a le petit mot « à » : le complément est indirect, c\'est un COI.'),

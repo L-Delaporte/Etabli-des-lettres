@@ -120,7 +120,7 @@
 
   LettresBank.add('gram-10', [
     // Palier 1 : repérer le pronom relatif et son antécédent tout proche
-    R('g10-myt-101', 1, T, 'Quel est le pronom relatif dans la phrase [Le héron qui se pose sur la pierre s\'appelle Bénou] ?', 'qui', sauf(PR, 'qui'), '« qui » suit le nom « héron » et le reprend : c\'est le pronom relatif. Les autres mots ne sont pas dans la phrase.'),
+    R('g10-myt-101', 1, T, 'Quel est le pronom relatif dans la phrase [Le singe qui escorte le moine s\'appelle Sun Wukong] ?', 'qui', sauf(PR, 'qui'), '« qui » suit le nom « singe » et le reprend : c\'est le pronom relatif. Les autres mots ne sont pas dans la phrase.'),
     R('g10-myt-102', 1, T, 'Quel est le pronom relatif dans la phrase [Le marteau que Thor soulève s\'appelle Mjöllnir] ?', 'que', sauf(PR, 'que'), '« que » se trouve juste après le nom « marteau » et le reprend : c\'est le pronom relatif de la phrase.'),
     R('g10-myt-103', 1, T, 'Quel est le pronom relatif dans la phrase [Asgard est la cité où vivent les dieux nordiques] ?', 'où', sauf(PR, 'où'), '« où » reprend le nom « cité » et dit le lieu : c\'est le pronom relatif. Il porte un accent, comme le « où » du lieu.'),
     R('g10-myt-104', 1, T, 'Quel est le pronom relatif dans la phrase [Le cheval dont Odin est fier possède huit pattes] ?', 'dont', sauf(PR, 'dont'), '« dont » reprend le nom « cheval » : Odin est fier de ce cheval. C\'est le pronom relatif de la phrase.'),
@@ -169,7 +169,7 @@
     // Palier 1 : cas nets
     V('g11-myt-101', 1, T, 'Dans « Atalante court [très] vite sur le sable », ' + NMOT, ADV, sauf(INV, ADV), '« très » ne change jamais et nuance le mot « vite » : elle court vite, et même très vite. C\'est un adverbe.'),
     V('g11-myt-102', 1, T, 'Dans « Ratatosk grimpe [sur] le tronc du grand frêne », ' + NMOT, PREP, sauf(INV, PREP), '« sur » introduit le groupe « le tronc du grand frêne » pour dire où il grimpe : c\'est une préposition.'),
-    V('g11-myt-103', 1, T, 'Dans « Bès est petit, [mais] il fait rire toute la maison », ' + NMOT, CCOO, sauf(INV, CCOO), '« mais » est le premier mot de « Mais où est donc Ornicar ? » : il relie deux propositions. Conjonction de coordination.'),
+    V('g11-myt-103', 1, T, 'Dans « Bilbon est petit, [mais] il part à l\'aventure », ' + NMOT, CCOO, sauf(INV, CCOO), '« mais » est le premier mot de « Mais où est donc Ornicar ? » : il relie deux propositions. Conjonction de coordination.'),
     V('g11-myt-104', 1, T, 'Dans « Les oiseaux se taisent [quand] Orphée chante », ' + NMOT, CSUB, sauf(INV, CSUB), '« quand » introduit la proposition « quand Orphée chante » : c\'est une conjonction de subordination.'),
     V('g11-myt-105', 1, T, 'Dans « Séléné traverse [lentement] le ciel de la nuit », ' + NMOT, ADV, sauf(INV, ADV), '« lentement » ne change jamais et précise le verbe « traverse » : elle traverse comment ? lentement. C\'est un adverbe.'),
     V('g11-myt-106', 1, T, 'Dans « La déesse Freyja voyage [avec] ses deux chats », ' + NMOT, PREP, sauf(INV, PREP), '« avec » introduit le groupe « ses deux chats » : c\'est une préposition, comme à, de, dans, pour ou sans.'),

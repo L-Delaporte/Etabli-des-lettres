@@ -8,7 +8,7 @@
 
   LettresBank.add('gram-1', [
     // Palier 1 : nom, verbe, adjectif, adverbe
-    N('g1-inv-101', 1, T, 'Dans « L\'inventeur dessine une machine étrange dans son carnet », quelle est la nature du mot [machine] ?', 'nom', ['verbe', 'adjectif', 'adverbe'], 'On peut dire « une machine », « la machine » : un déterminant se place devant ce mot. C\'est donc un nom.'),
+    N('g1-inv-101', 1, T, 'Dans « Willy Wonka invente une machine étrange dans sa chocolaterie », quelle est la nature du mot [machine] ?', 'nom', ['verbe', 'adjectif', 'adverbe'], 'On peut dire « une machine », « la machine » : un déterminant se place devant ce mot. C\'est donc un nom.'),
     N('g1-inv-102', 1, T, 'Dans « Les robots trient les colis dans l\'immense entrepôt », quelle est la nature du mot [trient] ?', 'verbe', ['nom', 'adjectif', 'adverbe'], 'On peut le conjuguer : je trie, nous trions. Il dit ce que font les robots : c\'est un verbe.'),
     N('g1-inv-103', 1, T, 'Dans « Gutenberg imprime des livres avec une presse solide », quelle est la nature du mot [solide] ?', 'adjectif', ['nom', 'verbe', 'adverbe'], 'Ce mot décrit le nom « presse » : il dit comment elle est. On dirait aussi « des presses solides ». C\'est un adjectif.'),
     N('g1-inv-104', 1, T, 'Dans « La petite voiture électrique avance silencieusement dans la rue », quelle est la nature du mot [silencieusement] ?', 'adverbe', ['nom', 'verbe', 'adjectif'], 'Ce mot ne change jamais et précise le verbe « avance ». Elle avance comment ? silencieusement. C\'est un adverbe.'),
@@ -104,7 +104,7 @@
   const other = t => TY.filter(x => x !== t);
   LettresBank.add('gram-3', [
     // Palier 1 : le type, repéré par la ponctuation et le sens
-    P('g3-inv-101', 1, T, 'Quel est le type de cette phrase : [Gutenberg a mis au point sa presse à imprimer vers 1450.]', 'déclarative', other('déclarative'), 'La phrase donne une information et se termine par un point, sans question ni ordre : elle est déclarative.'),
+    P('g3-inv-101', 1, T, 'Quel est le type de cette phrase : [Cyrus Smith fabrique des outils avec presque rien.]', 'déclarative', other('déclarative'), 'La phrase donne une information et se termine par un point, sans question ni ordre : elle est déclarative.'),
     P('g3-inv-102', 1, T, 'Quel est le type de cette phrase : [Qui a inventé le téléphone ?]', 'interrogative', other('interrogative'), 'La phrase pose une question avec « Qui » et finit par un point d\'interrogation : elle est interrogative.'),
     P('g3-inv-103', 1, T, 'Quel est le type de cette phrase : [Quelle invention incroyable !]', 'exclamative', other('exclamative'), 'La phrase exprime l\'admiration avec « Quelle… ! » et un point d\'exclamation : elle est exclamative.'),
     P('g3-inv-104', 1, T, 'Quel est le type de cette phrase : [Appuie sur le bouton vert pour démarrer le robot.]', 'injonctive', other('injonctive'), 'Le verbe « Appuie » est à l\'impératif, sans sujet : la phrase donne une consigne. Elle est injonctive.'),
@@ -151,7 +151,7 @@
 
   LettresBank.add('gram-4', [
     // Palier 1 : le, la, les devant un nom ou collés au verbe
-    D('g4-inv-101', 1, T, 'Dans « [Le] robot range les livres de la bibliothèque », quelle est la nature du mot entre crochets ?', 'déterminant', ['pronom', 'nom', 'verbe'], '« Le » est suivi du nom « robot » qu\'il accompagne : c\'est un déterminant.'),
+    D('g4-inv-101', 1, T, 'Dans « [Le] ballon du docteur Fergusson traverse l\'Afrique », quelle est la nature du mot entre crochets ?', 'déterminant', ['pronom', 'nom', 'verbe'], '« Le » est suivi du nom « ballon » qu\'il accompagne : c\'est un déterminant.'),
     D('g4-inv-102', 1, T, 'Dans « Papa a un vieux téléphone ; il [le] garde dans un tiroir », quelle est la nature du mot entre crochets ?', 'pronom', ['déterminant', 'nom', 'verbe'], 'Ce « le » est collé au verbe « garde » et remplace « un vieux téléphone » : c\'est un pronom.'),
     D('g4-inv-103', 1, T, 'Dans « [La] machine à coudre de mamie fonctionne toujours », quelle est la nature du mot entre crochets ?', 'déterminant', ['pronom', 'nom', 'adverbe'], '« La » est placé devant le nom « machine » et l\'accompagne : c\'est un déterminant.'),
     D('g4-inv-104', 1, T, 'Dans « La maquette est fragile : nous [la] posons sur l\'étagère », quelle est la nature du mot entre crochets ?', 'pronom', ['déterminant', 'nom', 'verbe'], 'Ce « la » est collé au verbe « posons » et remplace « la maquette » : c\'est un pronom.'),

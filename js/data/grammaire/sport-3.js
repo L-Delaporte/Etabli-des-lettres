@@ -118,8 +118,8 @@
 
   LettresBank.add('gram-11', [
     // Palier 1 : les cas les plus nets
-    V('g11-spo-101', 1, T, 'Dans « Le coureur accélère très vite dans la dernière ligne droite », ' + NAT + ' [vite] ?', 'adverbe', inv('adverbe'), '« vite » ne change jamais et précise le verbe « accélère » : il accélère comment ? vite. C\'est un adverbe.'),
-    V('g11-spo-102', 1, T, 'Dans « Nous jouons au football avec nos voisins », ' + NAT + ' [avec] ?', 'préposition', inv('préposition'), '« avec » introduit le groupe « nos voisins » et ne change jamais : c\'est une préposition.'),
+    V('g11-spo-101', 1, T, 'Dans « Hans Brinker patine très vite sur le canal gelé », ' + NAT + ' [vite] ?', 'adverbe', inv('adverbe'), '« vite » ne change jamais et précise le verbe « patine » : il patine comment ? vite. C\'est un adverbe.'),
+    V('g11-spo-102', 1, T, 'Dans « Robin des Bois tire à l\'arc avec ses compagnons », ' + NAT + ' [avec] ?', 'préposition', inv('préposition'), '« avec » introduit le groupe « ses compagnons » et ne change jamais : c\'est une préposition.'),
     V('g11-spo-103', 1, T, 'Dans « Je fais du judo et ma sœur fait de l\'escalade », ' + NAT + ' [et] ?', 'conjonction de coordination', inv('conjonction de coordination'), '« et » relie deux propositions de même valeur. Il fait partie de « Mais où est donc Ornicar ? ».'),
     V('g11-spo-104', 1, T, 'Dans « Le skieur sourit quand il arrive en bas », ' + NAT + ' [quand] ?', 'conjonction de subordination', inv('conjonction de subordination'), '« quand » introduit la proposition « il arrive en bas », qui dépend de « Le skieur sourit » : c\'est une conjonction de subordination.'),
     V('g11-spo-105', 1, T, 'Dans « La nageuse glisse doucement dans l\'eau claire », ' + NAT + ' [doucement] ?', 'adverbe', inv('adverbe'), 'Ce mot en -ment ne change jamais et dit comment elle glisse : c\'est un adverbe.'),
@@ -198,7 +198,7 @@
     // Palier 1
     N('g12-spo-101', 1, T, 'Dans « Les cyclistes montent lentement la longue côte », ' + NAT + ' [longue] ?', 'adjectif', nats('adjectif'), '« longue » décrit le nom « côte » et s\'accorde avec lui : un long chemin, une longue côte. C\'est un adjectif.'),
     S('g12-spo-102', 1, T, 'Dans « Dans le vestiaire, les basketteuses enfilent leur maillot », quel est le sujet du verbe [enfilent] ?', 'les basketteuses', ['le vestiaire', 'leur maillot', 'le maillot'], 'On dit « Ce sont les basketteuses qui enfilent leur maillot » : c\'est le sujet. « Dans le vestiaire » dit où.'),
-    P('g12-spo-103', 1, T, TYP + '[Quelle belle descente tu as faite !]', 'exclamative', ty('exclamative'), 'La phrase exprime l\'admiration et se termine par un point d\'exclamation : elle est exclamative.'),
+    P('g12-spo-103', 1, T, TYP + '[Quel escrimeur admirable, ce Cyrano !]', 'exclamative', ty('exclamative'), 'La phrase exprime l\'admiration et se termine par un point d\'exclamation : elle est exclamative.'),
     D('g12-spo-104', 1, T, 'Dans « Mon vélo est sale, je le lave avec soin », ' + NAT + ' [le] ?', 'pronom', dp('pronom'), '« le » est collé au verbe « lave » et remplace « mon vélo » : je lave mon vélo. C\'est un pronom.'),
     O('g12-spo-105', 1, T, 'Dans « Le gardien attrape le ballon des deux mains », quel est le COD du verbe [attrape] ?', 'le ballon', ['le gardien', 'des deux mains', 'les mains'], 'Le gardien attrape quoi ? le ballon. On peut dire « il l\'attrape » : c\'est le complément d\'objet direct.'),
     K('g12-spo-106', 1, T, 'Dans « Le samedi matin, Inès court [au bord de la rivière] », ' + FCT, CCL, [CCT, CCM, CCC], 'Inès court où ? au bord de la rivière. Ce groupe se déplace et dit le lieu : complément circonstanciel de lieu.'),

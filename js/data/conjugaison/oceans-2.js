@@ -20,7 +20,7 @@
     C('c5-oce-110', 1, T, 'L\'an dernier, une tortue marine a', 'traverser', 'traversé', 'tout l\'océan Atlantique.', '« L\'an dernier » et l\'auxiliaire « a » forment le passé composé. Verbe en -er : le participe finit par -é.', ['traverser', 'traversait', 'traversez']),
 
     // Palier 2 : saisie, participes en -i, -is, -it, -u
-    C('c5-oce-201', 2, T, 'Hier, au port, nous avons', 'voir', 'vu', 'un énorme bateau de croisière.', '« Hier » et « avons » forment le passé composé. Le participe passé de « voir » est vu, en -u.'),
+    C('c5-oce-201', 2, T, 'Hier, au port, nous avons', 'voir', 'vu', 'une maquette du Nautilus.', '« Hier » et « avons » forment le passé composé. Le participe passé de « voir » est vu, en -u.'),
     C('c5-oce-202', 2, T, 'Ce matin, le plongeur a', 'mettre', 'mis', 'sa combinaison et ses palmes.', 'Après l\'auxiliaire « a », le participe passé. Au féminin on dit « mise » : on entend le s, donc mis.'),
     C('c5-oce-203', 2, T, 'Hier soir, grand-mère m\'a', 'lire', 'lu', 'un conte sur les sirènes.', '« Hier soir » et l\'auxiliaire « a » annoncent le passé composé. Le participe passé de « lire » est lu, en -u.'),
     C('c5-oce-204', 2, T, 'Pendant la sortie, la monitrice a', 'dire', 'dit', 'de rester tout près du bateau.', 'Après « a », c\'est le participe passé. Au féminin, « dite » fait entendre le t : on écrit dit.'),
@@ -58,7 +58,7 @@
 
   LettresBank.add('conj-6', [
     // Palier 1 : QCM, verbes en -er
-    D('c6-oce-101', 1, T, 'Si j\'avais un bateau, je', 'naviguer', 'naviguerais', 'jusqu\'aux îles lointaines.', '« Si j\'avais » est à l\'imparfait : c\'est imaginé, donc conditionnel. Avec « je », la terminaison est -rais.', ['naviguerai', 'naviguerait', 'navigue']),
+    D('c6-oce-101', 1, T, 'Si j\'avais un bateau, je', 'naviguer', 'naviguerais', 'jusqu\'à l\'île de Robinson Crusoé.', '« Si j\'avais » est à l\'imparfait : c\'est imaginé, donc conditionnel. Avec « je », la terminaison est -rais.', ['naviguerai', 'naviguerait', 'navigue']),
     D('c6-oce-102', 1, T, 'Si nous habitions au bord de la mer, nous', 'plonger', 'plongerions', 'avec les tortues marines.', 'Après « si + imparfait » (« si nous habitions »), on met le conditionnel. Avec « nous », la terminaison est -rions.', ['plongerons', 'plongeraient', 'plongeons']),
     D('c6-oce-103', 1, T, 'S\'il vous plaît, monsieur, je', 'vouloir', 'voudrais', 'un billet pour le bateau du phare.', 'Pour demander poliment, on emploie le conditionnel : je voudrais. Avec « je », la terminaison est -rais.', ['voudrai', 'voudrait', 'voudrions']),
     D('c6-oce-104', 1, T, 'À ta place, je', 'prendre', 'prendrais', 'un chapeau pour la promenade en mer.', '« À ta place » imagine ce qu\'on ferait : c\'est le conditionnel. Avec « je », la terminaison est -rais.', ['prendrai', 'prendrait', 'prends']),
@@ -161,7 +161,7 @@
     S('c8-oce-101', 1, T, 'Soudain, un dauphin', 'sauter', 'sauta', 'juste devant notre bateau.', '« Soudain » annonce une action brève : passé simple. Avec « un dauphin » (il), un verbe en -er finit par -a, sans t.', ['sautat', 'sautèrent', 'sautai']),
     S('c8-oce-102', 1, T, 'Tout à coup, les baleines', 'plonger', 'plongèrent', 'vers le fond et disparurent.', '« Tout à coup » et « disparurent » : passé simple. Avec « les baleines » (elles), la terminaison est -èrent.', ['plongea', 'plongerent', 'plongeaient']),
     S('c8-oce-103', 1, T, 'Ce jour-là, le capitaine', 'hisser', 'hissa', 'la grande voile et quitta le port.', '« Ce jour-là » et « quitta » racontent des actions terminées : passé simple. Avec « il », -a, sans t.', ['hissat', 'hissait', 'hissèrent']),
-    S('c8-oce-104', 1, T, 'Alors la tortue marine', 'regagner', 'regagna', 'la mer et nagea vers le large.', '« Alors » et « nagea » montrent une suite d\'actions : passé simple. Avec « la tortue » (elle), -a.', ['regagnat', 'regagnait', 'regagnèrent']),
+    S('c8-oce-104', 1, T, 'Alors la Petite Fille de la mer', 'regagner', 'regagna', 'l\'eau et nagea vers le poulpe.', '« Alors » et « nagea » montrent une suite d\'actions : passé simple. Avec « la Petite Fille » (elle), -a.', ['regagnat', 'regagnait', 'regagnèrent']),
     S('c8-oce-105', 1, T, 'Soudain, les explorateurs des fonds', 'allumer', 'allumèrent', 'leurs lampes et virent une pieuvre.', '« Soudain » et « virent » : passé simple. Avec « les explorateurs » (ils), la terminaison est -èrent.', ['alluma', 'allumèrant', 'allumaient']),
     S('c8-oce-106', 1, T, 'Ce jour-là, je', 'trouver', 'trouvai', 'un coquillage rose sur la plage.', '« Ce jour-là » : action unique et terminée, passé simple. Avec « je », un verbe en -er finit par -ai, sans s.', ['trouvais', 'trouva', 'trouvas']),
     S('c8-oce-107', 1, T, 'Tout à coup, le gardien du phare', 'sonner', 'sonna', 'la cloche pour saluer le bateau.', '« Tout à coup » annonce une action soudaine : passé simple. Avec « le gardien » (il), -a, jamais de t.', ['sonnat', 'sonnait', 'sonnèrent']),

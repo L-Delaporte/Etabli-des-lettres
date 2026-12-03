@@ -39,7 +39,7 @@
     P('a1-spo-305', 3, T, 'Les coureurs de trail évitent les', 'caillou', 'cailloux', 'du sentier.', 'Après « les », le nom est au pluriel. « Caillou » est l\'un des sept mots en -ou qui prennent un x.'),
     P('a1-spo-306', 3, T, 'L\'entraîneur explique les', 'détail', 'détails', 'de la nouvelle tactique.', 'Après « les », le nom est au pluriel. « Détail » fait comme la plupart des mots en -ail : il prend un s.'),
     P('a1-spo-307', 3, T, 'Ce parcours de golf compte dix-huit', 'trou', 'trous', '.', '« Dix-huit » annonce le pluriel. « Trou » ne fait pas partie des sept mots en -ou avec x : il prend un s.'),
-    P('a1-spo-308', 3, T, 'Les organisateurs remettent les', 'prix', 'prix', 'aux gagnants du tournoi.', 'Après « les », le nom est au pluriel, mais « prix » finit déjà par x : il ne change pas.'),
+    P('a1-spo-308', 3, T, 'Robin des Bois remporte les', 'prix', 'prix', 'du tournoi de tir à l\'arc.', 'Après « les », le nom est au pluriel, mais « prix » finit déjà par x : il ne change pas.'),
     P('a1-spo-309', 3, T, 'Les', 'tapis', 'tapis', 'de judo sont épais et souples.', 'Après « les », le nom est au pluriel, mais « tapis » finit déjà par s : il ne change pas.'),
     P('a1-spo-310', 3, T, 'L\'arbitre fait des', 'signal', 'signaux', 'avec ses bras.', 'Après « des », le nom est au pluriel. Les mots en -al font -aux : un signal, des signaux.'),
 
@@ -86,7 +86,7 @@
     A('a2-spo-302', 3, T, 'Mon frère étrenne des chaussures', 'neuf', 'neuves', 'pour le match.', 'L\'adjectif parle de « des chaussures » (féminin pluriel). Au féminin, neuf devient neuve, puis on ajoute s.'),
     A('a2-spo-303', 3, T, 'La cycliste choisit une veste', 'léger', 'légère', 'pour la montée.', 'L\'adjectif parle de « une veste » (féminin singulier). Au féminin, -er devient -ère : légère.'),
     A('a2-spo-304', 3, T, 'L\'entraîneuse prépare une séance', 'complet', 'complète', 'avec course et étirements.', 'L\'adjectif parle de « une séance » (féminin singulier). « Complet » devient « complète », avec un accent.'),
-    A('a2-spo-305', 3, T, 'La patineuse glisse sur une glace', 'blanc', 'blanche', 'et brillante.', 'L\'adjectif parle de « une glace » (féminin singulier). Au féminin, blanc devient blanche.'),
+    A('a2-spo-305', 3, T, 'Dans Les Patins d\'argent, Gretel glisse sur une glace', 'blanc', 'blanche', '.', 'L\'adjectif parle de « une glace » (féminin singulier). Au féminin, blanc devient blanche.'),
     A('a2-spo-306', 3, T, 'Les gymnastes s\'échauffent sur une musique', 'doux', 'douce', '.', 'L\'adjectif parle de « une musique » (féminin singulier). Au féminin, doux devient douce.'),
     A('a2-spo-307', 3, T, 'Les marathoniens parcourent une distance très', 'long', 'longue', '.', 'L\'adjectif parle de « une distance » (féminin singulier). Au féminin, long devient longue.'),
     A('a2-spo-308', 3, T, 'Notre capitaine est une fille très', 'gentil', 'gentille', '.', 'L\'adjectif parle de « une fille » (féminin singulier). Au féminin, gentil double le l : gentille.'),
@@ -133,7 +133,7 @@
 
     // Palier 3 : saisie, verbes des 2e et 3e groupes
     V('a3-spo-301', 3, T, 'Les coureurs', 'finir', 'finissent', 'le marathon sous les applaudissements.', '« Les coureurs » est au pluriel : finir devient « ils finissent », avec -issent.'),
-    V('a3-spo-302', 3, T, 'Tu', 'courir', 'cours', 'plus vite que l\'année dernière.', 'Le sujet est « tu » : au présent, courir devient « tu cours », avec un s.'),
+    V('a3-spo-302', 3, T, 'Tu', 'courir', 'cours', 'aussi vite que Passepartout.', 'Le sujet est « tu » : au présent, courir devient « tu cours », avec un s.'),
     V('a3-spo-303', 3, T, 'Nous', 'être', 'sommes', 'fiers de notre équipe de rugby.', 'Le sujet est « nous » : le verbe être devient « nous sommes ».'),
     V('a3-spo-304', 3, T, 'Ils', 'avoir', 'ont', 'un entraînement de judo le mardi.', 'Le sujet est « ils », au pluriel : le verbe avoir devient « ils ont ».'),
     V('a3-spo-305', 3, T, 'Vous', 'faire', 'faites', 'du ski de fond cet hiver.', 'Le sujet est « vous » : le verbe faire devient « vous faites », sans -ez.'),

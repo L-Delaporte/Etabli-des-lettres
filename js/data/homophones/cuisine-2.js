@@ -17,7 +17,7 @@
     CS('h5-cui-107', 1, T, 'Le gâteau sent bon la vanille :', 'c\'est', 'mon dessert préféré.', 'On peut dire « cela est mon dessert préféré » : on présente le gâteau, c\'est donc « c\'est ».'),
     CS('h5-cui-108', 1, T, '', 'C\'est', 'à Naples, en Italie, que la pizza margherita est née.', 'On peut dire « cela est à Naples que la pizza est née » : la phrase présente un lieu. On écrit « c\'est ».'),
     CS('h5-cui-109', 1, T, 'La pâte à brioche', 's\'est', 'levée doucement près du radiateur.', 'Avec « je », on dirait « je me suis levé » : c\'est le verbe « se lever », donc « s\'est ».'),
-    CS('h5-cui-110', 1, T, 'Mon petit frère', 's\'est', 'régalé avec une crêpe au sucre.', 'C\'est le verbe « se régaler » : on dirait « je me suis régalé ». On écrit donc « s\'est ».'),
+    CS('h5-cui-110', 1, T, 'Le hobbit Bilbon', 's\'est', 'régalé d\'un bon goûter dans son fauteuil.', 'C\'est le verbe « se régaler » : on dirait « je me suis régalé ». On écrit donc « s\'est ».'),
 
     // Palier 2 : saisie c'est / s'est / sait / ses
     CE('h5-cui-201', 2, T, '', 'C\'est', 'avec du lait, des œufs et de la farine qu\'on fait les crêpes.', 'On peut dire « cela est avec du lait… qu\'on fait les crêpes » : ça marche, on écrit donc « c\'est ».'),
@@ -109,7 +109,7 @@
   LettresBank.add('homo-7', [
     // Palier 1 : QCM tout / tous / toute / toutes
     TT('h7-cui-101', 1, T, 'Le maraîcher vient au marché', 'tous', 'les mercredis.', 'Le nom « mercredis » est masculin pluriel, avec « les » devant : on écrit « tous les mercredis ».'),
-    TT('h7-cui-102', 1, T, 'Nous avons rincé', 'tous', 'les radis sous l\'eau froide.', 'Devant « les radis », un nom masculin pluriel, on écrit « tous » avec un s.'),
+    TT('h7-cui-102', 1, T, 'Marcovaldo guette', 'tous', 'les champignons de la ville.', 'Devant « les champignons », un nom masculin pluriel, on écrit « tous » avec un s.'),
     TT('h7-cui-103', 1, T, '', 'Tous', 'les gâteaux de la vitrine ont l\'air délicieux.', '« Les gâteaux » est un nom masculin pluriel, avec « les » devant : on écrit « tous les gâteaux ».'),
     TT('h7-cui-104', 1, T, 'Mon frère a mangé', 'tout', 'le paquet de biscuits.', 'Devant « le paquet », un nom masculin singulier, on écrit « tout » sans s et sans e.'),
     TT('h7-cui-105', 1, T, '', 'Tout', 'le quartier sent le pain chaud le matin.', '« Le quartier » est masculin singulier, avec « le » devant : on écrit « tout le quartier ».'),
@@ -163,7 +163,7 @@
     PP('h8-cui-103', 1, T, 'Ce petit restaurant a', 'peu', 'de tables, mais il est toujours plein.', 'Cela veut dire « pas beaucoup de tables » : ce n\'est pas le verbe pouvoir. On écrit « peu ».'),
     PP('h8-cui-104', 1, T, 'Laisse reposer la pâte un', 'peu', 'avant de faire les crêpes.', '« Un peu » veut dire « un petit moment » : « reposer un pouvait » n\'a pas de sens. On écrit « peu ».'),
     PP('h8-cui-105', 1, T, 'Avec des pommes, on', 'peut', 'faire une compote ou une tarte.', 'On peut dire « on pouvait faire une compote » : c\'est le verbe pouvoir avec « on », donc « peut ».'),
-    PP('h8-cui-106', 1, T, 'Le pâtissier', 'peut', 'décorer un gâteau en quelques minutes.', 'On peut dire « le pâtissier pouvait décorer » : c\'est le verbe pouvoir, donc « peut ».'),
+    PP('h8-cui-106', 1, T, 'Dans Le Festin de Babette, Babette', 'peut', 'préparer un dîner.', 'On peut dire « Babette pouvait préparer » : c\'est le verbe pouvoir, donc « peut ».'),
     PP('h8-cui-107', 1, T, 'Une banane bien mûre', 'peut', 'remplacer une partie du sucre dans un gâteau.', 'On peut dire « une banane pouvait remplacer le sucre » : c\'est le verbe pouvoir avec « elle », donc « peut ».'),
     PP('h8-cui-108', 1, T, 'Tu', 'peux', 'couper le pain pendant que je mets la table ?', 'On peut dire « tu pouvais couper le pain » : c\'est le verbe pouvoir. Avec « tu », on écrit « peux ».'),
     PP('h8-cui-109', 1, T, 'Je ne', 'peux', 'plus avaler une bouchée : quel bon repas !', 'On peut dire « je ne pouvais plus avaler » : c\'est le verbe pouvoir. Avec « je », on écrit « peux ».'),

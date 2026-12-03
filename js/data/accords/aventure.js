@@ -8,7 +8,7 @@
 
   LettresBank.add('acc-1', [
     // Palier 1 : QCM
-    P('a1-ave-101', 1, T, 'Les', 'explorateur', 'explorateurs', 'déplient la carte sur un gros rocher plat.', 'Après « les », le nom est au pluriel : on ajoute un s à « explorateur ».', ['explorateur', 'explorateurx', 'explorateurent']),
+    P('a1-ave-101', 1, T, 'Les', 'explorateur', 'explorateurs', 'déplient la carte de Jim Hawkins sur un rocher plat.', 'Après « les », le nom est au pluriel : on ajoute un s à « explorateur ».', ['explorateur', 'explorateurx', 'explorateurent']),
     P('a1-ave-102', 1, T, 'Pour descendre la rivière, nous construisons deux', 'radeau', 'radeaux', 'en bambou.', 'Après « deux », le nom est au pluriel : « radeau » finit par -eau, il prend un x.', ['radeaus', 'radeau', 'radeauxs']),
     P('a1-ave-103', 1, T, 'Au campement, les enfants inventent des', 'jeu', 'jeux', 'avec des cailloux et des bâtons.', 'Après « des », le nom est au pluriel : « jeu » finit par -eu, il prend un x.', ['jeus', 'jeu', 'jeuxs']),
     P('a1-ave-104', 1, T, 'Au ranch, nous brossons les', 'poney', 'poneys', 'du club.', 'Après « les », le nom est au pluriel : on ajoute un s à « poney ».', ['poney', 'poneyx', 'poneyent']),
@@ -25,7 +25,7 @@
     P('a1-ave-204', 2, T, 'Dans le vieux coffre, Lina trouve des', 'joyau', 'joyaux', 'anciens et des pièces d\'or.', '« Des » annonce un pluriel : « joyau » finit par -au, il prend donc un x.'),
     P('a1-ave-205', 2, T, 'Avant l\'expédition dans le désert, Malik vérifie les', 'pneu', 'pneus', 'du camion.', 'Après « les », le nom est au pluriel : « pneu » est une exception des mots en -eu, il prend un s.'),
     P('a1-ave-206', 2, T, 'Les', 'oiseau', 'oiseaux', 'de la jungle chantent dès le lever du soleil.', '« Les » annonce un pluriel : « oiseau » finit par -eau, il prend donc un x.'),
-    P('a1-ave-207', 2, T, 'Sur le fleuve, nous saluons deux', 'bateau', 'bateaux', 'de pêcheurs.', 'Après « deux », le nom est au pluriel : « bateau » finit par -eau, il prend un x.'),
+    P('a1-ave-207', 2, T, 'Sur le Mississippi, Tom Sawyer salue deux', 'bateau', 'bateaux', 'à vapeur.', 'Après « deux », le nom est au pluriel : « bateau » finit par -eau, il prend un x.'),
     P('a1-ave-208', 2, T, 'Les exploratrices rangent les', 'carte', 'cartes', 'dans une pochette étanche.', 'Après « les », le nom est au pluriel : on ajoute un s à « carte ».'),
     P('a1-ave-209', 2, T, 'Le vent du désert ébouriffe les', 'cheveu', 'cheveux', 'de Nora.', '« Les » annonce un pluriel : « cheveu » finit par -eu, il prend donc un x.'),
     P('a1-ave-210', 2, T, 'Nous montons nos', 'tente', 'tentes', 'au bord de la rivière.', 'Après « nos », le nom est au pluriel : on ajoute un s à « tente ».'),
@@ -106,7 +106,7 @@
     V('a3-ave-102', 1, T, 'Le guide', 'montrer', 'montre', 'le chemin aux randonneurs.', '« Le guide » est au singulier, comme « il » : le verbe finit par -e, il montre.', ['montres', 'montrent', 'montrer']),
     V('a3-ave-103', 1, T, 'Pendant la randonnée, tu', 'porter', 'portes', 'la boussole.', 'Le sujet est « tu » : à toi tout seul, le verbe prend quand même un s à la fin, tu portes.', ['porte', 'portent', 'porter']),
     V('a3-ave-104', 1, T, 'Ce soir, nous', 'camper', 'campons', 'au pied de la grande dune.', 'Le sujet est « nous », c\'est-à-dire moi et d\'autres : le verbe se termine par -ons, nous campons.', ['campe', 'campent', 'camper']),
-    V('a3-ave-105', 1, T, 'Au campement, Malo', 'allumer', 'allume', 'la lanterne.', '« Malo » est une seule personne, comme « il » : le verbe finit par -e, il allume.', ['allumes', 'allument', 'allumer']),
+    V('a3-ave-105', 1, T, 'Au fond du volcan, Lidenbrock', 'allumer', 'allume', 'sa lampe.', '« Lidenbrock » est une seule personne, comme « il » : le verbe finit par -e, il allume.', ['allumes', 'allument', 'allumer']),
     V('a3-ave-106', 1, T, 'Dans mon carnet, je', 'dessiner', 'dessine', 'la carte de l\'île.', 'Avec « je », un verbe en -er finit par -e, sans s : je dessine.', ['dessines', 'dessinent', 'dessiner']),
     V('a3-ave-107', 1, T, 'Avec une lampe frontale, vous', 'explorer', 'explorez', 'la grotte.', 'Le sujet est « vous » : le verbe se termine par -ez, vous explorez, même si on entend « é ».', ['explore', 'explorent', 'explorer']),
     V('a3-ave-108', 1, T, 'Au-dessus de nous, les singes', 'sauter', 'sautent', 'de liane en liane.', '« Les singes » est au pluriel : le verbe prend -ent, ils sautent.', ['saute', 'sautes', 'sauter']),

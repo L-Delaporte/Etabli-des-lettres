@@ -22,7 +22,7 @@
     O('u9-ani-102', 1, T, 'Au printemps, la brebis donne naissance à un petit', 'agn…', 'agneau', '.', 'Un agneau est un nom masculin qui finit par le son « o » : c\'est -eau, comme un chameau.', ['agnau', 'agno', 'agnot']),
     O('u9-ani-103', 1, T, 'La', 't…pe', 'taupe', 'creuse de longues galeries sous la prairie.', 'Au milieu du mot, on trouve souvent au : une taupe, une sauce. Pense à « taupinière », qui garde aussi au.', ['tope', 'teaupe', 'tôpe']),
     O('u9-ani-104', 1, T, 'L\'', '…truche', 'autruche', 'court très vite sur ses longues pattes.', 'Au début du mot, on écrit au : une autruche, comme un automne. C\'est un mot à mémoriser.', ['otruche', 'eautruche', 'hautruche']),
-    O('u9-ani-105', 1, T, 'Le', 'c…chon', 'cochon', 'se roule dans la boue pour se rafraîchir.', 'Au milieu des mots, le son « o » s\'écrit le plus souvent avec un simple o : un cochon, une tomate, un vélo.', ['cauchon', 'ceauchon', 'côchon']),
+    O('u9-ani-105', 1, T, 'Wilbur, le', 'c…chon', 'cochon', 'du Petit Monde de Charlotte, adore la boue.', 'Au milieu des mots, le son « o » s\'écrit le plus souvent avec un simple o : un cochon, une tomate, un vélo.', ['cauchon', 'ceauchon', 'côchon']),
     O('u9-ani-106', 1, T, 'Le', 'taur…', 'taureau', 'de la ferme porte de grandes cornes.', 'Taureau est un nom masculin terminé par le son « o » : c\'est -eau, comme un agneau.', ['taurau', 'tauro', 'taureaut']),
     O('u9-ani-107', 1, T, 'Le', 'corb…', 'corbeau', 'noir croasse en haut du grand arbre.', '-eau finit très souvent les noms masculins : un corbeau. Au pluriel, il prend un x : des corbeaux.', ['corbau', 'corbo', 'corbot']),
     O('u9-ani-108', 1, T, 'Le petit', 'chevr…', 'chevreau', 'saute partout derrière sa mère, la chèvre.', 'Le petit de la chèvre est un nom masculin en -eau, comme le lionceau, le petit du lion.', ['chevrau', 'chevro', 'chevrot']),
@@ -101,7 +101,7 @@
     L('u10-ani-307', 3, T, 'L\'herbe haute', 'chatou…', 'chatouille', 'le museau du poney.', 'C\'est le verbe chatouiller : pour les verbes, c\'est toujours la forme longue, -ouille.'),
     L('u10-ani-308', 3, T, 'Le vétérinaire donne un', 'cons…', 'conseil', 'pour bien nourrir le chiot.', 'On dit « un conseil » : avec « un », la fin est courte, -eil. « Il conseille », c\'est le verbe.'),
     L('u10-ani-309', 3, T, 'L\'', 'épouvant…', 'épouvantail', 'éloigne les oiseaux du champ de blé.', 'On dit « un épouvantail » : avec « un », la fin est courte, -ail, comme un éventail.'),
-    L('u10-ani-310', 3, T, 'Dans la ruche, les abeilles ouvrières', 'trava…ent', 'travaillent', 'sans relâche du matin au soir.', 'C\'est le verbe travailler : pour les verbes, c\'est la forme longue, -aille, même si le nom « le travail » est court. Puis vient la fin -ent du pluriel.'),
+    L('u10-ani-310', 3, T, 'Jean-Henri Fabre observe les abeilles maçonnes qui', 'trava…ent', 'travaillent', 'sans relâche.', 'C\'est le verbe travailler : pour les verbes, c\'est la forme longue, -aille, même si le nom « le travail » est court. Puis vient la fin -ent du pluriel.'),
 
     // Palier 4 : pièges, exceptions de la carte
     L('u10-ani-401', 4, T, 'Le fermier range ses billets dans son', 'portefe…', 'portefeuille', 'avant le marché aux bestiaux.', 'Piège ! On dit « un portefeuille », et pourtant la fin est longue : c\'est une exception de la carte.'),
@@ -112,7 +112,7 @@
     L('u10-ani-406', 4, T, 'Le soir, un papillon de nuit butine les fleurs parfumées du', 'chèvrefe…', 'chèvrefeuille', '.', 'Piège ! On dit « le chèvrefeuille », un nom masculin, et pourtant la fin est longue : comme portefeuille, il est formé sur le mot « feuille ».'),
     L('u10-ani-407', 4, T, 'Le castor', 'trava…', 'travaille', 'toute la nuit : son travail, c\'est de bâtir un barrage.', 'Piège ! Ici, c\'est le verbe travailler, donc la forme longue, -aille. Plus loin, le nom « le travail » garde la fin courte.'),
     L('u10-ani-408', 4, T, 'Le coq se pavane dans la basse-cour, plein d\'', 'org…', 'orgueil', '.', 'Piège ! Après g, on écrit -ueil et non -euil, pour garder le son « g » dur : l\'orgueil, comme l\'accueil après c.'),
-    L('u10-ani-409', 4, T, 'Repu après son repas, le vieux lion', 'somme…', 'sommeille', 'paisiblement à l\'ombre.', 'Piège ! Ce n\'est pas le nom « le sommeil » : c\'est le verbe sommeiller, donc la forme longue, -eille.'),
+    L('u10-ani-409', 4, T, 'Dans Le Vent dans les saules, la Taupe', 'somme…', 'sommeille', 'au bord de la rivière.', 'Piège ! Ce n\'est pas le nom « le sommeil » : c\'est le verbe sommeiller, donc la forme longue, -eille.'),
     L('u10-ani-410', 4, T, 'Les deux chatons ont un pelage', 'pare…', 'pareil', '.', 'Piège ! « Pelage » est masculin : la fin est courte, pareil. Au féminin, on écrirait pareille.')
   ]);
 

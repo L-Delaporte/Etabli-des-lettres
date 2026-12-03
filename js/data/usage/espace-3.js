@@ -70,7 +70,7 @@
   LettresBank.add('us-10', [
     // Palier 1 : QCM, un ou une devant le nom
     L('u10-esp-101', 1, T, 'Chaque étoile du ciel est un', 'sol…', 'soleil', 'très lointain.', 'Avec « un », la fin est courte : un soleil, comme un réveil. Il n\'y a pas de e à la fin.', ['soleille', 'solei', 'soleile']),
-    L('u10-esp-102', 1, T, 'Les anneaux de Saturne sont une vraie', 'merv…', 'merveille', 'à observer.', 'Avec « une », la fin est longue : une merveille, comme une abeille. Le e final marque le féminin.', ['merveil', 'merveile', 'merveye']),
+    L('u10-esp-102', 1, T, 'En lisant Micromégas, je rêve des anneaux de Saturne, une vraie', 'merv…', 'merveille', '.', 'Avec « une », la fin est longue : une merveille, comme une abeille. Le e final marque le féminin.', ['merveil', 'merveile', 'merveye']),
     L('u10-esp-103', 1, T, 'Le', 'trav…', 'travail', 'des astronautes commence tôt le matin.', 'Avec « le », c\'est un nom masculin : la fin est courte, -ail, comme dans « un éventail ».', ['travaille', 'travaile', 'travai']),
     L('u10-esp-104', 1, T, 'L\'astronaute reçoit une', 'méd…', 'médaille', 'pour sa mission réussie.', 'Avec « une », la fin est longue : -aille, comme une paille. Le e final marque le féminin.', ['médail', 'médaile', 'médaye']),
     L('u10-esp-105', 1, T, 'Le pilote s\'attache dans son', 'faut…', 'fauteuil', 'avant le décollage.', 'Avec « son », c\'est un nom masculin : la fin est courte, un fauteuil, sans e final, comme un seuil.', ['fauteuille', 'fauteil', 'fautueil']),
@@ -120,7 +120,7 @@
   LettresBank.add('us-11', [
     // Palier 1 : QCM, les invariables de la carte
     I('u11-esp-101', 1, T, 'Les étoiles brillent', 'toujour…', 'toujours', 'au-dessus de nous, même en plein jour.', 'Toujours est invariable et finit toujours par un s. Range-le avec jamais et depuis, les mots en s.', ['toujour', 'toujourt', 'toujourd']),
-    I('u11-esp-102', 1, T, 'Un astronaute n\'oublie', 'jam…', 'jamais', 'son premier regard sur la Terre.', 'Jamais est un mot invariable qui finit par -ais, avec un s muet. Range-le avec toujours et depuis.', ['jamai', 'jamait', 'jamè']),
+    I('u11-esp-102', 1, T, 'Le Petit Prince ne renonce', 'jam…', 'jamais', 'à une question qu\'il a posée.', 'Jamais est un mot invariable qui finit par -ais, avec un s muet. Range-le avec toujours et depuis.', ['jamai', 'jamait', 'jamè']),
     I('u11-esp-103', 1, T, 'Il y a', 'beauc…', 'beaucoup', 'd\'étoiles dans notre galaxie.', 'Beaucoup commence comme « beau » et finit par un p muet, comme trop. Ce mot ne change jamais.', ['beaucou', 'beaucoud', 'beaucoups']),
     I('u11-esp-104', 1, T, 'Les astronautes s\'entraînent', 'longtem…', 'longtemps', 'avant leur premier vol.', 'Longtemps est fait de « long » et de « temps » : il garde le p et le s muets de « temps ».', ['longtemp', 'longtems', 'longtant']),
     I('u11-esp-105', 1, T, 'Avec son télescope, Inès observe', 'auss…', 'aussi', 'la Lune ce soir.', 'Aussi est invariable : il s\'écrit avec deux s au milieu et finit par un simple i, sans lettre muette.', ['ausi', 'aussit', 'aussie']),
@@ -170,7 +170,7 @@
   LettresBank.add('us-12', [
     // Palier 1 : QCM, une carte par question
     Mu('u12-esp-101', 1, T, 'Pour travailler dans le noir, l\'astronaute fixe une lampe sur son', 'fron…', 'front', '.', 'Pense à la lampe « frontale » : on y entend le t. Le mot « front » finit donc par un t muet.', ['fron', 'frond', 'fronc']),
-    Do('u12-esp-102', 1, T, 'Un', 'sate…ite', 'satellite', 'météo photographie les nuages depuis l\'espace.', 'Satellite prend deux l mais un seul t : sa-tel-li-te. C\'est un mot à mémoriser.', ['satelite', 'sattelite', 'sattellite']),
+    Do('u12-esp-102', 1, T, 'Le Gun-Club rêve de viser la Lune, le', 'sate…ite', 'satellite', 'de la Terre.', 'Satellite prend deux l mais un seul t : sa-tel-li-te. C\'est un mot à mémoriser.', ['satelite', 'sattelite', 'sattellite']),
     Ac('u12-esp-103', 1, T, 'Les étoiles sont faites d\'une', 'mati…re', 'matière', 'très chaude appelée plasma.', 'Coupe : ma-tiè-re. Le e est suivi d\'une syllabe avec un e muet : il prend un accent grave.', ['matiére', 'matiere', 'matièrre']),
     Mb('u12-esp-104', 1, T, 'Loin des villes, le ciel', 'so…bre', 'sombre', 'laisse voir des milliers d\'étoiles.', 'Devant b, on écrit m et pas n : sombre, comme ombre et nombre. Les lèvres se ferment.', ['sonbre', 'sombe', 'sombrre']),
     Ss('u12-esp-105', 1, T, 'Entre Mars et Jupiter, une', '…einture', 'ceinture', 'd\'astéroïdes tourne autour du Soleil.', 'Devant e, le c se prononce « s » : ceinture, comme cerise. C\'est un mot à mémoriser avec un c.', ['seinture', 'sceinture', 'ceintture']),

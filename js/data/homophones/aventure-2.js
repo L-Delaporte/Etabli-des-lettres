@@ -17,7 +17,7 @@
     CS('h5-ave-107', 1, T, 'Cette petite lumière au fond de la vallée,', 'c\'est', 'notre campement.', 'On peut dire « cela est notre campement » : on présente ce qu\'on voit au loin, donc « c\'est ».'),
     CS('h5-ave-108', 1, T, '', 'C\'est', 'au sommet de cette montagne que nous planterons notre drapeau.', 'On peut dire « cela est au sommet de cette montagne que… » : ça marche, on écrit donc « c\'est ».'),
     CS('h5-ave-109', 1, T, 'Le radeau', 's\'est', 'arrêté doucement contre la rive.', 'C\'est le verbe « s\'arrêter » : avec « je », on dirait « je me suis arrêté ». On écrit donc « s\'est ».'),
-    CS('h5-ave-110', 1, T, 'Après la longue marche, Zoé', 's\'est', 'assise sur un rocher pour admirer la vue.', 'C\'est le verbe « s\'asseoir » : on dirait « je me suis assise ». On écrit donc « s\'est ».'),
+    CS('h5-ave-110', 1, T, 'Dans Voyage au centre de la Terre, Lidenbrock', 's\'est', 'engagé dans un volcan.', 'C\'est le verbe « s\'engager » : on dirait « je me suis engagé ». On écrit donc « s\'est ».'),
 
     // Palier 2 : saisie c'est / s'est / sait / ses
     CE('h5-ave-201', 2, T, 'Ce bout de papier jauni,', 'c\'est', 'la carte au trésor de mon arrière-grand-père !', 'On peut dire « cela est la carte au trésor » : on présente le papier, donc « c\'est ».'),
@@ -114,7 +114,7 @@
     TT('h7-ave-104', 1, T, 'Il a plu', 'tout', 'le matin sur la jungle.', '« Le matin » est un nom masculin singulier, avec « le » devant : on écrit « tout », sans s.'),
     TT('h7-ave-105', 1, T, 'Nous avons exploré', 'tout', 'le labyrinthe de la grotte.', '« Le labyrinthe » est masculin singulier : on écrit « tout le labyrinthe », sans s et sans e.'),
     TT('h7-ave-106', 1, T, 'Le singe a mangé', 'tout', 'le régime de bananes !', 'Devant « le régime », un nom masculin singulier, on écrit « tout », sans s.'),
-    TT('h7-ave-107', 1, T, 'Nous avons ramé', 'toute', 'la journée sur le lac.', '« La journée » est un nom féminin singulier : on écrit « toute la journée », avec un e.'),
+    TT('h7-ave-107', 1, T, 'Les héros de Deux ans de vacances explorent', 'toute', 'l\'île.', '« L\'île » est un nom féminin singulier : on écrit « toute l\'île », avec un e.'),
     TT('h7-ave-108', 1, T, '', 'Toute', 'la colonie de marmottes siffle quand nous passons.', '« La colonie » est féminin singulier, avec « la » devant : on écrit « toute », avec un e.'),
     TT('h7-ave-109', 1, T, 'Nina a gardé', 'toutes', 'les plumes trouvées le long du sentier.', '« Les plumes » est un nom féminin pluriel : on écrit « toutes », avec un e et un s.'),
     TT('h7-ave-110', 1, T, 'Sur la carte, Lucas a colorié', 'toutes', 'les montagnes en marron.', '« Les montagnes » est féminin pluriel : on écrit « toutes les montagnes », avec -es.'),
@@ -164,7 +164,7 @@
     PP('h8-ave-104', 1, T, 'Repose-toi un', 'peu', 'avant de grimper la dernière pente.', '« Repose-toi un peu » veut dire « un petit moment ». Ce n\'est pas le verbe pouvoir : c\'est « peu ».'),
     PP('h8-ave-105', 1, T, 'Avec cette corde, on', 'peut', 'descendre au fond du ravin.', 'On peut dire « on pouvait descendre » : c\'est le verbe pouvoir avec « on », donc « peut ».'),
     PP('h8-ave-106', 1, T, 'Un chameau', 'peut', 'marcher plusieurs jours sans boire.', 'On peut dire « un chameau pouvait marcher » : c\'est le verbe pouvoir, donc « peut ».'),
-    PP('h8-ave-107', 1, T, 'Le radeau', 'peut', 'porter trois enfants et leurs sacs.', 'On peut dire « le radeau pouvait porter » : c\'est le verbe pouvoir avec « il », donc « peut ».'),
+    PP('h8-ave-107', 1, T, 'La famille du Robinson suisse', 'peut', 'dormir dans un arbre.', 'On peut dire « la famille pouvait dormir » : c\'est le verbe pouvoir avec « elle », donc « peut ».'),
     PP('h8-ave-108', 1, T, 'Tu', 'peux', 'tenir la lampe pendant que je lis la carte ?', 'On peut dire « tu pouvais tenir la lampe » : c\'est le verbe pouvoir. Avec « tu », on écrit « peux ».'),
     PP('h8-ave-109', 1, T, 'Je', 'peux', 'reconnaître le chant de ce toucan entre mille.', 'On peut dire « je pouvais reconnaître » : c\'est le verbe pouvoir. Avec « je », on écrit « peux ».'),
     PP('h8-ave-110', 1, T, 'Si tu veux, tu', 'peux', 'dormir dans le hamac ce soir.', 'On peut dire « tu pouvais dormir dans le hamac » : c\'est le verbe pouvoir. Avec « tu », c\'est « peux ».'),

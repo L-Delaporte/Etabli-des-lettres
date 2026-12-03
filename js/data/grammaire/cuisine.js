@@ -10,7 +10,7 @@
     // Palier 1 : nom, verbe, adjectif, adverbe
     N('g1-cui-101', 1, T, 'Dans « Le boulanger pétrit la pâte avant le lever du soleil », quelle est la nature du mot [boulanger] ?', 'nom', ['verbe', 'adjectif', 'adverbe'], 'On peut mettre « le » ou « un » devant : un boulanger. Ce mot désigne une personne, c\'est un nom.'),
     N('g1-cui-102', 1, T, 'Dans « Ma grand-mère épluche les carottes pour la soupe », quelle est la nature du mot [épluche] ?', 'verbe', ['nom', 'adjectif', 'adverbe'], 'On peut le conjuguer : j\'épluche, nous épluchons. Il dit ce que fait ma grand-mère : c\'est un verbe.'),
-    N('g1-cui-103', 1, T, 'Dans « Nous goûtons une confiture sucrée au petit déjeuner », quelle est la nature du mot [sucrée] ?', 'adjectif', ['nom', 'verbe', 'adverbe'], 'Ce mot décrit le nom « confiture » et s\'accorde avec lui : un jus sucré, une confiture sucrée. C\'est un adjectif.'),
+    N('g1-cui-103', 1, T, 'Dans « Bilbon goûte une confiture sucrée à l\'heure du thé », quelle est la nature du mot [sucrée] ?', 'adjectif', ['nom', 'verbe', 'adverbe'], 'Ce mot décrit le nom « confiture » et s\'accorde avec lui : un jus sucré, une confiture sucrée. C\'est un adjectif.'),
     N('g1-cui-104', 1, T, 'Dans « Papa remue la sauce lentement avec une cuillère en bois », quelle est la nature du mot [lentement] ?', 'adverbe', ['nom', 'verbe', 'adjectif'], 'Ce mot ne change jamais et précise le verbe « remue ». Papa remue comment ? lentement. C\'est un adverbe.'),
     N('g1-cui-105', 1, T, 'Dans « Au marché, nous choisissons des tomates bien rouges », quelle est la nature du mot [tomates] ?', 'nom', ['verbe', 'adjectif', 'adverbe'], 'Le déterminant « des » est placé devant : on dit aussi « une tomate ». Ce mot est donc un nom.'),
     N('g1-cui-106', 1, T, 'Dans « Les enfants décorent le gâteau avec des fraises », quelle est la nature du mot [décorent] ?', 'verbe', ['nom', 'adjectif', 'adverbe'], 'On peut le conjuguer : je décore, tu décores. Il dit ce que font les enfants avec le gâteau : c\'est un verbe.'),
@@ -106,7 +106,7 @@
     // Palier 1 : le type, repéré par la ponctuation et le sens
     P('g3-cui-101', 1, T, 'Quel est le type de cette phrase : [Le boulanger prépare les croissants avant le lever du jour.]', 'déclarative', other('déclarative'), 'La phrase raconte ce que fait le boulanger et se termine par un point : c\'est une phrase déclarative.'),
     P('g3-cui-102', 1, T, 'Quel est le type de cette phrase : [Quel fruit préfères-tu pour le goûter ?]', 'interrogative', other('interrogative'), 'La phrase pose une question et finit par un point d\'interrogation : elle est interrogative.'),
-    P('g3-cui-103', 1, T, 'Quel est le type de cette phrase : [Quelle bonne odeur de pain chaud !]', 'exclamative', other('exclamative'), 'La phrase crie le plaisir de sentir le pain et finit par un point d\'exclamation : elle est exclamative.'),
+    P('g3-cui-103', 1, T, 'Quel est le type de cette phrase : [Quel festin chez Gargantua !]', 'exclamative', other('exclamative'), 'La phrase crie l\'admiration devant ce grand repas et finit par un point d\'exclamation : elle est exclamative.'),
     P('g3-cui-104', 1, T, 'Quel est le type de cette phrase : [Lave les fraises sous l\'eau froide.]', 'injonctive', other('injonctive'), 'Le verbe « Lave » est à l\'impératif, sans sujet : la phrase donne une consigne. Elle est injonctive.'),
     P('g3-cui-105', 1, T, 'Quel est le type de cette phrase : [Les pêches viennent du verger de mon oncle.]', 'déclarative', other('déclarative'), 'La phrase donne une information sur les pêches et finit par un point : elle est déclarative.'),
     P('g3-cui-106', 1, T, 'Quel est le type de cette phrase : [As-tu déjà goûté les nems de ma tante ?]', 'interrogative', other('interrogative'), 'Le sujet « tu » est placé après le verbe et la phrase finit par « ? » : elle pose une question, elle est interrogative.'),
@@ -151,7 +151,7 @@
 
   LettresBank.add('gram-4', [
     // Palier 1 : le, la, les, un, ma devant un nom ou collé au verbe
-    D('g4-cui-101', 1, T, 'Dans « [Le] boulanger ouvre sa boutique à six heures », quelle est la nature du mot entre crochets ?', 'déterminant', ['pronom', 'nom', 'verbe'], '« Le » est suivi du nom « boulanger » qu\'il accompagne : c\'est un déterminant.'),
+    D('g4-cui-101', 1, T, 'Dans « [Le] grand-père de Heidi fait griller du fromage », quelle est la nature du mot entre crochets ?', 'déterminant', ['pronom', 'nom', 'verbe'], '« Le » est suivi du nom « grand-père » qu\'il accompagne : c\'est un déterminant.'),
     D('g4-cui-102', 1, T, 'Dans « Cette tarte est superbe : je [la] photographie », quelle est la nature du mot entre crochets ?', 'pronom', ['déterminant', 'nom', 'verbe'], '« la » est collé au verbe « photographie » et remplace « cette tarte » : c\'est un pronom.'),
     D('g4-cui-103', 1, T, 'Dans « Papa coupe [les] carottes en rondelles », quelle est la nature du mot entre crochets ?', 'déterminant', ['pronom', 'nom', 'verbe'], '« les » est suivi du nom « carottes » et l\'accompagne : c\'est un déterminant.'),
     D('g4-cui-104', 1, T, 'Dans « Le melon est mûr ; maman [le] partage en tranches », quelle est la nature du mot entre crochets ?', 'pronom', ['déterminant', 'nom', 'verbe'], '« le » est collé au verbe « partage » et remplace « le melon » pour ne pas le répéter : c\'est un pronom.'),

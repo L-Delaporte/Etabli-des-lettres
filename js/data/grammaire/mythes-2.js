@@ -123,10 +123,10 @@
   LettresBank.add('gram-7', [
     // Palier 1 : lieu, temps, manière ou cause ?
     K('g7-myt-101', 1, T, 'Dans « [Au sommet de l\'Olympe], les dieux partagent un festin », ' + FCT, LIEU, sauf(F7, LIEU), 'Les dieux partagent un festin où ? au sommet de l\'Olympe. Ce groupe dit le lieu.'),
-    K('g7-myt-102', 1, T, 'Dans « [Chaque matin], le dieu Rê monte dans sa barque solaire », ' + FCT, TEMPS, sauf(F7, TEMPS), 'Rê monte dans sa barque quand ? chaque matin. Ce groupe dit le moment : c\'est un CC de temps.'),
+    K('g7-myt-102', 1, T, 'Dans « [Chaque matin], le barde Väinämöinen joue du kantele », ' + FCT, TEMPS, sauf(F7, TEMPS), 'Väinämöinen joue du kantele quand ? chaque matin. Ce groupe dit le moment : c\'est un CC de temps.'),
     K('g7-myt-103', 1, T, 'Dans « Le messager Hermès traverse le ciel [à toute vitesse] », ' + FCT, MAN, sauf(F7, MAN), 'Hermès traverse le ciel comment ? à toute vitesse. Ce groupe dit la manière.'),
     K('g7-myt-104', 1, T, 'Dans « Les Grecs honorent la déesse Athéna [pour sa sagesse] », ' + FCT, CAUSE, sauf(F7, CAUSE), 'Pourquoi les Grecs honorent-ils Athéna ? pour sa sagesse. Ce groupe dit la cause.'),
-    K('g7-myt-105', 1, T, 'Dans « [Au bord du Nil], les Égyptiens fêtent la déesse Hathor », ' + FCT, LIEU, sauf(F7, LIEU), 'Les Égyptiens fêtent Hathor où ? au bord du Nil. On peut le supprimer : c\'est un CC de lieu.'),
+    K('g7-myt-105', 1, T, 'Dans « [Dans la forêt de Sherwood], Robin des Bois tire à l\'arc », ' + FCT, LIEU, sauf(F7, LIEU), 'Robin des Bois tire à l\'arc où ? dans la forêt de Sherwood. On peut le supprimer : c\'est un CC de lieu.'),
     K('g7-myt-106', 1, T, 'Dans « [Au printemps], Perséphone retrouve sa mère Déméter », ' + FCT, TEMPS, sauf(F7, TEMPS), 'Perséphone retrouve sa mère quand ? au printemps. Ce groupe dit le moment : c\'est un CC de temps.'),
     K('g7-myt-107', 1, T, 'Dans « Pour les animaux de la forêt, Orphée chante [avec douceur] », ' + FCT, MAN, sauf(F7, MAN), 'Orphée chante comment ? avec douceur. Ce groupe dit la manière : c\'est un CC de manière.'),
     K('g7-myt-108', 1, T, 'Dans « [Par reconnaissance], Thésée remercie la princesse Ariane », ' + FCT, CAUSE, sauf(F7, CAUSE), 'Pourquoi Thésée remercie-t-il Ariane ? par reconnaissance, parce qu\'elle l\'a aidé. Ce groupe dit la cause.'),

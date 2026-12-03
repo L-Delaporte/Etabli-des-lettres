@@ -8,7 +8,7 @@
 
   LettresBank.add('gram-1', [
     // Palier 1 : nom, verbe, adjectif, adverbe, dans des phrases simples
-    N('g1-mys-101', 1, T, 'Dans « L\'enquêtrice examine la serrure avec sa loupe », quelle est la nature du mot [loupe] ?', 'nom', ['verbe', 'adjectif', 'adverbe'], 'On peut dire « une loupe », « la loupe » : on met un déterminant devant ce mot. C\'est donc un nom.'),
+    N('g1-mys-101', 1, T, 'Dans « Sherlock Holmes examine la serrure avec sa loupe », quelle est la nature du mot [loupe] ?', 'nom', ['verbe', 'adjectif', 'adverbe'], 'On peut dire « une loupe », « la loupe » : on met un déterminant devant ce mot. C\'est donc un nom.'),
     N('g1-mys-102', 1, T, 'Dans « Les enfants cherchent le trésor caché dans le parc », quelle est la nature du mot [cherchent] ?', 'verbe', ['nom', 'adjectif', 'adverbe'], 'On peut le conjuguer : je cherche, nous cherchons. Il dit ce que font les enfants : c\'est un verbe.'),
     N('g1-mys-103', 1, T, 'Dans « Ce message mystérieux est écrit à l\'encre bleue », quelle est la nature du mot [bleue] ?', 'adjectif', ['nom', 'verbe', 'adverbe'], 'Ce mot décrit le nom « encre » et s\'accorde avec lui : un stylo bleu, une encre bleue. C\'est un adjectif.'),
     N('g1-mys-104', 1, T, 'Dans « Hugo ouvre prudemment la vieille boîte en bois », quelle est la nature du mot [prudemment] ?', 'adverbe', ['nom', 'verbe', 'adjectif'], 'Ce mot ne change jamais et précise le verbe « ouvre ». Hugo ouvre comment ? prudemment. C\'est un adverbe.'),
@@ -104,7 +104,7 @@
   const other = t => TY.filter(x => x !== t);
   LettresBank.add('gram-3', [
     // Palier 1 : le type, repéré par la ponctuation et le sens
-    P('g3-mys-101', 1, T, 'Quel est le type de cette phrase : [Le détective range sa loupe dans son cartable.]', 'déclarative', other('déclarative'), 'La phrase raconte ce que fait le détective et se termine par un point : c\'est une phrase déclarative.'),
+    P('g3-mys-101', 1, T, 'Quel est le type de cette phrase : [Rouletabille réfléchit longuement devant la chambre jaune.]', 'déclarative', other('déclarative'), 'La phrase raconte ce que fait Rouletabille et se termine par un point : c\'est une phrase déclarative.'),
     P('g3-mys-102', 1, T, 'Quel est le type de cette phrase : [Qui a caché le trésor dans le jardin ?]', 'interrogative', other('interrogative'), 'La phrase pose une question avec « Qui » et finit par un point d\'interrogation : elle est interrogative.'),
     P('g3-mys-103', 1, T, 'Quel est le type de cette phrase : [Quelle énigme incroyable nous avons trouvée !]', 'exclamative', other('exclamative'), '« Quelle… ! » montre la surprise et la joie, et la phrase finit par un point d\'exclamation : elle est exclamative.'),
     P('g3-mys-104', 1, T, 'Quel est le type de cette phrase : [Cherche les indices derrière le canapé.]', 'injonctive', other('injonctive'), 'Le verbe « Cherche » est à l\'impératif, sans sujet : la phrase donne un ordre. Elle est injonctive.'),
@@ -153,7 +153,7 @@
     // Palier 1 : le, la, les, un devant un nom ou collés au verbe
     D('g4-mys-101', 1, T, 'Dans « [La] loupe de Léa est posée sur la table », quelle est la nature du mot entre crochets ?', 'déterminant', ['pronom', 'nom', 'verbe'], '« La » est suivi du nom « loupe » qu\'il accompagne : c\'est un déterminant.'),
     D('g4-mys-102', 1, T, 'Dans « Cette lettre est codée : Tom [la] lit lentement », quelle est la nature du mot entre crochets ?', 'pronom', ['déterminant', 'nom', 'verbe'], '« la » est collé au verbe « lit » et remplace « cette lettre » : c\'est un pronom.'),
-    D('g4-mys-103', 1, T, 'Dans « [Les] enquêteurs entrent dans la bibliothèque », quelle est la nature du mot entre crochets ?', 'déterminant', ['pronom', 'nom', 'adverbe'], '« Les » est placé devant le nom « enquêteurs » et l\'accompagne : c\'est un déterminant.'),
+    D('g4-mys-103', 1, T, 'Dans « [Les] policiers recherchent Arsène Lupin dans tout Paris », quelle est la nature du mot entre crochets ?', 'déterminant', ['pronom', 'nom', 'adverbe'], '« Les » est placé devant le nom « policiers » et l\'accompagne : c\'est un déterminant.'),
     D('g4-mys-104', 1, T, 'Dans « Mon carnet est tombé ; je [le] ramasse tout de suite », quelle est la nature du mot entre crochets ?', 'pronom', ['déterminant', 'nom', 'adverbe'], 'Ce « le » est collé au verbe « ramasse » et remplace « mon carnet » : c\'est un pronom.'),
     D('g4-mys-105', 1, T, 'Dans « Nous cherchons [le] trésor près du vieux chêne », quelle est la nature du mot entre crochets ?', 'déterminant', ['pronom', 'nom', 'verbe'], '« le » est suivi du nom « trésor » qu\'il accompagne : c\'est un déterminant.'),
     D('g4-mys-106', 1, T, 'Dans « Ces indices sont précieux : nous [les] gardons dans une boîte », quelle est la nature du mot entre crochets ?', 'pronom', ['déterminant', 'nom', 'verbe'], 'Ce « les » est collé au verbe « gardons » et remplace « ces indices » : c\'est un pronom.'),

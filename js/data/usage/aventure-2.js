@@ -8,8 +8,8 @@
 
   LettresBank.add('us-5', [
     // Palier 1 : QCM, le son « s » ou « z » est bien net
-    S('u5-ave-101', 1, T, 'L\'aiguille de la', 'bou…ole', 'boussole', 'tremble puis montre le nord.', 'Entre ou et o, on entend « s » : il faut deux s. Avec un seul s, on lirait « bouzole ».', ['bousole', 'boucole', 'bouçole']),
-    S('u5-ave-102', 1, T, 'Les cousins partent à la', 'cha…e', 'chasse', 'au trésor dans le jardin du chalet.', 'Entre a et e, on entend « s » : on double le s. Avec un seul s, on lirait « chaze ».', ['chase', 'chace', 'chaçe']),
+    S('u5-ave-101', 1, T, 'Dans le volcan, la', 'bou…ole', 'boussole', 'de Lidenbrock montre le nord.', 'Entre ou et o, on entend « s » : il faut deux s. Avec un seul s, on lirait « bouzole ».', ['bousole', 'boucole', 'bouçole']),
+    S('u5-ave-102', 1, T, 'Bilbon accompagne treize nains partis à la', 'cha…e', 'chasse', 'au trésor du dragon.', 'Entre a et e, on entend « s » : on double le s. Avec un seul s, on lirait « chaze ».', ['chase', 'chace', 'chaçe']),
     S('u5-ave-103', 1, T, 'Sur la vieille carte, une', 'ro…e', 'rose', 'des vents indique les quatre directions.', 'Entre deux voyelles, un seul s chante « z » : une rose. Avec deux s, on entendrait « s ».', ['rosse', 'roce', 'roze']),
     S('u5-ave-104', 1, T, 'Au bord du lac, Inès accroche un ver à son', 'hame…on', 'hameçon', '.', 'Devant le o, le c ferait « k » : « hamecon » se lirait « hamekon ». La cédille lui garde le son « s ».', ['hamecon', 'hamesson', 'hameson']),
     S('u5-ave-105', 1, T, 'Les', 'ra…ines', 'racines', 'des grands arbres de la jungle sortent du sol.', 'Devant le i, le c chante déjà « s » : une racine. Pas besoin de cédille, ni de deux s.', ['rassines', 'rasines', 'raçines']),
@@ -159,7 +159,7 @@
   LettresBank.add('us-8', [
     // Palier 1 : QCM, -tion la plus fréquente, -ssion et -sion à repérer
     N('u8-ave-101', 1, T, 'Au campement, chacun reçoit une', 'por…', 'portion', 'de riz bien chaud.', '-tion est la fin la plus fréquente : une portion. Le t s\'y prononce « s », comme dans « natation ».', ['porssion', 'porsion', 'porcion']),
-    N('u8-ave-102', 1, T, 'La boussole indique la bonne', 'direc…', 'direction', 'à suivre.', '-tion est la fin la plus fréquente : la direction. Pense à « directeur », qui garde le t.', ['direcssion', 'direcsion', 'direccion']),
+    N('u8-ave-102', 1, T, 'Cyrus Smith lit la bonne', 'direc…', 'direction', 'dans les étoiles.', '-tion est la fin la plus fréquente : la direction. Pense à « directeur », qui garde le t.', ['direcssion', 'direcsion', 'direccion']),
     N('u8-ave-103', 1, T, 'Demain, nous partons en', 'excur…', 'excursion', 'vers les chutes d\'eau.', 'Ce mot finit par -sion avec un seul s, comme une version. C\'est un mot à mémoriser : une excursion.', ['excurtion', 'excurssion', 'excurcion']),
     N('u8-ave-104', 1, T, 'Devant le lever du soleil, Mia a le cœur plein d\'', 'émo…', 'émotion', '.', '-tion est la fin la plus fréquente : l\'émotion. Le t s\'y prononce « s ».', ['émossion', 'émosion', 'émocion']),
     N('u8-ave-105', 1, T, 'La', 'mi…', 'mission', 'du jour : retrouver la source de la rivière.', 'Mission est un nom très courant en -ssion, comme passion : retiens-le. Un seul s ferait « mizion ».', ['mition', 'mision', 'micion']),

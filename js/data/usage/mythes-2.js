@@ -8,7 +8,7 @@
 
   LettresBank.add('us-5', [
     // Palier 1 : QCM, s, ss, c ou ç
-    S('u5-myt-101', 1, T, 'Apollon est le dieu de la', 'mu…ique', 'musique', 'et de la poésie.', 'On entend « z » entre deux voyelles : un seul s suffit, comme dans « une rose ».', ['mussique', 'muzique', 'muçique']),
+    S('u5-myt-101', 1, T, 'Le vieux barde Väinämöinen enchante le monde par sa', 'mu…ique', 'musique', '.', 'On entend « z » entre deux voyelles : un seul s suffit, comme dans « une rose ».', ['mussique', 'muzique', 'muçique']),
     S('u5-myt-102', 1, T, 'Artémis, sœur d\'Apollon, est la déesse de la', 'cha…e', 'chasse', '.', 'On entend « s » entre deux voyelles : il faut doubler le s. Avec un seul s, on lirait « chaze ».', ['chase', 'chace', 'chaçe']),
     S('u5-myt-103', 1, T, 'Athéna protège la', 'sage…e', 'sagesse', 'et l\'intelligence.', 'On entend « s » entre deux voyelles : il faut deux s. Avec un seul s, on lirait « sageze ».', ['sagese', 'sagece', 'sageçe']),
     S('u5-myt-104', 1, T, 'Éos, la déesse de l\'aurore, a des doigts couleur de', 'ro…e', 'rose', '.', 'On entend « z » entre deux voyelles : un seul s chante « z ». C\'est l\'exemple de la carte : une rose.', ['rosse', 'roce', 'roze']),
@@ -160,7 +160,7 @@
     // Palier 1 : QCM, -tion, -ssion ou -sion
     N('u8-myt-101', 1, T, 'Ce mythe grec raconte la', 'créa…ion', 'création', 'du monde.', 'Pense à « créateur » : on y voit le t. On écrit donc création, avec la fin la plus fréquente.', ['créassion', 'créasion', 'créacion']),
     N('u8-myt-102', 1, T, 'Les Muses donnent l\'', 'inspira…ion', 'inspiration', 'aux poètes.', '-tion est la fin la plus fréquente, et on dit « inspirateur » avec un t : inspiration.', ['inspirassion', 'inspirasion', 'inspiracion']),
-    N('u8-myt-103', 1, T, 'Hermès a une', 'mi…ion', 'mission', ': porter les messages de Zeus.', 'Mission est un nom courant en -ssion, à retenir, comme passion. Avec un seul s, on entendrait « z ».', ['mition', 'mision', 'micion']),
+    N('u8-myt-103', 1, T, 'Hanuman a une', 'mi…ion', 'mission', ': aider le prince Rama à retrouver Sita.', 'Mission est un nom courant en -ssion, à retenir, comme passion. Avec un seul s, on entendrait « z ».', ['mition', 'mision', 'micion']),
     N('u8-myt-104', 1, T, 'Zeus prend une', 'déci…ion', 'décision', 'importante pour les dieux.', 'On entend « zion » : c\'est -sion avec un seul s. C\'est l\'exemple de la carte : une décision.', ['décition', 'décission', 'décizion']),
     N('u8-myt-105', 1, T, 'Athéna offre sa', 'protec…ion', 'protection', 'à la ville d\'Athènes.', 'Pense à « protecteur » : on y voit le t. On écrit donc protection.', ['protecsion', 'protecssion', 'proteccion']),
     N('u8-myt-106', 1, T, 'Écoute avec', 'atten…ion', 'attention', 'l\'histoire d\'Ulysse.', 'Pense à « attentif » : on y entend le t. On écrit donc attention.', ['attension', 'attenssion', 'attencion']),

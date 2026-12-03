@@ -53,7 +53,7 @@
     // Palier 1 : son / sont / on / ont (QCM)
     S('h2-myt-101', 1, T, 'Les nymphes', 'sont', 'liées aux sources, aux arbres et aux montagnes.'),
     S('h2-myt-102', 1, T, 'Les ailes de Pégase', 'sont', 'blanches comme la neige.'),
-    S('h2-myt-103', 1, T, 'Les trolls des légendes', 'sont', 'souvent très grands et un peu maladroits.'),
+    S('h2-myt-103', 1, T, 'Dans Le Hobbit, les nains', 'sont', 'treize à frapper à la porte de Bilbon.'),
     S('h2-myt-104', 1, T, 'Hermès enfile', 'son', 'casque ailé avant de partir.'),
     S('h2-myt-105', 1, T, 'L\'enchanteur Merlin agite', 'son', 'bâton magique.'),
     O('h2-myt-106', 1, T, 'Dans l\'Antiquité,', 'on', 'priait Poséidon avant de prendre la mer.'),
@@ -103,7 +103,7 @@
     C('h3-myt-107', 1, T, 'Le dieu Pan', 'se', 'promène dans les forêts en jouant de la flûte.'),
     C('h3-myt-108', 1, T, 'Chaque soir, la déesse Séléné', 'se', 'lève pour éclairer la nuit.'),
     C('h3-myt-109', 1, T, '', 'Ce', 'cheval ailé s\'appelle Pégase.'),
-    C('h3-myt-110', 1, T, 'La reine des fées offre', 'ce', 'trésor au plus gentil des chevaliers.'),
+    C('h3-myt-110', 1, T, 'La Dame du Lac offre', 'ce', 'trésor au roi Arthur : une épée magique.'),
     // Palier 2 : ou / où (saisie)
     U('h3-myt-201', 2, T, 'Thésée doit choisir : aller à gauche', 'ou', 'à droite dans le labyrinthe.'),
     U('h3-myt-202', 2, T, 'Veux-tu lire la légende de Thor', 'ou', 'celle d\'Odin ?'),

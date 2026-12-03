@@ -9,7 +9,7 @@
   LettresBank.add('us-1', [
     // Palier 1 : QCM, le féminin ou un mot de la famille réveille la lettre muette
     M('u1-inv-101', 1, T, 'Ce robot avance d\'un pas très', 'len…', 'lent', 'sur la table de l\'atelier.', 'Au féminin, on dit « lente » : le t s\'entend. Le mot « lent » garde donc un t muet à la fin.', ['lend', 'lens', 'len']),
-    M('u1-inv-102', 1, T, 'Dans son laboratoire, le', 'savan…', 'savant', 'mélange deux liquides colorés.', 'Au féminin, on dit « savante » : on entend le t. Le mot « savant » finit donc par un t muet.', ['savand', 'savans', 'savan']),
+    M('u1-inv-102', 1, T, 'Le docteur Fergusson, un', 'savan…', 'savant', 'anglais, prépare son voyage en ballon.', 'Au féminin, on dit « savante » : on entend le t. Le mot « savant » finit donc par un t muet.', ['savand', 'savans', 'savan']),
     M('u1-inv-103', 1, T, 'Le bras du robot reste bien', 'droi…', 'droit', 'pendant tout le test.', 'Au féminin, on dit « droite » : le t s\'entend. Le mot « droit » s\'écrit donc avec un t muet.', ['droid', 'drois', 'droi']),
     M('u1-inv-104', 1, T, 'Cet aimant est assez', 'for…', 'fort', 'pour soulever un clou.', 'Au féminin, on dit « forte » : on y entend le t. Le mot « fort » finit donc par un t muet.', ['ford', 'fors', 'for']),
     M('u1-inv-105', 1, T, 'Dans l\'atelier, l\'imprimeur pose une feuille de papier', 'épai…', 'épais', 'sur la presse.', 'Au féminin, on dit « épaisse » : le s s\'entend. Le mot « épais » garde donc un s muet à la fin.', ['épait', 'épaix', 'épai']),
@@ -91,7 +91,7 @@
     D('u2-inv-307', 3, T, 'Sous le ballon des frères Montgolfier, les passagers voyageaient dans une', 'nace…e', 'nacelle', 'en osier.', 'Le son « elle » à la fin du mot s\'écrit avec deux l : une nacelle, comme une étincelle.'),
     D('u2-inv-308', 3, T, 'Avant de souder les fils, la jeune inventrice', 'raiso…e', 'raisonne', 'calmement.', '« Raisonner » vient de « raison » : on double le n devant le e, comme « fonctionner ».'),
     D('u2-inv-309', 3, T, 'Les ingénieurs ont', 'e…ectué', 'effectué', 'des tests sur le prototype.', 'Au début du mot, ef- double le f : effectuer, comme efficace.'),
-    D('u2-inv-310', 3, T, 'Avant l\'ampoule d\'Edison, les familles s\'éclairaient le soir à la lueur d\'une', 'chande…e', 'chandelle', '.', 'Le son « elle » à la fin du mot s\'écrit avec deux l : une chandelle, comme une ficelle.'),
+    D('u2-inv-310', 3, T, 'Paru avant l\'ampoule d\'Edison, L\'Île mystérieuse se lisait souvent à la lueur d\'une', 'chande…e', 'chandelle', '.', 'Le son « elle » à la fin du mot s\'écrit avec deux l : une chandelle, comme une ficelle.'),
 
     // Palier 4 : pièges, les exceptions et les familles qui ne doublent pas pareil
     D('u2-inv-401', 4, T, 'Avec le télescope, on peut', 'a…ercevoir', 'apercevoir', 'les anneaux de Saturne.', 'Piège ! « Apercevoir » est une exception : un seul p, malgré son début en ap-. À mémoriser !'),
@@ -160,7 +160,7 @@
     // Palier 1 : QCM, m devant m, b, p
     B('u4-inv-101', 1, T, 'Thomas Edison a mis au point une', 'a…poule', 'ampoule', 'électrique qui dure longtemps.', 'Devant le p, on écrit m au lieu de n : une ampoule, comme une pompe.', ['anpoule', 'empoule', 'amppoule']),
     B('u4-inv-102', 1, T, 'La première', 'i…primerie', 'imprimerie', 'd\'Europe est née à Mayence, chez Gutenberg.', 'Devant le p, on écrit m au lieu de n : imprimerie, comme impossible.', ['inprimerie', 'emprimerie', 'imprimmerie']),
-    B('u4-inv-103', 1, T, 'Une', 'po…pe', 'pompe', 'à vélo envoie de l\'air dans le pneu.', 'Devant le p, on écrit m au lieu de n : une pompe, comme une ampoule.', ['ponpe', 'poumpe', 'pommpe']),
+    B('u4-inv-103', 1, T, 'Une', 'po…pe', 'pompe', 'puissante vide les réservoirs du Nautilus.', 'Devant le p, on écrit m au lieu de n : une pompe, comme une ampoule.', ['ponpe', 'poumpe', 'pommpe']),
     B('u4-inv-104', 1, T, 'Le premier', 'ti…bre', 'timbre', 'postal a été créé en Angleterre en 1840.', 'Devant le b, on écrit m au lieu de n : un timbre, comme une jambe.', ['tinbre', 'teimbre', 'timbbre']),
     B('u4-inv-105', 1, T, 'Le robot de l\'usine sait', 'e…baller', 'emballer', 'les colis.', 'Devant le b, on écrit m au lieu de n : emballer, comme un timbre.', ['enballer', 'amballer', 'emmballer']),
     B('u4-inv-106', 1, T, 'Pour tracer un cercle parfait, on utilise un', 'co…pas', 'compas', '.', 'Devant le p, on écrit m au lieu de n : un compas, comme une pompe.', ['conpas', 'compat', 'kompas']),

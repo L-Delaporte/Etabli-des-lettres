@@ -124,7 +124,7 @@
     V('a3-inv-202', 2, T, 'Tu', 'imprimer', 'imprimes', 'ton exposé sur Marie Curie.', 'Avec le sujet « tu », le verbe prend un s au présent : tu imprimes.'),
     V('a3-inv-203', 2, T, 'Grâce au stéthoscope inventé par Laennec, le médecin', 'écouter', 'écoute', 'les battements du cœur.', 'Le sujet « le médecin » est au singulier, on peut dire « il » : il écoute, avec un e.'),
     V('a3-inv-204', 2, T, 'Elle', 'allumer', 'allume', 'sa lampe à dynamo en tournant la manivelle.', 'Avec le sujet « elle », un verbe en -er se termine par un e au présent : elle allume.'),
-    V('a3-inv-205', 2, T, 'On', 'gonfler', 'gonfle', 'le ballon météo avec de l\'hélium.', 'Le sujet « on » se conjugue comme « il » : le verbe se termine par un e, on gonfle.'),
+    V('a3-inv-205', 2, T, 'Pour le docteur Fergusson, on', 'gonfler', 'gonfle', 'le ballon.', 'Le sujet « on » se conjugue comme « il » : le verbe se termine par un e, on gonfle.'),
     V('a3-inv-206', 2, T, 'Nous', 'calculer', 'calculons', 'la vitesse du petit train.', 'Avec le sujet « nous », le verbe se termine par -ons au présent : nous calculons.'),
     V('a3-inv-207', 2, T, 'Vous', 'utiliser', 'utilisez', 'une boussole pour trouver le nord.', 'Avec le sujet « vous », le verbe se termine par -ez au présent : vous utilisez.'),
     V('a3-inv-208', 2, T, 'Dans ce laboratoire, ils', 'tester', 'testent', 'un nouveau vaccin.', 'Le sujet « ils » est au pluriel : le verbe prend -ent, ils testent.'),
@@ -182,9 +182,9 @@
     C('a4-inv-210', 2, T, 'La pharmacienne range des boîtes', 'blanc', 'blanches', 'sur l\'étagère.', 'L\'adjectif parle de « des boîtes » (féminin pluriel) : « blanc » devient « blanches ».'),
 
     // Palier 3 : saisie, verbe avec un sujet complexe
-    C('a4-inv-301', 3, T, 'Les élèves du club de sciences', 'construire', 'construisent', 'une station météo.', 'Qui construit ? « les élèves », au pluriel : le verbe prend -ent, ils construisent.'),
+    C('a4-inv-301', 3, T, 'Les membres du Gun-Club', 'construire', 'construisent', 'un canon géant.', 'Qui construit ? « les membres », au pluriel : le verbe prend -ent, ils construisent.'),
     C('a4-inv-302', 3, T, 'Le groupe des jeunes inventeurs', 'présenter', 'présente', 'son robot au jury.', 'Le chef du sujet est « le groupe », au singulier : le verbe se termine par un e, il présente.'),
-    C('a4-inv-303', 3, T, 'Les lampes du phare', 'éclairer', 'éclairent', 'la mer pendant la nuit.', 'Qui éclaire ? « les lampes », et non le phare : sujet au pluriel, donc -ent.'),
+    C('a4-inv-303', 3, T, 'Les lampes du Nautilus', 'éclairer', 'éclairent', 'la mer pendant la nuit.', 'Qui éclaire ? « les lampes », et non le Nautilus : sujet au pluriel, donc -ent.'),
     C('a4-inv-304', 3, T, 'La batterie de ces téléphones', 'durer', 'dure', 'plus d\'une journée.', 'Qui dure ? « la batterie », au singulier, et non les téléphones : le verbe se termine par un e.'),
     C('a4-inv-305', 3, T, 'Les dessins de Léonard de Vinci', 'étonner', 'étonnent', 'encore les ingénieurs.', 'Qui étonne ? « les dessins », au pluriel : le verbe prend -ent, ils étonnent.'),
     C('a4-inv-306', 3, T, 'Le moteur de ces vieilles voitures', 'faire', 'fait', 'beaucoup de bruit.', 'Qui fait du bruit ? « le moteur », au singulier : il fait, sans -ent.'),

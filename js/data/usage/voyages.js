@@ -9,8 +9,8 @@
   LettresBank.add('us-1', [
     // Palier 1 : QCM, le féminin ou un mot de la famille réveille la lettre muette
     M('u1-voy-101', 1, T, 'Avant de monter dans le train, je montre mon', 'bille…', 'billet', 'au contrôleur.', 'Pense à « billetterie », l\'endroit où l\'on achète les billets : on y entend le t. « Billet » a un t muet.', ['billed', 'billes', 'bille']),
-    M('u1-voy-102', 1, T, 'Aux Pays-Bas, le paysage est tout', 'pla…', 'plat', ', sans aucune colline.', 'Au féminin, on dit « plate » : on y entend le t. Le mot « plat » finit donc par un t muet.', ['plas', 'plad', 'pla']),
-    M('u1-voy-103', 1, T, 'Les grands bateaux de croisière arrivent au', 'por…', 'port', 'de Marseille.', 'Pense à « portuaire », comme une ville portuaire : on y entend le t. « Port » finit donc par un t muet.', ['pors', 'pord', 'pore']),
+    M('u1-voy-102', 1, T, 'Du dos du jars, Nils Holgersson survole un pays tout', 'pla…', 'plat', ', sans colline.', 'Au féminin, on dit « plate » : on y entend le t. Le mot « plat » finit donc par un t muet.', ['plas', 'plad', 'pla']),
+    M('u1-voy-103', 1, T, 'Le paquebot de Phileas Fogg arrive au', 'por…', 'port', 'de Suez, en Égypte.', 'Pense à « portuaire », comme une ville portuaire : on y entend le t. « Port » finit donc par un t muet.', ['pors', 'pord', 'pore']),
     M('u1-voy-104', 1, T, 'À Londres, tout le monde parle', 'anglai…', 'anglais', 'dans la rue.', 'Au féminin, on dit « anglaise » : on entend le s, qui chante « z ». « Anglais » garde donc un s muet.', ['anglait', 'anglaix', 'anglai']),
     M('u1-voy-105', 1, T, 'À Paris, nous traversons la Seine sur un très vieux', 'pon…', 'pont', '.', 'Pense au « ponton », le petit pont de bois où l\'on attache les barques : on y entend le t.', ['pond', 'pons', 'pon']),
     M('u1-voy-106', 1, T, 'Le train est arrivé avec dix minutes de', 'retar…', 'retard', '.', 'Pense au verbe « retarder » : on y entend le d. Le mot « retard » finit donc par un d muet.', ['retart', 'retars', 'retar']),
@@ -163,7 +163,7 @@
     B('u4-voy-103', 1, T, 'À Athènes, nous visitons un', 'te…ple', 'temple', 'grec très ancien.', 'Devant le p, on écrit m au lieu de n : un temple, comme un exemple.', ['tenple', 'tample', 'tanple']),
     B('u4-voy-104', 1, T, 'Dans le train, je mange un sandwich au', 'ja…bon', 'jambon', '.', 'Devant le b, on écrit m : jam-bon. Mais « bon » garde son n, car il finit le mot.', ['janbon', 'jambom', 'jenbon']),
     B('u4-voy-105', 1, T, 'À la douane, on met un', 'ta…pon', 'tampon', 'sur mon passeport.', 'Devant le p, on écrit m au lieu de n : un tampon, comme une pompe.', ['tanpon', 'tempon', 'tampom']),
-    B('u4-voy-106', 1, T, 'Je demande', 'co…bien', 'combien', 'coûte le billet de bateau.', 'Devant le b, on écrit m au lieu de n : combien, comme le nombre.', ['conbien', 'cobien', 'combiens']),
+    B('u4-voy-106', 1, T, 'Stevenson demande', 'co…bien', 'combien', 'coûte l\'ânesse Modestine.', 'Devant le b, on écrit m au lieu de n : combien, comme le nombre.', ['conbien', 'cobien', 'combiens']),
     B('u4-voy-107', 1, T, 'Nous rentrons de voyage début', 'septe…bre', 'septembre', ', juste avant l\'école.', 'Devant le b, on écrit m au lieu de n : septembre, comme novembre et décembre.', ['septenbre', 'septambre', 'septanbre']),
     B('u4-voy-108', 1, T, 'Nous faisons le tour de la ville sur le', 're…part', 'rempart', 'de pierre.', 'Devant le p, on écrit m au lieu de n : un rempart, comme remplir.', ['renpart', 'rampart', 'ranpart']),
     B('u4-voy-109', 1, T, 'En gare, il faut parfois', 'co…poster', 'composter', 'son billet avant de monter.', 'Devant le p, on écrit m au lieu de n : composter, comme compter.', ['conposter', 'compposter', 'komposter']),

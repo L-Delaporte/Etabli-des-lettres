@@ -73,7 +73,7 @@
 
   LettresBank.add('gram-6', [
     // Palier 1 : COD ou COI ? (petit mot à, de)
-    I('g6-mys-101', 1, T, 'Dans « Dans le hall du musée, la détective parle [à la gardienne] », quelle est la fonction du groupe entre crochets ?', COI, sauf(F6, COI), 'On parle À quelqu\'un : le petit mot « à » relie le verbe au groupe. On dit « elle lui parle » : c\'est un COI.'),
+    I('g6-mys-101', 1, T, 'Dans « Dans Baker Street, Sherlock Holmes parle [à son ami Watson] », quelle est la fonction du groupe entre crochets ?', COI, sauf(F6, COI), 'On parle À quelqu\'un : le petit mot « à » relie le verbe au groupe. On dit « il lui parle » : c\'est un COI.'),
     I('g6-mys-102', 1, T, 'Dans « Fier de lui, le garçon montre [la clé retrouvée] », quelle est la fonction du groupe entre crochets ?', COD, sauf(F6, COD), 'Il montre quoi ? la clé retrouvée. Pas de petit mot après le verbe : on dit « il la montre ». C\'est un COD.'),
     I('g6-mys-103', 1, T, 'Dans « Ma cousine pense [à l\'énigme] toute la journée », quelle est la fonction du groupe entre crochets ?', COI, sauf(F6, COI), 'On pense À quelque chose : elle pense à quoi ? à l\'énigme. Avec le petit mot « à », c\'est un COI.'),
     I('g6-mys-104', 1, T, 'Dans « Les bons enquêteurs se méfient [des fausses pistes] », quelle est la fonction du groupe entre crochets ?', COI, sauf(F6, COI), 'On se méfie DE quelque chose : « des » veut dire « de les ». Ils se méfient de quoi ? des fausses pistes : COI.'),
@@ -122,7 +122,7 @@
     // Palier 1 : à quelle question répond le complément ?
     C('g7-mys-101', 1, T, 'Dans « Le détective lit le message codé [à voix basse] », à quelle question répond le groupe entre crochets ?', 'comment ?', sauf(Q7, 'comment ?'), 'Il lit comment ? à voix basse. On peut supprimer ce groupe : c\'est un complément circonstanciel de manière.'),
     C('g7-mys-102', 1, T, 'Dans « [Dans la cuisine], ma sœur découvre un mot caché », à quelle question répond le groupe entre crochets ?', 'où ?', sauf(Q7, 'où ?'), 'Elle découvre le mot où ? dans la cuisine. On peut le déplacer ou le supprimer : c\'est un CC de lieu.'),
-    C('g7-mys-103', 1, T, 'Dans « [Ce matin], nous commençons un grand jeu de piste », à quelle question répond le groupe entre crochets ?', 'quand ?', sauf(Q7, 'quand ?'), 'Nous commençons quand ? ce matin. Ce groupe peut aller en fin de phrase : c\'est un CC de temps.'),
+    C('g7-mys-103', 1, T, 'Dans « [Ce matin], Émile et les Détectives commencent leur enquête », à quelle question répond le groupe entre crochets ?', 'quand ?', sauf(Q7, 'quand ?'), 'Ils commencent quand ? ce matin. Ce groupe peut aller en fin de phrase : c\'est un CC de temps.'),
     C('g7-mys-104', 1, T, 'Dans « Les enfants rient [à cause d\'une fausse moustache] », à quelle question répond le groupe entre crochets ?', 'pourquoi ?', sauf(Q7, 'pourquoi ?'), 'Ils rient pourquoi ? à cause d\'une fausse moustache. « à cause de » annonce un CC de cause.'),
     C('g7-mys-105', 1, T, 'Dans « Le gardien ferme la porte du musée [sans bruit] », à quelle question répond le groupe entre crochets ?', 'comment ?', sauf(Q7, 'comment ?'), 'Il ferme la porte comment ? sans bruit. On peut le supprimer : c\'est un complément circonstanciel de manière.'),
     C('g7-mys-106', 1, T, 'Dans « Les enquêteurs se retrouvent [devant la fontaine] à midi », à quelle question répond le groupe entre crochets ?', 'où ?', sauf(Q7, 'où ?'), 'Ils se retrouvent où ? devant la fontaine. Ce groupe dit le lieu : c\'est un CC de lieu.'),
@@ -168,7 +168,7 @@
   LettresBank.add('gram-8', [
     // Palier 1 : après être, sembler, paraître, devenir, rester, avoir l'air
     A('g8-mys-101', 1, T, 'Dans « Rempli de vieux livres, le coffre est [lourd] », quelle est la fonction du mot entre crochets ?', ATT, sauf(F8, ATT), 'Le verbe « est » relie le coffre et « lourd » : coffre = lourd. Le mot dit comment est le sujet : c\'est un attribut.'),
-    A('g8-mys-102', 1, T, 'Dans « Le détective semble [content] de sa découverte », quelle est la fonction du mot entre crochets ?', ATT, sauf(F8, ATT), 'Après « semble », le mot dit comment est le détective : détective = content. C\'est un attribut du sujet.'),
+    A('g8-mys-102', 1, T, 'Dans « Le jeune Rouletabille semble [content] de sa découverte », quelle est la fonction du mot entre crochets ?', ATT, sauf(F8, ATT), 'Après « semble », le mot dit comment est Rouletabille : Rouletabille = content. C\'est un attribut du sujet.'),
     A('g8-mys-103', 1, T, 'Dans « Avec ce nouvel indice, l\'énigme paraît [facile] », quelle est la fonction du mot entre crochets ?', ATT, sauf(F8, ATT), 'Après « paraît », le mot dit comment est l\'énigme : énigme = facile. C\'est un attribut du sujet.'),
     A('g8-mys-104', 1, T, 'Dans « Après trois enquêtes réussies, ma sœur devient [cheffe] du club », quelle est la fonction du mot entre crochets ?', ATT, sauf(F8, ATT), 'Avec « devient », on peut mettre = : ma sœur = cheffe du club. C\'est la même personne : c\'est un attribut.'),
     A('g8-mys-105', 1, T, 'Dans « Depuis ce matin, la porte de la cave reste [ouverte] », quelle est la fonction du mot entre crochets ?', ATT, sauf(F8, ATT), '« rester » est un verbe d\'état : porte = ouverte. Le mot s\'accorde avec « la porte » : c\'est un attribut.'),

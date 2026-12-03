@@ -34,7 +34,7 @@
     P('a1-myt-302', 3, T, 'Héraclès accomplit douze', 'travail', 'travaux', 'pour le roi Eurysthée.', 'Après « douze », le nom est au pluriel : « travail » fait partie des mots en -ail qui font -aux, des travaux.'),
     P('a1-myt-303', 3, T, 'Le bouclier d\'Achille est décoré de mille', 'détail', 'détails', 'gravés par Héphaïstos.', 'Après « mille », le nom est au pluriel : « détail » prend simplement un s, comme la plupart des mots en -ail.'),
     P('a1-myt-304', 3, T, 'Le dragon Fafnir garde un trésor plein de', 'bijou', 'bijoux', 'en or.', 'Il y a plusieurs bijoux dans le trésor : « bijou » est l\'un des sept mots en -ou qui prennent un x.'),
-    P('a1-myt-305', 3, T, 'La nuit, les', 'hibou', 'hiboux', 'chassent en silence dans la forêt.', 'Après « les », le nom est au pluriel : « hibou » est l\'un des sept mots en -ou qui prennent un x.'),
+    P('a1-myt-305', 3, T, 'La nuit, les', 'hibou', 'hiboux', 'chassent en silence dans la jungle de Mowgli.', 'Après « les », le nom est au pluriel : « hibou » est l\'un des sept mots en -ou qui prennent un x.'),
     P('a1-myt-306', 3, T, 'Deucalion et Pyrrha lancent des', 'caillou', 'cailloux', 'derrière eux pour faire naître un nouveau peuple.', 'Le petit mot « des » annonce le pluriel : « caillou » est l\'un des sept mots en -ou qui prennent un x.'),
     P('a1-myt-307', 3, T, 'Dans les légendes aborigènes, un grand serpent creuse des', 'trou', 'trous', 'où naissent les rivières.', 'Après « des », le nom est au pluriel : « trou » ne fait pas partie des sept mots en -ou avec x, il prend un s.'),
     P('a1-myt-308', 3, T, 'Devant les temples égyptiens, des allées de', 'sphinx', 'sphinx', 'accueillent les visiteurs.', 'Il y a plusieurs sphinx, mais le nom finit déjà par x : il ne change pas au pluriel.'),
@@ -102,7 +102,7 @@
 
   LettresBank.add('acc-3', [
     // Palier 1 (QCM) : sujet juste devant le verbe
-    V('a3-myt-101', 1, T, 'Les Muses', 'chanter', 'chantent', 'pour les dieux de l\'Olympe.', '« Les Muses » est au pluriel (elles) : le verbe prend -ent, elles chantent.', ['chante', 'chantes', 'chanter']),
+    V('a3-myt-101', 1, T, 'Les conteurs finlandais', 'chanter', 'chantent', 'les vers du Kalevala.', '« Les conteurs finlandais » est au pluriel (ils) : le verbe prend -ent, ils chantent.', ['chante', 'chantes', 'chanter']),
     V('a3-myt-102', 1, T, 'Hermès', 'porter', 'porte', 'les messages des dieux.', 'Le sujet « Hermès » est au singulier (il) : le verbe finit par -e, il porte.', ['portes', 'portent', 'porter']),
     V('a3-myt-103', 1, T, 'Tu', 'trouver', 'trouves', 'la sortie du labyrinthe grâce au fil d\'Ariane.', 'Le sujet est « tu » : le verbe prend un s à la fin, tu trouves.', ['trouve', 'trouvent', 'trouver']),
     V('a3-myt-104', 1, T, 'Nous', 'admirer', 'admirons', 'les hiéroglyphes du temple de Karnak.', 'Le sujet est « nous » : le verbe se termine par -ons, nous admirons.', ['admirer', 'admirez', 'admirent']),

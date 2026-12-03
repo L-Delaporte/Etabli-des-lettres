@@ -9,7 +9,7 @@
   LettresBank.add('homo-1', [
     // Palier 1 : QCM a / à / as / ah
     A('h1-ani-101', 1, T, 'La chouette', 'a', 'ouvert ses grands yeux ronds.'),
-    A('h1-ani-102', 1, T, 'Le castor', 'a', 'construit un barrage sur la rivière.'),
+    A('h1-ani-102', 1, T, 'Renart', 'a', 'joué un bon tour à Ysengrin le loup.'),
     A('h1-ani-103', 1, T, 'Notre jument', 'a', 'donné naissance à un joli poulain.'),
     A('h1-ani-104', 1, T, 'Les cigognes reviennent', 'à', 'leur nid au printemps.'),
     A('h1-ani-105', 1, T, 'Le hérisson hiberne', 'à', 'l\'abri sous un tas de feuilles.'),
@@ -59,7 +59,7 @@
     S('h2-ani-103', 1, T, 'Le cochon prend', 'son', 'bain de boue.'),
     S('h2-ani-104', 1, T, 'Le chat lèche', 'son', 'pelage avec soin.'),
     O('h2-ani-105', 1, T, 'Les marmottes', 'ont', 'creusé un long tunnel.'),
-    O('h2-ani-106', 1, T, 'Les zèbres', 'ont', 'des rayures toutes différentes.'),
+    O('h2-ani-106', 1, T, 'Les loups', 'ont', 'adopté Mowgli, le petit d\'homme.'),
     O('h2-ani-107', 1, T, 'En forêt,', 'on', 'peut observer des traces de chevreuil.'),
     O('h2-ani-108', 1, T, '', 'On', 'dit que les éléphants ont une excellente mémoire.'),
     S('h2-ani-109', 1, T, 'Les fourmis', 'sont', 'très organisées dans leur fourmilière.'),
@@ -105,7 +105,7 @@
     U('h3-ani-103', 1, T, 'Voici la grotte', 'où', 'dorment les chauves-souris.'),
     U('h3-ani-104', 1, T, 'La mésange mange des graines', 'ou', 'de petits insectes.'),
     C('h3-ani-105', 1, T, 'Le chat', 'se', 'lèche les pattes après le repas.'),
-    C('h3-ani-106', 1, T, 'Les lézards', 'se', 'réchauffent au soleil sur les pierres.'),
+    C('h3-ani-106', 1, T, 'Winnie et Porcinet', 'se', 'promènent dans la Forêt des Cent Acres.'),
     C('h3-ani-107', 1, T, '', 'Ce', 'petit renard roux a l\'air très curieux.'),
     C('h3-ani-108', 1, T, 'Regarde', 'ce', 'papillon aux ailes bleues !'),
     U('h3-ani-109', 1, T, '', 'Où', 'se cache le hérisson pendant la journée ?'),

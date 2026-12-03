@@ -20,9 +20,9 @@
     P('c1-inv-110', 1, T, 'Ce matin, dans la cour, tu', 'tester', 'testes', 'ton prototype de fusée à eau.', 'Avec « tu », un verbe en -er au présent se termine par -es, même si on ne l\'entend pas : tu testes.', ['teste', 'testent', 'testez']),
 
     // Palier 2 : saisie, verbes en -er et verbes comme « finir »
-    P('c1-inv-201', 2, T, 'Chaque vendredi, l\'inventeur', 'finir', 'finit', 'une maquette en bois, et il la montre au club.', '« Il la montre », au présent, montre le présent. Comme « finir », avec « il », on écrit -it : il finit.'),
+    P('c1-inv-201', 2, T, 'Chaque vendredi, un admirateur du Gun-Club', 'finir', 'finit', 'une maquette de canon, et il la montre à ses amis.', '« Il la montre », au présent, montre le présent. Comme « finir », avec « il », on écrit -it : il finit.'),
     P('c1-inv-202', 2, T, 'Regarde : grâce à ce petit moteur, nous', 'réussir', 'réussissons', 'à faire rouler la voiture.', '« Regarde » montre que l\'action se passe maintenant. « Réussir » est comme « finir » : nous réussissons.'),
-    P('c1-inv-203', 2, T, 'En ce moment, les ampoules du laboratoire', 'éclairer', 'éclairent', 'la salle de travail.', '« En ce moment » indique le présent. Avec « les ampoules » (elles), le verbe en -er prend -ent.'),
+    P('c1-inv-203', 2, T, 'En ce moment, les lampes électriques du Nautilus', 'éclairer', 'éclairent', 'le grand salon.', '« En ce moment » indique le présent. Avec « les lampes » (elles), le verbe en -er prend -ent.'),
     P('c1-inv-204', 2, T, 'Avec beaucoup de soin, vous', 'assembler', 'assemblez', 'les pièces du robot pendant que je lis le plan.', '« Pendant que je lis » est au présent. Avec « vous », un verbe en -er prend -ez : vous assemblez.'),
     P('c1-inv-205', 2, T, 'Regarde : sous la loupe du chercheur, les grains de sable', 'grossir', 'grossissent', 'comme par magie.', '« Regarde » montre que ça se passe maintenant. « Grossir » est comme « finir » : avec un sujet pluriel, -issent.'),
     P('c1-inv-206', 2, T, 'Le soir, j\'', 'allumer', 'allume', 'une lampe solaire, et elle brille longtemps.', '« Elle brille », au présent, montre le présent. Avec « je » (j\'), un verbe en -er se termine par -e.'),
@@ -159,7 +159,7 @@
   LettresBank.add('conj-4', [
     // Palier 1 : QCM, les quatre formes
     E('c4-inv-101', 1, T, 'Demain, Léa va', 'programmer', 'programmer', 'son robot pour qu\'il danse.', 'Après le verbe « aller », le second verbe reste à l\'infinitif : remplace par « vendre », c\'est -er.', ['programmé', 'programmait', 'programmez']),
-    E('c4-inv-102', 1, T, 'Hier soir, l\'inventeur a', 'terminer', 'terminé', 'son prototype.', 'Après « a » (verbe avoir), on met le participe passé : remplace par « vendu », c\'est -é.', ['terminer', 'terminait', 'terminez']),
+    E('c4-inv-102', 1, T, 'Hier soir, Cyrus Smith a', 'terminer', 'terminé', 'son four à briques.', 'Après « a » (verbe avoir), on met le participe passé : remplace par « vendu », c\'est -é.', ['terminer', 'terminait', 'terminez']),
     E('c4-inv-103', 1, T, 'Autrefois, mon grand-père', 'réparer', 'réparait', 'les radios du village.', '« Autrefois » indique une habitude passée : imparfait. Remplace par « vendait » : c\'est -ait.', ['réparer', 'réparé', 'réparez']),
     E('c4-inv-104', 1, T, 'Vous', 'visser', 'vissez', 'les roues sur le châssis du robot.', 'Le sujet est « vous » : au présent, le verbe prend -ez. Remplace par « vous prenez » pour vérifier.', ['visser', 'vissé', 'vissait']),
     E('c4-inv-105', 1, T, 'Il faut appuyer ici pour', 'allumer', 'allumer', 'la machine.', 'Après la préposition « pour », le verbe reste à l\'infinitif : remplace par « vendre », c\'est -er.', ['allumé', 'allumait', 'allumez']),

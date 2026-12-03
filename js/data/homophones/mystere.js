@@ -9,7 +9,7 @@
   LettresBank.add('homo-1', [
     // Palier 1 : QCM a / à / as / ah
     A('h1-mys-101', 1, T, 'Lina', 'a', 'repéré une empreinte de botte près de la fenêtre.'),
-    A('h1-mys-102', 1, T, 'L\'inspecteur Martin', 'a', 'rangé sa loupe dans un étui en cuir.'),
+    A('h1-mys-102', 1, T, 'Sherlock Holmes', 'a', 'rangé sa loupe dans son bureau de Baker Street.'),
     A('h1-mys-103', 1, T, 'Ce vieux coffre', 'a', 'une serrure en forme de lune.'),
     A('h1-mys-104', 1, T, 'Le message secret était caché', 'à', 'l\'intérieur d\'une horloge.'),
     A('h1-mys-105', 1, T, 'Les jeunes enquêteurs ont rendez-vous', 'à', 'dix heures devant la bibliothèque.'),
@@ -56,7 +56,7 @@
     // Palier 1 : QCM son / sont / on / ont
     S('h2-mys-101', 1, T, 'Les empreintes', 'sont', 'encore fraîches dans la boue.'),
     S('h2-mys-102', 1, T, 'Le magicien cherche', 'son', 'lapin, qui s\'est caché dans une valise.'),
-    O('h2-mys-103', 1, T, 'Les jumeaux', 'ont', 'découvert un tunnel sous la cabane.'),
+    O('h2-mys-103', 1, T, 'Dans Émile et les Détectives, des enfants', 'ont', 'pris en chasse un voleur.'),
     O('h2-mys-104', 1, T, 'Dans ce manoir,', 'on', 'raconte qu\'une pièce secrète existe.'),
     S('h2-mys-105', 1, T, 'Ces vieux parchemins', 'sont', 'couverts de symboles étranges.'),
     O('h2-mys-106', 1, T, 'Les détectives', 'ont', 'interrogé le jardinier.'),
@@ -102,7 +102,7 @@
     // Palier 1 : QCM ou / où / ce / se
     U('h3-mys-101', 1, T, 'Préfères-tu les énigmes', 'ou', 'les codes secrets ?'),
     U('h3-mys-102', 1, T, 'Personne ne sait', 'où', 'le pirate a enterré son coffre.'),
-    C('h3-mys-103', 1, T, 'Le détective', 'se', 'penche sur la serrure.'),
+    C('h3-mys-103', 1, T, 'Rouletabille', 'se', 'penche sur l\'énigme.'),
     C('h3-mys-104', 1, T, '', 'Ce', 'vieux grimoire contient une recette de potion pour rire.'),
     U('h3-mys-105', 1, T, 'La clé est-elle dans le tiroir', 'ou', 'sous le tapis ?'),
     U('h3-mys-106', 1, T, 'Voici la cabane', 'où', 'notre club se réunit chaque mercredi.'),

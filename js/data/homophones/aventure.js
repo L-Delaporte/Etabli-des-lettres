@@ -10,7 +10,7 @@
     // Palier 1 : QCM a / à / as / ah
     A('h1-ave-101', 1, T, 'La guide', 'a', 'repéré des traces de pas dans le sable.'),
     A('h1-ave-102', 1, T, 'Notre équipe', 'a', 'installé le campement au bord du lac.'),
-    A('h1-ave-103', 1, T, 'Mon cousin', 'a', 'dessiné une carte de l\'île.'),
+    A('h1-ave-103', 1, T, 'Jim Hawkins', 'a', 'trouvé la carte d\'une île au trésor.'),
     A('h1-ave-104', 1, T, 'Les randonneurs arrivent', 'à', 'la cabane avant le coucher du soleil.'),
     A('h1-ave-105', 1, T, 'Nous descendons la rivière', 'à', 'bord d\'un petit radeau.'),
     A('h1-ave-106', 1, T, 'La grotte se trouve', 'à', 'deux heures de marche du village.'),
@@ -58,7 +58,7 @@
     S('h2-ave-105', 1, T, 'Ces cartes anciennes', 'sont', 'pleines de symboles mystérieux.'),
     O('h2-ave-106', 1, T, 'Dans la forêt,', 'on', 'entend chanter mille oiseaux.'),
     O('h2-ave-107', 1, T, '', 'On', 'allume une lanterne pour explorer la grotte.'),
-    O('h2-ave-108', 1, T, 'Les explorateurs', 'ont', 'traversé le désert à dos de chameau.'),
+    O('h2-ave-108', 1, T, 'Tom Sawyer et Huckleberry Finn', 'ont', 'joué aux pirates.'),
     O('h2-ave-109', 1, T, 'Mes parents', 'ont', 'loué un canoë pour la journée.'),
     // Palier 2 : saisie son / sont
     S('h2-ave-201', 2, T, 'Avant chaque randonnée, le jeune guide remplit', 'son', 'sac à dos de provisions.'),
@@ -102,7 +102,7 @@
     C('h3-ave-106', 1, T, '', 'Ce', 'matin, nous partons explorer la grotte.'),
     C('h3-ave-107', 1, T, 'Regarde', 'ce', 'drôle de rocher en forme de tortue !'),
     C('h3-ave-108', 1, T, 'Le soir, les randonneurs', 'se', 'réchauffent autour du feu.'),
-    C('h3-ave-109', 1, T, 'Le petit groupe', 'se', 'faufile entre les lianes.'),
+    C('h3-ave-109', 1, T, 'Le hobbit Bilbon', 'se', 'met en route avec treize nains.'),
     C('h3-ave-110', 1, T, 'Nous adorons', 'ce', 'campement au bord de la rivière.'),
     // Palier 2 : saisie ou / où
     U('h3-ave-201', 2, T, 'Tu préfères dormir sous la tente', 'ou', 'dans la cabane ?'),

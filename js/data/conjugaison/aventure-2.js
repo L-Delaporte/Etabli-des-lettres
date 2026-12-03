@@ -19,7 +19,7 @@
     C('c5-ave-109', 1, T, 'L\'été dernier, mon oncle a', 'explorer', 'exploré', 'une grotte pleine de stalactites.', '« L\'été dernier » et « a » forment le passé composé. Pour un verbe en -er, le participe finit par -é : exploré.', ['explorer', 'explorait', 'explorez']),
     C('c5-ave-110', 1, T, 'Ce soir-là, nous avons', 'bâtir', 'bâti', 'une cabane près du campement.', 'Après « nous avons », c\'est le participe passé. « Bâtir » fait comme « finir » : au féminin « bâtie », donc bâti.', ['bâtis', 'bâtit', 'bâtir']),
     // Palier 2 : saisie, participes en -é, -i et -u
-    C('c5-ave-201', 2, T, 'Hier, l\'exploratrice a', 'apercevoir', 'aperçu', 'un toucan au sommet d\'un arbre.', 'Après « a », le participe passé. « Apercevoir » donne un participe en -u, avec une cédille sous le c : aperçu.'),
+    C('c5-ave-201', 2, T, 'Dans Le Robinson suisse, la mère a', 'apercevoir', 'aperçu', 'un arbre géant pour la maison.', 'Après « a », le participe passé. « Apercevoir » donne un participe en -u, avec une cédille sous le c : aperçu.'),
     C('c5-ave-202', 2, T, 'Ce matin, nous avons', 'boire', 'bu', 'l\'eau claire d\'une source de montagne.', '« Ce matin » et « avons » forment le passé composé. Le participe passé de « boire » est très court : bu.'),
     C('c5-ave-203', 2, T, 'Pendant l\'expédition, tu as', 'lire', 'lu', 'le carnet de bord du capitaine.', 'Après l\'auxiliaire « as », on écrit le participe passé. Celui de « lire » finit par -u : lu.'),
     C('c5-ave-204', 2, T, 'Hier soir, les campeurs ont', 'entendre', 'entendu', 'le chant des grenouilles près du lac.', '« Hier soir » et « ont » annoncent le passé composé. Les verbes en -dre comme « entendre » font -u : entendu.'),
@@ -56,7 +56,7 @@
   LettresBank.add('conj-6', [
     // Palier 1 : QCM, verbes en -er après « si + imparfait »
     D('c6-ave-101', 1, T, 'Si nous avions un radeau, nous', 'traverser', 'traverserions', 'le lac en une heure.', '« Si nous avions » est à l\'imparfait : le verbe suivant est au conditionnel. Avec « nous », -rions.', ['traverserons', 'traversons', 'traverserais']),
-    D('c6-ave-102', 1, T, 'Si j\'avais une carte au trésor, je', 'chercher', 'chercherais', 'le coffre sur l\'île.', '« Si j\'avais » est à l\'imparfait : c\'est imaginé, donc conditionnel. Avec « je », la terminaison est -rais.', ['chercherai', 'cherche', 'chercherait']),
+    D('c6-ave-102', 1, T, 'Si j\'avais la carte de Jim Hawkins, je', 'chercher', 'chercherais', 'le trésor sur l\'île.', '« Si j\'avais » est à l\'imparfait : c\'est imaginé, donc conditionnel. Avec « je », la terminaison est -rais.', ['chercherai', 'cherche', 'chercherait']),
     D('c6-ave-103', 1, T, 'Si tu trouvais une grotte, tu', 'explorer', 'explorerais', 'ses galeries avec une lampe.', '« Si tu trouvais » est à l\'imparfait : conditionnel. Avec « tu », infinitif + -ais : explorerais.', ['exploreras', 'explorais', 'explorerait']),
     D('c6-ave-104', 1, T, 'Si les explorateurs avaient une boussole, ils', 'retrouver', 'retrouveraient', 'vite le sentier.', '« Si les explorateurs avaient » : condition à l\'imparfait, donc conditionnel. Avec « ils », -raient.', ['retrouveront', 'retrouvent', 'retrouverait']),
     D('c6-ave-105', 1, T, 'Si vous campiez au bord du lac, vous', 'admirer', 'admireriez', 'les étoiles toute la nuit.', '« Si vous campiez » est à l\'imparfait : le verbe suivant est au conditionnel. Avec « vous », -riez.', ['admirerez', 'admiriez', 'admirerions']),
@@ -151,7 +151,7 @@
     // Palier 1 : QCM, verbes en -er
     S('c8-ave-101', 1, T, 'Soudain, l\'exploratrice', 'trouver', 'trouva', 'une pièce d\'or entre deux racines.', '« Soudain » annonce une action brève : passé simple. Verbe en -er avec « elle » : -a, sans t.', ['trouvat', 'trouvait', 'trouvèrent']),
     S('c8-ave-102', 1, T, 'Tout à coup, les singes', 'sauter', 'sautèrent', 'de branche en branche au-dessus du campement.', '« Tout à coup » annonce une action soudaine : passé simple. Verbe en -er avec « ils » : -èrent.', ['sautaient', 'sauta', 'sautairent']),
-    S('c8-ave-103', 1, T, 'Ce jour-là, le capitaine', 'déplier', 'déplia', 'la vieille carte sur la table.', '« Ce jour-là » situe une action terminée du récit : passé simple. Avec « il », un verbe en -er fait -a.', ['dépliat', 'dépliait', 'déplièrent']),
+    S('c8-ave-103', 1, T, 'Ce jour-là, Gandalf', 'déplier', 'déplia', 'la vieille carte sur la table de Bilbon.', '« Ce jour-là » situe une action terminée du récit : passé simple. Avec « il », un verbe en -er fait -a.', ['dépliat', 'dépliait', 'déplièrent']),
     S('c8-ave-104', 1, T, 'Soudain, les enfants', 'repérer', 'repérèrent', 'une croix tracée sur le rocher.', '« Soudain » : action brève et terminée, passé simple. Avec « ils », un verbe en -er prend -èrent.', ['repéraient', 'repéra', 'repérairent']),
     S('c8-ave-105', 1, T, 'Alors, Lina', 'allumer', 'alluma', 'sa lampe et entra dans la grotte.', '« Entra » est au passé simple : les actions se suivent. Verbe en -er avec « elle » : -a, alluma.', ['allumat', 'allumait', 'allumèrent']),
     S('c8-ave-106', 1, T, 'Ce matin-là, les explorateurs', 'quitter', 'quittèrent', 'le village et marchèrent vers la montagne.', '« Marchèrent » est au passé simple, ce verbe aussi. Avec « ils », un verbe en -er fait -èrent.', ['quittaient', 'quitta', 'quittairent']),

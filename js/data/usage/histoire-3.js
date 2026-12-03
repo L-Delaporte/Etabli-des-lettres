@@ -20,7 +20,7 @@
   LettresBank.add('us-9', [
     // Palier 1 : QCM, -eau des noms masculins, au et o bien connus
     O('u9-his-101', 1, T, 'Les Vikings partent explorer la mer sur un long', 'bat…', 'bateau', 'à voile carrée.', 'Un bateau : nom masculin terminé par le son « o ». Comme château ou gâteau, il prend -eau.', ['bato', 'batau', 'bateaut']),
-    O('u9-his-102', 1, T, 'À Versailles, le courtisan porte un grand', 'chap…', 'chapeau', 'à plumes.', 'Le chapelier fabrique des chapeaux : le e de la famille revient dans -eau.', ['chapo', 'chapau', 'chapot']),
+    O('u9-his-102', 1, T, 'Cyrano de Bergerac salue la foule avec son grand', 'chap…', 'chapeau', 'à plume.', 'Le chapelier fabrique des chapeaux : le e de la famille revient dans -eau.', ['chapo', 'chapau', 'chapot']),
     O('u9-his-103', 1, T, 'Léonard de Vinci observe chaque', 'ois…', 'oiseau', 'pour imaginer une machine volante.', 'Oiseau est masculin et finit par le son « o » : on écrit -eau, comme dans « oiselier ».', ['oisau', 'oiso', 'oiseaut']),
     O('u9-his-104', 1, T, 'Au XIXe siècle, un enfant reçoit une orange en', 'cad…', 'cadeau', 'à Noël.', 'Cadeau, nom masculin, finit par le son « o » écrit -eau, comme bureau ou manteau.', ['cado', 'cadau', 'cadot']),
     O('u9-his-105', 1, T, 'À Lascaux, les peintres utilisent de l\'ocre', 'j…ne', 'jaune', 'et rouge.', 'Dans jaune, le son « o » du milieu s\'écrit au, comme dans « chaud ». Retiens : j-au-ne.', ['jone', 'jeaune', 'jône']),
@@ -69,7 +69,7 @@
 
   LettresBank.add('us-10', [
     // Palier 1 : QCM, un ou une devant le nom
-    L('u10-his-101', 1, T, 'Dans le jardin du monastère, le moine observe une', 'ab…', 'abeille', 'sur une fleur.', 'Devant « une », c\'est la forme longue : abeille, avec -eille. Le e final marque le féminin.', ['abeil', 'abeile', 'abeye']),
+    L('u10-his-101', 1, T, 'Dans La Gloire de mon père, Marcel observe une', 'ab…', 'abeille', 'sur une fleur.', 'Devant « une », c\'est la forme longue : abeille, avec -eille. Le e final marque le féminin.', ['abeil', 'abeile', 'abeye']),
     L('u10-his-102', 1, T, 'Au XIXe siècle, un horloger français invente un', 'rév…', 'réveil', 'réglable.', 'Devant « un », c\'est la forme courte : réveil, avec -eil, sans e final.', ['réveille', 'réveile', 'révei']),
     L('u10-his-103', 1, T, 'À la cour de France, le jeune Mozart a une', 'or…', 'oreille', 'extraordinaire.', 'Devant « une », c\'est la forme longue : oreille, avec -eille, comme abeille.', ['oreil', 'oreile', 'aureille']),
     L('u10-his-104', 1, T, 'À l\'Académie française, chaque membre a son', 'faut…', 'fauteuil', '.', 'Devant « son », un nom masculin : la forme est courte, fauteuil avec -euil, sans e.', ['fauteuille', 'fauteil', 'fauteuile']),
@@ -102,7 +102,7 @@
     L('u10-his-307', 3, T, 'Dans les Andes, les lamas forment le principal', 'bét…', 'bétail', 'des Incas.', 'Le bétail, ce sont les animaux de la ferme. Avec « le », nom masculin : forme courte en -ail.'),
     L('u10-his-308', 3, T, 'Dans le jardin des simples, le moine cultive le', 'fen…', 'fenouil', 'pour soulager les maux de ventre.', 'Avec « le », nom masculin : forme courte en -ouil, sans e final. Le fenouil est une plante.'),
     L('u10-his-309', 3, T, 'Dans la ménagerie de Versailles, un oiseau des îles', 'gaz…', 'gazouille', 'pour les promeneurs.', 'Ici, c\'est le verbe gazouiller : l\'oiseau gazouille. Un verbe prend la forme longue, -ouille.'),
-    L('u10-his-310', 3, T, 'Pour l\'Encyclopédie, Diderot demande à d\'Alembert un précieux', 'cons…', 'conseil', 'sur les mathématiques.', 'Le mot « précieux » s\'intercale, mais on dit bien « un conseil » : masculin, forme courte en -eil.'),
+    L('u10-his-310', 3, T, 'Dans Mémoires d\'Hadrien, l\'empereur donne un précieux', 'cons…', 'conseil', 'au jeune Marc Aurèle.', 'Le mot « précieux » s\'intercale, mais on dit bien « un conseil » : masculin, forme courte en -eil.'),
 
     // Palier 4 : saisie, pièges (-ueil, portefeuille, verbes, adjectif)
     L('u10-his-401', 4, T, 'Dans son salon, Madame Geoffrin réserve aux savants un', 'acc…', 'accueil', 'chaleureux.', 'Piège ! Après c, on écrit -ueil et non -euil, sinon le c se lirait « s » : un accueil.'),

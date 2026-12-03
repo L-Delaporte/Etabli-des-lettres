@@ -33,7 +33,7 @@
     // Palier 2 : saisie, toutes les personnes
     Q('c9-spo-201', 2, T, 'Quand la course de vélo a commencé, nous', B, 'avions', 'déjà mis nos casques.', 'Nous avons mis nos casques avant le départ : plus-que-parfait. « Mettre » prend avoir, à l\'imparfait avec « nous » : avions.'),
     Q('c9-spo-202', 2, T, 'Lorsque je suis arrivé au gymnase, mes amis', B, 'avaient', 'déjà choisi les maillots du tournoi.', '« Lorsque je suis arrivé » : le choix était fait avant, c\'est le plus-que-parfait. « Choisir » prend avoir : ils avaient.'),
-    Q('c9-spo-203', 2, T, 'Dimanche, Paul a reçu une coupe : la veille, il', B, 'avait', 'remporté le tournoi de ping-pong.', '« La veille » : il a gagné avant de recevoir la coupe, c\'est le plus-que-parfait. « Remporter » prend avoir : il avait.'),
+    Q('c9-spo-203', 2, T, 'Dimanche, Paul a reçu une coupe : la veille, déguisé en Robin des Bois, il', B, 'avait', 'remporté le concours de tir à l\'arc.', '« La veille » : il a gagné avant de recevoir la coupe, c\'est le plus-que-parfait. « Remporter » prend avoir : il avait.'),
     Q('c9-spo-204', 2, T, 'Quand vous êtes sortis de l\'eau, vous', B, 'aviez', 'nagé huit longueurs de crawl.', 'Vous avez nagé avant de sortir de l\'eau : plus-que-parfait. « Nager » prend avoir, à l\'imparfait avec « vous » : aviez.'),
     Q('c9-spo-205', 2, T, 'Quand le soleil s\'est couché, les cyclistes', B, 'étaient', 'déjà rentrés de leur longue balade.', '« Déjà » montre que les cyclistes sont rentrés avant le coucher du soleil. « Rentrer » prend être : ils étaient rentrés.'),
     Q('c9-spo-206', 2, T, 'Tu skiais facilement sur la piste rouge, car tu', B, 'avais', 'pris des cours l\'hiver précédent.', '« L\'hiver précédent » : les cours ont eu lieu avant, c\'est le plus-que-parfait. « Prendre » prend avoir : tu avais pris.'),
@@ -82,7 +82,7 @@
 
     // Palier 2 : saisie, verbes courants
     J('c10-spo-201', 2, T, 'Il faut que je', 'finir', 'finisse', 'ma série de pompes avant la pause.', 'Après « il faut que », on emploie le subjonctif. « Finir » prend -iss- : que je finisse, avec -e.'),
-    J('c10-spo-202', 2, T, 'Le professeur de judo veut que tu', 'savoir', 'saches', 'faire une belle roulade.', 'Après « veut que », c\'est le subjonctif. « Savoir » devient « sach- » : que tu saches, avec -es.'),
+    J('c10-spo-202', 2, T, 'Le maître d\'armes veut que tu', 'savoir', 'saches', 'manier l\'épée comme Cyrano.', 'Après « veut que », c\'est le subjonctif. « Savoir » devient « sach- » : que tu saches, avec -es.'),
     J('c10-spo-203', 2, T, 'Pour que les spectateurs', 'pouvoir', 'puissent', 'bien voir le match, on a installé des gradins.', 'Après « pour que », on met le subjonctif. « Pouvoir » devient « puiss- » : qu\'ils puissent, avec -ent.'),
     J('c10-spo-204', 2, T, 'Il faut que l\'équipe', 'être', 'soit', 'au complet pour le tournoi de basket.', 'Après « il faut que », c\'est le subjonctif. « Être » est irrégulier : qu\'elle soit, avec un t.'),
     J('c10-spo-205', 2, T, 'Je veux que mon frère', 'venir', 'vienne', 'nager avec moi à la piscine.', 'Après « je veux que », on emploie le subjonctif. « Venir » fait « vienn- » : qu\'il vienne, avec -e.'),
@@ -183,7 +183,7 @@
     // Palier 2 : saisie
     N('c12-spo-201', 2, T, 'Les nageurs se réchauffent en', 'marcher', 'marchant', 'autour du bassin.', 'Après « en », c\'est un gérondif : le participe présent est invariable et se termine par -ant : en marchant.'),
     P('c12-spo-202', 2, T, 'En ce moment, vous', 'faire', 'faites', 'de grands progrès au judo.', '« En ce moment » indique le présent. « Faire » est irrégulier avec « vous » : vous faites (et non « faisez »).'),
-    I('c12-spo-203', 2, T, 'Autrefois, les skieurs', 'porter', 'portaient', 'de longs skis en bois.', '« Autrefois » indique une habitude passée : c\'est l\'imparfait. Avec « ils », la terminaison est -aient.'),
+    I('c12-spo-203', 2, T, 'Autrefois, Hans Brinker et sa sœur', 'porter', 'portaient', 'des patins en bois.', '« Autrefois » indique une habitude passée : c\'est l\'imparfait. Avec « ils », la terminaison est -aient.'),
     F('c12-spo-204', 2, T, 'Demain, quand tu auras ton vélo, tu', 'rouler', 'rouleras', 'jusqu\'au lac avec nous.', '« Demain » et « quand tu auras » indiquent le futur. On garde l\'infinitif et on ajoute -as : tu rouleras.'),
     C('c12-spo-205', 2, T, 'Ce matin, j\'ai', 'prendre', 'pris', 'le bus pour aller au stade.', 'Après « j\'ai », c\'est le participe passé. Au féminin on dit « prise » : on entend le s, donc pris.'),
     D('c12-spo-206', 2, T, 'Si nous avions une piscine, nous', 'nager', 'nagerions', 'tous les matins.', '« Si nous avions » appelle le conditionnel. On garde l\'infinitif et on ajoute -ions : nous nagerions.'),

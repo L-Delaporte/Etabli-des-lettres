@@ -8,7 +8,7 @@
 
   LettresBank.add('acc-5', [
     // Palier 1 : QCM, sujet simple juste avant « être »
-    E('a5-myt-101', 1, T, 'Selon la légende, Athéna est', 'naître', 'née', 'de la tête de son père Zeus.', 'Le sujet « Athéna » est une déesse, féminin singulier : avec « être », le participe prend un e, née.', ['né', 'nées', 'naître']),
+    E('a5-myt-101', 1, T, 'Selon le Ramayana, Sita est', 'naître', 'née', 'd\'un sillon de la terre.', 'Le sujet « Sita » est une princesse, féminin singulier : avec « être », le participe prend un e, née.', ['né', 'nées', 'naître']),
     E('a5-myt-102', 1, T, 'Le jeune Thésée est', 'arriver', 'arrivé', 'à Athènes pour retrouver son père Égée.', 'Qui est-ce qui est arrivé ? « Le jeune Thésée », masculin singulier : avec « être », le participe reste « arrivé ».', ['arrivée', 'arrivés', 'arriver']),
     E('a5-myt-103', 1, T, 'Au printemps, Perséphone est', 'retourner', 'retournée', 'auprès de sa mère Déméter.', 'Le sujet « Perséphone » est féminin singulier : avec « être », le participe s\'accorde et prend un e, retournée.', ['retourné', 'retournés', 'retourner']),
     E('a5-myt-104', 1, T, 'Les Argonautes sont', 'partir', 'partis', 'chercher la Toison d\'or à bord de l\'Argo.', 'Le sujet « les Argonautes » est masculin pluriel : avec « être », le participe prend un s, partis.', ['parti', 'parties', 'partir']),
@@ -76,7 +76,7 @@
     H('a6-myt-204', 2, T, 'La nymphe Calypso a', 'aider', 'aidé', 'Ulysse à construire un radeau.', 'Elle a aidé qui ? « Ulysse », placé après le verbe : avec « avoir », le participe ne s\'accorde pas avec Calypso.'),
     H('a6-myt-205', 2, T, 'Selon les Égyptiens, le dieu Thot a', 'inventer', 'inventé', 'l\'écriture.', 'Il a inventé quoi ? « l\'écriture », placée après le verbe : avec « avoir », le participe reste « inventé ».'),
     H('a6-myt-206', 2, T, 'Odin a', 'boire', 'bu', 'à la source de Mimir pour devenir très sage.', 'Il n\'y a pas de réponse à « quoi ? » placée avant : avec « avoir », le participe de « boire » reste « bu ».'),
-    H('a6-myt-207', 2, T, 'Bastet, la déesse chatte, a', 'protéger', 'protégé', 'les maisons et les familles d\'Égypte.', 'Elle a protégé quoi ? « les maisons et les familles », placées après : avec « avoir », pas d\'accord.'),
+    H('a6-myt-207', 2, T, 'Guanyin, la déesse de la Miséricorde, a', 'protéger', 'protégé', 'le moine Tripitaka pendant son voyage.', 'Elle a protégé quoi ? « le moine », placé après : avec « avoir », pas d\'accord.'),
     H('a6-myt-208', 2, T, 'Les Égyptiens disent que le dieu Ptah a', 'créer', 'créé', 'le monde par sa parole.', 'Il a créé quoi ? « le monde », placé après le verbe : avec « avoir », le participe reste « créé », avec deux é.'),
     H('a6-myt-209', 2, T, 'Les compagnes d\'Artémis ont', 'courir', 'couru', 'dans les forêts toute la journée.', 'Il n\'y a pas de réponse à « quoi ? », et avec « avoir » on n\'accorde jamais avec le sujet : on écrit « couru ».'),
     H('a6-myt-210', 2, T, 'Persée et Andromède ont', 'avoir', 'eu', 'plusieurs enfants.', 'Ils ont eu quoi ? « plusieurs enfants », placés après le verbe : avec « avoir », le participe reste « eu ».'),

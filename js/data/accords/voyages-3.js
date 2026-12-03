@@ -18,7 +18,7 @@
 
   LettresBank.add('acc-9', [
     // Palier 1 : QCM, « tout » devant un nom, « même » au sens de « pareil » ou « aussi »
-    M('a9-voy-101', 1, T, 'Le train de nuit roule', 'tout', 'toute', 'la nuit vers Vienne.', '« Nuit » est un nom féminin singulier : « tout » placé devant lui s\'accorde et devient « toute ».', ['tout', 'toutes', 'tous']),
+    M('a9-voy-101', 1, T, 'Le train de Phileas Fogg roule', 'tout', 'toute', 'la nuit vers New York.', '« Nuit » est un nom féminin singulier : « tout » placé devant lui s\'accorde et devient « toute ».', ['tout', 'toutes', 'tous']),
     M('a9-voy-102', 1, T, '', 'tout', 'Tous', 'les étés, des milliers de touristes visitent Venise.', '« Étés » est un nom masculin pluriel : « tout » placé devant lui s\'accorde et devient « tous ».', ['Tout', 'Toute', 'Toutes']),
     M('a9-voy-103', 1, T, 'Mes cousins et moi avons les', 'même', 'mêmes', 'valises rouges.', 'Ici, « même » veut dire « pareil » et accompagne « valises », au pluriel : il prend un s, les mêmes valises.', ['même', 'mêmmes', 'mème']),
     M('a9-voy-104', 1, T, '', 'même', 'Même', 'les grands-parents ont adoré la randonnée en montagne.', 'Ici, « même » veut dire « aussi » : placé devant « les grands-parents », il ne change pas, pas de s.', ['Mêmes', 'Mème', 'Mêmme']),
@@ -26,7 +26,7 @@
     M('a9-voy-106', 1, T, 'Le guide connaît', 'tout', 'tous', 'les monuments de Rome.', '« Monuments » est un nom masculin pluriel : « tout » placé devant s\'accorde avec lui et devient « tous ».', ['tout', 'toute', 'toutes']),
     M('a9-voy-107', 1, T, 'Pendant', 'tout', 'tout', 'le voyage, Léo regarde le paysage par la fenêtre.', '« Voyage » est un nom masculin singulier : « tout » placé devant lui reste « tout », sans e ni s.', ['tous', 'toute', 'toutes']),
     M('a9-voy-108', 1, T, 'Au retour, nous prenons le', 'même', 'même', 'avion qu\'à l\'aller.', '« Même » veut dire « pareil » et accompagne « avion », au singulier : il reste « même », sans s.', ['mêmes', 'mème', 'meme']),
-    M('a9-voy-109', 1, T, 'Nous avons voyagé', 'tout', 'toute', 'la journée en car.', '« Journée » est un nom féminin singulier : « tout » placé devant lui s\'accorde et devient « toute ».', ['tout', 'toutes', 'tous']),
+    M('a9-voy-109', 1, T, 'Phileas Fogg a voyagé', 'tout', 'toute', 'la journée en train.', '« Journée » est un nom féminin singulier : « tout » placé devant lui s\'accorde et devient « toute ».', ['tout', 'toutes', 'tous']),
     M('a9-voy-110', 1, T, 'Les deux randonneuses portent les', 'même', 'mêmes', 'chaussures de marche.', '« Même » veut dire « pareil » et accompagne « chaussures », au pluriel : il prend un s, les mêmes chaussures.', ['même', 'mème', 'mêmmes']),
 
     // Palier 2 : saisie, « tout » devant un nom et « même » au sens de « pareil » ou « aussi »
@@ -126,7 +126,7 @@
     K('a11-voy-106', 1, T, 'Dans la grotte, des', 'chauve-souris', 'chauves-souris', 'dorment au plafond.', 'Un adjectif, « chauve », et un nom, « souris », qui finit déjà par s : seul « chauve » change, des chauves-souris.', ['chauve-souris', 'chauves-souri', 'chauve-sourie']),
     K('a11-voy-107', 1, T, 'Sur la place, deux', 'café-restaurant', 'cafés-restaurants', 'accueillent les touristes.', 'Deux noms, « café » et « restaurant » : chacun prend la marque du pluriel, des cafés-restaurants.', ['café-restaurants', 'cafés-restaurant', 'café-restaurant']),
     K('a11-voy-108', 1, T, 'Ce long train possède deux', 'wagon-restaurant', 'wagons-restaurants', 'pour les repas.', 'Deux noms, « wagon » et « restaurant » : chacun prend un s, des wagons-restaurants.', ['wagon-restaurants', 'wagons-restaurant', 'wagon-restaurant']),
-    K('a11-voy-109', 1, T, 'Mes deux', 'grand-père', 'grands-pères', 'adorent les voyages en train.', 'Un adjectif, « grand », et un nom, « père » : les deux prennent un s, des grands-pères.', ['grand-pères', 'grands-père', 'grand-père']),
+    K('a11-voy-109', 1, T, 'Mes deux', 'grand-père', 'grands-pères', 'adorent relire Les Voyages de Gulliver.', 'Un adjectif, « grand », et un nom, « père » : les deux prennent un s, des grands-pères.', ['grand-pères', 'grands-père', 'grand-père']),
     K('a11-voy-110', 1, T, 'Au sommet de la tour, deux', 'longue-vue', 'longues-vues', 'permettent d\'admirer la ville.', 'Un adjectif, « longue », et un nom, « vue » : les deux prennent un s, des longues-vues.', ['longue-vues', 'longues-vue', 'longue-vue']),
 
     // Palier 2 : saisie, nom + nom ou adjectif + nom

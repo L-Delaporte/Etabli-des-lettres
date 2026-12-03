@@ -19,7 +19,7 @@
     M('a9-inv-110', 1, T, 'Ce vieux phonographe à manivelle fonctionne', 'même', 'même', 'sans électricité.', 'Ici, « même » veut dire « aussi » : il est placé devant « sans électricité » et reste invariable.', ['mêmes', 'mème', 'memes']),
 
     // Palier 2 : saisie, tout devant un nom, même « pareil » ou « aussi »
-    M('a9-inv-201', 2, T, 'Dans l\'usine, le bras articulé soude des pièces', 'tout', 'toute', 'la journée.', '« Tout » est devant « la journée », féminin singulier : il prend la marque du féminin, « toute ».'),
+    M('a9-inv-201', 2, T, 'Dans L\'Île mystérieuse, Cyrus Smith fabrique des outils', 'tout', 'toute', 'la journée.', '« Tout » est devant « la journée », féminin singulier : il prend la marque du féminin, « toute ».'),
     M('a9-inv-202', 2, T, 'Le distributeur imprime un ticket pour', 'tout', 'tous', 'les visiteurs du musée.', '« Tout » est devant « les visiteurs », masculin pluriel : il s\'accorde avec ce nom et devient « tous ».'),
     M('a9-inv-203', 2, T, 'Ma grand-mère garde', 'tout', 'toutes', 'les notices de ses machines.', '« Tout » est devant « les notices », féminin pluriel : il s\'accorde avec ce nom et devient « toutes ».'),
     M('a9-inv-204', 2, T, 'Dans l\'atelier de soudure, les deux jumelles portent les', 'même', 'mêmes', 'lunettes de protection.', '« Même » suit « les » et veut dire « pareilles » : il s\'accorde avec « lunettes », au pluriel.'),
@@ -62,7 +62,7 @@
     R('a10-inv-103', 1, T, 'Ce matin, Marie s\'est', 'réveiller', 'réveillée', 'très tôt pour finir sa maquette.', 'Le participe s\'accorde avec le sujet « Marie », féminin singulier : on ajoute un e, réveillée.', ['réveillé', 'réveillés', 'réveiller']),
     R('a10-inv-104', 1, T, 'Les apprentis horlogers se sont', 'installer', 'installés', 'devant leur établi.', 'Le sujet « les apprentis horlogers » est masculin pluriel : le participe prend un s, installés.', ['installé', 'installées', 'installer']),
     R('a10-inv-105', 1, T, 'La fusée à eau s\'est', 'élever', 'élevée', 'à dix mètres de haut.', 'Le participe s\'accorde avec le sujet « la fusée à eau », féminin singulier : on ajoute un e, élevée.', ['élevé', 'élevées', 'élever']),
-    R('a10-inv-106', 1, T, 'Les frères Montgolfier se sont', 'lancer', 'lancés', 'dans la construction d\'un ballon.', 'Le sujet « les frères Montgolfier » est masculin pluriel : le participe prend un s, lancés.', ['lancé', 'lancées', 'lancer']),
+    R('a10-inv-106', 1, T, 'Les membres du Gun-Club se sont', 'lancer', 'lancés', 'dans la construction d\'un canon géant.', 'Le sujet « les membres du Gun-Club » est masculin pluriel : le participe prend un s, lancés.', ['lancé', 'lancées', 'lancer']),
     R('a10-inv-107', 1, T, 'Les lampes de l\'atelier se sont', 'allumer', 'allumées', 'toutes seules.', 'Le participe s\'accorde avec le sujet « les lampes de l\'atelier », féminin pluriel : on ajoute -es.', ['allumé', 'allumés', 'allumer']),
     R('a10-inv-108', 1, T, 'Mon frère s\'est', 'amuser', 'amusé', 'avec son kit d\'électricité.', 'Le sujet « mon frère » est masculin singulier : le participe reste « amusé », sans e ni s.', ['amusée', 'amusés', 'amuser']),
     R('a10-inv-109', 1, T, 'Les visiteuses se sont', 'approcher', 'approchées', 'd\'une copie de la presse de Gutenberg.', 'Le participe s\'accorde avec le sujet « les visiteuses », féminin pluriel : on ajoute -es, approchées.', ['approché', 'approchés', 'approcher']),
@@ -108,7 +108,7 @@
   LettresBank.add('acc-11', [
     // Palier 1 : QCM, noms composés de deux noms ou d'un nom et d'un adjectif
     Z('a11-inv-101', 1, T, 'Le magasin de jouets vend des', 'cerf-volant', 'cerfs-volants', 'en forme de dragon.', '« Cerf » est un nom et « volant » un adjectif : les deux mots prennent la marque du pluriel.', ['cerf-volants', 'cerfs-volant', 'cerf-volant']),
-    Z('a11-inv-102', 1, T, 'Les', 'sous-marin', 'sous-marins', 'modernes plongent à des centaines de mètres.', '« Sous » est un petit mot qui ne change jamais : seul « marin » prend un s, sous-marins.', ['sous-marin', 'sous-marines', 'sou-marins']),
+    Z('a11-inv-102', 1, T, 'Comme le Nautilus, les', 'sous-marin', 'sous-marins', 'plongent à des centaines de mètres.', '« Sous » est un petit mot qui ne change jamais : seul « marin » prend un s, sous-marins.', ['sous-marin', 'sous-marines', 'sou-marins']),
     Z('a11-inv-103', 1, T, 'La banque garde les lingots dans des', 'coffre-fort', 'coffres-forts', 'très solides.', '« Coffre » est un nom et « fort » un adjectif : les deux mots prennent un s, coffres-forts.', ['coffre-forts', 'coffres-fort', 'coffre-fort']),
     Z('a11-inv-104', 1, T, 'Au XIXe siècle, les', 'wagon-lit', 'wagons-lits', 'permettent de dormir dans le train.', '« Wagon » et « lit » sont deux noms : chacun prend la marque du pluriel, wagons-lits.', ['wagon-lits', 'wagons-lit', 'wagon-lit']),
     Z('a11-inv-105', 1, T, 'Le robot cuisinier découpe des', 'chou-fleur', 'choux-fleurs', 'pour la soupe.', '« Chou » et « fleur » sont deux noms : les deux varient, et « chou » prend un x, choux-fleurs.', ['chou-fleurs', 'choux-fleur', 'chou-fleur']),

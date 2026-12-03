@@ -763,3 +763,15 @@ window.LETTRES_LIVRES = [
     };
   });
 })();
+
+// Couvertures Midjourney (décision du 03/12/2026) : toutes les couvertures passent à ce style, uniforme, avec l'auteur
+// et le titre posés par le site. Elles remplacent la vraie couverture ancienne ou l'illustration précédente.
+// Liste tenue par consignes-redaction/integrer_couvertures_mj.py.
+(function () {
+  const MJ = [];
+  window.LETTRES_LIVRES.forEach(function (b) {
+    if (MJ.indexOf(b.id) < 0) return;
+    b.img = 'img/livres/' + b.id;
+    delete b.couv;
+  });
+})();

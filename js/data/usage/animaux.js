@@ -83,7 +83,7 @@
 
     // Palier 3 : saisie, des mots plus longs
     D('u2-ani-301', 3, T, 'La cane', 'a…ompagne', 'accompagne', 'ses canetons jusqu\'à la mare.', 'Au début du mot, ac- double souvent le c : accompagner, comme accrocher et accueillir.'),
-    D('u2-ani-302', 3, T, 'Avec beaucoup de patience, la soigneuse a réussi à', 'a…rivoiser', 'apprivoiser', 'le jeune renard craintif.', 'Au début du mot, ap- double souvent le p : apprivoiser, comme apprendre et apporter.'),
+    D('u2-ani-302', 3, T, 'Avec beaucoup de patience, le Petit Prince va', 'a…rivoiser', 'apprivoiser', 'le renard.', 'Au début du mot, ap- double souvent le p : apprivoiser, comme apprendre et apporter.'),
     D('u2-ani-303', 3, T, 'Le chat est un chasseur de souris très', 'e…icace', 'efficace', '.', 'Au début du mot, ef- double souvent le f : efficace, comme effort et effacer.'),
     D('u2-ani-304', 3, T, 'La', 'sautere…e', 'sauterelle', 'saute d\'un brin d\'herbe à l\'autre.', 'La fin -elle double le l : sauterelle. Les deux l font chanter le e en « è », comme dans « belle ».'),
     D('u2-ani-305', 3, T, 'Au bord du ruisseau, une', 'bergero…e', 'bergeronnette', 'agite sans cesse sa longue queue.', 'Deux indices à combiner : -onne double le n, comme dans « bonne », et -ette double le t. On écrit donc bergeronnette.'),
@@ -108,7 +108,7 @@
 
   LettresBank.add('us-3', [
     // Palier 1 : QCM, é en fin de syllabe, è devant une syllabe muette, ê de la famille
-    A('u3-ani-101', 1, T, 'L\'', 'él…phant', 'éléphant', 'asperge ses petits avec sa trompe.', 'Coupe en syllabes : é-lé-phant. Chaque e finit sa syllabe et se dit « é » : il prend un accent aigu.', ['élephant', 'élèphant', 'élêphant']),
+    A('u3-ani-101', 1, T, 'Mowgli écoute Hathi, le vieil', 'él…phant', 'éléphant', 'de la jungle.', 'Coupe en syllabes : é-lé-phant. Chaque e finit sa syllabe et se dit « é » : il prend un accent aigu.', ['élephant', 'élèphant', 'élêphant']),
     A('u3-ani-102', 1, T, 'Cette petite', 'b…te', 'bête', 'à six pattes est une fourmi.', 'Pense à « bestiole », une petite bête : le s ancien revient. Il est remplacé par l\'accent circonflexe.', ['bete', 'bète', 'béte']),
     A('u3-ani-103', 1, T, 'Le', 'z…bre', 'zèbre', 'a des rayures noires et blanches.', 'Coupe en syllabes : zè-bre. La syllabe d\'après a un e muet, donc on met un accent grave, comme pè-re.', ['zébre', 'zebre', 'zêbre']),
     A('u3-ani-104', 1, T, 'Le', 'h…risson', 'hérisson', 'se roule en boule dans les feuilles.', 'Coupe en syllabes : hé-ris-son. Le e finit sa syllabe et se dit « é » : il prend un accent aigu.', ['herisson', 'hèrisson', 'hêrisson']),
@@ -158,7 +158,7 @@
 
   LettresBank.add('us-4', [
     // Palier 1 : QCM, m devant b et p
-    B('u4-ani-101', 1, T, 'Le lion se repose à l\'', 'o…bre', 'ombre', 'd\'un grand arbre.', 'Regarde la lettre qui suit : c\'est un b. Devant b, on écrit m au lieu de n : une ombre.', ['onbre', 'hombre', 'ombbre']),
+    B('u4-ani-101', 1, T, 'Ysengrin le loup se repose à l\'', 'o…bre', 'ombre', 'd\'un grand arbre.', 'Regarde la lettre qui suit : c\'est un b. Devant b, on écrit m au lieu de n : une ombre.', ['onbre', 'hombre', 'ombbre']),
     B('u4-ani-102', 1, T, 'Le gorille tape sur sa poitrine comme sur un', 'ta…bour', 'tambour', '.', 'Après le « an », il y a un b. Devant b, on écrit m : un tambour, comme une jambe.', ['tanbour', 'tembour', 'tamboure']),
     B('u4-ani-103', 1, T, 'Les moutons broutent l\'herbe du', 'cha…p', 'champ', 'voisin.', 'Le mot finit par un p muet. Devant ce p, on écrit m au lieu de n : un champ, comme une lampe.', ['chanp', 'chemp', 'champt']),
     B('u4-ani-104', 1, T, 'L\'éléphant aspire l\'eau avec sa', 'tro…pe', 'trompe', '.', 'Regarde la lettre qui suit : c\'est un p. Devant p, on écrit m au lieu de n : une trompe.', ['tronpe', 'trompre', 'tromppe']),

@@ -9,7 +9,7 @@
   LettresBank.add('homo-1', [
     // Palier 1 : QCM a / à / as / ah
     A('h1-oce-101', 1, T, 'La tortue de mer', 'a', 'pondu ses œufs dans le sable chaud.'),
-    A('h1-oce-102', 1, T, 'La pieuvre', 'a', 'huit bras couverts de ventouses.'),
+    A('h1-oce-102', 1, T, 'Le Nautilus', 'a', 'de grands hublots sur la mer.'),
     A('h1-oce-103', 1, T, 'Ce matin, la marée', 'a', 'laissé de jolis coquillages sur la plage.'),
     A('h1-oce-104', 1, T, 'Nous pique-niquons', 'à', 'l\'ombre du phare.'),
     A('h1-oce-105', 1, T, 'Le voilier rentre', 'à', 'son port d\'attache.'),
@@ -56,7 +56,7 @@
     O('h2-oce-103', 1, T, 'Les baleines', 'ont', 'parcouru des milliers de kilomètres.'),
     O('h2-oce-104', 1, T, '', 'On', 'entend le bruit des vagues depuis la chambre.'),
     S('h2-oce-105', 1, T, 'La mouette protège', 'son', 'nid en haut de la falaise.'),
-    O('h2-oce-106', 1, T, 'Les enfants', 'ont', 'cherché des crabes sous les rochers.'),
+    O('h2-oce-106', 1, T, 'Les enfants', 'ont', 'lu La Petite Fille de la mer sur la plage.'),
     S('h2-oce-107', 1, T, 'Les vagues', 'sont', 'parfaites pour le surf ce matin.'),
     O('h2-oce-108', 1, T, 'Quand la mer se retire,', 'on', 'peut ramasser des coques.'),
     S('h2-oce-109', 1, T, 'Les pieuvres', 'sont', 'capables de changer de couleur.'),
@@ -100,7 +100,7 @@
     C('h3-oce-104', 1, T, 'La pieuvre', 'se', 'faufile entre les rochers.'),
     U('h3-oce-105', 1, T, 'On ira à la plage demain', 'ou', 'dimanche.'),
     U('h3-oce-106', 1, T, 'Sais-tu', 'où', 'vivent les hippocampes ?'),
-    C('h3-oce-107', 1, T, 'Les phoques', 'se', 'reposent sur les rochers au soleil.'),
+    C('h3-oce-107', 1, T, 'Robinson Crusoé', 'se', 'retrouve seul sur une île.'),
     C('h3-oce-108', 1, T, 'Regarde', 'ce', 'voilier aux voiles rouges !'),
     C('h3-oce-109', 1, T, 'Le soleil', 'se', 'couche sur l\'océan.'),
     C('h3-oce-110', 1, T, 'Les dauphins ont joué près du bateau', 'ce', 'matin.'),

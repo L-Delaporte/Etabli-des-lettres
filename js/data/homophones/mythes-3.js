@@ -73,7 +73,7 @@
     MM('h10-myt-103', 1, T, 'Thor est très fort,', 'mais', 'il aime aussi les grands festins.', 'On peut dire « Thor est très fort, pourtant il aime aussi les festins » : on écrit « mais ».'),
     MM('h10-myt-104', 1, T, 'Pégase ressemble à un cheval,', 'mais', 'il a de grandes ailes blanches.', 'On peut dire « pourtant il a de grandes ailes » : le mot oppose deux idées. On écrit « mais ».'),
     MM('h10-myt-105', 1, T, 'Les Égyptiens vivaient près du désert,', 'mais', 'le Nil leur offrait une terre fertile.', 'On peut dire « pourtant le Nil leur offrait une terre fertile » : ça marche, c\'est donc « mais ».'),
-    MM('h10-myt-106', 1, T, 'Pour voyager, Hermès', 'met', 'son casque ailé et ses sandales.', 'On peut dire « Hermès mettait son casque » : c\'est le verbe mettre avec « il », donc « met ».'),
+    MM('h10-myt-106', 1, T, 'Avant de quitter la Comté, Frodon', 'met', 'son sac de voyage sur le dos.', 'On peut dire « Frodon mettait son sac » : c\'est le verbe mettre avec « il », donc « met ».'),
     MM('h10-myt-107', 1, T, 'La jeune déesse Hébé', 'met', 'du nectar dans la coupe de chaque dieu.', 'On peut dire « Hébé mettait du nectar » : c\'est le verbe mettre avec « elle », on écrit « met ».'),
     MM('h10-myt-108', 1, T, 'Pour jouer Athéna au théâtre, je', 'mets', 'un casque et je prends une chouette en peluche.', 'On peut dire « je mettais un casque » : c\'est le verbe mettre avec « je », donc « mets ».'),
     MM('h10-myt-109', 1, T, 'Je range', 'mes', 'livres sur les dieux grecs.', 'Ce sont les miens : au singulier, on dirait « mon livre ». Devant un nom pluriel, on écrit « mes ».'),
@@ -175,7 +175,7 @@
     XU('h12-myt-105', 1, T, 'Le mont Olympe est l\'endroit', 'où', 'vivent les dieux grecs.', '« Ou bien vivent les dieux » ne veut rien dire : le mot indique un lieu. On écrit « où », avec un accent.'),
     XC('h12-myt-106', 1, T, 'Le chat de la déesse Bastet', 'se', 'lave avec sa patte.', 'Avec « je », on dirait « je me lave » : c\'est le verbe « se laver », donc « se ».'),
     XR('h12-myt-107', 1, T, 'Les Muses accordent', 'leurs', 'lyres avant de chanter.', 'Le nom « lyres » est au pluriel, et le mot est devant un nom, pas un verbe : on écrit « leurs », avec un s.'),
-    XPP('h12-myt-108', 1, T, 'Le dieu Horus', 'peut', 'voler comme un faucon.', 'On peut dire « Horus pouvait voler » : c\'est le verbe pouvoir, donc « peut ».'),
+    XPP('h12-myt-108', 1, T, 'Le dieu-singe Hanuman', 'peut', 'faire des bonds immenses.', 'On peut dire « Hanuman pouvait faire des bonds » : c\'est le verbe pouvoir, donc « peut ».'),
     XL('h12-myt-109', 1, T, 'Le cheval Pégase est', 'là', ', tout en haut du ciel !', 'Le mot indique un lieu : on pourrait dire « Pégase est ici, en haut du ciel ». On écrit « là », avec un accent.'),
     XTT('h12-myt-110', 1, T, 'Les nymphes connaissent', 'toutes', 'les plantes de la forêt.', '« Les plantes » est un nom féminin pluriel : on écrit « toutes les plantes », avec -es.'),
 

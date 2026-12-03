@@ -70,12 +70,12 @@
     // Palier 1 : QCM mes / mais / met / mets
     MM('h10-his-101', 1, T, 'Je colle', 'mes', 'photos du château de Chambord dans mon cahier.', '« Mes » veut dire « les miennes » : au singulier, on dirait « ma photo », comme « mon cahier ». On écrit « mes ».'),
     MM('h10-his-102', 1, T, 'Pour l\'exposé, je peins', 'mes', 'propres cerfs-volants chinois.', 'Ce sont les miens : au singulier, on dirait « mon propre cerf-volant ». Devant un nom pluriel, on écrit « mes ».'),
-    MM('h10-his-103', 1, T, 'Le château fort est solide,', 'mais', 'ses fenêtres sont étroites.', 'On peut dire « le château est solide, pourtant ses fenêtres sont étroites » : on écrit « mais ».'),
+    MM('h10-his-103', 1, T, 'Dans Mémoires d\'Hadrien, l\'empereur gouverne Rome,', 'mais', 'il aime aussi les arts.', 'On peut dire « il gouverne Rome, pourtant il aime aussi les arts » : on écrit « mais ».'),
     MM('h10-his-104', 1, T, 'La montgolfière ressemble à un gros ballon,', 'mais', 'elle emporte des passagers.', 'On peut dire « pourtant elle emporte des passagers » : le mot oppose deux idées. On écrit « mais ».'),
     MM('h10-his-105', 1, T, 'Les Gaulois écrivaient très peu,', 'mais', 'ils étaient d\'habiles forgerons.', 'On peut dire « pourtant ils étaient d\'habiles forgerons » : ça marche, c\'est donc « mais ».'),
     MM('h10-his-106', 1, T, 'Le soir, le moine', 'met', 'sa plume et son encre de côté.', 'On peut dire « le moine mettait sa plume de côté » : c\'est le verbe mettre avec « il », donc « met ».'),
     MM('h10-his-107', 1, T, 'Le maître verrier', 'met', 'du verre bleu dans son vitrail.', 'On peut dire « le verrier mettait du verre bleu » : c\'est le verbe mettre avec « il », on écrit « met ».'),
-    MM('h10-his-108', 1, T, 'Pour jouer Molière en classe, je', 'mets', 'une perruque et un grand chapeau.', 'On peut dire « je mettais une perruque » : c\'est le verbe mettre avec « je », donc « mets ».'),
+    MM('h10-his-108', 1, T, 'Pour jouer Cyrano en classe, je', 'mets', 'un faux nez et un grand chapeau.', 'On peut dire « je mettais un faux nez » : c\'est le verbe mettre avec « je », donc « mets ».'),
     MM('h10-his-109', 1, T, 'Je range', 'mes', 'livres sur les pyramides des Mayas.', 'Ce sont les miens : au singulier, on dirait « mon livre ». Devant un nom pluriel, on écrit « mes ».'),
     MM('h10-his-110', 1, T, 'Tu', 'mets', 'une couronne dorée sur ton dessin de Charlemagne.', 'On peut dire « tu mettais une couronne » : c\'est le verbe mettre avec « tu », on écrit « mets ».'),
 
@@ -171,7 +171,7 @@
     XA('h12-his-101', 1, T, 'Étienne Montgolfier montre son ballon', 'à', 'Louis XVI.', 'On ne peut pas dire « son ballon avait Louis XVI » : c\'est la petite préposition « à », avec un accent.'),
     XE('h12-his-102', 1, T, 'Le château de Chambord', 'est', 'le plus grand château de la Loire.', 'On peut dire « Chambord était le plus grand château » : c\'est le verbe être, donc « est ».'),
     XS('h12-his-103', 1, T, 'Les vitraux de Chartres', 'sont', 'd\'un bleu célèbre.', 'On peut dire « les vitraux étaient d\'un bleu célèbre » : c\'est le verbe être, donc « sont ».'),
-    XO('h12-his-104', 1, T, 'Les Romains', 'ont', 'construit le pont du Gard.', 'On peut dire « les Romains avaient construit » : c\'est le verbe avoir, donc « ont ».'),
+    XO('h12-his-104', 1, T, 'Athos, Porthos et Aramis', 'ont', 'une devise célèbre.', 'On peut dire « Athos, Porthos et Aramis avaient une devise » : c\'est le verbe avoir, donc « ont ».'),
     XU('h12-his-105', 1, T, 'Lascaux est la grotte', 'où', 'sont peints des chevaux et des cerfs.', '« Ou bien sont peints des chevaux » ne veut rien dire : le mot indique un lieu. On écrit « où », avec un accent.'),
     XC('h12-his-106', 1, T, 'En Grèce, l\'athlète', 'se', 'prépare pour les Jeux olympiques.', 'Avec « je », on dirait « je me prépare » : c\'est le verbe « se préparer », donc « se ».'),
     XR('h12-his-107', 1, T, 'Les moines ouvrent', 'leurs', 'grands livres de chants.', 'Le nom « livres » est au pluriel, et le mot est devant un nom, pas un verbe : on écrit « leurs », avec un s.'),

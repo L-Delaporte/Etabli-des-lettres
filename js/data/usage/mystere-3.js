@@ -19,7 +19,7 @@
 
   LettresBank.add('us-9', [
     // Palier 1 : QCM, -eau des noms masculins, o et au bien connus
-    O('u9-mys-101', 1, T, 'Le détective pose son', 'chap…', 'chapeau', 'sur la table avant de sortir sa loupe.', 'C\'est un nom masculin qui finit par le son « o » : il s\'écrit -eau, comme un bateau ou un oiseau.', ['chapau', 'chapo', 'chapot']),
+    O('u9-mys-101', 1, T, 'Sherlock Holmes pose son', 'chap…', 'chapeau', 'sur la table avant de sortir sa loupe.', 'C\'est un nom masculin qui finit par le son « o » : il s\'écrit -eau, comme un bateau ou un oiseau.', ['chapau', 'chapo', 'chapot']),
     O('u9-mys-102', 1, T, 'La carte au trésor montre un', 'bat…', 'bateau', 'dessiné près d\'une plage.', 'Souviens-toi : -eau finit très souvent les noms masculins. Un bateau s\'écrit comme un chapeau.', ['batau', 'bato', 'batot']),
     O('u9-mys-103', 1, T, 'Deux petites pattes dépassent sous le', 'rid…', 'rideau', ': le chaton est retrouvé !', 'Rideau est un nom masculin qui finit par le son « o » : on écrit -eau, comme pour un cadeau.', ['ridau', 'rido', 'ridot']),
     O('u9-mys-104', 1, T, 'Un souterrain relie le vieux', 'chât…', 'château', 'au jardin du village.', 'Château est un nom masculin : le son « o » de la fin s\'écrit -eau, comme dans « bateau ».', ['châtau', 'châto', 'châtot']),
@@ -120,9 +120,9 @@
   LettresBank.add('us-11', [
     // Palier 1 : QCM, les invariables de la carte
     I('u11-mys-101', 1, T, 'Un bon enquêteur garde', 'toujour…', 'toujours', 'sa loupe dans sa poche.', 'Toujours finit par un s muet. Range-le avec depuis et jamais, les mots invariables en s.', ['toujour', 'toujourt', 'toujourd']),
-    I('u11-mys-102', 1, T, 'Le détective ne quitte', 'jam…', 'jamais', 'son carnet de notes.', 'Jamais finit par -ais, avec un s muet. Range-le avec toujours et depuis : il ne change pas.', ['jamai', 'jamait', 'jamés']),
+    I('u11-mys-102', 1, T, 'Arsène Lupin ne part', 'jam…', 'jamais', 'sans laisser sa carte de visite.', 'Jamais finit par -ais, avec un s muet. Range-le avec toujours et depuis : il ne change pas.', ['jamai', 'jamait', 'jamés']),
     I('u11-mys-103', 1, T, 'Ce coffre contient', 'beauc…', 'beaucoup', 'de vieilles cartes et une seule clé.', 'Beaucoup commence comme « beau » et finit par un p muet, comme trop. Il ne change jamais.', ['beaucou', 'beaucoud', 'beaucout']),
-    I('u11-mys-104', 1, T, 'Les enfants cherchent', 'longtem…', 'longtemps', 'avant de trouver la bonne porte.', 'Longtemps est fait de « long » et de « temps » : il garde le p et le s muets de « temps ».', ['longtemp', 'longtems', 'longtemt']),
+    I('u11-mys-104', 1, T, 'Dans Émile et les Détectives, les enfants suivent', 'longtem…', 'longtemps', 'le voleur.', 'Longtemps est fait de « long » et de « temps » : il garde le p et le s muets de « temps ».', ['longtemp', 'longtems', 'longtemt']),
     I('u11-mys-105', 1, T, 'Le grenier est', 'tr…', 'très', 'sombre : prends ta lampe !', 'Très finit par -ès, avec un accent grave et un s muet. Ce mot invariable ne change jamais.', ['trè', 'trés', 'trèt']),
     I('u11-mys-106', 1, T, 'Le perroquet répète le même mot', 'depui…', 'depuis', 'ce matin : est-ce un indice ?', 'Depuis finit par un s muet, comme « puis », qu\'on voit dedans. Range-le avec toujours et jamais.', ['depui', 'depuit', 'depuie']),
     I('u11-mys-107', 1, T, 'Lis le message, et', 'ensui…', 'ensuite', 'plie-le pour voir le dessin caché.', 'Ensuite finit par -te, comme « suite » : en-suite, ce qui vient après. Il ne change jamais.', ['ensuit', 'ensuitte', 'ensuites']),

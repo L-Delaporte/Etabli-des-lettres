@@ -74,7 +74,7 @@
     A('a2-his-206', 2, T, 'Au XVIIIe siècle, les salons parisiens accueillent des conversations', 'brillant', 'brillantes', 'sur les sciences et les arts.', 'L\'adjectif parle des « conversations » (féminin pluriel) : on ajoute un e et un s, brillantes.'),
     A('a2-his-207', 2, T, 'La statue de la Liberté a pris une couleur', 'vert', 'verte', 'à cause de son cuivre.', 'L\'adjectif de couleur parle d\'« une couleur » (féminin singulier) : on ajoute un e, verte.'),
     A('a2-his-208', 2, T, 'Au Moyen Âge, les foires de Champagne attirent des foules', 'important', 'importantes', 'de marchands et de curieux.', 'L\'adjectif parle des « foules » (féminin pluriel) : on ajoute un e et un s, importantes.'),
-    A('a2-his-209', 2, T, 'Molière écrit des dialogues', 'amusant', 'amusants', 'qui font rire la cour du roi.', 'L\'adjectif parle des « dialogues » (masculin pluriel) : on ajoute un s, amusants.'),
+    A('a2-his-209', 2, T, 'Molière écrit des dialogues', 'amusant', 'amusants', 'pour Monsieur Jourdain.', 'L\'adjectif parle des « dialogues » (masculin pluriel) : on ajoute un s, amusants.'),
     A('a2-his-210', 2, T, 'Versailles possède une galerie aux miroirs', 'étincelant', 'étincelants', 'appelée la galerie des Glaces.', 'L\'adjectif parle des « miroirs » (masculin pluriel), pas de la galerie : on ajoute un s, étincelants.'),
     // Palier 3 (saisie) : féminins et pluriels irréguliers
     A('a2-his-301', 3, T, 'La Sainte-Chapelle est une église', 'merveilleux', 'merveilleuse', 'aux murs presque entièrement faits de vitraux.', 'L\'adjectif parle d\'« une église » (féminin singulier) : -eux devient -euse, merveilleuse.'),
@@ -94,7 +94,7 @@
     A('a2-his-404', 4, T, 'Les falaises que Blériot aperçoit en arrivant près de Douvres sont', 'blanc', 'blanches', 'comme de la craie.', 'L\'adjectif parle des « falaises » (féminin pluriel), loin au début : blanc devient blanche, avec un s.'),
     A('a2-his-405', 4, T, 'Les', 'premier', 'premiers', 'films des frères Lumière sont projetés à Paris en 1895.', 'L\'adjectif est placé avant le nom « films » (masculin pluriel) : il prend un s, premiers.'),
     A('a2-his-406', 4, T, 'Pierre et Marie Curie sont', 'passionné', 'passionnés', 'par la science.', 'Un masculin (Pierre) et un féminin (Marie) ensemble : l\'adjectif va au masculin pluriel, passionnés.'),
-    A('a2-his-407', 4, T, 'Pendant les fêtes de Versailles, le roi et la reine sont', 'entouré', 'entourés', 'de musiciens et de poètes.', 'Un masculin (le roi) et un féminin (la reine) ensemble : l\'adjectif se met au masculin pluriel, entourés.'),
+    A('a2-his-407', 4, T, 'Dans Les Trois Mousquetaires, le roi et la reine sont', 'entouré', 'entourés', 'de mousquetaires et de gardes.', 'Un masculin (le roi) et un féminin (la reine) ensemble : l\'adjectif se met au masculin pluriel, entourés.'),
     A('a2-his-408', 4, T, 'Le Mont-Saint-Michel et la cathédrale de Chartres sont des constructions', 'fabuleux', 'fabuleuses', 'du Moyen Âge.', 'L\'adjectif parle de « constructions » (féminin pluriel), le nom juste devant : -eux devient -euses.'),
     A('a2-his-409', 4, T, 'Du haut de la tour de Pise, les maisons de la ville semblent', 'petit', 'petites', 'comme des jouets.', 'Après « semblent », l\'adjectif parle des « maisons » (féminin pluriel) : on ajoute e et s, petites.'),
     A('a2-his-410', 4, T, 'Les', 'nombreux', 'nombreuses', 'inventions de Léonard de Vinci remplissent ses carnets.', 'L\'adjectif est placé avant le nom « inventions » (féminin pluriel) : -eux devient -euses.')
@@ -122,7 +122,7 @@
     V('a3-his-207', 2, T, 'Les maîtres verriers ont un grand talent : ils', 'assembler', 'assemblent', 'les morceaux de verre des vitraux.', 'Le sujet est « ils », au pluriel : le verbe prend -ent, même si on ne l\'entend pas.'),
     V('a3-his-208', 2, T, 'Les dames de la cour aiment la musique : elles', 'chanter', 'chantent', 'les airs de Lully.', 'Le sujet est « elles », au pluriel : le verbe prend -ent, elles chantent.'),
     V('a3-his-209', 2, T, 'Le savant Louis Pasteur', 'observer', 'observe', 'des cristaux au microscope.', 'Le sujet « le savant Louis Pasteur » est au singulier (il) : le verbe finit par -e, il observe.'),
-    V('a3-his-210', 2, T, 'Les poètes japonais', 'composer', 'composent', 'des poèmes très courts appelés haïkus.', '« Les poètes japonais » est au pluriel (ils) : le verbe prend -ent, ils composent.'),
+    V('a3-his-210', 2, T, 'Comme Bashō, les poètes japonais', 'composer', 'composent', 'des poèmes très courts appelés haïkus.', '« Les poètes japonais » est au pluriel (ils) : le verbe prend -ent, ils composent.'),
     // Palier 3 (saisie) : verbes fréquents des 2e et 3e groupes
     V('a3-his-301', 3, T, 'Chaque printemps, le marchand', 'partir', 'part', 'pour les foires de Champagne.', 'Le sujet « le marchand » est au singulier (il) : « partir » donne « il part », avec un t.'),
     V('a3-his-302', 3, T, 'Vous', 'vouloir', 'voulez', 'visiter Rome et ses fontaines ?', 'Le sujet est « vous » : le verbe « vouloir » se termine par -ez, vous voulez.'),

@@ -8,7 +8,7 @@
 
   LettresBank.add('us-5', [
     // Palier 1 : QCM, s, ss, c ou ç
-    S('u5-his-101', 1, T, 'À Versailles, la cour aime la', 'mu…ique', 'musique', 'et la danse.', 'Entre deux voyelles, un seul s se prononce « z » : la musique, comme une rose.', ['mussique', 'muzique', 'muçique']),
+    S('u5-his-101', 1, T, 'Monsieur Jourdain prend des leçons de', 'mu…ique', 'musique', 'et de danse.', 'Entre deux voyelles, un seul s se prononce « z » : la musique, comme une rose.', ['mussique', 'muzique', 'muçique']),
     S('u5-his-102', 1, T, 'Au temps de Jules Ferry, chaque village a sa', 'cla…e', 'classe', '.', 'Entre deux voyelles, il faut deux s pour entendre « s ». Avec un seul s, on lirait « claze ».', ['clase', 'clace', 'claçe']),
     S('u5-his-103', 1, T, 'Saint Louis est connu pour sa', 'sage…e', 'sagesse', '.', 'Entre deux voyelles, il faut deux s pour entendre « s ». Avec un seul s, on lirait « sageze ».', ['sagese', 'sagece', 'sageçe']),
     S('u5-his-104', 1, T, 'La cathédrale de Chartres a une grande', 'ro…e', 'rose', 'de vitraux.', 'Entre deux voyelles, un seul s chante « z » : une rose. Ici, c\'est le grand vitrail rond de la cathédrale.', ['rosse', 'roce', 'roze']),
@@ -60,7 +60,7 @@
     // Palier 1 : QCM, g, ge ou gu
     G('u6-his-101', 1, T, 'Les navires de Jacques Cartier traversent les', 'va…es', 'vagues', 'de l\'Atlantique.', 'Devant e, le g serait doux. Le u lui garde le son dur : des vagues.', ['vages', 'vagges', 'vaghes']),
     G('u6-his-102', 1, T, 'À Chambord, un', '…ide', 'guide', 'montre le célèbre escalier à double révolution.', 'Devant i, le g se prononcerait comme un j. Le u lui garde le son dur : un guide.', ['gide', 'ghide', 'jide']),
-    G('u6-his-103', 1, T, 'Il faut du', 'coura…e', 'courage', 'pour grimper sur les échafaudages des cathédrales.', 'Devant e, le g se prononce comme un j : le courage. Pas besoin de j ni de u.', ['couraje', 'couragge', 'courague']),
+    G('u6-his-103', 1, T, 'Athos, Porthos et Aramis admirent le', 'coura…e', 'courage', 'du jeune d\'Artagnan.', 'Devant e, le g se prononce comme un j : le courage. Pas besoin de j ni de u.', ['couraje', 'couragge', 'courague']),
     G('u6-his-104', 1, T, 'Le jour de l\'Épiphanie, on partage un', '…âteau', 'gâteau', ': la galette des rois.', 'Devant a, le g est dur tout seul : un gâteau. Pas besoin de u.', ['guâteau', 'jâteau', 'geâteau']),
     G('u6-his-105', 1, T, 'En Amérique, Benjamin Franklin étudie la foudre pendant un', 'ora…e', 'orage', '.', 'Devant e, le g se prononce comme un j : un orage. Le j n\'est pas utile ici.', ['oraje', 'oragge', 'orague']),
     G('u6-his-106', 1, T, 'Selon la', 'lé…ende', 'légende', ', le roi Arthur réunit ses chevaliers autour d\'une table ronde.', 'Devant e, le g se prononce comme un j : une légende. Avec gu, on lirait « léguende ».', ['léjende', 'léguende', 'légeende']),
@@ -112,7 +112,7 @@
     K('u7-his-102', 1, T, 'En Grèce antique, les poètes chantent avec une', 'l…re', 'lyre', '.', 'Le son « i » s\'écrit y dans ce mot grec : la lyre. Avec un i, on écrirait le verbe « lire ».', ['lire', 'lirre', 'lhyre']),
     K('u7-his-103', 1, T, 'La maîtresse raconte l\'', '…istoire', 'histoire', 'de la grotte de Lascaux.', 'Histoire commence par un h muet : on fait l\'élision, l\'histoire. Pense à « historien ».', ['istoire', 'hystoire', 'ystoire']),
     K('u7-his-104', 1, T, 'Le fils aîné du roi de France porte le titre de', 'dau…in', 'dauphin', '.', 'Le son « f » s\'écrit ph dans ce mot à mémoriser : le dauphin, comme le phoque.', ['daufin', 'dauffin', 'dofin']),
-    K('u7-his-105', 1, T, 'Molière écrit et joue des pièces de', '…éâtre', 'théâtre', '.', 'Le son « t » s\'écrit th dans ce mot venu du grec : le théâtre. Pense à « théâtral ».', ['téâtre', 'tthéâtre', 'théattre']),
+    K('u7-his-105', 1, T, 'Le baron de Sigognac part avec une troupe de', '…éâtre', 'théâtre', '.', 'Le son « t » s\'écrit th dans ce mot venu du grec : le théâtre. Pense à « théâtral ».', ['téâtre', 'tthéâtre', 'théattre']),
     K('u7-his-106', 1, T, 'Les enfants de la', '…orale', 'chorale', 'chantent dans la cathédrale.', 'Dans ce mot savant, ch se prononce « k » : une chorale.', ['corale', 'korale', 'qorale']),
     K('u7-his-107', 1, T, 'En Chine, le', '…énix', 'phénix', 'brodé sur la soie est un symbole de bonheur.', 'Le son « f » s\'écrit ph dans ce mot venu du grec : le phénix. C\'est un mot à mémoriser.', ['fénix', 'ffénix', 'fénics']),
     K('u7-his-108', 1, T, 'L\'', '…ippodrome', 'hippodrome', 'accueille les courses de chevaux.', 'Ce mot grec commence par un h muet : l\'hippodrome. « Hippos » veut dire « cheval ».', ['ippodrome', 'hyppodrome', 'ipodrome']),

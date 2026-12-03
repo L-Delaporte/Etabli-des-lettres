@@ -16,7 +16,7 @@
     A('h1-voy-106', 1, T, 'Tu', 'as', 'déjà préparé ta valise ?'),
     A('h1-voy-107', 1, T, 'Est-ce que tu', 'as', 'ton passeport dans ton sac ?'),
     A('h1-voy-108', 1, T, '', 'Ah', '! Voici enfin les célèbres gondoles de Venise.'),
-    A('h1-voy-109', 1, T, 'Mon oncle', 'a', 'gravi le mont Fuji au lever du soleil.'),
+    A('h1-voy-109', 1, T, 'Pour gagner son pari, Phileas Fogg', 'a', 'quitté Londres avec son domestique Passepartout.'),
 
     // Palier 2 : QCM et / est / es / ai
     E('h1-voy-201', 2, T, 'Chaque soir, la tour Eiffel, haute de plus de trois cents mètres,', 'est', 'illuminée.'),
@@ -60,7 +60,7 @@
     O('h2-voy-104', 1, T, 'À Tokyo,', 'on', 'prend le métro pour aller presque partout.'),
     S('h2-voy-105', 1, T, 'Mon grand-père colle chaque ticket dans', 'son', 'carnet de voyage.'),
     S('h2-voy-106', 1, T, 'Les gares de Londres', 'sont', 'très animées le matin.'),
-    O('h2-voy-107', 1, T, 'Les voyageurs', 'ont', 'admiré le coucher de soleil sur Santorin.'),
+    O('h2-voy-107', 1, T, 'Nils Holgersson et les oies sauvages', 'ont', 'survolé les forêts et les lacs de la Suède.'),
     O('h2-voy-108', 1, T, 'Au Japon,', 'on', 'retire ses chaussures avant d\'entrer dans une maison.'),
     S('h2-voy-109', 1, T, 'Les pyramides de Gizeh', 'sont', 'situées près du Caire.'),
 
@@ -105,7 +105,7 @@
     C('h3-voy-103', 1, T, 'Regarde', 'ce', 'magnifique coucher de soleil sur la baie.'),
     C('h3-voy-104', 1, T, 'Mon frère', 'se', 'réveille tôt pour voir le lever du soleil.'),
     U('h3-voy-105', 1, T, '', 'Où', 'as-tu rangé les billets d\'avion ?'),
-    C('h3-voy-106', 1, T, 'Les voyageurs', 'se', 'reposent à l\'ombre des palmiers.'),
+    C('h3-voy-106', 1, T, 'À Lilliput, les minuscules habitants', 'se', 'pressent autour du géant Gulliver.'),
     C('h3-voy-107', 1, T, 'Nous prendrons', 'ce', 'train de nuit jusqu\'à Vienne.'),
     U('h3-voy-108', 1, T, 'On peut visiter Rome en bus', 'ou', 'à pied.'),
     U('h3-voy-109', 1, T, 'Le marché', 'où', 'nous achetons des fruits est sur le port.'),

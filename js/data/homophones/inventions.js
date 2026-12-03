@@ -9,7 +9,7 @@
   LettresBank.add('homo-1', [
     // Palier 1 : QCM a / à / as / ah
     A('h1-inv-101', 1, T, 'Marie Curie', 'a', 'reçu deux prix Nobel.'),
-    A('h1-inv-102', 1, T, 'Le robot de la classe', 'a', 'dessiné un cercle parfait au tableau.'),
+    A('h1-inv-102', 1, T, 'Le sous-marin Nautilus', 'a', 'un moteur qui marche à l\'électricité.'),
     A('h1-inv-103', 1, T, 'Ma tante', 'a', 'réparé la vieille radio de grand-père.'),
     A('h1-inv-104', 1, T, 'Gutenberg imprimait ses pages', 'à', 'l\'aide de caractères mobiles en métal.'),
     A('h1-inv-105', 1, T, 'Nous allons', 'à', 'la Cité des sciences mercredi.'),
@@ -58,7 +58,7 @@
     S('h2-inv-102', 1, T, 'Ces panneaux solaires', 'sont', 'installés sur le toit de l\'école.'),
     S('h2-inv-103', 1, T, 'La chercheuse note', 'son', 'résultat dans un carnet.'),
     S('h2-inv-104', 1, T, 'Mon cousin améliore', 'son', 'avion en papier à chaque essai.'),
-    O('h2-inv-105', 1, T, 'Les élèves', 'ont', 'fabriqué une lampe avec une pile.'),
+    O('h2-inv-105', 1, T, 'Cyrus Smith et ses amis', 'ont', 'fabriqué des briques.'),
     O('h2-inv-106', 1, T, 'Les frères Wright', 'ont', 'réussi leur premier vol motorisé en 1903.'),
     O('h2-inv-107', 1, T, 'Au club de robotique,', 'on', 'apprend à programmer de petits robots.'),
     O('h2-inv-108', 1, T, 'Avec une aiguille et un aimant,', 'on', 'peut fabriquer une boussole.'),
@@ -109,7 +109,7 @@
     C('h3-inv-107', 1, T, 'J\'adore', 'ce', 'petit robot qui sait danser.'),
     C('h3-inv-108', 1, T, '', 'Ce', 'microscope grossit jusqu\'à mille fois les objets.'),
     U('h3-inv-109', 1, T, 'Peux-tu me dire', 'où', 'se trouve la prise ?'),
-    C('h3-inv-110', 1, T, 'L\'inventeur', 'se', 'demande comment rendre sa machine plus légère.'),
+    C('h3-inv-110', 1, T, 'Le docteur Fergusson', 'se', 'prépare à traverser l\'Afrique en ballon.'),
 
     // Palier 2 : ou / où, à écrire
     U('h3-inv-201', 2, T, 'Veux-tu un crayon bleu', 'ou', 'un crayon rouge pour tracer le plan ?'),

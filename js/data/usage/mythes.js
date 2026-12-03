@@ -58,7 +58,7 @@
 
   LettresBank.add('us-2', [
     // Palier 1 : QCM, ap-, ac-, ef-, of-, -elle, -ette, -onne
-    D('u2-myt-101', 1, T, 'Le centaure Chiron aide le jeune Achille à', 'a…rendre', 'apprendre', 'la musique.', 'Au début du mot, ap- double souvent le p : apprendre, comme apporter et applaudir.', ['aprendre', 'aprandre', 'apprandre']),
+    D('u2-myt-101', 1, T, 'Sun Wukong, le roi des singes, veut', 'a…rendre', 'apprendre', 'la magie.', 'Au début du mot, ap- double souvent le p : apprendre, comme apporter et applaudir.', ['aprendre', 'aprandre', 'apprandre']),
     D('u2-myt-102', 1, T, 'Hermès descend de l\'Olympe avec une bonne', 'nouve…e', 'nouvelle', '.', 'Pense au masculin « nouvel », comme « un nouvel ami » : au féminin, on double le l, donc « nouvelle ».', ['nouvele', 'nouvèle', 'nouvellle']),
     D('u2-myt-103', 1, T, 'Une petite', 'choue…e', 'chouette', 'accompagne partout la déesse Athéna.', 'La fin -ette double le t : chouette, comme cachette. On entend « è » devant les deux t.', ['chouete', 'chouète', 'chouettte']),
     D('u2-myt-104', 1, T, 'Avec un gros', 'e…ort', 'effort', ', Héraclès nettoie les écuries du roi Augias.', 'Au début du mot, ef- double le f : effort, comme effacer et effet. Ce e ne prend pas d\'accent.', ['éfort', 'efort', 'effor']),
@@ -160,7 +160,7 @@
     // Palier 1 : QCM, m devant m, b, p
     B('u4-myt-101', 1, T, 'D\'un geste, Poséidon peut calmer une', 'te…pête', 'tempête', '.', 'Devant le p, on écrit m au lieu de n : une tempête, comme un temple.', ['tenpête', 'tampête', 'tanpête']),
     B('u4-myt-102', 1, T, 'Déméter fait pousser le blé dans chaque', 'cha…p', 'champ', '.', 'Devant le p, on écrit m au lieu de n : un champ. Le p final ne se dit pas, mais il est bien là !', ['chanp', 'champe', 'chanps']),
-    B('u4-myt-103', 1, T, 'Les trois Grâces dansent toujours', 'ense…ble', 'ensemble', '.', 'Devant le b, on écrit m au lieu de n : ensemble. Le premier « en » est devant un s : il garde son n.', ['ensenble', 'ansemble', 'ensembe']),
+    B('u4-myt-103', 1, T, 'Les chevaliers de la Table ronde mangent', 'ense…ble', 'ensemble', '.', 'Devant le b, on écrit m au lieu de n : ensemble. Le premier « en » est devant un s : il garde son n.', ['ensenble', 'ansemble', 'ensembe']),
     B('u4-myt-104', 1, T, 'À Olympie, le', 'te…ple', 'temple', 'de Zeus abritait une statue d\'or et d\'ivoire.', 'Devant le p, on écrit m au lieu de n : un temple, comme une tempête.', ['tenple', 'tample', 'tanple']),
     B('u4-myt-105', 1, T, 'Hermès doit', 'e…mener', 'emmener', 'le bébé Dionysos chez les nymphes.', 'Devant le m, on écrit m au lieu de n : emmener, comme emmêler. Il y a donc deux m.', ['enmener', 'émener', 'emener']),
     B('u4-myt-106', 1, T, 'Déméter veille sur la', 'ca…pagne', 'campagne', 'et sur ses moissons.', 'Devant le p, on écrit m au lieu de n : la campagne, comme un champ.', ['canpagne', 'cempagne', 'campane']),

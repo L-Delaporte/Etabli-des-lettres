@@ -10,7 +10,7 @@
     // Palier 1 : QCM, s, ss, c ou ç dans des mots bien connus
     S('u5-voy-101', 1, T, 'Ma', 'vali…e', 'valise', 'rouge est prête pour le départ.', 'Entre deux voyelles, un seul s chante « z » : vali-se. Avec deux s, on lirait « valisse ».', ['valisse', 'valice', 'valiçe']),
     S('u5-voy-102', 1, T, 'Cet été, nous faisons une', 'croi…ière', 'croisière', 'en Méditerranée.', 'On entend « z » entre oi et i : un seul s suffit. Avec deux s, on lirait « croissière ».', ['croissière', 'croicière', 'croiçière']),
-    S('u5-voy-103', 1, T, 'À la frontière, je montre mon', 'pa…eport', 'passeport', 'au douanier.', 'On entend « s » entre a et e : il faut doubler le s. Avec un seul s, on lirait « pazeport ».', ['paseport', 'paceport', 'paçeport']),
+    S('u5-voy-103', 1, T, 'À Suez, Phileas Fogg fait viser son', 'pa…eport', 'passeport', 'au consulat.', 'On entend « s » entre a et e : il faut doubler le s. Avec un seul s, on lirait « pazeport ».', ['paseport', 'paceport', 'paçeport']),
     S('u5-voy-104', 1, T, 'Dans l\'avion, j\'attache ma', '…einture', 'ceinture', 'avant le décollage.', 'Devant le e, le c chante déjà « s » : une ceinture. C\'est un mot à mémoriser, il commence par c.', ['seinture', 'sseinture', 'çeinture']),
     S('u5-voy-105', 1, T, 'Nous', 'commen…ons', 'commençons', 'notre voyage par la ville de Rome.', 'Devant le o, le c ferait « k » : « commencons » se lirait « commenkons ». La cédille garde le son « s ».', ['commencons', 'commenssons', 'commensons']),
     S('u5-voy-106', 1, T, 'Depuis le train, nous admirons un', 'pay…age', 'paysage', 'de champs et de collines.', 'Entre deux voyelles, un seul s chante « z » : pay-sage. Avec deux s, on lirait « payssage ».', ['payssage', 'paycage', 'payçage']),
@@ -61,7 +61,7 @@
     G('u6-voy-101', 1, T, 'Je pose mon', 'baga…e', 'bagage', 'dans le filet au-dessus du siège.', 'Devant le e, le g chante « j » : un bagage. Le premier g, devant a, reste dur.', ['bagaje', 'bagague', 'bagagge']),
     G('u6-voy-102', 1, T, 'Notre', '…ide', 'guide', 'nous raconte l\'histoire du château.', 'Devant le i, un g seul ferait « j ». Pour garder le g dur, on ajoute un u : un guide.', ['gide', 'ghide', 'gguide']),
     G('u6-voy-103', 1, T, 'Dans le train de nuit, nous ne', 'bou…ons', 'bougeons', 'pas de nos couchettes.', 'Devant le o, le g serait dur. On glisse un e pour garder le son « j » : nous bougeons.', ['bougons', 'boujons', 'bouguons']),
-    G('u6-voy-104', 1, T, 'Le train entre en', '…are', 'gare', 'à midi pile.', 'Devant le a, le g est déjà dur : la gare. On n\'ajoute pas de u ici.', ['guare', 'jare', 'ghare']),
+    G('u6-voy-104', 1, T, 'Le train de Michel Strogoff entre en', '…are', 'gare', '.', 'Devant le a, le g est déjà dur : la gare. On n\'ajoute pas de u ici.', ['guare', 'jare', 'ghare']),
     G('u6-voy-105', 1, T, 'Nous jouons au ballon sur la', 'pla…e', 'plage', 'de sable fin.', 'Devant le e, le g devient doux comme un j : la plage. Pas besoin de j ni de u.', ['plaje', 'plague', 'plagge']),
     G('u6-voy-106', 1, T, 'Une grande', 'va…e', 'vague', 'arrive sur le sable.', 'Sans le u, on lirait « vaje ». Le u, qu\'on n\'entend pas, garde le g dur devant le e : une vague.', ['vage', 'vaghe', 'vaje']),
     G('u6-voy-107', 1, T, 'Au Kenya, une', '…irafe', 'girafe', 'mange les feuilles d\'un arbre.', 'Devant le i, le g chante « j » : la girafe. C\'est l\'exemple de la carte, à retenir.', ['jirafe', 'guirafe', 'ggirafe']),
@@ -108,7 +108,7 @@
 
   LettresBank.add('us-7', [
     // Palier 1 : QCM, h, ph, th, y et ch des mots savants
-    H('u7-voy-101', 1, T, 'Notre', '…ôtel', 'hôtel', 'se trouve tout près de la plage.', 'Le h du début ne se prononce pas : l\'hôtel. Pense à « hôtelier », qui garde aussi le h.', ['ôtel', 'otel', 'hôtell']),
+    H('u7-voy-101', 1, T, 'En lisant Le Rayon vert, je rêve d\'un', '…ôtel', 'hôtel', 'face à la mer.', 'Le h du début ne se prononce pas : l\'hôtel. Pense à « hôtelier », qui garde aussi le h.', ['ôtel', 'otel', 'hôtell']),
     H('u7-voy-102', 1, T, 'Devant la tour Eiffel, je prends une', '…oto', 'photo', 'de ma sœur.', 'Le ph se prononce « f », il vient du grec. Pense à « photographe », qui garde le ph.', ['foto', 'fotho', 'ffoto']),
     H('u7-voy-103', 1, T, 'Grâce à nos voyages, j\'adore la', 'géogra…ie', 'géographie', '.', 'Le ph se prononce « f » : géographie. Pense à « géographique », de la même famille.', ['géografie', 'géograffie', 'géogrrafie']),
     H('u7-voy-104', 1, T, 'À Londres, nous allons voir un spectacle au', '…éâtre', 'théâtre', '.', 'Le th se prononce « t » : théâtre. Pense à « théâtral », de la même famille, qui garde le th.', ['téâtre', 'ttéâtre', 'théattre']),

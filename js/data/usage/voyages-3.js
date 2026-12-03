@@ -19,7 +19,7 @@
 
   LettresBank.add('us-9', [
     // Palier 1 : QCM, -eau des noms masculins, au et o très courants
-    O('u9-voy-101', 1, T, 'Sur le lac de Côme, un petit', 'bat…', 'bateau', 'nous emmène d\'une rive à l\'autre.', 'C\'est un nom masculin qui finit par le son « o » : il s\'écrit très souvent -eau, comme un oiseau.', ['batau', 'bato', 'bateo']),
+    O('u9-voy-101', 1, T, 'Bashō quitte Edo en', 'bat…', 'bateau', ', puis il part à pied vers le nord du Japon.', 'C\'est un nom masculin qui finit par le son « o » : il s\'écrit très souvent -eau, comme un oiseau.', ['batau', 'bato', 'bateo']),
     O('u9-voy-102', 1, T, 'Sous le soleil de Séville, je porte un grand', 'chap…', 'chapeau', 'à larges bords.', 'Pense au « chapelier », qui fabrique les chapeaux : la famille garde le e. On écrit donc -eau.', ['chapau', 'chapo', 'chapot']),
     O('u9-voy-103', 1, T, 'Mon oncle traverse toute l\'Italie à', 'mot…', 'moto', ', de Milan jusqu\'à Naples.', 'Moto finit par un simple o, comme vélo ou métro. C\'est le début du mot « motocyclette ».', ['motau', 'moteau', 'motot']),
     O('u9-voy-104', 1, T, 'Devant la gare, un', '…tobus', 'autobus', 'rouge attend les voyageurs.', 'Autobus commence par au, comme automobile. Retiens bien ses trois syllabes : au-to-bus.', ['otobus', 'eautobus', 'hautobus']),
@@ -69,7 +69,7 @@
 
   LettresBank.add('us-10', [
     // Palier 1 : QCM, le petit mot devant le nom donne la fin
-    L('u10-voy-101', 1, T, 'Sur la plage, nous admirons le coucher du', 'sol…', 'soleil', '.', 'On dit « le soleil » : c\'est un nom masculin, donc la fin est courte, -eil, sans e final.', ['soleille', 'solei', 'soleile']),
+    L('u10-voy-101', 1, T, 'Sur la côte, Helena Campbell guette le coucher du', 'sol…', 'soleil', '.', 'On dit « le soleil » : c\'est un nom masculin, donc la fin est courte, -eil, sans e final.', ['soleille', 'solei', 'soleile']),
     L('u10-voy-102', 1, T, 'Avant la randonnée, je glisse une', 'bout…', 'bouteille', 'd\'eau dans mon sac.', 'Avec « une », la fin est longue : une bouteille, avec -eille, comme une abeille.', ['bouteil', 'bouteile', 'boutaille']),
     L('u10-voy-103', 1, T, 'Pour ne pas manquer l\'avion, mon', 'rév…', 'réveil', 'sonne à cinq heures.', 'Avec « mon », c\'est un nom masculin : la fin est courte, un réveil, sans e, comme un soleil.', ['réveille', 'réveile', 'révail']),
     L('u10-voy-104', 1, T, 'Dans le train, mon', 'faut…', 'fauteuil', 'est tourné vers le paysage.', 'Avec « mon », c\'est un nom masculin : la fin est courte, un fauteuil, avec -euil, sans e final.', ['fauteuille', 'fauteil', 'fauteuile']),
@@ -173,7 +173,7 @@
     Do('u12-voy-102', 1, T, 'Dans le wagon, je m\'installe sur une', 'banque…e', 'banquette', 'moelleuse.', 'Pour la fin -ette, on double le t : une banquette, comme une couchette ou une casquette.', ['banquète', 'banquete', 'banquet']),
     Ac('u12-voy-103', 1, T, 'Une', 'rivi…re', 'rivière', 'tranquille traverse le centre de Prague.', 'Coupe : ri-viè-re. Devant la syllabe « re » avec un e muet, on écrit è, avec un accent grave.', ['riviére', 'riviêre', 'riviere']),
     Mb('u12-voy-104', 1, T, 'Notre', 'cha…bre', 'chambre', 'd\'hôtel donne sur un jardin fleuri.', 'Devant le b, on écrit m au lieu de n : une chambre, comme un timbre. Les lèvres se ferment.', ['chanbre', 'chenbre', 'chambbre']),
-    Ss('u12-voy-105', 1, T, 'Chaque', 'pa…ager', 'passager', 'montre sa carte avant de monter dans l\'avion.', 'Entre deux voyelles, il faut deux s pour entendre « s » : passager. Avec un seul s, on lirait « pazager ».', ['pasager', 'paçager', 'pascager']),
+    Ss('u12-voy-105', 1, T, 'Dans le ballon du docteur Fergusson, chaque', 'pa…ager', 'passager', 'admire l\'Afrique.', 'Entre deux voyelles, il faut deux s pour entendre « s » : passager. Avec un seul s, on lirait « pazager ».', ['pasager', 'paçager', 'pascager']),
     Gu('u12-voy-106', 1, T, 'Sur le fleuve, une longue', 'piro…e', 'pirogue', 'glisse entre les arbres.', 'Devant e, il faut un u pour garder le g dur : une pirogue. Sans le u, on lirait « piroje ».', ['piroge', 'pirogge', 'pirogeu']),
     Sa('u12-voy-107', 1, T, 'À Paris, nous grimpons tout en haut de l\'Arc de', 'triom…e', 'triomphe', '.', 'Triomphe garde le ph grec, qui se prononce « f », comme dans « triomphal ». Et m devant p !', ['triomfe', 'triomffe', 'triompe']),
     Ti('u12-voy-108', 1, T, 'Près du port, une boutique propose la', 'loca…', 'location', 'de vélos.', 'Pense à « locataire » : on y voit un t. Le nom s\'écrit donc -tion, la fin la plus fréquente.', ['locassion', 'locasion', 'locacion']),

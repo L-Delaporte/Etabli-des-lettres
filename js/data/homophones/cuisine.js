@@ -10,7 +10,7 @@
     // Palier 1 : a / à / as / ah (QCM)
     A('h1-cui-101', 1, T, 'La boulangère', 'a', 'sorti les croissants du four.'),
     A('h1-cui-102', 1, T, 'Papi', 'a', 'cueilli des fraises dans le potager.'),
-    A('h1-cui-103', 1, T, 'Le pâtissier', 'a', 'saupoudré la brioche de sucre glace.'),
+    A('h1-cui-103', 1, T, 'Willy Wonka', 'a', 'une rivière de chocolat dans sa chocolaterie.'),
     A('h1-cui-104', 1, T, 'Nous mangeons une glace', 'à', 'la pistache sur la terrasse.'),
     A('h1-cui-105', 1, T, 'Le marché ouvre', 'à', 'huit heures tous les samedis.'),
     A('h1-cui-106', 1, T, 'Tom épluche les carottes', 'à', 'l\'aide d\'un économe.'),
@@ -57,7 +57,7 @@
     O('h2-cui-104', 1, T, 'Mes cousins', 'ont', 'cueilli des cerises tout l\'après-midi.'),
     S('h2-cui-105', 1, T, 'Les épices', 'sont', 'rangées dans de petits pots colorés.'),
     S('h2-cui-106', 1, T, 'Karim verse', 'son', 'jus d\'orange dans un grand verre.'),
-    O('h2-cui-107', 1, T, 'Au marché,', 'on', 'trouve des fruits venus du monde entier.'),
+    O('h2-cui-107', 1, T, 'Chez le Chapelier fou,', 'on', 'prend un thé qui ne finit jamais.'),
     O('h2-cui-108', 1, T, 'Les apprentis', 'ont', 'décoré le gâteau d\'anniversaire avec des fraises.'),
     S('h2-cui-109', 1, T, 'Les poivrons farcis', 'sont', 'enfin prêts.'),
     // Palier 2 : son / sont (saisie)
@@ -103,7 +103,7 @@
     C('h3-cui-107', 1, T, 'Goûte', 'ce', 'fromage de chèvre, il est fondant !'),
     C('h3-cui-108', 1, T, 'Le caramel', 'se', 'colore doucement dans la casserole.'),
     C('h3-cui-109', 1, T, 'Mamie m\'a appris', 'ce', 'tour de main pour plier les raviolis.'),
-    C('h3-cui-110', 1, T, 'Les amis', 'se', 'retrouvent autour d\'une grande paella.'),
+    C('h3-cui-110', 1, T, 'Heidi et son grand-père', 'se', 'régalent de fromage.'),
     // Palier 2 : ou / où (saisie)
     U('h3-cui-201', 2, T, 'Pour accompagner le poulet, préfères-tu les haricots verts', 'ou', 'les petits pois ?'),
     U('h3-cui-202', 2, T, 'La cuisine est la pièce', 'où', 'toute la famille aime se retrouver.'),

@@ -9,7 +9,7 @@
   LettresBank.add('acc-1', [
     // Palier 1 : QCM, pluriels réguliers, -eau / -eu, -al, et deux singuliers
     P('a1-cui-101', 1, T, 'Les', 'tomate', 'tomates', 'mûrissent au soleil du potager.', 'Après « les », le nom est au pluriel : on ajoute un s à « tomate », « tomates ».', ['tomate', 'tomatent', 'tomatex']),
-    P('a1-cui-102', 1, T, 'Le pâtissier range ses', 'gâteau', 'gâteaux', 'dans la vitrine.', 'Après « ses », le nom est au pluriel, et les noms en -eau prennent un x : « gâteaux ».', ['gâteaus', 'gâteau', 'gâteauxs']),
+    P('a1-cui-102', 1, T, 'Bilbon range ses', 'gâteau', 'gâteaux', 'dans son garde-manger.', 'Après « ses », le nom est au pluriel, et les noms en -eau prennent un x : « gâteaux ».', ['gâteaus', 'gâteau', 'gâteauxs']),
     P('a1-cui-103', 1, T, 'Mamie fait sauter des', 'crêpe', 'crêpes', 'pour le goûter.', 'Après « des », le nom est au pluriel : « crêpe » prend un s, « crêpes ».', ['crêpe', 'crêpex', 'crêpent']),
     P('a1-cui-104', 1, T, 'Le chef allume les', 'feu', 'feux', 'de sa cuisinière.', 'Après « les », le nom est au pluriel, et les noms en -eu prennent un x : « feux ».', ['feus', 'feu', 'feuxs']),
     P('a1-cui-105', 1, T, 'Au marché, on vend des', 'melon', 'melons', 'bien sucrés.', 'Après « des », le nom est au pluriel : « melon » prend un s, « melons ».', ['melon', 'melonx', 'melonent']),
@@ -28,7 +28,7 @@
     P('a1-cui-207', 2, T, 'Les enfants font des', 'vœu', 'vœux', 'en soufflant les bougies du gâteau.', 'Après « des », le nom est au pluriel, et les noms en -eu prennent un x : « vœux ».'),
     P('a1-cui-208', 2, T, 'Le livreur de légumes vérifie les', 'pneu', 'pneus', 'de sa camionnette.', 'Après « les », le nom est au pluriel, mais « pneu » fait exception : il prend un s, « pneus ».'),
     P('a1-cui-209', 2, T, 'Les', 'abricot', 'abricots', 'sont mûrs en plein été.', 'Après « les », le nom est au pluriel : « abricot » prend un s, « abricots ».'),
-    P('a1-cui-210', 2, T, 'Le chef dépose des', 'morceau', 'morceaux', 'de fromage sur la salade.', 'Après « des », le nom est au pluriel, et les noms en -eau prennent un x : « morceaux ».'),
+    P('a1-cui-210', 2, T, 'Le grand-père de Heidi coupe des', 'morceau', 'morceaux', 'de fromage.', 'Après « des », le nom est au pluriel, et les noms en -eau prennent un x : « morceaux ».'),
     // Palier 3 : saisie, -al, -ail, -ou, noms en s, x, z
     P('a1-cui-301', 3, T, 'Le chef découpe des recettes dans les', 'journal', 'journaux', 'du dimanche.', 'Après « les », le nom est au pluriel, et les noms en -al deviennent -aux : « journaux ».'),
     P('a1-cui-302', 3, T, 'En été, la ville organise des', 'festival', 'festivals', 'de cuisine de rue.', 'Après « des », le nom est au pluriel, mais « festival » fait exception : il prend un s, « festivals ».'),
@@ -103,7 +103,7 @@
   LettresBank.add('acc-3', [
     // Palier 1 : QCM, sujet juste devant le verbe
     V('a3-cui-101', 1, T, 'Le boulanger', 'pétrir', 'pétrit', 'la pâte très tôt le matin.', 'Le sujet « le boulanger » est au singulier : le verbe pétrir se termine par -t, il pétrit.', ['pétris', 'pétrissent', 'pétrir']),
-    V('a3-cui-102', 1, T, 'Les enfants', 'goûter', 'goûtent', 'la soupe de légumes.', '« Les enfants » est au pluriel : le verbe prend -ent, ils goûtent.', ['goûte', 'goûtes', 'goûter']),
+    V('a3-cui-102', 1, T, 'Les enfants', 'goûter', 'goûtent', 'le chocolat de Willy Wonka.', '« Les enfants » est au pluriel : le verbe prend -ent, ils goûtent.', ['goûte', 'goûtes', 'goûter']),
     V('a3-cui-103', 1, T, 'Tu', 'éplucher', 'épluches', 'les pommes de terre pour la purée.', 'Avec le sujet « tu », le verbe en -er se termine par -es : tu épluches.', ['épluche', 'épluchent', 'éplucher']),
     V('a3-cui-104', 1, T, 'Nous', 'préparer', 'préparons', 'un repas de fête pour Mamie.', 'Avec le sujet « nous », le verbe se termine par -ons : nous préparons.', ['préparez', 'préparent', 'préparer']),
     V('a3-cui-105', 1, T, 'Vous', 'mélanger', 'mélangez', 'la farine et le lait.', 'Avec le sujet « vous », le verbe se termine par -ez : vous mélangez.', ['mélangent', 'mélange', 'mélanger']),

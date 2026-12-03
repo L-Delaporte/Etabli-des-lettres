@@ -13,7 +13,7 @@
     CS('h5-inv-103', 1, T, 'Le robot lève', 'ses', 'deux bras et tourne sa tête vers nous.', 'On dirait « son bras », comme « sa tête » : les bras sont au robot, ce sont les siens. On écrit « ses ».'),
     CS('h5-inv-104', 1, T, '', 'Ces', 'ampoules-là s\'allument dès qu\'on frappe dans les mains.', 'On montre des ampoules précises, celles-là. Au singulier, on dirait « cette ampoule-là » : c\'est « ces ».'),
     CS('h5-inv-105', 1, T, 'Au musée, on admire', 'ces', 'machines-là, construites il y a deux siècles.', 'On montre les machines du doigt, celles-là. Au singulier, on dirait « cette machine-là » : on écrit « ces ».'),
-    CS('h5-inv-106', 1, T, 'Ce petit robot ramasse les papiers :', 'c\'est', 'le projet de notre classe.', 'On peut dire « cela est le projet de notre classe » : on présente le robot, c\'est donc « c\'est ».'),
+    CS('h5-inv-106', 1, T, 'Un chewing-gum qui ne perd jamais son goût :', 'c\'est', 'une invention de Willy Wonka.', 'On peut dire « cela est une invention de Willy Wonka » : on présente le chewing-gum, c\'est donc « c\'est ».'),
     CS('h5-inv-107', 1, T, '', 'C\'est', 'Gutenberg qui a fait connaître l\'imprimerie en Europe.', 'On peut dire « cela est Gutenberg qui… » : la phrase présente un inventeur. On écrit « c\'est ».'),
     CS('h5-inv-108', 1, T, 'La machine', 's\'est', 'arrêtée à la fin du programme.', 'Avec « je », on dirait « je me suis arrêté » : c\'est le verbe « s\'arrêter », donc « s\'est ».'),
     CS('h5-inv-109', 1, T, 'Le robot', 's\'est', 'tourné vers la porte du laboratoire.', 'C\'est le verbe « se tourner » : avec « je », on dirait « je me suis tourné ». On écrit donc « s\'est ».'),
@@ -112,7 +112,7 @@
     TT('h7-inv-102', 1, T, 'Le robot a nettoyé', 'toute', 'la cuisine en dix minutes.', 'Le nom « cuisine » est féminin et au singulier : « la cuisine ». On écrit donc « toute ».'),
     TT('h7-inv-103', 1, T, '', 'Toutes', 'les ampoules de la salle sont des LED.', 'Le nom « ampoules » est féminin et au pluriel : « les ampoules ». On écrit donc « toutes ».'),
     TT('h7-inv-104', 1, T, 'Le moteur a tourné', 'tout', 'le week-end sans s\'arrêter.', 'Le nom « week-end » est masculin et au singulier : « le week-end ». On écrit donc « tout ».'),
-    TT('h7-inv-105', 1, T, 'Nous avons visité', 'tout', 'le musée des Arts et Métiers à Paris.', 'Le nom « musée » est masculin et au singulier : « le musée ». On écrit donc « tout », sans s.'),
+    TT('h7-inv-105', 1, T, 'Le Gun-Club calcule', 'tout', 'le trajet jusqu\'à la Lune.', 'Le nom « trajet » est masculin et au singulier : « le trajet ». On écrit donc « tout », sans s.'),
     TT('h7-inv-106', 1, T, 'Le soir,', 'toute', 'la famille teste le jeu inventé par Zoé.', 'Le nom « famille » est féminin et au singulier : « la famille ». On écrit donc « toute ».'),
     TT('h7-inv-107', 1, T, '', 'Tous', 'les élèves du club ont reçu un kit de robotique.', 'Le nom « élèves » est au pluriel, et on parle du groupe des élèves : « les élèves ». On écrit « tous ».'),
     TT('h7-inv-108', 1, T, 'Le panneau solaire charge la batterie', 'toute', 'la journée.', 'Le nom « journée » est féminin et au singulier : « la journée ». On écrit donc « toute ».'),
@@ -158,7 +158,7 @@
 
   LettresBank.add('homo-8', [
     // Palier 1 : QCM peu / peut / peux
-    PP('h8-inv-101', 1, T, 'Ce robot', 'peut', 'soulever une caisse de vingt kilos.', 'On peut dire « ce robot pouvait soulever » : c\'est le verbe pouvoir avec « il ». On écrit « peut ».'),
+    PP('h8-inv-101', 1, T, 'Le Nautilus', 'peut', 'rester des jours entiers sous la mer.', 'On peut dire « le Nautilus pouvait rester » : c\'est le verbe pouvoir avec « il ». On écrit « peut ».'),
     PP('h8-inv-102', 1, T, 'Une ampoule LED consomme', 'peu', 'd\'électricité.', 'Cela veut dire « pas beaucoup d\'électricité ». On ne peut pas dire « pouvait d\'électricité » : c\'est « peu ».'),
     PP('h8-inv-103', 1, T, 'Est-ce que je', 'peux', 'tourner la manivelle de la machine ?', 'Avec « je », on dirait « je pouvais » : c\'est le verbe pouvoir. Avec « je », il s\'écrit « peux ».'),
     PP('h8-inv-104', 1, T, 'Tu', 'peux', 'brancher la perceuse sur cette prise.', 'On peut dire « tu pouvais brancher » : c\'est le verbe pouvoir. Avec « tu », il s\'écrit « peux ».'),

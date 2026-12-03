@@ -26,7 +26,7 @@
     P('a1-voy-204', 2, T, 'À Amsterdam, des milliers de', 'vélo', 'vélos', 'roulent sur les pistes cyclables.', 'Après « des milliers de », il y a beaucoup de vélos : le nom est au pluriel et prend un s.'),
     P('a1-voy-205', 2, T, 'Les', 'joyau', 'joyaux', 'de la couronne britannique brillent à la tour de Londres.', 'Après « les », le nom est au pluriel ; les noms en -au prennent un x : des joyaux.'),
     P('a1-voy-206', 2, T, 'Dans les jardins de Vienne, des parents poussent des', 'landau', 'landaus', 'sous les arbres.', 'Après « des », le nom est au pluriel ; « landau » fait exception aux noms en -au et prend un s.'),
-    P('a1-voy-207', 2, T, 'Au Japon, on visite de nombreux', 'lieu', 'lieux', 'sacrés, comme les temples de Kyoto.', 'Après « de nombreux », le nom est au pluriel ; les noms en -eu prennent un x : des lieux.'),
+    P('a1-voy-207', 2, T, 'Sur sa route, Bashō visite de nombreux', 'lieu', 'lieux', 'sacrés du nord du Japon.', 'Après « de nombreux », le nom est au pluriel ; les noms en -eu prennent un x : des lieux.'),
     P('a1-voy-208', 2, T, 'Les', 'tableau', 'tableaux', 'du musée du Louvre attirent des visiteurs du monde entier.', 'Après « les », le nom est au pluriel ; les noms en -eau prennent un x : des tableaux.'),
     P('a1-voy-209', 2, T, 'Dans la baie d\'Halong, au Vietnam, de nombreuses', 'jonque', 'jonques', 'aux voiles rouges glissent entre les rochers.', 'Après « de nombreuses », il y a plusieurs jonques :le nom est au pluriel et prend un s.'),
     P('a1-voy-210', 2, T, 'Dans le désert de Gobi, en Mongolie, des', 'chameau', 'chameaux', 'portent les bagages des voyageurs.', 'Après « des », le nom est au pluriel ; les noms en -eau prennent un x : des chameaux.'),
@@ -82,7 +82,7 @@
     A('a2-voy-210', 2, T, 'À Londres, les bus à impériale sont', 'rouge', 'rouges', '.', 'L\'adjectif parle de « les bus » (masculin pluriel) : il finit déjà par e, on ajoute juste un s.'),
 
     // Palier 3 : saisie, féminins et pluriels irréguliers
-    A('a2-voy-301', 3, T, 'Ma tante est', 'heureux', 'heureuse', 'de revoir les fjords de Norvège.', 'L\'adjectif parle de « ma tante » (féminin singulier) : « heureux » devient « heureuse ».'),
+    A('a2-voy-301', 3, T, 'Helena Campbell est', 'heureux', 'heureuse', 'de guetter le rayon vert en Écosse.', 'L\'adjectif parle de « Helena Campbell » (féminin singulier) : « heureux » devient « heureuse ».'),
     A('a2-voy-302', 3, T, 'Pour ce voyage, ma sœur étrenne une valise', 'neuf', 'neuve', '.', 'L\'adjectif parle de « une valise » (féminin singulier) : « neuf » devient « neuve » au féminin.'),
     A('a2-voy-303', 3, T, 'Pour marcher au Machu Picchu, je prends une veste', 'léger', 'légère', '.', 'L\'adjectif parle de « une veste » (féminin singulier) : « léger » devient « légère », avec un accent grave.'),
     A('a2-voy-304', 3, T, 'Rome, la capitale de l\'Italie, est une ville très', 'ancien', 'ancienne', '.', 'L\'adjectif parle de « une ville » (féminin singulier) : « ancien » double le n et prend un e.'),
@@ -132,7 +132,7 @@
     V('a3-voy-210', 2, T, 'Le capitaine', 'saluer', 'salue', 'les passagers sur le pont du bateau.', '« Le capitaine » est au singulier, comme « il » : le verbe finit par -e, il salue.'),
 
     // Palier 3 : saisie, verbes fréquents des 2e et 3e groupes
-    V('a3-voy-301', 3, T, 'Notre avion', 'partir', 'part', 'pour Montréal à midi.', '« Notre avion » est au singulier, comme « il » : le verbe partir donne « il part », avec un t.'),
+    V('a3-voy-301', 3, T, 'Phileas Fogg', 'partir', 'part', 'pour Douvres le soir.', '« Phileas Fogg » est au singulier, comme « il » : le verbe partir donne « il part », avec un t.'),
     V('a3-voy-302', 3, T, 'Nous', 'prendre', 'prenons', 'le bateau pour visiter les îles de Croatie.', 'Le sujet est « nous » : le verbe prendre donne « nous prenons », avec un seul n.'),
     V('a3-voy-303', 3, T, 'Tu', 'voir', 'vois', 'la tour de Pise depuis la fenêtre ?', 'Le sujet est « tu » : le verbe voir prend un s à la fin, tu vois.'),
     V('a3-voy-304', 3, T, 'Ils', 'aller', 'vont', 'en Laponie pour admirer les aurores boréales.', 'Le sujet est « ils », au pluriel : le verbe aller change beaucoup et donne « ils vont ».'),

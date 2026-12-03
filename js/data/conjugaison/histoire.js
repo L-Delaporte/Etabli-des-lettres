@@ -8,7 +8,7 @@
 
   LettresBank.add('conj-1', [
     // Palier 1 (QCM) : verbes en -er, dont -cer et -ger avec nous
-    P('c1-his-101', 1, T, 'Au château, chaque matin, le seigneur', 'guider', 'guide', 'ses invités vers la grande salle.', '« Chaque matin » montre une action qui se répète : c\'est le présent. Avec « le seigneur » (il), un verbe en -er prend -e.', ['guides', 'guident', 'guidé']),
+    P('c1-his-101', 1, T, 'À Camelot, chaque matin, le roi Arthur', 'guider', 'guide', 'ses chevaliers vers la Table ronde.', '« Chaque matin » montre une action qui se répète : c\'est le présent. Avec « le roi Arthur » (il), un verbe en -er prend -e.', ['guides', 'guident', 'guidé']),
     P('c1-his-102', 1, T, 'En classe, nous', 'voyager', 'voyageons', 'de la grotte de Lascaux jusqu\'à la tour Eiffel.', 'Avec « nous », le présent prend -ons ; on garde le e après le g pour entendre le son [ʒ] : nous voyageons.', ['voyagons', 'voyageont', 'voyage']),
     P('c1-his-103', 1, T, 'Sur la frise du couloir, nous', 'avancer', 'avançons', 'du Moyen Âge vers la Renaissance.', 'Avec « nous », le présent prend -ons ; la cédille sous le c garde le son [s] : nous avançons.', ['avancons', 'avançont', 'avance']),
     P('c1-his-104', 1, T, 'Tu', 'raconter', 'racontes', 'à ton frère ta visite du château de Chambord.', 'Le sujet est « tu » : au présent, un verbe en -er prend toujours -es. On écrit tu racontes.', ['raconte', 'racontent', 'racontez']),
@@ -116,7 +116,7 @@
     F('c3-his-201', 2, T, 'Demain, quand la peinture sera sèche, tu', 'finir', 'finiras', 'ta maquette de la tour Eiffel.', '« Quand la peinture sera sèche » est au futur, donc « finir » aussi : on ajoute -as, tu finiras.'),
     F('c3-his-202', 2, T, 'L\'été prochain, quand nous serons en Bretagne, nous', 'prendre', 'prendrons', 'le temps de voir les menhirs de Carnac.', '« Quand nous serons » est au futur. « Prendre » perd son e final, puis on ajoute -ons : nous prendrons.'),
     F('c3-his-203', 2, T, 'Dès que j\'aurai un carnet neuf, j\'', 'écrire', 'écrirai', 'le récit d\'une apprentie verrière à Chartres.', '« Dès que j\'aurai » est au futur. « Écrire » perd son e final, puis -ai avec « je » : j\'écrirai.'),
-    F('c3-his-204', 2, T, 'Dans un mois, quand les costumes seront cousus, les élèves', 'jouer', 'joueront', 'une comédie de Molière.', '« Quand les costumes seront cousus » annonce le futur. On garde l\'infinitif avec son e muet : ils joueront.'),
+    F('c3-his-204', 2, T, 'Dans un mois, quand les costumes seront cousus, les élèves', 'jouer', 'joueront', 'Le Bourgeois gentilhomme de Molière.', '« Quand les costumes seront cousus » annonce le futur. On garde l\'infinitif avec son e muet : ils joueront.'),
     F('c3-his-205', 2, T, 'Demain, lorsqu\'il reviendra, nous', 'remercier', 'remercierons', 'le guide qui nous a montré l\'Acropole d\'Athènes.', '« Lorsqu\'il reviendra » est au futur. On garde l\'infinitif avec son e muet, puis -ons : nous remercierons.'),
     F('c3-his-206', 2, T, 'Dans quelques années, vous', 'lire', 'lirez', 'toutes les fables de La Fontaine.', '« Dans quelques années » annonce le futur. « Lire » perd son e final, puis on ajoute -ez avec « vous » : vous lirez.'),
     F('c3-his-207', 2, T, 'Quand elle entrera en sixième, ma sœur', 'apprendre', 'apprendra', 'l\'histoire de la Rome antique.', '« Quand elle entrera » annonce le futur. « Apprendre » perd son e final, puis -a avec « elle ».'),
@@ -149,7 +149,7 @@
 
   LettresBank.add('conj-4', [
     // Palier 1 (QCM) : les quatre formes
-    E('c4-his-101', 1, T, 'Le petit copiste va', 'retrouver', 'retrouver', 'son maître à la bibliothèque de l\'abbaye.', 'Après le verbe « aller », le second verbe reste à l\'infinitif : remplace par « vendre », c\'est -er.', ['retrouvé', 'retrouvait', 'retrouvez']),
+    E('c4-his-101', 1, T, 'Le jeune d\'Artagnan va', 'retrouver', 'retrouver', 'ses amis Athos, Porthos et Aramis.', 'Après le verbe « aller », le second verbe reste à l\'infinitif : remplace par « vendre », c\'est -er.', ['retrouvé', 'retrouvait', 'retrouvez']),
     E('c4-his-102', 1, T, 'Bartholdi a', 'donner', 'donné', 'sa forme à la statue de la Liberté.', 'Après l\'auxiliaire « avoir » (a), c\'est le participe passé : remplace par « vendu », c\'est -é.', ['donner', 'donnait', 'donnez']),
     E('c4-his-103', 1, T, 'Autrefois, les Incas', 'célébrer', 'célébraient', 'le Soleil par une grande fête.', '« Autrefois » indique l\'imparfait : on dirait « vendaient ». Avec « les Incas » (ils), on écrit -aient.', ['célébrer', 'célébré', 'célébrez']),
     E('c4-his-104', 1, T, 'Pour la frise, vous', 'chercher', 'cherchez', 'des images de la Renaissance.', 'Le sujet est « vous » : au présent, la terminaison est -ez. Remplace par « vous prenez » pour vérifier.', ['chercher', 'cherché', 'cherchait']),

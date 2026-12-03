@@ -10,7 +10,7 @@
     // Palier 1 : QCM a / à / as / ah
     A('h1-esp-101', 1, T, 'La sonde', 'a', 'photographié les anneaux de Saturne.'),
     A('h1-esp-102', 1, T, 'L\'astronaute', 'a', 'flotté dans la cabine pendant tout le repas.'),
-    A('h1-esp-103', 1, T, 'Mon frère', 'a', 'reçu une carte du ciel pour son anniversaire.'),
+    A('h1-esp-103', 1, T, 'Le Petit Prince', 'a', 'quitté sa toute petite planète pour voyager.'),
     A('h1-esp-104', 1, T, 'Nous irons', 'à', 'l\'observatoire samedi soir.'),
     A('h1-esp-105', 1, T, 'La station spatiale tourne', 'à', 'environ quatre cents kilomètres au-dessus de nous.'),
     A('h1-esp-106', 1, T, 'Ma sœur rêve de marcher', 'à', 'la surface de la Lune.'),
@@ -57,7 +57,7 @@
     S('h2-esp-101', 1, T, 'L\'astronaute range', 'son', 'casque dans le casier.'),
     S('h2-esp-102', 1, T, 'Les anneaux de Saturne', 'sont', 'faits surtout de glace.'),
     O('h2-esp-103', 1, T, 'Depuis la Terre,', 'on', 'voit toujours la même face de la Lune.'),
-    O('h2-esp-104', 1, T, 'Les astronomes', 'ont', 'découvert une nouvelle comète.'),
+    O('h2-esp-104', 1, T, 'Micromégas et son ami', 'ont', 'voyagé de planète en planète.'),
     S('h2-esp-105', 1, T, 'La sonde allume', 'son', 'moteur pour changer de route.'),
     S('h2-esp-106', 1, T, 'Les aurores polaires', 'sont', 'vertes, roses ou violettes.'),
     O('h2-esp-107', 1, T, 'Ce soir,', 'on', 'observe la Lune avec toute la classe.'),
@@ -107,7 +107,7 @@
     U('h3-esp-105', 1, T, 'Montre-moi', 'où', 'tu as vu l\'étoile filante.'),
     U('h3-esp-106', 1, T, 'La comète reviendra dans dix', 'ou', 'onze ans.'),
     C('h3-esp-107', 1, T, '', 'Ce', 'télescope permet de voir des galaxies lointaines.'),
-    C('h3-esp-108', 1, T, 'La Lune', 'se', 'lève derrière la colline.'),
+    C('h3-esp-108', 1, T, 'Le Gun-Club', 'se', 'lance un défi : atteindre la Lune.'),
     U('h3-esp-109', 1, T, 'Préfères-tu les étoiles filantes', 'ou', 'les aurores ?'),
     C('h3-esp-110', 1, T, 'La station spatiale', 'se', 'déplace à très grande vitesse.'),
 

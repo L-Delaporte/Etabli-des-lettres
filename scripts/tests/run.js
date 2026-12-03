@@ -11,7 +11,8 @@ const path = require('path');
 const vm = require('vm');
 
 const ROOT = path.resolve(__dirname, '..', '..');
-const steps = [['Versions des ressources (cache)', ['scripts/build_versions.js', '--check']]];
+const steps = [['Versions des ressources (cache)', ['scripts/build_versions.js', '--check']],
+  ['Liens exercices → livres', ['scripts/build_refs_livres.js', '--check']]];
 for (const name of fs.readdirSync(__dirname).sort()) {
   if (/^test_.*\.js$/.test(name)) steps.push([name, [`scripts/tests/${name}`]]);
 }

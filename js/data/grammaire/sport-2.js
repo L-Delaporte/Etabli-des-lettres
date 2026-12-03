@@ -67,7 +67,7 @@
   LettresBank.add('gram-6', [
     // Palier 1 : repérer le COI (avec à ou de)
     I('g6-spo-101', 1, T, 'Dans « Les joueurs obéissent [à l\'arbitre] sans discuter », ' + FCT, COI, [COD, SUJ, CCL], 'Ils obéissent à qui ? à l\'arbitre. Le petit mot « à » relie le verbe au complément : c\'est un COI.'),
-    I('g6-spo-102', 1, T, 'Dans « Le capitaine parle [à ses coéquipiers] avant le match », ' + FCT, COI, [COD, SUJ, CCT], 'Il parle à qui ? à ses coéquipiers. On peut dire « il leur parle » : c\'est un COI.'),
+    I('g6-spo-102', 1, T, 'Dans « Le jeune d\'Artagnan parle [à ses amis] avant l\'entraînement », ' + FCT, COI, [COD, SUJ, CCT], 'Il parle à qui ? à ses amis. On peut dire « il leur parle » : c\'est un COI.'),
     I('g6-spo-103', 1, T, 'Dans « Depuis l\'été, ma sœur rêve [d\'une médaille d\'or] », ' + FCT, COI, [COD, SUJ, CCT], 'Elle rêve de quoi ? d\'une médaille d\'or. Le petit mot « de » relie le verbe au complément : c\'est un COI.'),
     I('g6-spo-104', 1, T, 'Dans « Le basketteur lance [le ballon] vers le panier », ' + FCT, COD, [COI, SUJ, CCL], 'Il lance quoi ? le ballon. Pas de petit mot entre le verbe et le complément : c\'est un COD.'),
     I('g6-spo-105', 1, T, 'Dans « Les cyclistes profitent [de la descente] pour se reposer », ' + FCT, COI, [COD, SUJ, CCL], 'Ils profitent de quoi ? de la descente. Le complément est relié par « de » : c\'est un COI.'),
@@ -115,7 +115,7 @@
     // Palier 1 : lieu, temps, manière ou cause ?
     K('g7-spo-101', 1, T, 'Dans « Les enfants nagent [dans la piscine municipale] », ' + FCT, CCL, [CCT, CCM, CCC], 'Ce groupe répond à la question « où ? » : les enfants nagent où ? dans la piscine. C\'est un complément de lieu.'),
     K('g7-spo-102', 1, T, 'Dans « [Samedi prochain], notre équipe de football joue la finale », ' + FCT, CCT, [CCL, CCM, CCC], 'Ce groupe répond à « quand ? » : quand l\'équipe joue-t-elle ? samedi prochain. C\'est un complément de temps.'),
-    K('g7-spo-103', 1, T, 'Dans « Le skieur descend la pente [avec prudence] », ' + FCT, CCM, [CCL, CCT, CCC], 'Ce groupe répond à « comment ? » : il descend comment ? avec prudence. C\'est un complément de manière.'),
+    K('g7-spo-103', 1, T, 'Dans « Robin des Bois tire à l\'arc [avec précision] », ' + FCT, CCM, [CCL, CCT, CCC], 'Ce groupe répond à « comment ? » : il tire comment ? avec précision. C\'est un complément de manière.'),
     K('g7-spo-104', 1, T, 'Dans « [À cause de la neige], le match de football est reporté », ' + FCT, CCC, [CCL, CCT, CCM], 'Ce groupe répond à « pourquoi ? » : pourquoi le match est-il reporté ? à cause de la neige. C\'est la cause.'),
     K('g7-spo-105', 1, T, 'Dans « Les cyclistes roulent [sur une petite route de campagne] », ' + FCT, CCL, [CCT, CCM, CCC], 'Ce groupe répond à « où ? » : ils roulent où ? sur une petite route. C\'est un complément de lieu.'),
     K('g7-spo-106', 1, T, 'Dans « Les joueurs s\'échauffent [avant le coup d\'envoi] », ' + FCT, CCT, [CCL, CCM, CCC], 'Ce groupe répond à « quand ? » : ils s\'échauffent quand ? avant le coup d\'envoi. C\'est un complément de temps.'),
@@ -161,7 +161,7 @@
   LettresBank.add('gram-8', [
     // Palier 1 : attribut après être, sembler, devenir, rester…
     A('g8-spo-101', 1, T, 'Dans « Ma cousine est [gardienne de but] », ' + FCT, ATT, [COD, SUJ, CCL], 'Après le verbe « être », ce groupe dit qui est ma cousine : ma cousine = gardienne de but. C\'est un attribut.'),
-    A('g8-spo-102', 1, T, 'Dans « Les nageurs semblent [fatigués] après la course », ' + FCT, ATT, [COD, SUJ, CCL], 'Après « sembler », ce mot dit comment sont les nageurs : les nageurs = fatigués. C\'est un attribut.'),
+    A('g8-spo-102', 1, T, 'Dans « Passepartout semble [fatigué] après la course », ' + FCT, ATT, [COD, SUJ, CCL], 'Après « sembler », ce mot dit comment est Passepartout : Passepartout = fatigué. C\'est un attribut.'),
     A('g8-spo-103', 1, T, 'Dans « Ce vélo de course paraît [très léger] », ' + FCT, ATT, [COD, SUJ, CCL], 'Après « paraître », ce groupe dit comment est le vélo : le vélo = très léger. C\'est un attribut.'),
     A('g8-spo-104', 1, T, 'Dans « Avec les années, mon frère devient [un excellent skieur] », ' + FCT, ATT, [COD, SUJ, CCL], 'Après « devenir », mon frère = un excellent skieur : c\'est la même personne. C\'est un attribut du sujet.'),
     A('g8-spo-105', 1, T, 'Dans « Le joueur frappe [le ballon] du pied gauche », ' + FCT, COD, [ATT, SUJ, CCL], 'Le joueur n\'est pas le ballon : ce sont deux choses différentes. Il frappe quoi ? le ballon : c\'est un COD.'),

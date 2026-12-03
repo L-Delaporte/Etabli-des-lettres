@@ -49,7 +49,7 @@
     M('u1-his-403', 4, T, "Pour les Grecs, le vainqueur d'une course à Olympie devient un", "héro…", "héros", "que toute sa cité honore.", "Piège ! Même au singulier, « héros » finit par un s, qu'aucun mot de sa famille ne fait entendre."),
     M('u1-his-404', 4, T, "À l'école de Jules Ferry, les élèves font de la gymnastique pour fortifier leur", "cor…", "corps", ".", "Piège ! « Corporel » donne le p, puis retiens le s : « corps » finit par ps, même au singulier."),
     M('u1-his-405', 4, T, "Après une longue journée d'écriture, le moine copiste repose son", "bra…", "bras", ".", "Piège ! Même au singulier, « bras » finit par un s. Pense au « brassard », qu'on porte autour du bras."),
-    M('u1-his-406', 4, T, "Pour un bal masqué à Versailles, une dame de la cour cache son visage sous un", "lou…", "loup", "de velours noir.", "Piège ! Ce masque porte le nom de l'animal, et « louve » ou « louveteau » ne font entendre qu'un v. Le p de « loup » ne s'entend nulle part : à mémoriser."),
+    M('u1-his-406', 4, T, "Pour le bal costumé, déguisée en comédienne du Capitaine Fracasse, Léa cache son visage sous un", "lou…", "loup", "de velours noir.", "Piège ! Ce masque porte le nom de l'animal, et « louve » ou « louveteau » ne font entendre qu'un v. Le p de « loup » ne s'entend nulle part : à mémoriser."),
     M('u1-his-407', 4, T, "Depuis la création du système métrique, on mesure le", "poi…", "poids", "en grammes et en kilogrammes.", "Piège ! « Poids » finit par ds, sans qu'aucun mot de sa famille ne les fasse entendre : à mémoriser."),
     M('u1-his-408', 4, T, "Venue de Chine, la soie est un tissu", "dou…", "doux", "et brillant.", "Piège ! Au féminin, on dit « douce », mais au masculin, « doux » finit par un x muet."),
     M('u1-his-409', 4, T, "Au pied de la cathédrale, le tailleur de pierre range chaque", "outi…", "outil", "dans sa loge.", "Piège ! On dit « outi », mais on écrit un l muet à la fin. « Outillage » garde ce l : pense à lui pour t'en souvenir."),
@@ -113,7 +113,7 @@
     A('u3-his-103', 1, T, "Le 14 juillet est la", "f…te", "fête", "nationale de la France.", "L'accent circonflexe remplace un ancien s, qu'on retrouve dans « festival » et « festivités ».", ["fète", "fete", "féte"]),
     A('u3-his-104', 1, T, "Jules Ferry rend l'", "…cole", "école", "gratuite pour tous les enfants.", "Coupe : é-co-le. Le e finit la syllabe et se dit « é » : il prend un accent aigu.", ["ecole", "ècole", "êcole"]),
     A('u3-his-105', 1, T, "Blanche de Castille est la", "m…re", "mère", "de Saint Louis.", "Coupe : mè-re. Devant la syllabe « re » au e muet, on écrit è, comme dans « rivière ».", ["mére", "mere", "mêre"]),
-    A('u3-his-106', 1, T, "Le château de Fontainebleau est entouré d'une grande", "for…t", "forêt", ".", "L'accent circonflexe remplace un ancien s, qu'on retrouve dans « forestier », celui qui garde la forêt.", ["forèt", "foret", "forét"]),
+    A('u3-his-106', 1, T, "Robin des Bois et ses compagnons vivent dans la", "for…t", "forêt", "de Sherwood.", "L'accent circonflexe remplace un ancien s, qu'on retrouve dans « forestier », celui qui garde la forêt.", ["forèt", "foret", "forét"]),
     A('u3-his-107', 1, T, "Au village gaulois, la", "ch…vre", "chèvre", "donne du lait pour le fromage.", "Coupe : chè-vre. Devant la syllabe « vre » au e muet, on écrit è, comme dans « lièvre ».", ["chévre", "chevre", "chêvre"]),
     A('u3-his-108', 1, T, "La statue de la Liberté porte une couronne sur la", "t…te", "tête", ".", "L'accent circonflexe remplace un ancien s : en ancien français, on écrivait « teste ».", ["tète", "tete", "téte"]),
     A('u3-his-109', 1, T, "Les Mayas observent les", "…toiles", "étoiles", "pour régler leur calendrier.", "Coupe : é-toi-les. Le e finit la syllabe et se dit « é » : il prend un accent aigu.", ["etoiles", "ètoiles", "êtoiles"]),
@@ -158,7 +158,7 @@
 
   LettresBank.add('us-4', [
     // Palier 1 : QCM, m devant m, b, p
-    B('u4-his-101', 1, T, "À Versailles, une", "tro…pette", "trompette", "annonce l'arrivée du roi.", "Devant le p, on écrit m au lieu de n : une trompette, comme un temple.", ["tronpette", "trompete", "tranpette"]),
+    B('u4-his-101', 1, T, "Monsieur Jourdain aime beaucoup le son de la", "tro…pette", "trompette", "marine.", "Devant le p, on écrit m au lieu de n : une trompette, comme un temple.", ["tronpette", "trompete", "tranpette"]),
     B('u4-his-102', 1, T, "Au Moyen Âge, le paysan laboure son", "cha…p", "champ", "avec un bœuf.", "Devant le p, on écrit m au lieu de n : un champ. Le p final ne se dit pas, mais il est bien là !", ["chanp", "champe", "chanps"]),
     B('u4-his-103', 1, T, "Les bâtisseurs de cathédrales travaillent", "ense…ble", "ensemble", "pendant des années.", "Devant le b, on écrit m au lieu de n : ensemble. Le premier « en » est devant un s : il garde son n.", ["ensenble", "ansemble", "ensembe"]),
     B('u4-his-104', 1, T, "À Delphes, en Grèce, le", "te…ple", "temple", "d'Apollon accueillait les visiteurs.", "Devant le p, on écrit m au lieu de n : un temple, comme une trompette.", ["tenple", "tample", "tanple"]),

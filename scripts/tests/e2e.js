@@ -336,6 +336,40 @@ const nextQ = `document.querySelector('.ex-actions .btn').click(), true`;
     await shot('08-etagere');
   });
 
+  await step('Liens entre livres, « En savoir plus » depuis un exercice et retour à la série', async () => {
+    await ev(`location.hash = '#/livre/hobbit'`);
+    await waitFor('!!document.querySelector(\'.plus-loin a[href="#/livre/seigneur-anneaux"]\')');
+    // Sauvegarde fraîche, thème mythes (riche en références), puis on remet la progression du test
+    const saved = await ev(`localStorage.getItem('${'lettres_progress_v1'}')`);
+    await ev(`LettresStorage.reset(); LettresStorage.update(d => { d.user.interests = ['mythes']; d.user.onboarded = true; return d; }), location.hash = '#/terre/homo-1', true`);
+    await waitFor('[...document.querySelectorAll("main a, main button")].some(b => /depuis le début/.test(b.textContent)) || !!document.querySelector(".sentence")');
+    const found = await ev(`(async () => {
+      const door = [...document.querySelectorAll('main a, main button')].find(b => /depuis le début/.test(b.textContent));
+      if (door) door.click();
+      for (let k = 0; k < 40 && !document.querySelector('.livre-ref'); k++) {
+        await new Promise(r => setTimeout(r, 150));
+        const opt = [...document.querySelectorAll('main button')].find(b => b.offsetParent && !b.disabled && /^(a|à|as|ah|Ah|et|est|es|ai)$/.test(b.textContent.trim()));
+        if (!opt) return 'pas de QCM';
+        opt.click();
+        await new Promise(r => setTimeout(r, 150));
+        if (document.querySelector('.livre-ref')) break;
+        const nx = [...document.querySelectorAll('.ex-actions .btn.primary')].find(b => /suivante/.test(b.textContent));
+        if (nx) nx.click();
+      }
+      return !!document.querySelector('.livre-ref') && /suivante/.test(document.activeElement.textContent);
+    })()`);
+    if (found !== true) throw new Error('bouton « En savoir plus » : ' + found);
+    await ev(`document.querySelector('.livre-ref').click(), true`);
+    await waitFor('!!document.querySelector(".livre-pop .lp-more h3")');
+    await shot('09-en-savoir-plus');
+    await ev(`document.querySelector('.livre-pop .btn.primary').click(), true`);
+    await waitFor('/^#\\/livre\\//.test(location.hash) && !!document.querySelector(".livre-retour a")');
+    await ev(`document.querySelector('.livre-retour a').click(), true`);
+    await waitFor('location.hash === "#/terre/homo-1" && !!document.querySelector(".sentence") && !document.querySelector(".livre-ref")');
+    await ev(`localStorage.setItem('lettres_progress_v1', ${JSON.stringify(saved)}), location.hash = '#/', location.reload(), true`);
+    await sleep(1200);
+  });
+
   await step('Mobile (390 px) et sombre : pas de débordement, barre d\'onglets en bas', async () => {
     await send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-color-scheme', value: 'dark' }] });
     // Rien ne sort de l'écran ni de sa carte (ex. : un mot long dans un bouton de réponse)

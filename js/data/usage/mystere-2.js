@@ -59,7 +59,7 @@
   LettresBank.add('us-6', [
     // Palier 1 : QCM, g dur ou g doux selon la lettre qui suit
     G('u6-mys-101', 1, T, 'Les enfants partagent un', '…âteau', 'gâteau', 'pour fêter l\'enquête réussie.', 'Devant le a, le g est dur : un gâteau. Pas besoin d\'ajouter un u ni un e.', ['guâteau', 'jâteau', 'geâteau']),
-    G('u6-mys-102', 1, T, 'Une', 'ba…e', 'bague', 'en argent a disparu du coffret à bijoux.', 'Pour garder un g dur devant le e, on ajoute un u : une bague. Sans lui, on lirait « baje ».', ['bage', 'bagge', 'baghe']),
+    G('u6-mys-102', 1, T, 'Arsène Lupin a-t-il pris la', 'ba…e', 'bague', 'en argent ?', 'Pour garder un g dur devant le e, on ajoute un u : une bague. Sans lui, on lirait « baje ».', ['bage', 'bagge', 'baghe']),
     G('u6-mys-103', 1, T, 'Le', 'pi…on', 'pigeon', 'voyageur apporte un message codé.', 'Pour garder un g doux devant le o, on glisse un e : un pigeon. Sans lui, on lirait « pigon ».', ['pigon', 'pijon', 'piguon']),
     G('u6-mys-104', 1, T, 'Une', '…irafe', 'girafe', 'en peluche a disparu de la chambre.', 'Devant le i, le g devient doux comme un j : une girafe. Pas besoin d\'ajouter un e.', ['guirafe', 'jirafe', 'gerafe']),
     G('u6-mys-105', 1, T, 'Lou joue un air de', '…itare', 'guitare', 'pour fêter la fin de l\'enquête.', 'Pour garder un g dur devant le i, on ajoute un u : une guitare. Sans lui, on lirait « jitare ».', ['gitare', 'ghitare', 'gétare']),
@@ -115,7 +115,7 @@
     H('u7-mys-105', 1, T, 'Le code secret suit le', 'r…thme', 'rythme', 'de la musique.', 'Ici, le son « i » s\'écrit y, une lettre venue du grec : rythme. Pense à « rythmique ».', ['rithme', 'rhythme', 'ritme']),
     H('u7-mys-106', 1, T, 'Le rendez-vous est fixé à huit', '…eures', 'heures', 'devant la bibliothèque.', 'Le h du début ne se prononce pas, mais il s\'écrit : huit heures. Pense à « horaire ».', ['eures', 'euhres', 'heurres']),
     H('u7-mys-107', 1, T, 'Le', '…armacien', 'pharmacien', 'a retrouvé le parapluie oublié.', 'Le ph se prononce « f » : pharmacien. Pense à « pharmacie », de la même famille, qui garde le ph.', ['farmacien', 'fharmacien', 'ffarmacien']),
-    H('u7-mys-108', 1, T, 'L\'enquêtrice propose une', 'h…pothèse', 'hypothèse', 'pour expliquer la disparition.', 'Ici, le son « i » s\'écrit y, une lettre venue du grec : hypothèse. C\'est un mot savant à mémoriser.', ['hipothèse', 'hhypothèse', 'hiypothèse']),
+    H('u7-mys-108', 1, T, 'Sherlock Holmes propose une', 'h…pothèse', 'hypothèse', 'pour expliquer la disparition.', 'Ici, le son « i » s\'écrit y, une lettre venue du grec : hypothèse. C\'est un mot savant à mémoriser.', ['hipothèse', 'hhypothèse', 'hiypothèse']),
     H('u7-mys-109', 1, T, 'Grâce à une loupe, le', 'm…stère', 'mystère', 'est enfin résolu.', 'Ici, le son « i » s\'écrit y : mystère. Pense à « mystérieux », de la même famille, qui garde le y.', ['mistère', 'mysstère', 'miystère']),
     H('u7-mys-110', 1, T, 'Le chien qui a retrouvé la balle est le', '…éros', 'héros', 'du jour.', 'Le h du début s\'écrit même s\'il ne s\'entend pas : le héros. Pense à « héroïne », de la même famille.', ['théros', 'hhéros', 'ééros']),
 
@@ -137,7 +137,7 @@
     H('u7-mys-303', 3, T, 'Le', 's…mbole', 'symbole', 'dessiné sur la porte montre le chemin.', 'Ici, le son « i » s\'écrit y : un symbole. Pense à « symbolique », de la même famille, qui garde le y.'),
     H('u7-mys-304', 3, T, 'Un', 'tro…ée', 'trophée', 'doré a disparu de la vitrine du club.', 'Le ph se prononce « f » : un trophée. C\'est un mot savant venu du grec, à mémoriser avec son ph.'),
     H('u7-mys-305', 3, T, 'La', 'p…ramide', 'pyramide', 'de cartes cache un petit papier.', 'Ici, le son « i » s\'écrit y : une pyramide. C\'est un mot savant, à mémoriser avec son y.'),
-    H('u7-mys-306', 3, T, 'Dans le grenier poussiéreux, l\'', 'atmos…ère', 'atmosphère', 'devient soudain étrange et silencieuse.', 'Le ph se prononce « f » : atmosphère. C\'est un mot savant venu du grec, qui contient « sphère ».'),
+    H('u7-mys-306', 3, T, 'Dans Le Fantôme de Canterville, chez les Otis, l\'', 'atmos…ère', 'atmosphère', 'reste joyeuse malgré le spectre.', 'Le ph se prononce « f » : atmosphère. C\'est un mot savant venu du grec, qui contient « sphère ».'),
     H('u7-mys-307', 3, T, 'L\'', 'or…ographe', 'orthographe', 'du message codé est pleine de fautes exprès.', 'Le th se prononce « t » : orthographe. C\'est un mot savant venu du grec, à mémoriser avec son th.'),
     H('u7-mys-308', 3, T, 'Dans le bocal, les enfants découvrent une', '…rysalide', 'chrysalide', 'de papillon.', 'Ici, ch se prononce « k » : une chrysalide. C\'est un mot savant, à mémoriser comme « chorale ».'),
     H('u7-mys-309', 3, T, 'Le', 'ma…ématicien', 'mathématicien', 'résout l\'énigme des nombres.', 'Le th se prononce « t » : mathématicien. Pense à « mathématiques », de la même famille.'),

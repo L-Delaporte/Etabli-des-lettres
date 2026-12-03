@@ -20,8 +20,8 @@
     C('c5-spo-110', 1, T, 'À la mi-temps du match d\'hier, tu as', 'boire', 'bu', 'une grande gourde d\'eau fraîche.', '« Le match d\'hier » et « tu as » : passé composé. « Boire » a un participe passé très court en -u : bu.', ['bus', 'but', 'boire']),
 
     // Palier 2 : saisie, participes en -is, -it, -u, -int après avoir
-    C('c5-spo-201', 2, T, 'Hier, mon frère a', 'prendre', 'pris', 'le départ de sa première course de vélo.', '« Hier » et « a » : passé composé. Au féminin on dit « prise » : on entend le s, donc le participe est pris.'),
-    C('c5-spo-202', 2, T, 'L\'année dernière, j\'ai', 'apprendre', 'appris', 'à nager le crawl à la piscine du quartier.', '« L\'année dernière » et « j\'ai » : passé composé. Comme « prendre », le participe finit par -is : appris (apprise).'),
+    C('c5-spo-201', 2, T, 'Hier, Phileas Fogg a', 'prendre', 'pris', 'le départ de son tour du monde.', '« Hier » et « a » : passé composé. Au féminin on dit « prise » : on entend le s, donc le participe est pris.'),
+    C('c5-spo-202', 2, T, 'L\'année dernière, j\'ai', 'apprendre', 'appris', 'l\'escrime au club, comme d\'Artagnan.', '« L\'année dernière » et « j\'ai » : passé composé. Comme « prendre », le participe finit par -is : appris (apprise).'),
     C('c5-spo-203', 2, T, 'Samedi, après le match, nous avons', 'dire', 'dit', 'merci à l\'arbitre et à nos adversaires.', 'Après « nous avons », il faut le participe passé. Au féminin on dit « dite » : on entend le t, donc dit.'),
     C('c5-spo-204', 2, T, 'Hier, les nageuses ont', 'battre', 'battu', 'le record du club au relais.', '« Hier » et l\'auxiliaire « ont » : passé composé. « Battre » a un participe passé en -u : battu.'),
     C('c5-spo-205', 2, T, 'Ce matin, vous avez', 'voir', 'vu', 'les skieurs s\'élancer sur la piste noire.', '« Ce matin » et « vous avez » : passé composé. « Voir » a un participe passé très court en -u : vu.'),
@@ -171,7 +171,7 @@
 
     // Palier 2 : saisie, passés simples en -it, -irent, -îmes
     S('c8-spo-201', 2, T, 'Soudain, le gardien', 'bondir', 'bondit', 'vers la droite et bloqua le tir.', '« Soudain » et « bloqua » : passé simple. « Bondir » fait comme « finir » : avec « il », la terminaison est -it.'),
-    S('c8-spo-202', 2, T, 'Ce jour-là, Lina', 'prendre', 'prit', 'le départ du cross avec cent autres enfants.', '« Ce jour-là » : action terminée, passé simple. « Prendre » fait prit avec « elle », en -it.'),
+    S('c8-spo-202', 2, T, 'Ce jour-là, une admiratrice de Hans Brinker', 'prendre', 'prit', 'le départ de la course de patins.', '« Ce jour-là » : action terminée, passé simple. « Prendre » fait prit avec « elle », en -it.'),
     S('c8-spo-203', 2, T, 'Tout à coup, les coureurs', 'sortir', 'sortirent', 'du virage et foncèrent vers l\'arrivée.', '« Tout à coup » et « foncèrent » : passé simple. « Sortir » fait -irent avec « ils » : sortirent.'),
     S('c8-spo-204', 2, T, 'Alors l\'entraîneur', 'choisir', 'choisit', 'Emma comme capitaine et lui confia le brassard.', '« Alors » et « confia » : passé simple. « Choisir » fait comme « finir » : avec « il », -it.'),
     S('c8-spo-205', 2, T, 'Ce jour-là, nous', 'partir', 'partîmes', 'à l\'aube pour une grande randonnée à vélo.', '« Ce jour-là » : passé simple. Avec « nous », « partir » fait -îmes, avec un accent circonflexe sur le i.'),

@@ -70,7 +70,7 @@
     H('a6-inv-110', 1, T, 'En 1895, les frères Lumière ont', 'présenter', 'présenté', 'leur cinématographe à Paris.', 'Ils ont présenté quoi ? « leur cinématographe », placé après le verbe : avec « avoir », pas d\'accord.', ['présentés', 'présentée', 'présenter']),
 
     // Palier 2 : saisie, toujours sans accord
-    H('a6-inv-201', 2, T, 'Nos parents ont', 'visiter', 'visité', 'le musée des Arts et Métiers à Paris.', 'Ils ont visité quoi ? « le musée », placé après le verbe : avec « avoir », le participe ne s\'accorde pas.'),
+    H('a6-inv-201', 2, T, 'Nos parents ont', 'visiter', 'visité', 'une exposition sur Cinq semaines en ballon.', 'Ils ont visité quoi ? « une exposition », placée après le verbe : avec « avoir », le participe ne s\'accorde pas.'),
     H('a6-inv-202', 2, T, 'L\'inventrice a', 'dessiner', 'dessiné', 'les plans de sa machine dans un carnet.', 'Elle a dessiné quoi ? « les plans », placés après le verbe : avec « avoir », pas d\'accord, dessiné.'),
     H('a6-inv-203', 2, T, 'Ces chercheuses ont', 'découvrir', 'découvert', 'un nouveau matériau très léger.', 'Elles ont découvert quoi ? « un matériau », après le verbe : pas d\'accord, ni avec lui, ni avec le sujet.'),
     H('a6-inv-204', 2, T, 'En 1885, Karl Benz a', 'construire', 'construit', 'l\'une des premières voitures à moteur.', 'Il a construit quoi ? « l\'une des premières voitures », placé après le verbe : avec « avoir », pas d\'accord.'),
@@ -79,7 +79,7 @@
     H('a6-inv-207', 2, T, 'Nous avons', 'réussir', 'réussi', 'notre expérience du premier coup.', 'Nous avons réussi quoi ? « notre expérience », placée après le verbe : avec « avoir », pas d\'accord.'),
     H('a6-inv-208', 2, T, 'Denis Papin a', 'imaginer', 'imaginé', 'une machine qui utilise la force de la vapeur.', 'Il a imaginé quoi ? « une machine », placée après le verbe : avec « avoir », le participe reste imaginé.'),
     H('a6-inv-209', 2, T, 'Toute la classe a', 'fabriquer', 'fabriqué', 'des lampes avec des piles et des fils.', 'La classe a fabriqué quoi ? « des lampes », placées après le verbe : avec « avoir », pas d\'accord.'),
-    H('a6-inv-210', 2, T, 'Mes cousines ont', 'écrire', 'écrit', 'un article sur les robots de demain.', 'Elles ont écrit quoi ? « un article », après le verbe : avec « avoir », pas d\'accord avec le sujet.'),
+    H('a6-inv-210', 2, T, 'Mes cousines ont', 'écrire', 'écrit', 'un article sur le Nautilus du capitaine Nemo.', 'Elles ont écrit quoi ? « un article », après le verbe : avec « avoir », pas d\'accord avec le sujet.'),
 
     // Palier 3 : saisie, la réponse à « quoi ? » est avant (que, la, l', les) : accord
     H('a6-inv-301', 3, T, 'Les filaments que Thomas Edison a', 'essayer', 'essayés', 'se comptent par milliers.', 'Il a essayé quoi ? « que », qui remplace « les filaments », placé avant : accord au masculin pluriel.'),
@@ -95,7 +95,7 @@
 
     // Palier 4 : saisie, accord plus difficile à voir (combien de, quelles, chef éloigné)
     H('a6-inv-401', 4, T, 'La lunette que Galilée a', 'pointer', 'pointée', 'vers la Lune en 1609 lui a montré des montagnes.', 'Galilée a pointé quoi ? « que », c\'est-à-dire « la lunette », placé avant : accord au féminin singulier.'),
-    H('a6-inv-402', 4, T, 'Des prototypes, l\'inventrice en a', 'fabriquer', 'fabriqué', 'plus de vingt.', '« En » placé avant n\'entraîne pas d\'accord : le participe reste fabriqué, même si « en » parle des prototypes.'),
+    H('a6-inv-402', 4, T, 'Des bonbons nouveaux, Willy Wonka en a', 'fabriquer', 'fabriqué', 'plus de deux cents.', '« En » placé avant n\'entraîne pas d\'accord : le participe reste fabriqué, même si « en » parle des bonbons.'),
     H('a6-inv-403', 4, T, 'Les trois heures que la machine a', 'fonctionner', 'fonctionné', 'ont suffi à tout trier.', '« Fonctionner » n\'a pas de COD : « que » indique la durée (pendant trois heures). Pas d\'accord, fonctionné.'),
     H('a6-inv-404', 4, T, 'Les robots que la professeure a', 'faire', 'fait', 'construire par ses élèves sont prêts.', '« Fait » suivi d\'un infinitif reste invariable : les robots ne sont pas « faits », ils sont construits.'),
     H('a6-inv-405', 4, T, 'Combien de prototypes les élèves ont-ils', 'fabriquer', 'fabriqués', '?', 'Ils ont fabriqué quoi ? « combien de prototypes », placé avant le verbe : accord au masculin pluriel.', { variants: ['fabriqué'] }),

@@ -158,8 +158,8 @@
 
   LettresBank.add('gram-11', [
     // Palier 1 : un mot de chaque sorte, dans des phrases simples
-    V('g11-ani-101', 1, T, 'Dans « Le lièvre court très vite dans le champ », quelle est la nature du mot [vite] ?', ADV, sauf(ADV, F11), '« Vite » ne change jamais et précise le verbe « court » : il court comment ? vite. C\'est un adverbe.'),
-    V('g11-ani-102', 1, T, 'Dans « Le poisson rouge nage dans son bocal », quelle est la nature du mot [dans] ?', PREP, sauf(PREP, F11), '« Dans » introduit le groupe « son bocal » : il nage dans son bocal. Un mot qui introduit un groupe est une préposition.'),
+    V('g11-ani-101', 1, T, 'Dans « Le lièvre de La Fontaine court très vite », quelle est la nature du mot [vite] ?', ADV, sauf(ADV, F11), '« Vite » ne change jamais et précise le verbe « court » : il court comment ? vite. C\'est un adverbe.'),
+    V('g11-ani-102', 1, T, 'Dans « Mowgli grandit dans la jungle avec les loups », quelle est la nature du mot [dans] ?', PREP, sauf(PREP, F11), '« Dans » introduit le groupe « la jungle » : il grandit dans la jungle. Un mot qui introduit un groupe est une préposition.'),
     V('g11-ani-103', 1, T, 'Dans « Le chat est petit mais il saute très haut », quelle est la nature du mot [mais] ?', CCO, sauf(CCO, F11), '« Mais » relie deux propositions. Il fait partie de « Mais où est donc Ornicar ? » : c\'est une conjonction de coordination.'),
     V('g11-ani-104', 1, T, 'Dans « Le chien remue la queue quand son maître rentre », quelle est la nature du mot [quand] ?', CSUB, sauf(CSUB, F11), '« Quand » introduit la proposition « quand son maître rentre », qui dépend de la principale : conjonction de subordination.'),
     V('g11-ani-105', 1, T, 'Dans « Les dauphins jouent souvent près des bateaux », quelle est la nature du mot [souvent] ?', ADV, sauf(ADV, F11), '« Souvent » ne change jamais et précise le verbe « jouent » : ils jouent quand ? souvent. C\'est un adverbe.'),
@@ -208,7 +208,7 @@
 
   LettresBank.add('gram-12', [
     // Palier 1 : une question par carte, des phrases simples
-    XN('g12-ani-101', 1, T, 'Dans « Le jeune lama mâchonne du foin frais », quelle est la nature du mot [mâchonne] ?', 'verbe', sauf('verbe', FN), 'On peut le conjuguer : je mâchonne, nous mâchonnons. Il dit ce que fait le lama : c\'est un verbe.'),
+    XN('g12-ani-101', 1, T, 'Dans « Le cheval Black Beauty mâchonne du foin frais », quelle est la nature du mot [mâchonne] ?', 'verbe', sauf('verbe', FN), 'On peut le conjuguer : je mâchonne, nous mâchonnons. Il dit ce que fait le cheval : c\'est un verbe.'),
     XS('g12-ani-102', 1, T, 'Dans « Les chevreuils bondissent dans la clairière », quel est le sujet du verbe [bondissent] ?', 'les chevreuils', ['la clairière', 'dans la clairière', 'les arbres'], '« Ce sont les chevreuils qui bondissent. » Le sujet est juste avant le verbe ; « dans la clairière » dit où.'),
     XP('g12-ani-103', 1, T, 'Quel est le type de cette phrase : [Nourris les poissons avant de partir.]', 'injonctive', sauf('injonctive', FT), 'Le verbe « Nourris » est à l\'impératif : la phrase donne un ordre ou un conseil. Elle est injonctive.'),
     XD('g12-ani-104', 1, T, 'Dans « Mon chat aime sa balle, il la garde près de lui », quelle est la nature du mot [la] ?', 'pronom', sauf('pronom', FD), '« La » est collé au verbe « garde » et remplace « sa balle » : il garde sa balle. C\'est un pronom.'),

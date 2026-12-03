@@ -26,7 +26,7 @@
     E('a5-oce-204', 2, T, 'Notre bateau est', 'entrer', 'entré', 'dans le port sous un grand soleil.', 'Le sujet « notre bateau » est masculin singulier : avec « être », le participe reste « entré », sans e ni s.'),
     E('a5-oce-205', 2, T, 'Ma sœur et ma mère sont', 'aller', 'allées', 'à la pêche aux crevettes.', 'Le sujet « ma sœur et ma mère » désigne deux filles : féminin pluriel, le participe prend -es, allées.'),
     E('a5-oce-206', 2, T, 'Les phoques gris sont', 'rester', 'restés', 'allongés sur les rochers tout l\'après-midi.', 'Qui est-ce qui est resté ? « Les phoques », masculin pluriel : avec « être », le participe prend un s, restés.'),
-    E('a5-oce-207', 2, T, 'Cette petite pieuvre est', 'sortir', 'sortie', 'de sa cachette pour explorer le récif.', 'Le sujet « cette petite pieuvre » est féminin singulier : avec « être », le participe prend un e, sortie.'),
+    E('a5-oce-207', 2, T, 'Cette pieuvre, amie de la Petite Fille de la mer, est', 'sortir', 'sortie', 'de sa cachette.', 'Le sujet « cette pieuvre » est féminin singulier : avec « être », le participe prend un e, sortie.'),
     E('a5-oce-208', 2, T, 'Les marins du chalutier sont', 'descendre', 'descendus', 'à terre pour visiter le village.', 'Le chef est « les marins », et non « chalutier » : masculin pluriel, le participe prend un s, descendus.'),
     E('a5-oce-209', 2, T, 'Une immense vague est', 'arriver', 'arrivée', 'sous les cris joyeux des surfeurs.', 'Qui est-ce qui est arrivé ? « Une immense vague », féminin singulier : le participe prend un e, arrivée.'),
     E('a5-oce-210', 2, T, 'Tous les coquillages du seau sont', 'tomber', 'tombés', 'dans le sable mouillé.', 'Qui est-ce qui est tombé ? « Tous les coquillages », masculin pluriel : avec « être », le participe prend un s.'),
@@ -66,7 +66,7 @@
     H('a6-oce-106', 1, T, 'Nous avons', 'visiter', 'visité', 'un aquarium géant à Brest.', 'Nous avons visité quoi ? « Un aquarium géant », placé après le verbe : avec « avoir », pas d\'accord.', ['visités', 'visitée', 'visiter']),
     H('a6-oce-107', 1, T, 'Les explorateurs ont', 'découvrir', 'découvert', 'une épave couverte de coraux.', 'Ils ont découvert quoi ? « Une épave », placée après le verbe : avec « avoir », le participe reste découvert.', ['découverte', 'découverts', 'découvrir']),
     H('a6-oce-108', 1, T, 'Les élèves ont', 'nager', 'nagé', 'avec un masque et un tuba.', 'Avec « avoir », pas d\'accord avec le sujet « les élèves », et aucune réponse à « quoi ? » : on écrit nagé.', ['nagés', 'nagées', 'nager']),
-    H('a6-oce-109', 1, T, 'Cette nuit, la mer a', 'recouvrir', 'recouvert', 'les rochers de la plage.', 'La mer a recouvert quoi ? « Les rochers », placés après le verbe : avec « avoir », pas d\'accord.', ['recouverte', 'recouverts', 'recouvrir']),
+    H('a6-oce-109', 1, T, 'Sur l\'île de Kensuké, la mer a', 'recouvrir', 'recouvert', 'les rochers de la plage.', 'La mer a recouvert quoi ? « Les rochers », placés après le verbe : avec « avoir », pas d\'accord.', ['recouverte', 'recouverts', 'recouvrir']),
     H('a6-oce-110', 1, T, 'Mes cousines ont', 'construire', 'construit', 'un grand château de sable.', 'Elles ont construit quoi ? « Un grand château », placé après : pas d\'accord, ni avec lui, ni avec « mes cousines ».', ['construites', 'construite', 'construire']),
 
     // Palier 2 : saisie, pas d'accord, participes irréguliers
@@ -136,7 +136,7 @@
     K('a7-oce-302', 3, T, 'Cette mer aux eaux', 'émeraude', 'émeraude', 'attire les plongeurs du monde entier.', '« Émeraude » est le nom d\'une pierre précieuse : cette couleur ne s\'accorde pas avec « les eaux ».'),
     K('a7-oce-303', 3, T, 'Des milliers de petits poissons', 'argent', 'argent', 'scintillent sous la surface.', '« Argent » est le nom d\'un métal : cette couleur ne s\'accorde pas avec « des poissons », pas de s.'),
     K('a7-oce-304', 3, T, 'Les explorateurs portent des combinaisons', 'kaki', 'kaki', 'et des masques noirs.', '« Kaki » est d\'abord le nom d\'un fruit : cette couleur ne s\'accorde pas avec « des combinaisons ».'),
-    K('a7-oce-305', 3, T, 'Le soir, les nuages au-dessus de l\'océan deviennent', 'rose', 'roses', 'puis violets.', '« Rose » vient d\'une fleur, mais il fait partie des couleurs qui s\'accordent : avec « les nuages », roses.'),
+    K('a7-oce-305', 3, T, 'Le soir, vus du Nautilus, les nuages deviennent', 'rose', 'roses', 'puis violets.', '« Rose » vient d\'une fleur, mais il fait partie des couleurs qui s\'accordent : avec « les nuages », roses.'),
     K('a7-oce-306', 3, T, 'Les coraux de ce récif sont', 'pourpre', 'pourpres', 'et jaunes.', '« Pourpre » fait partie des couleurs qui s\'accordent : avec « les coraux », masculin pluriel, il prend un s.'),
     K('a7-oce-307', 3, T, 'Le pêcheur porte des bottes', 'vert foncé', 'vert foncé', 'et un ciré jaune.', '« Vert foncé » est une couleur faite de deux mots : elle ne s\'accorde pas, même avec « des bottes ».'),
     K('a7-oce-308', 3, T, 'Les mouettes ont des ailes', 'gris perle', 'gris perle', 'et un bec rouge.', '« Gris perle » est une couleur faite de deux mots : elle reste invariable, même avec « des ailes ».'),

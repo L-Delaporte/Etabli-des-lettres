@@ -9,7 +9,7 @@
   LettresBank.add('gram-1', [
     // Palier 1 : nom, verbe, adjectif, adverbe
     N('g1-oce-101', 1, T, 'Dans « Le dauphin saute joyeusement au-dessus des vagues », quelle est la nature du mot [dauphin] ?', 'nom', ['verbe', 'adjectif', 'adverbe'], 'On peut dire « un dauphin » : on met un déterminant devant ce mot. C\'est donc un nom.'),
-    N('g1-oce-102', 1, T, 'Dans « Les tortues marines nagent vers la plage », quelle est la nature du mot [nagent] ?', 'verbe', ['nom', 'adjectif', 'adverbe'], 'On peut le conjuguer : je nage, nous nageons. Il dit ce que font les tortues : c\'est un verbe.'),
+    N('g1-oce-102', 1, T, 'Dans « Les tortues nagent près de l\'île de Kensuké », quelle est la nature du mot [nagent] ?', 'verbe', ['nom', 'adjectif', 'adverbe'], 'On peut le conjuguer : je nage, nous nageons. Il dit ce que font les tortues : c\'est un verbe.'),
     N('g1-oce-103', 1, T, 'Dans « Le plongeur découvre un récif coloré », quelle est la nature du mot [coloré] ?', 'adjectif', ['nom', 'verbe', 'adverbe'], 'Ce mot décrit le nom « récif » et s\'accorde : un récif coloré, une algue colorée. C\'est un adjectif.'),
     N('g1-oce-104', 1, T, 'Dans « La baleine respire lentement à la surface de l\'eau », quelle est la nature du mot [lentement] ?', 'adverbe', ['nom', 'verbe', 'adjectif'], 'Ce mot ne change jamais et précise le verbe « respire ». Elle respire comment ? lentement. C\'est un adverbe.'),
     N('g1-oce-105', 1, T, 'Dans « Le gardien allume le phare chaque soir », quelle est la nature du mot [phare] ?', 'nom', ['verbe', 'adjectif', 'adverbe'], 'On dit « le phare », « un phare » : on peut mettre un déterminant devant, c\'est un nom.'),
@@ -104,7 +104,7 @@
   const sauf = t => TYPES.filter(x => x !== t);
   LettresBank.add('gram-3', [
     // Palier 1 : le type, repéré par la ponctuation et le sens
-    P('g3-oce-101', 1, T, 'Quel est le type de cette phrase : [Les dauphins vivent en groupe.]', 'déclarative', sauf('déclarative'), 'La phrase donne une information et se termine par un point : c\'est une phrase déclarative.'),
+    P('g3-oce-101', 1, T, 'Quel est le type de cette phrase : [Jim Hawkins part sur un voilier.]', 'déclarative', sauf('déclarative'), 'La phrase donne une information et se termine par un point : c\'est une phrase déclarative.'),
     P('g3-oce-102', 1, T, 'Quel est le type de cette phrase : [Combien de bras a cette étoile de mer ?]', 'interrogative', sauf('interrogative'), 'La phrase pose une question avec « Combien » et finit par un point d\'interrogation : elle est interrogative.'),
     P('g3-oce-103', 1, T, 'Quel est le type de cette phrase : [Que ce récif est coloré !]', 'exclamative', sauf('exclamative'), '« Que… ! » montre l\'émerveillement devant le récif, avec un point d\'exclamation : la phrase est exclamative.'),
     P('g3-oce-104', 1, T, 'Quel est le type de cette phrase : [Mets ton gilet de sauvetage avant de monter.]', 'injonctive', sauf('injonctive'), 'Le verbe « Mets » est à l\'impératif, sans sujet : la phrase donne une consigne. Elle est injonctive.'),
@@ -155,7 +155,7 @@
     D('g4-oce-102', 1, T, 'Dans « Ce coquillage est beau, je [le] garde », quelle est la nature du mot entre crochets ?', 'pronom', ['déterminant', 'nom', 'verbe'], '« le » est collé au verbe « garde » et remplace « ce coquillage ». C\'est un pronom.'),
     D('g4-oce-103', 1, T, 'Dans « [La] marée monte vite sur la plage », quelle est la nature du mot entre crochets ?', 'déterminant', ['pronom', 'nom', 'adverbe'], '« La » est suivi du nom « marée » : il l\'accompagne. C\'est un déterminant.'),
     D('g4-oce-104', 1, T, 'Dans « La tortue avance doucement, et Léa [la] regarde », quelle est la nature du mot entre crochets ?', 'pronom', ['déterminant', 'nom', 'adverbe'], '« la » est collé au verbe « regarde » et remplace « la tortue » pour ne pas la répéter. C\'est un pronom.'),
-    D('g4-oce-105', 1, T, 'Dans « Mon père conduit [un] bateau à moteur », quelle est la nature du mot entre crochets ?', 'déterminant', ['pronom', 'nom', 'adverbe'], '« un » est suivi du nom « bateau » et l\'accompagne : un bateau. C\'est un déterminant.'),
+    D('g4-oce-105', 1, T, 'Dans « Le capitaine Nemo pilote [un] sous-marin géant », quelle est la nature du mot entre crochets ?', 'déterminant', ['pronom', 'nom', 'adverbe'], '« un » est suivi du nom « sous-marin » et l\'accompagne : un sous-marin. C\'est un déterminant.'),
     D('g4-oce-106', 1, T, 'Dans « Les baleines passent au large, nous [les] admirons », quelle est la nature du mot entre crochets ?', 'pronom', ['déterminant', 'nom', 'verbe'], '« les » est collé au verbe « admirons » et remplace « les baleines ». C\'est un pronom.'),
     D('g4-oce-107', 1, T, 'Dans « [Ma] cousine collectionne les coquillages », quelle est la nature du mot entre crochets ?', 'déterminant', ['pronom', 'nom', 'adverbe'], '« Ma » est suivi du nom « cousine » et l\'accompagne : ma cousine. C\'est un déterminant.'),
     D('g4-oce-108', 1, T, 'Dans « Le phare est loin, mais on [le] voit bien », quelle est la nature du mot entre crochets ?', 'pronom', ['déterminant', 'nom', 'adverbe'], '« le » est collé au verbe « voit » et remplace « le phare ». C\'est un pronom.'),

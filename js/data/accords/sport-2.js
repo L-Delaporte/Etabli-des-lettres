@@ -36,7 +36,7 @@
     E('a5-spo-302', 3, T, 'Avec mes coéquipiers, nous sommes', 'partir', 'partis', 'tôt pour le tournoi de basket.', '« Nous » réunit des coéquipiers, des garçons : avec « être », le participe se met au masculin pluriel, partis.'),
     E('a5-spo-303', 3, T, 'Les filles du club d\'escalade sont', 'descendre', 'descendues', 'du rocher avec prudence.', 'Le chef est « les filles », pas « le club » : féminin pluriel, le participe prend -es, descendues.'),
     E('a5-spo-304', 3, T, 'L\'équipe de football des cadets est', 'retourner', 'retournée', 'au stade pour fêter sa victoire.', 'Le chef est « l\'équipe », féminin singulier, pas « les cadets » : avec « être », on écrit retournée.'),
-    E('a5-spo-305', 3, T, 'Les spectateurs, très nombreux ce soir, sont', 'venir', 'venus', 'encourager les joueuses.', 'Le sujet « les spectateurs » est séparé du verbe par « très nombreux ce soir » : masculin pluriel, venus.'),
+    E('a5-spo-305', 3, T, 'Les spectateurs, très nombreux ce soir, sont', 'venir', 'venus', 'voir Robin des Bois tirer à l\'arc.', 'Le sujet « les spectateurs » est séparé du verbe par « très nombreux ce soir » : masculin pluriel, venus.'),
     E('a5-spo-306', 3, T, 'Inès et Jade, vous êtes', 'arriver', 'arrivées', 'très vite en haut de la voie !', '« Vous », ce sont Inès et Jade, deux filles : avec « être », le participe se met au féminin pluriel, arrivées.'),
     E('a5-spo-307', 3, T, 'La médaille de bronze de ma sœur est', 'rester', 'restée', 'accrochée au mur de sa chambre.', 'Le chef est « la médaille », féminin singulier : avec « être », le participe prend un e, restée.'),
     E('a5-spo-308', 3, T, 'Les deux arbitres du match sont', 'sortir', 'sortis', 'les derniers du terrain.', '« Les derniers » montre que les arbitres sont des hommes : masculin pluriel, le participe prend un s, sortis.'),
@@ -86,7 +86,7 @@
     H('a6-spo-302', 3, T, 'La coupe, notre capitaine l\'a', 'soulever', 'soulevée', 'très haut.', 'Il a soulevé quoi ? « l\' », qui remplace « la coupe », placé avant le verbe : accord au féminin, soulevée.'),
     H('a6-spo-303', 3, T, 'Les ballons que le coach a', 'acheter', 'achetés', 'sont rouges et blancs.', 'Il a acheté quoi ? « que », c\'est-à-dire « les ballons », placé avant : accord au masculin pluriel, achetés.'),
     H('a6-spo-304', 3, T, 'Cette piste noire, mon père l\'a', 'descendre', 'descendue', 'sans tomber.', 'Il a descendu quoi ? « l\' », qui remplace « cette piste noire », placé avant : accord au féminin, descendue.'),
-    H('a6-spo-305', 3, T, 'Les skis que tu as', 'choisir', 'choisis', 'sont parfaits pour débuter.', 'Tu as choisi quoi ? « que », c\'est-à-dire « les skis », placé avant : accord au masculin pluriel, choisis.'),
+    H('a6-spo-305', 3, T, 'Les patins que tu as', 'choisir', 'choisis', 'ressemblent à ceux de Hans Brinker.', 'Tu as choisi quoi ? « que », c\'est-à-dire « les patins », placé avant : accord au masculin pluriel, choisis.'),
     H('a6-spo-306', 3, T, 'Les joueuses, l\'entraîneuse les a', 'féliciter', 'félicitées', 'après le match.', 'Elle a félicité qui ? « les », qui remplace « les joueuses », placé avant : accord au féminin pluriel.'),
     H('a6-spo-307', 3, T, 'La voie d\'escalade que Max a', 'réussir', 'réussie', 'est très difficile.', 'Max a réussi quoi ? « que », c\'est-à-dire « la voie d\'escalade », placé avant : accord au féminin, réussie.'),
     H('a6-spo-308', 3, T, 'Le maillot que ma tante m\'a', 'offrir', 'offert', 'porte le numéro dix.', '« Que » remplace « le maillot », masculin singulier, placé avant : l\'accord ne change rien, offert.'),
@@ -108,7 +108,7 @@
 
   LettresBank.add('acc-7', [
     // Palier 1 : QCM, couleurs simples et couleurs venant d'un nom
-    K('a7-spo-101', 1, T, 'Les joueurs portent des maillots', 'vert', 'verts', 'et blancs.', '« Vert » est une couleur simple : il s\'accorde avec « des maillots », masculin pluriel, et prend un s.', ['vert', 'vertes', 'verte']),
+    K('a7-spo-101', 1, T, 'Les joueurs portent des maillots', 'vert', 'verts', 'comme Robin des Bois.', '« Vert » est une couleur simple : il s\'accorde avec « des maillots », masculin pluriel, et prend un s.', ['vert', 'vertes', 'verte']),
     K('a7-spo-102', 1, T, 'Les nageuses ont des bonnets', 'orange', 'orange', 'très faciles à repérer.', '« Orange » est d\'abord un fruit : cette couleur vient d\'un nom et ne s\'accorde pas avec « des bonnets ».', ['oranges', 'orangées', 'orangent']),
     K('a7-spo-103', 1, T, 'Depuis cette année, la judoka porte une ceinture', 'noir', 'noire', '.', '« Noir » est une couleur simple : il s\'accorde avec « une ceinture », féminin singulier, et prend un e.', ['noir', 'noires', 'noirs']),
     K('a7-spo-104', 1, T, 'Mon vélo de course a des roues', 'blanc', 'blanches', 'et un cadre bleu.', '« Blanc » s\'accorde avec « des roues », féminin pluriel : au féminin, il devient « blanche », ici blanches.', ['blancs', 'blanche', 'blanc']),

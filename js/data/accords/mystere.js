@@ -8,7 +8,7 @@
 
   LettresBank.add('acc-1', [
     // Palier 1 : QCM, pluriels réguliers, -eau, -eu, -al, et deux singuliers
-    P('a1-mys-101', 1, T, 'Les', 'indice', 'indices', 'brillent sous la loupe du détective.', 'Après « les », le nom est au pluriel : on ajoute un s, des indices.', ['indice', 'indicent', 'indicex']),
+    P('a1-mys-101', 1, T, 'Les', 'indice', 'indices', 'brillent sous la loupe de Sherlock Holmes.', 'Après « les », le nom est au pluriel : on ajoute un s, des indices.', ['indice', 'indicent', 'indicex']),
     P('a1-mys-102', 1, T, 'Le détective range ses', 'loupe', 'loupes', 'dans un tiroir secret.', 'Le petit mot « ses » annonce plusieurs loupes : le nom prend un s.', ['loupe', 'loupent', 'loupex']),
     P('a1-mys-103', 1, T, 'Sur le bureau, il y a deux', 'carte', 'cartes', 'anciennes avec des croix rouges.', 'Après « deux », il y a plusieurs cartes : le nom prend un s au pluriel.', ['carte', 'cartent', 'cartex']),
     P('a1-mys-104', 1, T, 'Mia découvre trois', 'anneau', 'anneaux', 'dans le coffre du grenier.', 'Après « trois », le nom est au pluriel ; les noms en -eau prennent un x : des anneaux.', ['anneaus', 'anneau', 'anneauxs']),
@@ -109,7 +109,7 @@
   LettresBank.add('acc-3', [
     // Palier 1 : QCM, sujet juste devant le verbe
     V('a3-mys-101', 1, T, 'Les enfants', 'chercher', 'cherchent', 'la clé du coffre.', 'Le sujet « les enfants » est au pluriel (ils) : le verbe prend -ent, ils cherchent.', ['cherche', 'cherches', 'chercher']),
-    V('a3-mys-102', 1, T, 'Le détective', 'observer', 'observe', 'la serrure avec sa loupe.', 'Le sujet « le détective » est au singulier (il) : le verbe finit par e, il observe.', ['observes', 'observent', 'observer']),
+    V('a3-mys-102', 1, T, 'Rouletabille', 'observer', 'observe', 'la serrure de la chambre jaune.', 'Le sujet « Rouletabille » est au singulier (il) : le verbe finit par e, il observe.', ['observes', 'observent', 'observer']),
     V('a3-mys-103', 1, T, 'Tu', 'trouver', 'trouves', 'toujours les indices en premier.', 'Le sujet est « tu » : au présent, le verbe prend un s, tu trouves.', ['trouve', 'trouvent', 'trouver']),
     V('a3-mys-104', 1, T, 'Je', 'déchiffrer', 'déchiffre', 'le message codé.', 'Le sujet est « je » : un verbe en -er finit par e au présent, je déchiffre.', ['déchiffres', 'déchiffrent', 'déchiffrer']),
     V('a3-mys-105', 1, T, 'Nous', 'explorer', 'explorons', 'le grenier de Mamie.', 'Le sujet est « nous » : au présent, le verbe finit par -ons, nous explorons.', ['explore', 'explorent', 'explorer']),
@@ -138,7 +138,7 @@
     V('a3-mys-304', 3, T, 'Je', 'aller', 'vais', 'à la bibliothèque chercher un indice.', 'Le sujet est « je » : le verbe aller change complètement au présent, je vais.'),
     V('a3-mys-305', 3, T, 'Ils', 'faire', 'font', 'une découverte étonnante.', 'Le sujet est « ils » (pluriel) : le verbe faire fait « ils font » au présent.'),
     V('a3-mys-306', 3, T, 'Tu', 'prendre', 'prends', 'des photos des empreintes.', 'Le sujet est « tu » : le verbe prendre garde son d et prend un s, tu prends.'),
-    V('a3-mys-307', 3, T, 'Les détectives', 'voir', 'voient', 'une lumière dans le grenier.', 'Le sujet « les détectives » est au pluriel (ils) : le verbe voir fait « ils voient ».'),
+    V('a3-mys-307', 3, T, 'Dans Émile et les Détectives, les enfants', 'voir', 'voient', 'le voleur dans Berlin.', 'Le sujet « les enfants » est au pluriel (ils) : le verbe voir fait « ils voient ».'),
     V('a3-mys-308', 3, T, 'Nous', 'pouvoir', 'pouvons', 'ouvrir le coffre avec ce code.', 'Le sujet est « nous » : le verbe pouvoir fait « nous pouvons » au présent.'),
     V('a3-mys-309', 3, T, 'Elle', 'lire', 'lit', 'la carte à la lueur d\'une lampe.', 'Le sujet est « elle » (singulier) : le verbe lire finit par t, elle lit.'),
     V('a3-mys-310', 3, T, 'Vous', 'dire', 'dites', 'le mot de passe à voix basse.', 'Le sujet est « vous » : le verbe dire fait « vous dites », sans -ez.'),

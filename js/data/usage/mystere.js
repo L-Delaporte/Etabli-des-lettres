@@ -12,10 +12,10 @@
     M('u1-mys-102', 1, T, 'Derrière la bibliothèque se cache un passage', 'secre…', 'secret', '.', 'Au féminin, on dit « secrète » : le t s\'entend. Le mot « secret » garde donc un t muet à la fin.', ['secres', 'secred', 'secre']),
     M('u1-mys-103', 1, T, 'Un', 'gro…', 'gros', 'cadenas ferme la vieille malle du grenier.', 'Au féminin, on dit « grosse » : on entend le s. Le mot « gros » finit donc par un s muet.', ['grot', 'grop', 'gro']),
     M('u1-mys-104', 1, T, 'Le premier indice est caché sous le', 'tapi…', 'tapis', 'du salon.', 'Pense au verbe « tapisser » : on y entend le s. Le mot « tapis » finit donc par un s muet.', ['tapit', 'tapie', 'tapi']),
-    M('u1-mys-105', 1, T, 'Pour suivre la piste sans se faire voir, l\'enquêteur reste', 'discre…', 'discret', '.', 'Au féminin, on dit « discrète » : le t s\'entend. Le mot « discret » garde donc un t muet à la fin.', ['discres', 'discred', 'discre']),
+    M('u1-mys-105', 1, T, 'Pour suivre la piste sans se faire voir, Sherlock Holmes reste', 'discre…', 'discret', '.', 'Au féminin, on dit « discrète » : le t s\'entend. Le mot « discret » garde donc un t muet à la fin.', ['discres', 'discred', 'discre']),
     M('u1-mys-106', 1, T, 'Le perroquet', 'bavar…', 'bavard', 'répète le code secret à tout le monde !', 'Au féminin, on dit « bavarde » : on entend le d. Le mot « bavard » finit donc par un d muet.', ['bavart', 'bavars', 'bavar']),
     M('u1-mys-107', 1, T, 'Sur la neige, Lina reconnaît les traces d\'un', 'renar…', 'renard', '.', 'Pense à « renarde » ou à « renardeau » : on y entend le d. Le mot « renard » finit donc par un d muet.', ['renart', 'renars', 'renar']),
-    M('u1-mys-108', 1, T, 'Le détective', 'pruden…', 'prudent', 'ouvre le coffret mystérieux avec des gants.', 'Au féminin, on dit « prudente » : le t s\'entend. Le mot « prudent » garde donc un t muet à la fin.', ['prudend', 'prudens', 'pruden']),
+    M('u1-mys-108', 1, T, 'Arsène Lupin, toujours', 'pruden…', 'prudent', ', ouvre le coffret mystérieux avec des gants.', 'Au féminin, on dit « prudente » : le t s\'entend. Le mot « prudent » garde donc un t muet à la fin.', ['prudend', 'prudens', 'pruden']),
     M('u1-mys-109', 1, T, 'Le', 'gourman…', 'gourmand', 'qui a mangé le gâteau a laissé des miettes partout !', 'Au féminin, on dit « gourmande » : on entend le d. Le mot « gourmand » finit donc par un d muet.', ['gourmant', 'gourmans', 'gourman']),
     M('u1-mys-110', 1, T, 'Lucas dessine un plan', 'préci…', 'précis', 'du jardin pour le jeu de piste.', 'Au féminin, on dit « précise » : on entend le s, qui chante « z ». Le mot « précis » garde un s muet.', ['précit', 'précie', 'préci']),
 
@@ -39,7 +39,7 @@
     M('u1-mys-305', 3, T, 'Des traces de', 'chocola…', 'chocolat', 'mènent jusqu\'à la chambre de mon petit frère.', 'Pense à « chocolatier » ou à « chocolaté » : on y entend le t. Le mot « chocolat » finit donc par un t muet.'),
     M('u1-mys-306', 3, T, 'Qui a déposé ce', 'bouque…', 'bouquet', 'de fleurs devant la porte ?', 'Pense à « bouquetière », la vendeuse de fleurs : on y entend le t. Le mot « bouquet » finit par un t muet.'),
     M('u1-mys-307', 3, T, 'Le poney disparu revient au', 'galo…', 'galop', 'vers son écurie.', 'Pense au verbe « galoper » : on y entend le p. Le mot « galop » finit donc par un p muet.'),
-    M('u1-mys-308', 3, T, 'L\'enquêteur arrive en', 'retar…', 'retard', ', mais il apporte un nouvel indice.', 'Pense au verbe « retarder » : on y entend le d. Le mot « retard » finit donc par un d muet, pas par un t.'),
+    M('u1-mys-308', 3, T, 'Rouletabille arrive en', 'retar…', 'retard', ', mais il apporte un nouvel indice.', 'Pense au verbe « retarder » : on y entend le d. Le mot « retard » finit donc par un d muet, pas par un t.'),
     M('u1-mys-309', 3, T, 'Les éclaireurs installent leur', 'cam…', 'camp', 'près de la rivière avant le jeu de piste.', 'Pense au verbe « camper » : on y entend le p. Le mot « camp » finit donc par un p muet.'),
     M('u1-mys-310', 3, T, 'Avec ses haies et ses cabanes, ce jardin est un véritable', 'paradi…', 'paradis', 'pour les enquêteurs.', 'Pense à « paradisiaque », qui veut dire « merveilleux » : on y entend le s. Le mot « paradis » garde donc un s muet.'),
 

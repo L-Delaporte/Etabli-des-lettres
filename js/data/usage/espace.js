@@ -8,7 +8,7 @@
 
   LettresBank.add('us-1', [
     // Palier 1 : QCM, le féminin ou un mot de la famille réveille la lettre muette
-    M('u1-esp-101', 1, T, 'Le', 'gran…', 'grand', 'télescope de l\'observatoire capte la lumière des étoiles.', 'Au féminin, on dit « grande » : le d s\'entend. Le mot « grand » garde donc un d muet à la fin.', ['grant', 'grans', 'gran']),
+    M('u1-esp-101', 1, T, 'Le Gun-Club construit un très', 'gran…', 'grand', 'télescope pour suivre son boulet.', 'Au féminin, on dit « grande » : le d s\'entend. Le mot « grand » garde donc un d muet à la fin.', ['grant', 'grans', 'gran']),
     M('u1-esp-102', 1, T, 'Dans l\'espace, loin du Soleil, il fait très', 'froi…', 'froid', '.', 'Au féminin, on dit « froide » : on y entend le d. Donc « froid » s\'écrit avec un d muet à la fin.', ['froit', 'frois', 'froi']),
     M('u1-esp-103', 1, T, 'La fusée monte de plus en plus', 'hau…', 'haut', 'dans le ciel bleu.', 'Pense à « hauteur » : on y entend le t. Le mot « haut » finit donc par un t muet.', ['hau', 'haus', 'haud']),
     M('u1-esp-104', 1, T, 'Dans le ciel, Mars ressemble à un', 'peti…', 'petit', 'caillou rouge.', 'Au féminin, on dit « petite » : le t s\'entend. Au masculin, « petit » garde ce t muet.', ['petis', 'petid', 'peti']),
@@ -29,7 +29,7 @@
     M('u1-esp-207', 2, T, 'Ce soir, l\'', 'écla…', 'éclat', 'de Vénus attire tous les regards.', 'Pense à « éclater » ou à « éclatant » : on y entend le t. Le mot « éclat » finit donc par un t muet.'),
     M('u1-esp-208', 2, T, 'La surface de Vénus est plus', 'chau…', 'chaud', 'qu\'un four de cuisine.', 'Au féminin, on dit « chaude » : on entend le d. Le mot « chaud » s\'écrit donc avec un d muet.'),
     M('u1-esp-209', 2, T, 'Le télescope spatial observe l\'espace', 'profon…', 'profond', ', très loin de nous.', 'Au féminin, on dit « profonde » : le d s\'entend. Le mot « profond » finit donc par un d muet.'),
-    M('u1-esp-210', 2, T, 'Hier soir, nous avons observé les comètes jusqu\'à très', 'tar…', 'tard', '.', 'Pense au verbe « tarder » ou à « en retard » : on y entend le d. Le mot « tard » finit donc par un d muet.'),
+    M('u1-esp-210', 2, T, 'Le Petit Prince admire les couchers de soleil jusqu\'à très', 'tar…', 'tard', '.', 'Pense au verbe « tarder » ou à « en retard » : on y entend le d. Le mot « tard » finit donc par un d muet.'),
 
     // Palier 3 : saisie, la famille est un peu moins évidente
     M('u1-esp-301', 3, T, 'Plusieurs astronautes vivent à', 'bor…', 'bord', 'de la station spatiale.', 'Pense à « border » ou à « bordure » : on y entend le d. Le mot « bord » finit donc par un d muet.'),
@@ -70,7 +70,7 @@
     D('u2-esp-110', 1, T, 'Pour bien voir la Lune, papa prend ses', 'jume…es', 'jumelles', '.', 'La fin -elle double le l : des jumelles, comme belle et nouvelle. On entend « è » devant les deux l.', ['jumeles', 'jumèles', 'jummelles']),
 
     // Palier 2 : saisie
-    D('u2-esp-201', 2, T, 'Les astronomes ont découvert une', 'nouve…e', 'nouvelle', 'planète autour d\'une étoile lointaine.', 'Pense au masculin « nouvel », comme dans « un nouvel astre » : on double le l, donc « nouvelle ».'),
+    D('u2-esp-201', 2, T, 'Le géant Micromégas visite Saturne, puis une', 'nouve…e', 'nouvelle', 'planète : la Terre.', 'Pense au masculin « nouvel », comme dans « un nouvel astre » : on double le l, donc « nouvelle ».'),
     D('u2-esp-202', 2, T, 'Perchée sur l\'observatoire, une', 'choue…e', 'chouette', 'regarde la Lune.', 'La fin -ette double le t : chouette, comme lunette et navette. Le son « è » vient avant les deux t.'),
     D('u2-esp-203', 2, T, 'À l\'école, nous allons', 'a…rendre', 'apprendre', 'le nom des planètes.', 'Au début du mot, ap- double souvent le p : apprendre, comme apporter et applaudir.'),
     D('u2-esp-204', 2, T, 'Un robot va', 'a…ompagner', 'accompagner', 'les astronautes sur la Lune.', 'Au début du mot, ac- double souvent le c : accompagner, comme accrocher et acclamer.'),

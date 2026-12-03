@@ -73,7 +73,7 @@
   LettresBank.add('gram-6', [
     // Palier 1 : COD ou COI ? (petit mot à, de)
     I('g6-esp-101', 1, T, 'Dans « L\'astronaute téléphone [à sa famille] chaque soir », quelle est la fonction du groupe entre crochets ?', COI, sauf(F6, COI), 'On téléphone À quelqu\'un : le petit mot « à » relie le verbe au groupe. On dit « il lui téléphone » : c\'est un COI.'),
-    I('g6-esp-102', 1, T, 'Dans « Léa parle [de la comète] pendant la récré », quelle est la fonction du groupe entre crochets ?', COI, sauf(F6, COI), 'Léa parle de quoi ? de la comète. Le petit mot « de » est entre le verbe et le groupe : c\'est un COI.'),
+    I('g6-esp-102', 1, T, 'Dans « Le Petit Prince parle [de sa rose] avec tendresse », quelle est la fonction du groupe entre crochets ?', COI, sauf(F6, COI), 'Il parle de quoi ? de sa rose. Le petit mot « de » est entre le verbe et le groupe : c\'est un COI.'),
     I('g6-esp-103', 1, T, 'Dans « Mon frère rêve [de la Lune] chaque nuit », quelle est la fonction du groupe entre crochets ?', COI, sauf(F6, COI), 'On rêve DE quelque chose : mon frère rêve de quoi ? de la Lune. Avec ce petit mot « de », c\'est un COI.'),
     I('g6-esp-104', 1, T, 'Dans « Les élèves observent [la planète Mars] », quelle est la fonction du groupe entre crochets ?', COD, sauf(F6, COD), 'Pas de petit mot après « observent ». On dit « ils l\'observent », avec « la » : c\'est un COD.'),
     I('g6-esp-105', 1, T, 'Dans « Le petit robot obéit [aux ingénieurs] », quelle est la fonction du groupe entre crochets ?', COI, sauf(F6, COI), 'On obéit À quelqu\'un : « aux », c\'est « à les ». On dit « il leur obéit » : c\'est un COI.'),
@@ -120,7 +120,7 @@
   LettresBank.add('gram-7', [
     // Palier 1 : à quelle question répond le complément ?
     C('g7-esp-101', 1, T, 'Dans « La fusée blanche décolle [à midi] de la base », à quelle question répond le groupe entre crochets ?', 'quand ?', sauf(Q7, 'quand ?'), 'La fusée décolle quand ? à midi. On peut le supprimer : c\'est un complément circonstanciel de temps.'),
-    C('g7-esp-102', 1, T, 'Dans « Les astronautes dorment [dans la station] », à quelle question répond le groupe entre crochets ?', 'où ?', sauf(Q7, 'où ?'), 'Ils dorment où ? dans la station. Ce groupe dit le lieu : c\'est un complément circonstanciel de lieu.'),
+    C('g7-esp-102', 1, T, 'Dans « Les membres du Gun-Club se réunissent [à Baltimore] », à quelle question répond le groupe entre crochets ?', 'où ?', sauf(Q7, 'où ?'), 'Ils se réunissent où ? à Baltimore. Ce groupe dit le lieu : c\'est un complément circonstanciel de lieu.'),
     C('g7-esp-103', 1, T, 'Dans « Le robot avance [lentement] sur le sable », à quelle question répond le mot entre crochets ?', 'comment ?', sauf(Q7, 'comment ?'), 'Le robot avance comment ? lentement. Ce mot dit la manière : c\'est un complément circonstanciel de manière.'),
     C('g7-esp-104', 1, T, 'Dans « [Grâce au ciel clair], nous voyons la Voie lactée », à quelle question répond le groupe entre crochets ?', 'pourquoi ?', sauf(Q7, 'pourquoi ?'), 'Pourquoi voyons-nous la Voie lactée ? grâce au ciel clair. Ce groupe dit la cause.'),
     C('g7-esp-105', 1, T, 'Dans « [Sur la Lune], les astronautes ont planté un drapeau », à quelle question répond le groupe entre crochets ?', 'où ?', sauf(Q7, 'où ?'), 'Ils ont planté un drapeau où ? sur la Lune. Ce groupe dit le lieu et peut se supprimer.'),
@@ -168,7 +168,7 @@
     // Palier 1 : après être, sembler, paraître, devenir, rester
     A('g8-esp-101', 1, T, 'Dans « Sur les photos, la planète Mars est [rouge] », quelle est la fonction du mot entre crochets ?', ATT, sauf(F8, ATT), 'Le verbe « est » relie Mars et « rouge » : Mars = rouge. Le mot dit comment est le sujet : c\'est un attribut.'),
     A('g8-esp-102', 1, T, 'Dans « Après la mission, les astronautes semblent [heureux] », quelle est la fonction du mot entre crochets ?', ATT, sauf(F8, ATT), 'Après « semblent », le mot dit comment sont les astronautes : astronautes = heureux. C\'est un attribut du sujet.'),
-    A('g8-esp-103', 1, T, 'Dans « Ce soir, cette comète paraît [très lumineuse] », quelle est la fonction du groupe entre crochets ?', ATT, sauf(F8, ATT), 'Après « paraît », le groupe dit comment est la comète : comète = très lumineuse. C\'est un attribut du sujet.'),
+    A('g8-esp-103', 1, T, 'Dans « Pour Micromégas, la Terre paraît [très petite] », quelle est la fonction du groupe entre crochets ?', ATT, sauf(F8, ATT), 'Après « paraît », le groupe dit comment est la Terre : Terre = très petite. C\'est un attribut du sujet.'),
     A('g8-esp-104', 1, T, 'Dans « Ce soir, le ciel devient [tout noir] », quelle est la fonction du groupe entre crochets ?', ATT, sauf(F8, ATT), '« devenir » est un verbe d\'état : ciel = tout noir. Le groupe dit comment est le sujet, c\'est un attribut.'),
     A('g8-esp-105', 1, T, 'Dans « Depuis dix ans, mon oncle est [astronome] », quelle est la fonction du mot entre crochets ?', ATT, sauf(F8, ATT), 'On peut mettre le signe = : mon oncle = astronome. Les deux désignent la même personne, c\'est un attribut.'),
     A('g8-esp-106', 1, T, 'Dans « Pendant la sortie, l\'astronaute répare [l\'antenne] », quelle est la fonction du groupe entre crochets ?', COD, sauf(F8, COD), '« réparer » n\'est pas un verbe d\'état, et l\'astronaute n\'est pas l\'antenne. Il répare quoi ? l\'antenne : c\'est un COD.'),

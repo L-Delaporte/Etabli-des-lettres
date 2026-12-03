@@ -23,7 +23,7 @@
     Q('c9-mys-201', 2, T, 'Quand l\'enquêteur est arrivé, nous', B, 'avions', 'déjà rangé les indices dans une boîte.', 'Le rangement a eu lieu avant son arrivée : plus-que-parfait. « Ranger » prend avoir, à l\'imparfait avec « nous » : avions.'),
     Q('c9-mys-202', 2, T, 'Quand la maîtresse a ouvert la porte, les élèves', B, 'avaient', 'fini de décoder le message.', 'Ils ont fini avant que la porte s\'ouvre : plus-que-parfait. « Finir » prend avoir : avec « les élèves » (ils), avaient.'),
     Q('c9-mys-203', 2, T, 'Ce matin-là, tu étais fier : tu', B, 'avais', 'trouvé la clé du coffre la veille.', '« La veille » place la trouvaille avant ce matin-là : plus-que-parfait. « Trouver » prend avoir : avec « tu », avais.'),
-    Q('c9-mys-204', 2, T, 'Quand le gardien alluma la lumière, Zoé', B, 'avait', 'déjà repéré les empreintes.', 'Zoé a repéré les empreintes avant que la lumière s\'allume : plus-que-parfait. « Repérer » prend avoir : elle avait.'),
+    Q('c9-mys-204', 2, T, 'Quand le docteur Watson alluma la lumière, Sherlock Holmes', B, 'avait', 'déjà repéré les empreintes.', 'Holmes a repéré les empreintes avant que la lumière s\'allume : plus-que-parfait. « Repérer » prend avoir : il avait.'),
     Q('c9-mys-205', 2, T, 'Lorsque grand-père rentra, vous', B, 'aviez', 'déjà déchiffré sa vieille carte au trésor.', 'Le déchiffrage précède le retour de grand-père : plus-que-parfait. « Déchiffrer » prend avoir : avec « vous », aviez.'),
     Q('c9-mys-206', 2, T, 'Quand les invités arrivèrent, j\'', B, 'avais', 'déjà caché les énigmes dans le salon.', 'Les énigmes étaient cachées avant l\'arrivée des invités : plus-que-parfait. « Cacher » prend avoir : j\'avais, en -ais.'),
     Q('c9-mys-207', 2, T, 'Les enquêteurs fêtèrent leur succès : ils', B, 'avaient', 'résolu l\'énigme du phare en une heure.', 'Ils ont résolu l\'énigme avant la fête : plus-que-parfait. « Résoudre » prend avoir : avec « ils », avaient, en -aient.'),
@@ -59,7 +59,7 @@
   LettresBank.add('conj-10', [
     // Palier 1 : QCM, verbes courants au singulier et avec « ils »
     J('c10-mys-101', 1, T, 'Il faut que tu', 'être', 'sois', 'attentif à chaque indice du jardin.', 'Après « il faut que », on met le subjonctif. « Être » est irrégulier : que je sois, que tu sois, avec un s.', ['es', 'seras', 'soit']),
-    J('c10-mys-102', 1, T, 'Pour que l\'enquêteur', 'pouvoir', 'puisse', 'lire le message, Zoé allume sa lampe.', '« Pour que » exprime un but : subjonctif. « Pouvoir » devient « puiss- » : avec « l\'enquêteur » (il), puisse.', ['peut', 'pourra', 'puissent']),
+    J('c10-mys-102', 1, T, 'Pour que mon frère', 'pouvoir', 'puisse', 'lire Le Mystère de la chambre jaune, Zoé allume sa lampe.', '« Pour que » exprime un but : subjonctif. « Pouvoir » devient « puiss- » : avec « mon frère » (il), puisse.', ['peut', 'pourra', 'puissent']),
     J('c10-mys-103', 1, T, 'Il faut que j\'', 'aller', 'aille', 'au grenier chercher la loupe de grand-mère.', 'Après « il faut que », subjonctif. « Aller » est irrégulier : que j\'aille, avec la terminaison -e.', ['vais', 'irai', 'ailles']),
     J('c10-mys-104', 1, T, 'Maman veut que je', 'faire', 'fasse', 'le jeu de piste avec mon cousin.', '« Vouloir que » exprime un souhait : subjonctif. « Faire » devient « fass- » : que je fasse, en -e.', ['fais', 'ferai', 'fassent']),
     J('c10-mys-105', 1, T, 'Il faut que tu', 'savoir', 'saches', 'lire ce code secret avant ce soir.', 'Après « il faut que », subjonctif. « Savoir » devient « sach- » : avec « tu », la terminaison est -es, saches.', ['sais', 'sauras', 'sache']),
@@ -172,7 +172,7 @@
   LettresBank.add('conj-12', [
     // Palier 1 : QCM
     P('c12-mys-101', 1, T, 'En ce moment, les enquêteurs', 'interroger', 'interrogent', 'le boulanger sur le vélo égaré, et il répond volontiers.', '« En ce moment » et « il répond » indiquent le présent. Avec « les enquêteurs » (ils), la terminaison est -ent.', ['interrogeaient', 'interrogeront', 'interroge']),
-    I('c12-mys-102', 1, T, 'Autrefois, dans ce manoir, les enfants', 'jouer', 'jouaient', 'à cache-cache chaque dimanche.', '« Autrefois » et « chaque dimanche » : une habitude passée, donc l\'imparfait. Avec « les enfants » (ils), -aient.', ['jouent', 'joueront', 'jouait']),
+    I('c12-mys-102', 1, T, 'Autrefois, dans ce manoir, les enfants', 'jouer', 'jouaient', 'au Fantôme de Canterville chaque dimanche.', '« Autrefois » et « chaque dimanche » : une habitude passée, donc l\'imparfait. Avec « les enfants » (ils), -aient.', ['jouent', 'joueront', 'jouait']),
     F('c12-mys-103', 1, T, 'Demain, quand tu arriveras, je te', 'montrer', 'montrerai', 'la carte au trésor.', '« Demain » et « quand tu arriveras » annoncent le futur. Avec « je », c\'est -rai, sans s : je montrerai.', ['montrerais', 'montre', 'montreras']),
     E('c12-mys-104', 1, T, 'Pour', 'décoder', 'décoder', 'ce message, Zoé utilise une grille.', 'Après la préposition « pour », le verbe reste à l\'infinitif. Remplace par « vendre » : on écrit -er, décoder.', ['décodé', 'décodait', 'décodez']),
     C('c12-mys-105', 1, T, 'Hier, Malo a', 'découvrir', 'découvert', 'une trappe sous le tapis du salon.', '« Hier » et l\'auxiliaire « a » forment le passé composé. Au féminin on dit « découverte » : le participe est découvert.', ['découvri', 'découvrit', 'découvrir']),

@@ -19,7 +19,7 @@
 
   LettresBank.add('us-9', [
     // Palier 1 : QCM, -eau des noms masculins, au et o très courants
-    O('u9-inv-101', 1, T, 'Sur le fleuve, un', 'bat…', 'bateau', 'à vapeur avance grâce à sa grande roue.', 'Un nom masculin qui finit par le son « o » s\'écrit très souvent -eau : un bateau, comme un chapeau.', ['bato', 'batau', 'bateaut']),
+    O('u9-inv-101', 1, T, 'Dans L\'Île mystérieuse, les naufragés construisent un', 'bat…', 'bateau', 'en bois.', 'Un nom masculin qui finit par le son « o » s\'écrit très souvent -eau : un bateau, comme un chapeau.', ['bato', 'batau', 'bateaut']),
     O('u9-inv-102', 1, T, 'Le forgeron frappe le fer rouge avec son', 'mart…', 'marteau', '.', 'Marteau est un nom masculin : à la fin, le son « o » s\'écrit -eau. Pense à « marteler », qui garde le e.', ['martau', 'marto', 'martot']),
     O('u9-inv-103', 1, T, 'Le fil de cuivre s\'enroule autour d\'une', 'b…bine', 'bobine', '.', 'Au milieu d\'un mot, le son « o » s\'écrit le plus souvent avec un simple o, comme dans tomate : bo-bi-ne.', ['baubine', 'beaubine', 'bôbine']),
     O('u9-inv-104', 1, T, 'Dans ce musée, une ancienne', '…tomobile', 'automobile', 'de 1900 brille comme neuve.', 'Le mot commence par « auto », qui veut dire « soi-même » : on écrit au, comme dans automatique.', ['otomobile', 'eautomobile', 'hautomobile']),
@@ -119,7 +119,7 @@
 
   LettresBank.add('us-11', [
     // Palier 1 : QCM, les invariables de la carte
-    I('u11-inv-101', 1, T, 'Un bon inventeur note', 'toujour…', 'toujours', 'ses idées dans un carnet.', 'Toujours est invariable : il garde son s muet même au singulier. Range-le avec jamais et depuis.', ['toujour', 'toujourt', 'toujoure']),
+    I('u11-inv-101', 1, T, 'Willy Wonka invente', 'toujour…', 'toujours', 'de nouveaux bonbons.', 'Toujours est invariable : il garde son s muet même au singulier. Range-le avec jamais et depuis.', ['toujour', 'toujourt', 'toujoure']),
     I('u11-inv-102', 1, T, 'Sans électricité, cette usine ne pourrait', 'jam…', 'jamais', 'tourner.', 'Jamais finit par -ais, avec un s muet qui ne s\'entend pas. Ce mot invariable ne change jamais !', ['jamai', 'jamait', 'jamès']),
     I('u11-inv-103', 1, T, 'Léonard de Vinci a dessiné', 'beauc…', 'beaucoup', 'de machines dans ses carnets.', 'Beaucoup est fait de « beau » et de « coup » : il garde le p muet de « coup ». Il ne prend jamais de s.', ['beaucou', 'beaucoups', 'bocoup']),
     I('u11-inv-104', 1, T, 'Les savants ont cherché', 'longtem…', 'longtemps', 'avant de fabriquer une pile.', 'Longtemps est fait de « long » et de « temps » : il garde le p et le s muets du mot « temps ».', ['longtemp', 'longtems', 'longtant']),
@@ -171,7 +171,7 @@
     // Palier 1 : QCM, une carte par question
     Mu('u12-inv-101', 1, T, 'Un câble très', 'lon…', 'long', 'relie les deux continents sous l\'océan.', 'Au féminin, on dit « longue » : on entend le g. Le mot « long » finit donc par un g muet.', ['lon', 'lont', 'lond']),
     Do('u12-inv-102', 1, T, 'Avant de souder, l\'ouvrière met ses', 'lune…es', 'lunettes', 'de protection.', 'Le son « ette » à la fin d\'un nom s\'écrit avec deux t : des lunettes, comme une trompette.', ['lunètes', 'lunetes', 'lunaites']),
-    Ac('u12-inv-103', 1, T, 'L\'ampoule électrique donne une', 'lumi…re', 'lumière', 'douce dans toute la pièce.', 'Coupe : lu-miè-re. Devant la syllabe « re », qui a un e muet, le e prend un accent grave.', ['lumiére', 'lumiere', 'lumiêre']),
+    Ac('u12-inv-103', 1, T, 'Dans le Nautilus, l\'électricité donne une', 'lumi…re', 'lumière', 'douce dans tout le salon.', 'Coupe : lu-miè-re. Devant la syllabe « re », qui a un e muet, le e prend un accent grave.', ['lumiére', 'lumiere', 'lumiêre']),
     Mb('u12-inv-104', 1, T, 'Le mineur fixe une', 'la…pe', 'lampe', 'sur son casque avant de descendre.', 'Regarde la lettre qui suit : c\'est un p. Devant p, on écrit m et pas n : une lampe.', ['lanpe', 'lempe', 'lamppe']),
     Ss('u12-inv-105', 1, T, 'Le train à grande', 'vite…e', 'vitesse', 'relie Paris à Lyon en deux heures.', 'Entre deux voyelles, il faut deux s pour entendre « s » : vitesse. Avec un seul s, on lirait « viteze ».', ['vitese', 'vitece', 'vitesce']),
     Gu('u12-inv-106', 1, T, 'Sur le toit de l\'atelier, une', '…irouette', 'girouette', 'montre d\'où vient le vent.', 'Devant i, le g est doux comme un j : une girouette, comme une girafe. Pas besoin d\'autre lettre.', ['jirouette', 'guirouette', 'geirouette']),

@@ -121,8 +121,8 @@
     // Palier 1 : QCM, les mots invariables de la carte
     I('u11-spo-101', 1, T, 'Ce gardien de but arrête', 'toujour…', 'toujours', 'les penaltys.', '« Toujours » ne change jamais et finit par un s, comme dans la liste de la carte : toujours, depuis, jamais.', ['toujour', 'toujourt', 'toujourd']),
     I('u11-spo-102', 1, T, 'Les nageurs s\'entraînent', 'beaucou…', 'beaucoup', 'avant les championnats.', '« Beaucoup » finit par un p muet, comme « trop ». C\'est un mot invariable à retenir par cœur.', ['beaucou', 'beaucous', 'beaucout']),
-    I('u11-spo-103', 1, T, 'Ce basketteur ne rate', 'jama…', 'jamais', 'ses lancers francs.', '« Jamais » finit par -ais, avec un s à la fin, comme « mais ». Il ne change jamais.', ['jamai', 'jamait', 'jamaix']),
-    I('u11-spo-104', 1, T, 'Le marathonien court', 'longtem…', 'longtemps', 'sans s\'arrêter.', '« Longtemps » contient le mot « temps », avec son p et son s muets : long + temps.', ['longtemp', 'longtems', 'longtemt']),
+    I('u11-spo-103', 1, T, 'Au tir à l\'arc, Robin des Bois ne rate', 'jama…', 'jamais', 'sa cible.', '« Jamais » finit par -ais, avec un s à la fin, comme « mais ». Il ne change jamais.', ['jamai', 'jamait', 'jamaix']),
+    I('u11-spo-104', 1, T, 'Hans Brinker patine', 'longtem…', 'longtemps', 'sans s\'arrêter.', '« Longtemps » contient le mot « temps », avec son p et son s muets : long + temps.', ['longtemp', 'longtems', 'longtemt']),
     I('u11-spo-105', 1, T, 'Je cherche mon ami', 'parm…', 'parmi', 'les coureurs.', 'Piège de la carte : « parmi » n\'a jamais de s, ni de t, ni de e. Il finit par un simple i.', ['parmis', 'parmit', 'parmie']),
     I('u11-spo-106', 1, T, 'Léa fait du judo', 'depui…', 'depuis', 'trois ans.', '« Depuis » finit par un s, comme « puis ». C\'est un mot invariable à apprendre par cœur.', ['depui', 'depuit', 'depuie']),
     I('u11-spo-107', 1, T, 'Nous allons', 'souv…', 'souvent', 'à la patinoire le samedi.', '« Souvent » finit par -ent et un t muet, comme dans la liste de la carte : souvent, pendant.', ['souvant', 'souvan', 'souvens']),
@@ -181,7 +181,7 @@
     I12('u12-spo-110', 1, T, 'Le match de basket finit', 'tar…', 'tard', ', vers dix heures du soir.', 'Pense au verbe « tarder » : on y entend le d. Le mot invariable « tard » finit donc par un d.', ['tart', 'tars', 'tare']),
 
     // Palier 2 : saisie, cartes mélangées
-    M12('u12-spo-201', 2, T, 'D\'un seul', 'bon…', 'bond', ', la basketteuse attrape la balle.', 'Pense au verbe « bondir » : on y entend le d. Le mot « bond » finit donc par un d muet.'),
+    M12('u12-spo-201', 2, T, 'D\'un seul', 'bon…', 'bond', ', d\'Artagnan saute en selle.', 'Pense au verbe « bondir » : on y entend le d. Le mot « bond » finit donc par un d muet.'),
     D12('u12-spo-202', 2, T, 'Les coureurs franchissent la ligne d\'', 'a…ivée', 'arrivée', 'en souriant.', 'On écrit deux r, comme dans le verbe « arriver ». Toute la famille garde ce double r.'),
     A12('u12-spo-203', 2, T, 'L\'arbitre explique une', 'r…gle', 'règle', 'du rugby aux enfants.', 'Coupe en syllabes : rè-gle. Devant une syllabe avec un e muet, le e prend un accent grave.'),
     B12('u12-spo-204', 2, T, 'Mon cousin est', 'me…bre', 'membre', 'du club de natation.', 'Devant la lettre b, on écrit m et non n : un membre, comme une jambe. C\'est la règle de la carte.'),

@@ -58,7 +58,7 @@
 
   LettresBank.add('acc-6', [
     // Palier 1 : QCM, la réponse à « quoi ? » est après le verbe, ou il n'y en a pas : pas d'accord
-    H('a6-mys-101', 1, T, 'La détective a', 'examiner', 'examiné', 'les traces de pas avec sa loupe.', 'Elle a examiné quoi ? « les traces », placées après le verbe : avec « avoir », le participe ne s\'accorde pas.', ['examinée', 'examinés', 'examiner']),
+    H('a6-mys-101', 1, T, 'Comme Sherlock Holmes, la détective a', 'examiner', 'examiné', 'les traces.', 'Elle a examiné quoi ? « les traces », placées après le verbe : avec « avoir », le participe ne s\'accorde pas.', ['examinée', 'examinés', 'examiner']),
     H('a6-mys-102', 1, T, 'Les élèves ont', 'résoudre', 'résolu', 'l\'énigme du sphinx en dix minutes.', 'Ils ont résolu quoi ? « l\'énigme », placée après : avec « avoir », pas d\'accord, on écrit « résolu ».', ['résolus', 'résolue', 'résoudre']),
     H('a6-mys-103', 1, T, 'Mon frère a', 'cacher', 'caché', 'un message codé dans le pot de fleurs.', 'Il a caché quoi ? « un message codé », placé après le verbe : avec « avoir », le participe reste « caché ».', ['cachée', 'cachés', 'cacher']),
     H('a6-mys-104', 1, T, 'Nos voisines ont', 'retrouver', 'retrouvé', 'le vélo disparu derrière la haie.', 'Avec « avoir », on n\'accorde pas avec le sujet « nos voisines ». Le vélo est placé après : retrouvé.', ['retrouvées', 'retrouvés', 'retrouver']),
@@ -66,7 +66,7 @@
     H('a6-mys-106', 1, T, 'Les enquêteurs ont', 'interroger', 'interrogé', 'le jardinier au sujet de la clé perdue.', 'Ils ont interrogé qui ? « le jardinier », placé après le verbe : avec « avoir », le participe ne change pas.', ['interrogés', 'interrogée', 'interroger']),
     H('a6-mys-107', 1, T, 'L\'équipe bleue a', 'gagner', 'gagné', 'le grand jeu de piste de l\'été.', 'Elle a gagné quoi ? « le grand jeu de piste », placé après : avec « avoir », le participe reste « gagné ».', ['gagnée', 'gagnés', 'gagner']),
     H('a6-mys-108', 1, T, 'Hier, Margot a', 'écrire', 'écrit', 'une lettre à l\'encre invisible.', 'Elle a écrit quoi ? « une lettre », placée après le verbe : avec « avoir », le participe reste « écrit ».', ['écrite', 'écrits', 'écrire']),
-    H('a6-mys-109', 1, T, 'Les filles du club ont', 'chercher', 'cherché', 'partout, du grenier à la cave.', 'Il n\'y a pas de réponse à « quoi ? », et avec « avoir » on n\'accorde pas avec le sujet : cherché.', ['cherchées', 'cherchés', 'chercher']),
+    H('a6-mys-109', 1, T, 'Les filles du club ont', 'chercher', 'cherché', 'le Fantôme de Canterville partout.', 'Elles ont cherché quoi ? « le Fantôme », placé après : avec « avoir », pas d\'accord avec le sujet, cherché.', ['cherchées', 'cherchés', 'chercher']),
     H('a6-mys-110', 1, T, 'Tu as', 'ouvrir', 'ouvert', 'le coffre grâce au code secret.', 'Tu as ouvert quoi ? « le coffre », placé après le verbe : avec « avoir », le participe reste « ouvert ».', ['ouverte', 'ouverts', 'ouvrir']),
 
     // Palier 2 : saisie, pas d'accord, participes plus difficiles
@@ -108,7 +108,7 @@
 
   LettresBank.add('acc-7', [
     // Palier 1 : QCM, couleurs simples qui s'accordent et quelques couleurs venant d'un nom
-    K('a7-mys-101', 1, T, 'Le détective porte un chapeau', 'noir', 'noir', 'et une écharpe rouge.', '« Noir » est une couleur simple : elle s\'accorde avec « un chapeau », masculin singulier, et ne change pas.', ['noire', 'noirs', 'noires']),
+    K('a7-mys-101', 1, T, 'Arsène Lupin porte un chapeau', 'noir', 'noir', 'et un costume élégant.', '« Noir » est une couleur simple : elle s\'accorde avec « un chapeau », masculin singulier, et ne change pas.', ['noire', 'noirs', 'noires']),
     K('a7-mys-102', 1, T, 'Sur la carte du jeu de piste, des croix', 'vert', 'vertes', 'marquent les cachettes.', '« Vert » est une couleur simple : elle s\'accorde avec « des croix », féminin pluriel, et prend -es.', ['vert', 'verts', 'verte']),
     K('a7-mys-103', 1, T, 'L\'enquêtrice note tout dans un carnet aux pages', 'blanc', 'blanches', '.', '« Blanc » s\'accorde avec « les pages », féminin pluriel : au féminin, il devient « blanche », ici blanches.', ['blancs', 'blanche', 'blanc']),
     K('a7-mys-104', 1, T, 'Le code secret est écrit sur des enveloppes', 'orange', 'orange', 'collées sous la table.', '« Orange » est d\'abord un fruit : cette couleur vient d\'un nom et ne s\'accorde pas avec « des enveloppes ».', ['oranges', 'orangent', 'orangs']),

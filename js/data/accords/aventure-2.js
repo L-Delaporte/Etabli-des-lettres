@@ -62,11 +62,11 @@
     H('a6-ave-102', 1, T, 'Zoé a', 'tracer', 'tracé', 'le chemin du trésor sur la carte.', 'Avec « avoir », on ne regarde pas le sujet. Zoé a tracé quoi ? « le chemin », placé après : pas d\'accord.', ['tracée', 'tracés', 'tracer']),
     H('a6-ave-103', 1, T, 'Les grimpeuses ont', 'atteindre', 'atteint', 'le sommet avant la pluie.', 'Elles ont atteint quoi ? « le sommet », placé après : avec « avoir », pas d\'accord avec le sujet.', ['atteintes', 'atteinte', 'atteindre']),
     H('a6-ave-104', 1, T, 'Nous avons', 'construire', 'construit', 'un radeau avec des troncs et des lianes.', 'Nous avons construit quoi ? « un radeau », placé après le verbe : avec « avoir », le participe reste « construit ».', ['construits', 'construite', 'construire']),
-    H('a6-ave-105', 1, T, 'Mes cousines ont', 'marcher', 'marché', 'toute la journée dans la jungle.', 'Avec « avoir », le participe ne s\'accorde jamais avec le sujet « mes cousines » : on écrit « marché ».', ['marchées', 'marchés', 'marcher']),
+    H('a6-ave-105', 1, T, 'Comme Bilbon, mes cousines ont', 'marcher', 'marché', 'toute la journée dans la forêt.', 'Avec « avoir », le participe ne s\'accorde jamais avec le sujet « mes cousines » : on écrit « marché ».', ['marchées', 'marchés', 'marcher']),
     H('a6-ave-106', 1, T, 'La guide a', 'allumer', 'allumé', 'un grand feu au milieu du campement.', 'Elle a allumé quoi ? « un grand feu », placé après le verbe : avec « avoir », pas d\'accord.', ['allumée', 'allumés', 'allumer']),
     H('a6-ave-107', 1, T, 'Les enfants ont', 'explorer', 'exploré', 'la grotte avec leurs lampes.', 'Ils ont exploré quoi ? « la grotte », placée après le verbe : avec « avoir », le participe ne change pas.', ['explorés', 'explorée', 'explorer']),
     H('a6-ave-108', 1, T, 'Malik a', 'découvrir', 'découvert', 'une source fraîche derrière les rochers.', 'Il a découvert quoi ? « une source », placée après : avec « avoir », le participe reste « découvert ».', ['découverte', 'découverts', 'découvrir']),
-    H('a6-ave-109', 1, T, 'Les aventurières ont', 'rire', 'ri', 'autour du feu de camp.', 'Il n\'y a pas de réponse à « quoi ? », et avec « avoir » on n\'accorde pas avec le sujet : on écrit « ri ».', ['ries', 'rit', 'rire']),
+    H('a6-ave-109', 1, T, 'Les aventurières ont', 'rire', 'ri', 'en lisant Deux ans de vacances.', 'Il n\'y a pas de réponse à « quoi ? », et avec « avoir » on n\'accorde pas avec le sujet : on écrit « ri ».', ['ries', 'rit', 'rire']),
     H('a6-ave-110', 1, T, 'Le capitaine du radeau a', 'choisir', 'choisi', 'le passage le plus calme.', 'Il a choisi quoi ? « le passage le plus calme », placé après : avec « avoir », pas d\'accord.', ['choisie', 'choisis', 'choisir']),
 
     // Palier 2 : saisie, toujours sans accord, sujets féminins ou pluriels pour tenter l'élève
@@ -86,7 +86,7 @@
     H('a6-ave-302', 3, T, 'La vieille carte, Lina l\'a', 'déchiffrer', 'déchiffrée', 'en une soirée.', 'Lina a déchiffré quoi ? « l\' », mis pour « la vieille carte », placé avant : on accorde, déchiffrée.'),
     H('a6-ave-303', 3, T, 'Les sentiers que les guides ont', 'choisir', 'choisis', 'sont très sûrs.', 'Ils ont choisi quoi ? « que », mis pour « les sentiers », placé avant : accord au masculin pluriel.'),
     H('a6-ave-304', 3, T, 'Cette grotte, nous l\'avons', 'explorer', 'explorée', 'avec une lampe frontale.', 'Nous avons exploré quoi ? « l\' », mis pour « cette grotte », placé avant : on ajoute un e, explorée.'),
-    H('a6-ave-305', 3, T, 'Les cabanes que les enfants ont', 'construire', 'construites', 'résistent au vent.', 'Ils ont construit quoi ? « que », mis pour « les cabanes », placé avant : accord, construites.'),
+    H('a6-ave-305', 3, T, 'Les cabanes que les fils du Robinson suisse ont', 'construire', 'construites', 'résistent au vent.', 'Ils ont construit quoi ? « que », mis pour « les cabanes », placé avant : accord, construites.'),
     H('a6-ave-306', 3, T, 'Mes boussoles ? Je les ai', 'ranger', 'rangées', 'dans la poche du sac.', 'J\'ai rangé quoi ? « les », mis pour « mes boussoles », placé avant : accord au féminin pluriel.'),
     H('a6-ave-307', 3, T, 'Le radeau que Tom a', 'fabriquer', 'fabriqué', 'flotte parfaitement.', '« Que » remplace « le radeau », masculin singulier, placé avant : on accorde, mais il n\'y a rien à ajouter.'),
     H('a6-ave-308', 3, T, 'Les montagnes que nous avons', 'gravir', 'gravies', 'sont couvertes de neige.', 'Nous avons gravi quoi ? « que », mis pour « les montagnes », placé avant : accord, gravies.'),

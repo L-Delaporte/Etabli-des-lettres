@@ -13,7 +13,7 @@
     CS('h5-esp-103', 1, T, 'Regarde', 'ces', 'trois étoiles alignées : c\'est la ceinture d\'Orion !', 'On montre les étoiles du doigt : au singulier, on dirait « cette étoile ». C\'est donc « ces ».'),
     CS('h5-esp-104', 1, T, 'Avant le décollage, l\'astronaute dit au revoir à', 'ses', 'parents et à ses amis.', 'On peut dire « son père » : ce sont les parents de l\'astronaute, les siens. On écrit « ses ».'),
     CS('h5-esp-105', 1, T, '', 'Ces', 'cratères-là ont été creusés par des météorites tombées sur la Lune.', 'On montre des cratères précis, ceux-là. Au singulier, on dirait « ce cratère-là » : c\'est « ces ».'),
-    CS('h5-esp-106', 1, T, 'Regarde ce point rouge dans le ciel :', 'c\'est', 'la planète Mars.', 'On peut dire « cela est la planète Mars » : on présente quelque chose, c\'est donc « c\'est ».'),
+    CS('h5-esp-106', 1, T, 'Ce géant venu de l\'étoile Sirius,', 'c\'est', 'Micromégas.', 'On peut dire « cela est Micromégas » : on présente quelqu\'un, c\'est donc « c\'est ».'),
     CS('h5-esp-107', 1, T, '', 'C\'est', 'en 1969 qu\'on a marché sur la Lune.', 'On peut dire « cela est en 1969 que… » : la phrase présente une date. On écrit « c\'est ».'),
     CS('h5-esp-108', 1, T, 'La fusée', 's\'est', 'élevée dans un nuage de fumée blanche.', 'Avec « je », on dirait « je me suis élevé » : c\'est le verbe « s\'élever », donc « s\'est ».'),
     CS('h5-esp-109', 1, T, 'Après la pluie, le ciel', 's\'est', 'dégagé et les étoiles sont apparues.', 'C\'est le verbe « se dégager » : on dirait « je me suis dégagé ». On écrit donc « s\'est ».'),
@@ -108,7 +108,7 @@
 
   LettresBank.add('homo-7', [
     // Palier 1 : QCM tout / tous / toute / toutes
-    TT('h7-esp-101', 1, T, 'Le Soleil se lève', 'tous', 'les matins à l\'est.', 'Le nom « matins » est masculin pluriel, avec « les » devant : on écrit « tous les matins ».'),
+    TT('h7-esp-101', 1, T, 'Le Petit Prince arrache', 'tous', 'les jeunes baobabs.', 'Le nom « baobabs » est masculin pluriel, avec « les » devant : on écrit « tous les baobabs ».'),
     TT('h7-esp-102', 1, T, 'Les astronautes font du sport', 'tous', 'les jours dans la station.', 'Devant « les jours », un nom masculin pluriel, on écrit « tous » avec un s.'),
     TT('h7-esp-103', 1, T, '', 'Tous', 'les garçons du club ont visité le planétarium.', '« Les garçons » est un nom masculin pluriel, avec « les » devant : on écrit « tous les garçons ».'),
     TT('h7-esp-104', 1, T, 'Nous avons observé la Lune pendant', 'tout', 'le week-end.', 'Devant « le week-end », un nom masculin singulier, on écrit « tout » sans s.'),
@@ -162,7 +162,7 @@
     PP('h8-esp-102', 1, T, 'Les astronautes boivent un', 'peu', 'd\'eau avant de sortir.', '« Un peu d\'eau » veut dire « pas beaucoup d\'eau » : « un pouvait d\'eau » n\'a pas de sens. C\'est « peu ».'),
     PP('h8-esp-103', 1, T, 'Ce petit télescope coûte', 'peu', 'mais montre bien la Lune.', 'Cela veut dire « ne coûte pas beaucoup » : « coûte pouvait » ne veut rien dire. On écrit « peu ».'),
     PP('h8-esp-104', 1, T, 'Attends un', 'peu', ': la station spatiale va passer.', '« Attends un peu » veut dire « attends un petit moment ». Ce n\'est pas le verbe pouvoir : c\'est « peu ».'),
-    PP('h8-esp-105', 1, T, 'Par une nuit claire, on', 'peut', 'voir la planète Jupiter à l\'œil nu.', 'On peut dire « on pouvait voir Jupiter » : c\'est le verbe pouvoir avec « on », donc « peut ».'),
+    PP('h8-esp-105', 1, T, 'Dans Train de nuit dans la Voie lactée, on', 'peut', 'voir des gares de cristal.', 'On peut dire « on pouvait voir » : c\'est le verbe pouvoir avec « on », donc « peut ».'),
     PP('h8-esp-106', 1, T, 'Un astronaute', 'peut', 'grandir de quelques centimètres dans l\'espace.', 'On peut dire « un astronaute pouvait grandir » : c\'est le verbe pouvoir, donc « peut ».'),
     PP('h8-esp-107', 1, T, 'La fusée', 'peut', 'décoller dès que le vent se calme.', 'On peut dire « la fusée pouvait décoller » : c\'est le verbe pouvoir avec « elle », donc « peut ».'),
     PP('h8-esp-108', 1, T, 'Tu', 'peux', 'me prêter tes jumelles pour voir la Lune ?', 'On peut dire « tu pouvais me prêter » : c\'est le verbe pouvoir. Avec « tu », on écrit « peux ».'),

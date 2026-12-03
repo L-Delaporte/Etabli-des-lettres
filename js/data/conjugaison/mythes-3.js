@@ -65,7 +65,7 @@
 
   LettresBank.add('conj-10', [
     // Palier 1 (QCM)
-    J('c10-myt-101', 1, T, 'Il faut que tu', 'être', 'sois', 'calme comme Athéna.', 'Après « il faut que », on met le subjonctif. « Être » est irrégulier : que tu sois, avec un s.', ['es', 'soit', 'seras']),
+    J('c10-myt-101', 1, T, 'Il faut que tu', 'être', 'sois', 'sage comme Väinämöinen.', 'Après « il faut que », on met le subjonctif. « Être » est irrégulier : que tu sois, avec un s.', ['es', 'soit', 'seras']),
     J('c10-myt-102', 1, T, 'La maîtresse veut que nous', 'chanter', 'chantions', 'pour les Muses.', 'Après « veut que », c\'est le subjonctif. Avec « nous », la terminaison est -ions : que nous chantions.', ['chantons', 'chantiez', 'chanterons']),
     J('c10-myt-103', 1, T, 'Il faut que j\'', 'aller', 'aille', 'chercher le livre sur Thor.', 'Après « il faut que », c\'est le subjonctif. « Aller » change de radical : que j\'aille, terminé par -e.', ['alle', 'vais', 'aie']),
     J('c10-myt-104', 1, T, 'Papa veut que je', 'faire', 'fasse', 'un dessin de Pégase.', 'Après « veut que », c\'est le subjonctif. « Faire » devient fass- : que je fasse, avec la terminaison -e.', ['fais', 'fasses', 'ferai']),
@@ -173,7 +173,7 @@
     Q12('c12-myt-201', 2, T, 'Quand Ulysse arriva à Ithaque, Pénélope', 'être ou avoir', 'avait', 'longtemps tissé et défait sa toile.', 'Le tissage précède « arriva » : plus-que-parfait. « Tisser » prend avoir ; avec « elle » : avait.'),
     P12('c12-myt-202', 2, T, 'Regarde : sur ce vase, Athéna', 'tenir', 'tient', 'une branche d\'olivier dans sa main.', '« Regarde » montre ce qu\'on voit maintenant : présent. « Tenir » avec « elle » fait tient, avec un t.'),
     I12('c12-myt-203', 2, T, 'Quand j\'étais petit, je', 'croire', 'croyais', 'que Thor faisait vraiment gronder le tonnerre.', '« Quand j\'étais petit » montre un état passé qui durait : imparfait. Avec « je », -ais : croyais.'),
-    F12('c12-myt-204', 2, T, 'Dans deux semaines, quand le spectacle commencera, tu', 'devenir', 'deviendras', 'la déesse Athéna pour une soirée.', '« Dans deux semaines » et « commencera » montrent le futur. « Devenir » fait deviendr- : tu deviendras.'),
+    F12('c12-myt-204', 2, T, 'Dans deux semaines, quand le spectacle commencera, tu', 'devenir', 'deviendras', 'Ilia de Mourom, le héros des bylines, pour une soirée.', '« Dans deux semaines » et « commencera » montrent le futur. « Devenir » fait deviendr- : tu deviendras.'),
     C12('c12-myt-205', 2, T, 'Samedi dernier, nous avons', 'lire', 'lu', 'ensemble le mythe de Perséphone et du printemps.', '« Samedi dernier » et « avons » forment le passé composé. Le participe de « lire » est lu, en -u.'),
     D12('c12-myt-206', 2, T, 'À ta place, je', 'choisir', 'choisirais', 'le rôle d\'Hermès, le messager rapide.', '« À ta place » montre une situation imaginée : conditionnel. Avec « je », c\'est -rais : je choisirais.'),
     O12('c12-myt-207', 2, T, '', 'prendre', 'Prends', 'ton bouclier, Léa, tu joues Athéna ce soir !', 'On donne un ordre à Léa : impératif avec « tu ». « Prendre » n\'est pas en -er, il garde son s.'),

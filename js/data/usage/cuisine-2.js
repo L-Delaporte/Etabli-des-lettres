@@ -9,7 +9,7 @@
   LettresBank.add('us-5', [
     // Palier 1 : QCM, le son « s » ou « z » s'entend bien dans la phrase
     S('u5-cui-101', 1, T, 'Le chef ajoute une', 'pin…ée', 'pincée', 'de sel dans la soupe.', 'Après le n, le c fait « s » devant é : une pincée. Devant le é, pas besoin de cédille.', ['pinsée', 'pinssée', 'pinçée']),
-    S('u5-cui-102', 1, T, 'Le matin, je bois mon chocolat chaud dans une grande', 'ta…e', 'tasse', '.', 'On entend « s » entre deux voyelles : il faut deux s. Avec un seul s, on lirait « taze ».', ['tase', 'tace', 'taçe']),
+    S('u5-cui-102', 1, T, 'Chez le Chapelier fou, Alice boit une', 'ta…e', 'tasse', 'de thé.', 'On entend « s » entre deux voyelles : il faut deux s. Avec un seul s, on lirait « taze ».', ['tase', 'tace', 'taçe']),
     S('u5-cui-103', 1, T, 'Dans mon jus de fruits, je mets un', 'gla…on', 'glaçon', 'pour le rafraîchir.', 'Devant le o, le c prend une cédille pour faire « s » : un glaçon. Sans elle, on lirait « glakon », avec un son « k ».', ['glacon', 'glason', 'glasson']),
     S('u5-cui-104', 1, T, 'Au marché, nous achetons une barquette de', 'frai…es', 'fraises', 'bien sucrées.', 'On entend « z » entre deux voyelles : un seul s suffit, comme dans « une rose ».', ['fraisses', 'fraices', 'fraiçes']),
     S('u5-cui-105', 1, T, 'Au pique-nique, papa fait griller une', 'sauci…e', 'saucisse', 'pour chacun.', 'On entend « s » entre deux voyelles : on double le s. Avec un seul s, on lirait « saucize ».', ['saucise', 'saucice', 'sauciçe']),
@@ -58,10 +58,10 @@
 
   LettresBank.add('us-6', [
     // Palier 1 : QCM, g dur, g doux, gu, ge
-    G('u6-cui-101', 1, T, 'Pour mon anniversaire, mamie prépare un', '…âteau', 'gâteau', 'aux fraises.', 'Devant le a, le g est dur : un gâteau. Pas besoin de u pour garder le son « g ».', ['guâteau', 'jâteau', 'geâteau']),
+    G('u6-cui-101', 1, T, 'Bilbon le hobbit sert du', '…âteau', 'gâteau', 'aux graines à ses invités.', 'Devant le a, le g est dur : un gâteau. Pas besoin de u pour garder le son « g ».', ['guâteau', 'jâteau', 'geâteau']),
     G('u6-cui-102', 1, T, 'Ce jus de', '…oyave', 'goyave', 'vient des Antilles.', 'Devant le o, le g est dur : une goyave. Pas besoin d\'ajouter un u pour garder le son « g ».', ['guoyave', 'joyave', 'geoyave']),
     G('u6-cui-103', 1, T, 'Le matin, je presse une', 'oran…e', 'orange', 'pour faire du jus.', 'Devant le e, le g devient doux comme un j : une orange. Avec gu, on lirait « orang-gue ».', ['oranje', 'orangue', 'orangge']),
-    G('u6-cui-104', 1, T, 'Sur ma tartine, je mets du', 'froma…e', 'fromage', 'de chèvre.', 'Le son « j » devant e s\'écrit souvent g : un fromage. Pense à « fromager », le marchand de fromages.', ['fromaje', 'fromague', 'fromagge']),
+    G('u6-cui-104', 1, T, 'Le grand-père de Heidi fait griller du', 'froma…e', 'fromage', '.', 'Le son « j » devant e s\'écrit souvent g : un fromage. Pense à « fromager », le marchand de fromages.', ['fromaje', 'fromague', 'fromagge']),
     G('u6-cui-105', 1, T, 'Pendant le repas, papi raconte une', 'bla…e', 'blague', 'qui fait rire toute la table.', 'Pour garder un g dur devant e, on ajoute un u : une blague. Sans lui, on lirait « blaje ».', ['blage', 'blaje', 'blaggue']),
     G('u6-cui-106', 1, T, 'Au marché, je goûte une', 'man…e', 'mangue', 'bien juteuse et sucrée.', 'Pour entendre un g dur à la fin, on écrit gue : une mangue. « Mange » vient du verbe manger.', ['mange', 'manje', 'mangeue']),
     G('u6-cui-107', 1, T, 'Je souffle les dix', 'bou…ies', 'bougies', 'de mon gâteau d\'anniversaire.', 'Devant le i, le g est doux comme un j : une bougie. Avec gu, on entendrait « bou-gui ».', ['boujies', 'bouguies', 'bougeies']),

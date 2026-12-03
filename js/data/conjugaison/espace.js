@@ -20,7 +20,7 @@
     P('c1-esp-110', 1, T, 'Au fil du mois, la Lune', 'changer', 'change', 'd\'aspect dans le ciel.', 'C\'est un fait qui se répète toujours, donc au présent. « La Lune » se remplace par « elle » : la terminaison est -e.', ['changes', 'changent', 'changeons']),
     // Palier 2 : saisie, verbes en -er et verbes comme « finir »
     P('c1-esp-201', 2, T, 'Écoute ! La fusée', 'décoller', 'décolle', 'dans un grand grondement.', '« Écoute ! » montre que l\'action a lieu maintenant : c\'est le présent. « La fusée » devient « elle » : -e.'),
-    P('c1-esp-202', 2, T, 'Regarde : le module', 'atterrir', 'atterrit', 'en douceur sur la Lune !', '« Atterrir » se conjugue comme « finir ». Au présent, avec « il » (le module), la terminaison est -it : il atterrit.'),
+    P('c1-esp-202', 2, T, 'Regarde : Micromégas', 'atterrir', 'atterrit', 'en douceur sur Saturne !', '« Atterrir » se conjugue comme « finir ». Au présent, avec « il » (Micromégas), la terminaison est -it : il atterrit.'),
     P('c1-esp-203', 2, T, 'Tous les spectateurs', 'applaudir', 'applaudissent', 'quand la fusée quitte le sol.', '« Quitte » est au présent, donc le premier verbe aussi. « Applaudir » est comme « finir » : avec « ils », c\'est -issent.'),
     P('c1-esp-204', 2, T, 'À la bibliothèque, je', 'choisir', 'choisis', 'un livre sur les planètes, et je le lis tout de suite.', 'Le verbe « je lis » est au présent. « Choisir » se conjugue comme « finir » : avec « je », la terminaison est -is.'),
     P('c1-esp-205', 2, T, 'Nous', 'remplir', 'remplissons', 'le réservoir de notre fusée à eau, puis nous pompons l\'air.', '« Nous pompons » est au présent. « Remplir » est comme « finir » : avec « nous », on écrit -issons.'),
@@ -58,7 +58,7 @@
     I('c2-esp-101', 1, T, 'Autrefois, les marins', 'observer', 'observaient', 'les étoiles pour trouver leur route.', '« Autrefois » indique une habitude du passé : c\'est l\'imparfait. Avec « ils » (les marins), la terminaison est -aient.', ['observait', 'observent', 'observeront']),
     I('c2-esp-102', 1, T, 'Quand j\'étais petit, je', 'dessiner', 'dessinais', 'des fusées sur tous mes cahiers.', '« Quand j\'étais petit » raconte une habitude passée : c\'est l\'imparfait. Avec « je », la terminaison est -ais.', ['dessinait', 'dessine', 'dessinerai']),
     I('c2-esp-103', 1, T, 'Il y a très longtemps, on', 'imaginer', 'imaginait', 'que la Lune était couverte de mers.', '« Il y a très longtemps » et « était » montrent l\'imparfait. Avec « on », comme avec « il », la terminaison est -ait.', ['imaginais', 'imagine', 'imaginera']),
-    I('c2-esp-104', 1, T, 'Quand tu étais petite, tu', 'compter', 'comptais', 'les étoiles avant de t\'endormir.', '« Quand tu étais petite » décrit une habitude passée : c\'est l\'imparfait. Avec « tu », la terminaison est -ais.', ['comptait', 'comptes', 'compteras']),
+    I('c2-esp-104', 1, T, 'Quand tu étais petite, tu', 'compter', 'comptais', 'les étoiles en pensant au Petit Prince.', '« Quand tu étais petite » décrit une habitude passée : c\'est l\'imparfait. Avec « tu », la terminaison est -ais.', ['comptait', 'comptes', 'compteras']),
     I('c2-esp-105', 1, T, 'À cette époque, nous', 'écouter', 'écoutions', 'les messages des astronautes à la radio.', '« À cette époque » indique un passé qui durait : c\'est l\'imparfait. Avec « nous », la terminaison est -ions.', ['écoutiez', 'écoutons', 'écouterons']),
     I('c2-esp-106', 1, T, 'Autrefois, vous', 'utiliser', 'utilisiez', 'une simple longue-vue pour regarder le ciel.', '« Autrefois » indique une habitude du passé : c\'est l\'imparfait. Avec « vous », la terminaison est -iez.', ['utilisions', 'utilisez', 'utiliserez']),
     I('c2-esp-107', 1, T, 'Quand mon grand-père était enfant, la fusée Ariane n\'', 'exister', 'existait', 'pas encore.', '« Quand mon grand-père était enfant » montre l\'imparfait. Avec « elle » (la fusée), la terminaison est -ait.', ['existais', 'existe', 'existera']),
@@ -102,7 +102,7 @@
 
   LettresBank.add('conj-3', [
     // Palier 1 : QCM, verbes en -er au futur
-    F('c3-esp-101', 1, T, 'Demain, la fusée', 'décoller', 'décollera', 'à l\'aube.', '« Demain » annonce le futur : on prend l\'infinitif « décoller » et on ajoute -a avec « elle » (la fusée).', ['décollerait', 'décolleras', 'décolleront']),
+    F('c3-esp-101', 1, T, 'Demain, la fusée', 'décoller', 'décollera', 'vers la Lune, le rêve du Gun-Club.', '« Demain » annonce le futur : on prend l\'infinitif « décoller » et on ajoute -a avec « elle » (la fusée).', ['décollerait', 'décolleras', 'décolleront']),
     F('c3-esp-102', 1, T, 'L\'été prochain, je', 'visiter', 'visiterai', 'le centre spatial avec ma classe.', '« L\'été prochain » annonce le futur : l\'infinitif « visiter » plus -ai avec « je », sans s à la fin.', ['visiterais', 'visitera', 'visiteras']),
     F('c3-esp-103', 1, T, 'Bientôt, tu', 'observer', 'observeras', 'les anneaux de Saturne avec ton nouveau télescope.', '« Bientôt » annonce le futur : l\'infinitif « observer » plus la terminaison -as avec « tu ».', ['observerais', 'observera', 'observerez']),
     F('c3-esp-104', 1, T, 'Dans quelques années, des robots', 'explorer', 'exploreront', 'les lunes glacées de Jupiter.', '« Dans quelques années » annonce le futur : l\'infinitif « explorer » plus -ont avec « ils » (des robots).', ['exploreraient', 'explorera', 'explorerons']),

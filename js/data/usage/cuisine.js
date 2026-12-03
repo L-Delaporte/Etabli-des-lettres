@@ -10,7 +10,7 @@
     // Palier 1 : QCM, le féminin ou un mot de la famille réveille la lettre muette
     M('u1-cui-101', 1, T, 'Ce soir, nous mangeons des nouilles dans un restaurant', 'chinoi…', 'chinois', '.', 'Au féminin, on dit « chinoise », comme une soupe chinoise : on entend le s. « Chinois » garde donc un s muet.', ['chinoit', 'chinoix', 'chinoi']),
     M('u1-cui-102', 1, T, 'Ce petit piment rouge est très', 'piquan…', 'piquant', 'sur la langue.', 'Au féminin, on dit « piquante », comme une sauce piquante : le t s\'entend. « Piquant » finit donc par un t muet.', ['piquand', 'piquans', 'piquan']),
-    M('u1-cui-103', 1, T, 'Pour la fête, nous buvons un jus de pomme', 'pétillan…', 'pétillant', '.', 'Au féminin, on dit « pétillante », comme une eau pétillante : le t s\'entend. « Pétillant » garde un t muet.', ['pétillans', 'pétilland', 'pétillan']),
+    M('u1-cui-103', 1, T, 'Willy Wonka invente un soda', 'pétillan…', 'pétillant', 'qui fait voler.', 'Au féminin, on dit « pétillante », comme une eau pétillante : le t s\'entend. « Pétillant » garde un t muet.', ['pétillans', 'pétilland', 'pétillan']),
     M('u1-cui-104', 1, T, 'Chaque midi, je choisis un', 'frui…', 'fruit', 'de saison à la cantine.', 'Pense à « fruitier », l\'arbre qui donne des fruits : on y entend le t. Le mot « fruit » finit donc par un t muet.', ['fruis', 'fruie', 'frui']),
     M('u1-cui-105', 1, T, 'Le pâtissier fait fondre du', 'chocola…', 'chocolat', 'pour napper son gâteau.', 'Pense à « chocolatier » et à « chocolaté » : on y entend le t. Le mot « chocolat » garde donc un t muet à la fin.', ['chocolas', 'chocolad', 'chocola']),
     M('u1-cui-106', 1, T, 'Ce gâteau aux pommes et à la crème est un dessert', 'norman…', 'normand', '.', 'Au féminin, on dit « normande », comme une recette normande : le d s\'entend. « Normand » garde donc un d muet.', ['normant', 'normans', 'norman']),
@@ -60,7 +60,7 @@
     // Palier 1 : QCM, ap-, ac-, ef-, of- et les finales -elle, -ette, -onne
     D('u2-cui-101', 1, T, 'Pour manger la salade, il te faut une', 'fourche…e', 'fourchette', '.', 'La finale -ette double le t : on écrit « fourchette », avec deux t puis un e final.', ['fourchete', 'fourchète', 'fourchettte']),
     D('u2-cui-102', 1, T, 'En janvier, toute la famille partage une', 'gale…e', 'galette', 'des rois.', 'Comme les autres mots en -ette, « galette » double le t avant le e final : ga-let-te.', ['galete', 'galète', 'galettte']),
-    D('u2-cui-103', 1, T, 'Après le repas, je pose mon', 'assie…e', 'assiette', 'dans l\'évier.', 'La finale -ette double le t : une assiette, comme une fourchette posée juste à côté.', ['assiete', 'assiète', 'assiettte']),
+    D('u2-cui-103', 1, T, 'Chez Bilbon, les nains lavent chaque', 'assie…e', 'assiette', 'en chantant.', 'La finale -ette double le t : une assiette, comme une fourchette posée juste à côté.', ['assiete', 'assiète', 'assiettte']),
     D('u2-cui-104', 1, T, 'Les épluchures de légumes vont dans la', 'poube…e', 'poubelle', 'du compost.', 'La finale -elle double le l : une poubelle, comme une ficelle ou une vaisselle.', ['poubele', 'poubèle', 'poubellle']),
     D('u2-cui-105', 1, T, 'Ma grand-mère fait une petite', 'tartele…e', 'tartelette', 'pour chaque invité.', 'Une tartelette est une petite tarte : la finale -ette double le t, tar-te-let-te.', ['tartelete', 'tartelète', 'tartelettte']),
     D('u2-cui-106', 1, T, 'Au marché aux poissons, j\'achète des', 'creve…es', 'crevettes', 'roses.', 'La finale -ette double le t : une crevette, des crevettes, avec deux t comme une chouette.', ['crevetes', 'crevètes', 'crevetttes']),
@@ -159,7 +159,7 @@
   LettresBank.add('us-4', [
     // Palier 1 : QCM, m devant b et p dans des mots courants
     B('u4-cui-101', 1, T, 'Pour le pique-nique, je prépare un sandwich au', 'ja…bon', 'jambon', '.', 'Devant le b, on écrit m au lieu de n : « jambon », comme « jambe ». Les lèvres se ferment pour m et b.', ['janbon', 'jembon', 'jenbon']),
-    B('u4-cui-102', 1, T, 'Je coupe un', 'cha…pignon', 'champignon', 'en fines lamelles.', 'Devant le p, on écrit m au lieu de n : cham-pi-gnon. Les lèvres se ferment pour m et p.', ['chanpignon', 'chempignon', 'chompignon']),
+    B('u4-cui-102', 1, T, 'Marcovaldo trouve un', 'cha…pignon', 'champignon', 'en pleine ville.', 'Devant le p, on écrit m au lieu de n : cham-pi-gnon. Les lèvres se ferment pour m et p.', ['chanpignon', 'chempignon', 'chompignon']),
     B('u4-cui-103', 1, T, 'Au petit-déjeuner, je presse un', 'pa…plemousse', 'pamplemousse', 'bien juteux.', 'Devant le p, on écrit m au lieu de n : pam-ple-mous-se. Les lèvres se ferment pour dire m, puis p.', ['panplemousse', 'pemplemousse', 'pomplemousse']),
     B('u4-cui-104', 1, T, 'Dans cette recette, on', 're…place', 'remplace', 'le beurre par de l\'huile d\'olive.', 'Devant le p, on écrit m au lieu de n : on rem-pla-ce, on met à la place.', ['renplace', 'ramplace', 'rimplace']),
     B('u4-cui-105', 1, T, 'En dessert, nous partageons un', 'cru…ble', 'crumble', 'aux pommes.', 'Devant le b, on écrit m au lieu de n : crum-ble. Ce mot vient de l\'anglais.', ['crunble', 'cronble', 'cranble']),

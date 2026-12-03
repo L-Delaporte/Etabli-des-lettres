@@ -19,7 +19,7 @@
 
   LettresBank.add('us-9', [
     // Palier 1 : QCM, -eau à la fin des noms masculins, o et au au milieu du mot
-    O('u9-ave-101', 1, T, 'Les enfants attachent des troncs pour fabriquer un', 'rad…', 'radeau', '.', '« Un radeau » est un nom masculin : pour le son « o » de la fin, la carte dit -eau, comme pour « un bateau ».', ['rado', 'radau', 'radeo']),
+    O('u9-ave-101', 1, T, 'Tom Sawyer et Huckleberry Finn filent sur un', 'rad…', 'radeau', 'vers une île.', '« Un radeau » est un nom masculin : pour le son « o » de la fin, la carte dit -eau, comme pour « un bateau ».', ['rado', 'radau', 'radeo']),
     O('u9-ave-102', 1, T, 'L\'exploratrice porte un grand', 'chap…', 'chapeau', 'pour se protéger du soleil.', 'Pense au « chapelier », qui fabrique les chapeaux : le e est déjà là. Le nom masculin finit par -eau.', ['chapo', 'chapau', 'chapot']),
     O('u9-ave-103', 1, T, 'Un perroquet', 's…vage', 'sauvage', 'se pose sur l\'épaule du guide.', 'Ici, le son « o » est au milieu du mot : on l\'écrit au, comme dans « une sauce ». Retiens : sau-va-ge.', ['sovage', 'seauvage', 'sôvage']),
     O('u9-ave-104', 1, T, 'Les marcheurs remplissent leurs gourdes dans un', 'ruiss…', 'ruisseau', 'bien frais.', 'Pense au verbe « ruisseler » : le e est déjà là. Ce nom masculin finit par -eau, comme un bateau.', ['ruisso', 'ruissau', 'ruissot']),
@@ -88,7 +88,7 @@
     L('u10-ave-205', 2, T, 'Le sentier disparaît sous les', 'brouss…s', 'broussailles', '.', 'On dit « une broussaille » : nom féminin, donc fin longue, -aille, comme une paille. Ici, il est au pluriel.'),
     L('u10-ave-206', 2, T, 'Le guide tend l\'', 'or…', 'oreille', ': une cascade chante tout près.', '« Tendre l\'oreille » : on dit « une oreille », nom féminin. La fin est donc longue, -eille, avec un e final.'),
     L('u10-ave-207', 2, T, 'Avant le départ, le vieux marin donne un', 'cons…', 'conseil', 'aux enfants.', 'Devant le mot, il y a « un » : c\'est le nom, un conseil, avec la fin courte -eil. Le verbe, lui, s\'allonge.'),
-    L('u10-ave-208', 2, T, 'L\'explorateur transporte tout un', 'attir…', 'attirail', ': cordes, lampes et boussoles.', '« Tout un attirail » : le petit mot « un » annonce la fin courte, -ail, sans e final, comme pour un travail.'),
+    L('u10-ave-208', 2, T, 'Dans Le Robinson suisse, le père sauve de l\'épave tout un', 'attir…', 'attirail', ': outils, cordes et clous.', '« Tout un attirail » : le petit mot « un » annonce la fin courte, -ail, sans e final, comme pour un travail.'),
     L('u10-ave-209', 2, T, 'Au soleil, les', 'éc…s', 'écailles', 'du lézard brillent comme de l\'or.', 'On dit « une écaille » : nom féminin, donc fin longue, -aille, comme une paille. Ici, il est au pluriel.'),
     L('u10-ave-210', 2, T, 'Les enfants s\'arrêtent sur le', 's…', 'seuil', 'de la grotte et allument leurs lampes.', '« Le seuil » de la grotte, « un seuil » : nom masculin. La fin est donc courte, -euil, sans e final.'),
 
@@ -122,7 +122,7 @@
     I('u11-ave-101', 1, T, 'Les mules du village connaissent', 'toujour…', 'toujours', 'le chemin du refuge.', '« Toujours » ne change jamais et finit par un s muet. La carte le range avec « depuis » et « jamais ».', ['toujour', 'toujourt', 'toujoure']),
     I('u11-ave-102', 1, T, 'Un bon explorateur ne part', 'jam…', 'jamais', 'sans sa gourde.', '« Jamais » finit par -ais : le s ne s\'entend pas, mais il est toujours là. C\'est un mot en s de la carte.', ['jamai', 'jamait', 'jamès']),
     I('u11-ave-103', 1, T, 'Il y a', 'beauc…', 'beaucoup', 'de singes dans cette forêt.', 'Dans « beaucoup », on voit « beau » puis « coup » : il garde le p muet de « coup ». La carte le range avec « trop ».', ['beaucou', 'beaucout', 'beaucoud']),
-    I('u11-ave-104', 1, T, 'Les enfants ont marché', 'longtem…', 'longtemps', 'avant de trouver la grotte.', 'Coupe le mot en deux : « long » et « temps ». Il garde toutes leurs lettres, même le p et le s qu\'on n\'entend pas.', ['longtemp', 'longtems', 'longtant']),
+    I('u11-ave-104', 1, T, 'Les héros de Deux ans de vacances explorent', 'longtem…', 'longtemps', 'leur île.', 'Coupe le mot en deux : « long » et « temps ». Il garde toutes leurs lettres, même le p et le s qu\'on n\'entend pas.', ['longtemp', 'longtems', 'longtant']),
     I('u11-ave-105', 1, T, 'Le guide se lève', 'av…', 'avant', 'le soleil.', '« Avant » finit par -ant, avec un t muet, comme « pendant » et « maintenant ». C\'est un mot en t, il ne change jamais.', ['avan', 'avand', 'avans']),
     I('u11-ave-106', 1, T, 'Le radeau descend le fleuve', 'depui…', 'depuis', 'trois jours.', 'Dans « depuis », on retrouve le petit mot « puis » : il finit par un s muet. C\'est un mot en s de la carte.', ['depui', 'depuit', 'depuie']),
     I('u11-ave-107', 1, T, 'On monte la tente, et', 'ensui…', 'ensuite', 'on allume le feu de camp.', 'Dans « ensuite », on voit le mot « suite » : c\'est ce qui vient à la suite du reste. Il finit donc par -te.', ['ensuit', 'ensuitte', 'ensuie']),

@@ -518,6 +518,9 @@
         }
         zone.appendChild(astuceCard(res.astuce, item));
       }
+      // La phrase évoque un livre de la librairie : bouton « En savoir plus » (le focus reste sur « Phrase suivante »)
+      const ref = livreRefRow(item.id);
+      if (ref) zone.appendChild(ref);
       const nextBtn = h('button', { class: 'btn primary', type: 'button', text: res.done ? 'Voir le résultat' : 'Phrase suivante →', onclick: goNext });
       zone.appendChild(h('div', { class: 'ex-actions' }, nextBtn));
       nextBtn.focus();
@@ -873,6 +876,7 @@
         h('p', { class: 'dx-corrected' }, words),
         detail),
       h('div', { class: 'card' }, summary),
+      livreRefRow(x.id, true),
       h('details', { class: 'card' }, h('summary', { text: 'Le texte de la dictée' }), h('p', { class: 'dx-text', text: DX.parse(x.text).plain })),
       h('div', { class: 'row center' },
         h('a', { class: 'btn', href: `#/dictee/${x.id}`, text: 'Refaire cette dictée', onclick: () => { if (location.hash === `#/dictee/${x.id}`) renderDictee(x.id); } }),
@@ -1215,10 +1219,14 @@
 
     const review = mine && mine.statut === 'lu' ? reviewCard(b, mine) : null;
 
+    // Venu d'un exercice par « En savoir plus » : un lien pour y retourner (la série reprend où elle en était)
+    const retour = livreRetour ? h('p', { class: 'livre-retour' }, h('a', { class: 'btn sm', href: livreRetour, text: '↩ Reprendre mon exercice' })) : null;
+
     if (!f) {
-      setScreen('livres', head, review,
+      setScreen('livres', retour, head, review,
         h('div', { class: 'card mt' }, h('h3', { text: 'Fiche complète en préparation' }),
           h('p', { class: 'muted', text: 'Bientôt : qui était l\'auteur et pourquoi il a écrit ce livre, les personnages du début, des conseils pour bien démarrer, puis des questions et des idées de lectures pour la suite.' })),
+        plusLoin(b),
         h('p', { class: 'center mt' }, h('a', { class: 'small', href: '#/livres', text: '← Toute la librairie' })));
       return;
     }
@@ -1273,7 +1281,7 @@
       t.dataset.k = k;
       tabs.appendChild(t);
     });
-    setScreen('livres', head, review, tabs, box,
+    setScreen('livres', retour, head, review, tabs, box, plusLoin(b),
       h('p', { class: 'center mt' }, h('a', { class: 'small', href: '#/livres', text: '← Toute la librairie' })));
     selectPane(mine && mine.statut === 'lu' ? 'apres' : mine && mine.statut === 'encours' ? 'pendant' : 'auteur');
   }
@@ -1284,6 +1292,87 @@
       return h('a', { class: 'reco', href: `#/livre/${o.id}` }, bookCover(o),
         h('div', {}, h('b', { text: `${o.titre} · ${o.auteur}` }), h('span', { text: r.pourquoi })));
     }));
+  }
+
+  // Liens entre les livres, visibles dès la fiche (avant la lecture) : la suite, du même auteur, dans le même esprit.
+  // Les suites viennent de js/data/liens_livres.js ; le reste est calculé à partir du catalogue.
+  const ANONYME = /anonyme|^attribué|^chants anonymes/i;
+  const NIV_RANG = { facile: 0, intermediaire: 1, ambitieux: 2 };
+  // Petit écart stable d'un couple de livres à l'autre, pour varier « dans le même esprit » sans hasard
+  const pairNoise = (a, z) => { let x = 7; for (const c of `${a}|${z}`) x = (x * 31 + c.charCodeAt(0)) >>> 0; return (x % 1000) / 1000; };
+  function liensOf(b) {
+    const avant = [], apres = [];
+    (window.LETTRES_SUITES || []).forEach(s => {
+      const i = s.indexOf(b.id);
+      if (i < 0) return;
+      if (i > 0) avant.push(s[i - 1]);
+      if (i < s.length - 1) apres.push(s[i + 1]);
+    });
+    const pris = new Set([b.id, ...avant, ...apres]);
+    const auteur = ANONYME.test(b.auteur) ? [] : LIVRES().filter(o => o.auteur === b.auteur && !pris.has(o.id)).sort((x, z) => dateOf(x) - dateOf(z));
+    auteur.forEach(o => pris.add(o.id));
+    if (b.fiche) [...b.fiche.apres.aime, ...b.fiche.apres.pasaime].forEach(r => pris.add(r.id));
+    const esprit = LIVRES().filter(o => !pris.has(o.id) && o.genres.some(g => b.genres.includes(g)))
+      .map(o => ({ o, s: 3 * o.genres.filter(g => b.genres.includes(g)).length + (o.rayon === b.rayon ? 1 : 0)
+        - 0.7 * Math.abs(o.age - b.age) - 0.5 * Math.abs(NIV_RANG[o.niveau] - NIV_RANG[b.niveau]) + pairNoise(b.id, o.id) }))
+      .sort((x, z) => z.s - x.s)
+      .filter((x, i, all) => all.findIndex(y => y.o.auteur === x.o.auteur) === i) // un seul livre par auteur
+      .slice(0, 4).map(x => x.o);
+    return { avant: avant.map(livreById).filter(Boolean), apres: apres.map(livreById).filter(Boolean), auteur, esprit };
+  }
+  function plusLoin(b) {
+    const l = liensOf(b);
+    const row = (title, list) => (list.length ? h('div', { class: 'liens-row' }, h('h3', { text: title }), h('div', { class: 'book-grid' }, list.map(o => bookTile(o)))) : null);
+    const rows = [row('⏮️ À lire avant', l.avant), row('⏭️ La suite', l.apres),
+      row(`✍️ Du même auteur`, l.auteur.slice(0, 8)), row('✨ Dans le même esprit', l.esprit)].filter(Boolean);
+    return rows.length ? h('section', { class: 'card mt plus-loin' }, h('h2', { text: 'Pour aller plus loin' }), ...rows) : null;
+  }
+
+  // « En savoir plus » : un exercice ou une dictée évoque un livre (js/data/refs_livres.js, généré par
+  // scripts/build_refs_livres.js). Une fenêtre présente le livre sans rien dévoiler, avec un lien vers sa fiche.
+  let livreRetour = null; // adresse de l'exercice d'où l'on vient, pour y revenir depuis la fiche
+  function livreRefRow(refId, asCard) {
+    const id = (window.LETTRES_REFS_LIVRES || {})[refId];
+    const b = id && livreById(id);
+    if (!b) return null;
+    const btn = h('button', { class: 'btn sm livre-ref', type: 'button', onclick: () => livrePopup(b, btn) },
+      h('span', { 'aria-hidden': 'true', text: '📚 ' }), 'En savoir plus : ', h('i', { text: b.titre }));
+    return h('div', { class: 'livre-ref-row' + (asCard ? ' card' : '') },
+      h('span', { class: 'small muted', text: 'Ce texte évoque un livre de la librairie.' }), btn);
+  }
+  function livrePopup(b, opener) {
+    const more = h('div', { class: 'lp-more' });
+    const fill = () => {
+      const f = b.fiche;
+      more.replaceChildren(...(f ? [
+        h('h3', { text: 'Sans rien dévoiler' }), h('p', { text: f.avant.resume }),
+        h('h3', { text: 'L\'auteur et le livre' }), h('p', { text: f.auteur[0] })] : []));
+    };
+    fill();
+    // Fiche dans son propre fichier : chargée à la demande (hors ligne, on garde le résumé court)
+    if (!b.fiche && window.LettresBank.ficheSrc(b.id)) window.LettresBank.loadFiches([b.id]).then(() => { if (more.isConnected) fill(); });
+    const shelf = h('button', { class: 'btn', type: 'button' });
+    const drawShelf = () => {
+      const m = S.load().livres[b.id];
+      shelf.textContent = m ? `${STATUTS[m.statut]} : déjà sur ton étagère` : '🔖 Ranger dans « À lire »';
+      shelf.disabled = !!m;
+    };
+    shelf.onclick = () => { setLivre(b.id, cur => ({ ...cur, statut: 'envie' })); toast('Rangé sur ton étagère, dans « À lire ».'); drawShelf(); };
+    drawShelf();
+    const close = modal(h('div', { class: 'livre-pop' },
+      h('div', { class: 'lp-head' }, bookCover(b),
+        h('div', {},
+          h('div', { class: 'eyebrow', text: 'Un livre de la librairie' }),
+          h('h2', { text: b.titre }),
+          h('p', { class: 'work-author', text: `${b.auteur} · ${b.pays} · ${b.annee}` }),
+          h('p', { class: 'lp-facts small muted', text: `Dès ${b.age} ans · ${niveauLabel(b.niveau)} · ≈ ${b.heures} h de lecture` }))),
+      h('p', { class: 'lead', text: b.pitch }),
+      more,
+      h('div', { class: 'ex-actions' },
+        h('a', { class: 'btn primary', href: `#/livre/${b.id}`, text: 'Voir la fiche du livre →',
+          onclick: e => { e.preventDefault(); livreRetour = location.hash; close(); location.hash = `#/livre/${b.id}`; } }),
+        shelf)),
+    { onClose: () => { if (opener && opener.isConnected) opener.focus(); } });
   }
   /** Mini-quiz après la lecture : trois bonnes réponses débloquent la carte d'auteur. */
   function quizBox(b) {
@@ -1432,6 +1521,7 @@
     const parts = (location.hash.replace(/^#\/?/, '') || '').split('/');
     const [name, arg] = parts;
     const st = E.state;
+    if (name !== 'livre') livreRetour = null;
     if (name !== 'dictee') releaseAudio();
     // Les phrases d'une terre (ou d'une route, pour une quête) se chargent à la demande
     const need = ['terre', 'test', 'gardien'].includes(name) ? E.missingFor([arg])

@@ -70,7 +70,7 @@
     I('g6-cui-101', 1, T, 'Dans « Les marmitons obéissent [au chef cuisinier] sans discuter », ' + FCT, COI, [COD, SUJ, CCL], 'Ils obéissent à qui ? au chef. « Au » veut dire « à le » : ce petit mot relie le verbe au complément. C\'est un COI.'),
     I('g6-cui-102', 1, T, 'Dans « Ce soir, Lou téléphone [à sa grand-mère] pour une recette », ' + FCT, COI, [COD, SUJ, CCT], 'Lou téléphone à qui ? à sa grand-mère. On peut dire « Lou lui téléphone » : c\'est un COI.'),
     I('g6-cui-103', 1, T, 'Dans « Mon petit frère rêve [d\'un énorme gâteau] », ' + FCT, COI, [COD, SUJ, CCL], 'Mon frère rêve de quoi ? d\'un énorme gâteau. Le petit mot « de » relie le verbe au complément : c\'est un COI.'),
-    I('g6-cui-104', 1, T, 'Dans « Le pâtissier sourit [à ses clients] derrière son comptoir », ' + FCT, COI, [COD, SUJ, CCT], 'Le pâtissier sourit à qui ? à ses clients. On peut dire « il leur sourit » : c\'est un COI.'),
+    I('g6-cui-104', 1, T, 'Dans « Willy Wonka sourit [à ses visiteurs] devant sa chocolaterie », ' + FCT, COI, [COD, SUJ, CCT], 'Willy Wonka sourit à qui ? à ses visiteurs. On peut dire « il leur sourit » : c\'est un COI.'),
     I('g6-cui-105', 1, T, 'Dans « Cette tarte aux abricots plaît [à toute la famille] », ' + FCT, COI, [COD, SUJ, CCL], 'Cette tarte plaît à qui ? à toute la famille. On plaît à quelqu\'un : le petit mot « à » montre un COI.'),
     I('g6-cui-106', 1, T, 'Dans « Les cuisiniers parlent [de leur nouveau menu] », ' + FCT, COI, [COD, SUJ, CCT], 'Les cuisiniers parlent de quoi ? de leur nouveau menu. Le petit mot « de » relie le verbe au complément : COI.'),
     I('g6-cui-107', 1, T, 'Dans « Ma tante se souvient [de la recette de son père] », ' + FCT, COI, [COD, SUJ, CCL], 'Ma tante se souvient de quoi ? de la recette. On se souvient de quelque chose : c\'est un COI.'),
@@ -116,7 +116,7 @@
     // Palier 1 : lieu, temps, manière ou cause ?
     K('g7-cui-101', 1, T, 'Dans « Les cuisiniers épluchent les légumes [dans l\'arrière-cuisine] », ' + FCT, CCL, [CCT, CCM, CCC], 'Les cuisiniers épluchent les légumes où ? dans l\'arrière-cuisine. Ce groupe dit le lieu : c\'est un complément de lieu.'),
     K('g7-cui-102', 1, T, 'Dans « [Chaque mercredi], nous préparons un gâteau au yaourt », ' + FCT, CCT, [CCL, CCM, CCC], 'Nous préparons un gâteau quand ? chaque mercredi. Ce groupe dit le moment : c\'est un complément de temps.'),
-    K('g7-cui-103', 1, T, 'Dans « Le pâtissier pose les fraises [avec délicatesse] », ' + FCT, CCM, [CCL, CCT, CCC], 'Le pâtissier pose les fraises comment ? avec délicatesse. Ce groupe dit la manière : complément de manière.'),
+    K('g7-cui-103', 1, T, 'Dans « Le grand-père de Heidi fait griller le fromage [avec délicatesse] », ' + FCT, CCM, [CCL, CCT, CCC], 'Le grand-père fait griller le fromage comment ? avec délicatesse. Ce groupe dit la manière : complément de manière.'),
     K('g7-cui-104', 1, T, 'Dans « Les enfants rient [à cause de leurs moustaches de chocolat] », ' + FCT, CCC, [CCL, CCT, CCM], 'Pourquoi les enfants rient-ils ? à cause de leurs moustaches de chocolat. Ce groupe dit la cause.'),
     K('g7-cui-105', 1, T, 'Dans « [Au marché], ma mère choisit des melons bien mûrs », ' + FCT, CCL, [CCT, CCM, CCC], 'Ma mère choisit des melons où ? au marché. On peut supprimer ce groupe : c\'est un complément de lieu.'),
     K('g7-cui-106', 1, T, 'Dans « La pâte à pain lève [pendant deux heures] », ' + FCT, CCT, [CCL, CCM, CCC], 'La pâte lève combien de temps ? pendant deux heures. Ce groupe parle du temps : c\'est un complément de temps.'),
@@ -162,7 +162,7 @@
   LettresBank.add('gram-8', [
     // Palier 1 : attribut après être, sembler, devenir, rester…
     A('g8-cui-101', 1, T, 'Dans « Depuis dix ans, mon oncle est [boulanger] », ' + FCM, ATT, [COD, SUJ, CCT], 'Après le verbe « être », ce mot dit ce qu\'est mon oncle : mon oncle = boulanger. C\'est un attribut du sujet.'),
-    A('g8-cui-102', 1, T, 'Dans « Cette tarte aux myrtilles semble [délicieuse] », ' + FCM, ATT, [COD, SUJ, CCM], 'Après « sembler », ce mot dit comment est la tarte : la tarte = délicieuse. C\'est un attribut du sujet.'),
+    A('g8-cui-102', 1, T, 'Dans « Le goûter de Bilbon semble [délicieux] », ' + FCM, ATT, [COD, SUJ, CCM], 'Après « sembler », ce mot dit comment est le goûter : le goûter = délicieux. C\'est un attribut du sujet.'),
     A('g8-cui-103', 1, T, 'Dans « Après la cuisson, le pain devient [croustillant] », ' + FCM, ATT, [COD, SUJ, CCT], 'Après « devenir », ce mot dit comment est le pain : le pain = croustillant. C\'est un attribut du sujet.'),
     A('g8-cui-104', 1, T, 'Dans « La soupe reste [chaude] dans la marmite », ' + FCM, ATT, [COD, SUJ, CCL], 'Après « rester », ce mot dit comment est la soupe : la soupe = chaude. C\'est un attribut du sujet.'),
     A('g8-cui-105', 1, T, 'Dans « Pendant le service, ces cuisiniers paraissent [très calmes] », ' + FCT, ATT, [COD, SUJ, CCM], 'Après « paraître », ce groupe dit comment sont les cuisiniers : ils = très calmes. C\'est un attribut du sujet.'),

@@ -31,7 +31,7 @@
     Q('c9-oce-110', 1, T, 'J\'étais heureux : la veille, j\'', EA, 'avais', 'nagé avec des dauphins.', '« La veille » place l\'action avant « j\'étais heureux » : plus-que-parfait. « Nager » prend avoir : j\'avais, en -ais.', ['étais', 'était', 'avait']),
 
     // Palier 2 : saisie, avoir ou être à l'imparfait
-    Q('c9-oce-201', 2, T, 'Quand les touristes sont arrivés au marché, les pêcheurs', EA, 'avaient', 'déjà vendu leurs poissons.', '« Déjà » : la vente a eu lieu avant l\'arrivée des touristes. « Vendre » prend avoir : ils avaient, en -aient.'),
+    Q('c9-oce-201', 2, T, 'Quand Jim Hawkins est arrivé à Bristol, Trelawney et Silver', EA, 'avaient', 'déjà recruté l\'équipage.', '« Déjà » : le recrutement a eu lieu avant l\'arrivée de Jim. « Recruter » prend avoir : ils avaient, en -aient.'),
     Q('c9-oce-202', 2, T, 'Quand le soleil s\'est couché, nous', EA, 'étions', 'déjà rentrés au port avec le voilier.', 'Nous sommes rentrés avant le coucher du soleil : plus-que-parfait. « Rentrer » prend être : nous étions, en -ions.'),
     Q('c9-oce-203', 2, T, 'Le moniteur souriait : la veille, tu', EA, 'avais', 'réussi ta première plongée.', '« La veille » : la plongée vient avant le sourire. « Réussir » prend avoir : tu avais, avec -ais à l\'imparfait.'),
     Q('c9-oce-204', 2, T, 'Quand notre bateau s\'est approché, la baleine', EA, 'avait', 'déjà plongé vers les profondeurs.', '« Déjà » : elle a plongé avant notre arrivée. « Plonger » prend avoir (comme « elle a plongé ») : elle avait.'),
@@ -82,7 +82,7 @@
 
     // Palier 2 : saisie, verbes en -er, finir, prendre
     J('c10-oce-201', 2, T, 'Il faut que tu', 'ranger', 'ranges', 'ton masque dans le sac après la plongée.', 'Après « il faut que », le subjonctif. Avec « tu », un verbe en -er prend -es : que tu ranges.'),
-    J('c10-oce-202', 2, T, 'Le guide veut que nous', 'observer', 'observions', 'les baleines sans faire de bruit.', '« Veut que » demande le subjonctif. Avec « nous », la terminaison est -ions et non -ons : que nous observions.'),
+    J('c10-oce-202', 2, T, 'Le capitaine Nemo veut que nous', 'observer', 'observions', 'les poissons par la vitre du salon.', '« Veut que » demande le subjonctif. Avec « nous », la terminaison est -ions et non -ons : que nous observions.'),
     J('c10-oce-203', 2, T, 'Pour que les bateaux', 'trouver', 'trouvent', 'le port la nuit, le phare brille jusqu\'au matin.', '« Pour que » exprime un but : subjonctif. Avec « les bateaux » (ils), la terminaison est -ent.'),
     J('c10-oce-204', 2, T, 'Je voudrais que vous', 'nager', 'nagiez', 'jusqu\'à la bouée avec moi.', 'Après « je voudrais que », le subjonctif. Avec « vous », -iez : que vous nagiez, sans e après le g.'),
     J('c10-oce-205', 2, T, 'Il faut que la tortue', 'choisir', 'choisisse', 'une plage calme pour pondre.', 'Après « il faut que », le subjonctif. « Choisir » fait comme « finir » : qu\'elle choisisse, avec -isse.'),
@@ -183,7 +183,7 @@
     // Palier 2 : saisie
     XQ('c12-oce-201', 2, T, 'Quand le bateau a jeté l\'ancre, les plongeurs', EA, 'avaient', 'déjà enfilé leurs palmes.', '« Déjà » : action d\'avant l\'arrêt du bateau, plus-que-parfait. « Enfiler » prend avoir : ils avaient.'),
     XF('c12-oce-202', 2, T, 'Quand tu seras grande, tu', 'devenir', 'deviendras', 'peut-être biologiste marine.', '« Quand tu seras grande » annonce le futur. « Devenir » fait comme « venir » : tu deviendras, en -ras.'),
-    XD('c12-oce-203', 2, T, 'Si j\'avais des palmes, je', 'pouvoir', 'pourrais', 'nager jusqu\'au phare.', '« Si j\'avais » demande le conditionnel. « Pouvoir » a deux r : je pourrais, avec -rais.'),
+    XD('c12-oce-203', 2, T, 'Si j\'avais des palmes, je', 'pouvoir', 'pourrais', 'nager jusqu\'à l\'île de Kensuké.', '« Si j\'avais » demande le conditionnel. « Pouvoir » a deux r : je pourrais, avec -rais.'),
     XI('c12-oce-204', 2, T, 'Quand mon grand-père était jeune, il', 'réparer', 'réparait', 'les filets chaque hiver.', '« Quand mon grand-père était jeune » et « chaque hiver » : habitude passée, imparfait. Avec « il » : -ait.'),
     XP('c12-oce-205', 2, T, 'En ce moment, vous', 'prendre', 'prenez', 'le bateau pour l\'île aux oiseaux.', '« En ce moment » : présent. Avec « vous », « prendre » fait vous prenez, avec un seul n et -ez.'),
     XS('c12-oce-206', 2, T, 'Ce jour-là, les marins', 'lever', 'levèrent', 'l\'ancre à l\'aube et quittèrent la baie.', '« Ce jour-là » et « quittèrent » : passé simple. Avec « ils », un verbe en -er prend -èrent : levèrent.'),

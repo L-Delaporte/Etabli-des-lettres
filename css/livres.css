@@ -167,3 +167,23 @@
   .review-card { grid-template-columns: minmax(0, 1fr); }
   .exl { display: none; }
 }
+
+/* Pour aller plus loin : la suite, du même auteur, dans le même esprit */
+.plus-loin h2 { margin-top: 0; }
+.liens-row + .liens-row { margin-top: 18px; }
+.liens-row h3 { font-size: 1.02rem; margin: 0 0 10px; }
+.livre-retour { margin: 0 0 12px; }
+
+/* « En savoir plus » : un exercice évoque un livre */
+.livre-ref-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 12px; }
+.livre-ref-row.card { margin-top: 16px; }
+.livre-ref i { font-style: italic; }
+.livre-pop .lp-head { display: flex; gap: 16px; align-items: flex-start; margin-bottom: 12px; padding-right: 28px; }
+.livre-pop .lp-head .book-cover { flex: none; width: 96px; }
+.livre-pop h2 { margin: 2px 0 4px; font-size: 1.35rem; }
+.livre-pop .work-author { margin: 0 0 4px; }
+.livre-pop .lp-facts { margin: 0; }
+.livre-pop .lp-more h3 { font-size: 1rem; margin: 14px 0 4px; }
+.livre-pop .lp-more p { margin: 0; }
+.livre-pop .ex-actions { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 10px; }
+@media (max-width: 520px) { .livre-pop .lp-head .book-cover { width: 72px; } }
