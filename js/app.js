@@ -450,7 +450,7 @@
         h('div', { class: 'row' }, stars(st.stars),
           h('span', { class: 'muted small', text: st.complete
             ? (st.gardienBeaten ? 'Terre conquise : entraînement libre' : '4 étoiles : le gardien t\'attend !')
-            : `Étoile ${st.tier} : encore ${plural(st.remaining, 'bonne réponse')}` }),
+            : `Étoile ${st.tier} : encore ${plural(st.remaining, 'bonne réponse', 'bonnes réponses')}` }),
           st.complete && !st.gardienBeaten ? h('a', { class: 'btn sm dark', href: `#/gardien/${s.terreId}`, text: '🛡️ Défier le gardien' }) : null),
         st.complete ? null : dots));
   }
@@ -570,7 +570,7 @@
         h('div', { class: 'card' },
           h('p', { class: 'muted center small' }, item.isReview ? '🔁 Petit rappel · ' : '', th ? `Thème · ${th.label} ${th.emoji}` : ''),
           passage, sentence, controls, zone),
-        s.mode === 'terre' ? h('p', { class: 'center' }, h('a', { class: 'small', href: routeHref(s.terreId), text: '← Retour à la route' })) : null));
+        s.mode === 'terre' ? h('p', { class: 'center mt' }, h('a', { class: 'btn sm', href: routeHref(s.terreId), text: '← Retour à la route' })) : null));
   }
 
   function showGardienReady() {
@@ -686,7 +686,7 @@
         : h('div', { class: 'card empty' }, 'Les dictées de cette salle arrivent bientôt dans tes thèmes. ', h('a', { href: '#/reglages', text: 'Choisir d\'autres thèmes' })),
       defis.length ? h('div', { class: 'section-head' }, h('h3', { text: `La dictée-défi${g ? ' · ' + g.name : ''}` })) : null,
       defis.length ? h('div', { class: 'dictee-grid' }, defis.map(card)) : null,
-      h('p', { class: 'center' }, h('a', { class: 'small', href: '#/rayon/dictees', text: '← La salle d\'écoute' }))));
+      h('p', { class: 'center mt' }, h('a', { class: 'btn sm', href: '#/rayon/dictees', text: '← La salle d\'écoute' }))));
   }
 
   /**
@@ -818,7 +818,7 @@
         h('p', { class: 'small muted dx-keys', text: 'Astuce : Ctrl + Entrée lance le groupe suivant, Ctrl + Espace le fait réécouter, sans quitter ta copie.' })),
       h('div', { class: 'card' }, area, accentPad(area),
         h('div', { class: 'ex-actions' }, finish)),
-      h('p', { class: 'center' }, h('a', { class: 'small', href: salle, text: '← Les dictées de la salle', onclick: stopAudio }))));
+      h('p', { class: 'center mt' }, h('a', { class: 'btn sm', href: salle, text: '← Les dictées de la salle', onclick: stopAudio }))));
     status.textContent = 'Commence par écouter le texte en entier.';
   }
 
@@ -1278,7 +1278,7 @@
           return h('li', { class: b ? 'on' : null }, h('span', { class: 'al-an', text: annee }),
             b ? h('a', { class: 'card-link', href: `#/livre/${b.id}` }, h('b', { text: titre }), h('span', { class: 'small', text: ' 📖 sur le site' })) : h('span', { text: titre }));
         }))),
-      h('p', { class: 'center mt' }, h('a', { class: 'small', href: '#/livres', text: '← Toute la librairie' })));
+      h('p', { class: 'center mt' }, h('a', { class: 'btn sm', href: '#/livres', text: '← Toute la librairie' })));
   }
 
   function renderLivre(id, tried) {
@@ -1329,7 +1329,7 @@
         h('div', { class: 'card mt' }, h('h3', { text: 'Fiche complète en préparation' }),
           h('p', { class: 'muted', text: 'Bientôt : qui était l\'auteur et pourquoi il a écrit ce livre, les personnages du début, des conseils pour bien démarrer, puis des questions et des idées de lectures pour la suite.' })),
         plusLoin(b),
-        h('p', { class: 'center mt' }, h('a', { class: 'small', href: '#/livres', text: '← Toute la librairie' })));
+        h('p', { class: 'center mt' }, h('a', { class: 'btn sm', href: '#/livres', text: '← Toute la librairie' })));
       return;
     }
 
@@ -1384,7 +1384,7 @@
       tabs.appendChild(t);
     });
     setScreen('livres', retour, head, review, tabs, box, plusLoin(b),
-      h('p', { class: 'center mt' }, h('a', { class: 'small', href: '#/livres', text: '← Toute la librairie' })));
+      h('p', { class: 'center mt' }, h('a', { class: 'btn sm', href: '#/livres', text: '← Toute la librairie' })));
     selectPane(mine && mine.statut === 'lu' ? 'apres' : mine && mine.statut === 'encours' ? 'pendant' : 'auteur');
   }
   function recoCol(title, list) {

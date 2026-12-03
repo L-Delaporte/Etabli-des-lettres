@@ -8,6 +8,7 @@
   --line: #ebe2d4;
   --accent: #c4532d;
   --accent-ink: #ffffff;
+  --link: #a84220;
   --accent-soft: #f8e4da;
   --green: #2f6b4f;
   --green-soft: #e1efe7;
@@ -29,7 +30,7 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #14120f; --bg-2: #1c1915; --surface: #211d18; --ink: #f4eee5; --muted: #a99e90; --line: #332d25;
-    --accent: #ec8a64; --accent-ink: #1b120d; --accent-soft: #3a2419; --green: #7cc7a0; --green-soft: #1d3127;
+    --accent: #ec8a64; --link: #ec8a64; --accent-ink: #1b120d; --accent-soft: #3a2419; --green: #7cc7a0; --green-soft: #1d3127;
     --gold: #e2bc62; --gold-ink: #f0d58f; --gold-soft: #3a301a; --gold-line: #5c4a22; --fog: 44, 39, 33;
     --header-bg: rgba(20, 18, 15, .94); --quote-line: rgba(20, 18, 15, .35);
     --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.35);
@@ -39,7 +40,7 @@
 }
 :root[data-theme="dark"] {
   --bg: #14120f; --bg-2: #1c1915; --surface: #211d18; --ink: #f4eee5; --muted: #a99e90; --line: #332d25;
-  --accent: #ec8a64; --accent-ink: #1b120d; --accent-soft: #3a2419; --green: #7cc7a0; --green-soft: #1d3127;
+  --accent: #ec8a64; --link: #ec8a64; --accent-ink: #1b120d; --accent-soft: #3a2419; --green: #7cc7a0; --green-soft: #1d3127;
   --gold: #e2bc62; --gold-ink: #f0d58f; --gold-soft: #3a301a; --gold-line: #5c4a22; --fog: 44, 39, 33;
   --header-bg: rgba(20, 18, 15, .94); --quote-line: rgba(20, 18, 15, .35);
   --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.35);
@@ -70,6 +71,8 @@ h2 { font-size: 1.8rem; }
 h3 { font-size: 1.2rem; }
 p { margin: 0 0 .8em; }
 button { font-family: inherit; }
+/* Liens dans la couleur du site (jamais le bleu du navigateur) ; toute classe peut la remplacer */
+:where(a) { color: var(--link); }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 .muted { color: var(--muted); }
 .small { font-size: .88rem; }
