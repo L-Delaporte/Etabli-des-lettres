@@ -771,6 +771,12 @@ window.LETTRES_LIVRES.push(
   {"id":"trolls-hommes","titre":"Des trolls et des hommes","auteur":"Selma Lagerlöf","annee":"1915-1921","date":1915,"pays":"Suède","rayon":"contes","age":12,"niveau":"intermediaire","heures":4,"genres":["contes","imaginaire","nature"],"droits":"protege","couleur":5,"emoji":"🧌","pitch":"Une fermière élève un petit troll, un lutin veille sur un manoir, une vachère doit faire preuve de courage. Des légendes des forêts suédoises, qui parlent surtout de bonté et de ce qui nous rend humains."}
 );
 
+// Lewis Carroll (03/12/2026) : deux livres de plus, à la demande du propriétaire.
+window.LETTRES_LIVRES.push(
+  {"id":"snark","titre":"La Chasse au Snark","auteur":"Lewis Carroll","annee":"1876","date":1876,"pays":"Angleterre","rayon":"monde","age":12,"niveau":"intermediaire","heures":1,"genres":["poesie","humour","imaginaire"],"droits":"protege","couleur":5,"emoji":"🔔","pitch":"Un boulanger, un banquier, un castor et quelques autres partent chasser une créature que personne n'a jamais vue, avec une carte toute blanche. Un long poème absurde et très drôle, par l'auteur d'Alice."},
+  {"id":"histoire-embrouillee","titre":"Une histoire embrouillée","auteur":"Lewis Carroll","annee":"1885","date":1885,"pays":"Angleterre","rayon":"monde","age":13,"niveau":"ambitieux","heures":3,"genres":["humour","mystere","sciences"],"droits":"protege","couleur":2,"emoji":"🪢","pitch":"Dix petites histoires pleines d'humour, et dans chacune une énigme à démêler. L'auteur d'Alice était professeur de mathématiques : ici, il joue avec les nombres comme avec les mots."}
+);
+
 // Couvertures Midjourney (décision du 03/12/2026) : toutes les couvertures passent à ce style, uniforme, avec l'auteur
 // et le titre posés par le site. Elles remplacent la vraie couverture ancienne ou l'illustration précédente.
 // Liste tenue par consignes-redaction/integrer_couvertures_mj.py.

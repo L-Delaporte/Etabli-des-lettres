@@ -1,6 +1,6 @@
 # Couvertures Midjourney : un prompt par livre
 
-238 couvertures, toutes dans le style de l'essai du 03/12/2026. Le site pose lui-même l'auteur (en haut) et le titre (en bas) sur l'image : **aucun texte dans l'image**.
+240 couvertures, toutes dans le style de l'essai du 03/12/2026. Le site pose lui-même l'auteur (en haut) et le titre (en bas) sur l'image : **aucun texte dans l'image**.
 
 **Mode d'emploi**
 1. Copie un prompt tel quel dans Midjourney (il contient déjà le style, le format 2:3 et la référence de style).
@@ -872,7 +872,7 @@ Humpbacked little horse with long ears trotting beside a young peasant in a red 
 Small shaggy troll child with a tail holding the hand of a kind farm woman in a headscarf, walking along a mossy path through a deep Swedish pine forest, golden light between the trunks, calm misty treetops above, soft moss below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
 ```
 
-## Romans du monde (95)
+## Romans du monde (97)
 
 **1. L'Île au trésor** (Robert Louis Stevenson)
 
@@ -1442,5 +1442,17 @@ Horse-drawn sleigh racing across a frozen Swedish lake at dusk, a black horse wi
 
 ```
 Red wooden Swedish farmhouse with white window frames on a summer morning, a grandmother on a garden bench telling stories to small children gathered around her, birch trees, calm pale sky above, quiet meadow below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
+**96. La Chasse au Snark** (Lewis Carroll)
+
+```
+Whimsical Victorian crew in a small wooden ship reaching a misty island, a bearded captain ringing a brass handbell, a beaver and a baker beside him looking at a completely blank sheet of paper, calm pale sky above, quiet green water below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
+```
+
+**97. Une histoire embrouillée** (Lewis Carroll)
+
+```
+Giant tangled ball of red yarn rolling down a mountain path at sunset, two small travellers with walking sticks following the thread as it loops into knots around little houses and trees, calm golden sky above, smooth path below. Children's book cover illustration, soft gouache and ink, warm harmonious colors, gentle light, subtle paper texture, vertical composition with a calm top third and a calm bottom quarter --ar 2:3 --sref https://cdn.midjourney.com/7a796f23-41ec-42ad-a70c-887856299304/0_1.png https://cdn.midjourney.com/814284bb-f0cb-4b08-b6be-cf3c8b81a94f/0_0.png https://cdn.midjourney.com/d485e012-6053-436a-92b6-a585d63b59ff/0_0.png --sw 150 --style raw --no text, letters, words, numbers, logo, watermark, signature, frame, border
 ```
 
