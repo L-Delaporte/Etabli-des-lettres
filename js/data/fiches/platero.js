@@ -48,8 +48,8 @@ LettresBank.fiche('platero', {
     ]
   },
   quiz: [
-    { q: 'Quel animal est Platero ?', choix: ['un petit âne', 'un cheval', 'un chien', 'une chèvre'], ok: 0 },
-    { q: 'Dans quel village se passe le livre ?', choix: ['Moguer', 'Séville', 'Grenade', 'Tolède'], ok: 0 },
+    { q: 'Dans le premier chapitre, à quoi le poète compare-t-il les yeux de Platero ?', choix: ['à des scarabées de cristal noir', 'à deux perles de rosée blanche', 'à deux petites étoiles d\'or', 'à des gouttes de pluie d\'été'], ok: 0 },
+    { q: 'Comment les enfants du village surnomment-ils le poète vêtu de noir ?', choix: ['le fou', 'le curé', 'le sorcier', 'le docteur'], ok: 0 },
     { q: 'Dans quelle région d\'Espagne se trouve ce village ?', choix: ['l\'Andalousie', 'la Catalogne', 'la Galice', 'la Castille'], ok: 0 }
   ],
   carte: { nom: 'Juan Ramón Jiménez', dates: '1881-1958', fait: 'Poète né à Moguer, en Andalousie, il a reçu le prix Nobel de littérature en 1956.' }

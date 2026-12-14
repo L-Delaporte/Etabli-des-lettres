@@ -50,7 +50,7 @@ LettresBank.fiche('hp-chambre-secrets', {
     ]
   },
   quiz: [
-    { q: 'Qui vient demander à Harry de ne pas retourner à Poudlard ?', choix: ['Dobby', 'Hagrid', 'Dumbledore', 'Ginny'], ok: 0 },
+    { q: 'Où Harry arrive-t-il par erreur, la première fois qu\'il voyage par la poudre de Cheminette ?', choix: ['dans l\'allée des Embrumes', 'au Chaudron Baveur', 'à la banque Gringotts', 'à la gare de King\'s Cross'], ok: 0 },
     { q: 'Comment Harry et Ron vont-ils à Poudlard cette année-là ?', choix: ['en voiture volante', 'en balai', 'en barque', 'à dos de dragon'], ok: 0 },
     { q: 'Quelle matière enseigne Gilderoy Lockhart ?', choix: ['la défense contre les forces du Mal', 'les potions', 'la botanique', 'l\'histoire de la magie'], ok: 0 }
   ],

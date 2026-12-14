@@ -13,7 +13,7 @@ LettresBank.auteur('tove-jansson', {
   livres: [
     ['Moumine et la grande inondation', '1945'],
     ['Une comète au pays de Moumine', '1946'],
-    ['La Famille Moumine', '1948', 'moumines'],
+    ['Moumine le troll', '1948', 'moumines'],
     ['Les Mémoires de Papa Moumine', '1950'],
     ['Que crois-tu qu\'il arriva ?', '1952'],
     ['L\'Été dramatique de Moumine', '1954'],

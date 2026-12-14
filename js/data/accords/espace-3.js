@@ -104,13 +104,13 @@
     R('a10-esp-310', 3, T, 'Peu à peu, les étoiles du matin se sont', 'effacer', 'effacées', 'dans la lumière du jour.', 'Le chef du sujet est « les étoiles », féminin pluriel : avec « s\'effacer », le participe prend -es, effacées.'),
 
     // Palier 4 : saisie, pièges de la carte
-    R('a10-esp-401', 4, T, 'Après sa sortie dans l\'espace, l\'astronaute Emma s\'est', 'laver', 'lavé', 'les mains avec une serviette humide.', 'Emma a lavé quoi ? « les mains », placé après le verbe : le participe ne s\'accorde pas, lavé.'),
+    R('a10-esp-401', 4, T, 'Après sa sortie dans l\'espace, l\'astronaute Emma s\'est', 'laver', 'lavé', 'les mains avec une serviette humide.', 'Emma a lavé quoi ? « les mains », placées après le verbe : le participe ne s\'accorde pas, lavé.'),
     R('a10-esp-402', 4, T, 'Les deux spationautes, Léo et Max, se sont', 'parler', 'parlé', 'par radio pendant toute la sortie.', 'On parle À quelqu\'un : « se » veut dire « l\'un à l\'autre », ce n\'est pas ce qu\'on parle. Pas d\'accord, parlé.'),
     R('a10-esp-403', 4, T, 'En se croisant dans le module, Lina et Jade se sont', 'sourire', 'souri', 'avant de reprendre le travail.', 'On sourit À quelqu\'un : « se » veut dire « l\'une à l\'autre ». Le participe ne s\'accorde pas, souri.'),
     R('a10-esp-404', 4, T, 'Mes cousines se sont', 'téléphoner', 'téléphoné', 'pour se raconter l\'éclipse.', 'On téléphone À quelqu\'un : « se » veut dire « l\'une à l\'autre ». Le participe reste « téléphoné ».'),
-    R('a10-esp-405', 4, T, 'Dans la station, Clara s\'est', 'brosser', 'brossé', 'les dents avec un dentifrice qu\'on peut avaler.', 'Clara a brossé quoi ? « les dents », placé après le verbe : le participe ne s\'accorde pas, brossé.'),
-    R('a10-esp-406', 4, T, 'Les astronomes Inès et Zoé se sont', 'écrire', 'écrit', 'de longues lettres sur leurs découvertes.', 'Elles ont écrit quoi ? « de longues lettres », placé après le verbe : pas d\'accord, écrit.'),
-    R('a10-esp-407', 4, T, 'Les deux équipes se sont', 'envoyer', 'envoyé', 'des photos de la comète.', 'Elles ont envoyé quoi ? « des photos », placé après le verbe : le participe ne s\'accorde pas, envoyé.'),
+    R('a10-esp-405', 4, T, 'Dans la station, Clara s\'est', 'brosser', 'brossé', 'les dents avec un dentifrice qu\'on peut avaler.', 'Clara a brossé quoi ? « les dents », placées après le verbe : le participe ne s\'accorde pas, brossé.'),
+    R('a10-esp-406', 4, T, 'Les astronomes Inès et Zoé se sont', 'écrire', 'écrit', 'de longues lettres sur leurs découvertes.', 'Elles ont écrit quoi ? « de longues lettres », placées après le verbe : pas d\'accord, écrit.'),
+    R('a10-esp-407', 4, T, 'Les deux équipes se sont', 'envoyer', 'envoyé', 'des photos de la comète.', 'Elles ont envoyé quoi ? « des photos », placées après le verbe : le participe ne s\'accorde pas, envoyé.'),
     R('a10-esp-408', 4, T, 'Ce soir-là, ma sœur s\'est', 'rendre', 'rendu', 'compte que la Lune était pleine.', 'Dans « se rendre compte », le mot « compte » suit le verbe : le participe ne s\'accorde pas, rendu.'),
     R('a10-esp-409', 4, T, 'Les deux astronautes, Anna et Sara, se sont', 'laver', 'lavées', 'avec des serviettes humides.', 'Elles ont lavé qui ? Elles-mêmes, représentées par « se », placé avant : on accorde au féminin pluriel, lavées.'),
     R('a10-esp-410', 4, T, 'Ce matin-là, deux fusées se sont', 'succéder', 'succédé', 'sur le pas de tir.', 'On succède À quelque chose : « se » veut dire « l\'une à l\'autre ». Le participe ne s\'accorde pas, succédé.')
@@ -137,7 +137,7 @@
     W('a11-esp-205', 2, T, 'Les deux', 'garde-fou', 'garde-fous', 'de la passerelle protègent les visiteurs de la fusée.', '« Garde » vient du verbe « garder » et ne change pas ; seul « fou » prend un s, garde-fous.'),
     W('a11-esp-206', 2, T, 'Au magasin du planétarium, on vend des', 'porte-monnaie', 'porte-monnaie', 'en forme de planète.', '« Porte » est un verbe qui ne change pas, et ils portent la monnaie : des porte-monnaie. On admet aussi porte-monnaies.', { variants: ['porte-monnaies', 'portemonnaies'] }),
     W('a11-esp-207', 2, T, 'Les deux', 'porte-fenêtre', 'portes-fenêtres', 'de l\'observatoire donnent sur la coupole.', 'Ici, « porte » est un nom (une porte) et « fenêtre » aussi : les deux noms prennent un s.'),
-    W('a11-esp-208', 2, T, 'Dans la station, les', 'garde-manger', 'garde-manger', 'sont remplis de repas en sachets.', '« Garde » est un verbe et « manger » aussi : rien ne change. Depuis 1990, on peut aussi écrire garde-mangers.', { variants: ['garde-mangers'] }),
+    W('a11-esp-208', 2, T, 'Dans la station, les', 'garde-manger', 'garde-manger', 'sont remplis de repas en sachets.', '« Garde » vient du verbe « garder », et « le manger » (la nourriture) ne change pas : des garde-manger. Depuis 1990, on peut aussi écrire garde-mangers.', { variants: ['garde-mangers'] }),
     W('a11-esp-209', 2, T, 'Mes deux', 'beau-frère', 'beaux-frères', 'travaillent au centre spatial de Kourou.', '« Beau » est un adjectif et « frère » un nom : les deux s\'accordent, et « beau » prend un x, beaux-frères.'),
     W('a11-esp-210', 2, T, 'Pour aller à la Cité de l\'espace, nous dormons dans des', 'wagon-lit', 'wagons-lits', '.', '« Wagon » et « lit » sont deux noms : un wagon qui sert de lit. Les deux prennent un s.'),
 
@@ -186,7 +186,7 @@
     E('a12-esp-204', 2, T, 'Thomas Pesquet et ses coéquipiers sont', 'revenir', 'revenus', 'sur Terre en novembre 2021.', 'Avec « être », le participe s\'accorde avec le sujet « Thomas Pesquet et ses coéquipiers », masculin pluriel.'),
     K('a12-esp-205', 2, T, 'Les astronautes de la navette portaient des combinaisons', 'orange', 'orange', 'pour le décollage.', '« Orange » est d\'abord un fruit : cette couleur vient d\'un nom et ne s\'accorde pas avec « des combinaisons ».'),
     N('a12-esp-206', 2, T, 'La comète de Halley revient près du Soleil environ tous les', '76', 'soixante-seize', 'ans.', 'On met un trait d\'union entre les nombres plus petits que cent : soixante-seize.'),
-    H('a12-esp-207', 2, T, 'Les astronautes ont', 'planter', 'planté', 'des graines de salade dans la station.', 'Ils ont planté quoi ? « des graines », placé après le verbe : avec « avoir », le participe ne s\'accorde pas.'),
+    H('a12-esp-207', 2, T, 'Les astronautes ont', 'planter', 'planté', 'des graines de salade dans la station.', 'Ils ont planté quoi ? « des graines », placées après le verbe : avec « avoir », le participe ne s\'accorde pas.'),
     Z('a12-esp-208', 2, T, 'Le robot Curiosity envoie presque', 'tout', 'tous', 'les jours des images de Mars.', '« Tout » est devant le nom « les jours », masculin pluriel : il s\'accorde avec lui et devient « tous ».'),
     X('a12-esp-209', 2, T, 'Mes', 'demi-frère', 'demi-frères', 'adorent les fusées et les planètes.', '« Demi » placé devant un nom ne change jamais ; seul le nom « frère » prend un s après « mes ».'),
     S('a12-esp-210', 2, T, 'Les spectatrices se sont', 'lever', 'levées', 'pour applaudir le décollage.', 'Le sujet « les spectatrices » est féminin pluriel : avec « se lever », le participe s\'accorde avec lui, levées.'),
@@ -205,12 +205,12 @@
 
     // Palier 4 : saisie, pièges mélangés
     H('a12-esp-401', 4, T, 'Ces photos de Jupiter, la sonde Juno les a', 'prendre', 'prises', 'en passant tout près de la planète.', 'La sonde a pris quoi ? « les », mis pour « ces photos », placé avant « a » : on accorde au féminin pluriel.'),
-    V('a12-esp-402', 4, T, 'Dans le ciel d\'été', 'briller', 'brillent', 'trois étoiles qui forment un grand triangle.', 'Qui est-ce qui brille ? « trois étoiles », placé après le verbe : sujet pluriel, donc -ent, elles brillent.'),
+    V('a12-esp-402', 4, T, 'Dans le ciel d\'été', 'briller', 'brillent', 'trois étoiles qui forment un grand triangle.', 'Qui est-ce qui brille ? « trois étoiles », placées après le verbe : sujet pluriel, donc -ent, elles brillent.'),
     A('a12-esp-403', 4, T, 'Sur les photos, la nébuleuse et l\'amas d\'étoiles semblent', 'lumineux', 'lumineux', '.', 'Un nom féminin et un nom masculin ensemble : masculin pluriel. « Lumineux » finit déjà par x et ne change pas.'),
     K('a12-esp-404', 4, T, 'Les deux combinaisons ont des bandes', 'bleu clair', 'bleu clair', 'sur les manches.', '« Bleu clair » est une couleur faite de deux mots : elle ne s\'accorde pas avec « des bandes ».'),
     N('a12-esp-405', 4, T, 'Les astronomes ont déjà repéré plus de', '5 800', 'cinq mille huit cents', 'planètes autour d\'autres étoiles.', '« Mille » ne prend jamais de s. « Cent », multiplié par huit et à la fin du nombre, prend un s.'),
     Z('a12-esp-406', 4, T, 'Au moment du départ, les deux astronautes, Inès et Léa, sont', 'tout', 'tout', 'émues.', '« Tout » veut dire « très » devant « émues », un féminin qui commence par une voyelle : il reste « tout », même au pluriel.'),
-    S('a12-esp-407', 4, T, 'Les deux astronautes, Zoé et Mia, se sont', 'serrer', 'serré', 'la main avant le départ.', 'Elles ont serré quoi ? « la main », placé après le verbe : le participe ne s\'accorde pas, serré.'),
+    S('a12-esp-407', 4, T, 'Les deux astronautes, Zoé et Mia, se sont', 'serrer', 'serré', 'la main avant le départ.', 'Elles ont serré quoi ? « la main », placée après le verbe : le participe ne s\'accorde pas, serré.'),
     X('a12-esp-408', 4, T, 'Mamie raconte les premiers pas sur la Lune à ses', 'arrière-petit-enfant', 'arrière-petits-enfants', '.', '« Arrière » ne change jamais ; « petit » (adjectif) et « enfant » (nom) prennent un s : arrière-petits-enfants.'),
     E('a12-esp-409', 4, T, 'Zélie et son frère Tom sont', 'monter', 'montés', 'en haut de la tour de l\'observatoire.', 'Avec « être », on accorde avec le sujet : une fille et un garçon ensemble, c\'est le masculin pluriel, montés.'),
     C('a12-esp-410', 4, T, 'Chaque astronaute de la station', 'dormir', 'dort', 'dans une petite cabine.', '« Chaque astronaute » est au singulier, même s\'ils sont plusieurs à bord : le verbe s\'écrit « dort », il dort.')

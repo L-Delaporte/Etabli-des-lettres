@@ -49,9 +49,9 @@ LettresBank.fiche('telemaque', {
     ]
   },
   quiz: [
-    { q: 'Qui est le père de Télémaque ?', choix: ['Ulysse', 'Achille', 'Ménélas', 'Agamemnon'], ok: 0 },
-    { q: 'Qui accompagne et conseille Télémaque pendant son voyage ?', choix: ['Mentor', 'Nestor', 'Homère', 'Ajax'], ok: 0 },
-    { q: 'Sur l\'île de quelle nymphe Télémaque arrive-t-il au début du livre ?', choix: ['Calypso', 'Circé', 'Pénélope', 'Hélène'], ok: 0 }
+    { q: 'Sur l\'île, de quelle nymphe au service de Calypso Télémaque tombe-t-il amoureux ?', choix: ['Eucharis', 'Galatée', 'Daphné', 'Écho'], ok: 0 },
+    { q: 'Dans quel pays Télémaque, devenu esclave, doit-il garder des troupeaux ?', choix: ['en Égypte', 'en Crète', 'en Sicile', 'en Phénicie'], ok: 0 },
+    { q: 'En Crète, que propose-t-on à Télémaque après ses victoires aux jeux ?', choix: ['de devenir roi', 'd\'épouser une princesse', 'de commander la flotte', 'de devenir prêtre'], ok: 0 }
   ],
   carte: { nom: 'Fénelon', dates: '1651-1715', fait: 'Précepteur du petit-fils de Louis XIV, il a écrit Télémaque pour apprendre à son élève à devenir un roi juste et pacifique.' }
 });

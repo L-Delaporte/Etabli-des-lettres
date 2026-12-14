@@ -5,7 +5,7 @@ LettresBank.auteur('c-s-lewis', {
   pays: 'Royaume-Uni',
   photo: { texte: 'John S. Murray, domaine public', lien: 'https://commons.wikimedia.org/wiki/File:CS_Lewis_photo_on_dust_jacket.jpg' },
   bio: [
-    'Clive Staples Lewis naît à Belfast, en Irlande du Nord. Enfant, il invente avec son frère Warren un monde peuplé d\'animaux, qu\'ils appellent Boxen. Ils en écrivent ensemble les chroniques.',
+    'Clive Staples Lewis naît à Belfast, aujourd\'hui en Irlande du Nord. Enfant, il invente avec son frère Warren un monde peuplé d\'animaux, qu\'ils appellent Boxen. Ils en écrivent ensemble les chroniques.',
     'Après la Première Guerre mondiale, où il est blessé, il devient professeur de littérature à Oxford. Il y rencontre J. R. R. Tolkien, l\'auteur du Hobbit. Les deux amis font partie d\'un même cercle d\'écrivains, les Inklings.',
     'Lewis écrit des romans de science-fiction, des essais et surtout les sept volumes de Narnia, publiés au rythme d\'un par an, de 1950 à 1956.'
   ],

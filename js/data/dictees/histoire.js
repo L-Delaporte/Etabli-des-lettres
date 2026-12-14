@@ -18,11 +18,11 @@ LettresBank.dictees([
   },
   {
     id: 'd-his-05', theme: 'histoire', level: 3, title: 'Le calendrier des Mayas',
-    text: "Il y a très longtemps, les Mayas {vivaient|conj.imparfait} dans les forêts d'Amérique centrale. Leurs astronomes {observaient|conj.imparfait} le Soleil, la Lune {et|homo.et-est} la planète Vénus du haut de leurs temples. Grâce à {ces|homo.ces-ses} observations {patientes|acc.adjectif}, ils {ont|homo.on-ont} {créé|dict.e-er} des calendriers très précis. L'un d'eux {comptait|conj.imparfait} trois cent soixante-cinq jours, comme le nôtre. Les prêtres {savaient|conj.imparfait} ainsi {quand|homo.quand-quant} {semer|dict.e-er} le maïs et {quand|homo.quand-quant} {organiser|dict.e-er} les grandes fêtes. Aujourd'hui, les savants qui {étudient|acc.sujet-verbe} les pierres {sculptées|acc.adjectif} où sont {gravés|acc.pp-etre} {ces|homo.ces-ses} calendriers restent admiratifs."
+    text: "Il y a très longtemps, les Mayas {vivaient|conj.imparfait} dans les forêts d'Amérique centrale. Leurs astronomes {observaient|conj.imparfait} le Soleil, la Lune {et|homo.et-est} la planète Vénus du haut de {leurs|homo.leur-leurs|leur} {temples|acc.pluriel-nom|temple}. Grâce à {ces|homo.ces-ses} observations {patientes|acc.adjectif}, ils {ont|homo.on-ont} {créé|dict.e-er} des calendriers très précis. L'un d'eux {comptait|conj.imparfait} trois cent soixante-cinq jours, comme le nôtre. Les prêtres {savaient|conj.imparfait} ainsi {quand|homo.quand-quant} {semer|dict.e-er} le maïs et {quand|homo.quand-quant} {organiser|dict.e-er} les grandes fêtes. Aujourd'hui, les savants qui {étudient|acc.sujet-verbe} les pierres {sculptées|acc.adjectif} où sont {gravés|acc.pp-etre} {ces|homo.ces-ses} calendriers restent admiratifs."
   },
   {
     id: 'd-his-06', theme: 'histoire', level: 3, title: 'La première séance de cinéma',
-    text: "Un soir d'hiver, à Paris, quelques curieux {sont|homo.son-sont} {entrés|acc.pp-etre} dans la salle d'un grand café. Deux frères venus de Lyon, Auguste {et|homo.et-est} Louis Lumière, {leur|homo.leur-leurs} {avaient|conj.imparfait} {préparé|dict.e-er} une surprise. La lumière s'est éteinte. Sur une toile blanche, des images {se|homo.ce-se} sont {mises|acc.pp-etre} à bouger. On voyait des ouvrières qui {sortaient|conj.imparfait} d'une usine, puis un jardinier qui {arrosait|conj.imparfait} ses fleurs. Quelle merveille ! Les spectateurs, que {ces|homo.ces-ses} scènes {amusaient|conj.imparfait} beaucoup, n'en croyaient pas {leurs|homo.leur-leurs} yeux. Le cinéma était né."
+    text: "Un soir d'hiver, à Paris, quelques curieux {sont|homo.son-sont} {entrés|acc.pp-etre} dans la salle d'un grand café. Deux frères venus de Lyon, Auguste {et|homo.et-est} Louis Lumière, {leur|homo.leur-leurs} {avaient|conj.plus-que-parfait} {préparé|dict.e-er} une surprise. La lumière s'est éteinte. Sur une toile blanche, des images {se|homo.ce-se} sont {mises|acc.pp-etre} à bouger. On voyait des ouvrières qui {sortaient|conj.imparfait} d'une usine, puis un jardinier qui {arrosait|conj.imparfait} ses fleurs. Quelle merveille ! Les spectateurs, que {ces|homo.ces-ses} scènes {amusaient|conj.imparfait} beaucoup, n'en croyaient pas {leurs|homo.leur-leurs} yeux. Le cinéma était né."
   }
 ]);
 
@@ -77,11 +77,11 @@ LettresBank.dictees([
   },
   {
     id: 'd-his-t04-2', theme: 'histoire', terre: 4, title: 'Le petit copiste',
-    text: 'Au Moyen Âge, le jeune Martin {apprenait|conj.imparfait} le métier de copiste. Assis près de la fenêtre, il {recopiait|conj.imparfait} de vieux livres sur du parchemin. Les moines lui {prêtaient|conj.imparfait} {leurs|homo.leur-leurs} plumes d\'oie. Il {aimait|conj.imparfait} {dessiner|dict.e-er} les lettres {dorées|acc.adjectif}. Les moines {venaient|conj.imparfait} {admirer|dict.e-er} ses pages, et {leurs|homo.leur-leurs} nombreux compliments le {rendaient|conj.imparfait} fier.'
+    text: 'Au Moyen Âge, le jeune Martin {apprenait|conj.imparfait} le métier de copiste. Assis près de la fenêtre, il {recopiait|conj.imparfait} de vieux livres sur du parchemin. Les moines lui {prêtaient|conj.imparfait} {leurs|homo.leur-leurs|leur} {plumes|acc.pluriel-nom|plume} d\'oie. Il {aimait|conj.imparfait} {dessiner|dict.e-er} les lettres {dorées|acc.adjectif}. Les moines {venaient|conj.imparfait} {admirer|dict.e-er} ses pages, et {leurs|homo.leur-leurs} nombreux compliments le {rendaient|conj.imparfait} fier.'
   },
   {
     id: 'd-his-t04-3', theme: 'histoire', terre: 4, title: 'Le secret de la soie',
-    text: 'Autrefois, en Chine, des paysannes {élevaient|conj.imparfait} des vers à soie. Elles {cueillaient|conj.imparfait} des feuilles de mûrier pour les chenilles. Chaque chenille {fabriquait|conj.imparfait} un cocon de fil très fin. Les ouvrières {savaient|conj.imparfait} {dérouler|dict.e-er} ce fil sans le {casser|dict.e-er}. Avec {leurs|homo.leur-leurs} métiers, elles {tissaient|conj.imparfait} des étoffes {brillantes|acc.adjectif} et {vendaient|conj.imparfait} {leur|homo.leur-leurs} soie très loin.'
+    text: 'Autrefois, en Chine, des paysannes {élevaient|conj.imparfait} des vers à soie. Elles {cueillaient|conj.imparfait} des feuilles de mûrier pour les chenilles. Chaque chenille {fabriquait|conj.imparfait} un cocon de fil très fin. Les ouvrières {savaient|conj.imparfait} {dérouler|dict.e-er} ce fil sans le {casser|dict.e-er}. Avec {leurs|homo.leur-leurs|leur} {métiers|acc.pluriel-nom|métier}, elles {tissaient|conj.imparfait} des étoffes {brillantes|acc.adjectif} et {vendaient|conj.imparfait} {leur|homo.leur-leurs} soie très loin.'
   },
   {
     id: 'd-his-t04-4', theme: 'histoire', terre: 4, defi: true, title: 'L\'apprentie verrière',
@@ -89,11 +89,11 @@ LettresBank.dictees([
   },
   {
     id: 'd-his-t05-1', theme: 'histoire', terre: 5, title: 'Le pont des Romains',
-    text: 'Jeudi, la classe de Tom {visitera|conj.futur} le pont du Gard. Les Romains l\'ont bâti il y a près de deux mille ans. C\'est un aqueduc : il apportait l\'eau jusqu\'à Nîmes. Les élèves {compteront|conj.futur} {ses|homo.ces-ses} trois rangées d\'arches. Ils {admireront|conj.futur} {ces|homo.ces-ses} grosses pierres posées sans ciment. Tom {prendra|conj.futur} des photos pour sa grand-mère.'
+    text: 'Jeudi, la classe de Tom {visitera|conj.futur} le pont du Gard. Les Romains l\'ont bâti il y a près de deux mille ans. C\'est un aqueduc : il apportait l\'eau jusqu\'à Nîmes. Les élèves {compteront|conj.futur} {ses|homo.ces-ses|ces} trois rangées d\'arches. Ils {admireront|conj.futur} {ces|homo.ces-ses|ses} grosses pierres posées sans ciment. Tom {prendra|conj.futur} des photos pour sa grand-mère.'
   },
   {
     id: 'd-his-t05-2', theme: 'histoire', terre: 5, title: 'Le château du Héron blanc',
-    text: 'Au printemps, Léa {partira|conj.futur} au Japon avec {ses|homo.ces-ses} parents. Ils {visiteront|conj.futur} un château de plus de quatre siècles, si blanc qu\'on l\'appelle le Héron blanc. Léa {montera|conj.futur} jusqu\'au dernier étage. De là-haut, elle {admirera|conj.futur} les cerisiers en fleurs. Elle {enverra|conj.futur} des photos à {ses|homo.ces-ses} amis. C\'est sûr, elle {se|homo.ce-se} {souviendra|conj.futur} de {ces|homo.ces-ses} vacances-là !'
+    text: 'Au printemps, Léa {partira|conj.futur} au Japon avec {ses|homo.ces-ses} parents. Ils {visiteront|conj.futur} un château de plus de quatre siècles, si blanc qu\'on l\'appelle le Héron blanc. Léa {montera|conj.futur} jusqu\'au dernier étage. De là-haut, elle {admirera|conj.futur} les cerisiers en {fleurs|acc.pluriel-nom|fleur}. Elle {enverra|conj.futur} des photos à {ses|homo.ces-ses} amis. C\'est sûr, elle {se|homo.ce-se} {souviendra|conj.futur} de {ces|homo.ces-ses} vacances-là !'
   },
   {
     id: 'd-his-t05-3', theme: 'histoire', terre: 5, title: 'Les fontaines du roi',

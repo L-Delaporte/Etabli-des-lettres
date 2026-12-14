@@ -82,7 +82,7 @@
     I('c2-spo-210', 2, T, 'Quand elle était petite, Zoé', 'lire', 'lisait', 'tous les magazines de football.', 'On part de « nous lisons » : radical lis-, et à l\'imparfait avec « elle », la terminaison -ait.'),
 
     // Palier 3 : saisie, être et avoir, -cer et -ger, -ier et -yer
-    I('c2-spo-301', 3, T, 'Autrefois, les ballons de football', 'être', 'étaient', 'en cuir très épais.', '« Être » est le seul verbe qui change de radical à l\'imparfait : ét-, puis -aient avec « ils ».'),
+    I('c2-spo-301', 3, T, 'Autrefois, les ballons de football', 'être', 'étaient', 'en cuir très épais.', '« Être » est le seul verbe dont l\'imparfait ne se forme pas à partir de « nous …ons » : radical ét-, puis -aient avec « ils ».'),
     I('c2-spo-302', 3, T, 'Quand j\'étais enfant, j\'', 'avoir', 'avais', 'un petit vélo rouge.', 'À l\'imparfait, « avoir » garde le radical av- de « nous avons » ; avec « je », la terminaison est -ais.'),
     I('c2-spo-303', 3, T, 'À cette époque, tu', 'être', 'étais', 'le meilleur gardien du quartier.', 'À l\'imparfait, « être » prend le radical ét- ; avec « tu », la terminaison est -ais : tu étais.'),
     I('c2-spo-304', 3, T, 'Autrefois, la saison de ski', 'commencer', 'commençait', 'dès le mois de novembre.', 'À l\'imparfait avec « elle », -ait ; avec -cer, une cédille devant le a garde le son [s].'),

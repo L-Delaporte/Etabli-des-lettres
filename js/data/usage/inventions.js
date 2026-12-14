@@ -200,9 +200,9 @@
     B('u4-inv-404', 4, T, 'Dans la montre, chaque', 'e…grenage', 'engrenage', 'fait tourner le suivant.', 'Piège ! La lettre suivante est un g, pas m, b ou p : on écrit donc n, comme dans « ingénieure ».'),
     B('u4-inv-405', 4, T, 'Nicolas Appert a inventé la', 'co…serve', 'conserve', 'pour garder les aliments.', 'Piège ! La lettre suivante est un s, pas m, b ou p : on écrit donc n, comme dans « ensemble ».'),
     B('u4-inv-406', 4, T, 'Le magnétophone sert à', 'e…registrer', 'enregistrer', 'la voix.', 'Piège ! La lettre suivante est un r, pas m, b ou p : on écrit donc n, comme dans « un enfant ».'),
-    B('u4-inv-407', 4, T, 'Sur le toit, une', 'a…tenne', 'antenne', 'capte les ondes de la radio.', 'Piège ! La lettre suivante est un t, pas m, b ou p : on écrit donc n, comme dans « une montagne ».'),
+    B('u4-inv-407', 4, T, 'Sur le toit, une', 'a…tenne', 'antenne', 'capte les ondes de la radio.', 'Piège ! La lettre suivante est un t, pas m, b ou p : on écrit presque toujours n, comme dans « une montagne ».'),
     B('u4-inv-408', 4, T, 'La', 'co…struction', 'construction', 'de la tour Eiffel a duré environ deux ans.', 'Piège ! La lettre suivante est un s, pas m, b ou p : on écrit donc n, comme dans « conserve ».'),
     B('u4-inv-409', 4, T, 'Le', 'co…ducteur', 'conducteur', 'du premier tramway sonne la cloche.', 'Piège ! La lettre suivante est un d, pas m, b ou p : on écrit donc n, comme dans « un ange ».'),
-    B('u4-inv-410', 4, T, 'L\'', 'i…formatique', 'informatique', 'est née avec les premiers ordinateurs.', 'Piège ! Devant le f, on écrit n, pas m : informatique. Le m ne va que devant m, b et p.')
+    B('u4-inv-410', 4, T, 'L\'', 'i…formatique', 'informatique', 'est née avec les premiers ordinateurs.', 'Piège ! Devant le f, on écrit n, pas m : informatique. Le m va devant m, b et p ; ailleurs, on écrit presque toujours n.')
   ]);
 })();

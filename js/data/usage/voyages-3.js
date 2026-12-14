@@ -75,14 +75,14 @@
     L('u10-voy-104', 1, T, 'Dans le train, mon', 'faut…', 'fauteuil', 'est tourné vers le paysage.', 'Avec « mon », c\'est un nom masculin : la fin est courte, un fauteuil, avec -euil, sans e final.', ['fauteuille', 'fauteil', 'fauteuile']),
     L('u10-voy-105', 1, T, 'Au Canada, je ramasse une', 'f…', 'feuille', 'd\'érable toute rouge.', 'On dit « une feuille » : c\'est un nom féminin, donc la fin est longue, -euille, avec un e final.', ['feuil', 'feuile', 'feille']),
     L('u10-voy-106', 1, T, 'Au zoo de Berlin, un petit éléphant remue une', 'or…', 'oreille', '.', 'On dit « une oreille » : c\'est un nom féminin, donc la fin est longue, -eille, comme une bouteille.', ['oreil', 'oreile', 'oraille']),
-    L('u10-voy-107', 1, T, 'À l\'hôtel, une', 'corb…', 'corbeille', 'de fruits nous attend sur la table.', 'Avec « une », la fin est longue : une corbeille, avec -eille. Le e final marque le féminin.', ['corbeil', 'corbeile', 'corbaille']),
+    L('u10-voy-107', 1, T, 'À l\'hôtel, une', 'corb…', 'corbeille', 'de fruits nous attend sur la table.', 'Avec « une », la fin est longue : une corbeille, avec -eille. Ce nom féminin finit par -lle.', ['corbeil', 'corbeile', 'corbaille']),
     L('u10-voy-108', 1, T, 'Derrière le', 'port…', 'portail', 'bleu se cache un jardin plein d\'orangers.', 'Avec « le », c\'est un nom masculin : la fin est courte, un portail, avec -ail, sans e final.', ['portaille', 'portaile', 'porteil']),
     L('u10-voy-109', 1, T, 'Sur la plage, je bois mon jus avec une', 'p…', 'paille', 'rayée.', 'On dit « une paille » : c\'est un nom féminin, donc la fin est longue, -aille, avec un e final.', ['pail', 'paile', 'peille']),
     L('u10-voy-110', 1, T, 'Au bord de la rizière, une', 'gren…', 'grenouille', 'verte saute dans l\'eau.', 'On dit « une grenouille » : c\'est un nom féminin, donc la fin est longue, -ouille, avec un e final.', ['grenouil', 'grenouile', 'grenoulle']),
 
     // Palier 2 : saisie, noms courants
     L('u10-voy-201', 2, T, 'Bercée par le train de nuit, Lina trouve vite le', 'somm…', 'sommeil', '.', 'On dit « le sommeil » : c\'est un nom masculin, donc la fin est courte, -eil, comme le soleil.'),
-    L('u10-voy-202', 2, T, 'En Provence, une', 'ab…', 'abeille', 'butine les fleurs de lavande.', 'Avec « une », la fin est longue : une abeille, avec -eille. Le e final marque le féminin.'),
+    L('u10-voy-202', 2, T, 'En Provence, une', 'ab…', 'abeille', 'butine les fleurs de lavande.', 'Avec « une », la fin est longue : une abeille, avec -eille. Ce nom féminin finit par -lle.'),
     L('u10-voy-203', 2, T, 'En Chine, nous marchons sur la plus longue', 'mur…', 'muraille', 'du monde.', 'Avec « la », c\'est un nom féminin : la fin est longue, une muraille, avec -aille.'),
     L('u10-voy-204', 2, T, 'Le guide nous montre chaque', 'dét…', 'détail', 'de la façade sculptée.', 'On dit « un détail » : c\'est un nom masculin. La fin est donc courte : -ail, sans e final.'),
     L('u10-voy-205', 2, T, 'Dans la cathédrale de Chartres, un', 'vitr…', 'vitrail', 'bleu colore la lumière.', 'Avec « un », la fin est courte : un vitrail, avec -ail. Au pluriel, attention : des vitraux.'),
@@ -189,7 +189,7 @@
     Gu('u12-voy-206', 2, T, 'En décembre, des', '…irlandes', 'guirlandes', 'illuminent le marché de Noël de Strasbourg.', 'Devant i, il faut un u pour garder le g dur : des guirlandes, comme une guitare.'),
     Sa('u12-voy-207', 2, T, 'Les', '…oraires', 'horaires', 'des trains sont affichés dans le hall.', 'Horaire commence par un h muet, comme « heure » et « horloge » : toute la famille le garde.'),
     Ti('u12-voy-208', 2, T, 'Avant la randonnée, nous achetons des', 'provi…s', 'provisions', 'pour le pique-nique.', 'On entend « zion » : c\'est -sion avec un seul s, comme dans « télévision » ou « décision ».'),
-    Ai('u12-voy-209', 2, T, 'En haut du col, le guide nous remet une', 'méd…', 'médaille', 'en chocolat.', 'Avec « une », la fin est longue : une médaille, avec -aille. Le e final marque le féminin.'),
+    Ai('u12-voy-209', 2, T, 'En haut du col, le guide nous remet une', 'méd…', 'médaille', 'en chocolat.', 'Avec « une », la fin est longue : une médaille, avec -aille. Ce nom féminin finit par -lle.'),
     In('u12-voy-210', 2, T, 'Il reste', 'enc…', 'encore', 'deux places dans le car pour Madrid.', 'Encore finit par -ore, avec un e muet à la fin. Ce mot invariable ne change jamais.'),
 
     // Palier 3 : saisie, mots plus longs
@@ -208,7 +208,7 @@
     Mu('u12-voy-401', 4, T, 'Quand la pluie arrive, nous trouvons un', 'abr…', 'abri', 'sous un vieux pont.', 'Piège ! On dit « abriter », mais « abri » s\'écrit sans t à la fin. C\'est un mot à mémoriser : un abri.'),
     Do('u12-voy-402', 4, T, 'Dans la savane, notre jeep s\'arrête à l\'ombre d\'un grand', 'a…acia', 'acacia', '.', 'Piège ! Acacia est une exception : malgré son début en ac-, il ne prend qu\'un seul c.'),
     Ac('u12-voy-403', 4, T, 'À Madrid, mon cousin commande le repas en', '…spagnol', 'espagnol', '.', 'Piège ! Coupe : es-pa-gnol. Le e est suivi du s dans la même syllabe : il ne prend pas d\'accent.'),
-    Mb('u12-voy-404', 4, T, 'L\'Afrique est un', 'co…tinent', 'continent', 'immense, grand comme trois fois l\'Europe.', 'Piège ! Devant le t, on écrit n : un continent. Le m ne va que devant m, b et p.'),
+    Mb('u12-voy-404', 4, T, 'L\'Afrique est un', 'co…tinent', 'continent', 'immense, grand comme trois fois l\'Europe.', 'Piège ! Devant le t, on écrit n : un continent. Le m va devant m, b et p ; ailleurs, on écrit presque toujours n.'),
     Ss('u12-voy-405', 4, T, 'Après le plat, le serveur nous apporte un', 'de…ert', 'dessert', 'glacé.', 'Piège ! Deux s pour entendre « s » : le dessert se mange. Avec un seul s, c\'est le désert de sable.'),
     Gu('u12-voy-406', 4, T, 'Un', 'villa…ois', 'villageois', 'nous indique gentiment le chemin du lac.', 'Devant o, il faut un e pour garder le g doux de « village » : un villageois, comme nous mangeons.'),
     Sa('u12-voy-407', 4, T, 'Le soir, l\'', 'atmos…ère', 'atmosphère', 'du vieux marché est joyeuse.', 'Piège ! Atmosphère contient le mot « sphère », avec ph. Mais il n\'y a pas de h après le t : at-mos-phè-re.'),

@@ -68,7 +68,7 @@
 
   LettresBank.add('us-10', [
     // Palier 1 : QCM, « un » pour la fin courte, « une » pour la fin longue
-    L('u10-ani-101', 1, T, 'Une', 'abe…', 'abeille', 'butine les fleurs du pommier.', 'On dit « une abeille » : avec « une », la fin est longue, -eille. Le e final marque le féminin.', ['abeil', 'abeile', 'abbeille']),
+    L('u10-ani-101', 1, T, 'Une', 'abe…', 'abeille', 'butine les fleurs du pommier.', 'On dit « une abeille » : avec « une », la fin est longue, -eille. Ce nom féminin finit par -lle.', ['abeil', 'abeile', 'abbeille']),
     L('u10-ani-102', 1, T, 'La', 'grenou…', 'grenouille', 'saute d\'une pierre à l\'autre dans la mare.', 'On dit « une grenouille » : avec « une », la fin est longue, -ouille, comme une citrouille.', ['grenouil', 'grenouie', 'grenoulle']),
     L('u10-ani-103', 1, T, 'Le chat ronronne sur le', 'faute…', 'fauteuil', 'du salon.', 'On dit « un fauteuil » : avec « un », la fin est courte, -euil, comme un écureuil.', ['fauteuille', 'fauteuile', 'fauteil']),
     L('u10-ani-104', 1, T, 'Le lézard se chauffe au', 'sol…', 'soleil', 'sur un vieux mur.', 'On dit « le soleil », un nom masculin : la fin est courte, -eil, comme un réveil.', ['soleille', 'solleil', 'soleile']),

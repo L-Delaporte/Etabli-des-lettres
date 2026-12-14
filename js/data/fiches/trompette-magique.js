@@ -47,8 +47,8 @@ LettresBank.fiche('trompette-magique', {
     ]
   },
   quiz: [
-    { q: 'Quelle est la particularité de Louis ?', choix: ['il n\'a pas de voix', 'il a peur de l\'eau', 'il est tout noir', 'il ne sait pas nager'], ok: 0 },
-    { q: 'Comment s\'appelle le garçon qui devient l\'ami de Louis ?', choix: ['Sam', 'Tom', 'Charlie', 'Wilbur'], ok: 0 },
+    { q: 'Où Louis trouve-t-il son premier travail de trompettiste ?', choix: ['dans une colonie de vacances', 'dans un cirque', 'dans une fanfare militaire', 'dans une gare'], ok: 0 },
+    { q: 'Pourquoi Louis tient-il tant à gagner de l\'argent ?', choix: ['pour rembourser le magasin de musique', 'pour s\'acheter un étang', 'pour payer ses leçons d\'école', 'pour offrir un bateau à Sam'], ok: 0 },
     { q: 'Sur quoi Louis écrit-il pour se faire comprendre ?', choix: ['une ardoise', 'un cahier', 'le sable', 'une feuille d\'arbre'], ok: 0 }
   ],
   carte: { nom: 'E. B. White', dates: '1899-1985', fait: 'Il a enregistré lui-même La Trompette magique à voix haute, en anglais, pour en faire un livre audio.' }

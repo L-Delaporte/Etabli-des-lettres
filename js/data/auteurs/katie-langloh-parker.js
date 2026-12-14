@@ -4,7 +4,7 @@ LettresBank.auteur('katie-langloh-parker', {
   dates: '1856-1940',
   pays: 'Australie',
   bio: [
-    'Katie Langloh Parker passe son enfance dans l\'arrière-pays australien, où son père élève des troupeaux. Un jour, elle manque de se noyer dans la rivière Darling. Une nourrice aborigène la sauve. Katie n\'oubliera jamais ce geste.',
+    'Katie Langloh Parker passe son enfance dans l\'arrière-pays australien, où son père élève des troupeaux. Un jour, elle manque de se noyer dans la rivière Darling. Une jeune fille aborigène la sauve. Katie n\'oubliera jamais ce geste.',
     'Mariée à un éleveur, elle vit une vingtaine d\'années dans une ferme isolée, à Bangate. Ses voisins sont des Yuwaalaraay, un peuple aborigène. Elle écoute les anciens et note les histoires qu\'ils acceptent de lui confier.',
     'Elle en tire plusieurs recueils de légendes, ainsi qu\'un livre sur la vie et les coutumes de ce peuple.'
   ],

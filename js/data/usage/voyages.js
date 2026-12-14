@@ -198,11 +198,11 @@
     B('u4-voy-402', 4, T, 'Le voyage est long,', 'néa…moins', 'néanmoins', 'nous sommes ravis de partir.', 'Piège ! « Néanmoins » est une exception : on garde le n devant le m. C\'est un mot à mémoriser.'),
     B('u4-voy-403', 4, T, 'Au loin, nous apercevons un sommet', 'e…eigé', 'enneigé', '.', 'Piège ! Devant le n, on écrit n : en-nei-gé, avec deux n, comme dans « neige ». Le m va devant m, b, p.'),
     B('u4-voy-404', 4, T, 'Sur la place, d\'', 'i…ombrables', 'innombrables', 'pigeons picorent des miettes.', 'Piège ! Au début, devant le n, on écrit n : in-nom-bra-bles. Puis, devant le b, c\'est un m.'),
-    B('u4-voy-405', 4, T, 'Le', 'co…trôleur', 'contrôleur', 'vérifie les billets dans le train.', 'Piège ! Devant le t, on écrit n : un contrôleur. Le m ne va que devant m, b et p.'),
-    B('u4-voy-406', 4, T, 'Chargés de nos sacs, nous montons doucement la', 'pe…te', 'pente', 'qui serpente jusqu\'au col.', 'Piège ! Devant le t, on écrit n, pas m : une pente. Le m ne va que devant m, b et p.'),
-    B('u4-voy-407', 4, T, 'Un jour, à bord d\'un grand voilier, je ferai le tour du', 'mo…de', 'monde', 'en suivant les vents.', 'Piège ! Devant le d, on écrit n : le monde. Le m ne va que devant m, b et p.'),
-    B('u4-voy-408', 4, T, 'De Rome, Léa', 'e…voie', 'envoie', 'une carte postale à son grand-père.', 'Piège ! Devant le v, on écrit n : elle envoie. Le m ne va que devant m, b et p.'),
-    B('u4-voy-409', 4, T, 'Le soir de la fête, des centaines de', 'la…ternes', 'lanternes', 'illuminent la rivière.', 'Piège ! Devant le t, on écrit n : des lanternes. Le m ne va que devant m, b et p.'),
-    B('u4-voy-410', 4, T, 'Nous déjeunons sur un balcon', 'e…soleillé', 'ensoleillé', 'face au lac.', 'Piège ! Devant le s, on écrit n : en-so-leil-lé. Le m ne va que devant m, b et p.')
+    B('u4-voy-405', 4, T, 'Le', 'co…trôleur', 'contrôleur', 'vérifie les billets dans le train.', 'Piège ! Devant le t, on écrit n : un contrôleur. Le m va devant m, b et p ; ailleurs, on écrit presque toujours n.'),
+    B('u4-voy-406', 4, T, 'Chargés de nos sacs, nous montons doucement la', 'pe…te', 'pente', 'qui serpente jusqu\'au col.', 'Piège ! Devant le t, on écrit n, pas m : une pente. Le m va devant m, b et p ; ailleurs, on écrit presque toujours n.'),
+    B('u4-voy-407', 4, T, 'Un jour, à bord d\'un grand voilier, je ferai le tour du', 'mo…de', 'monde', 'en suivant les vents.', 'Piège ! Devant le d, on écrit n : le monde. Le m va devant m, b et p ; ailleurs, on écrit presque toujours n.'),
+    B('u4-voy-408', 4, T, 'De Rome, Léa', 'e…voie', 'envoie', 'une carte postale à son grand-père.', 'Piège ! Devant le v, on écrit n : elle envoie. Le m va devant m, b et p ; ailleurs, on écrit presque toujours n.'),
+    B('u4-voy-409', 4, T, 'Le soir de la fête, des centaines de', 'la…ternes', 'lanternes', 'illuminent la rivière.', 'Piège ! Devant le t, on écrit n : des lanternes. Le m va devant m, b et p ; ailleurs, on écrit presque toujours n.'),
+    B('u4-voy-410', 4, T, 'Nous déjeunons sur un balcon', 'e…soleillé', 'ensoleillé', 'face au lac.', 'Piège ! Devant le s, on écrit n : en-so-leil-lé. Le m va devant m, b et p ; ailleurs, on écrit presque toujours n.')
   ]);
 })();

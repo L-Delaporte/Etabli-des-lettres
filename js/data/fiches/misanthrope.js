@@ -53,7 +53,7 @@ LettresBank.fiche('misanthrope', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appelle l\'ami d\'Alceste ?', choix: ['Philinte', 'Oronte', 'Clitandre', 'Cléante'], ok: 0 },
+    { q: 'Quelle vieille chanson Alceste préfère-t-il au sonnet d\'Oronte ?', choix: ['« Si le roi m\'avait donné… »', '« Au clair de la lune »', '« Il était une bergère »', '« À la claire fontaine »'], ok: 0 },
     { q: 'Que vient lire Oronte à Alceste ?', choix: ['un sonnet', 'une lettre d\'amour', 'un testament', 'une fable'], ok: 0 },
     { q: 'Que font Célimène et ses invités dans son salon, à l\'acte II ?', choix: ['des portraits moqueurs des absents', 'une partie de cartes', 'une répétition de théâtre', 'un concert de musique'], ok: 0 }
   ],

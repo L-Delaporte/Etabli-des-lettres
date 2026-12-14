@@ -49,9 +49,9 @@ LettresBank.fiche('botchan', {
     ]
   },
   quiz: [
-    { q: 'Quelle matière Botchan enseigne-t-il ?', choix: ['les mathématiques', 'l\'anglais', 'l\'histoire', 'la calligraphie'], ok: 0 },
+    { q: 'Quel plat Botchan avale-t-il en quatre bols, ce qui amuse ses élèves ?', choix: ['des nouilles au tempura', 'du riz au curry', 'des sushis au thon', 'une soupe miso'], ok: 0 },
     { q: 'Comment s\'appelle la vieille servante qui adore Botchan ?', choix: ['Kiyo', 'Madonna', 'Hana', 'Yuki'], ok: 0 },
-    { q: 'De quelle ville vient Botchan ?', choix: ['Tokyo', 'Kyoto', 'Osaka', 'Nagasaki'], ok: 0 }
+    { q: 'Qu\'est-ce que les internes glissent dans le lit de Botchan ?', choix: ['des sauterelles', 'des grenouilles', 'des crabes', 'des souris'], ok: 0 }
   ],
   carte: { nom: 'Natsume Sōseki', dates: '1867-1916', fait: 'Considéré comme l\'un des plus grands écrivains japonais, il a figuré pendant vingt ans sur les billets de 1 000 yens.' }
 });

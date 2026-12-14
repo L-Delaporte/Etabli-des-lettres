@@ -49,7 +49,7 @@ LettresBank.fiche('hiawatha', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appelle la grand-mère de Hiawatha ?', choix: ['Nokomis', 'Minnehaha', 'Gitche Gumee', 'Iagoo'], ok: 0 },
+    { q: 'Quel est le métier du père de Minnehaha, chez les Dacotahs ?', choix: ['fabricant de flèches', 'sculpteur de calumets', 'tisseur de filets', 'constructeur de canots'], ok: 0 },
     { q: 'Avec quelle écorce Hiawatha fabrique-t-il son canot ?', choix: ['du bouleau', 'du chêne', 'du sapin', 'du cèdre'], ok: 0 },
     { q: 'Comment Hiawatha appelle-t-il les oiseaux, qu\'il connaît tous ?', choix: ['ses poulets', 'ses frères', 'ses chanteurs', 'ses guides'], ok: 0 }
   ],

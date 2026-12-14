@@ -50,7 +50,7 @@
     S('u5-his-404', 4, T, 'Devant la Joconde, beaucoup de visiteurs', 're…entent', 'ressentent', 'une vive émotion.', 'Piège ! On entend « s » après re- : il faut deux s. Avec un seul s, on lirait « rezentent ».'),
     S('u5-his-405', 4, T, 'Chaque matin, nous', 'commen…ions', 'commencions', 'la visite par un nouveau château de la Loire.', 'Piège ! Devant i, le c se prononce déjà « s » : pas de cédille, même si l\'on écrit « nous commençons » devant o.'),
     S('u5-his-406', 4, T, 'Sous un', 'para…ol', 'parasol', ', Hugo lit un livre devant le château de Chambord.', 'Piège ! Un seul s entre deux voyelles, et pourtant on entend « s » : c\'est « para » + « sol », le soleil, comme dans « tournesol ».'),
-    S('u5-his-407', 4, T, 'Selon la tradition, Saint Louis rendait la justice', 'a…is', 'assis', 'sous un chêne, à Vincennes.', 'Piège ! On entend « s » entre deux voyelles : deux s. Avec un seul, on lirait « azi ».'),
+    S('u5-his-407', 4, T, 'Selon la tradition, saint Louis rendait la justice', 'a…is', 'assis', 'sous un chêne, à Vincennes.', 'Piège ! On entend « s » entre deux voyelles : deux s. Avec un seul, on lirait « azi ».'),
     S('u5-his-408', 4, T, 'Le 5 mai, au Japon, des manches à air en forme de', 'poi…on', 'poisson', 'flottent pour la fête des enfants.', 'Piège ! On entend « s » : deux s, un poisson. Avec un seul s, on entendrait « z » et on écrirait « poison », un tout autre mot.'),
     S('u5-his-409', 4, T, 'Grâce au système métrique, on mesure', 'dé…ormais', 'désormais', 'les longueurs en mètres dans toute la France.', 'Piège ! Après dé-, un seul s entre deux voyelles chante « z » : désormais, comme « désordre ». Deux s feraient « s ».'),
     S('u5-his-410', 4, T, 'En 1678, Madame de La Fayette publie un roman dont l\'héroïne est une', 'prince…e', 'princesse', '.', 'Piège ! Le c se prononce « s » devant e, mais à la fin on entend « s » entre deux voyelles : il faut deux s.')
@@ -173,11 +173,11 @@
     N('u8-his-201', 2, T, 'Chaque courtisan espère une', 'invita…ion', 'invitation', 'aux fêtes de Versailles.', 'Pense au verbe « inviter » : on y voit le t. On écrit donc invitation.'),
     N('u8-his-202', 2, T, 'Au musée Guimet, à Paris, on admire une', 'collec…ion', 'collection', 'd\'objets venus de Chine et du Japon.', 'Pense au verbe « collecter » : on y voit le t. On écrit donc collection.'),
     N('u8-his-203', 2, T, 'Au XVIe siècle, l\'imprimeur doit obtenir la', 'permi…ion', 'permission', 'du roi pour publier un livre.', 'Le verbe est « permettre ». Avec les verbes en -mettre, on écrit -ssion : la permission.'),
-    N('u8-his-204', 2, T, 'La classe part en', 'excur…ion', 'excursion', 'au pont du Gard.', 'Après la lettre r, on trouve -sion avec un seul s : une excursion.'),
+    N('u8-his-204', 2, T, 'La classe part en', 'excur…ion', 'excursion', 'au pont du Gard.', 'Ici, après la lettre r, on trouve -sion avec un seul s : une excursion.'),
     N('u8-his-205', 2, T, 'Selon la', 'tradi…ion', 'tradition', 'japonaise, on admire les cerisiers en fleurs au printemps.', '-tion est la fin la plus fréquente : la tradition, comme une addition ou la natation.'),
     N('u8-his-206', 2, T, 'Le phare de Cordouan guide la', 'naviga…ion', 'navigation', 'à l\'entrée de la Gironde.', 'Pense à « navigateur » : on y voit le t. On écrit donc navigation.'),
     N('u8-his-207', 2, T, 'Les visiteurs regardent la galerie des Glaces avec', 'admira…ion', 'admiration', '.', 'Pense à « admirateur » : on y voit le t. On écrit donc admiration.'),
-    N('u8-his-208', 2, T, 'Il existe plusieurs', 'ver…ions', 'versions', 'du conte de Cendrillon, dont celle de Charles Perrault.', 'Après la lettre r, on trouve -sion avec un seul s : une version.'),
+    N('u8-his-208', 2, T, 'Il existe plusieurs', 'ver…ions', 'versions', 'du conte de Cendrillon, dont celle de Charles Perrault.', 'Ici, après la lettre r, on trouve -sion avec un seul s : une version.'),
     N('u8-his-209', 2, T, 'Sur les cartes anciennes, la rose des vents indique toutes les', 'direc…ions', 'directions', '.', 'Pense à « directeur » : on y voit le t. On écrit donc direction.'),
     N('u8-his-210', 2, T, 'Les romans de Jules Verne montrent une incroyable', 'imagina…ion', 'imagination', '.', 'Pense à « imaginatif » : on y entend le t. On écrit donc imagination.'),
 

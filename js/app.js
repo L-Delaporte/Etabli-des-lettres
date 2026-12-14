@@ -18,24 +18,34 @@
     const v = /^img\/[^?]+$/.test(src) && (window.LETTRES_IMG_V || {})[src.slice(4)];
     return v ? `${src}?v=${v}` : src;
   }
+  /** Espaces fines insécables : « ? », « ! », « ; », « : » et les guillemets ne passent jamais seuls à la ligne. */
+  function typo(v) {
+    return typeof v === 'string' ? v.replace(/ ([?!;:»])/g, '\u202F$1').replace(/« /g, '«\u202F') : v;
+  }
   function h(tag, attrs, ...children) {
     const el = document.createElement(tag);
     Object.entries(attrs || {}).forEach(([k, v]) => {
       if (v === null || v === undefined || v === false) return;
       if (k === 'class') el.className = v;
-      else if (k === 'text') el.textContent = v;
+      else if (k === 'text') el.textContent = typo(v);
       else if (k.startsWith('on')) el.addEventListener(k.slice(2), v);
       else if (k === 'src' && tag === 'img') el.setAttribute(k, imgSrc(v));
       else el.setAttribute(k, v === true ? '' : v);
     });
     children.flat().forEach(c => {
       if (c === null || c === undefined || c === false) return;
-      el.appendChild(typeof c === 'string' || typeof c === 'number' ? document.createTextNode(String(c)) : c);
+      el.appendChild(typeof c === 'string' || typeof c === 'number' ? document.createTextNode(typo(String(c))) : c);
     });
     return el;
   }
   const fmt = n => Number(n).toLocaleString('fr-FR');
-  const plural = (n, s, p) => `${n} ${n > 1 ? (p || s + 's') : s}`;
+  const plural = (n, s, p) => `${fmt(n)} ${n > 1 ? (p || s + 's') : s}`;
+  /** « de » devant un nom de terre : du Pont, de la Clairière, de l'Île, des Marais. */
+  const deNom = name => name.replace(/^Le /, 'du ').replace(/^Les /, 'des ').replace(/^La /, 'de la ').replace(/^L'/, 'de l\'')
+    .replace(/^(?!du |des |de la |de l')/, 'de ');
+  const gardienNom = g => (g ? g.name : 'Le gardien');
+  /** Verbe accordé avec le gardien (« Les renardeaux jumeaux » : pluriel). */
+  const gv = (g, sing, plur) => (g && /^Les /.test(g.name) ? plur : sing);
   function bar(cls, pct) {
     const i = h('i');
     i.style.width = Math.max(0, Math.min(100, pct)) + '%';
@@ -49,12 +59,22 @@
   function interestOf(id) {
     return window.LETTRES_INTERESTS.find(x => x.id === id);
   }
+  const SITE = 'L\'Établi des Lettres';
+  const NAV_TITLES = { accueil: '', route: 'Ma route', livres: 'Livres', astuces: 'Collection', carnet: 'Carnet', reglages: 'Réglages' };
+  /**
+   * Nouvel écran : contenu, onglet courant, titre de la page (d'après le premier titre de l'écran)
+   * et focus sur le contenu, pour que les lecteurs d'écran annoncent le changement.
+   */
   function setScreen(nav, ...nodes) {
     app.replaceChildren(...nodes.filter(Boolean));
     document.querySelectorAll('nav.tabs a').forEach(a => {
       if (a.dataset.nav === nav) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
     });
+    const head = app.querySelector('h1, h2');
+    const name = nav === 'accueil' && !app.querySelector('.work-title') ? '' : (head && head.textContent.replace(/\s+/g, ' ').trim()) || NAV_TITLES[nav] || '';
+    document.title = name ? `${name} · ${SITE}` : `${SITE} — écrire sans fautes, lire avec plaisir`;
     window.scrollTo(0, 0);
+    if (!document.querySelector('.overlay')) app.focus({ preventScroll: true });
   }
   /** Palette choisie : attribut sur <html>, et copie dans le stockage pour theme.js au prochain chargement. */
   function applyPalette() {
@@ -68,26 +88,59 @@
     tro.textContent = `🏆 ${fmt(d.user.trophies)}`;
     const st = E.currentStyle();
     tro.className = 'chip-stat' + (st.cadre ? ` framed-chip cadre-${st.cadre}` : '');
-    document.getElementById('hdrStreak').textContent = `🔥 ${d.user.streak} j`;
+    // Série affichée seulement si elle est encore en cours (dernier jour : aujourd'hui ou hier)
+    const y = new Date(E.now() - 86400000);
+    const p2 = n => String(n).padStart(2, '0');
+    const hier = `${y.getFullYear()}-${p2(y.getMonth() + 1)}-${p2(y.getDate())}`;
+    const streak = d.user.lastDay === E.today() || d.user.lastDay === hier ? d.user.streak : 0;
+    const stEl = document.getElementById('hdrStreak');
+    stEl.textContent = `🔥 ${streak} j`;
+    stEl.setAttribute('aria-label', `${plural(streak, 'jour')} d'affilée`);
+    tro.setAttribute('aria-label', `${plural(d.user.trophies, 'trophée')}`);
   }
-  let toastTimer = null;
+  // Messages courts, l'un après l'autre (aucun ne chasse le précédent avant d'avoir été lu)
+  const toastQueue = [];
+  let toastBusy = false;
   function toast(msg) {
-    document.querySelectorAll('.toast').forEach(t => t.remove());
+    toastQueue.push(msg);
+    if (!toastBusy) nextToast();
+  }
+  function nextToast() {
+    const msg = toastQueue.shift();
+    if (!msg) { toastBusy = false; return; }
+    toastBusy = true;
     const t = h('div', { class: 'toast', role: 'status', text: msg });
     document.body.appendChild(t);
-    clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => t.remove(), 3200);
+    setTimeout(() => { t.remove(); nextToast(); }, toastQueue.length ? 2200 : 3200);
   }
+  let modalSeq = 0;
   function modal(content, opts = {}) {
-    const close = () => { ov.remove(); document.removeEventListener('keydown', onKey); if (opts.onClose) opts.onClose(); };
-    const onKey = e => { if (e.key === 'Escape') close(); };
+    const back = document.activeElement;
+    const close = () => {
+      ov.remove(); document.removeEventListener('keydown', onKey);
+      if (opts.onClose) opts.onClose();
+      else if (back && back.isConnected && typeof back.focus === 'function') back.focus();
+    };
     const box = h('div', { class: 'modal', role: 'dialog', 'aria-modal': 'true' },
       opts.noClose ? null : h('button', { class: 'icon-btn close', type: 'button', 'aria-label': 'Fermer', onclick: close, text: '✕' }),
       content);
+    // Le focus reste dans la fenêtre (Tab et Maj+Tab tournent en boucle) ; Échap ferme
+    const onKey = e => {
+      if (e.key === 'Escape' && !opts.noClose) { close(); return; }
+      if (e.key !== 'Tab') return;
+      const f = [...box.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]), textarea:not([disabled]), select:not([disabled]), [tabindex]:not([tabindex="-1"])')]
+        .filter(x => x.offsetParent !== null);
+      if (!f.length) { e.preventDefault(); return; }
+      const i = f.indexOf(document.activeElement);
+      if (e.shiftKey && i <= 0) { e.preventDefault(); f[f.length - 1].focus(); }
+      else if (!e.shiftKey && (i === -1 || i === f.length - 1)) { e.preventDefault(); f[0].focus(); }
+    };
+    const title = box.querySelector('h1, h2, h3');
+    if (title) { title.id = title.id || `modal-title-${++modalSeq}`; box.setAttribute('aria-labelledby', title.id); }
     const ov = h('div', { class: 'overlay', onclick: e => { if (e.target === ov && !opts.noClose) close(); } }, box);
     document.body.appendChild(ov);
-    if (!opts.noClose) document.addEventListener('keydown', onKey);
-    const f = box.querySelector('button.primary, input, button');
+    document.addEventListener('keydown', onKey);
+    const f = box.querySelector('.primary:not([disabled]), input, textarea') || box.querySelector('button:not(.close), a[href]') || box.querySelector('button');
     if (f) f.focus();
     return close;
   }
@@ -208,7 +261,7 @@
     const tip = astuceOfTheDay();
     const hero = h('div', { class: 'hero' },
       h('div', {},
-        h('div', { class: 'eyebrow', text: 'Votre librairie d\'écriture' }),
+        h('div', { class: 'eyebrow', text: 'Ta librairie d\'écriture' }),
         h('h1', {}, 'Écrire sans fautes,', h('br'), 'lire avec plaisir.'),
         h('p', { class: 'lead' }, 'Des routes à parcourir pour ne plus confondre ', h('em', { text: 'a' }), ' et ', h('em', { text: 'à' }),
           ', des astuces à collectionner, et une librairie de livres choisis pour donner envie de lire.'),
@@ -281,14 +334,14 @@
         fresh2.includes(id) ? h('b', { class: 'new', text: 'nouvelle' }) : null)) : [h('span', { class: 'small muted', text: 'Aucune carte pour cette terre.' })]));
     };
     const need = E.missingFor([terreId]);
-    if (need.length) window.LettresBank.loadFiles(need).then(fill, () => cards.replaceChildren(h('span', { class: 'small muted', text: 'Les cartes s\'afficheront une fois connecté.' })));
+    if (need.length) window.LettresBank.loadFiles(need).then(fill, () => cards.replaceChildren(h('span', { class: 'small muted', text: 'Les cartes s\'afficheront quand tu seras en ligne.' })));
     else fill();
     return h('div', { class: 'chest-loot' },
       h('div', { class: 'loot-row' }, h('span', { class: 'loot-ico', 'aria-hidden': 'true', text: '🏆' }),
         h('div', {}, h('b', { text: `${fresh ? '+' : ''}${fmt(E.TROPHIES.GARDIEN)} trophées` }), h('span', { class: 'small muted', text: fresh ? 'Ils comptent pour ouvrir les terres suivantes.' : 'Gagnés en battant le gardien.' }))),
       h('div', { class: 'loot-row' },
         g && g.img ? h('img', { class: 'loot-face', src: `${g.img}-mini.webp`, alt: '', width: '56', height: '56' }) : h('span', { class: 'loot-ico', 'aria-hidden': 'true', text: '🛡️' }),
-        h('div', {}, h('b', { text: g ? g.name : 'Le gardien' }), h('span', { class: 'small muted', text: fresh ? 'rejoint ta collection de gardiens.' : 'est dans ta collection de gardiens.' }))),
+        h('div', {}, h('b', { text: gardienNom(g) }), h('span', { class: 'small muted', text: fresh ? gv(g, 'rejoint ta collection de gardiens.', 'rejoignent ta collection de gardiens.') : gv(g, 'est dans ta collection de gardiens.', 'sont dans ta collection de gardiens.') }))),
       cosmeticRow(terreId, fresh),
       h('div', { class: 'loot-cards' }, h('b', { text: 'Cartes astuces' }), cards));
   }
@@ -310,7 +363,7 @@
     const close = modal(h('div', { class: 'center chest-open' },
       bigPicture('img/objets/coffre-ouvert-mini.webp'),
       h('h2', { text: 'Défi réussi, coffre ouvert !' }),
-      h('p', { text: `${f.terre.gardien ? f.terre.gardien.name : 'Le gardien'} te remet le coffre de ${f.terre.name} :` }),
+      h('p', { text: `${gardienNom(f.terre.gardien)} ${gv(f.terre.gardien, 'te remet', 'te remettent')} le coffre ${deNom(f.terre.name)} :` }),
       chestContents(terreId, q),
       h('button', { class: 'btn primary', type: 'button', text: 'Voir ma copie', onclick: () => close() })), { noClose: true });
   }
@@ -366,7 +419,7 @@
       }
       const label = cls === 'current' || cls === 'open'
         ? h('span', { class: 'btn sm ' + (cls === 'current' ? 'primary' : ''), text: waiting ? (t.dictees ? 'Dictée-défi du gardien' : 'Défier le gardien') : (p.attempts || n ? 'Continuer' : 'Commencer') }) : null;
-      const gardienChip = waiting && open ? h('span', { class: 'reward' }, face(t.gardien), `${t.gardien ? t.gardien.name : 'Le gardien'} garde le coffre`) : null;
+      const gardienChip = waiting && open ? h('span', { class: 'reward' }, face(t.gardien), `${gardienNom(t.gardien)} ${gv(t.gardien, 'garde', 'gardent')} le coffre`) : null;
       const body = h('div', { class: 'tc-body' },
         h('div', { class: 'tc-top' }, ready ? stars(n, max) : null),
         h('div', { class: 'nm', text: t.name }), h('div', { class: 'sub', text: t.sub }),
@@ -375,7 +428,7 @@
         ? h('a', { class: 'tc-link', href: t.dictees ? `#/salle/${t.id}` : `#/terre/${t.id}`, 'aria-label': `${t.name}, ${n} étoile${n > 1 ? 's' : ''} sur ${max}` })
         : null;
       // Coffre ouvert : un bouton (hors du lien de la carte) rouvre la fenêtre de la récompense
-      const chest = done ? h('button', { class: 'tc-chest', type: 'button', 'aria-label': `Voir le coffre de ${t.name}`,
+      const chest = done ? h('button', { class: 'tc-chest', type: 'button', 'aria-label': `Voir le coffre ${deNom(t.name)}`,
         onclick: () => openChest(t.id) }, objet('coffre-ouvert', 'tc-chest-img'), h('span', { text: 'Coffre ouvert' })) : null;
       return h('div', { class: `stop terre-card ${cls}` },
         pic, fog, h('div', { class: 'tc-num', 'aria-hidden': 'true', text: done ? '✓' : String(i + 1) }), body, link, chest);
@@ -383,16 +436,16 @@
     const prevGate = gate ? Math.max(0, ...r.terres.filter(t => (t.gate || 0) <= have).map(t => t.gate || 0)) : 0;
     setScreen('route',
       h('div', { class: 'route-top' },
-        h('div', {}, h('div', { class: 'eyebrow', text: `Rayon ${r.name}` }), h('h2', { text: r.route }), h('p', { class: 'muted', text: r.intro || '' })),
+        h('div', {}, h('div', { class: 'eyebrow', text: `Rayon ${r.name}` }), h('h1', { text: r.route }), h('p', { class: 'muted', text: r.intro || '' })),
         h('div', { class: 'meter' },
-          h('div', { class: 'row' }, h('b', { text: `🏆 ${fmt(have)} trophées` }),
-            h('span', { class: 'muted', text: gate ? `${gate.name.replace(/^(La |Le |L')/, '')} à ${fmt(gate.gate)}` : 'Toutes les terres sont ouvertes' })),
+          h('div', { class: 'row' }, h('b', { text: `🏆 ${plural(have, 'trophée')}` }),
+            h('span', { class: 'muted', text: gate ? `Prochaine terre : ${gate.name}, à ${fmt(gate.gate)} 🏆` : 'Toutes les terres sont ouvertes' })),
           bar('track', gate ? (100 * (have - prevGate)) / (gate.gate - prevGate) : 100),
           h('div', { class: 'small muted', text: `⭐ ${st.got} / ${st.total} étoiles` }))),
       h('div', { class: 'road terres-grid' }, stops),
       h('p', { class: 'note', text: r.terres.some(t => t.dictees)
-        ? `Chaque dictée rapporte des trophées : ils ouvrent les salles suivantes, et on n'en perd jamais. Chaque dictée réussie à ${E.DICTEE.PASS} % donne une étoile ; avec trois étoiles, réussis la dictée-défi du gardien pour ouvrir le coffre.`
-        : 'Chaque bonne réponse rapporte des trophées : ils ouvrent les terres suivantes, et on n\'en perd jamais. Chaque terre compte 4 étoiles ; après les 4 étoiles, bats le gardien pour ouvrir le coffre.' }));
+        ? `Chaque dictée rapporte des trophées : ils ouvrent les salles suivantes (le coffre d'une salle ouvre aussi la suivante), et on n'en perd jamais. Chaque dictée réussie à ${E.DICTEE.PASS} % donne une étoile ; avec trois étoiles, réussis la dictée-défi du gardien pour ouvrir le coffre.`
+        : 'Chaque bonne réponse rapporte des trophées : ils ouvrent les terres suivantes (le coffre d\'une terre ouvre aussi la suivante), et on n\'en perd jamais. Chaque terre compte 4 étoiles ; après les 4 étoiles, bats le gardien pour ouvrir le coffre.' }));
   }
 
   // ---------------------------------------------------------------------------------------------
@@ -403,13 +456,13 @@
     setScreen('route', h('div', { class: 'ex' },
       h('div', { class: 'terre-banner' },
         f.terre.img ? h('img', { src: `${f.terre.img}-mini.webp`, alt: '', width: '64', height: '64' }) : null,
-        h('div', {}, h('div', { class: 'eyebrow', text: 'Nouvelle terre' }), h('h2', { text: f.terre.name }), h('span', { class: 'muted', text: f.terre.sub }))),
+        h('div', {}, h('div', { class: 'eyebrow', text: 'Nouvelle terre' }), h('h1', { text: f.terre.name }), h('span', { class: 'muted', text: f.terre.sub }))),
       h('div', { class: 'card' },
         h('h3', { text: f.rayon.id === 'homophones' ? 'Tu connais déjà ces sosies ?' : 'Tu connais déjà cette règle ?' }),
-        h('p', { class: 'muted', text: `Fais le test express : ${E.PLACEMENT.PER_TIER} phrases par étoile. Chaque série réussie sans faute te donne l'étoile directement. Le test ne se fait qu'une fois.` }),
+        h('p', { class: 'muted', text: `Si tu es sûr de toi, fais le test express : ${E.PLACEMENT.PER_TIER} phrases par étoile, et chaque série réussie sans faute te donne l'étoile directement. Sinon, commence au début : chaque bonne réponse rapporte des trophées. Le test ne se propose qu'une fois.` }),
         h('div', { class: 'row' },
-          h('a', { class: 'btn primary', href: `#/test/${terreId}`, text: 'Faire le test express' }),
-          h('button', { class: 'btn', type: 'button', text: 'Commencer depuis le début', onclick: () => {
+          h('a', { class: 'btn', href: `#/test/${terreId}`, text: 'Faire le test express' }),
+          h('button', { class: 'btn primary', type: 'button', text: 'Commencer depuis le début', onclick: () => {
             S.update(d => { const p = d.terres[terreId] || S.emptyTerre(); p.placed = true; d.terres[terreId] = p; return d; });
             E.startTerre(terreId);
             renderExercise();
@@ -420,7 +473,7 @@
   // Exercice (terre, quête, gardien, test de positionnement)
   // ---------------------------------------------------------------------------------------------
   const SERIES = {
-    quest: { eyebrow: 'Quête de remédiation', rule: () => `${E.QUEST.PASS} bonnes réponses effacent la lacune` },
+    quest: { eyebrow: 'Quête du carnet', rule: () => `${E.QUEST.PASS} bonnes réponses effacent la lacune` },
     practice: { eyebrow: 'Entraînement', rule: () => `${E.QUEST.PASS} bonnes réponses effacent ce point du carnet` },
     gardien: { eyebrow: 'Le gardien de la terre', rule: () => `${E.GARDIEN.PASS} bonnes réponses sur ${E.GARDIEN.SIZE} pour ouvrir le coffre` },
     placement: { eyebrow: 'Test express', rule: () => `une série de ${E.PLACEMENT.PER_TIER} sans faute = une étoile` }
@@ -436,17 +489,18 @@
       return h('div', { class: 'terre-banner' },
         pic ? h('img', { src: `${pic}-mini.webp`, alt: '', width: '64', height: '64' }) : null,
         h('div', {}, h('div', { class: 'eyebrow', text: s.mode === 'gardien' && tf.gardien ? `${SERIES[kind].eyebrow} · ${tf.gardien.name}` : SERIES[kind].eyebrow }),
-          h('h2', { text: title }),
+          h('h1', { text: title }),
           h('span', { class: 'muted small', text: `Question ${Math.min(s.results.length + 1, s.queue.length)} sur ${s.queue.length} · ${SERIES[kind].rule()}` })));
     }
     const f = E.findTerre(s.terreId);
     const st = E.terreStatus(s.terreId);
-    const dots = h('div', { class: 'dots', 'aria-label': 'Tes dernières réponses' });
-    for (let i = 0; i < E.PROGRESSION.WINDOW; i++) dots.appendChild(h('span', { class: 'dot ' + (st.marks[i] || '') }));
+    const good = st.marks.filter(m => m === 'g' || m === 'h').length;
+    const dots = h('div', { class: 'dots', role: 'img', 'aria-label': `Tes ${E.PROGRESSION.WINDOW} dernières réponses : ${good} justes du premier coup sur ${st.marks.length}` });
+    for (let i = 0; i < E.PROGRESSION.WINDOW; i++) dots.appendChild(h('span', { class: 'dot ' + (st.marks[i] || ''), text: st.marks[i] ? (st.marks[i] === 'r' ? '✗' : '✓') : '' }));
     return h('div', { class: 'terre-banner' },
       f.terre.img ? h('img', { src: `${f.terre.img}-mini.webp`, alt: '', width: '64', height: '64' }) : null,
       h('div', {},
-        h('div', { class: 'eyebrow', text: f.terre.name }),
+        h('h1', { class: 'eyebrow', text: f.terre.name }),
         h('div', { class: 'row' }, stars(st.stars),
           h('span', { class: 'muted small', text: st.complete
             ? (st.gardienBeaten ? 'Terre conquise : entraînement libre' : '4 étoiles : le gardien t\'attend !')
@@ -457,18 +511,29 @@
 
   const ACCENTS = ['à', 'â', 'é', 'è', 'ê', 'ë', 'î', 'ï', 'ô', 'ù', 'û', 'ç', 'œ'];
   function accentPad(input) {
-    return h('div', { class: 'accent-pad', role: 'group', 'aria-label': 'Lettres accentuées' }, ACCENTS.map(c => h('button', {
-      class: 'accent-key', type: 'button', text: c, tabindex: '-1',
+    let upper = false;
+    const keys = ACCENTS.map(c => h('button', {
+      class: 'accent-key', type: 'button', text: c, 'aria-label': `Écrire ${c}`,
       onmousedown: e => e.preventDefault(),
-      onclick: () => {
-        if (input.disabled) return;
+      onclick: ev => {
+        if (input.disabled || input.readOnly) return;
+        const c = ev.currentTarget.textContent;
         const a = input.selectionStart == null ? input.value.length : input.selectionStart;
         const b = input.selectionEnd == null ? a : input.selectionEnd;
         input.value = input.value.slice(0, a) + c + input.value.slice(b);
         input.focus();
         input.setSelectionRange(a + c.length, a + c.length);
       }
-    })));
+    }));
+    // Maj : É, À, Ç… en début de phrase
+    const shift = h('button', { class: 'accent-key shift', type: 'button', text: '⇧', 'aria-label': 'Majuscules accentuées', 'aria-pressed': 'false',
+      onmousedown: e => e.preventDefault(),
+      onclick: () => {
+        upper = !upper;
+        shift.setAttribute('aria-pressed', String(upper));
+        keys.forEach((k, i) => { const c = upper ? ACCENTS[i].toLocaleUpperCase('fr') : ACCENTS[i]; k.textContent = c; k.setAttribute('aria-label', `Écrire ${c}`); });
+      } });
+    return h('div', { class: 'accent-pad', role: 'group', 'aria-label': 'Lettres accentuées' }, keys, shift);
   }
 
   function renderExercise() {
@@ -488,7 +553,7 @@
       ? h('p', { class: 'sentence prompt' }, item.prompt.split(/\[([^\]]+)\]/).map((part, i) => (i % 2 ? h('mark', { text: part }) : part)))
       : h('p', { class: 'sentence' }, p.before, blank, p.after);
     const passage = item.passage ? h('div', { class: 'passage' }, item.passage.split(/\n+/).map(par => h('p', { text: par }))) : null;
-    const zone = h('div', { class: 'ex-result' });
+    const zone = h('div', { class: 'ex-result', 'aria-live': 'polite' });
     let controls;
 
     const onResult = (res, given) => {
@@ -523,20 +588,27 @@
       if (ref) zone.appendChild(ref);
       const nextBtn = h('button', { class: 'btn primary', type: 'button', text: res.done ? 'Voir le résultat' : 'Phrase suivante →', onclick: goNext });
       zone.appendChild(h('div', { class: 'ex-actions' }, nextBtn));
-      nextBtn.focus();
+      if (res.ok) { nextReady = true; nextBtn.focus(); }
+      else {
+        nextBtn.disabled = true;
+        setTimeout(() => { nextReady = true; nextBtn.disabled = false; if (nextBtn.isConnected) nextBtn.focus({ preventScroll: true }); }, 1500);
+      }
       if (res.astuceUnlocked) toast(`Nouvelle carte astuce : ${window.LETTRES_ASTUCES[res.astuce].title} 💡`);
       if (res.astuceLevelUp) toast(`Carte astuce ${window.LETTRES_ASTUCES[res.astuce].title} : niveau ${res.astuceLevelUp} !`);
       if (res.newStar && !res.gardienReady) toast(`⭐ Nouvelle étoile ! (+${E.TROPHIES.STAR} 🏆)`);
       if (res.gardienReady) showGardienReady();
     };
+    let nextReady = false;
     const goNext = () => {
+      if (!nextReady) return;
       if (s.done) { showSeriesEnd(s.done); return; }
       E.next();
       renderExercise();
     };
 
     if (item.kind === 'mcq') {
-      controls = h('div', { class: 'choice-row' }, item.options.map(o => h('button', {
+      const long = item.options.some(o => o.t.length > 28);
+      controls = h('div', { class: 'choice-row' + (long ? ' long' : '') }, item.options.map(o => h('button', {
         class: 'choice', type: 'button', text: o.t,
         onclick: ev => {
           const res = E.submit(o.t);
@@ -550,7 +622,7 @@
         }
       })));
     } else {
-      const input = h('input', { type: 'text', autocomplete: 'off', autocapitalize: 'off', autocorrect: 'off', spellcheck: 'false', 'aria-label': 'Ta réponse', placeholder: 'Écris le mot manquant' });
+      const input = h('input', { type: 'text', autocomplete: 'off', autocapitalize: 'off', autocorrect: 'off', spellcheck: 'false', enterkeyhint: 'done', 'aria-label': 'Ta réponse', placeholder: 'Écris le mot manquant' });
       const valid = h('button', { class: 'btn primary', type: 'submit', text: 'Valider' });
       const form = h('form', { class: 'answer-input', onsubmit: ev => {
         ev.preventDefault();
@@ -558,7 +630,7 @@
         const res = E.submit(input.value);
         if (!res) return;
         if (res.empty) { toast('Écris d\'abord ta réponse.'); input.focus(); return; }
-        input.disabled = true; valid.disabled = true;
+        input.readOnly = true; valid.hidden = true;
         onResult(res, input.value);
       } }, input, valid);
       controls = h('div', {}, form, accentPad(input));
@@ -580,7 +652,7 @@
     const close = modal(h('div', { class: 'center' },
       g && g.img ? bigPicture(`${g.img}.webp`, g.name) : h('div', { class: 'chest', 'aria-hidden': 'true', text: '🛡️' }),
       h('h2', { text: '4 étoiles !' }),
-      h('p', { text: `${g ? g.name : 'Le gardien'}, gardien de ${t.name}, t'attend : ${E.GARDIEN.SIZE} phrases de toute la terre, ${E.GARDIEN.PASS} justes pour ouvrir le coffre.` }),
+      h('p', { text: `${gardienNom(g)} ${gv(g, 't\'attend', 't\'attendent')} au bout ${deNom(t.name)} : ${E.GARDIEN.SIZE} phrases de toute la terre, ${E.GARDIEN.PASS} justes pour ouvrir le coffre.` }),
       h('div', { class: 'row' },
         h('a', { class: 'btn primary', href: `#/gardien/${id}`, text: 'Défier le gardien', onclick: () => close() }),
         h('button', { class: 'btn', type: 'button', text: 'Plus tard', onclick: () => close() }))));
@@ -600,7 +672,7 @@
       icon = q.passed ? '🎁' : '🛡️';
       const g = E.findTerre(s.terreId).terre.gardien;
       pic = q.passed ? bigPicture('img/objets/coffre-ouvert-mini.webp') : (g && g.img ? bigPicture(`${g.img}.webp`, g.name) : null);
-      title = q.passed ? 'Gardien vaincu, coffre ouvert !' : `${g ? g.name : 'Le gardien'} résiste`;
+      title = q.passed ? 'Gardien vaincu, coffre ouvert !' : `${gardienNom(g)} ${gv(g, 'résiste', 'résistent')}`;
       text = q.passed ? `${q.good} sur ${q.total} ! La terre est conquise. Voici ce que contient le coffre :`
         : `${q.good} sur ${q.total} : il en faut ${q.need}. Entraîne-toi encore un peu dans la terre et reviens le défier.`;
       back = `#/rayon/${E.findTerre(s.terreId).rayon.id}`; backLabel = 'Retour à la route';
@@ -617,9 +689,14 @@
       if (q.kind === 'placement') { E.startTerre(s.terreId); renderExercise(); location.hash = back; } else location.hash = back;
     };
     const loot = q.kind === 'gardien' && q.passed ? chestContents(s.terreId, q) : null;
+    // Défi manqué : les phrases ratées, avec la bonne réponse, pour savoir quoi revoir
+    const missed = q.kind === 'gardien' && !q.passed ? s.results.filter(r => !r.ok).map(r => s.queue.find(it => it.id === r.id)).filter(Boolean) : [];
+    const review = missed.length ? h('div', { class: 'missed' }, h('h3', { text: 'À revoir' }),
+      h('ul', {}, missed.map(it => h('li', {}, it.prompt ? it.prompt.replace(/\[([^\]]+)\]/g, '$1') : [sentenceParts(it).before, h('b', { text: E.correctText(it) }), sentenceParts(it).after],
+        it.prompt ? [' → ', h('b', { text: E.correctText(it) })] : null)))) : null;
     const close = modal(h('div', { class: 'center' + (loot ? ' chest-open' : '') },
       pic || h('div', { class: 'chest', 'aria-hidden': 'true', text: icon }),
-      h('h2', { text: title }), h('p', { text }), loot,
+      h('h2', { text: title }), h('p', { text }), loot, review,
       h('button', { class: 'btn primary', type: 'button', text: backLabel, onclick: go })), { noClose: true });
   }
 
@@ -675,10 +752,10 @@
     const g = f.terre.gardien;
     setScreen('route', h('div', { class: 'ex salle' },
       h('div', { class: 'terre-banner' },
-        h('div', {}, h('div', { class: 'eyebrow', text: `Salle d'écoute · salle ${f.index + 1}` }), h('h2', { text: f.terre.name }),
+        h('div', {}, h('div', { class: 'eyebrow', text: `Salle d'écoute · salle ${f.index + 1}` }), h('h1', { text: f.terre.name }),
           h('span', { class: 'muted', text: f.terre.sub }))),
       h('div', { class: 'card salle-head' }, stars(n, E.DICTEE.STARS),
-        h('span', { text: n >= E.DICTEE.STARS ? (p.chestOpened ? 'Salle conquise : le coffre est ouvert.' : `${g ? g.name : 'Le gardien'} t'attend avec sa dictée-défi.`)
+        h('span', { text: n >= E.DICTEE.STARS ? (p.chestOpened ? 'Salle conquise : le coffre est ouvert.' : `${gardienNom(g)} ${gv(g, 't\'attend avec sa', 't\'attendent avec leur')} dictée-défi.`)
           : `Réussis ${E.DICTEE.STARS} dictées à ${E.DICTEE.PASS} % pour faire venir le gardien.` }),
         p.chestOpened ? h('button', { class: 'btn sm', type: 'button', text: 'Voir le coffre', onclick: () => openChest(terreId) }) : null),
       h('div', { class: 'section-head' }, h('h3', { text: 'Les dictées de la salle' })),
@@ -714,10 +791,9 @@
   function stopAudio() {
     playToken++;
     player.pause();
-    if (window.speechSynthesis) window.speechSynthesis.cancel();
   }
-  /** Joue un fichier ; sans audio enregistré, la voix du navigateur prend le relais. */
-  function play(url, fallbackText, speed, onEnd) {
+  /** Joue un fichier enregistré (voix Piper). Sans réseau ni fichier : onError (aucune voix de synthèse de secours). */
+  function play(url, speed, onEnd, onError) {
     stopAudio();
     const token = playToken;
     const done = () => { if (token === playToken && onEnd) onEnd(); };
@@ -728,12 +804,8 @@
       player.onended = done;
       return player.play();
     }).catch(() => {
-      if (token !== playToken || !window.speechSynthesis) { done(); return; }
-      const u = new SpeechSynthesisUtterance(fallbackText);
-      u.lang = 'fr-FR';
-      u.rate = 0.9 * speed;
-      u.onend = done;
-      window.speechSynthesis.speak(u);
+      if (token !== playToken) return;
+      if (onError) onError(); else done();
     });
   }
 
@@ -749,12 +821,13 @@
     let last = 0; // dernière lecture lancée : numéro du groupe, ou 0 pour le texte entier
 
     const status = h('p', { class: 'dx-status', 'aria-live': 'polite' });
-    const nowPlaying = on => { app.querySelector('.dx-player').classList.toggle('playing', on); };
+    const nowPlaying = on => { const pl = app.querySelector('.dx-player'); if (pl) pl.classList.toggle('playing', on); pauseBtn.disabled = !on; };
+    const audioError = () => { nowPlaying(false); status.textContent = 'Impossible de lire l\'enregistrement. Vérifie ta connexion, puis réessaie.'; };
     const playFull = () => {
       last = 0;
       nowPlaying(true);
       status.textContent = 'Lecture du texte en entier…';
-      play(audioUrl(x.id, voice, 'full'), plain, speed, () => { nowPlaying(false); status.textContent = cur ? `Groupe ${cur} / ${segs.length}` : 'Quand tu es prêt, lance le premier groupe.'; });
+      play(audioUrl(x.id, voice, 'full'), speed, () => { nowPlaying(false); status.textContent = cur ? `Groupe ${cur} / ${segs.length}` : 'Quand tu es prêt, lance le premier groupe.'; }, audioError);
     };
     const playSeg = n => {
       if (n < 1 || n > segs.length) return;
@@ -765,13 +838,14 @@
       nextBtn.disabled = cur >= segs.length;
       prevBtn.disabled = cur <= 1;
       againBtn.disabled = false;
-      play(audioUrl(x.id, voice, n), DX.spoken(segs[n - 1]), speed, () => nowPlaying(false));
-      if (n < segs.length) loadAudio(audioUrl(x.id, voice, n + 1)).catch(() => { /* lecture de secours */ });
+      play(audioUrl(x.id, voice, n), speed, () => nowPlaying(false), audioError);
+      if (n < segs.length) loadAudio(audioUrl(x.id, voice, n + 1)).catch(() => { /* réessayé à la lecture */ });
       area.focus();
     };
     const prevBtn = h('button', { class: 'btn', type: 'button', text: '◀ Précédent', disabled: true, onclick: () => playSeg(cur - 1) });
     const againBtn = h('button', { class: 'btn', type: 'button', text: '⟲ Réécouter', disabled: true, onclick: () => playSeg(cur) });
     const nextBtn = h('button', { class: 'btn primary', type: 'button', text: 'Premier groupe ▶', onclick: () => playSeg(cur + 1) });
+    const pauseBtn = h('button', { class: 'btn', type: 'button', text: '⏸ Arrêter', disabled: true, onclick: () => { stopAudio(); nowPlaying(false); status.textContent = cur ? `Groupe ${cur} / ${segs.length} : arrêté` : 'Lecture arrêtée.'; } });
 
     const voiceChips = h('div', { class: 'chips', role: 'group', 'aria-label': 'Voix' }, VOICES.map(v => h('button', {
       class: 'chip-toggle', type: 'button', 'aria-pressed': v.id === voice ? 'true' : 'false', text: v.label, onclick: ev => {
@@ -783,50 +857,73 @@
       }
     })));
     const speedOut = h('output', { text: `×${speed.toFixed(1).replace('.', ',')}` });
-    const speedInput = h('input', { type: 'range', min: '0.7', max: '1.3', step: '0.1', value: String(speed), 'aria-label': 'Vitesse de lecture', oninput: () => {
+    const speedText = v => `fois ${v.toFixed(1).replace('.', ',')}${v < 1 ? ', plus lent' : v > 1 ? ', plus rapide' : ', vitesse normale'}`;
+    const speedInput = h('input', { type: 'range', min: '0.7', max: '1.3', step: '0.1', value: String(speed), 'aria-label': 'Vitesse de lecture', 'aria-valuetext': speedText(speed), oninput: () => {
       speed = Number(speedInput.value); setPref('lettres_dictee_vitesse', String(speed));
+      speedInput.setAttribute('aria-valuetext', speedText(speed));
       speedOut.textContent = `×${speed.toFixed(1).replace('.', ',')}`;
       player.playbackRate = speed;
     } });
 
-    const area = h('textarea', { class: 'dx-copy', rows: '8', autocomplete: 'off', autocapitalize: 'sentences', autocorrect: 'off', spellcheck: 'false',
-      'aria-label': 'Ta copie', placeholder: 'Écris ici ce que tu entends…', onkeydown: ev => {
+    const area = h('textarea', { class: 'dx-copy', rows: '8', maxlength: '4000', autocomplete: 'off', autocapitalize: 'sentences', autocorrect: 'off', spellcheck: 'false',
+      'aria-label': 'Ta copie', placeholder: 'Écris ici ce que tu entends…', oninput: () => saveDraft(), onkeydown: ev => {
         // Raccourcis : Ctrl + Entrée pour le groupe suivant, Ctrl + Espace pour réécouter
         if (ev.ctrlKey && ev.key === 'Enter') { ev.preventDefault(); playSeg(cur + 1); }
         else if (ev.ctrlKey && ev.key === ' ') { ev.preventDefault(); if (cur) playSeg(cur); }
       } });
+    // Brouillon : la copie survit à un rechargement ou à une fausse manœuvre (effacé à la correction)
+    const draftKey = `lettres_brouillon_${x.id}`;
+    area.value = pref(draftKey, '');
+    let draftTimer = null;
+    const saveDraft = () => { clearTimeout(draftTimer); draftTimer = setTimeout(() => { if (area.value.trim()) setPref(draftKey, area.value); else dropDraft(); }, 400); };
+    const dropDraft = () => { try { localStorage.removeItem(draftKey); } catch (e) { /* aucun */ } };
     const finish = h('button', { class: 'btn primary', type: 'button', text: 'Corriger ma dictée', onclick: () => {
       if (!area.value.trim()) { toast('Écris d\'abord ta dictée.'); area.focus(); return; }
+      const written = DX.tokenize(area.value).filter(t => !/^[.,;:!?…]$/.test(t)).length;
+      if (written < wordCount(x) / 2) {
+        const closeAsk = modal(h('div', {},
+          h('h2', { text: 'Ta copie semble incomplète' }),
+          h('p', { text: `Tu as écrit ${plural(written, 'mot')} sur ${wordCount(x)}. Les mots oubliés comptent comme des fautes.` }),
+          h('div', { class: 'row' },
+            h('button', { class: 'btn primary', type: 'button', text: 'Continuer ma dictée', onclick: () => { closeAsk(); area.focus(); } }),
+            h('button', { class: 'btn', type: 'button', text: 'Corriger quand même', onclick: () => { closeAsk(); correctNow(); } }))));
+        return;
+      }
+      correctNow();
+    } });
+    const correctNow = () => {
+      clearTimeout(draftTimer);
+      dropDraft();
       stopAudio();
       const res = DX.correct(x.text, area.value);
       const rec = E.recordDictee(x.id, res);
       refreshHeader();
       renderDicteeResult(x, area.value, res, rec);
-    } });
+    };
 
     setScreen('route', h('div', { class: 'ex dictee' },
       h('div', { class: 'terre-banner' },
         h('div', {}, h('div', { class: 'eyebrow', text: `${x.defi ? 'Dictée-défi du gardien' : 'Dictée'} · ${E.findTerre(`dic-${E.dicteeTerre(x)}`).terre.name} · ${th ? th.emoji + ' ' + th.label : ''}` }),
-          h('h2', { text: x.title }), h('span', { class: 'muted', text: `${wordCount(x)} mots · ${plural(segs.length, 'groupe')}` }))),
+          h('h1', { text: x.title }), h('span', { class: 'muted', text: `${wordCount(x)} mots · ${plural(segs.length, 'groupe')}` }))),
       h('div', { class: 'card dx-player' },
         h('div', { class: 'dx-settings' },
           h('div', {}, h('span', { class: 'small muted', text: 'Voix' }), voiceChips),
           h('label', { class: 'dx-speed' }, h('span', { class: 'small muted', text: 'Vitesse' }), speedInput, speedOut)),
         h('div', { class: 'row' }, h('button', { class: 'btn dark', type: 'button', text: '🎧 Écouter tout le texte', onclick: playFull })),
         status,
-        h('div', { class: 'row dx-nav' }, prevBtn, againBtn, nextBtn),
+        h('div', { class: 'row dx-nav' }, prevBtn, againBtn, pauseBtn, nextBtn),
         h('p', { class: 'small muted dx-keys', text: 'Astuce : Ctrl + Entrée lance le groupe suivant, Ctrl + Espace le fait réécouter, sans quitter ta copie.' })),
       h('div', { class: 'card' }, area, accentPad(area),
         h('div', { class: 'ex-actions' }, finish)),
       h('p', { class: 'center mt' }, h('a', { class: 'btn sm', href: salle, text: '← Les dictées de la salle', onclick: stopAudio }))));
-    status.textContent = 'Commence par écouter le texte en entier.';
+    status.textContent = area.value ? 'Ton brouillon a été gardé : tu peux reprendre où tu en étais.' : 'Commence par écouter le texte en entier.';
   }
 
   function renderDicteeResult(x, copy, res, rec) {
     const detail = h('div', { class: 'dx-detail', 'aria-live': 'polite' });
     const showFault = e => {
       const c = causeInfo(e.tag);
-      const PN = { ',': 'une virgule', '.': 'un point', '!': 'un point d\'exclamation', '?': 'un point d\'interrogation', ':': 'deux-points', ';': 'un point-virgule' };
+      const PN = { ',': 'une virgule', '.': 'un point', '!': 'un point d\'exclamation', '?': 'un point d\'interrogation', ':': 'un deux-points', ';': 'un point-virgule' };
       const what = e.ref === null ? (e.punct && PN[e.given] ? `Il y a ${PN[e.given]} en trop.` : `« ${e.given} » n'est pas dans le texte.`)
         : !e.given ? (e.punct && PN[e.ref] ? `Il manque ${PN[e.ref]}.` : `Il manque « ${e.ref} ».`)
           : `Tu as écrit « ${e.given} » : il fallait « ${e.ref} ».`;
@@ -868,11 +965,11 @@
     const score = rec.score;
     setScreen('route', h('div', { class: 'ex dictee' },
       h('div', { class: 'terre-banner' },
-        h('div', {}, h('div', { class: 'eyebrow', text: 'Correction' }), h('h2', { text: x.title }))),
+        h('div', {}, h('div', { class: 'eyebrow', text: 'Correction' }), h('h1', { text: x.title }))),
       h('div', { class: 'card dx-score' },
         h('div', { class: 'big-score' + (score >= 90 ? ' gold' : ''), text: `${score} %` }),
         h('div', {},
-          h('b', { text: `${res.wordsOk} mots justes sur ${res.words}` }),
+          h('b', { text: `${plural(res.wordsOk, 'mot juste', 'mots justes')} sur ${res.words}` }),
           h('p', { class: 'muted small', text: `${plural(faults, 'faute')} en tout${res.counts['dict.ponct'] ? `, dont ${res.counts['dict.ponct']} de ponctuation` : ''}.` }),
           rec.trophies ? h('span', { class: 'gain', text: `+${rec.trophies} 🏆` }) : h('span', { class: 'small muted', text: rec.first ? '' : `Meilleur score : ${rec.best} %. Les trophées récompensent un nouveau record.` }))),
       h('div', { class: 'card' },
@@ -902,7 +999,7 @@
     const ids = Object.keys(window.LETTRES_ASTUCES);
     const got = ids.filter(id => d.astuces[id]).length;
     setScreen('astuces',
-      h('div', { class: 'eyebrow', text: 'Ma collection' }),
+      h('h1', { class: 'eyebrow', text: 'Ma collection' }),
       studentCard(d),
       styleSection(d),
       gardiensSection(d),
@@ -979,7 +1076,7 @@
   function renderCarnet() {
     setScreen('carnet',
       h('div', { class: 'eyebrow', text: 'Carnet de lacunes' }),
-      h('h2', { text: 'Mes points à travailler' }),
+      h('h1', { class: 'page-title', text: 'Mes points à travailler' }),
       h('p', { class: 'muted', text: 'Toutes tes erreurs sont classées ici, quel que soit le rayon où tu les as faites. Clique sur une ligne pour t\'entraîner : 5 bonnes réponses sur 6 l\'effacent. Après 3 fautes du même type sur 2 jours différents (ou 5 le même jour), l\'entraînement devient une quête qui rapporte des trophées en plus.' }),
       h('div', { class: 'gaps' }, gapCards()),
       h('p', { class: 'note', text: `Quêtes réussies : ${S.load().quests.done}` }));
@@ -1027,9 +1124,21 @@
       const f = fileInput.files && fileInput.files[0];
       if (!f) return;
       f.text().then(txt => {
-        if (S.importJson(txt)) { toast('Progression restaurée ✔'); refreshHeader(); renderReglages(); }
-        else toast('Ce fichier n\'est pas une sauvegarde de L\'Établi des Lettres.');
-      });
+        fileInput.value = '';
+        const data = S.previewImport(txt);
+        if (!data) { toast('Ce fichier n\'est pas une sauvegarde de L\'Établi des Lettres.'); return; }
+        // Résumé avant de remplacer : la progression actuelle sera perdue
+        const stars = Object.values(data.terres).reduce((n, t) => n + t.validatedTiers.length, 0);
+        const close = modal(h('div', {},
+          h('h2', { text: 'Restaurer cette sauvegarde ?' }),
+          h('p', { text: `Elle contient ${plural(data.user.trophies, 'trophée')}, ${plural(stars, 'étoile')}, ${plural(Object.keys(data.astuces).length, 'carte astuce', 'cartes astuces')} et ${plural(Object.keys(data.livres).length, 'livre')} sur l'étagère.` }),
+          h('p', { class: 'muted', text: 'Elle remplacera la progression de cet appareil.' }),
+          h('div', { class: 'row' },
+            h('button', { class: 'btn primary', type: 'button', text: 'Annuler', onclick: () => close() }),
+            h('button', { class: 'btn', type: 'button', text: 'Remplacer ma progression', onclick: () => {
+              S.importJson(txt); close(); applyPalette(); refreshHeader(); renderReglages(); toast('Progression restaurée ✔');
+            } }))));
+      }, () => toast('Impossible de lire ce fichier.'));
     } });
     const themeSeg = h('div', { class: 'chips' }, [['auto', 'Comme l\'appareil'], ['light', 'Clair'], ['dark', 'Sombre']].map(([v, l]) =>
       h('button', { class: 'chip-toggle', type: 'button', 'aria-pressed': themeChoice() === v ? 'true' : 'false', text: l, onclick: ev => {
@@ -1037,7 +1146,7 @@
         ev.currentTarget.parentNode.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b === ev.currentTarget ? 'true' : 'false'));
       } })));
     setScreen('reglages',
-      h('div', { class: 'eyebrow', text: 'Réglages' }), h('h2', { text: 'Mon établi' }),
+      h('div', { class: 'eyebrow', text: 'Réglages' }), h('h1', { class: 'page-title', text: 'Mon établi' }),
       h('div', { class: 'settings' },
         h('div', { class: 'card' }, h('h3', { text: 'Mes centres d\'intérêt' }),
           h('p', { class: 'muted small', text: 'Les phrases des exercices et des dictées parleront surtout de ce que tu aimes.' }),
@@ -1055,20 +1164,30 @@
             } })))),
         h('div', { class: 'card' }, h('h3', { text: 'Ma progression' }),
           h('p', { class: 'muted small', text: 'Elle est enregistrée sur cet appareil uniquement. Pense à la sauvegarder dans un fichier pour la retrouver ailleurs.' }),
+          !S.persistent ? h('p', { class: 'warn', role: 'alert', text: 'Ce navigateur refuse d\'enregistrer ta progression (navigation privée ?) : elle sera perdue en fermant la page. Sauvegarde-la dans un fichier avant de partir.' }) : null,
+          S.newer ? h('p', { class: 'warn', role: 'alert', text: 'Ta progression a été enregistrée par une version plus récente du site : recharge la page pour la retrouver en entier. En attendant, rien n\'est modifié.' }) : null,
           h('div', { class: 'row' },
             h('button', { class: 'btn', type: 'button', text: '⬇ Sauvegarder dans un fichier', onclick: () => download('etabli-des-lettres-progression.json', S.exportJson()) }),
             h('button', { class: 'btn', type: 'button', text: '⬆ Restaurer un fichier', onclick: () => fileInput.click() }),
             h('button', { class: 'btn', type: 'button', text: 'Tout effacer', onclick: () => {
               const close = modal(h('div', {},
                 h('h2', { text: 'Tout effacer ?' }),
-                h('p', { text: 'Trophées, étoiles, cartes astuces et carnet seront supprimés de cet appareil. Cette action est définitive.' }),
+                h('p', { text: 'Trophées, étoiles, cartes astuces, carnet, dictées et étagère seront supprimés de cet appareil. Cette action est définitive : pense d\'abord à sauvegarder dans un fichier.' }),
                 h('div', { class: 'row' },
-                  h('button', { class: 'btn primary', type: 'button', text: 'Oui, tout effacer', onclick: () => { S.reset(); close(); refreshHeader(); renderReglages(); toast('Progression effacée.'); } }),
-                  h('button', { class: 'btn', type: 'button', text: 'Annuler', onclick: () => close() }))));
+                  h('button', { class: 'btn primary', type: 'button', text: 'Annuler', onclick: () => close() }),
+                  h('button', { class: 'btn danger', type: 'button', text: 'Oui, tout effacer', onclick: () => { S.reset(); close(); applyPalette(); refreshHeader(); renderReglages(); toast('Progression effacée.'); } }))));
             } })),
           fileInput),
+        h('div', { class: 'card' }, h('h3', { text: 'Comment ça marche ?' }),
+          h('ul', { class: 'help-list' },
+            h('li', { text: 'Chaque route compte des terres. Une terre a 4 étoiles : on gagne une étoile en réussissant 6 des 8 dernières phrases du premier coup.' }),
+            h('li', { text: 'Chaque bonne réponse rapporte des trophées : ils ouvrent les terres suivantes. On n\'en perd jamais.' }),
+            h('li', { text: 'Après les 4 étoiles, le gardien de la terre te met au défi : 9 bonnes réponses sur 10 ouvrent son coffre, et le coffre ouvre aussi la terre suivante.' }),
+            h('li', { text: 'Chaque erreur va dans ton carnet, avec une carte astuce. Le carnet propose un entraînement de 6 phrases pour effacer l\'erreur ; une erreur qui revient devient une quête, qui rapporte des trophées en plus.' }),
+            h('li', { text: 'Dans la salle d\'écoute, chaque dictée réussie à 80 % donne une étoile ; trois étoiles font venir la dictée-défi du gardien.' }))),
         h('div', { class: 'card' }, h('h3', { text: 'Crédits' }),
-          h('p', { class: 'muted small', text: 'Polices sous licence libre SIL OFL 1.1 : Fraunces (Undercase Type), Inter (Rasmus Andersson), OpenDyslexic (Abbie Gonzalez). Illustrations originales. Phrases d\'exercices et textes de dictées originaux. Voix des dictées Jessica et Pierre : jeu de données UPMC (licence CC BY-SA 4.0), synthèse Piper (Open Home Foundation).' }))));
+          h('p', { class: 'muted small', text: 'Polices sous licence libre SIL OFL 1.1 : Fraunces (Undercase Type), Inter (Rasmus Andersson), OpenDyslexic (Abbie Gonzalez). Illustrations originales, créées avec l\'aide d\'un outil d\'intelligence artificielle ; couvertures anciennes et portraits du domaine public venus de Wikimedia Commons (crédit sur chaque page). Phrases d\'exercices, fiches et textes de dictées originaux. Voix des dictées Jessica et Pierre : jeu de données UPMC (licence CC BY-SA 4.0), synthèse Piper (Open Home Foundation).' }),
+          h('p', { class: 'small' }, h('a', { href: 'mentions-legales.html', text: 'Mentions légales et données personnelles' })))));
   }
 
   // ---------------------------------------------------------------------------------------------
@@ -1285,7 +1404,8 @@
     const b = livreById(id);
     // Fiche dans son propre fichier : on la charge, puis on affiche (sans elle si le chargement échoue, hors ligne)
     if (b && !b.fiche && !tried && window.LettresBank.ficheSrc(id)) {
-      window.LettresBank.loadFiches([id]).then(() => { if (location.hash === `#/livre/${id}`) renderLivre(id, true); });
+      window.LettresBank.loadFiches([id]).then(() => { if (location.hash === `#/livre/${id}`) renderLivre(id, true); },
+        () => { if (location.hash === `#/livre/${id}`) { renderLivre(id, true); toast('La fiche complète n\'a pas pu se charger : vérifie ta connexion.'); } });
       return;
     }
     const d = S.load();
@@ -1295,7 +1415,16 @@
       h('button', { class: 'btn' + (mine && mine.statut === k ? ' primary' : ''), type: 'button', 'aria-pressed': String(!!mine && mine.statut === k), text: label,
         onclick: () => {
           const was = mine && mine.statut;
-          setLivre(id, cur => (was === k ? null : { ...cur, statut: k, jour: k === 'lu' ? E.today() : cur.jour }));
+          if (was === k && (mine.avis || mine.citation || mine.note || mine.quiz)) {
+            const close = modal(h('div', {},
+              h('h2', { text: 'Retirer ce livre de ton étagère ?' }),
+              h('p', { text: 'Ta note, ton avis, ta citation et ta carte d\'auteur pour ce livre seront effacés.' }),
+              h('div', { class: 'row' },
+                h('button', { class: 'btn primary', type: 'button', text: 'Garder le livre', onclick: () => close() }),
+                h('button', { class: 'btn danger', type: 'button', text: 'Retirer', onclick: () => { close(); setLivre(id, () => null); toast('Retiré de ton étagère.'); renderLivre(id); } }))));
+            return;
+          }
+          setLivre(id, cur => (was === k ? null : { ...cur, statut: k, jour: k === 'lu' ? (cur.jour || E.today()) : cur.jour }));
           toast(was === k ? 'Retiré de ton étagère.' : k === 'lu' ? 'Bravo ! Donne ton avis plus bas.' : 'Rangé sur ton étagère.');
           renderLivre(id);
         } })));
@@ -1314,8 +1443,8 @@
           h('div', { class: 'fact' }, h('small', { text: 'Parution' }), h('b', { text: b.annee }))),
         statusBtns,
         h('p', { class: 'small muted', text: b.droits === 'public'
-          ? 'Ce livre appartient au domaine public : on le trouve gratuitement en bibliothèque et en ligne.'
-          : 'Ce livre est encore protégé par le droit d\'auteur : emprunte-le en bibliothèque ou au CDI.' }),
+          ? 'Ce livre appartient au domaine public : on le trouve en bibliothèque, et son texte se lit gratuitement en ligne.'
+          : 'Ce livre, ou sa traduction française, est encore protégé par le droit d\'auteur : emprunte-le en bibliothèque ou au CDI, ou demande-le chez un libraire.' }),
         b.couv ? h('p', { class: 'small muted couv-credit' }, `Image : ${b.couv.texte} · `,
           h('a', { href: b.couv.lien, target: '_blank', rel: 'noopener noreferrer', text: 'Wikimedia Commons' })) : null));
 
@@ -1356,7 +1485,7 @@
             h('p', { class: 'muted', text: 'Les repères ne parlent que de ce que tu as déjà lu. Indique où tu en es pour voir la suite.' }),
             ...f.pendant.slice(0, Math.max(1, at)).map(p => h('div', { class: 'part' }, h('b', { text: p.partie }), h('p', { text: p.reperes }))),
             h('div', { class: 'chips mt' }, f.pendant.map((p, i) => h('button', { class: 'chip-toggle sm', type: 'button', 'aria-pressed': String(at === i + 1),
-              text: i + 1 < f.pendant.length ? `J'ai lu la ${p.partie.toLowerCase()}` : 'J\'ai tout lu',
+              text: i + 1 < f.pendant.length ? `J'ai lu : ${p.partie}` : 'J\'ai tout lu',
               onclick: () => { setLivre(id, cur => ({ ...cur, statut: i + 1 === f.pendant.length ? 'lu' : (cur.statut === 'lu' ? 'lu' : 'encours'), partie: i + 2 > f.pendant.length ? f.pendant.length : i + 2, jour: i + 1 === f.pendant.length && !cur.jour ? E.today() : cur.jour })); renderLivre(id); selectPane('pendant'); } }))));
         };
         draw();
@@ -1491,7 +1620,7 @@
         const btns = order.map(ci => h('button', { class: 'choice sm', type: 'button', text: q.choix[ci], onclick: () => {
           if (picks[qi] !== undefined) return;
           picks[qi] = ci;
-          btns.forEach((x, k) => { x.disabled = true; if (order[k] === q.ok) x.classList.add('right'); else if (order[k] === ci) x.classList.add('wrong'); });
+          btns.forEach((x, k) => { x.disabled = true; if (order[k] === q.ok) { x.classList.add('right'); x.prepend('✓ '); } else if (order[k] === ci) { x.classList.add('wrong'); x.prepend('✗ '); } });
           if (picks.filter(x => x !== undefined).length === f.quiz.length) {
             const ok = f.quiz.every((qq, k) => picks[k] === qq.ok);
             if (ok) { setLivre(b.id, cur => ({ ...cur, quiz: true, statut: 'lu', jour: cur.jour || E.today() })); toast('🃏 Carte d\'auteur débloquée !'); setTimeout(draw, 900); }
@@ -1520,18 +1649,19 @@
   function reviewCard(b, mine) {
     let note = mine.note || 0;
     const starBtns = [1, 2, 3, 4, 5].map(n => h('button', { class: 'star-btn' + (n <= note ? ' on' : ''), type: 'button', 'aria-label': `${n} étoile${n > 1 ? 's' : ''}`, text: '★',
-      onclick: () => { note = n; starBtns.forEach((s, i) => s.classList.toggle('on', i < n)); } }));
-    const avis = h('textarea', { class: 'field', rows: '3', maxlength: String(S.AVIS_MAX), placeholder: 'Ce que tu as aimé, ce qui t\'a surpris, à qui tu le conseillerais…' });
+      'aria-pressed': String(n === note),
+      onclick: () => { note = n; starBtns.forEach((s, i) => { s.classList.toggle('on', i < n); s.setAttribute('aria-pressed', String(i + 1 === n)); }); setLivre(b.id, cur => ({ ...cur, note })); toast(`Note enregistrée : ${plural(n, 'étoile')}.`); } }));
+    const avis = h('textarea', { class: 'field', id: `avis-${b.id}`, rows: '3', maxlength: String(S.AVIS_MAX), placeholder: 'Ce que tu as aimé, ce qui t\'a surpris, à qui tu le conseillerais…' });
     avis.value = mine.avis || '';
-    const cit = h('input', { class: 'field', type: 'text', maxlength: String(S.CITATION_MAX), placeholder: 'Une phrase que tu veux garder' });
+    const cit = h('input', { class: 'field', id: `citation-${b.id}`, type: 'text', maxlength: String(S.CITATION_MAX), placeholder: 'Une phrase que tu veux garder' });
     cit.value = mine.citation || '';
     return h('div', { class: 'card review-card mt' },
       h('div', { class: 'exl', 'aria-hidden': 'true' }, 'EX', h('br'), 'LIBRIS'),
       h('div', {},
         h('h3', { text: 'Mon avis' }),
         h('div', { class: 'star-row', role: 'group', 'aria-label': 'Ma note' }, starBtns),
-        h('label', { class: 'small muted', text: 'Mon avis' }), avis,
-        h('label', { class: 'small muted', text: 'Ma citation préférée' }), cit,
+        h('label', { class: 'small muted', for: `avis-${b.id}`, text: 'Mon avis' }), avis,
+        h('label', { class: 'small muted', for: `citation-${b.id}`, text: 'Ma citation préférée' }), cit,
         h('button', { class: 'btn primary sm mt', type: 'button', text: 'Enregistrer', onclick: () => {
           setLivre(b.id, cur => ({ ...cur, note, avis: avis.value, citation: cit.value }));
           toast('Avis enregistré sur ton étagère.');
@@ -1614,26 +1744,37 @@
       h('h2', { text: 'Qu\'est-ce qui te plaît ?' }),
       h('p', { class: 'muted', text: 'Choisis au moins un thème : tes exercices et tes dictées parleront de ce que tu aimes. Tu pourras changer d\'avis dans les réglages.' }),
       interestChips([], (id, on) => { if (on) chosen.add(id); else chosen.delete(id); go.disabled = chosen.size === 0; }),
+      h('p', { class: 'small muted mt' }, 'Lire est difficile pour toi ? ',
+        h('button', { class: 'chip-toggle sm dys-sample', type: 'button', 'aria-pressed': String(dysChoice() === '1'), text: 'Police OpenDyslexic',
+          onclick: ev => { const on = dysChoice() !== '1'; applyDys(on ? '1' : '0'); ev.currentTarget.setAttribute('aria-pressed', String(on)); } })),
       h('p'), go), { noClose: true });
   }
 
   // ---------------------------------------------------------------------------------------------
   // Navigation
   // ---------------------------------------------------------------------------------------------
+  /** Décode un morceau d'adresse sans planter sur un « % » isolé (#/quete/%E0). */
+  const decodeArg = v => { try { return decodeURIComponent(v || ''); } catch (e) { return ''; } };
+  /** Étiquette connue de la taxonomie (jamais « constructor » ou « __proto__ »). */
+  const knownTag = tag => Object.prototype.hasOwnProperty.call(window.LETTRES_TAXONOMY || {}, tag);
   function route() {
     const parts = (location.hash.replace(/^#\/?/, '') || '').split('/');
     const [name, arg] = parts;
+    // « Ma route » mène à la dernière route parcourue
+    const lastT = E.findTerre(S.load().user.lastTerre);
+    const navRoute = document.querySelector('nav.tabs a[data-nav="route"]');
+    if (navRoute) navRoute.setAttribute('href', `#/rayon/${name === 'rayon' && arg ? arg : lastT ? lastT.rayon.id : 'homophones'}`);
     const st = E.state;
     if (name !== 'livre' && name !== 'auteur') livreRetour = null;
     if (name !== 'dictee') releaseAudio();
     // Les phrases d'une terre (ou d'une route, pour une quête) se chargent à la demande
     const need = ['terre', 'test', 'gardien'].includes(name) ? E.missingFor([arg])
-      : name === 'quete' || name === 'entrainement' ? E.missingForTag(decodeURIComponent(arg || '')) : [];
+      : name === 'quete' || name === 'entrainement' ? (knownTag(decodeArg(arg)) ? E.missingForTag(decodeArg(arg)) : []) : [];
     if (need.length) {
       setScreen(name === 'quete' || name === 'entrainement' ? 'carnet' : 'route', h('div', { class: 'card empty', role: 'status', text: 'Chargement des phrases…' }));
       const hash = location.hash;
       window.LettresBank.loadFiles(need).then(() => { if (location.hash === hash) route(); },
-        () => setScreen('route', h('div', { class: 'card empty' }, 'Impossible de charger cette terre. Vérifie ta connexion, puis ', h('a', { href: hash, text: 'réessaie', onclick: ev => { ev.preventDefault(); route(); } }), '.')));
+        () => { if (location.hash === hash) setScreen('route', h('div', { class: 'card empty', role: 'alert' }, 'Impossible de charger ces phrases. Vérifie ta connexion, puis ', h('a', { href: hash, text: 'réessaie', onclick: ev => { ev.preventDefault(); route(); } }), '.')); });
       return;
     }
     // Reprise d'une série en cours (on peut quitter l'écran et revenir) : la question suivante est jouable
@@ -1646,39 +1787,40 @@
     if (name === 'rayon') renderRoute(arg);
     else if (name === 'terre') {
       if (!E.isTerreOpen(arg)) { location.hash = routeHref(arg); return; }
+      if (E.findTerre(arg).terre.dictees) { location.hash = `#/salle/${arg}`; return; }
       if (!resume('terre', 'terreId', arg)) {
         if (E.placementAvailable(arg)) renderTerreDoor(arg);
         else { E.startTerre(arg); renderExercise(); }
       }
     } else if (name === 'test') {
       if (!resume('placement', 'terreId', arg)) {
-        if (!E.isTerreOpen(arg) || !E.placementAvailable(arg)) { location.hash = `#/terre/${arg}`; return; }
+        if (!E.isTerreOpen(arg) || !E.bankOf(arg).length || !E.placementAvailable(arg)) { location.hash = `#/terre/${arg}`; return; }
         E.startPlacement(arg);
         renderExercise();
       }
     } else if (name === 'gardien') {
       if (!resume('gardien', 'terreId', arg)) {
-        if (!E.isTerreOpen(arg) || !E.gardienAvailable(arg)) { location.hash = routeHref(arg); return; }
+        if (!E.isTerreOpen(arg) || !E.bankOf(arg).length || !E.gardienAvailable(arg)) { location.hash = routeHref(arg); return; }
         E.startGardien(arg);
         renderExercise();
       }
     } else if (name === 'quete') {
-      const tag = decodeURIComponent(arg || '');
+      const tag = decodeArg(arg);
       if (!resume('quest', 'tag', tag)) {
-        if (!window.LETTRES_TAXONOMY[tag] || !E.questItems(tag).length || !E.questAvailable(S.load().gaps[tag])) { location.hash = '#/carnet'; return; }
+        if (!knownTag(tag) || !E.questItems(tag).length || !E.questAvailable(S.load().gaps[tag])) { location.hash = '#/carnet'; return; }
         E.startQuest(tag);
         renderExercise();
       }
     } else if (name === 'entrainement') {
-      const tag = decodeURIComponent(arg || '');
+      const tag = decodeArg(arg);
       if (!resume('quest', 'tag', tag, true)) {
-        if (!window.LETTRES_TAXONOMY[tag] || !E.questItems(tag).length || !S.load().gaps[tag]) { location.hash = '#/carnet'; return; }
+        if (!knownTag(tag) || !E.questItems(tag).length || !S.load().gaps[tag]) { location.hash = '#/carnet'; return; }
         E.startQuest(tag, true);
         renderExercise();
       }
     } else if (name === 'dictees') { location.hash = '#/rayon/dictees'; return; }
     else if (name === 'salle') {
-      if (!E.isTerreOpen(arg)) { location.hash = '#/rayon/dictees'; return; }
+      if (!E.isTerreOpen(arg) || !E.findTerre(arg).terre.dictees) { location.hash = '#/rayon/dictees'; return; }
       renderSalle(arg);
     } else if (name === 'dictee') { releaseAudio(); renderDictee(arg); }
     else if (name === 'livres') renderLivres(arg);
@@ -1702,13 +1844,24 @@
     applyTheme(dark ? 'light' : 'dark');
   });
   window.addEventListener('hashchange', route);
+  // Lien d'évitement : met le focus sur le contenu sans toucher à l'adresse (#/…)
+  const skip = document.getElementById('skipLink');
+  if (skip) skip.addEventListener('click', e => { e.preventDefault(); app.focus(); });
   applyPalette();
   S.update(d => E.syncDictees(d)); // étoiles des anciennes dictées réussies, rangées dans les salles 2, 6 et 10
   route();
+  S.askPersist();
   if (!S.load().user.onboarded) onboarding();
 
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === '127.0.0.1' || location.hostname === 'localhost')) {
+    const hadController = !!navigator.serviceWorker.controller;
     navigator.serviceWorker.register('sw.js').catch(() => { /* hors ligne indisponible : le site fonctionne quand même */ });
+    // Nouvelle version du site installée : un bandeau propose de recharger (jamais au milieu d'une dictée sans le demander)
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      if (!hadController || document.querySelector('.update-bar')) return;
+      document.body.appendChild(h('div', { class: 'update-bar', role: 'status' }, 'Une nouvelle version du site est prête. ',
+        h('button', { class: 'btn sm primary', type: 'button', text: 'Recharger', onclick: () => location.reload() })));
+    });
   }
 
   window.LettresApp = { route, refreshHeader };

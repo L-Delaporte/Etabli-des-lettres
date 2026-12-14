@@ -50,7 +50,7 @@ LettresBank.fiche('miroir', {
     ]
   },
   quiz: [
-    { q: 'Par où Alice passe-t-elle pour entrer dans ce nouveau pays ?', choix: ['par un miroir', 'par un terrier', 'par une porte secrète', 'par une cheminée'], ok: 0 },
+    { q: 'Que se passe-t-il quand Alice court à toute vitesse avec la Reine Rouge ?', choix: ['elles restent au même endroit', 'elles s\'envolent dans les airs', 'elles tombent dans un terrier', 'elles arrivent au bord de la mer'], ok: 0 },
     { q: 'Sur l\'échiquier, quelle pièce est Alice au départ ?', choix: ['un pion', 'une reine', 'un cavalier', 'une tour'], ok: 0 },
     { q: 'À quoi ressemble le Gros Coco ?', choix: ['à un œuf', 'à un lapin', 'à une carte à jouer', 'à une théière'], ok: 0 }
   ],

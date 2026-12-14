@@ -50,9 +50,9 @@ LettresBank.fiche('fables-krylov', {
     ]
   },
   quiz: [
-    { q: 'Quels animaux tirent la charrette chacun de son côté ?', choix: ['un cygne, une écrevisse et un brochet', 'un cheval, un bœuf et un âne', 'un loup, un ours et un renard', 'une oie, une grenouille et une carpe'], ok: 0 },
-    { q: 'Quels animaux forment le Quatuor ?', choix: ['un singe, un âne, un bouc et un ours', 'un chat, un chien, un coq et un âne', 'un loup, un renard, un lièvre et un ours', 'un rossignol, un merle, un corbeau et une pie'], ok: 0 },
-    { q: 'Après qui le petit chien aboie-t-il dans la rue ?', choix: ['un éléphant', 'un lion', 'un chameau', 'un ours'], ok: 0 }
+    { q: 'Vers où le cygne tire-t-il la charrette ?', choix: ['vers le ciel', 'vers l\'arrière', 'vers l\'eau', 'vers la forêt'], ok: 0 },
+    { q: 'Que font les musiciens du Quatuor pour essayer de mieux jouer ?', choix: ['ils changent de place', 'ils accordent leurs instruments', 'ils prennent un chef', 'ils répètent chaque soir'], ok: 0 },
+    { q: 'Que fait le Singe des lunettes qu\'il ne sait pas utiliser ?', choix: ['il les casse contre une pierre', 'il les jette dans la rivière', 'il les vend au marché', 'il les donne à l\'ours'], ok: 0 }
   ],
   carte: { nom: 'Ivan Krylov', dates: '1769-1844', fait: 'Surnommé le « La Fontaine russe », il a écrit plus de deux cents fables, dont beaucoup de vers sont devenus des proverbes en Russie.' }
 });

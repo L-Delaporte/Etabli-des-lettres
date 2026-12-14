@@ -49,7 +49,7 @@ LettresBank.fiche('pinocchio', {
   },
   quiz: [
     { q: 'Qui fabrique Pinocchio ?', choix: ['Geppetto', 'maître Cerise', 'Mangefeu', 'le Grillon-qui-parle'], ok: 0 },
-    { q: 'Que se passe-t-il quand Pinocchio ment ?', choix: ['son nez s\'allonge', 'ses cheveux poussent', 'il devient tout rouge', 'il perd sa voix'], ok: 0 },
+    { q: 'Que vend Pinocchio pour pouvoir entrer au théâtre de marionnettes ?', choix: ['son abécédaire', 'son bonnet', 'ses souliers', 'sa ceinture'], ok: 0 },
     { q: 'Quel animal donne des conseils à Pinocchio dans la maison de Geppetto ?', choix: ['un grillon', 'un chat', 'un merle', 'un renard'], ok: 0 }
   ],
   carte: { nom: 'Carlo Collodi', dates: '1826-1890', fait: 'Son vrai nom était Carlo Lorenzini ; il prit pour nom de plume celui du village toscan de sa mère.' }

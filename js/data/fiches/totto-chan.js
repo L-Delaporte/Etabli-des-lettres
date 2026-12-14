@@ -50,7 +50,7 @@ LettresBank.fiche('totto-chan', {
     ]
   },
   quiz: [
-    { q: 'Où se passent les classes à l\'école de Tomoe ?', choix: ['dans de vieux wagons de train', 'dans un temple', 'sur un bateau', 'dans une grange'], ok: 0 },
+    { q: 'Que doit contenir le bentō de chaque élève, selon le directeur ?', choix: ['quelque chose de la mer et de la montagne', 'quelque chose de sucré et de salé', 'quelque chose de chaud et de froid', 'quelque chose de rouge et de vert'], ok: 0 },
     { q: 'Comment s\'appelle le directeur de l\'école de Tomoe ?', choix: ['M. Kobayashi', 'M. Tanaka', 'M. Watanabe', 'M. Sato'], ok: 0 },
     { q: 'Comment s\'appelle le chien de Totto-chan ?', choix: ['Rocky', 'Toto', 'Kachtanka', 'Hachi'], ok: 0 }
   ],

@@ -49,7 +49,7 @@ LettresBank.fiche('heros-kingsley', {
     ]
   },
   quiz: [
-    { q: 'Sur quelle île Persée grandit-il ?', choix: ['Sériphos', 'Crète', 'Ithaque', 'Rhodes'], ok: 0 },
+    { q: 'Quelle princesse, attachée à un rocher au bord de la mer, Persée délivre-t-il ?', choix: ['Andromède', 'Ariane', 'Médée', 'Hélène'], ok: 0 },
     { q: 'Qui élève Jason dans les montagnes ?', choix: ['le centaure Chiron', 'le roi Pélias', 'le pêcheur Dictys', 'le dieu Hermès'], ok: 0 },
     { q: 'Que trouve Thésée sous un énorme rocher ?', choix: ['l\'épée et les sandales de son père', 'un bouclier d\'or', 'une carte d\'Athènes', 'une lyre magique'], ok: 0 }
   ],

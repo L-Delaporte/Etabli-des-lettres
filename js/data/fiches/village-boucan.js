@@ -46,8 +46,8 @@ LettresBank.fiche('village-boucan', {
     ]
   },
   quiz: [
-    { q: 'Combien de fermes y a-t-il dans le village ?', choix: ['trois', 'une', 'sept', 'douze'], ok: 0 },
-    { q: 'Qui raconte l\'histoire ?', choix: ['une petite fille du village', 'un grand frère', 'la maîtresse d\'école', 'le grand-père'], ok: 0 },
+    { q: 'Quel cadeau d\'anniversaire Lisa trouve-t-elle le plus beau ?', choix: ['une chambre à elle', 'un petit chien', 'une bicyclette', 'une poupée'], ok: 0 },
+    { q: 'Comment Lisa et ses voisines s\'envoient-elles des messages de leurs fenêtres ?', choix: ['avec une boîte sur une ficelle', 'avec un pigeon voyageur', 'par le facteur du village', 'avec des drapeaux colorés'], ok: 0 },
     { q: 'Où se trouve la ferme de Lisa ?', choix: ['entre les deux autres', 'au sommet d\'une colline', 'sur une île', 'de l\'autre côté de la forêt'], ok: 0 }
   ],
   carte: { nom: 'Astrid Lindgren', dates: '1907-2002', fait: 'Le village Boucan s\'inspire de Sevedstorp, le hameau suédois où son père a grandi. Ses trois maisons existent toujours.' }

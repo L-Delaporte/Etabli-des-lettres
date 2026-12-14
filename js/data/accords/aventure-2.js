@@ -94,16 +94,16 @@
     H('a6-ave-310', 3, T, 'Les photos que Zoé a', 'prendre', 'prises', 'pendant l\'expédition sont magnifiques.', 'Zoé a pris quoi ? « que », mis pour « les photos », placé avant : accord au féminin pluriel, prises.'),
 
     // Palier 4 : saisie, participes difficiles et chefs éloignés
-    H('a6-ave-401', 4, T, 'Les lettres que mon grand-père a', 'écrire', 'écrites', 'pendant son voyage racontent ses aventures.', '« Que » remplace « les lettres », féminin pluriel, placé avant : accord. Au féminin, « écrit » donne « écrite ».'),
+    H('a6-ave-401', 4, T, 'Les lettres que mon grand-père a', 'écrire', 'écrites', 'pendant son voyage racontent ses aventures.', '« Que » remplace « les lettres », féminin pluriel, placées avant : accord. Au féminin, « écrit » donne « écrite ».'),
     H('a6-ave-402', 4, T, 'Quelle belle cascade ! Les voyageurs l\'ont', 'découvrir', 'découverte', 'au détour du sentier.', 'Ils ont découvert quoi ? « l\' », mis pour « la belle cascade », placé avant : on ajoute un e, découverte.'),
-    H('a6-ave-403', 4, T, 'Les cartes au trésor que le vieux marin a', 'dessiner', 'dessinées', 'sont pleines de symboles.', '« Que » remplace « les cartes », féminin pluriel, placé avant : accord avec elles, et non avec « le marin ».'),
+    H('a6-ave-403', 4, T, 'Les cartes au trésor que le vieux marin a', 'dessiner', 'dessinées', 'sont pleines de symboles.', '« Que » remplace « les cartes », féminin pluriel, placées avant : accord avec elles, et non avec « le marin ».'),
     H('a6-ave-404', 4, T, 'Les exploratrices ? Le vieux berger leur a', 'montrer', 'montré', 'le chemin du col.', 'Piège : « leur » n\'est pas « les ». Il a montré quoi ? « le chemin », placé après ; « leur » répond à « à qui ? » : pas d\'accord.'),
     H('a6-ave-405', 4, T, 'Le trésor que les exploratrices ont', 'découvrir', 'découvert', 'est exposé au musée.', '« Que » remplace « le trésor », masculin singulier : on accorde avec lui, pas avec « les exploratrices ».'),
     H('a6-ave-406', 4, T, 'Quelles grottes les spéléologues ont-ils', 'explorer', 'explorées', 'cet été ?', 'Ils ont exploré quoi ? « quelles grottes », placées en tête de la question, donc avant : accord au féminin pluriel.'),
     H('a6-ave-407', 4, T, 'La boussole que ma tante m\'a', 'offrir', 'offerte', 'indique toujours le nord.', 'Elle m\'a offert quoi ? « que », mis pour « la boussole », placé avant : on ajoute un e, offerte.'),
     H('a6-ave-408', 4, T, 'La gourde et le couteau que Malo avait', 'perdre', 'perdus', 'dans la rivière ont été retrouvés sur la rive.', '« Que » remplace « la gourde et le couteau », un nom féminin et un masculin, placés avant : accord au masculin pluriel.'),
     H('a6-ave-409', 4, T, 'La traversée de la jungle ? Nous l\'avons', 'faire', 'faite', 'en quatre jours.', 'Nous avons fait quoi ? « l\' », mis pour « la traversée », placé avant : au féminin, « fait » devient « faite ».'),
-    H('a6-ave-410', 4, T, 'Les belles pierres que Jade et Léo ont', 'ramasser', 'ramassées', 'au bord du torrent brillent sur l\'étagère.', '« Que » remplace « les belles pierres », féminin pluriel, placé avant : accord avec elles, ramassées.')
+    H('a6-ave-410', 4, T, 'Les belles pierres que Jade et Léo ont', 'ramasser', 'ramassées', 'au bord du torrent brillent sur l\'étagère.', '« Que » remplace « les belles pierres », féminin pluriel, placées avant : accord avec elles, ramassées.')
   ]);
 
   LettresBank.add('acc-7', [
@@ -187,7 +187,7 @@
     N('a8-ave-303', 3, T, 'Au plafond de la grotte, Nora compte', '205', 'deux cent cinq', 'chauves-souris.', '« Cent » est multiplié par deux, mais il est suivi de « cinq » : il ne termine pas le nombre, pas de s.'),
     N('a8-ave-304', 3, T, 'Le mont Blanc s\'élève à environ', '4 800', 'quatre mille huit cents', 'mètres.', '« Mille » ne prend jamais de s. « Cent », multiplié par huit et à la fin du nombre, prend un s.'),
     N('a8-ave-305', 3, T, 'Notre expédition dans la jungle dure', '89', 'quatre-vingt-neuf', 'jours.', '« Vingt » est suivi de « neuf » : il ne termine pas le nombre et ne prend donc pas de s.'),
-    N('a8-ave-306', 3, T, 'Le coffre de la légende contient', '1 500', 'mille cinq cents', 'pièces d\'argent.', 'Pas de « un » devant « mille ». « Cent », multiplié par cinq, termine le nombre : il prend un s.'),
+    N('a8-ave-306', 3, T, 'Le coffre de la légende contient', '1 500', 'mille cinq cents', 'pièces d\'argent.', 'Pas de « un » devant « mille ». « Cent », multiplié par cinq, termine le nombre : il prend un s.', { variants: ['quinze cents', 'quinze-cents'] }),
     N('a8-ave-307', 3, T, 'Cette jungle abrite plus de', '310', 'trois cent dix', 'espèces d\'oiseaux.', '« Cent » est multiplié par trois, mais il est suivi de « dix » : il ne prend pas de s, trois cent dix.'),
     N('a8-ave-308', 3, T, 'Pendant l\'été, l\'équipe parcourt', '2 080', 'deux mille quatre-vingts', 'kilomètres à vélo.', '« Mille » reste invariable. « Vingt », multiplié par quatre, termine le nombre : il prend un s.'),
     N('a8-ave-309', 3, T, 'Le refuge des marmottes est perché à', '2 400', 'deux mille quatre cents', 'mètres d\'altitude.', '« Mille » ne change jamais. « Cent », multiplié par quatre et à la fin du nombre, prend un s.'),
@@ -196,7 +196,7 @@
     // Palier 4 : saisie, pièges (cent suivi de mille, vingt au milieu, grands nombres)
     N('a8-ave-401', 4, T, 'Ce sentier de grande randonnée mesure', '921', 'neuf cent vingt et un', 'kilomètres.', '« Cent » est suivi d\'autres nombres : pas de s. Comme dans « vingt et un », on écrit « et », mais pas dans « quatre-vingt-un ».'),
     N('a8-ave-402', 4, T, 'Au sommet, l\'altimètre de la guide indique', '3 090', 'trois mille quatre-vingt-dix', 'mètres.', '« Mille » reste invariable, et « vingt », suivi de « dix », ne termine pas le nombre : pas de s.'),
-    N('a8-ave-403', 4, T, 'Le grand livre des explorateurs compte', '1 280', 'mille deux cent quatre-vingts', 'pages illustrées.', '« Cent » est suivi d\'autres nombres : pas de s. Seul « vingt », qui termine le nombre, prend un s.'),
+    N('a8-ave-403', 4, T, 'Le grand livre des explorateurs compte', '1 280', 'mille deux cent quatre-vingts', 'pages illustrées.', '« Cent » est suivi d\'autres nombres : pas de s. Seul « vingt », qui termine le nombre, prend un s.', { variants: ['douze cent quatre-vingts', 'douze-cent-quatre-vingts'] }),
     N('a8-ave-404', 4, T, 'La plus profonde grotte du massif descend à', '1 100', 'mille cent', 'mètres.', '« Cent » n\'est pas multiplié ici : il ne prend pas de s. « Mille », lui, ne change jamais.', { variants: ['onze cents'] }),
     N('a8-ave-405', 4, T, 'Notre trajet en pirogue sur le fleuve couvre', '481', 'quatre cent quatre-vingt-un', 'kilomètres.', 'Ni « cent » ni « vingt » ne terminent le nombre : aucun s. Pas de « et » dans quatre-vingt-un.'),
     N('a8-ave-406', 4, T, 'Sur le lac salé, les explorateurs observent près de', '80 000', 'quatre-vingt mille', 'flamants roses.', 'Piège : « vingt » est multiplié, mais il est suivi de « mille » : il ne termine pas le nombre, pas de s.'),

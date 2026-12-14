@@ -47,8 +47,8 @@ LettresBank.fiche('homme-arbres', {
   },
   quiz: [
     { q: 'Comment s\'appelle le berger ?', choix: ['Elzéard Bouffier', 'Bernard Fayol', 'Joseph Arnaud', 'Pierre Rambaud'], ok: 0 },
-    { q: 'Que trie le berger, le soir, avec tant de soin ?', choix: ['des glands', 'des pierres', 'des haricots', 'des plumes'], ok: 0 },
-    { q: 'Dans quelle région se passe le récit ?', choix: ['en haute Provence', 'en Bretagne', 'dans les Vosges', 'en Normandie'], ok: 0 }
+    { q: 'Avec quel outil le berger plante-t-il ses glands ?', choix: ['une tringle de fer', 'une pelle', 'une pioche', 'un bâton de buis'], ok: 0 },
+    { q: 'Par quoi le berger remplace-t-il ses moutons, qui abîmaient les jeunes arbres ?', choix: ['des ruches', 'des chèvres', 'des poules', 'des vaches'], ok: 0 }
   ],
   carte: { nom: 'Jean Giono', dates: '1895-1970', fait: 'Il a vécu presque toute sa vie à Manosque, en Haute-Provence, le pays où se déroulent la plupart de ses récits.' }
 });

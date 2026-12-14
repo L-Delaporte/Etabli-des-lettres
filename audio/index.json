@@ -4,2115 +4,2115 @@
   "pierre"
  ],
  "d-esp-01": {
-  "hash": "17f594e89945",
+  "spoken": "3a311aa98912",
   "segments": 6
  },
  "d-esp-02": {
-  "hash": "5313430acdcf",
+  "spoken": "b60a2ebb3024",
   "segments": 5
  },
  "d-esp-03": {
-  "hash": "ad474d324516",
+  "spoken": "aea0c3b29514",
   "segments": 12
  },
  "d-esp-04": {
-  "hash": "d5a76172ae2a",
+  "spoken": "fc17b9a01405",
   "segments": 11
  },
  "d-esp-05": {
-  "hash": "ed2df4f34f0d",
+  "spoken": "9b6f4732f416",
   "segments": 16
  },
  "d-esp-06": {
-  "hash": "4323838d08aa",
+  "spoken": "c8fbab6ed620",
   "segments": 18
  },
  "d-esp-t01-1": {
-  "hash": "6fb5e79ee9dd",
+  "spoken": "084228a9c62e",
   "segments": 5
  },
  "d-esp-t01-2": {
-  "hash": "52bccfac26a8",
+  "spoken": "bead0acfc1a1",
   "segments": 5
  },
  "d-esp-t01-3": {
-  "hash": "d5ce7bb1e9b5",
+  "spoken": "d199e609b1a9",
   "segments": 6
  },
  "d-esp-t01-4": {
-  "hash": "5bb38d083fa0",
+  "spoken": "baee4f9ecf4a",
   "segments": 6
  },
  "d-esp-t02-3": {
-  "hash": "767d7ebc1daa",
+  "spoken": "603f6cb805f2",
   "segments": 6
  },
  "d-esp-t02-4": {
-  "hash": "3d80adb67cac",
+  "spoken": "7ce68a7feefe",
   "segments": 8
  },
  "d-esp-t03-1": {
-  "hash": "2b42316e27ff",
+  "spoken": "5add8ec77c0d",
   "segments": 9
  },
  "d-esp-t03-2": {
-  "hash": "0cba7c552c45",
+  "spoken": "8858af942e6a",
   "segments": 9
  },
  "d-esp-t03-3": {
-  "hash": "61b1d89daed3",
+  "spoken": "c260b4c4d54f",
   "segments": 8
  },
  "d-esp-t03-4": {
-  "hash": "17a3092b931d",
+  "spoken": "7340172f73ca",
   "segments": 9
  },
  "d-esp-t04-1": {
-  "hash": "6e96a40fbf5f",
+  "spoken": "21b7be68807a",
   "segments": 10
  },
  "d-esp-t04-2": {
-  "hash": "70a9bc394e0c",
+  "spoken": "b8b70f8a6dc3",
   "segments": 9
  },
  "d-esp-t04-3": {
-  "hash": "43321002623c",
+  "spoken": "a235b3e73926",
   "segments": 10
  },
  "d-esp-t04-4": {
-  "hash": "a6b979a9019a",
+  "spoken": "ee78f684e12b",
   "segments": 11
  },
  "d-esp-t05-1": {
-  "hash": "ed7caeee2a9a",
+  "spoken": "171774653a60",
   "segments": 10
  },
  "d-esp-t05-2": {
-  "hash": "b396d706326d",
+  "spoken": "93e6cfae2d08",
   "segments": 12
  },
  "d-esp-t05-3": {
-  "hash": "7356a4b3712d",
+  "spoken": "20357f348d85",
   "segments": 10
  },
  "d-esp-t05-4": {
-  "hash": "581ae5e5ce46",
+  "spoken": "f08aa119c5e1",
   "segments": 12
  },
  "d-esp-t06-3": {
-  "hash": "f91478713a83",
+  "spoken": "b87676f68efe",
   "segments": 14
  },
  "d-esp-t06-4": {
-  "hash": "72e5a12f4fe2",
+  "spoken": "da48e11d342b",
   "segments": 14
  },
  "d-esp-t07-1": {
-  "hash": "740078d15476",
+  "spoken": "94084b61b348",
   "segments": 12
  },
  "d-esp-t07-2": {
-  "hash": "cada18de35e1",
+  "spoken": "016b8eddd2ef",
   "segments": 12
  },
  "d-esp-t07-3": {
-  "hash": "5c42bab75fb6",
+  "spoken": "3cd1be49405b",
   "segments": 14
  },
  "d-esp-t07-4": {
-  "hash": "af19e6c8a496",
+  "spoken": "e1b4fb633b2e",
   "segments": 13
  },
  "d-esp-t08-1": {
-  "hash": "9528ef0d3f0f",
+  "spoken": "1b02c0ccff83",
   "segments": 11
  },
  "d-esp-t08-2": {
-  "hash": "140fce3316d3",
+  "spoken": "24c148c7cec8",
   "segments": 13
  },
  "d-esp-t08-3": {
-  "hash": "df4f443b7b16",
+  "spoken": "fe731c1e4415",
   "segments": 13
  },
  "d-esp-t08-4": {
-  "hash": "8e43dd0abb3c",
+  "spoken": "83664e802a1a",
   "segments": 15
  },
  "d-esp-t09-1": {
-  "hash": "37d4452cdef2",
+  "spoken": "df4db61fc543",
   "segments": 17
  },
  "d-esp-t09-2": {
-  "hash": "bc427973c901",
+  "spoken": "e5ab9005e4f1",
   "segments": 16
  },
  "d-esp-t09-3": {
-  "hash": "eb2d758077d2",
+  "spoken": "b726cc26a0ff",
   "segments": 16
  },
  "d-esp-t09-4": {
-  "hash": "617a24934f47",
+  "spoken": "cddd10d49e03",
   "segments": 15
  },
  "d-esp-t10-3": {
-  "hash": "5959b2a77602",
+  "spoken": "55c49227d07a",
   "segments": 18
  },
  "d-esp-t10-4": {
-  "hash": "7218de2d5da7",
+  "spoken": "d2bb8899f31e",
   "segments": 20
  },
  "d-esp-t11-1": {
-  "hash": "df588bd4932b",
+  "spoken": "b1b415f9bf6f",
   "segments": 21
  },
  "d-esp-t11-2": {
-  "hash": "d35d307d386e",
+  "spoken": "5058c6144f4d",
   "segments": 18
  },
  "d-esp-t11-3": {
-  "hash": "f2ced98e1a12",
+  "spoken": "738c95dfdf7c",
   "segments": 19
  },
  "d-esp-t11-4": {
-  "hash": "deb07309d528",
+  "spoken": "2fff45ceca26",
   "segments": 22
  },
  "d-esp-t12-1": {
-  "hash": "5afc32af1b4d",
+  "spoken": "4f28f2c3b246",
   "segments": 19
  },
  "d-esp-t12-2": {
-  "hash": "bda11a73cee0",
+  "spoken": "2b894543d7c0",
   "segments": 21
  },
  "d-esp-t12-3": {
-  "hash": "53c923b8f386",
+  "spoken": "4e1d1dedfb71",
   "segments": 20
  },
  "d-esp-t12-4": {
-  "hash": "8056bc45bf24",
+  "spoken": "92f71a445f9b",
   "segments": 24
  },
  "d-ani-01": {
-  "hash": "84eadf0752ff",
+  "spoken": "8b80baa48fa0",
   "segments": 7
  },
  "d-ani-02": {
-  "hash": "9bccff80f29e",
+  "spoken": "d70cb38a4520",
   "segments": 7
  },
  "d-ani-03": {
-  "hash": "08175fb8f13f",
+  "spoken": "9a4af8b63386",
   "segments": 12
  },
  "d-ani-04": {
-  "hash": "2b4d9ee35d35",
+  "spoken": "826c1ffb0825",
   "segments": 11
  },
  "d-ani-05": {
-  "hash": "f8435411f948",
+  "spoken": "784f805bbaa1",
   "segments": 19
  },
  "d-ani-06": {
-  "hash": "336257150b5f",
+  "spoken": "c6cdb54f54f4",
   "segments": 17
  },
  "d-ani-t01-1": {
-  "hash": "6621854d25a0",
+  "spoken": "306f0199a9cc",
   "segments": 7
  },
  "d-ani-t01-2": {
-  "hash": "d7cf2c89a866",
+  "spoken": "f247f887f55b",
   "segments": 5
  },
  "d-ani-t01-3": {
-  "hash": "41f561cc7b6c",
+  "spoken": "c75644edb511",
   "segments": 7
  },
  "d-ani-t01-4": {
-  "hash": "a8e01ebba367",
+  "spoken": "c549c2c6c270",
   "segments": 8
  },
  "d-ani-t02-3": {
-  "hash": "79b08e7ccf72",
+  "spoken": "4e920ff571b4",
   "segments": 6
  },
  "d-ani-t02-4": {
-  "hash": "98ecc104b01e",
+  "spoken": "23d73648d58e",
   "segments": 7
  },
  "d-ani-t03-1": {
-  "hash": "173d61993477",
+  "spoken": "e42ff7058ee0",
   "segments": 9
  },
  "d-ani-t03-2": {
-  "hash": "8fdf15f479df",
+  "spoken": "008288067688",
   "segments": 9
  },
  "d-ani-t03-3": {
-  "hash": "406800635f15",
+  "spoken": "4b6b28022ade",
   "segments": 9
  },
  "d-ani-t03-4": {
-  "hash": "f7e99b3c0aec",
+  "spoken": "36832f326a13",
   "segments": 9
  },
  "d-ani-t04-1": {
-  "hash": "c75dde978b7c",
+  "spoken": "15479719fe61",
   "segments": 9
  },
  "d-ani-t04-2": {
-  "hash": "504d2feba2a2",
+  "spoken": "1627d06eba18",
   "segments": 8
  },
  "d-ani-t04-3": {
-  "hash": "4ad919d4f52e",
+  "spoken": "5419d5ee9346",
   "segments": 10
  },
  "d-ani-t04-4": {
-  "hash": "a5375de3a8e7",
+  "spoken": "74eb69b3b40a",
   "segments": 12
  },
  "d-ani-t05-1": {
-  "hash": "764cdcca886c",
+  "spoken": "d7fc73429755",
   "segments": 11
  },
  "d-ani-t05-2": {
-  "hash": "10cd70c0ddb9",
+  "spoken": "3b86c6fc1848",
   "segments": 12
  },
  "d-ani-t05-3": {
-  "hash": "0506444df365",
+  "spoken": "01ba444a6e3b",
   "segments": 11
  },
  "d-ani-t05-4": {
-  "hash": "521a400f799f",
+  "spoken": "ef3a3235d10e",
   "segments": 12
  },
  "d-ani-t06-3": {
-  "hash": "e5260f25f9c8",
+  "spoken": "646e87e298ac",
   "segments": 14
  },
  "d-ani-t06-4": {
-  "hash": "edc0caeae5e2",
+  "spoken": "ed9ea5f46b58",
   "segments": 15
  },
  "d-ani-t07-1": {
-  "hash": "9bf565f8af7e",
+  "spoken": "bdf7c8408a27",
   "segments": 14
  },
  "d-ani-t07-2": {
-  "hash": "aa09a459210a",
+  "spoken": "83e9469f780c",
   "segments": 12
  },
  "d-ani-t07-3": {
-  "hash": "d1e49bc252e2",
+  "spoken": "5311c02bbee6",
   "segments": 14
  },
  "d-ani-t07-4": {
-  "hash": "2c82cea6fd4b",
+  "spoken": "a106f98fe2dd",
   "segments": 18
  },
  "d-ani-t08-1": {
-  "hash": "e695539d874d",
+  "spoken": "70de75ad9a5b",
   "segments": 13
  },
  "d-ani-t08-2": {
-  "hash": "ada52a0c7f0e",
+  "spoken": "ed361d6840f7",
   "segments": 13
  },
  "d-ani-t08-3": {
-  "hash": "3e15750b3562",
+  "spoken": "2aa5557e2809",
   "segments": 13
  },
  "d-ani-t08-4": {
-  "hash": "8e4c3fc266e9",
+  "spoken": "29de69a6e3eb",
   "segments": 14
  },
  "d-ani-t09-1": {
-  "hash": "0c06abcb07d1",
+  "spoken": "baa3ad73ec4e",
   "segments": 16
  },
  "d-ani-t09-2": {
-  "hash": "34c7eb1b86c0",
+  "spoken": "880c8934f74b",
   "segments": 14
  },
  "d-ani-t09-3": {
-  "hash": "8ff315b93c0c",
+  "spoken": "151ca552622a",
   "segments": 13
  },
  "d-ani-t09-4": {
-  "hash": "10b62d3ec350",
+  "spoken": "1f8620b3786d",
   "segments": 17
  },
  "d-ani-t10-3": {
-  "hash": "55af84f88967",
+  "spoken": "fdb14b3fae71",
   "segments": 16
  },
  "d-ani-t10-4": {
-  "hash": "1348f9b5c164",
+  "spoken": "d87e8823e86a",
   "segments": 20
  },
  "d-ani-t11-1": {
-  "hash": "fd258ae9fc44",
+  "spoken": "cfbaa9f3e32c",
   "segments": 18
  },
  "d-ani-t11-2": {
-  "hash": "2b55282486ee",
+  "spoken": "54c6f2c60518",
   "segments": 17
  },
  "d-ani-t11-3": {
-  "hash": "4e5dd3aead97",
+  "spoken": "515f0ffa3e20",
   "segments": 18
  },
  "d-ani-t11-4": {
-  "hash": "93511e654cfc",
+  "spoken": "3f0716c3dcfd",
   "segments": 18
  },
  "d-ani-t12-1": {
-  "hash": "a1494ee890e6",
+  "spoken": "8dae87d17ec8",
   "segments": 21
  },
  "d-ani-t12-2": {
-  "hash": "245b94b60ac0",
+  "spoken": "3c44b62ba8e1",
   "segments": 22
  },
  "d-ani-t12-3": {
-  "hash": "b789193acbe5",
+  "spoken": "d796ef4ff82f",
   "segments": 23
  },
  "d-ani-t12-4": {
-  "hash": "63c7098dd1b6",
+  "spoken": "fa08dda87806",
   "segments": 18
  },
  "d-spo-01": {
-  "hash": "7327df14ea6e",
+  "spoken": "1cb203eb1cdf",
   "segments": 6
  },
  "d-spo-02": {
-  "hash": "083151400393",
+  "spoken": "9ef4cb8690cd",
   "segments": 5
  },
  "d-spo-03": {
-  "hash": "70748d3e6085",
+  "spoken": "64cd3fde5a12",
   "segments": 12
  },
  "d-spo-04": {
-  "hash": "84a6a34640aa",
+  "spoken": "bac09d7274a2",
   "segments": 12
  },
  "d-spo-05": {
-  "hash": "82b03ecfb1b5",
+  "spoken": "51a2d6e970e3",
   "segments": 17
  },
  "d-spo-06": {
-  "hash": "a64ed6b485f3",
+  "spoken": "c290b4bf783d",
   "segments": 20
  },
  "d-spo-t01-1": {
-  "hash": "298ef63b58e4",
+  "spoken": "40eb2b048747",
   "segments": 7
  },
  "d-spo-t01-2": {
-  "hash": "33f373ed050d",
+  "spoken": "c8dc5cc179d8",
   "segments": 6
  },
  "d-spo-t01-3": {
-  "hash": "a4edb5c3491a",
+  "spoken": "fa45b6cda3e4",
   "segments": 5
  },
  "d-spo-t01-4": {
-  "hash": "244220d7f4e8",
+  "spoken": "f7e41147f7d7",
   "segments": 5
  },
  "d-spo-t02-3": {
-  "hash": "e77eec7c4b56",
+  "spoken": "d2bba95fbbe4",
   "segments": 7
  },
  "d-spo-t02-4": {
-  "hash": "1c8d8de0a39b",
+  "spoken": "e8175ca28e5a",
   "segments": 9
  },
  "d-spo-t03-1": {
-  "hash": "7d62223fbdec",
+  "spoken": "df5174781a42",
   "segments": 8
  },
  "d-spo-t03-2": {
-  "hash": "1e6258155982",
+  "spoken": "000e63df7764",
   "segments": 7
  },
  "d-spo-t03-3": {
-  "hash": "c66ba1fc20d6",
+  "spoken": "9a1b64147a4d",
   "segments": 8
  },
  "d-spo-t03-4": {
-  "hash": "68dd57c72c21",
+  "spoken": "46fed3a88c56",
   "segments": 9
  },
  "d-spo-t04-1": {
-  "hash": "ce5c43cfef10",
+  "spoken": "c52a5bb3dfef",
   "segments": 9
  },
  "d-spo-t04-2": {
-  "hash": "bebaf333d0b7",
+  "spoken": "7deeda630673",
   "segments": 10
  },
  "d-spo-t04-3": {
-  "hash": "8ac6b3996fea",
+  "spoken": "10258e027bed",
   "segments": 11
  },
  "d-spo-t04-4": {
-  "hash": "b87a72b55479",
+  "spoken": "8ef343f49cbf",
   "segments": 12
  },
  "d-spo-t05-1": {
-  "hash": "70aac1ee7fc2",
+  "spoken": "b20589cede98",
   "segments": 10
  },
  "d-spo-t05-2": {
-  "hash": "e31ad780c566",
+  "spoken": "89a91336b6e6",
   "segments": 12
  },
  "d-spo-t05-3": {
-  "hash": "3b293a52bf97",
+  "spoken": "05f67ff9bd44",
   "segments": 12
  },
  "d-spo-t05-4": {
-  "hash": "d05fbb27a716",
+  "spoken": "c63b614db5f4",
   "segments": 11
  },
  "d-spo-t06-3": {
-  "hash": "81200ac2b2e8",
+  "spoken": "899daa9bef19",
   "segments": 13
  },
  "d-spo-t06-4": {
-  "hash": "b5e8f296b56b",
+  "spoken": "143239ef737d",
   "segments": 13
  },
  "d-spo-t07-1": {
-  "hash": "f11ab1399c7c",
+  "spoken": "554d6a1d7001",
   "segments": 13
  },
  "d-spo-t07-2": {
-  "hash": "759350601fa4",
+  "spoken": "c283328001fd",
   "segments": 11
  },
  "d-spo-t07-3": {
-  "hash": "f40542616b1a",
+  "spoken": "24b89efdc532",
   "segments": 11
  },
  "d-spo-t07-4": {
-  "hash": "d603466ed2d4",
+  "spoken": "4b3c65743e1f",
   "segments": 12
  },
  "d-spo-t08-1": {
-  "hash": "c8865deb863d",
+  "spoken": "6c292b77a507",
   "segments": 12
  },
  "d-spo-t08-2": {
-  "hash": "99e9e322d839",
+  "spoken": "4f93b47c2b7e",
   "segments": 13
  },
  "d-spo-t08-3": {
-  "hash": "da842bd30558",
+  "spoken": "c4f326fd34de",
   "segments": 13
  },
  "d-spo-t08-4": {
-  "hash": "18ab8e3a7ac0",
+  "spoken": "84d700179b9a",
   "segments": 13
  },
  "d-spo-t09-1": {
-  "hash": "e2a004e7e11c",
+  "spoken": "9f7967dffeb5",
   "segments": 16
  },
  "d-spo-t09-2": {
-  "hash": "efb258f50f13",
+  "spoken": "931c06482a10",
   "segments": 15
  },
  "d-spo-t09-3": {
-  "hash": "7152ff62f7da",
+  "spoken": "002ae5ce2240",
   "segments": 15
  },
  "d-spo-t09-4": {
-  "hash": "dd5e5be50065",
+  "spoken": "2deecbcc34e0",
   "segments": 15
  },
  "d-spo-t10-3": {
-  "hash": "5d0a211dbd2d",
+  "spoken": "55dc41cb3f36",
   "segments": 17
  },
  "d-spo-t10-4": {
-  "hash": "3243e90820fd",
+  "spoken": "736a28f3732a",
   "segments": 17
  },
  "d-spo-t11-1": {
-  "hash": "58ee61051875",
+  "spoken": "d809d60b0ccc",
   "segments": 17
  },
  "d-spo-t11-2": {
-  "hash": "a32ece913505",
+  "spoken": "ea6f19fae54f",
   "segments": 20
  },
  "d-spo-t11-3": {
-  "hash": "6152c00463f5",
+  "spoken": "1d21f4b0ce3d",
   "segments": 19
  },
  "d-spo-t11-4": {
-  "hash": "1f1c21c0f165",
+  "spoken": "a9396050efd8",
   "segments": 18
  },
  "d-spo-t12-1": {
-  "hash": "e953eef45e89",
+  "spoken": "7cabd18ab949",
   "segments": 21
  },
  "d-spo-t12-2": {
-  "hash": "06d4909c7f02",
+  "spoken": "85fc14f0e7df",
   "segments": 20
  },
  "d-spo-t12-3": {
-  "hash": "8a1ab23d0eb7",
+  "spoken": "289245182e7c",
   "segments": 18
  },
  "d-spo-t12-4": {
-  "hash": "62f3d7f54d87",
+  "spoken": "2241fbc3951b",
   "segments": 23
  },
  "d-oce-01": {
-  "hash": "44f619fe952e",
+  "spoken": "d259732794ed",
   "segments": 7
  },
  "d-oce-02": {
-  "hash": "aaa30daaf876",
+  "spoken": "39b96211eb71",
   "segments": 5
  },
  "d-oce-03": {
-  "hash": "e56b365093dd",
+  "spoken": "ef41bf478071",
   "segments": 14
  },
  "d-oce-04": {
-  "hash": "40a0623f924a",
+  "spoken": "154649cc9c40",
   "segments": 9
  },
  "d-oce-05": {
-  "hash": "b7ca2684d20e",
+  "spoken": "0744b794eddd",
   "segments": 16
  },
  "d-oce-06": {
-  "hash": "b6b7fe42b3aa",
+  "spoken": "f6fa235bfff1",
   "segments": 17
  },
  "d-oce-t01-1": {
-  "hash": "2fcaed237b47",
+  "spoken": "5ce99f38f4cf",
   "segments": 5
  },
  "d-oce-t01-2": {
-  "hash": "6a0c79684ad9",
+  "spoken": "d5718767d3d5",
   "segments": 6
  },
  "d-oce-t01-3": {
-  "hash": "7bf9259e2d29",
+  "spoken": "1277a2c27f56",
   "segments": 6
  },
  "d-oce-t01-4": {
-  "hash": "dd092a4fa9f2",
+  "spoken": "a987634f9497",
   "segments": 5
  },
  "d-oce-t02-3": {
-  "hash": "011e0b3f6efb",
+  "spoken": "2c8beb336d47",
   "segments": 8
  },
  "d-oce-t02-4": {
-  "hash": "a6284a32bfd8",
+  "spoken": "c2386ef0ddef",
   "segments": 8
  },
  "d-oce-t03-1": {
-  "hash": "8e8bc583c3cc",
+  "spoken": "acde248a3acc",
   "segments": 7
  },
  "d-oce-t03-2": {
-  "hash": "084cbefab541",
+  "spoken": "094eb30c85a7",
   "segments": 9
  },
  "d-oce-t03-3": {
-  "hash": "c9108d942631",
+  "spoken": "2d7c0214d149",
   "segments": 7
  },
  "d-oce-t03-4": {
-  "hash": "f158c427b185",
+  "spoken": "bd046501f14f",
   "segments": 10
  },
  "d-oce-t04-1": {
-  "hash": "f7e7d38ddb64",
+  "spoken": "d57358a2987a",
   "segments": 7
  },
  "d-oce-t04-2": {
-  "hash": "8637eb1e7a40",
+  "spoken": "6e2613650244",
   "segments": 11
  },
  "d-oce-t04-3": {
-  "hash": "06839496e2f4",
+  "spoken": "e25b4a9dc55e",
   "segments": 9
  },
  "d-oce-t04-4": {
-  "hash": "527e82e0a471",
+  "spoken": "9663e605e9a5",
   "segments": 11
  },
  "d-oce-t05-1": {
-  "hash": "5021289291f7",
+  "spoken": "09e37a577165",
   "segments": 11
  },
  "d-oce-t05-2": {
-  "hash": "9cab0acc3091",
+  "spoken": "7933ea2836e1",
   "segments": 11
  },
  "d-oce-t05-3": {
-  "hash": "6ac322991e9c",
+  "spoken": "4a41a059114b",
   "segments": 11
  },
  "d-oce-t05-4": {
-  "hash": "06a57803e8c3",
+  "spoken": "b9bba53a6a3c",
   "segments": 13
  },
  "d-oce-t06-3": {
-  "hash": "334c6a6bbfba",
+  "spoken": "ef17922f4608",
   "segments": 11
  },
  "d-oce-t06-4": {
-  "hash": "c7d523dc5829",
+  "spoken": "e188ccbf0cb8",
   "segments": 14
  },
  "d-oce-t07-1": {
-  "hash": "9fa6c8296655",
+  "spoken": "185bf059f9dc",
   "segments": 16
  },
  "d-oce-t07-2": {
-  "hash": "d1eb06949d0e",
+  "spoken": "f25d116fd92d",
   "segments": 14
  },
  "d-oce-t07-3": {
-  "hash": "db1c03d7353f",
+  "spoken": "d0c527707cb5",
   "segments": 13
  },
  "d-oce-t07-4": {
-  "hash": "e573199b6873",
+  "spoken": "c4eb5cea4425",
   "segments": 14
  },
  "d-oce-t08-1": {
-  "hash": "af020caef24a",
+  "spoken": "570a56d2a663",
   "segments": 14
  },
  "d-oce-t08-2": {
-  "hash": "10cdac7a0358",
+  "spoken": "02a1c036401f",
   "segments": 13
  },
  "d-oce-t08-3": {
-  "hash": "a1333bb2b596",
+  "spoken": "5e6c5e904a30",
   "segments": 13
  },
  "d-oce-t08-4": {
-  "hash": "2e21764322d8",
+  "spoken": "5c7874b7fdbf",
   "segments": 15
  },
  "d-oce-t09-1": {
-  "hash": "48a34cfe37f9",
+  "spoken": "dc74c4f3bf0d",
   "segments": 16
  },
  "d-oce-t09-2": {
-  "hash": "28c1ce681858",
+  "spoken": "40de7deec2e2",
   "segments": 15
  },
  "d-oce-t09-3": {
-  "hash": "24b27397800a",
+  "spoken": "0e4d0fb5e00b",
   "segments": 18
  },
  "d-oce-t09-4": {
-  "hash": "3761fcabb1bd",
+  "spoken": "e0c3aa16e729",
   "segments": 17
  },
  "d-oce-t10-3": {
-  "hash": "60016087ca40",
+  "spoken": "09790c370ea2",
   "segments": 18
  },
  "d-oce-t10-4": {
-  "hash": "dbe31b47b9fc",
+  "spoken": "c097483db01b",
   "segments": 18
  },
  "d-oce-t11-1": {
-  "hash": "abff4a3db26a",
+  "spoken": "8647cd66c991",
   "segments": 19
  },
  "d-oce-t11-2": {
-  "hash": "a5082a72e62d",
+  "spoken": "aa1e90ee4ed4",
   "segments": 21
  },
  "d-oce-t11-3": {
-  "hash": "5ad18da2baa9",
+  "spoken": "d47a018a85cd",
   "segments": 21
  },
  "d-oce-t11-4": {
-  "hash": "5d92428573d0",
+  "spoken": "6ea49df57342",
   "segments": 20
  },
  "d-oce-t12-1": {
-  "hash": "0ab90e841cf5",
+  "spoken": "d16924ef7515",
   "segments": 19
  },
  "d-oce-t12-2": {
-  "hash": "466249e32b22",
+  "spoken": "f9a5015b4857",
   "segments": 21
  },
  "d-oce-t12-3": {
-  "hash": "b4151bee6d51",
+  "spoken": "b499598485b4",
   "segments": 19
  },
  "d-oce-t12-4": {
-  "hash": "b9a173cafd4c",
+  "spoken": "1c1601ea940b",
   "segments": 23
  },
  "d-ave-01": {
-  "hash": "34cd88b37ca4",
+  "spoken": "a249ef5f4fc1",
   "segments": 7
  },
  "d-ave-02": {
-  "hash": "33e39210ab78",
+  "spoken": "eb64379a9677",
   "segments": 7
  },
  "d-ave-03": {
-  "hash": "755422d8cc0c",
+  "spoken": "52db40239979",
   "segments": 10
  },
  "d-ave-04": {
-  "hash": "915be04037fb",
+  "spoken": "251eb9804bef",
   "segments": 10
  },
  "d-ave-05": {
-  "hash": "503692e20934",
+  "spoken": "082670029bb0",
   "segments": 15
  },
  "d-ave-06": {
-  "hash": "1470681d57ed",
+  "spoken": "f326b2f82cdb",
   "segments": 18
  },
  "d-ave-t01-1": {
-  "hash": "608e58bf355b",
+  "spoken": "15b4ec9b7831",
   "segments": 5
  },
  "d-ave-t01-2": {
-  "hash": "9c60c7cf1e1b",
+  "spoken": "df9eedbea1b8",
   "segments": 6
  },
  "d-ave-t01-3": {
-  "hash": "8f34d323f514",
+  "spoken": "2a182a6e46e6",
   "segments": 5
  },
  "d-ave-t01-4": {
-  "hash": "ce3bb4289572",
+  "spoken": "9e339c28bc8d",
   "segments": 5
  },
  "d-ave-t02-3": {
-  "hash": "df41bd291b2f",
+  "spoken": "25606e95a333",
   "segments": 7
  },
  "d-ave-t02-4": {
-  "hash": "d56efd5e360d",
+  "spoken": "c531b95aef60",
   "segments": 9
  },
  "d-ave-t03-1": {
-  "hash": "a260309ed8bc",
+  "spoken": "740a7e090937",
   "segments": 9
  },
  "d-ave-t03-2": {
-  "hash": "588e00ea5009",
+  "spoken": "50e9ade23d51",
   "segments": 9
  },
  "d-ave-t03-3": {
-  "hash": "b5ca3d3728ba",
+  "spoken": "390ecc8cd434",
   "segments": 8
  },
  "d-ave-t03-4": {
-  "hash": "3c84c6990ad3",
+  "spoken": "ed5ddb2ba3f1",
   "segments": 10
  },
  "d-ave-t04-1": {
-  "hash": "2192da1d7074",
+  "spoken": "0b2f30f8e755",
   "segments": 11
  },
  "d-ave-t04-2": {
-  "hash": "14d8a2157720",
+  "spoken": "66be21d89e9f",
   "segments": 8
  },
  "d-ave-t04-3": {
-  "hash": "7197d244aec4",
+  "spoken": "4ec343f21de0",
   "segments": 9
  },
  "d-ave-t04-4": {
-  "hash": "8dae47cd08e0",
+  "spoken": "88dc5f258e5b",
   "segments": 10
  },
  "d-ave-t05-1": {
-  "hash": "d49bde93a2c8",
+  "spoken": "33d72574ed0b",
   "segments": 11
  },
  "d-ave-t05-2": {
-  "hash": "65e773f4d5b0",
+  "spoken": "fcd19361c735",
   "segments": 12
  },
  "d-ave-t05-3": {
-  "hash": "6fa169c329d1",
+  "spoken": "620432fa7d5d",
   "segments": 11
  },
  "d-ave-t05-4": {
-  "hash": "23d183e3b043",
+  "spoken": "b65bcb7f37ca",
   "segments": 11
  },
  "d-ave-t06-3": {
-  "hash": "fa2b454326d3",
+  "spoken": "cf1e62ca21be",
   "segments": 12
  },
  "d-ave-t06-4": {
-  "hash": "ae9657ac252f",
+  "spoken": "7bfc70da9e28",
   "segments": 12
  },
  "d-ave-t07-1": {
-  "hash": "ebd5ff0c093a",
+  "spoken": "a467654388c0",
   "segments": 12
  },
  "d-ave-t07-2": {
-  "hash": "3f4b4a8de60e",
+  "spoken": "ad548e2bee51",
   "segments": 13
  },
  "d-ave-t07-3": {
-  "hash": "a76910100af9",
+  "spoken": "c342a9253aff",
   "segments": 14
  },
  "d-ave-t07-4": {
-  "hash": "f9bc6f9da937",
+  "spoken": "d6cad5ff9533",
   "segments": 15
  },
  "d-ave-t08-1": {
-  "hash": "142f1fc5c685",
+  "spoken": "c50cf50d78d1",
   "segments": 14
  },
  "d-ave-t08-2": {
-  "hash": "6ecbac6d0136",
+  "spoken": "a5c8b855cc42",
   "segments": 14
  },
  "d-ave-t08-3": {
-  "hash": "758125f213fa",
+  "spoken": "7ea3d3986d8b",
   "segments": 13
  },
  "d-ave-t08-4": {
-  "hash": "e638540c2ae8",
+  "spoken": "9b5fd68a95f0",
   "segments": 13
  },
  "d-ave-t09-1": {
-  "hash": "fbf165df9d2d",
+  "spoken": "025f883e981b",
   "segments": 19
  },
  "d-ave-t09-2": {
-  "hash": "cbc42a6f1310",
+  "spoken": "a59182da94fd",
   "segments": 17
  },
  "d-ave-t09-3": {
-  "hash": "1d264fb1dbb7",
+  "spoken": "2ea0ad8fd047",
   "segments": 16
  },
  "d-ave-t09-4": {
-  "hash": "7b2b44ec8294",
+  "spoken": "ce060b7dffc1",
   "segments": 17
  },
  "d-ave-t10-3": {
-  "hash": "2e9b6c1424af",
+  "spoken": "d98d2b526931",
   "segments": 19
  },
  "d-ave-t10-4": {
-  "hash": "0919585c9b53",
+  "spoken": "03b5e5c061bd",
   "segments": 19
  },
  "d-ave-t11-1": {
-  "hash": "01e7be743fbc",
+  "spoken": "1cb678190183",
   "segments": 19
  },
  "d-ave-t11-2": {
-  "hash": "3dd517d20b66",
+  "spoken": "25d0f7e15b74",
   "segments": 20
  },
  "d-ave-t11-3": {
-  "hash": "bcba0292bad9",
+  "spoken": "63cc580925fb",
   "segments": 18
  },
  "d-ave-t11-4": {
-  "hash": "fbac986fe6c4",
+  "spoken": "77a9ceaceb6e",
   "segments": 21
  },
  "d-ave-t12-1": {
-  "hash": "8988f181a0c4",
+  "spoken": "e15ba0229d63",
   "segments": 18
  },
  "d-ave-t12-2": {
-  "hash": "775029bdec92",
+  "spoken": "e3285772bad5",
   "segments": 21
  },
  "d-ave-t12-3": {
-  "hash": "d008a11563aa",
+  "spoken": "4ca8dc2a7fbe",
   "segments": 22
  },
  "d-ave-t12-4": {
-  "hash": "6079bf8de34f",
+  "spoken": "a7342567011e",
   "segments": 23
  },
  "d-mys-01": {
-  "hash": "a4b5212cbe6a",
+  "spoken": "e739297396e6",
   "segments": 6
  },
  "d-mys-02": {
-  "hash": "0c2436ceef48",
+  "spoken": "170ff53bd22e",
   "segments": 8
  },
  "d-mys-03": {
-  "hash": "11db2aee8e84",
+  "spoken": "aec6710839a2",
   "segments": 14
  },
  "d-mys-04": {
-  "hash": "4fca94e0ef02",
+  "spoken": "e8417769764a",
   "segments": 11
  },
  "d-mys-05": {
-  "hash": "643facb1f87f",
+  "spoken": "2008bf08060c",
   "segments": 19
  },
  "d-mys-06": {
-  "hash": "1ab5ead9b302",
+  "spoken": "a9f43dbb5fa0",
   "segments": 17
  },
  "d-mys-t01-1": {
-  "hash": "4eafec2ce9af",
+  "spoken": "3a28bf06bd9d",
   "segments": 6
  },
  "d-mys-t01-2": {
-  "hash": "06ffe4e75a3a",
+  "spoken": "948ef62e08c8",
   "segments": 8
  },
  "d-mys-t01-3": {
-  "hash": "ecda768574e9",
+  "spoken": "2a0306753128",
   "segments": 5
  },
  "d-mys-t01-4": {
-  "hash": "4e731e35edd4",
+  "spoken": "e640ccc6fae9",
   "segments": 8
  },
  "d-mys-t02-3": {
-  "hash": "80f9da640235",
+  "spoken": "7d902c72d9fa",
   "segments": 8
  },
  "d-mys-t02-4": {
-  "hash": "65b31910210c",
+  "spoken": "1ed491383c8b",
   "segments": 7
  },
  "d-mys-t03-1": {
-  "hash": "150b08e62256",
+  "spoken": "a1fce1145323",
   "segments": 9
  },
  "d-mys-t03-2": {
-  "hash": "721c85a6dcd2",
+  "spoken": "67f9a06447eb",
   "segments": 9
  },
  "d-mys-t03-3": {
-  "hash": "0ce2af17d137",
+  "spoken": "1c13370fc319",
   "segments": 11
  },
  "d-mys-t03-4": {
-  "hash": "b54d5176ac98",
+  "spoken": "94cb38555f3d",
   "segments": 8
  },
  "d-mys-t04-1": {
-  "hash": "b8b407a8abe9",
+  "spoken": "74e85c3669bd",
   "segments": 8
  },
  "d-mys-t04-2": {
-  "hash": "16ac058b3e29",
+  "spoken": "dd8b7f245551",
   "segments": 9
  },
  "d-mys-t04-3": {
-  "hash": "e90af6776b5f",
+  "spoken": "02ef96b54602",
   "segments": 8
  },
  "d-mys-t04-4": {
-  "hash": "f769b85c7f6d",
+  "spoken": "aeaf10d8bda7",
   "segments": 11
  },
  "d-mys-t05-1": {
-  "hash": "0abc0cf349b9",
+  "spoken": "941f0383b45b",
   "segments": 11
  },
  "d-mys-t05-2": {
-  "hash": "3473e889863c",
+  "spoken": "94c38430174c",
   "segments": 10
  },
  "d-mys-t05-3": {
-  "hash": "80a6da015cb9",
+  "spoken": "e0dc9983039b",
   "segments": 11
  },
  "d-mys-t05-4": {
-  "hash": "6f189c506bc0",
+  "spoken": "93ab341d3f20",
   "segments": 11
  },
  "d-mys-t06-3": {
-  "hash": "9ec30a23d1b1",
+  "spoken": "e9aa2a486087",
   "segments": 12
  },
  "d-mys-t06-4": {
-  "hash": "54bba4cb931a",
+  "spoken": "3284ad9a54e0",
   "segments": 16
  },
  "d-mys-t07-1": {
-  "hash": "782863ca8c1d",
+  "spoken": "66d15c2ed969",
   "segments": 13
  },
  "d-mys-t07-2": {
-  "hash": "89da40a64140",
+  "spoken": "8590f7ccddce",
   "segments": 13
  },
  "d-mys-t07-3": {
-  "hash": "78c465c74269",
+  "spoken": "7185045e4794",
   "segments": 14
  },
  "d-mys-t07-4": {
-  "hash": "2788cfb72655",
+  "spoken": "f524d1d1bc7a",
   "segments": 15
  },
  "d-mys-t08-1": {
-  "hash": "9d7bb5f784fa",
+  "spoken": "3ca039d8cc26",
   "segments": 16
  },
  "d-mys-t08-2": {
-  "hash": "95badf7536e0",
+  "spoken": "b1c3bb8c592c",
   "segments": 16
  },
  "d-mys-t08-3": {
-  "hash": "c5ba9294b44b",
+  "spoken": "f39a1bbff81c",
   "segments": 13
  },
  "d-mys-t08-4": {
-  "hash": "d56658b9c7b5",
+  "spoken": "a372e4478d59",
   "segments": 14
  },
  "d-mys-t09-1": {
-  "hash": "763768b40284",
+  "spoken": "0cc7161a93bf",
   "segments": 16
  },
  "d-mys-t09-2": {
-  "hash": "deeb91278bea",
+  "spoken": "cecb5af7df04",
   "segments": 21
  },
  "d-mys-t09-3": {
-  "hash": "6d427c605164",
+  "spoken": "8c3eb34b149e",
   "segments": 17
  },
  "d-mys-t09-4": {
-  "hash": "d10a3aa6a205",
+  "spoken": "8b7d2c575092",
   "segments": 17
  },
  "d-mys-t10-3": {
-  "hash": "79a9fb4a59bc",
+  "spoken": "5a050fee3d84",
   "segments": 18
  },
  "d-mys-t10-4": {
-  "hash": "d3003310aafb",
+  "spoken": "6877123629d6",
   "segments": 18
  },
  "d-mys-t11-1": {
-  "hash": "bbc73c1e1e86",
+  "spoken": "5181fe8e4f8c",
   "segments": 20
  },
  "d-mys-t11-2": {
-  "hash": "010740f1341c",
+  "spoken": "c4b934f15205",
   "segments": 20
  },
  "d-mys-t11-3": {
-  "hash": "2664a5f1c92c",
+  "spoken": "77c0f3118d40",
   "segments": 18
  },
  "d-mys-t11-4": {
-  "hash": "c3ed597ed7cd",
+  "spoken": "73d502d7601f",
   "segments": 22
  },
  "d-mys-t12-1": {
-  "hash": "2366a2dab3c3",
+  "spoken": "9d6a9e74643d",
   "segments": 24
  },
  "d-mys-t12-2": {
-  "hash": "0ac95442f105",
+  "spoken": "dc07e0c2a51b",
   "segments": 23
  },
  "d-mys-t12-3": {
-  "hash": "afad519cdb71",
+  "spoken": "df9074cb10ec",
   "segments": 24
  },
  "d-mys-t12-4": {
-  "hash": "8e931a8c3eb8",
+  "spoken": "a259390f0df0",
   "segments": 23
  },
  "d-myt-01": {
-  "hash": "376ce5a13cd0",
+  "spoken": "4bce9cdeb88e",
   "segments": 6
  },
  "d-myt-02": {
-  "hash": "d5fc54a79e7d",
+  "spoken": "d9b0118cfbca",
   "segments": 4
  },
  "d-myt-03": {
-  "hash": "bf5cfd2b2cbb",
+  "spoken": "b033091faab5",
   "segments": 9
  },
  "d-myt-04": {
-  "hash": "bc48ef5bfe93",
+  "spoken": "ee374619511a",
   "segments": 11
  },
  "d-myt-05": {
-  "hash": "5e0e75b2fef8",
+  "spoken": "b0596d4e91be",
   "segments": 16
  },
  "d-myt-06": {
-  "hash": "b285b43a6a13",
+  "spoken": "10f41914b7f3",
   "segments": 18
  },
  "d-myt-t01-1": {
-  "hash": "13246c6528a3",
+  "spoken": "c5477683f1de",
   "segments": 6
  },
  "d-myt-t01-2": {
-  "hash": "5e666e6f293a",
+  "spoken": "050dec7b6a5f",
   "segments": 8
  },
  "d-myt-t01-3": {
-  "hash": "9ad741d8d2ed",
+  "spoken": "b4f932822d86",
   "segments": 6
  },
  "d-myt-t01-4": {
-  "hash": "6f9cce1afdcc",
+  "spoken": "450a2f12eb4e",
   "segments": 6
  },
  "d-myt-t02-3": {
-  "hash": "8e8f18adf78f",
+  "spoken": "ac25cc12a18a",
   "segments": 7
  },
  "d-myt-t02-4": {
-  "hash": "5035b6c06a14",
+  "spoken": "cfc5b9f94b47",
   "segments": 7
  },
  "d-myt-t03-1": {
-  "hash": "3c3b6d66ff6e",
+  "spoken": "ab9c7ef5b51a",
   "segments": 8
  },
  "d-myt-t03-2": {
-  "hash": "0da8c8a4008f",
+  "spoken": "8b3da27df315",
   "segments": 8
  },
  "d-myt-t03-3": {
-  "hash": "1d81c6ada189",
+  "spoken": "f9d914f0453c",
   "segments": 8
  },
  "d-myt-t03-4": {
-  "hash": "50732009d80a",
+  "spoken": "160db12191c5",
   "segments": 7
  },
  "d-myt-t04-1": {
-  "hash": "fd2bd90b2461",
+  "spoken": "1871ed435bce",
   "segments": 11
  },
  "d-myt-t04-2": {
-  "hash": "32152ce8bb4f",
+  "spoken": "18e35e0527db",
   "segments": 9
  },
  "d-myt-t04-3": {
-  "hash": "dc59e4e091fa",
+  "spoken": "d6fb4821d842",
   "segments": 9
  },
  "d-myt-t04-4": {
-  "hash": "09ce51201504",
+  "spoken": "164e4af7a04a",
   "segments": 10
  },
  "d-myt-t05-1": {
-  "hash": "66475d5356f7",
+  "spoken": "a660287b0cd3",
   "segments": 15
  },
  "d-myt-t05-2": {
-  "hash": "712c029d36e9",
+  "spoken": "c42234a3cc2d",
   "segments": 11
  },
  "d-myt-t05-3": {
-  "hash": "cff37c5d4787",
+  "spoken": "ecf52b8c0ae1",
   "segments": 11
  },
  "d-myt-t05-4": {
-  "hash": "44d29e3f458e",
+  "spoken": "23acf2a7f923",
   "segments": 10
  },
  "d-myt-t06-3": {
-  "hash": "85d31943cd8a",
+  "spoken": "39f282ffe383",
   "segments": 14
  },
  "d-myt-t06-4": {
-  "hash": "35239cf28bcf",
+  "spoken": "cf5c25789487",
   "segments": 13
  },
  "d-myt-t07-1": {
-  "hash": "cbd14195b91c",
+  "spoken": "750e4729d7e6",
   "segments": 12
  },
  "d-myt-t07-2": {
-  "hash": "b36846d8d1bf",
+  "spoken": "ce580441311c",
   "segments": 15
  },
  "d-myt-t07-3": {
-  "hash": "efb959aee0e5",
+  "spoken": "0ae35441d55d",
   "segments": 14
  },
  "d-myt-t07-4": {
-  "hash": "c51c9d8741ef",
+  "spoken": "1d196908ae78",
   "segments": 16
  },
  "d-myt-t08-1": {
-  "hash": "6efa12acb3f4",
+  "spoken": "eab5376cfb1c",
   "segments": 13
  },
  "d-myt-t08-2": {
-  "hash": "a4a24596e7e3",
+  "spoken": "917551d1fad6",
   "segments": 13
  },
  "d-myt-t08-3": {
-  "hash": "24cd2e74a5b9",
+  "spoken": "dffccb7643af",
   "segments": 15
  },
  "d-myt-t08-4": {
-  "hash": "d501b7ce135d",
+  "spoken": "05ba3c7fdc7e",
   "segments": 13
  },
  "d-myt-t09-1": {
-  "hash": "2bf4a580e443",
+  "spoken": "65eb0dbeaaf1",
   "segments": 15
  },
  "d-myt-t09-2": {
-  "hash": "f073ed0acc81",
+  "spoken": "c15fddf2da80",
   "segments": 18
  },
  "d-myt-t09-3": {
-  "hash": "b07537906a4c",
+  "spoken": "6124fc0f8ee9",
   "segments": 17
  },
  "d-myt-t09-4": {
-  "hash": "32a06cdfea59",
+  "spoken": "7dbc9056e144",
   "segments": 15
  },
  "d-myt-t10-3": {
-  "hash": "018d24ab1260",
+  "spoken": "bf8abed97594",
   "segments": 17
  },
  "d-myt-t10-4": {
-  "hash": "58e491fd46f2",
+  "spoken": "024c775b30eb",
   "segments": 17
  },
  "d-myt-t11-1": {
-  "hash": "8797d5d16496",
+  "spoken": "37f5cc73fbdd",
   "segments": 20
  },
  "d-myt-t11-2": {
-  "hash": "a971425a09cf",
+  "spoken": "76ccf62ffa36",
   "segments": 20
  },
  "d-myt-t11-3": {
-  "hash": "519766917ab2",
+  "spoken": "5ffc58b9fe54",
   "segments": 20
  },
  "d-myt-t11-4": {
-  "hash": "1876766a6e34",
+  "spoken": "1fb535cb91e4",
   "segments": 19
  },
  "d-myt-t12-1": {
-  "hash": "629e58280bc8",
+  "spoken": "bb0537b61116",
   "segments": 21
  },
  "d-myt-t12-2": {
-  "hash": "712b88078476",
+  "spoken": "321babc0f068",
   "segments": 21
  },
  "d-myt-t12-3": {
-  "hash": "c81314b59acf",
+  "spoken": "93226d045972",
   "segments": 21
  },
  "d-myt-t12-4": {
-  "hash": "b0d25ec59761",
+  "spoken": "cfd4902a0619",
   "segments": 25
  },
  "d-cui-01": {
-  "hash": "155f9f74967d",
+  "spoken": "385a8c221b66",
   "segments": 7
  },
  "d-cui-02": {
-  "hash": "db4c99d28352",
+  "spoken": "44cc3b6b115d",
   "segments": 7
  },
  "d-cui-03": {
-  "hash": "45fe4f65aec3",
+  "spoken": "64e90851da63",
   "segments": 10
  },
  "d-cui-04": {
-  "hash": "caf7bf7ae339",
+  "spoken": "ff85ac6da450",
   "segments": 10
  },
  "d-cui-05": {
-  "hash": "037afddee8e0",
+  "spoken": "9b4331f49fc7",
   "segments": 15
  },
  "d-cui-06": {
-  "hash": "5abf4b77304f",
+  "spoken": "55bb3dc8603b",
   "segments": 18
  },
  "d-cui-t01-1": {
-  "hash": "76ae62823574",
+  "spoken": "aaa1fb8cab77",
   "segments": 5
  },
  "d-cui-t01-2": {
-  "hash": "3d37203a7191",
+  "spoken": "f47a705d2534",
   "segments": 6
  },
  "d-cui-t01-3": {
-  "hash": "e734940252dc",
+  "spoken": "527c970269e8",
   "segments": 6
  },
  "d-cui-t01-4": {
-  "hash": "5a23661b7b69",
+  "spoken": "fe4c27f96e4d",
   "segments": 8
  },
  "d-cui-t02-3": {
-  "hash": "a4e9a7d3379f",
+  "spoken": "ff032c68495d",
   "segments": 8
  },
  "d-cui-t02-4": {
-  "hash": "bf8cb2ee5fdb",
+  "spoken": "250971bb7cf9",
   "segments": 8
  },
  "d-cui-t03-1": {
-  "hash": "c716c49172aa",
+  "spoken": "6f42c4fbea05",
   "segments": 11
  },
  "d-cui-t03-2": {
-  "hash": "89e5efd9241b",
+  "spoken": "6d2a9fae7257",
   "segments": 8
  },
  "d-cui-t03-3": {
-  "hash": "eb06a8fa285b",
+  "spoken": "3f87d858af99",
   "segments": 8
  },
  "d-cui-t03-4": {
-  "hash": "cbc332f587b2",
+  "spoken": "9fde69bd9c4e",
   "segments": 9
  },
  "d-cui-t04-1": {
-  "hash": "6d06c2e45fcf",
+  "spoken": "73f2fbec4f6e",
   "segments": 10
  },
  "d-cui-t04-2": {
-  "hash": "5b7f6e9e12cb",
+  "spoken": "55e5c08307f3",
   "segments": 8
  },
  "d-cui-t04-3": {
-  "hash": "46aad7e7a9b6",
+  "spoken": "c26581907246",
   "segments": 9
  },
  "d-cui-t04-4": {
-  "hash": "0c12b5c269d4",
+  "spoken": "d1c4ea07f7ee",
   "segments": 10
  },
  "d-cui-t05-1": {
-  "hash": "d33c8ce5233c",
+  "spoken": "09427dd80fea",
   "segments": 11
  },
  "d-cui-t05-2": {
-  "hash": "34b04454e579",
+  "spoken": "48d848e9c7b4",
   "segments": 13
  },
  "d-cui-t05-3": {
-  "hash": "b4fb8a34e822",
+  "spoken": "c09cfcee42dd",
   "segments": 11
  },
  "d-cui-t05-4": {
-  "hash": "ce8cf65143a1",
+  "spoken": "7a613f6086d8",
   "segments": 10
  },
  "d-cui-t06-3": {
-  "hash": "4de197600d46",
+  "spoken": "a1adeb257ebb",
   "segments": 14
  },
  "d-cui-t06-4": {
-  "hash": "565551d1a3dd",
+  "spoken": "800f8cc92744",
   "segments": 14
  },
  "d-cui-t07-1": {
-  "hash": "3248196ac34a",
+  "spoken": "75929d14d105",
   "segments": 14
  },
  "d-cui-t07-2": {
-  "hash": "185071f289d3",
+  "spoken": "ba8b2540b638",
   "segments": 14
  },
  "d-cui-t07-3": {
-  "hash": "1e079ddb523e",
+  "spoken": "a620d5ddc9e1",
   "segments": 14
  },
  "d-cui-t07-4": {
-  "hash": "d49de4496fb7",
+  "spoken": "31b28787e377",
   "segments": 13
  },
  "d-cui-t08-1": {
-  "hash": "c6a0963fffff",
+  "spoken": "db6fd17f8689",
   "segments": 14
  },
  "d-cui-t08-2": {
-  "hash": "ef31e2883cae",
+  "spoken": "97eae666f46c",
   "segments": 15
  },
  "d-cui-t08-3": {
-  "hash": "b29b5f597c08",
+  "spoken": "550896d57b77",
   "segments": 17
  },
  "d-cui-t08-4": {
-  "hash": "b92c5c4eab51",
+  "spoken": "69b1bd83a59e",
   "segments": 17
  },
  "d-cui-t09-1": {
-  "hash": "d383c429979f",
+  "spoken": "843dd4f861ee",
   "segments": 16
  },
  "d-cui-t09-2": {
-  "hash": "b3704feca3ea",
+  "spoken": "b91fab37211f",
   "segments": 13
  },
  "d-cui-t09-3": {
-  "hash": "e9e4b5c21c66",
+  "spoken": "3344f7079674",
   "segments": 17
  },
  "d-cui-t09-4": {
-  "hash": "2d5e38991f81",
+  "spoken": "a4ed49204e9b",
   "segments": 15
  },
  "d-cui-t10-3": {
-  "hash": "efc73aaab606",
+  "spoken": "d114da7a92e8",
   "segments": 14
  },
  "d-cui-t10-4": {
-  "hash": "b5f3890ce761",
+  "spoken": "6c90473dba3d",
   "segments": 16
  },
  "d-cui-t11-1": {
-  "hash": "91abbcdabf0a",
+  "spoken": "05a0191c2109",
   "segments": 18
  },
  "d-cui-t11-2": {
-  "hash": "e72285d62b7c",
+  "spoken": "c8ca3a8860a8",
   "segments": 20
  },
  "d-cui-t11-3": {
-  "hash": "63605d4b1d9b",
+  "spoken": "74322a1e584f",
   "segments": 17
  },
  "d-cui-t11-4": {
-  "hash": "5804ea16236b",
+  "spoken": "847048a9bc3f",
   "segments": 18
  },
  "d-cui-t12-1": {
-  "hash": "15fc4b184722",
+  "spoken": "d31419770839",
   "segments": 24
  },
  "d-cui-t12-2": {
-  "hash": "af8c614a9ee5",
+  "spoken": "d8ecd402913f",
   "segments": 21
  },
  "d-cui-t12-3": {
-  "hash": "4a964d87deac",
+  "spoken": "bc81e5608adc",
   "segments": 20
  },
  "d-cui-t12-4": {
-  "hash": "122b172a560b",
+  "spoken": "e896197761cc",
   "segments": 20
  },
  "d-voy-01": {
-  "hash": "059edefaa7a3",
+  "spoken": "7adac22a08af",
   "segments": 9
  },
  "d-voy-02": {
-  "hash": "4e48d335425f",
+  "spoken": "6cc025b9c8fd",
   "segments": 6
  },
  "d-voy-03": {
-  "hash": "2122d98e3cc1",
+  "spoken": "18ec2fe006cb",
   "segments": 13
  },
  "d-voy-04": {
-  "hash": "517339ed6496",
+  "spoken": "654f5ee21913",
   "segments": 12
  },
  "d-voy-05": {
-  "hash": "8ab4a428a1d5",
+  "spoken": "1004c17b672f",
   "segments": 16
  },
  "d-voy-06": {
-  "hash": "187cd96e0b91",
+  "spoken": "92179e7a8f3b",
   "segments": 18
  },
  "d-voy-t01-1": {
-  "hash": "05243e347fa9",
+  "spoken": "18dfeba0b629",
   "segments": 5
  },
  "d-voy-t01-2": {
-  "hash": "d8ebe2658391",
+  "spoken": "edf37622c6a0",
   "segments": 6
  },
  "d-voy-t01-3": {
-  "hash": "203217dcda9a",
+  "spoken": "71dab9431efc",
   "segments": 5
  },
  "d-voy-t01-4": {
-  "hash": "38ba64546e52",
+  "spoken": "34959b0eab3a",
   "segments": 6
  },
  "d-voy-t02-3": {
-  "hash": "f460097806d3",
+  "spoken": "e5bfb521ff40",
   "segments": 7
  },
  "d-voy-t02-4": {
-  "hash": "92be2e0cd498",
+  "spoken": "b9f30c9c2a35",
   "segments": 8
  },
  "d-voy-t03-1": {
-  "hash": "752ec78a2992",
+  "spoken": "97a16b5e2383",
   "segments": 10
  },
  "d-voy-t03-2": {
-  "hash": "fba28d9b23be",
+  "spoken": "3f14dda9348b",
   "segments": 9
  },
  "d-voy-t03-3": {
-  "hash": "5095b4c24d39",
+  "spoken": "c41836884070",
   "segments": 8
  },
  "d-voy-t03-4": {
-  "hash": "0b45ab0e112a",
+  "spoken": "4dc0246cdbe1",
   "segments": 9
  },
  "d-voy-t04-1": {
-  "hash": "79faedc9e441",
+  "spoken": "380cc6e29044",
   "segments": 9
  },
  "d-voy-t04-2": {
-  "hash": "48cf4f00da6b",
+  "spoken": "26bbaf662a3c",
   "segments": 8
  },
  "d-voy-t04-3": {
-  "hash": "9843b6e42e4c",
+  "spoken": "cadc6a523a8b",
   "segments": 11
  },
  "d-voy-t04-4": {
-  "hash": "5fedfe48ca87",
+  "spoken": "0a05ba221303",
   "segments": 12
  },
  "d-voy-t05-1": {
-  "hash": "0a72be869703",
+  "spoken": "813d9201904f",
   "segments": 10
  },
  "d-voy-t05-2": {
-  "hash": "3e136fdf03d6",
+  "spoken": "d1d3da46f5f8",
   "segments": 12
  },
  "d-voy-t05-3": {
-  "hash": "d1fb3fda9f2e",
+  "spoken": "18611e959914",
   "segments": 10
  },
  "d-voy-t05-4": {
-  "hash": "c7493ff25e73",
+  "spoken": "d88f9aaba7f7",
   "segments": 11
  },
  "d-voy-t06-3": {
-  "hash": "457c520a658a",
+  "spoken": "3b1145962c0b",
   "segments": 12
  },
  "d-voy-t06-4": {
-  "hash": "d45530e4fe4f",
+  "spoken": "01c5f35deadf",
   "segments": 12
  },
  "d-voy-t07-1": {
-  "hash": "93be51da5f8f",
+  "spoken": "3a6dd33e890d",
   "segments": 14
  },
  "d-voy-t07-2": {
-  "hash": "a6aca8c24493",
+  "spoken": "360373e0ae22",
   "segments": 12
  },
  "d-voy-t07-3": {
-  "hash": "0c948a5e17e8",
+  "spoken": "6b0edd935ae5",
   "segments": 12
  },
  "d-voy-t07-4": {
-  "hash": "96932b177570",
+  "spoken": "726cc00d2c37",
   "segments": 14
  },
  "d-voy-t08-1": {
-  "hash": "52be8de24ab1",
+  "spoken": "0b3ab49957b8",
   "segments": 13
  },
  "d-voy-t08-2": {
-  "hash": "87da1cf52446",
+  "spoken": "b58d04bbdf53",
   "segments": 13
  },
  "d-voy-t08-3": {
-  "hash": "6f99cfb4b27c",
+  "spoken": "1f00f2bdc9db",
   "segments": 14
  },
  "d-voy-t08-4": {
-  "hash": "5ec830b380de",
+  "spoken": "54ae371197f8",
   "segments": 14
  },
  "d-voy-t09-1": {
-  "hash": "8dcc30ca2d64",
+  "spoken": "048483c50259",
   "segments": 16
  },
  "d-voy-t09-2": {
-  "hash": "b87bf3a46d72",
+  "spoken": "d8b79c87027d",
   "segments": 17
  },
  "d-voy-t09-3": {
-  "hash": "f4337a2da88e",
+  "spoken": "cb6f5bc1a3ef",
   "segments": 16
  },
  "d-voy-t09-4": {
-  "hash": "aa265d3c9f82",
+  "spoken": "ff7b41275d0f",
   "segments": 18
  },
  "d-voy-t10-3": {
-  "hash": "f782b315e81a",
+  "spoken": "a45cdd73f003",
   "segments": 16
  },
  "d-voy-t10-4": {
-  "hash": "615d8128d312",
+  "spoken": "2d999f0f4709",
   "segments": 20
  },
  "d-voy-t11-1": {
-  "hash": "66fc1a6b0504",
+  "spoken": "3ff8ff0ff4ff",
   "segments": 17
  },
  "d-voy-t11-2": {
-  "hash": "a1b9ee41c1c8",
+  "spoken": "7e220597869b",
   "segments": 17
  },
  "d-voy-t11-3": {
-  "hash": "66ec83c2cfe9",
+  "spoken": "def9ea978af6",
   "segments": 15
  },
  "d-voy-t11-4": {
-  "hash": "a25265153253",
+  "spoken": "bce3f3de0d4c",
   "segments": 18
  },
  "d-voy-t12-1": {
-  "hash": "a90e041ab49c",
+  "spoken": "65013e338539",
   "segments": 20
  },
  "d-voy-t12-2": {
-  "hash": "344359352c8b",
+  "spoken": "2590a6dabbc5",
   "segments": 21
  },
  "d-voy-t12-3": {
-  "hash": "6726fa468e66",
+  "spoken": "ae7281f336dd",
   "segments": 23
  },
  "d-voy-t12-4": {
-  "hash": "4bda3d874fda",
+  "spoken": "83393c6600b3",
   "segments": 24
  },
  "d-inv-01": {
-  "hash": "610ad34bd3c4",
+  "spoken": "629c7dec57d6",
   "segments": 6
  },
  "d-inv-02": {
-  "hash": "6f81351905c8",
+  "spoken": "a2884313e92a",
   "segments": 6
  },
  "d-inv-03": {
-  "hash": "da251d951e9e",
+  "spoken": "7ad024a982a0",
   "segments": 12
  },
  "d-inv-04": {
-  "hash": "4f9b735deb42",
+  "spoken": "09835c5c4127",
   "segments": 8
  },
  "d-inv-05": {
-  "hash": "4dd9c7e2422e",
+  "spoken": "85bb5365f067",
   "segments": 18
  },
  "d-inv-06": {
-  "hash": "05127279c9c0",
+  "spoken": "2f33c0037410",
   "segments": 17
  },
  "d-inv-t01-1": {
-  "hash": "df1e4887d9e7",
+  "spoken": "c84846362e01",
   "segments": 6
  },
  "d-inv-t01-2": {
-  "hash": "7e1f648fbc89",
+  "spoken": "09a255f23f65",
   "segments": 6
  },
  "d-inv-t01-3": {
-  "hash": "c4c046642b7d",
+  "spoken": "c01216850e23",
   "segments": 5
  },
  "d-inv-t01-4": {
-  "hash": "797a0d57fd4b",
+  "spoken": "9086e870e45a",
   "segments": 6
  },
  "d-inv-t02-3": {
-  "hash": "8f4bc55b0b1f",
+  "spoken": "fb9357b4d7f6",
   "segments": 7
  },
  "d-inv-t02-4": {
-  "hash": "88c377f6e00e",
+  "spoken": "71635386a8fd",
   "segments": 9
  },
  "d-inv-t03-1": {
-  "hash": "30497efc78f3",
+  "spoken": "7c57b24ef7eb",
   "segments": 9
  },
  "d-inv-t03-2": {
-  "hash": "cb3b1aeba756",
+  "spoken": "bc4dbc647ce7",
   "segments": 8
  },
  "d-inv-t03-3": {
-  "hash": "3ab9fa5ccf5c",
+  "spoken": "1f69c7322287",
   "segments": 11
  },
  "d-inv-t03-4": {
-  "hash": "db7dd93fdc84",
+  "spoken": "a134bb0a6b85",
   "segments": 9
  },
  "d-inv-t04-1": {
-  "hash": "05e70b5c9e59",
+  "spoken": "1125a117d98a",
   "segments": 9
  },
  "d-inv-t04-2": {
-  "hash": "d29c72ecfe65",
+  "spoken": "f940633d7ba9",
   "segments": 9
  },
  "d-inv-t04-3": {
-  "hash": "2826a31c13d3",
+  "spoken": "33709de575ea",
   "segments": 11
  },
  "d-inv-t04-4": {
-  "hash": "3ccc2e256dff",
+  "spoken": "51056a02ae04",
   "segments": 10
  },
  "d-inv-t05-1": {
-  "hash": "ebd9c0bb5a17",
+  "spoken": "85e54603c13b",
   "segments": 10
  },
  "d-inv-t05-2": {
-  "hash": "e72d8ef29305",
+  "spoken": "5d99c2308427",
   "segments": 12
  },
  "d-inv-t05-3": {
-  "hash": "8e5a42ec664d",
+  "spoken": "4d39762c287a",
   "segments": 11
  },
  "d-inv-t05-4": {
-  "hash": "1bdd257556e4",
+  "spoken": "86da76675792",
   "segments": 10
  },
  "d-inv-t06-3": {
-  "hash": "f183ac2746cd",
+  "spoken": "75ea5721642d",
   "segments": 13
  },
  "d-inv-t06-4": {
-  "hash": "5494deddb630",
+  "spoken": "cdb297e1ce4b",
   "segments": 15
  },
  "d-inv-t07-1": {
-  "hash": "ae27447883a0",
+  "spoken": "28fb16259b87",
   "segments": 16
  },
  "d-inv-t07-2": {
-  "hash": "359c9618195c",
+  "spoken": "988adee4623c",
   "segments": 14
  },
  "d-inv-t07-3": {
-  "hash": "3069c8c3545a",
+  "spoken": "ce0aa9645ad9",
   "segments": 14
  },
  "d-inv-t07-4": {
-  "hash": "975824277288",
+  "spoken": "e614c3ac5c89",
   "segments": 16
  },
  "d-inv-t08-1": {
-  "hash": "460d9a0abe0e",
+  "spoken": "ba1a4d999d01",
   "segments": 11
  },
  "d-inv-t08-2": {
-  "hash": "b34b1a10c0e6",
+  "spoken": "4782d90b9697",
   "segments": 12
  },
  "d-inv-t08-3": {
-  "hash": "28786f74a4d0",
+  "spoken": "3278fefaecf6",
   "segments": 13
  },
  "d-inv-t08-4": {
-  "hash": "fac7558d0dfc",
+  "spoken": "47ac2cab8e6b",
   "segments": 13
  },
  "d-inv-t09-1": {
-  "hash": "a89fd88de7da",
+  "spoken": "c72db23b1c2b",
   "segments": 16
  },
  "d-inv-t09-2": {
-  "hash": "7c02c17e295d",
+  "spoken": "614e85982b95",
   "segments": 14
  },
  "d-inv-t09-3": {
-  "hash": "62607a87f99e",
+  "spoken": "46ce565209e2",
   "segments": 14
  },
  "d-inv-t09-4": {
-  "hash": "2ce56a09761d",
+  "spoken": "1a3f9ee00ee7",
   "segments": 15
  },
  "d-inv-t10-3": {
-  "hash": "6fbe13d51914",
+  "spoken": "4356fc451cb8",
   "segments": 18
  },
  "d-inv-t10-4": {
-  "hash": "5380d6860dc2",
+  "spoken": "01f07f63684d",
   "segments": 22
  },
  "d-inv-t11-1": {
-  "hash": "739216a84ba2",
+  "spoken": "c7a3640ba7a4",
   "segments": 21
  },
  "d-inv-t11-2": {
-  "hash": "0708d0d21a54",
+  "spoken": "57d53993abb4",
   "segments": 20
  },
  "d-inv-t11-3": {
-  "hash": "2d61e75a1455",
+  "spoken": "0daf5c130a74",
   "segments": 19
  },
  "d-inv-t11-4": {
-  "hash": "cf537045f5b1",
+  "spoken": "e4d73091f6d8",
   "segments": 18
  },
  "d-inv-t12-1": {
-  "hash": "c1dc1af8f837",
+  "spoken": "a6c6a5abc785",
   "segments": 20
  },
  "d-inv-t12-2": {
-  "hash": "2edad87455e1",
+  "spoken": "adf8ca374bc2",
   "segments": 19
  },
  "d-inv-t12-3": {
-  "hash": "43e77a5f5ac4",
+  "spoken": "e2b9fbc214b1",
   "segments": 21
  },
  "d-inv-t12-4": {
-  "hash": "04d486c953b1",
+  "spoken": "9032aaafd58b",
   "segments": 22
  },
  "d-his-01": {
-  "hash": "78a20123d785",
+  "spoken": "c7e8b3f2a86b",
   "segments": 7
  },
  "d-his-02": {
-  "hash": "8be9f36dfbe6",
+  "spoken": "c68a54c23acd",
   "segments": 7
  },
  "d-his-03": {
-  "hash": "1615dba93126",
+  "spoken": "161d8681c312",
   "segments": 13
  },
  "d-his-04": {
-  "hash": "1faf8bd3307c",
+  "spoken": "416392f7017f",
   "segments": 8
  },
  "d-his-05": {
-  "hash": "74c91a927a15",
+  "spoken": "3185ff4c6e53",
   "segments": 15
  },
  "d-his-06": {
-  "hash": "62c1c7d8d7be",
+  "spoken": "1b43a9938531",
   "segments": 17
  },
  "d-his-t01-1": {
-  "hash": "6af622e493a4",
+  "spoken": "aa8fbd14f36d",
   "segments": 6
  },
  "d-his-t01-2": {
-  "hash": "b178490d09be",
+  "spoken": "c12d45a0a184",
   "segments": 6
  },
  "d-his-t01-3": {
-  "hash": "fdf8a9c7cbcc",
+  "spoken": "f4f7cc17b666",
   "segments": 6
  },
  "d-his-t01-4": {
-  "hash": "49d93563a875",
+  "spoken": "150793818ede",
   "segments": 6
  },
  "d-his-t02-3": {
-  "hash": "23b954bb3469",
+  "spoken": "5dbd4b7ed9d7",
   "segments": 7
  },
  "d-his-t02-4": {
-  "hash": "3b975fc89644",
+  "spoken": "f2b7bd9039b8",
   "segments": 9
  },
  "d-his-t03-1": {
-  "hash": "a8abd761877a",
+  "spoken": "d880bd78104b",
   "segments": 8
  },
  "d-his-t03-2": {
-  "hash": "bd782adabbc6",
+  "spoken": "90cf44a283f6",
   "segments": 7
  },
  "d-his-t03-3": {
-  "hash": "96385cdac362",
+  "spoken": "b40282240339",
   "segments": 9
  },
  "d-his-t03-4": {
-  "hash": "1d873c9aa511",
+  "spoken": "3ea90ace9f61",
   "segments": 10
  },
  "d-his-t04-1": {
-  "hash": "3865b2adb3da",
+  "spoken": "bea12fb2a41d",
   "segments": 10
  },
  "d-his-t04-2": {
-  "hash": "59718dcbf7b6",
+  "spoken": "c92105e0c099",
   "segments": 8
  },
  "d-his-t04-3": {
-  "hash": "b61a669cb54d",
+  "spoken": "3af35a4b85c4",
   "segments": 12
  },
  "d-his-t04-4": {
-  "hash": "953fe57aac95",
+  "spoken": "a6708e635847",
   "segments": 9
  },
  "d-his-t05-1": {
-  "hash": "a1d11727da3a",
+  "spoken": "aef3ccd37fa3",
   "segments": 10
  },
  "d-his-t05-2": {
-  "hash": "f5a19e80a289",
+  "spoken": "f44cd5d2e0e1",
   "segments": 11
  },
  "d-his-t05-3": {
-  "hash": "43cc14b05ddc",
+  "spoken": "958f6b24fee8",
   "segments": 12
  },
  "d-his-t05-4": {
-  "hash": "3be40ac97da9",
+  "spoken": "f8f687ca9bd9",
   "segments": 13
  },
  "d-his-t06-3": {
-  "hash": "cea6e745e864",
+  "spoken": "a746daa44d3d",
   "segments": 12
  },
  "d-his-t06-4": {
-  "hash": "4fe1bba8c3f9",
+  "spoken": "7e980f33f3cc",
   "segments": 13
  },
  "d-his-t07-1": {
-  "hash": "aa441150831c",
+  "spoken": "7fc9339e0195",
   "segments": 16
  },
  "d-his-t07-2": {
-  "hash": "6d51ef23a1ba",
+  "spoken": "c63a5b1d01f2",
   "segments": 12
  },
  "d-his-t07-3": {
-  "hash": "5f66a4c1af12",
+  "spoken": "78af1a6a179c",
   "segments": 14
  },
  "d-his-t07-4": {
-  "hash": "d091b5f76e31",
+  "spoken": "340f93d47c5c",
   "segments": 14
  },
  "d-his-t08-1": {
-  "hash": "bcd90730e780",
+  "spoken": "7cc07040547e",
   "segments": 15
  },
  "d-his-t08-2": {
-  "hash": "b515514631f2",
+  "spoken": "fd21a9f54d54",
   "segments": 14
  },
  "d-his-t08-3": {
-  "hash": "108f3c64d848",
+  "spoken": "8e11b5f1de39",
   "segments": 15
  },
  "d-his-t08-4": {
-  "hash": "4935527f1b21",
+  "spoken": "b270b9fe757e",
   "segments": 17
  },
  "d-his-t09-1": {
-  "hash": "40d8534c0e44",
+  "spoken": "1958d2426ca2",
   "segments": 15
  },
  "d-his-t09-2": {
-  "hash": "a2bd08836be4",
+  "spoken": "a3786fb271bc",
   "segments": 15
  },
  "d-his-t09-3": {
-  "hash": "402c1b85fd28",
+  "spoken": "5a0ded3735c4",
   "segments": 15
  },
  "d-his-t09-4": {
-  "hash": "2f9adcfd6e40",
+  "spoken": "8b6d10e46c4b",
   "segments": 15
  },
  "d-his-t10-3": {
-  "hash": "0b4fcc7eabd2",
+  "spoken": "76b0de4d0a16",
   "segments": 15
  },
  "d-his-t10-4": {
-  "hash": "55d6f3da1819",
+  "spoken": "be62f317bc23",
   "segments": 20
  },
  "d-his-t11-1": {
-  "hash": "564380f9060d",
+  "spoken": "2fb6fd2ac53c",
   "segments": 21
  },
  "d-his-t11-2": {
-  "hash": "d8ccdf70e550",
+  "spoken": "b48a0a878fe7",
   "segments": 20
  },
  "d-his-t11-3": {
-  "hash": "7322d2148eba",
+  "spoken": "79c71e0fbbb6",
   "segments": 18
  },
  "d-his-t11-4": {
-  "hash": "3cc773e4207a",
+  "spoken": "822608f069a4",
   "segments": 20
  },
  "d-his-t12-1": {
-  "hash": "4f50b464af18",
+  "spoken": "b5ae2457bfd1",
   "segments": 19
  },
  "d-his-t12-2": {
-  "hash": "9eae32bc1764",
+  "spoken": "992591a6952c",
   "segments": 21
  },
  "d-his-t12-3": {
-  "hash": "5bae9349efa2",
+  "spoken": "bcf3258f1a85",
   "segments": 20
  },
  "d-his-t12-4": {
-  "hash": "ec4ce36a7f75",
+  "spoken": "581066490075",
   "segments": 23
  }
 }

@@ -14,10 +14,9 @@ LettresBank.auteur('fenelon', {
     ['Traité de l\'éducation des filles', '1687'],
     ['Explication des maximes des saints sur la vie intérieure', '1697'],
     ['Les Aventures de Télémaque', '1699', 'telemaque'],
-    ['Fables composées pour l\'éducation du duc de Bourgogne', '1700'],
     ['Dialogues des morts', '1712'],
     ['Démonstration de l\'existence de Dieu', '1712'],
-    ['Lettre sur les occupations de l\'Académie', '1714'],
+    ['Lettre sur les occupations de l\'Académie', '1716'],
     ['Dialogues sur l\'éloquence', '1718'],
     ['Examen de la conscience d\'un roi', '1734']
   ]

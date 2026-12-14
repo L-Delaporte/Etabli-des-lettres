@@ -50,8 +50,8 @@ LettresBank.fiche('mabinogion', {
     ]
   },
   quiz: [
-    { q: 'De quel pays viennent les Mabinogion ?', choix: ['le pays de Galles', 'l\'Irlande', 'l\'Écosse', 'la Bretagne'], ok: 0 },
-    { q: 'Quel roi célèbre paraît dans plusieurs récits ?', choix: ['Arthur', 'Charlemagne', 'Alexandre', 'Salomon'], ok: 0 },
+    { q: 'Pendant combien de temps Pwyll prend-il la place d\'Arawn ?', choix: ['un an', 'un mois', 'sept jours', 'sept ans'], ok: 0 },
+    { q: 'Avec quoi Math et Gwydion façonnent-ils une épouse pour Lleu ?', choix: ['des fleurs', 'de l\'argile', 'de la neige', 'de l\'écume de mer'], ok: 0 },
     { q: 'De quel royaume Pwyll est-il le prince ?', choix: ['Dyfed', 'Gwynedd', 'Powys', 'Cornouailles'], ok: 0 }
   ],
   carte: { nom: 'Les conteurs gallois', dates: 'XIe-XIIIe siècle', fait: 'Leurs récits nous sont parvenus grâce à deux manuscrits du Moyen Âge : le Livre blanc de Rhydderch et le Livre rouge de Hergest.' }

@@ -104,13 +104,13 @@
     R('a10-voy-310', 3, T, 'Lucie et Chloé, vous vous êtes bien', 'équiper', 'équipées', 'pour la randonnée.', '« Vous », ce sont Lucie et Chloé, féminin pluriel : le participe de « s\'équiper » prend -es.'),
 
     // Palier 4 : saisie, pièges (complément après le verbe, « se » qui veut dire « à soi », « que » placé avant)
-    R('a10-voy-401', 4, T, 'Avant le pique-nique, Léa s\'est', 'laver', 'lavé', 'les mains au bord du ruisseau.', 'Léa a lavé quoi ? « les mains », placé après le verbe : le participe ne s\'accorde pas, lavé.'),
+    R('a10-voy-401', 4, T, 'Avant le pique-nique, Léa s\'est', 'laver', 'lavé', 'les mains au bord du ruisseau.', 'Léa a lavé quoi ? « les mains », placées après le verbe : le participe ne s\'accorde pas, lavé.'),
     R('a10-voy-402', 4, T, 'Au téléphone, les deux amies se sont', 'parler', 'parlé', 'de leur voyage en Grèce.', 'On parle À quelqu\'un : « se » veut dire « l\'une à l\'autre ». Il n\'y a rien à accorder : parlé.'),
     R('a10-voy-403', 4, T, 'Sur le sentier, les randonneuses se sont', 'sourire', 'souri', 'en se croisant.', 'On sourit À quelqu\'un : « se » veut dire « l\'une à l\'autre ». Le participe ne s\'accorde pas : souri.'),
     R('a10-voy-404', 4, T, 'Tout l\'été, Nina et sa correspondante se sont', 'écrire', 'écrit', 'chaque semaine.', 'On écrit À quelqu\'un : « se » veut dire « l\'une à l\'autre ». Le participe ne s\'accorde pas : écrit.'),
     R('a10-voy-405', 4, T, 'À Marrakech, ma sœur s\'est', 'acheter', 'acheté', 'un joli foulard.', 'Ma sœur a acheté quoi ? « un joli foulard », placé après le verbe : le participe ne s\'accorde pas.'),
     R('a10-voy-406', 4, T, 'Les cartes postales qu\'elles se sont', 'envoyer', 'envoyées', 'sont arrivées en une semaine.', 'Elles ont envoyé quoi ? « que », mis pour « les cartes postales », placé avant : on accorde, envoyées.'),
-    R('a10-voy-407', 4, T, 'Sur le pont du bateau, les deux capitaines se sont', 'serrer', 'serré', 'la main.', 'Ils ont serré quoi ? « la main », placé après le verbe : le participe ne s\'accorde pas, serré.'),
+    R('a10-voy-407', 4, T, 'Sur le pont du bateau, les deux capitaines se sont', 'serrer', 'serré', 'la main.', 'Ils ont serré quoi ? « la main », placée après le verbe : le participe ne s\'accorde pas, serré.'),
     R('a10-voy-408', 4, T, 'Toute la matinée, les trains se sont', 'succéder', 'succédé', 'sur la voie principale.', 'On succède À quelqu\'un : « se » veut dire « l\'un à l\'autre ». Le participe ne s\'accorde pas : succédé.'),
     R('a10-voy-409', 4, T, 'Les deux voyageuses se sont', 'demander', 'demandé', 'quel train prendre pour Milan.', 'On demande À quelqu\'un : « se » veut dire « l\'une à l\'autre ». Le participe ne s\'accorde pas : demandé.'),
     R('a10-voy-410', 4, T, 'Pour Noël, mes tantes se sont', 'offrir', 'offert', 'un voyage à Montréal.', 'Mes tantes ont offert quoi ? « un voyage », placé après le verbe : le participe ne s\'accorde pas.')
@@ -143,13 +143,13 @@
 
     // Palier 3 : saisie, verbe ou petit mot invariable + nom
     K('a11-voy-301', 3, T, 'À New York, les', 'gratte-ciel', 'gratte-ciel', 'brillent toute la nuit.', '« Gratte » est un verbe et il n\'y a qu\'un ciel : rien ne change. Depuis 1990, on admet aussi gratte-ciels.', { variants: ['gratte-ciels'] }),
-    K('a11-voy-302', 3, T, 'Au souk de Marrakech, nous avons acheté deux', 'porte-monnaie', 'porte-monnaie', 'en cuir.', '« Porte » est un verbe et « monnaie » reste au singulier : des porte-monnaie. Depuis 1990, porte-monnaies aussi.', { variants: ['porte-monnaies'] }),
-    K('a11-voy-303', 3, T, 'Dans la gare, des', 'haut-parleur', 'haut-parleurs', 'annoncent le départ du train.', '« Haut » veut dire ici « fort » et ne change pas ; seul le nom « parleur » prend un s, des haut-parleurs.'),
+    K('a11-voy-302', 3, T, 'Au souk de Marrakech, nous avons acheté deux', 'porte-monnaie', 'porte-monnaie', 'en cuir.', '« Porte » est un verbe et « monnaie » reste au singulier : des porte-monnaie. Depuis 1990, porte-monnaies aussi.', { variants: ['porte-monnaies', 'portemonnaies'] }),
+    K('a11-voy-303', 3, T, 'Dans la gare, des', 'haut-parleur', 'haut-parleurs', 'annoncent le départ du train.', '« Haut » veut dire ici « fort » et ne change pas ; seul le nom « parleur » prend un s, des haut-parleurs.', { variants: ['hautparleurs'] }),
     K('a11-voy-304', 3, T, 'Nous avons passé deux', 'après-midi', 'après-midi', 'à la plage de Biarritz.', '« Après » est un petit mot invariable : des après-midi. Depuis 1990, on peut aussi écrire des après-midis.', { variants: ['après-midis'] }),
     K('a11-voy-305', 3, T, 'Les', 'garde-fou', 'garde-fous', 'du belvédère protègent les promeneurs.', '« Garde » est ici un verbe et ne change pas ; seul « fou » prend un s, des garde-fous.'),
     K('a11-voy-306', 3, T, 'Dans les sacs de camping, on glisse des', 'ouvre-boîte', 'ouvre-boîtes', 'et des gourdes.', '« Ouvre » est un verbe et ne change pas ; seul le nom « boîte » prend un s, des ouvre-boîtes.'),
     K('a11-voy-307', 3, T, 'Les vacanciers achètent des', 'porte-bonheur', 'porte-bonheur', 'en forme de trèfle.', '« Porte » est un verbe et « bonheur » reste au singulier : des porte-bonheur. Depuis 1990, porte-bonheurs aussi.', { variants: ['porte-bonheurs'] }),
-    K('a11-voy-308', 3, T, 'Dans les vieux chalets, les', 'garde-manger', 'garde-manger', 'gardent le fromage au frais.', '« Garde » est un verbe, « manger » aussi : rien ne change. Depuis 1990, on admet aussi des garde-mangers.', { variants: ['garde-mangers'] }),
+    K('a11-voy-308', 3, T, 'Dans les vieux chalets, les', 'garde-manger', 'garde-manger', 'gardent le fromage au frais.', '« Garde » vient du verbe « garder », et « le manger » (la nourriture) ne change pas : des garde-manger. Depuis 1990, on admet aussi des garde-mangers.', { variants: ['garde-mangers'] }),
     K('a11-voy-309', 3, T, 'Au col du Galibier, les', 'pare-brise', 'pare-brise', 'des voitures sont couverts de neige.', '« Pare » est un verbe et « brise » reste au singulier : des pare-brise. Depuis 1990, on admet aussi pare-brises.', { variants: ['pare-brises'] }),
     K('a11-voy-310', 3, T, 'Aux îles Canaries, des', 'sous-marin', 'sous-marins', 'emmènent les touristes voir les poissons.', '« Sous » est un petit mot qui ne change jamais ; seul « marin » prend un s, des sous-marins.'),
 
@@ -172,7 +172,7 @@
     A12('a12-voy-102', 1, T, 'Les plages', 'blanc', 'blanches', 'des Seychelles attirent de nombreux plongeurs.', 'L\'adjectif parle de « les plages », féminin pluriel : blanc devient blanche, puis prend un s.', ['blanc', 'blancs', 'blanche']),
     V12('a12-voy-103', 1, T, 'Les voyageurs', 'attendre', 'attendent', 'le train de huit heures sur le quai.', 'Le sujet « les voyageurs » est au pluriel : au présent, le verbe prend -ent, ils attendent.', ['attend', 'attends', 'attendre']),
     E12('a12-voy-104', 1, T, 'Les skieuses sont', 'arriver', 'arrivées', 'au chalet en fin de journée.', 'Avec « être », le participe s\'accorde avec le sujet « les skieuses », féminin pluriel : arrivées.', ['arrivé', 'arrivés', 'arriver']),
-    H12('a12-voy-105', 1, T, 'Ce matin, Emma a', 'acheter', 'acheté', 'des billets pour Venise.', 'Avec « avoir », Emma a acheté quoi ? « des billets », placé après le verbe : pas d\'accord, acheté.', ['achetée', 'achetés', 'acheter']),
+    H12('a12-voy-105', 1, T, 'Ce matin, Emma a', 'acheter', 'acheté', 'des billets pour Venise.', 'Avec « avoir », Emma a acheté quoi ? « des billets », placés après le verbe : pas d\'accord, acheté.', ['achetée', 'achetés', 'acheter']),
     L12('a12-voy-106', 1, T, 'Dans le désert du Namib, les dunes', 'orange', 'orange', 'brillent au soleil.', '« Orange » est d\'abord le nom d\'un fruit : comme couleur, il ne change pas, même avec « les dunes ».', ['oranges', 'orangent', 'orangés']),
     N12('a12-voy-107', 1, T, 'Pour atteindre le belvédère, nous montons', '200', 'deux cents', 'marches.', '« Cent » est multiplié par deux et finit le nombre : il prend un s, deux cents.', ['deux cent', 'deux centes', 'deu cents']),
     M12('a12-voy-108', 1, T, 'Nous avons visité', 'tout', 'tous', 'les grands châteaux de la Loire.', '« Châteaux » est un nom masculin pluriel : « tout » placé devant s\'accorde avec lui et devient « tous ».', ['tout', 'toute', 'toutes']),
@@ -184,7 +184,7 @@
     P12('a12-voy-202', 2, T, 'Sur la route du col, nous traversons trois', 'tunnel', 'tunnels', 'creusés dans la roche.', 'Après « trois », il y a plusieurs tunnels : le nom est au pluriel et prend un s.'),
     V12('a12-voy-203', 2, T, 'Toi, tu', 'préparer', 'prépares', 'ta valise la veille du départ.', 'Le sujet est « tu » : au présent, le verbe en -er prend -es, tu prépares.'),
     E12('a12-voy-204', 2, T, 'Mes deux sœurs sont', 'partir', 'parties', 'en Écosse pour les vacances.', 'Avec « être », le participe s\'accorde avec le sujet « mes deux sœurs », féminin pluriel : parties.'),
-    H12('a12-voy-205', 2, T, 'Pendant les vacances, nous avons', 'prendre', 'pris', 'beaucoup de photos à Rome.', 'Avec « avoir », nous avons pris quoi ? « beaucoup de photos », placé après le verbe : pas d\'accord, pris.'),
+    H12('a12-voy-205', 2, T, 'Pendant les vacances, nous avons', 'prendre', 'pris', 'beaucoup de photos à Rome.', 'Avec « avoir », nous avons pris quoi ? « beaucoup de photos », placées après le verbe : pas d\'accord, pris.'),
     L12('a12-voy-206', 2, T, 'Les maisons basques ont souvent des volets', 'vert foncé', 'vert foncé', 'ou rouges.', '« Vert foncé » est une couleur faite de deux mots : elle ne change pas, même avec « des volets ».'),
     N12('a12-voy-207', 2, T, 'Ce train relie les deux villes en', '80', 'quatre-vingts', 'minutes.', '« Vingt » est multiplié par quatre et finit le nombre : il prend un s, quatre-vingts.'),
     M12('a12-voy-208', 2, T, '', 'tout', 'Toutes', 'les fenêtres du train donnent sur la mer.', '« Fenêtres » est un nom féminin pluriel : « tout » placé devant s\'accorde avec lui et devient « toutes ».'),
@@ -204,7 +204,7 @@
     K12('a12-voy-310', 3, T, 'Les', 'pont-levis', 'ponts-levis', 'des châteaux forts s\'abaissent devant les visiteurs.', '« Pont » prend un s ; « levis » finit déjà par s et ne change pas : des ponts-levis.'),
 
     // Palier 4 : saisie, pièges mélangés
-    C12('a12-voy-401', 4, T, 'Au-dessus des montagnes', 'voler', 'volent', 'deux grands aigles royaux.', 'Qui est-ce qui vole ? « deux grands aigles », placé après le verbe : au pluriel, il prend -ent.'),
+    C12('a12-voy-401', 4, T, 'Au-dessus des montagnes', 'voler', 'volent', 'deux grands aigles royaux.', 'Qui est-ce qui vole ? « deux grands aigles », placés après le verbe : au pluriel, il prend -ent.'),
     A12('a12-voy-402', 4, T, 'Le sac et la valise de Lou sont', 'lourd', 'lourds', 'pour ses petits bras.', 'Un nom masculin (« le sac ») et un nom féminin (« la valise ») : l\'adjectif se met au masculin pluriel.'),
     V12('a12-voy-403', 4, T, 'Mon frère et ma cousine', 'prendre', 'prennent', 'le bateau pour la Corse.', 'Deux sujets, « mon frère et ma cousine », font « ils » : au présent, prendre donne « ils prennent ».'),
     E12('a12-voy-404', 4, T, 'Ma mère et mon oncle sont', 'venir', 'venus', 'nous chercher à la gare.', 'Le sujet réunit un nom féminin et un nom masculin : avec « être », le participe va au masculin pluriel.'),

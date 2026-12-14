@@ -48,7 +48,7 @@ LettresBank.fiche('dachenka', {
   },
   quiz: [
     { q: 'De quelle race est Dachenka ?', choix: ['fox-terrier', 'caniche', 'berger allemand', 'teckel'], ok: 0 },
-    { q: 'Qui raconte la vie de Dachenka ?', choix: ['son maître, un écrivain', 'sa mère', 'un chat de la maison', 'Dachenka elle-même'], ok: 0 },
+    { q: 'Comment s\'appelle la mère de Dachenka ?', choix: ['Iris', 'Bella', 'Lady', 'Fifi'], ok: 0 },
     { q: 'Pourquoi le maître raconte-t-il des contes à Dachenka ?', choix: ['pour qu\'elle reste sage', 'pour l\'endormir le soir', 'pour lui apprendre à lire', 'pour la consoler'], ok: 0 }
   ],
   carte: { nom: 'Karel Čapek', dates: '1890-1938', fait: 'Il a rendu célèbre le mot « robot », inventé par son frère Josef pour une pièce de théâtre de 1920.' }

@@ -49,8 +49,8 @@ LettresBank.fiche('vent-saules', {
     ]
   },
   quiz: [
-    { q: 'Que fait la Taupe au tout début du livre ?', choix: ['son ménage de printemps', 'une partie de cartes', 'un gâteau d\'anniversaire', 'une sieste au soleil'], ok: 0 },
-    { q: 'Où vit le Rat d\'eau ?', choix: ['au bord de la rivière', 'au cœur du Bois sauvage', 'dans une grande maison', 'sous une colline'], ok: 0 },
+    { q: 'En barque, que veut absolument faire la Taupe, au risque de la faire chavirer ?', choix: ['ramer', 'pêcher', 'plonger', 'hisser une voile'], ok: 0 },
+    { q: 'Sous quel déguisement le Crapaud s\'évade-t-il de prison ?', choix: ['en blanchisseuse', 'en ramoneur', 'en gendarme', 'en marchand de légumes'], ok: 0 },
     { q: 'Quelle invention passionne le Crapaud ?', choix: ['l\'automobile', 'le téléphone', 'le ballon à air chaud', 'le phonographe'], ok: 0 }
   ],
   carte: { nom: 'Kenneth Grahame', dates: '1859-1932', fait: 'Il travaillait à la Banque d\'Angleterre ; son livre le plus célèbre est né d\'histoires racontées à son fils.' }

@@ -5,7 +5,7 @@ LettresBank.auteur('edith-nesbit', {
   pays: 'Angleterre',
   photo: { texte: 'domaine public', lien: 'https://commons.wikimedia.org/wiki/File:Nesbit.jpg' },
   bio: [
-    'Edith Nesbit perd son père, un maître d\'école, quand elle est toute petite. Sa famille change souvent de maison et vit un temps en France et en Allemagne. Plus tard, elle écrit pour faire vivre son foyer.',
+    'Edith Nesbit perd son père, un savant qui dirige une école d\'agriculture, quand elle est toute petite. Sa famille change souvent de maison et vit un temps en France et en Allemagne. Plus tard, elle écrit pour faire vivre son foyer.',
     'Elle publie une quarantaine de livres pour enfants. À son époque, beaucoup d\'histoires font la leçon aux jeunes lecteurs. Les siennes préfèrent les amuser : des frères et sœurs cherchent un trésor, ou découvrent dans le sable une fée grognon qui exauce les vœux de travers.',
     'Des auteurs comme C. S. Lewis, le père de Narnia, et J. K. Rowling lui doivent beaucoup.'
   ],

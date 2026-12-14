@@ -47,7 +47,7 @@ LettresBank.fiche('petit-prince', {
     ]
   },
   quiz: [
-    { q: 'Où l\'aviateur est-il tombé en panne ?', choix: ['dans le désert du Sahara', 'au milieu de l\'océan', 'en haut d\'une montagne', 'dans une forêt tropicale'], ok: 0 },
+    { q: 'Pour le mouton demandé, que finit par dessiner l\'aviateur ?', choix: ['une caisse', 'une cage', 'un enclos', 'une niche'], ok: 0 },
     { q: 'Quel est le nom de l\'astéroïde d\'où vient le petit prince ?', choix: ['B 612', 'A 205', 'C 318', 'D 740'], ok: 0 },
     { q: 'Quelle fleur le petit prince a-t-il laissée sur sa planète ?', choix: ['une rose', 'une tulipe', 'un tournesol', 'une marguerite'], ok: 0 }
   ],

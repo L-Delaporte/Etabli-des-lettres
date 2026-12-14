@@ -50,8 +50,8 @@ LettresBank.fiche('aiguille-creuse', {
     ]
   },
   quiz: [
-    { q: 'Qui est Isidore Beautrelet ?', choix: ['un lycéen', 'un policier', 'un médecin', 'un notaire'], ok: 0 },
-    { q: 'Comment s\'appelle le château du début ?', choix: ['Ambrumésy', 'Chambord', 'Pierrefonds', 'Chenonceau'], ok: 0 },
+    { q: 'Dans quel lycée de Paris Isidore Beautrelet fait-il ses études ?', choix: ['Janson-de-Sailly', 'Louis-le-Grand', 'Henri-IV', 'Condorcet'], ok: 0 },
+    { q: 'Quel policier, vieil adversaire de Lupin, apparaît dans ce roman ?', choix: ['Ganimard', 'Javert', 'Maigret', 'Lecoq'], ok: 0 },
     { q: 'De quel peintre sont les tableaux du salon ?', choix: ['Rubens', 'Monet', 'Léonard de Vinci', 'Van Gogh'], ok: 0 }
   ],
   carte: { nom: 'Maurice Leblanc', dates: '1864-1941', fait: 'Sa sœur Georgette, chanteuse, fut longtemps la compagne de Maurice Maeterlinck, l\'auteur de L\'Oiseau bleu.' }

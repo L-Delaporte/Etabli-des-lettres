@@ -52,8 +52,8 @@ LettresBank.fiche('argonautiques', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appelle le navire de Jason ?', choix: ['l\'Argo', 'le Pégase', 'l\'Olympe', 'le Triton'], ok: 0 },
-    { q: 'Que part chercher Jason ?', choix: ['la Toison d\'or', 'la pomme d\'or', 'le trident d\'or', 'la lyre d\'or'], ok: 0 },
+    { q: 'Quel jeune compagnon d\'Héraclès est enlevé par une nymphe ?', choix: ['Hylas', 'Castor', 'Zétès', 'Méléagre'], ok: 0 },
+    { q: 'Quel oiseau les Argonautes lâchent-ils avant de passer entre les Roches qui s\'entrechoquent ?', choix: ['une colombe', 'un corbeau', 'un aigle', 'une mouette'], ok: 0 },
     { q: 'Quel célèbre musicien fait partie de l\'équipage ?', choix: ['Orphée', 'Apollon', 'Homère', 'Pan'], ok: 0 }
   ],
   carte: { nom: 'Apollonios de Rhodes', dates: 'IIIe siècle av. J.-C.', fait: 'Il a dirigé la grande Bibliothèque d\'Alexandrie, la plus célèbre de l\'Antiquité, qui rassemblait des livres venus de tout le monde grec.' }

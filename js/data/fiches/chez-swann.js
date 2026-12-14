@@ -50,8 +50,8 @@ LettresBank.fiche('chez-swann', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appelle le village des vacances du narrateur ?', choix: ['Combray', 'Balbec', 'Méséglise', 'Illiers'], ok: 0 },
-    { q: 'Dans quoi le narrateur trempe-t-il la madeleine que lui offre sa mère ?', choix: ['du thé', 'du lait', 'du chocolat', 'du café'], ok: 0 },
+    { q: 'Quelle histoire la lanterne magique projette-t-elle dans la chambre ?', choix: ['Golo et Geneviève de Brabant', 'Cendrillon et sa marraine', 'Barbe-Bleue et sa femme', 'Don Quichotte et Sancho'], ok: 0 },
+    { q: 'Quel roman la mère lit-elle à l\'enfant, le soir où elle reste près de lui ?', choix: ['François le Champi', 'Paul et Virginie', 'Robinson Crusoé', 'Le Capitaine Fracasse'], ok: 0 },
     { q: 'Comment s\'appelle la tante qui ne quitte plus sa chambre à Combray ?', choix: ['Léonie', 'Françoise', 'Odette', 'Gilberte'], ok: 0 }
   ],
   carte: { nom: 'Marcel Proust', dates: '1871-1922', fait: 'Le village d\'Illiers, où il passait ses vacances enfant, a pris en 1971 le nom d\'Illiers-Combray, en hommage à son roman.' }

@@ -270,4 +270,46 @@ const wrong = E => {
   check(E.currentStyle().palette === '', 'une palette non gagnée est ignorée');
 }
 
+// 11. Audit de décembre 2026 : le coffre ouvre la terre suivante, test express non consommé, prime de dictée, stockage
+{
+  const { E, S } = fresh();
+  check(!E.isTerreOpen('homo-2'), 'terre 2 fermée au départ');
+  S.update(d => { const p = S.emptyTerre(); p.validatedTiers = [1, 2, 3, 4]; p.chestOpened = true; d.terres['homo-1'] = p; return d; });
+  check(E.isTerreOpen('homo-2'), 'le coffre de la terre 1 ouvre la terre 2, même sans les trophées');
+  check(!E.isTerreOpen('homo-3'), 'mais pas la terre 3');
+  check(E.nextGate('homophones').id === 'homo-3', 'la prochaine porte fermée est la terre 3');
+}
+{
+  const { E, S } = fresh();
+  E.startPlacement('homo-1');
+  check(!S.load().terres['homo-1'] || !S.load().terres['homo-1'].placed, 'lancer le test express ne le consomme pas');
+  check(E.placementAvailable('homo-1'), 'un rechargement avant la première réponse garde le test');
+  while (!E.state.done) { right(E); E.next(); }
+  check(S.load().terres['homo-1'].placed && !E.placementAvailable('homo-1'), 'le test fini ne revient plus');
+}
+{
+  const { W, E, S } = fresh();
+  const D = W.LettresDictee;
+  const x = W.LETTRES_DICTEES.find(y => !y.defi);
+  const rec = E.recordDictee(x.id, D.correct(x.text, 'Le'));
+  check(rec.score < E.DICTEE.MIN_BASE && rec.trophies === Math.round(rec.score * E.DICTEE.PER_POINT), `copie presque vide : pas de prime (${rec.trophies} trophées)`);
+  const y = W.LETTRES_DICTEES.filter(z => !z.defi)[1];
+  const rec2 = E.recordDictee(y.id, D.correct(y.text, D.parse(y.text).plain));
+  check(rec2.trophies === E.DICTEE.BASE + 50, 'copie parfaite : prime + 50');
+}
+{
+  const { W, S } = fresh();
+  S.update(d => { d.user.trophies = 42; return d; });
+  const prev = S.previewImport(S.exportJson());
+  check(prev && prev.user.trophies === 42, 'aperçu d\'une sauvegarde sans l\'enregistrer');
+  check(S.previewImport('{"app":"autre"}') === null, 'fichier étranger refusé');
+  W.localStorage.setItem(S.KEY, JSON.stringify({ version: S.VERSION + 1, user: { trophies: 999 }, futur: { x: 1 } }));
+  S.load();
+  check(S.newer, 'progression d\'une version plus récente repérée');
+  S.update(d => { d.user.trophies = 1; return d; });
+  check(JSON.parse(W.localStorage.getItem(S.KEY)).futur, 'rien n\'est écrasé tant que la version est plus récente');
+  S.reset();
+  check(!S.newer && S.load().user.trophies === 0, 'tout effacer reste possible');
+}
+
 console.log(`✔ Moteur de progression : ${n} vérifications.`);

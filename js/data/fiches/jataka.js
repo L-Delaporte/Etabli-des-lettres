@@ -51,7 +51,7 @@ LettresBank.fiche('jataka', {
   quiz: [
     { q: 'Quel animal fait de son corps un pont pour sauver sa troupe ?', choix: ['le roi des singes', 'l\'éléphant', 'le lièvre', 'le cerf'], ok: 0 },
     { q: 'Dans quelle langue ancienne le grand recueil des Jātaka est-il conservé ?', choix: ['le pali', 'le latin', 'le grec', 'l\'arabe'], ok: 0 },
-    { q: 'Dans quelle ville règne le roi Brahmadatta ?', choix: ['Bénarès', 'Delhi', 'Bombay', 'Calcutta'], ok: 0 }
+    { q: 'Quels fruits délicieux poussent sur l\'arbre où vit la troupe du roi des singes ?', choix: ['des mangues', 'des figues', 'des dattes', 'des grenades'], ok: 0 }
   ],
   carte: { nom: 'Les conteurs des Jātaka', dates: 'vers le IIIe siècle av. J.-C.', fait: 'Très tôt, ces contes ont été sculptés dans la pierre : on les voit sur des monuments indiens vieux de plus de deux mille ans.' }
 });

@@ -49,7 +49,7 @@ LettresBank.fiche('knock', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appelle le médecin à qui Knock succède ?', choix: ['Parpalaid', 'Mousquet', 'Bernard', 'Purgon'], ok: 0 },
+    { q: 'Que fait annoncer Knock par le tambour de ville ?', choix: ['une consultation gratuite', 'une fête au village', 'une vente de remèdes', 'un concours de chant'], ok: 0 },
     { q: 'Où se passe le premier acte de la pièce ?', choix: ['dans une vieille automobile', 'dans une pharmacie', 'dans une salle de classe', 'dans un train'], ok: 0 },
     { q: 'Quel est le métier de Mousquet ?', choix: ['pharmacien', 'instituteur', 'aubergiste', 'notaire'], ok: 0 }
   ],

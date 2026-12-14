@@ -2,12 +2,12 @@
 LettresBank.fiche('ile-mysterieuse', {
   auteur: [
     'Depuis l\'enfance, Jules Verne adore les histoires de naufragés sur une île déserte, comme Robinson Crusoé ou Le Robinson suisse. Il rêve d\'écrire sa propre histoire d\'île.',
-    'Une première version ne plaît pas à son éditeur, Pierre-Jules Hetzel. Verne reprend tout : ses naufragés ne seront pas démunis, car ils auront le savoir. Un ingénieur, un journaliste, un marin, un jeune garçon : ensemble, ils vont tout reconstruire.',
+    'Une première version ne plaît pas à son éditeur, Pierre-Jules Hetzel. Verne reprend tout : ses naufragés ne seront pas démunis, car ils auront le savoir. Un ingénieur, son fidèle serviteur, un journaliste, un marin, un jeune garçon : ensemble, ils vont tout reconstruire.',
     'Le roman paraît par épisodes de 1874 à 1875 dans le Magasin d\'éducation et de récréation, la revue pour la jeunesse de Hetzel, puis en trois volumes. C\'est l\'un des plus longs des « Voyages extraordinaires ».',
     'Verne aime expliquer la science par l\'action : faire du feu sans allumettes, fabriquer des briques, du verre ou du fer. Beaucoup de lecteurs ont découvert la chimie et la physique grâce à ce livre.'
   ],
   avant: {
-    resume: 'Mars 1865. Cinq hommes et un chien s\'échappent d\'une ville en guerre à bord d\'un ballon. Une tempête les emporte pendant des jours au-dessus de l\'océan, puis les jette sur une terre inconnue. Ils n\'ont presque rien. Il va falloir tout inventer.',
+    resume: 'Mars 1865. Cinq naufragés et un chien s\'échappent d\'une ville en guerre à bord d\'un ballon. Une tempête les emporte pendant des jours au-dessus de l\'océan, puis les jette sur une terre inconnue. Ils n\'ont presque rien. Il va falloir tout inventer.',
     conseils: [
       'Le début est très rapide : la chute du ballon et l\'arrivée sur l\'île se lisent d\'une traite.',
       'Les explications scientifiques sont nombreuses. Si une étape te semble longue, survole-la : l\'important est de voir ce que les colons réussissent à fabriquer.',
@@ -50,7 +50,7 @@ LettresBank.fiche('ile-mysterieuse', {
     ]
   },
   quiz: [
-    { q: 'Comment les naufragés arrivent-ils sur l\'île ?', choix: ['en ballon', 'en sous-marin', 'en radeau', 'à la nage depuis un navire'], ok: 0 },
+    { q: 'Comment les colons appellent-ils leur demeure creusée dans la falaise ?', choix: ['Granite-House', 'Rock-Castle', 'Stone-Hall', 'Cliff-House'], ok: 0 },
     { q: 'Quel nom les colons donnent-ils à leur île ?', choix: ['l\'île Lincoln', 'l\'île Robinson', 'l\'île Washington', 'l\'île Liberté'], ok: 0 },
     { q: 'Quel est le métier de Cyrus Smith ?', choix: ['ingénieur', 'médecin', 'capitaine de navire', 'journaliste'], ok: 0 }
   ],

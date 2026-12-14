@@ -93,7 +93,7 @@
     PR('h10-ave-310', 3, T, 'Leurs gilets bouclés et leurs pagaies en main, Paul et son cousin sont', 'prêts', 'à descendre le fleuve en pirogue.', 'Il y a deux sujets, « Paul et son cousin » : ils sont préparés tous les deux. Masculin pluriel : on écrit « prêts », avec un s.'),
 
     // Palier 4 : pièges
-    ME('h10-ave-401', 4, T, 'Tu', 'mets', 'mes jumelles dans ton sac, mais garde la boussole.', 'On peut dire « tu mettais » : c\'est le verbe mettre avec « tu », donc « mets ». « Mes » et « mais » sont déjà écrits.'),
+    ME('h10-ave-401', 4, T, 'Tu', 'mets', 'mes jumelles dans ton sac, mais tu gardes la boussole.', 'On peut dire « tu mettais » : c\'est le verbe mettre avec « tu », donc « mets ». « Mes » et « mais » sont déjà écrits.'),
     ME('h10-ave-402', 4, T, 'Le guide met', 'mes', 'affaires près du feu pour les sécher.', '« Mes affaires » : ce sont les miennes. Le « met » du début est le verbe mettre, il ne change rien au trou.'),
     PR('h10-ave-403', 4, T, 'Le refuge est tout', 'près', ', mais nous ne sommes pas encore prêts à dormir.', 'Le refuge n\'est pas loin : c\'est « près », qui ne change jamais. « Prêts », à la fin, veut dire préparés.'),
     PR('h10-ave-404', 4, T, 'Ma cousine, qui a passé l\'été dans la montagne, est', 'prête', 'à guider le groupe.', 'Le mot est loin de « ma cousine », mais c\'est elle qui est préparée : on écrit « prête », au féminin.'),
@@ -211,7 +211,7 @@
     SS('h12-ave-403', 4, T, 'Les guides de la vallée, qu\'on voit là-bas,', 'sont', 'très gentils.', 'Le sujet « les guides » est loin, mais on peut dire « ils étaient très gentils » : c\'est le verbe être, « sont ».'),
     OO('h12-ave-404', 4, T, 'Mes amis et moi, on adore les grottes, et nos parents', 'ont', 'promis de nous y emmener.', 'On peut dire « nos parents avaient promis » : c\'est le verbe avoir. Le « on » du début, lui, reste sans t.'),
     OU('h12-ave-405', 4, T, 'Le village', 'où', 'nous dormons ce soir est au bord du fleuve.', '« Ou bien » ne marche pas : le mot indique le lieu où l\'on dort. On écrit « où », avec un accent.'),
-    LE('h12-ave-406', 4, T, 'Les randonneurs n\'ont pas de boussole, alors le guide', 'leur', 'prête la sienne.', 'On peut dire « il lui prête la sienne » : devant un verbe, « leur » ne prend jamais de s.'),
+    LE('h12-ave-406', 4, T, 'Les randonneurs n\'ont pas de boussole, alors le guide', 'leur', 'prête la sienne.', 'On peut dire « il lui prête la sienne » : le pronom personnel « leur », devant un verbe, ne prend jamais de s.'),
     TT('h12-ave-407', 4, T, 'Toute la nuit, nous avons écouté', 'tous', 'les chants des grenouilles.', '« Toute la nuit » est féminin. Mais le trou va avec « les chants », masculin pluriel : on écrit « tous ».'),
     QE('h12-ave-408', 4, T, 'La carte que Lou a dessinée est si précise', 'qu\'elle', 'nous mène droit au trésor.', 'On peut dire « si précis qu\'il nous mène » : le test marche. C\'est « que » + « elle », donc « qu\'elle ».'),
     PT('h12-ave-409', 4, T, 'Ce sommet, qu\'on croyait difficile, est', 'plutôt', 'facile à atteindre.', '« Plutôt facile » veut dire « assez facile ». « Plus tard facile » ne veut rien dire : c\'est « plutôt », en un mot.'),

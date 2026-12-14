@@ -50,8 +50,8 @@ LettresBank.fiche('petite-princesse', {
     ]
   },
   quiz: [
-    { q: 'De quel pays Sara arrive-t-elle au début du livre ?', choix: ['des Indes', 'du Canada', 'd\'Égypte', 'd\'Australie'], ok: 0 },
-    { q: 'Dans quelle ville se trouve le pensionnat de Miss Minchin ?', choix: ['Londres', 'Manchester', 'Paris', 'Édimbourg'], ok: 0 },
+    { q: 'Quel animal s\'échappe de la maison voisine et entre chez Sara ?', choix: ['un singe', 'un perroquet', 'un chat', 'un écureuil'], ok: 0 },
+    { q: 'Sara trouve une pièce et achète des petits pains. Qu\'en fait-elle ?', choix: ['elle en donne à une mendiante', 'elle les offre à Lottie', 'elle les cache sous son lit', 'elle les mange en chemin'], ok: 0 },
     { q: 'Quelle langue Sara parle-t-elle déjà très bien en arrivant à l\'école ?', choix: ['le français', 'l\'allemand', 'l\'italien', 'l\'espagnol'], ok: 0 }
   ],
   carte: { nom: 'Frances Hodgson Burnett', dates: '1849-1924', fait: 'Elle a raconté l\'histoire de Sara Crewe trois fois : en courte histoire, au théâtre, puis dans un roman complet.' }

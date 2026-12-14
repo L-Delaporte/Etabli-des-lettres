@@ -50,9 +50,9 @@ LettresBank.fiche('lettre-roi', {
     ]
   },
   quiz: [
-    { q: 'Où Tiuri passe-t-il la nuit avant d\'être fait chevalier ?', choix: ['dans une chapelle', 'dans une auberge', 'dans la forêt', 'dans la salle du trône'], ok: 0 },
-    { q: 'Que doit porter Tiuri au roi ?', choix: ['une lettre', 'une épée', 'une couronne', 'un coffret d\'or'], ok: 0 },
-    { q: 'Pendant cette nuit, que n\'ont pas le droit de faire les écuyers ?', choix: ['parler ou ouvrir la porte', 'prier', 'rester debout', 'allumer une bougie'], ok: 0 }
+    { q: 'Comment s\'appelle le cheval noir qui porte Tiuri pendant sa mission ?', choix: ['Ardanwen', 'Tornade', 'Bayard', 'Éclair'], ok: 0 },
+    { q: 'Qui guide Tiuri à travers les montagnes ?', choix: ['un garçon des montagnes', 'un vieux chevalier', 'un moine errant', 'un marchand ambulant'], ok: 0 },
+    { q: 'Quel objet, remis par le Chevalier noir au bouclier blanc, aide Tiuri à se faire reconnaître ?', choix: ['une bague', 'une médaille', 'une ceinture', 'un cor d\'ivoire'], ok: 0 }
   ],
   carte: { nom: 'Tonke Dragt', dates: '1930-2024', fait: 'En 2004, La Lettre pour le roi a été élu aux Pays-Bas meilleur livre pour la jeunesse des cinquante dernières années.' }
 });

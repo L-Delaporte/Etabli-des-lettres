@@ -48,7 +48,7 @@ LettresBank.fiche('autour-lune', {
     ]
   },
   quiz: [
-    { q: 'Combien d\'hommes voyagent dans l\'obus ?', choix: ['trois', 'deux', 'cinq', 'sept'], ok: 0 },
+    { q: 'Qu\'arrive-t-il aux voyageurs quand trop d\'oxygène se répand dans l\'obus ?', choix: ['ils deviennent très excités', 'ils s\'endorment d\'un coup', 'ils perdent la voix', 'ils grelottent de froid'], ok: 0 },
     { q: 'Comment s\'appellent les deux chiens du voyage ?', choix: ['Diane et Satellite', 'Comète et Étoile', 'Vénus et Mars', 'Fusée et Boulet'], ok: 0 },
     { q: 'Qui se charge de la cuisine à bord ?', choix: ['Michel Ardan', 'Impey Barbicane', 'le capitaine Nicholl', 'J.-T. Maston'], ok: 0 }
   ],

@@ -53,7 +53,7 @@ LettresBank.fiche('roi-arthur', {
   quiz: [
     { q: 'Qui est l\'enchanteur qui veille sur le jeune Arthur ?', choix: ['Merlin', 'Gauvain', 'Pellias', 'Ector'], ok: 0 },
     { q: 'Qui est le frère aîné d\'Arthur, qu\'il sert comme écuyer ?', choix: ['Sir Kay', 'Sir Gauvain', 'Sir Pellias', 'Sir Lancelot'], ok: 0 },
-    { q: 'Où l\'épée est-elle plantée, devant l\'église ?', choix: ['dans une enclume', 'dans un tronc d\'arbre', 'dans un rocher de la mer', 'dans le sol'], ok: 0 }
+    { q: 'Sous quel déguisement Arthur vit-il près de Dame Guenièvre, à Caméliard ?', choix: ['un garçon jardinier', 'un ménestrel errant', 'un moine pèlerin', 'un marchand d\'étoffes'], ok: 0 }
   ],
   carte: { nom: 'Howard Pyle', dates: '1853-1911', fait: 'Il a ouvert une école d\'illustration et formé de nombreux artistes américains, dont N. C. Wyeth.' }
 });

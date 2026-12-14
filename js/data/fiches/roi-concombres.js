@@ -49,9 +49,9 @@ LettresBank.fiche('roi-concombres', {
     ]
   },
   quiz: [
-    { q: 'Qui, dans la famille, prend tout de suite le parti du roi ?', choix: ['le père', 'la mère', 'Wolfgang', 'Martina'], ok: 0 },
+    { q: 'D\'où vient le roi des concombres, chassé par ses sujets ?', choix: ['de la cave de la maison', 'du grenier de la maison', 'du jardin des voisins', 'd\'une île lointaine'], ok: 0 },
     { q: 'Qui raconte l\'histoire ?', choix: ['Wolfgang, un des enfants', 'le père', 'le roi lui-même', 'la mère'], ok: 0 },
-    { q: 'Dans quelle ville vit la famille ?', choix: ['Vienne', 'Berlin', 'Zurich', 'Munich'], ok: 0 }
+    { q: 'Quel jour la famille découvre-t-elle le roi dans la cuisine ?', choix: ['le dimanche de Pâques', 'le jour de Noël', 'le premier jour des vacances', 'le jour d\'un anniversaire'], ok: 0 }
   ],
   carte: { nom: 'Christine Nöstlinger', dates: '1936-2018', fait: 'Elle a été la toute première lauréate du prix Astrid Lindgren, en 2003, avec l\'illustrateur Maurice Sendak.' }
 });

@@ -50,8 +50,8 @@ LettresBank.fiche('tom-sawyer', {
     ]
   },
   quiz: [
-    { q: 'Quelle corvée tante Polly donne-t-elle à Tom un samedi ?', choix: ['repeindre une palissade', 'couper du bois', 'laver le linge', 'garder les vaches'], ok: 0 },
-    { q: 'Au bord de quel fleuve se passe l\'histoire ?', choix: ['le Mississippi', 'le Missouri', 'l\'Hudson', 'le Colorado'], ok: 0 },
+    { q: 'Comment Tom évite-t-il de peindre lui-même presque toute la palissade ?', choix: ['il fait croire que c\'est un plaisir', 'il paie un ouvrier avec ses billes', 'il fait semblant d\'être malade', 'il oblige Sid à le faire'], ok: 0 },
+    { q: 'Où Tom, Huck et Joe Harper partent-ils vivre comme des pirates ?', choix: ['sur une île du fleuve', 'dans le grenier de tante Polly', 'sur le toit de l\'école', 'dans un moulin abandonné'], ok: 0 },
     { q: 'Comment s\'appelle le grand ami de Tom, qui ne va pas à l\'école ?', choix: ['Huckleberry Finn', 'Joe Harper', 'Sid Sawyer', 'Ben Rogers'], ok: 0 }
   ],
   carte: { nom: 'Mark Twain', dates: '1835-1910', fait: 'Né l\'année du passage de la comète de Halley, il avait annoncé qu\'il partirait avec elle : il est mort en 1910, l\'année de son retour.' }

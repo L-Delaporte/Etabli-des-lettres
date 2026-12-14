@@ -50,9 +50,9 @@ LettresBank.fiche('oreille-cassee', {
     ]
   },
   quiz: [
-    { q: 'Quel est le grade de Fougas dans l\'armée ?', choix: ['colonel', 'capitaine', 'général', 'sergent'], ok: 0 },
-    { q: 'Sous quel empereur Fougas a-t-il servi ?', choix: ['Napoléon Ier', 'Napoléon III', 'Charlemagne', 'Louis XIV'], ok: 0 },
-    { q: 'Dans quelle ville vit la famille de Léon Renault ?', choix: ['Fontainebleau', 'Versailles', 'Marseille', 'Lyon'], ok: 0 }
+    { q: 'Comment Fougas a-t-il perdu un morceau d\'oreille ?', choix: ['par une maladresse sur la momie', 'à cause du grand froid de Russie', 'mordu par un rat dans sa boîte', 'lors d\'une chute de cheval'], ok: 0 },
+    { q: 'Quel âge avait Fougas en 1813, quand il a été desséché ?', choix: ['vingt-quatre ans', 'quarante ans', 'cinquante-cinq ans', 'quinze ans'], ok: 0 },
+    { q: 'Qui Fougas va-t-il rencontrer à Paris après son réveil ?', choix: ['l\'empereur Napoléon III', 'le roi Louis-Philippe', 'la reine Victoria', 'le pape Pie IX'], ok: 0 }
   ],
   carte: { nom: 'Edmond About', dates: '1828-1885', fait: 'Journaliste plein d\'esprit, il a dirigé le journal Le XIXe Siècle et fut l\'un des romanciers les plus lus du Second Empire.' }
 });

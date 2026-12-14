@@ -49,9 +49,9 @@ LettresBank.fiche('pollyanna', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appelle la tante de Pollyanna ?', choix: ['Polly', 'Nancy', 'Mary', 'Harriet'], ok: 0 },
+    { q: 'À l\'origine du jeu, qu\'avait reçu Pollyanna alors qu\'elle espérait une poupée ?', choix: ['des béquilles', 'un livre de prières', 'une paire de bottes', 'un tablier'], ok: 0 },
     { q: 'À quel jeu joue Pollyanna ?', choix: ['le jeu du contentement', 'le jeu du silence', 'le jeu des devinettes', 'le jeu du miroir'], ok: 0 },
-    { q: 'Dans quel État américain se passe l\'histoire ?', choix: ['le Vermont', 'la Californie', 'le Texas', 'la Floride'], ok: 0 }
+    { q: 'Qui est Jimmy Bean, le garçon que Pollyanna rencontre en ville ?', choix: ['un orphelin', 'le fils du pasteur', 'le neveu de Nancy', 'le fils du docteur'], ok: 0 }
   ],
   carte: { nom: 'Eleanor H. Porter', dates: '1868-1920', fait: 'Grâce à son livre, « pollyanna » est devenu un mot anglais : il désigne une personne qui voit toujours le bon côté des choses.' }
 });

@@ -48,8 +48,8 @@ LettresBank.fiche('don-camillo', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appelle le maire du village ?', choix: ['Peppone', 'Beppe', 'Tonino', 'Gigi'], ok: 0 },
-    { q: 'Près de quel fleuve se trouve le village ?', choix: ['le Pô', 'le Tibre', 'l\'Arno', 'le Rhône'], ok: 0 },
+    { q: 'Quel prénom Peppone veut-il d\'abord donner à son fils ?', choix: ['Lénine', 'Garibaldi', 'Spartacus', 'Robespierre'], ok: 0 },
+    { q: 'Que veut construire Peppone avec l\'argent d\'un trésor caché ?', choix: ['une Maison du peuple', 'un stade de football', 'un grand cinéma', 'une piscine'], ok: 0 },
     { q: 'Qui parle à don Camillo dans l\'église ?', choix: ['le Christ du crucifix', 'une statue d\'ange', 'le vieux sacristain', 'l\'évêque'], ok: 0 }
   ],
   carte: { nom: 'Giovannino Guareschi', dates: '1908-1968', fait: 'Journaliste et dessinateur humoristique, il a fondé le journal Candido, où sont nées les histoires de don Camillo et Peppone.' }

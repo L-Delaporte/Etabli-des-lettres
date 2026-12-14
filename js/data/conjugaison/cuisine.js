@@ -8,7 +8,7 @@
 
   LettresBank.add('conj-1', [
     // Palier 1 : QCM, verbes en -er (dont -cer et -ger avec nous)
-    P('c1-cui-101', 1, T, 'Aujourd\'hui, nous', 'mélanger', 'mélangeons', 'la farine et les œufs dans un grand saladier.', 'Avec « nous », le présent prend -ons ; on garde un e après le g pour le son [j] : nous mélangeons.', ['mélangons', 'mélangeont', 'mélange']),
+    P('c1-cui-101', 1, T, 'Aujourd\'hui, nous', 'mélanger', 'mélangeons', 'la farine et les œufs dans un grand saladier.', 'Avec « nous », le présent prend -ons ; on garde un e après le g pour le son [ʒ] : nous mélangeons.', ['mélangons', 'mélangeont', 'mélange']),
     P('c1-cui-102', 1, T, 'En ce moment, je', 'couper', 'coupe', 'les carottes en rondelles pour la soupe.', '« En ce moment » indique le présent. Avec « je », un verbe en -er prend la terminaison -e : je coupe.', ['coupes', 'coupent', 'couperai']),
     P('c1-cui-103', 1, T, 'Au marché, tu', 'goûter', 'goûtes', 'une fraise avant de remplir ton panier.', 'Avec « tu », un verbe en -er prend toujours un s au présent : tu goûtes, avec la terminaison -es.', ['goûte', 'goûtent', 'goûtez']),
     P('c1-cui-104', 1, T, 'Chaque matin, le boulanger', 'enfourner', 'enfourne', 'ses baguettes à cinq heures.', '« Chaque matin » montre une habitude au présent. Le sujet « le boulanger » est comme « il » : terminaison -e.', ['enfournes', 'enfournent', 'enfourné']),
@@ -17,12 +17,12 @@
     P('c1-cui-107', 1, T, 'Regarde : les pâtissiers', 'décorer', 'décorent', 'les éclairs avec un glaçage au chocolat.', '« Regarde » montre que l\'action se passe maintenant. Le sujet « les pâtissiers » est pluriel : terminaison -ent.', ['décore', 'décores', 'décorons']),
     P('c1-cui-108', 1, T, 'Chaque dimanche, ma tante', 'cuisiner', 'cuisine', 'un couscous aux légumes pour la famille.', '« Chaque dimanche » indique une habitude au présent. Avec « ma tante » (elle), la terminaison est -e.', ['cuisines', 'cuisinent', 'cuisinez']),
     P('c1-cui-109', 1, T, 'En ce moment, tu', 'remuer', 'remues', 'la pâte à crêpes avec un fouet.', 'Au présent, avec « tu », on garde le radical « remu- » et on ajoute -es : tu remues.', ['remue', 'remuent', 'remus']),
-    P('c1-cui-110', 1, T, 'En ce moment, au jardin, nous', 'partager', 'partageons', 'les sandwichs et les tomates.', 'Avec « nous », le présent prend -ons ; après le g, on garde un e pour le son [j] : nous partageons.', ['partagons', 'partageont', 'partage']),
+    P('c1-cui-110', 1, T, 'En ce moment, au jardin, nous', 'partager', 'partageons', 'les sandwichs et les tomates.', 'Avec « nous », le présent prend -ons ; après le g, on garde un e pour le son [ʒ] : nous partageons.', ['partagons', 'partageont', 'partage']),
 
     // Palier 2 : saisie, verbes en -er et verbes comme « finir »
-    P('c1-cui-201', 2, T, 'En ce moment, Willy Wonka', 'remplir', 'remplit', 'des chocolats avec de la crème à la vanille.', '« En ce moment » indique le présent. « Remplir » se conjugue comme « finir » : avec « il », on écrit -it.'),
+    P('c1-cui-201', 2, T, 'En ce moment, Willy Wonka', 'remplir', 'remplit', 'des chocolats de crème à la vanille.', '« En ce moment » indique le présent. « Remplir » se conjugue comme « finir » : avec « il », on écrit -it.'),
     P('c1-cui-202', 2, T, 'Aujourd\'hui, nous', 'garnir', 'garnissons', 'les tartelettes de framboises fraîches.', '« Garnir » est du 2e groupe, comme « finir » : avec « nous », on ajoute -iss- puis -ons.'),
-    P('c1-cui-203', 2, T, 'En ce moment, les pêches', 'mûrir', 'mûrissent', 'doucement dans la corbeille de fruits.', 'Le sujet « les pêches » est au pluriel. « Mûrir » fait comme « finir » : la terminaison est -issent.'),
+    P('c1-cui-203', 2, T, 'En ce moment, les pêches', 'mûrir', 'mûrissent', 'doucement dans la corbeille de fruits.', 'Le sujet « les pêches » est au pluriel. « Mûrir » fait comme « finir » : la terminaison est -issent.', { variants: ['murissent'] }),
     P('c1-cui-204', 2, T, 'Avant de les équeuter, chaque fois, je', 'laver', 'lave', 'soigneusement les fraises du jardin.', 'C\'est une habitude au présent. « Équeuter » est à l\'infinitif après « de » ; avec « je », « laver » prend -e, sans s : je lave.'),
     P('c1-cui-205', 2, T, 'Chaque semaine, vous', 'choisir', 'choisissez', 'vos fruits au marché, et vous aimez ce moment.', '« Vous aimez », au présent, montre le présent. « Choisir » est comme « finir » : vous choisissez.'),
     P('c1-cui-206', 2, T, 'Le four est enfin chaud : avec précaution, tu', 'glisser', 'glisses', 'le lourd plat de lasagnes à l\'intérieur.', '« Le four est chaud » montre le présent. Avec « tu », un verbe en -er se termine par -es : tu glisses.'),
@@ -82,16 +82,16 @@
     I('c2-cui-210', 2, T, 'Chaque été, il y a longtemps, grand-mère', 'remplir', 'remplissait', 'des dizaines de pots de confiture.', '« Il y a longtemps » appelle l\'imparfait. « Remplir » garde -iss- (nous remplissons) et prend -ait.'),
 
     // Palier 3 : saisie, être et avoir, -cer et -ger, -ier et -yer avec nous et vous
-    I('c2-cui-301', 3, T, 'Autrefois, la cuisine de la ferme', 'être', 'était', 'la pièce la plus chaude de la maison.', '« Autrefois » appelle l\'imparfait. « Être » est le seul verbe qui change de radical : elle était.'),
+    I('c2-cui-301', 3, T, 'Autrefois, la cuisine de la ferme', 'être', 'était', 'la pièce la plus chaude de la maison.', '« Autrefois » appelle l\'imparfait. « Être » est le seul verbe dont l\'imparfait ne se forme pas à partir de « nous …ons » : radical ét-, puis -ait : elle était.'),
     I('c2-cui-302', 3, T, 'Autrefois, les fermiers', 'avoir', 'avaient', 'des vaches pour faire le beurre et la crème.', '« Autrefois » appelle l\'imparfait. On part de « nous avons » : radical av- et terminaison -aient.'),
     I('c2-cui-303', 3, T, 'À cette époque, vous', 'être', 'étiez', 'les meilleurs pâtissiers du quartier.', '« À cette époque » appelle l\'imparfait. « Être » prend le radical ét- ; avec « vous », c\'est -iez.'),
     I('c2-cui-304', 3, T, 'Autrefois, mon grand-père', 'commencer', 'commençait', 'sa journée par une tartine de confiture.', 'Imparfait avec « il » : -ait. Devant le a, on met une cédille pour garder le son [s] : il commençait.'),
-    I('c2-cui-305', 3, T, 'Quand nous étions en vacances chez Mamie, nous', 'manger', 'mangions', 'des pêches juteuses au dessert.', 'Imparfait avec « nous » : -ions. Devant le i, le g garde le son [j] : pas besoin de e, nous mangions.'),
+    I('c2-cui-305', 3, T, 'Quand nous étions en vacances chez Mamie, nous', 'manger', 'mangions', 'des pêches juteuses au dessert.', 'Imparfait avec « nous » : -ions. Devant le i, le g garde le son [ʒ] : pas besoin de e, nous mangions.'),
     I('c2-cui-306', 3, T, 'Il y a longtemps, nous', 'étudier', 'étudiions', 'les recettes dans un vieux livre de cuisine.', 'Imparfait avec « nous » : le radical étudi- plus -ions donne deux i à la suite, nous étudiions.'),
     I('c2-cui-307', 3, T, 'Autrefois, vous', 'trier', 'triiez', 'les lentilles à la main avant de les cuire.', 'Imparfait avec « vous » : le radical tri- plus -iez donne deux i à la suite, vous triiez.'),
     I('c2-cui-308', 3, T, 'Quand nous habitions à la campagne, nous', 'nettoyer', 'nettoyions', 'les légumes au robinet du jardin.', 'Imparfait avec « nous » : on garde le y du radical nettoy-, puis on ajoute -ions : nous nettoyions.'),
     I('c2-cui-309', 3, T, 'Chaque Noël, autrefois, vous', 'essayer', 'essayiez', 'une nouvelle recette de bûche.', 'Imparfait avec « vous » : on garde le y du radical essay-, puis on ajoute -iez : vous essayiez.'),
-    I('c2-cui-310', 3, T, 'Autrefois, chaque soir, les marchandes', 'ranger', 'rangeaient', 'les cagettes de fruits sous les halles.', 'Imparfait avec « elles » : -aient. Devant le a, on garde un e après le g pour le son [j] : elles rangeaient.'),
+    I('c2-cui-310', 3, T, 'Autrefois, chaque soir, les marchandes', 'ranger', 'rangeaient', 'les cagettes de fruits sous les halles.', 'Imparfait avec « elles » : -aient. Devant le a, on garde un e après le g pour le son [ʒ] : elles rangeaient.'),
 
     // Palier 4 : saisie, pièges (habitude, sujet éloigné ou inversé, nous et vous mélangés)
     I('c2-cui-401', 4, T, 'Autrefois, dans la vieille boulangerie,', 'travailler', 'travaillaient', 'trois apprentis très habiles.', 'Le sujet est après le verbe : qui travaillait ? « Trois apprentis », au pluriel. Imparfait : -aient.'),
@@ -125,7 +125,7 @@
     F('c3-cui-203', 2, T, 'Quand tu seras grande, tu', 'écrire', 'écriras', 'ton propre livre de recettes.', '« Quand tu seras grande » annonce le futur. Le e de « écrire » tombe : écrir- et -as avec « tu ».'),
     F('c3-cui-204', 2, T, 'Quand les clients arriveront, le marchand', 'crier', 'criera', 'le prix de ses melons sur la place.', '« Quand les clients arriveront » est au futur. « Crier » garde son e muet : l\'infinitif entier puis -a.'),
     F('c3-cui-205', 2, T, 'Dimanche prochain, quand mon petit frère sera réveillé, je', 'jouer', 'jouerai', 'au restaurant avec lui.', '« Quand mon petit frère sera réveillé » est au futur. « Jouer » garde son e muet, puis -ai : je jouerai.'),
-    F('c3-cui-206', 2, T, 'Dans quelques jours, quand le soleil reviendra, les abricots', 'mûrir', 'mûriront', 'sur les branches du verger.', '« Quand le soleil reviendra » est au futur, donc « mûrir » aussi : on ajoute -ont, ils mûriront.'),
+    F('c3-cui-206', 2, T, 'Dans quelques jours, quand le soleil reviendra, les abricots', 'mûrir', 'mûriront', 'sur les branches du verger.', '« Quand le soleil reviendra » est au futur, donc « mûrir » aussi : on ajoute -ont, ils mûriront.', { variants: ['muriront'] }),
     F('c3-cui-207', 2, T, 'La semaine prochaine, quand vous ferez ce gâteau, vous', 'lire', 'lirez', 'la recette en entier avant de commencer.', '« Quand vous ferez » est au futur. Le e de « lire » tombe : lir- et -ez avec « vous », vous lirez.'),
     F('c3-cui-208', 2, T, 'Demain soir, quand les invités seront à table, ma sœur', 'servir', 'servira', 'la soupe dans des bols en bois.', '« Quand les invités seront à table » est au futur. On ajoute -a à « servir » : elle servira.'),
     F('c3-cui-209', 2, T, 'Quand le feu sera prêt, les marrons', 'cuire', 'cuiront', 'dans une poêle percée.', '« Quand le feu sera prêt » est au futur. Le e de « cuire » tombe : cuir- et -ont, ils cuiront.'),

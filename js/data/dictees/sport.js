@@ -10,7 +10,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-spo-03', theme: 'sport', level: 2, title: 'Le tour du lac à vélo',
-    text: 'Dimanche, Clara {et|homo.et-est} ses cousins partent faire le tour du lac à vélo. Ils {ont|homo.on-ont} gonflé les pneus et rempli {leurs|homo.leur-leurs} gourdes. Sur le chemin, les roues {roulent|acc.sujet-verbe} sur les {cailloux|acc.pluriel-nom}. Au sommet de la côte, {on|homo.on-ont} s\'arrête pour admirer les {bateaux|acc.pluriel-nom} {blancs|acc.adjectif} sur l\'eau. Le retour {est|homo.et-est} facile : la route descend jusqu\'à la maison.'
+    text: 'Dimanche, Clara {et|homo.et-est} ses cousins partent faire le tour du lac à vélo. Ils {ont|homo.on-ont} gonflé les pneus et rempli {leurs|homo.leur-leurs|leur} {gourdes|acc.pluriel-nom|gourde}. Sur le chemin, les roues {roulent|acc.sujet-verbe} sur les {cailloux|acc.pluriel-nom}. Au sommet de la côte, {on|homo.on-ont} s\'arrête pour admirer les {bateaux|acc.pluriel-nom} {blancs|acc.adjectif} sur l\'eau. Le retour {est|homo.et-est} facile : la route descend jusqu\'à la maison.'
   },
   {
     id: 'd-spo-04', theme: 'sport', level: 2, title: 'Le cross de l\'école',
@@ -18,7 +18,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-spo-05', theme: 'sport', level: 3, title: 'Tout en haut du mur',
-    text: 'Samedi dernier, Inès {a|homo.a-a} découvert l\'escalade avec son oncle. La salle {était|dict.e-er} immense et les murs {étaient|acc.sujet-verbe} couverts de prises {colorées|acc.adjectif}. Le moniteur {leur|homo.leur-leurs} a montré comment fermer le baudrier. Puis Inès a commencé {à|homo.a-a} grimper, prise après prise. Son oncle tenait la corde {et|homo.et-est} l\'encourageait. En haut du mur, elle a touché la dernière prise du bout des doigts. Pour descendre, elle s\'est assise dans le baudrier. Ce soir, ses bras {sont|homo.son-sont} {fatigués|acc.adjectif}, mais elle veut déjà {recommencer|dict.e-er} !'
+    text: 'Samedi dernier, Inès {a|homo.a-a} découvert l\'escalade avec son oncle. La salle {était|conj.imparfait} immense et les murs {étaient|acc.sujet-verbe} couverts de prises {colorées|acc.adjectif}. Le moniteur {leur|homo.leur-leurs} a montré comment fermer le baudrier. Puis Inès a commencé {à|homo.a-a} grimper, prise après prise. Son oncle tenait la corde {et|homo.et-est} l\'encourageait. En haut du mur, elle a touché la dernière prise du bout des doigts. Pour descendre, elle s\'est assise dans le baudrier. Ce soir, ses bras {sont|homo.son-sont} {fatigués|acc.adjectif}, mais elle veut déjà {recommencer|dict.e-er} !'
   },
   {
     id: 'd-spo-06', theme: 'sport', level: 3, title: 'Une semaine sur les pistes',
@@ -58,7 +58,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-spo-t03-2', theme: 'sport', terre: 3, title: 'Les balises de la forêt',
-    text: 'Dans la forêt, Tom {et|homo.et-est} Nina cherchent les balises {cachées|acc.adjectif}. La carte indique un chêne {où|homo.ou-ou} {se|homo.ce-se} trouve la première. Faut-il tourner {à|homo.a-a} gauche {ou|homo.ou-ou} à droite ? Nina repère une balise {blanche|acc.adjectif} près d\'un ruisseau. Leurs boussoles {neuves|acc.adjectif} les guident jusqu\'à l\'arrivée.'
+    text: 'Dans la forêt, Tom {et|homo.et-est} Nina cherchent les balises {cachées|acc.adjectif}. La carte indique un chêne {où|homo.ou-ou} {se|homo.ce-se} trouve la première. Faut-il tourner {à|homo.a-a} gauche {ou|homo.ou-ou} à droite ? Nina repère une balise {blanche|acc.adjectif} près d\'un ruisseau. {Leurs|homo.leur-leurs|leur} {boussoles|acc.pluriel-nom|boussole} {neuves|acc.adjectif|neuve} les {guident|acc.sujet-verbe|guide} jusqu\'à l\'arrivée.'
   },
   {
     id: 'd-spo-t03-3', theme: 'sport', terre: 3, title: 'Le match entre voisins',
@@ -74,7 +74,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-spo-t04-2', theme: 'sport', terre: 4, title: 'Le football de grand-père',
-    text: 'Autrefois, mon grand-père {jouait|conj.imparfait} au football avec ses amis. Le mardi soir, ils {couraient|conj.imparfait} autour du stade, même sous la pluie. {Leur|homo.leur-leurs} entraîneur {voulait|conj.imparfait} les voir {passer|dict.e-er} le ballon sans le {garder|dict.e-er}. Le dimanche, les familles {encourageaient|conj.imparfait} {leurs|homo.leur-leurs} joueurs {préférés|acc.adjectif}. Grand-père en parle encore avec un grand sourire.'
+    text: 'Autrefois, mon grand-père {jouait|conj.imparfait} au football avec ses amis. Le mardi soir, ils {couraient|conj.imparfait} autour du stade, même sous la pluie. {Leur|homo.leur-leurs} entraîneur {voulait|conj.imparfait} les voir {passer|dict.e-er} le ballon sans le {garder|dict.e-er}. Le dimanche, les familles {encourageaient|conj.imparfait} {leurs|homo.leur-leurs|leur} {joueurs|acc.pluriel-nom|joueur} {préférés|acc.adjectif|préféré}. Grand-père en parle encore avec un grand sourire.'
   },
   {
     id: 'd-spo-t04-3', theme: 'sport', terre: 4, title: 'Les raquettes du parc',
@@ -174,7 +174,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-spo-t11-1', theme: 'sport', terre: 11, title: 'Les ceintures jaunes',
-    text: 'Chaque mercredi, Malo {et|homo.et-est} sa cousine Inès partent au judo. Ils arrivent toujours plus tôt que les autres, car ils aiment aider le professeur à installer les tapis. Pendant le cours, les élèves {apprennent|acc.sujet-verbe} à tomber en douceur et à respecter {leur|homo.leur-leurs} partenaire. Malo, {plutôt|homo.plus-tot} timide au début, ose maintenant saluer {tous|homo.tout-tous} les nouveaux. Hier, les {ceintures|acc.pluriel-nom} {jaunes|acc.adjectif} que le professeur avait {promises|acc.pp-avoir} sont enfin {arrivées|acc.pp-etre}. Inès et Malo les ont {nouées|acc.pp-avoir} fièrement autour de leur kimono, puis ils se sont {inclinés|acc.pp-etre} devant leurs amis.'
+    text: 'Chaque mercredi, Malo {et|homo.et-est} sa cousine Inès partent au judo. Ils arrivent toujours plus tôt que les autres, car ils aiment aider le professeur à installer les tapis. Pendant le cours, les élèves {apprennent|acc.sujet-verbe} à tomber en douceur et à respecter {leur|homo.leur-leurs|leurs} {partenaire|acc.pluriel-nom|partenaires}. Malo, {plutôt|homo.plus-tot} timide au début, ose maintenant saluer {tous|homo.tout-tous} les nouveaux. Hier, les {ceintures|acc.pluriel-nom} {jaunes|acc.adjectif} que le professeur avait {promises|acc.pp-avoir} sont enfin {arrivées|acc.pp-etre}. Inès et Malo les ont {nouées|acc.pp-avoir} fièrement autour de {leur|homo.leur-leurs|leurs} {kimono|acc.pluriel-nom|kimonos}, puis ils se sont {inclinés|acc.pp-etre} devant leurs amis.'
   },
   {
     id: 'd-spo-t11-2', theme: 'sport', terre: 11, title: 'La sortie à la patinoire',
@@ -194,7 +194,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-spo-t12-2', theme: 'sport', terre: 12, title: 'Le nouveau gardien',
-    text: 'Au début de l\'année, un garçon nommé Tom est {arrivé|acc.pp-etre} dans notre équipe de football. Il venait d\'une autre ville et ne connaissait encore personne. L\'entraîneur lui a proposé de garder les buts, un poste que personne ne {voulait|conj.imparfait}. Au début, Tom plongeait souvent un {peu|homo.peu-peut} trop tard. Alors nous l\'avons {aidé|conj.passe-compose} à chaque entraînement, et il a beaucoup progressé. Samedi dernier, il a arrêté un tir incroyable, et {toute|homo.tout-tous} l\'équipe s\'est {précipitée|acc.pp-etre} vers lui pour le féliciter. Depuis, Tom {est|homo.et-est} devenu notre ami, et les {encouragements|acc.pluriel-nom} qu\'il lance depuis sa cage nous donnent des ailes. Une équipe gagne d\'abord grâce à l\'amitié !'
+    text: 'Au début de l\'année, un garçon nommé Tom est {arrivé|acc.pp-etre} dans notre équipe de football. Il venait d\'une autre ville et ne connaissait encore personne. L\'entraîneur lui a proposé de garder les buts, un poste que personne ne {voulait|conj.imparfait}. Au début, Tom plongeait souvent un {peu|homo.peu-peut} trop tard. Alors nous l\'avons {aidé|acc.pp-avoir} à chaque entraînement, et il a beaucoup progressé. Samedi dernier, il a arrêté un tir incroyable, et {toute|homo.tout-tous} l\'équipe s\'est {précipitée|acc.pp-etre} vers lui pour le féliciter. Depuis, Tom {est|homo.et-est} devenu notre ami, et les {encouragements|acc.pluriel-nom} qu\'il lance depuis sa cage nous donnent des ailes. Une équipe gagne d\'abord grâce à l\'amitié !'
   },
   {
     id: 'd-spo-t12-3', theme: 'sport', terre: 12, title: 'Le basket en fauteuil',

@@ -50,8 +50,8 @@ LettresBank.fiche('contes-irlande', {
     ]
   },
   quiz: [
-    { q: 'Quel est le métier du leprechaun ?', choix: ['cordonnier', 'forgeron', 'meunier', 'tisserand'], ok: 0 },
-    { q: 'Où vit le peuple des fées, selon les paysans irlandais ?', choix: ['sous les collines', 'dans les nuages', 'au fond des puits', 'dans les châteaux en ruine'], ok: 0 },
+    { q: 'Que les fées retirent-elles à Lusmore, qui a complété leur chanson ?', choix: ['sa bosse', 'sa barbe', 'ses rides', 'sa boiterie'], ok: 0 },
+    { q: 'Comment Oonagh cache-t-elle Fin M\'Coul quand le géant Cucullin arrive ?', choix: ['en bébé dans un berceau', 'sous un tas de foin', 'au fond du puits', 'dans une grande marmite'], ok: 0 },
     { q: 'Qui est Fin M\'Coul ?', choix: ['un géant', 'un lutin', 'un roi des sirènes', 'un prêtre'], ok: 0 }
   ],
   carte: { nom: 'William Butler Yeats', dates: '1865-1939', fait: 'Grand poète irlandais, il a reçu le prix Nobel de littérature en 1923.' }

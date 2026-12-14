@@ -1,9 +1,9 @@
-/** Fiche complète : La Famille Moumine (Tove Jansson). */
+/** Fiche complète : Moumine le troll (Tove Jansson). */
 LettresBank.fiche('moumines', {
   auteur: [
     'Tove Jansson naît en 1914 à Helsinki, en Finlande, dans une famille d\'artistes : son père est sculpteur et sa mère dessinatrice. Elle parle suédois, comme une partie des Finlandais, et elle écrit tous ses livres dans cette langue.',
     'Elle devient peintre et dessinatrice. Pendant les années sombres de la Seconde Guerre mondiale, elle commence à imaginer la vallée des Moumines, un monde paisible où l\'on peut se réfugier.',
-    'Le premier livre des Moumines paraît en 1945. La Famille Moumine, publié en 1948, est le troisième. C\'est lui qui rend ses personnages célèbres, d\'abord en Suède et en Finlande, puis dans le monde entier.',
+    'Le premier livre des Moumines paraît en 1945. Moumine le troll, publié en 1948, est le troisième (son titre suédois veut dire « le chapeau du magicien »). C\'est lui qui rend ses personnages célèbres, d\'abord en Suède et en Finlande, puis dans le monde entier.',
     'Tove Jansson illustre elle-même ses livres. Elle aime passionnément la mer : pendant de nombreux étés, elle vit dans une petite cabane sur une île rocheuse du golfe de Finlande.'
   ],
   avant: {
@@ -50,8 +50,8 @@ LettresBank.fiche('moumines', {
     ]
   },
   quiz: [
-    { q: 'Que fait la famille Moumine pendant l\'hiver ?', choix: ['elle dort jusqu\'au printemps', 'elle part en voyage', 'elle construit un igloo', 'elle patine sur la rivière'], ok: 0 },
-    { q: 'Quel objet magique Moumine et ses amis trouvent-ils sur la montagne ?', choix: ['un chapeau', 'une baguette', 'une lampe', 'un miroir'], ok: 0 },
+    { q: 'Que deviennent les coquilles d\'œuf jetées dans le chapeau ?', choix: ['de petits nuages', 'des bulles de savon', 'des étoiles de mer', 'des flocons de neige'], ok: 0 },
+    { q: 'Qui reconnaît Moumine quand le chapeau l\'a transformé ?', choix: ['sa mère', 'son père', 'le vagabond', 'le collectionneur'], ok: 0 },
     { q: 'De quel instrument joue le vagabond, meilleur ami de Moumine ?', choix: ['de l\'harmonica', 'du violon', 'du tambour', 'de la flûte'], ok: 0 }
   ],
   carte: { nom: 'Tove Jansson', dates: '1914-2001', fait: 'En 1966, elle a reçu le prix Hans-Christian-Andersen, la plus haute récompense de la littérature pour la jeunesse.' }

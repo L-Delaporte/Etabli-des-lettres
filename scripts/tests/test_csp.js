@@ -19,7 +19,8 @@ if (/<style/.test(html)) errors.push('index.html : balise <style>');
 if (/\sstyle="/.test(html)) errors.push('index.html : attribut style');
 if (/\son[a-z]+="/.test(html)) errors.push('index.html : gestionnaire d\'événement en attribut');
 // Ressources chargées (script, style, image…) ; un simple lien <a href> vers un autre site est permis
-if (/<(?!a\s)[a-z]+\s[^>]*\b(src|href)="(https?:)?\/\//i.test(html)) errors.push('index.html : ressource externe');
+// (l'adresse canonique de la page n'est pas une ressource chargée)
+if (/<(?!a\s)(?!link rel="canonical")[a-z]+\s[^>]*\b(src|href)="(https?:)?\/\//i.test(html)) errors.push('index.html : ressource externe');
 
 (function walk(dir) {
   for (const e of fs.readdirSync(path.join(ROOT, dir), { withFileTypes: true })) {

@@ -9,6 +9,7 @@ LettresBank.fiche('snark', {
   avant: {
     resume: 'Un équipage farfelu débarque sur une île pour chasser le Snark, une créature que personne n\'a jamais vue. À bord : un boulanger, un banquier, un boucher et même un castor. Pour se guider, leur chef a une carte très spéciale : elle est entièrement blanche.',
     conseils: [
+      'Le poème anglais de Lewis Carroll est libre de droits, mais ses traductions françaises sont récentes et encore protégées : cherche-le en bibliothèque.',
       'C\'est un poème, mais il raconte une histoire. Lis-le à voix haute : le rythme fait la moitié du plaisir.',
       'Ne cherche pas à tout comprendre. C\'est du « nonsense », un humour anglais où l\'absurde a ses propres règles.',
       'Choisis si possible une édition bilingue, pour t\'amuser à comparer l\'anglais et le français.',
@@ -46,8 +47,8 @@ LettresBank.fiche('snark', {
     ]
   },
   quiz: [
-    { q: 'Qu\'y a-t-il de spécial sur la carte de l\'expédition ?', choix: ['elle est toute blanche', 'elle est à l\'envers', 'elle est déchirée', 'elle est en or'], ok: 0 },
-    { q: 'Quel animal fait partie de l\'équipage ?', choix: ['un castor', 'un perroquet', 'un lapin', 'un chat'], ok: 0 },
+    { q: 'Selon le chef, combien de fois faut-il dire une chose pour qu\'elle soit vraie ?', choix: ['trois fois', 'deux fois', 'sept fois', 'dix fois'], ok: 0 },
+    { q: 'Combien de bagages le boulanger a-t-il oubliés sur la plage ?', choix: ['quarante-deux', 'vingt-quatre', 'trente-six', 'cinquante'], ok: 0 },
     { q: 'Avec quel objet le chef commande-t-il son équipage ?', choix: ['une cloche', 'un sifflet', 'un tambour', 'une trompette'], ok: 0 }
   ],
   carte: { nom: 'Lewis Carroll', dates: '1832-1898', fait: 'Il a écrit La Chasse au Snark à l\'envers, en partant du dernier vers.' }

@@ -52,7 +52,7 @@ LettresBank.fiche('contes-islandais', {
   quiz: [
     { q: 'Comment appelle-t-on les elfes en Islande ?', choix: ['le peuple caché', 'le peuple des neiges', 'les petits voisins', 'les gens du volcan'], ok: 0 },
     { q: 'Où vivent les elfes, d\'après les contes ?', choix: ['dans les rochers', 'au fond des lacs', 'dans les nuages', 'dans les arbres'], ok: 0 },
-    { q: 'Quel animal de la mer tient une place importante dans ces contes ?', choix: ['le phoque', 'le dauphin', 'la pieuvre', 'le requin'], ok: 0 }
+    { q: 'Dans le conte de la peau de phoque, où l\'homme cache-t-il la peau qu\'il a trouvée ?', choix: ['dans un coffre fermé à clé', 'sous un tas de foin', 'au fond d\'une barque', 'sous une pierre plate'], ok: 0 }
   ],
   carte: { nom: 'Jón Árnason', dates: '1819-1888', fait: 'Bibliothécaire à Reykjavík, il a réuni les contes de toute l\'Islande grâce aux lettres envoyées par des gens de tout le pays.' }
 });

@@ -5,7 +5,7 @@ LettresBank.auteur('l-frank-baum', {
   pays: 'États-Unis',
   photo: { texte: 'George Steckel, domaine public', lien: 'https://commons.wikimedia.org/wiki/File:L._Frank_Baum_(1911).jpg' },
   bio: [
-    'Lyman Frank Baum naît dans l\'État de New York. À dix-sept ans, il reçoit de son père une petite machine à imprimer. Avec son frère, il fabrique aussitôt un journal.',
+    'Lyman Frank Baum naît dans l\'État de New York. Vers quinze ans, il reçoit de son père une petite machine à imprimer. Avec son frère, il fabrique aussitôt un journal.',
     'Il essaie ensuite beaucoup de métiers : acteur, marchand, journaliste, voyageur de commerce. Il publie même un livre sur l\'élevage des poules ! Le soir, il invente des histoires pour ses quatre fils.',
     'En 1900, Le Magicien d\'Oz connaît un succès immense. Les enfants réclament la suite, et Baum retourne treize fois au pays d\'Oz. Il cherche aussi à porter ses histoires au cinéma, un art alors tout nouveau.'
   ],

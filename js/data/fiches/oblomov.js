@@ -7,7 +7,7 @@ LettresBank.fiche('oblomov', {
     'Le roman paraît en 1859 dans une revue. Il fait aussitôt parler de lui : le mot « oblomovisme », employé dans le roman, devient célèbre grâce à un article du critique Dobrolioubov, et il entre dans la langue russe.'
   ],
   avant: {
-    resume: 'Saint-Pétersbourg, au milieu du XIXe siècle. Ilia Ilitch Oblomov, un jeune propriétaire terrien, passe ses journées allongé sur son divan, en robe de chambre. Ce matin-là, des soucis l\'attendent, des visiteurs se succèdent… et il n\'arrive toujours pas à se lever.',
+    resume: 'Saint-Pétersbourg, au milieu du XIXe siècle. Ilia Ilitch Oblomov, un propriétaire terrien d\'une trentaine d\'années, passe ses journées allongé sur son divan, en robe de chambre. Ce matin-là, des soucis l\'attendent, des visiteurs se succèdent… et il n\'arrive toujours pas à se lever.',
     conseils: [
       'La première partie raconte une seule journée, très lentement. C\'est voulu : la lenteur fait partie de l\'humour du livre.',
       'Ne manque pas le chapitre du « Songe d\'Oblomov », dans la première partie. C\'est l\'un des plus beaux du roman.',

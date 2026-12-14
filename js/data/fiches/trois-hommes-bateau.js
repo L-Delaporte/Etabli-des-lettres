@@ -50,8 +50,8 @@ LettresBank.fiche('trois-hommes-bateau', {
   },
   quiz: [
     { q: 'Comment s\'appelle le chien des trois amis ?', choix: ['Montmorency', 'Toby', 'Bobby', 'Rex'], ok: 0 },
-    { q: 'Sur quel fleuve se déroule le voyage ?', choix: ['la Tamise', 'la Seine', 'le Rhin', 'le Danube'], ok: 0 },
-    { q: 'Pourquoi les trois amis décident-ils de partir ?', choix: ['ils se croient épuisés et veulent se reposer', 'ils cherchent un trésor', 'ils fuient leurs dettes', 'ils ont gagné un concours'], ok: 0 }
+    { q: 'Que veut accrocher l\'oncle Podger, en mettant toute la maison sens dessus dessous ?', choix: ['un tableau', 'un miroir', 'une étagère', 'un rideau'], ok: 0 },
+    { q: 'Que les trois amis n\'arrivent-ils pas à ouvrir, faute d\'ouvre-boîte ?', choix: ['une boîte d\'ananas', 'une boîte de sardines', 'une boîte de pêches', 'une boîte de haricots'], ok: 0 }
   ],
   carte: { nom: 'Jerome K. Jerome', dates: '1859-1927', fait: 'Avant de connaître le succès, il a été employé des chemins de fer, comédien et journaliste. Ce livre l\'a rendu célèbre du jour au lendemain.' }
 });

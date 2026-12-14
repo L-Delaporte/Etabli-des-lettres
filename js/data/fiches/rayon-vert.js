@@ -49,7 +49,7 @@ LettresBank.fiche('rayon-vert', {
     ]
   },
   quiz: [
-    { q: 'Dans quel pays se déroule Le Rayon vert ?', choix: ['en Écosse', 'en Irlande', 'en Norvège', 'en Islande'], ok: 0 },
+    { q: 'Quel est le métier d\'Olivier Sinclair, le jeune homme que rencontre Helena ?', choix: ['peintre', 'médecin', 'avocat', 'banquier'], ok: 0 },
     { q: 'Comment s\'appellent les oncles d\'Helena ?', choix: ['Sam et Sib Melvill', 'Tom et Tim Campbell', 'Ned et Ted Mac Gregor', 'Bob et Bill Mac Leod'], ok: 0 },
     { q: 'Dans quelle petite ville de bord de mer le groupe guette-t-il d\'abord le rayon vert ?', choix: ['Oban', 'Édimbourg', 'Aberdeen', 'Inverness'], ok: 0 }
   ],

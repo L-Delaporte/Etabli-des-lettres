@@ -48,9 +48,9 @@ LettresBank.fiche('gosta-berling', {
     ]
   },
   quiz: [
-    { q: 'Quel était le métier de Gösta Berling avant d\'arriver à Ekeby ?', choix: ['pasteur', 'médecin', 'forgeron', 'capitaine'], ok: 0 },
+    { q: 'La nuit de Noël, avec qui les Cavaliers concluent-ils un pacte dans la forge ?', choix: ['avec le diable', 'avec le gouverneur', 'avec un marchand de fer', 'avec l\'évêque'], ok: 0 },
     { q: 'Comment s\'appelle le cheval noir de Gösta ?', choix: ['Don Juan', 'Tancrède', 'Sintram', 'Corinne'], ok: 0 },
-    { q: 'Combien de Cavaliers vivent à Ekeby ?', choix: ['douze', 'trois', 'sept', 'vingt'], ok: 0 }
+    { q: 'Combien de domaines ce pacte de Noël confie-t-il aux Cavaliers ?', choix: ['sept', 'deux', 'douze', 'vingt'], ok: 0 }
   ],
   carte: { nom: 'Selma Lagerlöf', dates: '1858-1940', fait: 'Elle était institutrice quand elle a écrit son premier roman, Gösta Berling.' }
 });

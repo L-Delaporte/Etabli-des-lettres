@@ -365,6 +365,7 @@ window.LETTRES_IMG_V = {
   "icone-180.png": '0b1dfba4',
   "icone-192.png": 'd30cf454',
   "icone-512.png": 'a5a81c20',
+  "icone-maskable-512.png": '4d6fa62b',
   "livres/academie-kleks-mini.webp": '3313c75b',
   "livres/academie-kleks.webp": 'eace1bfa',
   "livres/alice-mini.webp": '9c0d758f',

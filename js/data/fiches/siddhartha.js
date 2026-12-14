@@ -50,7 +50,7 @@ LettresBank.fiche('siddhartha', {
   },
   quiz: [
     { q: 'Comment s\'appelle l\'ami d\'enfance de Siddhartha ?', choix: ['Govinda', 'Gotama', 'Arjuna', 'Rama'], ok: 0 },
-    { q: 'Que fait le père de Siddhartha ?', choix: ['il est brahmane', 'il est marchand', 'il est roi', 'il est potier'], ok: 0 },
+    { q: 'Arrivé en ville, quels sont les trois savoir-faire dont Siddhartha se vante ?', choix: ['penser, attendre et jeûner', 'chanter, danser et prier', 'chasser, pêcher et nager', 'soigner, tisser et cuisiner'], ok: 0 },
     { q: 'Avec qui Siddhartha part-il vivre dans la forêt au début du livre ?', choix: ['des ascètes errants', 'des chasseurs', 'des marchands', 'des soldats'], ok: 0 }
   ],
   carte: { nom: 'Hermann Hesse', dates: '1877-1962', fait: 'Prix Nobel de littérature en 1946, il était aussi peintre amateur : il a réalisé des milliers d\'aquarelles des paysages du Tessin.' }

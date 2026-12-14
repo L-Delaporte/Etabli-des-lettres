@@ -49,8 +49,8 @@ LettresBank.fiche('contes-topelius', {
   },
   quiz: [
     { q: 'De quelle région du Grand Nord vient Sampo Lappelill ?', choix: ['la Laponie', 'l\'Islande', 'le Groenland', 'l\'Écosse'], ok: 0 },
-    { q: 'Quel cadeau magique la princesse Adalmina reçoit-elle, toute petite ?', choix: ['une perle', 'une couronne d\'or', 'un miroir', 'un cheval blanc'], ok: 0 },
-    { q: 'Quels repères guident les deux enfants vers leur maison ?', choix: ['un bouleau et une étoile', 'un pont et une rivière', 'un moulin et une cloche', 'un lac et une montagne'], ok: 0 }
+    { q: 'Où la princesse Adalmina perd-elle sa perle, quand elle s\'échappe du palais ?', choix: ['dans un ruisseau', 'dans la neige', 'au bal du château', 'dans un champ de blé'], ok: 0 },
+    { q: 'Que se passe-t-il pour Sampo pendant sa course de nuit vers la montagne du roi ?', choix: ['il tombe de son traîneau', 'il casse un de ses skis', 'il s\'endort en chemin', 'son renne refuse d\'avancer'], ok: 0 }
   ],
   carte: { nom: 'Zacharias Topelius', dates: '1818-1898', fait: 'Il écrivait en suédois, mais ses contes ont fait aimer à des générations d\'enfants les forêts, les lacs et la neige de la Finlande.' }
 });

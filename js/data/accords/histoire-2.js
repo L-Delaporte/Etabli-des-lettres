@@ -97,11 +97,11 @@
     H('a6-his-401', 4, T, 'La boussole des marins, ce sont les Chinois qui l\'ont', 'fabriquer', 'fabriquée', 'les premiers.', '« L\' » remplace « la boussole », pas « les marins » ni « les Chinois » : placé avant, il donne l\'accord au féminin.'),
     H('a6-his-402', 4, T, 'Le coq et la Marianne, les Français les ont', 'choisir', 'choisis', 'comme symboles de leur pays.', '« Les » remplace un nom masculin et un nom féminin : placé avant, il donne l\'accord au masculin pluriel.'),
     H('a6-his-403', 4, T, 'La carte que Bougainville et ses marins ont', 'rapporter', 'rapportée', 'montre des îles du Pacifique.', 'Avec « avoir », on oublie le sujet. Ils ont rapporté quoi ? « que », c\'est-à-dire « la carte », placé avant.'),
-    H('a6-his-404', 4, T, 'Quels beaux cadeaux les ambassadeurs du Siam ont', 'offrir', 'offerts', 'au roi Louis XIV !', 'Ils ont offert quoi ? « quels beaux cadeaux », placé avant le verbe : accord au masculin pluriel, offerts.'),
+    H('a6-his-404', 4, T, 'Quels beaux cadeaux les ambassadeurs du Siam ont', 'offrir', 'offerts', 'au roi Louis XIV !', 'Ils ont offert quoi ? « quels beaux cadeaux », placés avant le verbe : accord au masculin pluriel, offerts.'),
     H('a6-his-405', 4, T, 'Des graines venues de Chine, le voyageur en a', 'rapporter', 'rapporté', 'plusieurs sacs pour le jardin du roi.', 'Piège : le petit mot placé avant est « en », pas « les ». « En » ne commande pas l\'accord : le participe reste « rapporté ».'),
     H('a6-his-406', 4, T, 'Ces belles cartes de pays lointains, les géographes les ont', 'graver', 'gravées', 'sur des plaques de cuivre.', '« Les » remplace « ces belles cartes », pas « pays » : placé avant, il donne l\'accord au féminin pluriel.'),
     H('a6-his-407', 4, T, 'Les noms que les savants ont', 'donner', 'donnés', 'au mètre et au gramme viennent du grec.', 'Ils ont donné quoi ? « que », c\'est-à-dire « les noms », placé avant : accord au masculin pluriel, donnés.'),
-    H('a6-his-408', 4, T, 'Quelle devise la République a-t-elle', 'choisir', 'choisie', 'pour ses mairies et ses écoles ?', 'Elle a choisi quoi ? « quelle devise », placé avant le verbe : le participe s\'accorde au féminin singulier.'),
+    H('a6-his-408', 4, T, 'Quelle devise la République a-t-elle', 'choisir', 'choisie', 'pour ses mairies et ses écoles ?', 'Elle a choisi quoi ? « quelle devise », placée avant le verbe : le participe s\'accorde au féminin singulier.'),
     H('a6-his-409', 4, T, 'Les pierres que les bâtisseurs ont', 'devoir', 'dû', 'tailler font la beauté de Notre-Dame.', 'Piège : « que » répond à « tailler quoi ? », pas à « dû ». Ils ont dû tailler les pierres : le participe reste « dû ».'),
     H('a6-his-410', 4, T, 'Le vent du large, les marins vikings l\'ont', 'apprivoiser', 'apprivoisé', 'avec leurs grandes voiles carrées.', '« L\' » remplace « le vent du large », masculin singulier, placé avant : l\'accord ne change rien, apprivoisé.')
   ]);
@@ -178,7 +178,7 @@
     N('a8-his-206', 2, T, 'Cette carte ancienne de la Provence montre', '73', 'soixante-treize', 'villages.', 'On met un trait d\'union entre les nombres plus petits que cent : soixante et treize s\'écrivent soixante-treize.'),
     N('a8-his-207', 2, T, 'Sur la maquette de l\'école, le château fort compte', '18', 'dix-huit', 'tours.', 'Les nombres plus petits que cent prennent un trait d\'union entre leurs morceaux : dix et huit donnent dix-huit.'),
     N('a8-his-208', 2, T, 'Le cloître de cette abbaye compte', '134', 'cent trente-quatre', 'colonnes sculptées.', '« Cent » n\'est pas multiplié : pas de s. Un trait d\'union relie « trente » et « quatre ».'),
-    N('a8-his-209', 2, T, 'La bibliothèque de ce monastère garde plus de', '1 500', 'mille cinq cents', 'manuscrits.', 'Pas de « un » devant « mille », qui reste invariable. « Cent », multiplié par cinq, termine le nombre : cinq cents.'),
+    N('a8-his-209', 2, T, 'La bibliothèque de ce monastère garde plus de', '1 500', 'mille cinq cents', 'manuscrits.', 'Pas de « un » devant « mille », qui reste invariable. « Cent », multiplié par cinq, termine le nombre : cinq cents.', { variants: ['quinze cents', 'quinze-cents'] }),
     N('a8-his-210', 2, T, 'Pour lire le journal, un Chinois connaît environ', '3 000', 'trois mille', 'caractères d\'écriture.', '« Mille » ne prend jamais de s, même quand il est multiplié par trois : on écrit « trois mille ».'),
 
     // Palier 3 : saisie, nombres plus longs

@@ -50,8 +50,8 @@ LettresBank.fiche('petit-cheval-bossu', {
     ]
   },
   quiz: [
-    { q: 'Qui est Ivan dans sa famille ?', choix: ['le plus jeune des trois fils', 'le fils aîné', 'le fils unique', 'le neveu du paysan'], ok: 0 },
-    { q: 'De quelle couleur est la jument qu\'Ivan attrape dans le champ ?', choix: ['blanche', 'noire', 'rousse', 'grise'], ok: 0 },
+    { q: 'Comment Ivan s\'y prend-il pour attraper la jument ?', choix: ['il saute sur son dos, à l\'envers', 'il lui lance un lasso de corde', 'il l\'attire avec du pain', 'il l\'enferme dans la grange'], ok: 0 },
+    { q: 'Que donne la jument à Ivan, en plus du petit cheval bossu ?', choix: ['deux chevaux noirs à crinière d\'or', 'un coffre rempli de pièces d\'or', 'une bride qui rend invisible', 'une selle brodée d\'argent'], ok: 0 },
     { q: 'Qu\'est-ce qu\'Ivan trouve en chemin et qui brille dans la nuit ?', choix: ['une plume de l\'oiseau de feu', 'une couronne d\'or', 'une lanterne magique', 'un anneau de diamant'], ok: 0 }
   ],
   carte: { nom: 'Piotr Erchov', dates: '1815-1869', fait: 'Il a écrit ce conte en vers à dix-neuf ans environ, alors qu\'il était encore étudiant. Ce fut le grand succès de sa vie.' }

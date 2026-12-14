@@ -48,9 +48,9 @@ LettresBank.fiche('riviere-envers', {
     ]
   },
   quiz: [
-    { q: 'Quel est le métier de Tomek au début du livre ?', choix: ['épicier', 'boulanger', 'pêcheur', 'forgeron'], ok: 0 },
-    { q: 'Comment s\'appelle la rivière qui coule à l\'envers ?', choix: ['la Qjar', 'la Loire', 'la Vltava', 'la Volga'], ok: 0 },
-    { q: 'Que demande la jeune fille à Tomek ?', choix: ['de l\'eau de la rivière', 'une carte du pays', 'du pain pour la route', 'une boussole'], ok: 0 }
+    { q: 'Comment s\'appelle la forêt que Tomek doit traverser ?', choix: ['la forêt de l\'Oubli', 'la forêt des Rêves', 'la forêt des Ombres', 'la forêt du Silence'], ok: 0 },
+    { q: 'Quel village étonnant Tomek découvre-t-il pendant son voyage ?', choix: ['le village des Parfumeurs', 'le village des Horlogers', 'le village des Potiers', 'le village des Musiciens'], ok: 0 },
+    { q: 'Quel animal énorme aide les héros à franchir la montagne ?', choix: ['un panda', 'un aigle', 'un éléphant', 'un chameau'], ok: 0 }
   ],
   carte: { nom: 'Jean-Claude Mourlevat', dates: 'né en 1952', fait: 'Avant d\'écrire, il a été professeur d\'allemand puis comédien. En 2021, il a reçu le prix Astrid-Lindgren pour l\'ensemble de son œuvre.' }
 });

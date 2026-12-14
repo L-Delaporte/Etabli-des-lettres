@@ -50,7 +50,7 @@ LettresBank.fiche('kojiki', {
     ]
   },
   quiz: [
-    { q: 'Que plongent Izanagi et Izanami dans l\'océan ?', choix: ['une lance ornée de joyaux', 'un miroir', 'une épée de bronze', 'une branche de cerisier'], ok: 0 },
+    { q: 'Quel objet les dieux suspendent-ils à un arbre pour faire sortir Amaterasu de sa cachette ?', choix: ['un miroir', 'une cloche', 'une lanterne', 'un arc'], ok: 0 },
     { q: 'De quoi Amaterasu est-elle la déesse ?', choix: ['du Soleil', 'de la Lune', 'de la mer', 'du riz'], ok: 0 },
     { q: 'Où Amaterasu se cache-t-elle, plongeant le monde dans la nuit ?', choix: ['dans une grotte', 'au fond de la mer', 'derrière la Lune', 'dans une forêt de bambous'], ok: 0 }
   ],

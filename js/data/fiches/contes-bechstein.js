@@ -48,8 +48,8 @@ LettresBank.fiche('contes-bechstein', {
     ]
   },
   quiz: [
-    { q: 'Dans « Petite table, couvre-toi », quel animal donne des pièces d\'or ?', choix: ['un âne', 'une poule', 'un cheval', 'une chèvre'], ok: 0 },
-    { q: 'Que fait la petite table magique quand on lui en donne l\'ordre ?', choix: ['elle se couvre de bons plats', 'elle se met à danser', 'elle devient une barque', 'elle répond aux questions'], ok: 0 },
+    { q: 'Dans « Petite table, couvre-toi », qui donne aux trois frères leurs objets magiques ?', choix: ['un petit vieux de la forêt', 'une fée des eaux', 'un roi de passage', 'une vieille sorcière'], ok: 0 },
+    { q: 'Dans « Petite table, couvre-toi », comment l\'aubergiste découvre-t-il le secret des frères ?', choix: ['il les épie par la porte', 'il les fait trop boire', 'un oiseau le lui révèle', 'il lit leurs lettres'], ok: 0 },
     { q: 'Dans « Petite table, couvre-toi », quel troisième objet magique accompagne la table et l\'âne ?', choix: ['un bâton qui sort d\'un sac', 'une flûte enchantée', 'un miroir qui parle', 'des bottes de sept lieues'], ok: 0 }
   ],
   carte: { nom: 'Ludwig Bechstein', dates: '1801-1860', fait: 'Au milieu du XIXe siècle, son livre de contes était plus lu en Allemagne que celui des frères Grimm.' }

@@ -48,8 +48,8 @@ LettresBank.fiche('james-peche', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appellent les tantes de James ?', choix: ['Piquette et Éponge', 'Prunelle et Brosse', 'Épine et Savonnette', 'Rosette et Citrouille'], ok: 0 },
-    { q: 'Que contient le sac donné à James par le vieil homme ?', choix: ['de petites choses vertes', 'des pièces d\'or', 'des plumes bleues', 'une carte au trésor'], ok: 0 },
+    { q: 'Avec quoi James attache-t-il les oiseaux qui soulèvent la pêche ?', choix: ['avec des fils de soie', 'avec des cordes à linge', 'avec des tiges de lierre', 'avec des lacets de bottes'], ok: 0 },
+    { q: 'Que mangent les voyageurs pendant leur long voyage ?', choix: ['la chair de la pêche', 'des poissons pêchés en mer', 'des biscuits secs', 'des baies sauvages'], ok: 0 },
     { q: 'Où James rencontre-t-il ses nouveaux amis ?', choix: ['au cœur de la pêche', 'dans la cave', 'à l\'école', 'sur la plage'], ok: 0 }
   ],
   carte: { nom: 'Roald Dahl', dates: '1916-1990', fait: 'Pour James, il a choisi des petites bêtes, car il trouvait que d\'autres auteurs avaient déjà raconté presque tous les animaux.' }

@@ -52,7 +52,7 @@ LettresBank.fiche('capitaine-grant', {
   },
   quiz: [
     { q: 'Où se trouve la bouteille qui contient le message ?', choix: ['dans le ventre d\'un requin', 'sur une plage', 'dans une grotte', 'au fond d\'un coffre'], ok: 0 },
-    { q: 'Comment s\'appelle le yacht de lord Glenarvan ?', choix: ['le Duncan', 'le Nautilus', 'le Scotia', 'l\'Hispaniola'], ok: 0 },
+    { q: 'Quelle langue Paganel a-t-il apprise par erreur, en croyant étudier l\'espagnol ?', choix: ['le portugais', 'l\'italien', 'le latin', 'l\'anglais'], ok: 0 },
     { q: 'Quel est le métier de Jacques Paganel ?', choix: ['géographe', 'médecin', 'cuisinier', 'peintre'], ok: 0 }
   ],
   carte: { nom: 'Jules Verne', dates: '1828-1905', fait: 'Son père voulait qu\'il prenne sa place comme homme de loi à Nantes. Après ses études de droit, il a préféré écrire.' }

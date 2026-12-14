@@ -50,9 +50,9 @@ LettresBank.fiche('contes-norvegiens', {
     ]
   },
   quiz: [
-    { q: 'Combien de boucs veulent traverser le pont ?', choix: ['trois', 'deux', 'quatre', 'sept'], ok: 0 },
+    { q: 'Quel premier cadeau le Vent du Nord donne-t-il au garçon pour sa farine ?', choix: ['une nappe magique', 'une bourse sans fond', 'une flûte enchantée', 'une poule aux œufs d\'or'], ok: 0 },
     { q: 'Qui vit sous le pont que les boucs doivent traverser ?', choix: ['un troll', 'un dragon', 'une sorcière', 'un loup'], ok: 0 },
-    { q: 'Quel animal frappe à la porte dans « À l\'est du soleil et à l\'ouest de la lune » ?', choix: ['un ours blanc', 'un loup gris', 'un renard', 'un élan'], ok: 0 }
+    { q: 'Dans Le Mari qui devait garder la maison, où le mari fait-il monter la vache ?', choix: ['sur le toit', 'dans le grenier', 'dans la cuisine', 'sur la charrette'], ok: 0 }
   ],
   carte: { nom: 'Asbjørnsen et Moe', dates: 'XIXe siècle', fait: 'Peter Christen Asbjørnsen (1812-1885) et Jørgen Moe (1813-1882) étaient amis depuis l\'école. Le premier était naturaliste, le second devint évêque.' }
 });

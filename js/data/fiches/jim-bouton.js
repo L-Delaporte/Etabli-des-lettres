@@ -48,7 +48,7 @@ LettresBank.fiche('jim-bouton', {
     ]
   },
   quiz: [
-    { q: 'Comment le petit Jim arrive-t-il sur l\'île ?', choix: ['dans un colis', 'à la nage', 'en ballon', 'sur le dos d\'une baleine'], ok: 0 },
+    { q: 'Qu\'a de particulier Monsieur Tur Tur, rencontré dans le désert ?', choix: ['il paraît plus grand de loin', 'il devient invisible la nuit', 'il ne parle qu\'en chantant', 'il ne dort jamais'], ok: 0 },
     { q: 'Comment s\'appelle la locomotive de Lucas ?', choix: ['Emma', 'Lili', 'Berta', 'Clara'], ok: 0 },
     { q: 'Quelle princesse Jim et Lucas veulent-ils aider ?', choix: ['Li Si', 'Aurore', 'Mina', 'Isabelle'], ok: 0 }
   ],

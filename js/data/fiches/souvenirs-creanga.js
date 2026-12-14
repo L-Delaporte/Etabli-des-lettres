@@ -1,7 +1,7 @@
 /** Fiche complète : Souvenirs d'enfance (Ion Creangă). */
 LettresBank.fiche('souvenirs-creanga', {
   auteur: [
-    'Ion Creangă naît en 1837 ou en 1839 (les documents ne s\'accordent pas) à Humulești, un village de paysans au pied des montagnes de Moldavie, dans l\'actuelle Roumanie. Ses parents sont des paysans, et sa mère rêve pour lui d\'une vie meilleure.',
+    'Ion Creangă naît en 1837 ou en 1839 (les documents ne s\'accordent pas) à Humulești, un village au pied des montagnes de Moldavie, dans l\'actuelle Roumanie. Ses parents sont des paysans, et sa mère rêve pour lui d\'une vie meilleure.',
     'Elle voudrait en faire un prêtre : il étudie dans plusieurs écoles, puis au séminaire de Iași. Il devient ensuite instituteur et écrit des livres de lecture pour apprendre aux enfants à lire.',
     'À Iași, il se lie d\'amitié avec le grand poète Mihai Eminescu, qui l\'encourage à écrire. Creangă lit ses contes à un cercle d\'écrivains, la société Junimea, qui les publie dans sa revue. Les Souvenirs d\'enfance y paraissent à partir de 1881.',
     'Ses Souvenirs d\'enfance, publiés en plusieurs parties, sont devenus l\'un des livres les plus aimés des Roumains. On admire sa langue savoureuse, pleine de dictons, comme celle des conteurs de village.'

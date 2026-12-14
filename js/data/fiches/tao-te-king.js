@@ -50,9 +50,9 @@ LettresBank.fiche('tao-te-king', {
     ]
   },
   quiz: [
-    { q: 'Combien de chapitres compte le livre ?', choix: ['81', '12', '100', '365'], ok: 0 },
-    { q: 'Que veut dire le mot chinois « Tao » ?', choix: ['la Voie', 'le ciel', 'la montagne', 'l\'empereur'], ok: 0 },
-    { q: 'Quel élément le livre prend-il souvent en exemple pour sa douceur et sa force ?', choix: ['l\'eau', 'le feu', 'le fer', 'la foudre'], ok: 0 }
+    { q: 'Au chapitre 11, combien de rayons se réunissent autour du moyeu de la roue ?', choix: ['trente', 'douze', 'cent', 'huit'], ok: 0 },
+    { q: 'Au chapitre 60, gouverner un grand royaume est comparé à faire cuire…', choix: ['un petit poisson', 'un grand pain', 'une marmite de riz', 'une soupe de légumes'], ok: 0 },
+    { q: 'Selon le chapitre 17, quel est le meilleur des chefs ?', choix: ['celui qu\'on remarque à peine', 'celui que le peuple loue', 'celui que le peuple craint', 'celui qui commande le plus fort'], ok: 0 }
   ],
   carte: { nom: 'Lao-tseu', dates: 'vers le VIe siècle av. J.-C.', fait: 'Son existence est incertaine. La légende raconte qu\'il serait parti vers l\'ouest monté sur un buffle, après avoir écrit son livre.' }
 });

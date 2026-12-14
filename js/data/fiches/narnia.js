@@ -50,9 +50,9 @@ LettresBank.fiche('narnia', {
     ]
   },
   quiz: [
-    { q: 'Qui passe la première par l\'armoire ?', choix: ['Lucy', 'Susan', 'Peter', 'Edmund'], ok: 0 },
+    { q: 'Quand Lucy revient de Narnia la première fois, combien de temps a passé dans la maison ?', choix: ['presque aucun', 'une nuit entière', 'trois jours', 'une semaine'], ok: 0 },
     { q: 'Quelle créature est Monsieur Tumnus ?', choix: ['un faune', 'un nain', 'un castor', 'un centaure'], ok: 0 },
-    { q: 'Quelle saison règne à Narnia quand les enfants arrivent ?', choix: ['l\'hiver', 'le printemps', 'l\'été', 'l\'automne'], ok: 0 }
+    { q: 'Quel objet Mme Castor regrette-t-elle de ne pas pouvoir emporter ?', choix: ['sa machine à coudre', 'sa vieille horloge', 'sa théière à fleurs', 'son rouet de bois'], ok: 0 }
   ],
   carte: { nom: 'C. S. Lewis', dates: '1898-1963', fait: 'Professeur à Oxford puis à Cambridge, il était un grand ami de Tolkien : ils se lisaient leurs manuscrits à voix haute.' }
 });

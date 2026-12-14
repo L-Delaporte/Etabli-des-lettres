@@ -130,7 +130,7 @@ const nextQ = `document.querySelector('.ex-actions .btn').click(), true`;
     if (!/🏆 93/.test(await ev('document.getElementById("hdrTrophies").textContent'))) throw new Error('en-tête non mis à jour');
     // Même après une bonne réponse, le rappel de la règle explique pourquoi
     const recall = await ev('(document.querySelector(".ex-result .recall") || {}).textContent || ""');
-    if (!/^C'est bien « /.test(recall)) throw new Error('rappel de la règle absent après une bonne réponse');
+    if (!/^C'est bien «[ \u202F]/.test(recall)) throw new Error('rappel de la règle absent après une bonne réponse');
     return `${tr} trophées`;
   });
 
@@ -146,7 +146,7 @@ const nextQ = `document.querySelector('.ex-actions .btn').click(), true`;
     return demo.slice(0, 60);
   });
 
-  await step('Saisie libre stricte : « a » refusé pour « à », différence affichée', async () => {
+  await step('Saisie libre stricte : « a » refusé pour « à » (pas un simple accent), différence affichée', async () => {
     await ev(`location.hash = '#/carnet'`); await sleep(100);
     await ev(`(() => { LettresEngine.startTerre('homo-1'); LettresEngine.state.item = Object.assign({}, LettresEngine.bankOf('homo-1').find(x => x.id === 'h1-417'));
       location.hash = '#/terre/homo-1'; return true; })()`);
@@ -154,7 +154,10 @@ const nextQ = `document.querySelector('.ex-actions .btn').click(), true`;
     await ev(`document.querySelector('.answer-input input').value = 'a'; document.querySelector('.answer-input button').click(); true`);
     await waitFor('!!document.querySelector(".feedback.ko")');
     const fb = await ev('document.querySelector(".feedback.ko").textContent');
-    if (!/accent/.test(fb)) throw new Error(fb);
+    // a / à : deux mots différents, pas une étourderie d'accent
+    if (/accent/.test(fb) || !/il fallait écrire/.test(fb)) throw new Error(fb);
+    if (!(await ev('!!document.querySelector(".diff")'))) throw new Error('différence non affichée');
+    if (!(await ev('document.querySelector(".ex-actions .btn").disabled'))) throw new Error('après une erreur, « Phrase suivante » attend un instant');
     await shot('04-saisie');
     return fb.slice(0, 60);
   });

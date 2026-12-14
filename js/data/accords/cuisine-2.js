@@ -101,7 +101,7 @@
     H('a6-cui-405', 4, T, 'Les oranges que Mamie a', 'presser', 'pressées', 'donnent un jus très sucré.', 'Mamie a pressé quoi ? « que », c\'est-à-dire « les oranges », et non « un jus » : accord au féminin pluriel.'),
     H('a6-cui-406', 4, T, 'Nos invitées sont arrivées, et nous leur avons', 'servir', 'servi', 'un gratin dauphinois.', '« Leur » est placé avant, mais il répond à « à qui ? », pas à « quoi ? ». Nous avons servi quoi ? « un gratin », après : servi.'),
     H('a6-cui-407', 4, T, 'La pâte à pizza que vous avez', 'étaler', 'étalée', 'est très fine.', 'Vous avez étalé quoi ? « que », c\'est-à-dire « la pâte », et non « pizza » : accord au féminin singulier, étalée.'),
-    H('a6-cui-408', 4, T, 'Les nems que nos voisins nous ont', 'offrir', 'offerts', 'sont bien croustillants.', 'Ils ont offert quoi ? « que », qui remplace « les nems », masculin pluriel, placé avant : on écrit offerts.'),
+    H('a6-cui-408', 4, T, 'Les nems que nos voisins nous ont', 'offrir', 'offerts', 'sont bien croustillants.', 'Ils ont offert quoi ? « que », qui remplace « les nems », masculin pluriel, placés avant : on écrit offerts.'),
     H('a6-cui-409', 4, T, 'Quelle belle omelette aux herbes Jules a', 'réussir', 'réussie', 'du premier coup !', 'Jules a réussi quoi ? « quelle belle omelette », placée tout au début, avant le verbe : accord au féminin singulier, réussie.'),
     H('a6-cui-410', 4, T, 'Les courgettes que les jardiniers ont', 'récolter', 'récoltées', 'cet été serviront pour la ratatouille.', 'Pas d\'accord avec « les jardiniers » : ils ont récolté quoi ? « que », c\'est-à-dire « les courgettes », féminin pluriel.')
   ]);

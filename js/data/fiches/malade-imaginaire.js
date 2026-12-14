@@ -52,8 +52,8 @@ LettresBank.fiche('malade-imaginaire', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appelle la servante d\'Argan ?', choix: ['Toinette', 'Dorine', 'Nicole', 'Zerbinette'], ok: 0 },
-    { q: 'Quel métier Argan veut-il pour le mari de sa fille ?', choix: ['médecin', 'notaire', 'avocat', 'marchand'], ok: 0 },
+    { q: 'Comment s\'appelle la petite sœur d\'Angélique ?', choix: ['Louison', 'Lucile', 'Marotte', 'Henriette'], ok: 0 },
+    { q: 'Quel cadeau Thomas Diafoirus offre-t-il à Angélique ?', choix: ['sa thèse', 'un bouquet de fleurs', 'une bague', 'son portrait'], ok: 0 },
     { q: 'Que fait Argan dans la toute première scène ?', choix: ['il compte ce qu\'il doit à son apothicaire', 'il dort dans son fauteuil', 'il se dispute avec son frère', 'il écrit une lettre à sa fille'], ok: 0 }
   ],
   carte: { nom: 'Molière', dates: '1622-1673', fait: 'Fils d\'un tapissier du roi, il a choisi le théâtre plutôt que le métier de son père, et pris le nom de Molière pour la scène.' }

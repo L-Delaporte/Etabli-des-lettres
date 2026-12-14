@@ -51,9 +51,9 @@ LettresBank.fiche('petite-fadette', {
     ]
   },
   quiz: [
-    { q: 'Comment appelle-t-on les jumeaux dans le Berry du roman ?', choix: ['les bessons', 'les doublets', 'les pareils', 'les jumelots'], ok: 0 },
+    { q: 'Chez qui Landry part-il travailler, dans une ferme voisine ?', choix: ['le père Caillaud', 'le père Bastien', 'le père Maurice', 'le père Léonard'], ok: 0 },
     { q: 'Quel surnom donne-t-on à Fanchon Fadet ?', choix: ['le grelet', 'la pie', 'la belette', 'la fourmi'], ok: 0 },
-    { q: 'Comment s\'appelle le frère jumeau de Landry ?', choix: ['Sylvinet', 'Jeanet', 'Germain', 'Pierrot'], ok: 0 }
+    { q: 'Que demande Fadette à Landry pour le payer de son aide ?', choix: ['de danser avec elle à la fête', 'de lui offrir un ruban neuf', 'de l\'emmener au marché', 'de lui donner un agneau'], ok: 0 }
   ],
   carte: { nom: 'George Sand', dates: '1804-1876', fait: 'Pour circuler librement dans Paris, elle portait parfois des vêtements d\'homme, ce qui étonnait beaucoup à son époque.' }
 });

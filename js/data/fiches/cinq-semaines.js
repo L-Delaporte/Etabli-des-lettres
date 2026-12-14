@@ -4,7 +4,7 @@ LettresBank.fiche('cinq-semaines', {
     'Jules Verne naît à Nantes en 1828. Il part à Paris étudier le droit, mais il rêve surtout d\'écrire : il compose des pièces de théâtre et des récits, sans grand succès pendant des années.',
     'Passionné de sciences et de géographie, il lit tous les récits d\'explorateurs. À son époque, l\'intérieur de l\'Afrique est encore mal connu des Européens, et les journaux suivent les expéditions qui cherchent les sources du Nil.',
     'Il est ami du photographe Nadar, grand amateur de ballons. Verne imagine alors un voyage en ballon au-dessus de l\'Afrique, avec une invention qui permet de monter et de descendre sans perdre de gaz.',
-    'L\'éditeur Pierre-Jules Hetzel publie le roman au tout début de 1863. C\'est le premier roman de Verne et un grand succès : il marque le début des « Voyages extraordinaires ».'
+    'L\'éditeur Pierre-Jules Hetzel publie le roman au tout début de 1863. C\'est le premier roman publié de Verne et un grand succès : il marque le début des « Voyages extraordinaires ».'
   ],
   avant: {
     resume: 'Londres, 1862. Le docteur Samuel Fergusson annonce un projet fou : traverser l\'Afrique d\'est en ouest, en ballon. Les savants applaudissent, les journaux se moquent, son ami Kennedy tente de l\'en dissuader. Mais Fergusson a tout calculé, et rien ne l\'arrêtera.',
@@ -53,5 +53,5 @@ LettresBank.fiche('cinq-semaines', {
     { q: 'D\'où part le ballon pour traverser l\'Afrique ?', choix: ['de l\'île de Zanzibar', 'du Caire', 'd\'Alger', 'de Dakar'], ok: 0 },
     { q: 'Quelle est la grande spécialité de Dick Kennedy ?', choix: ['la chasse', 'la cuisine', 'la peinture', 'la musique'], ok: 0 }
   ],
-  carte: { nom: 'Jules Verne', dates: '1828-1905', fait: 'Cinq semaines en ballon est son premier roman. Son succès marque le début d\'une longue collaboration avec l\'éditeur Hetzel.' }
+  carte: { nom: 'Jules Verne', dates: '1828-1905', fait: 'Cinq semaines en ballon est son premier roman publié. Son succès marque le début d\'une longue collaboration avec l\'éditeur Hetzel.' }
 });

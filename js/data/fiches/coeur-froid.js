@@ -48,8 +48,8 @@ LettresBank.fiche('coeur-froid', {
     ]
   },
   quiz: [
-    { q: 'Quel est le métier de Peter Munk ?', choix: ['charbonnier', 'bûcheron', 'meunier', 'forgeron'], ok: 0 },
-    { q: 'Dans quelle région se passe le conte ?', choix: ['la Forêt-Noire', 'les Alpes', 'la forêt de Bohême', 'les bords de la mer du Nord'], ok: 0 },
+    { q: 'Quel jour de la semaine faut-il être né pour voir le petit Homme de verre ?', choix: ['un dimanche', 'un lundi', 'un jeudi', 'un vendredi'], ok: 0 },
+    { q: 'Quelle fabrique Peter demande-t-il au petit Homme de verre ?', choix: ['une verrerie', 'un moulin', 'une scierie', 'une brasserie'], ok: 0 },
     { q: 'Comment s\'appelle le petit esprit des sapins que Peter va trouver ?', choix: ['le petit Homme de verre', 'le Roi des aulnes', 'le Nain de pierre', 'l\'Esprit du vent'], ok: 0 }
   ],
   carte: { nom: 'Wilhelm Hauff', dates: '1802-1827', fait: 'Mort à 24 ans, il a eu le temps d\'écrire trois almanachs de contes, toujours lus et adaptés en Allemagne deux siècles plus tard.' }

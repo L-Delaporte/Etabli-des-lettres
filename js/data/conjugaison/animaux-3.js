@@ -63,7 +63,7 @@
     J('c10-ani-103', 1, T, 'Il faut que la petite Dachenka', 'être', 'soit', 'sage pendant que son maître la dessine.', '« Il faut que » demande le subjonctif. Le verbe être est irrégulier : qu\'elle soit, avec -t à la 3e personne.', ['est', 'sera', 'sois']),
     J('c10-ani-104', 1, T, 'Je veux que vous', 'venir', 'veniez', 'voir les cigognes sur le clocher.', '« Je veux que » demande le subjonctif. Avec « vous », la terminaison est -iez : que vous veniez.', ['venez', 'viendrez', 'venions']),
     J('c10-ani-105', 1, T, 'Pour que les chevreaux', 'grandir', 'grandissent', 'bien, le fermier leur donne du lait.', '« Pour que » exprime un but et demande le subjonctif. « Grandir » est comme « finir » : qu\'ils grandissent.', ['grandiront', 'grandissaient', 'grandisse']),
-    J('c10-ani-106', 1, T, 'Il faut que j\'', 'aller', 'aille', 'nourrir les poules avant l\'école.', '« Il faut que » demande le subjonctif. « Aller » est irrégulier : que j\'aille, avec -e et sans s.', ['vais', 'irai', 'ailles']),
+    J('c10-ani-106', 1, T, 'Il faut que j\'', 'aller', 'aille', 'nourrir les poules avant l\'école.', '« Il faut que » demande le subjonctif. « Aller » est irrégulier : que j\'aille, avec -e et sans s.', ['allais', 'irai', 'ailles']),
     J('c10-ani-107', 1, T, 'La soigneuse aimerait que tu', 'faire', 'fasses', 'le tour de l\'enclos avec elle.', 'Un souhait, « aimerait que », demande le subjonctif. « Faire » change de radical : que tu fasses, avec -es.', ['fais', 'feras', 'fassent']),
     J('c10-ani-108', 1, T, 'Il faut que les élèves', 'avoir', 'aient', 'des jumelles pour observer les rapaces.', '« Il faut que » demande le subjonctif. Avoir est irrégulier : qu\'ils aient, avec -ent.', ['ont', 'auront', 'ait']),
     J('c10-ani-109', 1, T, 'Nous ouvrons la haie pour que le hérisson', 'pouvoir', 'puisse', 'passer.', '« Pour que » exprime un but : subjonctif. « Pouvoir » change de radical : qu\'il puisse, avec -e.', ['peut', 'pourra', 'puisses']),
@@ -190,7 +190,7 @@
     C('c12-ani-205', 2, T, 'Ce matin, la cane a', 'conduire', 'conduit', 'ses canetons jusqu\'à la mare.', '« Ce matin » et l\'auxiliaire « a » forment le passé composé. Au féminin, « conduite » : le participe finit par -t.'),
     D('c12-ani-206', 2, T, 'Si nous avions des ailes, nous', 'voler', 'volerions', 'avec les oies sauvages.', '« Si nous avions » est à l\'imparfait : la suite est au conditionnel. Avec « nous », -rions : nous volerions.'),
     S('c12-ani-207', 2, T, 'Ce jour-là, les cigognes', 'arriver', 'arrivèrent', 'au village et s\'installèrent sur le clocher.', '« Ce jour-là » et « s\'installèrent » : récit au passé simple. Avec « elles », un verbe en -er fait -èrent.'),
-    O('c12-ani-208', 2, T, '', 'prendre', 'Prenez', 'des graines pour les canards, les enfants !', 'On s\'adresse à plusieurs enfants : impératif avec « vous ». « Prendre » fait prenez, sans sujet.'),
+    O('c12-ani-208', 2, T, '', 'prendre', 'Prenez', 'vos graines pour les canards, les enfants !', 'On s\'adresse à plusieurs enfants (« vos graines ») : impératif avec « vous ». « Prendre » fait prenez, sans sujet.'),
     J2('c12-ani-209', 2, T, 'Il faut que le poulain', 'aller', 'aille', 'au pré avec sa mère.', '« Il faut que » demande le subjonctif. « Aller » est irrégulier : qu\'il aille, avec -e.'),
     E('c12-ani-210', 2, T, 'Les élèves ont', 'dessiner', 'dessiné', 'les oiseaux du parc.', 'Après l\'auxiliaire avoir (ont), on écrit le participe passé : remplace par « vendu », c\'est -é.'),
 
@@ -207,11 +207,11 @@
     E('c12-ani-310', 3, T, 'Sans faire de bruit, nous avons essayé d\'', 'approcher', 'approcher', 'les biches.', 'Après « essayé de », le verbe reste à l\'infinitif, même si « avons » est tout près : remplace par « vendre », c\'est -er.'),
 
     // Palier 4 : saisie, pièges
-    Fu('c12-ani-401', 4, T, 'Demain, c\'est promis, j\'', 'emmener', 'emmènerai', 'mon petit frère voir les poneys.', '« Demain, c\'est promis » : futur certain. Avec « je », -rai sans s ; le e du radical prend un accent grave : emmènerai.'),
-    D('c12-ani-402', 4, T, 'Bonjour docteur, je', 'vouloir', 'voudrais', 'savoir si notre lapin peut manger des fanes de carottes.', 'Sans « si », c\'est le conditionnel de politesse : il adoucit une demande. « Vouloir » change de radical, voudr-, et avec « je » on écrit -rais, pas -rai.'),
+    Fu('c12-ani-401', 4, T, 'Demain, c\'est promis, j\'', 'emmener', 'emmènerai', 'mon petit frère voir les poneys et nous leur donnerons des carottes.', '« Demain, c\'est promis » et « donnerons » : futur certain. Avec « je », -rai sans s ; le e du radical prend un accent grave : emmènerai.'),
+    D('c12-ani-402', 4, T, 'Si nous avions un grand jardin, je', 'vouloir', 'voudrais', 'adopter deux lapins nains.', '« Si nous avions » est à l\'imparfait : la suite est au conditionnel. « Vouloir » change de radical, voudr-, et avec « je » on écrit -rais, pas -rai.'),
     Im('c12-ani-403', 4, T, 'Chaque été, il y a longtemps, mes cousins et moi', 'observer', 'observions', 'les castors au bord de la rivière.', '« Il y a longtemps » et « chaque été » : imparfait d\'habitude. « Mes cousins et moi », c\'est « nous » : -ions.'),
     Pr('c12-ani-404', 4, T, 'En ce moment, chaque matin, le fermier', 'appeler', 'appelle', 'ses vaches pour la traite.', '« En ce moment » indique le présent. « Appeler » double le l devant un e muet : il appelle.'),
-    S('c12-ani-405', 4, T, 'Alors, le faon', 'venir', 'vint', 'boire au ruisseau, sous nos yeux émerveillés.', '« Alors » marque une action du récit : passé simple. « Venir » fait « il vint », en -int.'),
+    S('c12-ani-405', 4, T, 'Alors, le faon', 'venir', 'vint', 'boire au ruisseau, puis il repartit dans les bois.', '« Alors » et « repartit » marquent des actions du récit : passé simple. « Venir » fait « il vint », en -int.'),
     O('c12-ani-406', 4, T, 'Ces graines sont pour les poules :', 'lancer', 'lances', '-en une poignée près du poulailler, Tom.', 'On parle à Tom : impératif. Devant « en », un verbe en -er prend un s pour la liaison : lances-en.'),
     J2('c12-ani-407', 4, T, 'Avant que vous', 'partir', 'partiez', 'du parc, allez dire au revoir aux loutres.', '« Avant que » demande le subjonctif. Avec « vous », la terminaison est -iez : que vous partiez.'),
     Q2('c12-ani-408', 4, T, 'Quand nous sommes arrivés, la lionne et ses petits', EA, 'étaient', 'déjà partis se reposer à l\'ombre.', '« La lionne et ses petits » = ils. « Partir » prend être : ils étaient partis, avant notre arrivée.'),

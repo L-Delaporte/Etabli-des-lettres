@@ -51,7 +51,7 @@ LettresBank.fiche('messire-thadee', {
     ]
   },
   quiz: [
-    { q: 'En quelle année commence l\'histoire ?', choix: ['1811', '1789', '1830', '1863'], ok: 0 },
+    { q: 'Après la chasse au lièvre, sur quoi deux invités du Juge se disputent-ils sans fin ?', choix: ['sur leurs deux lévriers', 'sur leurs deux chevaux', 'sur leurs deux fusils', 'sur leurs deux jardins'], ok: 0 },
     { q: 'Que vont cueillir les habitants du manoir dans la forêt ?', choix: ['des champignons', 'des fraises', 'des noisettes', 'des fleurs'], ok: 0 },
     { q: 'De quel instrument le Wojski, maître des chasses, joue-t-il en forêt ?', choix: ['du cor', 'du violon', 'de la flûte', 'du tambour'], ok: 0 }
   ],

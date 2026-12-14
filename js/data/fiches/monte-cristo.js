@@ -52,8 +52,8 @@ LettresBank.fiche('monte-cristo', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appelle le navire d\'Edmond Dantès au début du roman ?', choix: ['le Pharaon', 'le Nautilus', 'la Méduse', 'l\'Hispaniola'], ok: 0 },
-    { q: 'Comment s\'appelle la fiancée d\'Edmond ?', choix: ['Mercédès', 'Constance', 'Ninon', 'Milady'], ok: 0 },
+    { q: 'Comment Edmond fait-il la connaissance de l\'abbé Faria au château d\'If ?', choix: ['l\'abbé creuse un tunnel', 'on les enferme ensemble', 'ils se croisent dans la cour', 'un geôlier les présente'], ok: 0 },
+    { q: 'Quel objet, rapporté par Edmond de son voyage, sert à l\'accuser ?', choix: ['une lettre', 'un coffret de bijoux', 'un sac de pièces d\'or', 'une carte marine'], ok: 0 },
     { q: 'Dans quelle prison Edmond est-il enfermé ?', choix: ['le château d\'If', 'la Bastille', 'la tour de Londres', 'le fort de Joux'], ok: 0 }
   ],
   carte: { nom: 'Alexandre Dumas', dates: '1802-1870', fait: 'Avec l\'argent de ses succès, il fit construire près de Paris un château qu\'il baptisa Monte-Cristo, comme son roman.' }

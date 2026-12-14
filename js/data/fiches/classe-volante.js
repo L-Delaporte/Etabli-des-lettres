@@ -51,7 +51,7 @@ LettresBank.fiche('classe-volante', {
     ]
   },
   quiz: [
-    { q: 'Qu\'est-ce que « La Classe volante » dans l\'histoire ?', choix: ['une pièce de théâtre', 'un avion', 'un jeu de cartes', 'un journal'], ok: 0 },
+    { q: 'Où habite le mystérieux ami adulte des cinq garçons, un ancien médecin ?', choix: ['dans un vieux wagon de train', 'dans une cabane au fond du bois', 'sur une péniche', 'dans un phare'], ok: 0 },
     { q: 'Que prennent les élèves rivaux, en plus de leur prisonnier ?', choix: ['des cahiers de dictée', 'des costumes', 'des gâteaux', 'des luges'], ok: 0 },
     { q: 'Que veut devenir Matthias ?', choix: ['boxeur', 'médecin', 'écrivain', 'capitaine'], ok: 0 }
   ],

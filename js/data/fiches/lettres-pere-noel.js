@@ -46,7 +46,7 @@ LettresBank.fiche('lettres-pere-noel', {
     ]
   },
   quiz: [
-    { q: 'Qui est l\'assistant très maladroit du Père Noël ?', choix: ['l\'Ours polaire', 'un pingouin', 'un renne', 'un phoque'], ok: 0 },
+    { q: 'Quel est le vrai nom de l\'Ours polaire ?', choix: ['Karhu', 'Nanouk', 'Bjorn', 'Mishka'], ok: 0 },
     { q: 'Quel est le rôle de l\'elfe Ilbereth auprès du Père Noël ?', choix: ['secrétaire', 'cuisinier', 'facteur', 'jardinier'], ok: 0 },
     { q: 'Qui sont Paksu et Valkotukka ?', choix: ['les neveux de l\'Ours polaire', 'deux rennes', 'les enfants de Tolkien', 'deux bonshommes de neige'], ok: 0 }
   ],

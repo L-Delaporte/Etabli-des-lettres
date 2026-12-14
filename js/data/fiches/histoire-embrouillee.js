@@ -9,6 +9,7 @@ LettresBank.fiche('histoire-embrouillee', {
   avant: {
     resume: 'Deux voyageurs marchent dans la montagne, une tante passionnée de calculs défie sa nièce Clara, un professeur cherche un logement avec ses élèves… Chaque petite histoire est drôle, et chacune cache une énigme à résoudre.',
     conseils: [
+      'Le texte anglais de Lewis Carroll est libre de droits, mais on le lit en français dans une traduction qui peut être encore protégée : cherche-le en bibliothèque.',
       'Lis d\'abord l\'histoire pour le plaisir, puis relis-la avec un papier et un crayon.',
       'Cherche l\'énigme avant de regarder les solutions, qui sont regroupées après les histoires.',
       'Certaines énigmes sont difficiles, même pour des adultes. Saute-les sans regret ou cherche à plusieurs.',
@@ -47,8 +48,8 @@ LettresBank.fiche('histoire-embrouillee', {
   },
   quiz: [
     { q: 'Comment Lewis Carroll appelle-t-il les chapitres de ce livre ?', choix: ['des nœuds', 'des chants', 'des tiroirs', 'des marches'], ok: 0 },
-    { q: 'Qui lance des défis de calcul à Clara ?', choix: ['sa tante', 'son frère', 'sa voisine', 'son grand-père'], ok: 0 },
-    { q: 'Où marchent les deux voyageurs de la première histoire ?', choix: ['dans la montagne', 'sur une plage', 'dans le désert', 'dans une grande ville'], ok: 0 }
+    { q: 'Dans une gare de Londres, qu\'observent Clara et sa tante ?', choix: ['des trains qui tournent en rond', 'des bateaux sur la Tamise', 'des chevaux de course', 'des oiseaux migrateurs'], ok: 0 },
+    { q: 'D\'après la solution, quelle distance les deux voyageurs ont-ils parcourue ?', choix: ['vingt-quatre milles', 'dix milles', 'quarante milles', 'six milles'], ok: 0 }
   ],
   carte: { nom: 'Lewis Carroll', dates: '1832-1898', fait: 'Professeur de mathématiques, il inventait sans cesse des énigmes, des jeux de mots et des jeux de société.' }
 });

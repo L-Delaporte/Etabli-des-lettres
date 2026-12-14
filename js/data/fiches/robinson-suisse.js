@@ -50,9 +50,9 @@ LettresBank.fiche('robinson-suisse', {
     ]
   },
   quiz: [
-    { q: 'Combien de fils a le pasteur ?', choix: ['quatre', 'deux', 'trois', 'six'], ok: 0 },
-    { q: 'Où la famille construit-elle sa maison ?', choix: ['dans un arbre géant', 'dans une grotte', 'sur la plage', 'sur l\'épave'], ok: 0 },
-    { q: 'Quel est le métier du père ?', choix: ['pasteur', 'capitaine de navire', 'médecin', 'menuisier'], ok: 0 }
+    { q: 'Avec quoi la famille fabrique-t-elle le bateau qui la mène de l\'épave à la terre ?', choix: ['des tonneaux coupés en deux', 'des portes du navire', 'des troncs de palmier', 'des voiles cousues'], ok: 0 },
+    { q: 'Comment la famille monte-t-elle d\'abord dans sa maison de l\'arbre ?', choix: ['par une échelle de corde', 'par un pont de lianes', 'par un mât de navire', 'par une rampe de terre'], ok: 0 },
+    { q: 'Dans quoi la famille taille-t-elle ses premières assiettes et ses bols ?', choix: ['des calebasses', 'des écorces d\'arbre', 'des feuilles roulées', 'de la pierre tendre'], ok: 0 }
   ],
   carte: { nom: 'Johann David Wyss', dates: '1743-1818', fait: 'Il a inventé ce récit pour ses quatre fils. C\'est l\'un d\'eux, Johann Rudolf, qui l\'a publié, et qui a aussi écrit les paroles d\'un ancien hymne suisse.' }
 });

@@ -17,7 +17,7 @@ LettresBank.auteur('john-ruskin', {
     ['Les Pierres de Venise', '1851-1853'],
     ['Il n\'y a de richesse que la vie', '1862'],
     ['Sésame et les Lys', '1865'],
-    ['La Bible d\'Amiens', '1885'],
+    ['La Bible d\'Amiens', '1880-1885'],
     ['Praeterita', '1885-1889']
   ]
 });

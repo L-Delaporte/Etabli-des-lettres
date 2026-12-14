@@ -52,7 +52,7 @@ LettresBank.fiche('regrets', {
     ]
   },
   quiz: [
-    { q: 'Dans quelle ville Du Bellay séjourne-t-il quand il écrit ses sonnets ?', choix: ['Rome', 'Venise', 'Florence', 'Naples'], ok: 0 },
+    { q: 'Dans « Heureux qui, comme Ulysse… », quel fleuve le poète préfère-t-il au Tibre latin ?', choix: ['la Loire', 'la Seine', 'le Rhône', 'la Garonne'], ok: 0 },
     { q: 'Comment s\'appelle le village natal que le poète regrette ?', choix: ['Liré', 'Blois', 'Vendôme', 'Chinon'], ok: 0 },
     { q: 'Quel héros grec le poète nomme-t-il au début de son sonnet le plus célèbre ?', choix: ['Ulysse', 'Achille', 'Hercule', 'Jason'], ok: 0 }
   ],

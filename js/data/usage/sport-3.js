@@ -40,7 +40,7 @@
     O('u9-spo-207', 2, T, 'En natation, Paul monte d\'un', 'niv…', 'niveau', 'cette année.', 'Un niveau, c\'est un nom masculin qui finit par le son « o » : il s\'écrit -eau. Au pluriel : des niveaux.'),
     O('u9-spo-208', 2, T, 'Mon sac de judo pèse trois', 'kil…s', 'kilos', '.', '« Kilo » finit par un simple o, comme vélo. Au pluriel, on ajoute juste un s : trois kilos.'),
     O('u9-spo-209', 2, T, 'L\'entraîneur nous montre une', 'vidé…', 'vidéo', 'du match.', 'Le mot « vidéo » est féminin : comme presque tous les noms féminins, il ne finit pas par -eau. Il s\'écrit avec un simple o, comme radio.'),
-    O('u9-spo-210', 2, T, 'Le pilote saute une bosse avec sa', 'm…to', 'moto', 'de cross.', 'Les deux o de « moto » s\'écrivent simplement o. Le mot est féminin : il ne finit donc pas par -eau.'),
+    O('u9-spo-210', 2, T, 'Le pilote saute une bosse avec sa', 'm…to', 'moto', 'de cross.', 'Les deux o de « moto » s\'écrivent simplement o. C\'est un mot à mémoriser : m-o-t-o, comme « vélo » et « radio ».'),
 
     // Palier 3 : saisie, mots plus longs, la famille est à chercher
     O('u9-spo-301', 3, T, 'Au saut en', 'h…teur', 'hauteur', ', Zoé passe la barre sans la toucher.', 'Pense à « haut » et à « haute » : le son « o » s\'y écrit au. « Hauteur » garde les mêmes lettres.'),
@@ -52,7 +52,7 @@
     O('u9-spo-307', 3, T, 'Après le marathon, les coureurs ont droit à un jour de', 'rep…s', 'repos', '.', 'Pense au verbe « se reposer » : on y entend le s. Le son « o » s\'écrit avec un simple o.'),
     O('u9-spo-308', 3, T, 'Pendant le concours, la cavalière passe au', 'tr…t', 'trot', 'devant les juges.', 'Pense au verbe « trotter » : on y retrouve le o et le t. Le mot « trot » finit donc par un t muet.'),
     O('u9-spo-309', 3, T, 'Avant l\'épreuve, chaque athlète consacre vingt minutes à l\'', 'éch…ffement', 'échauffement', 'de ses muscles.', 'Cherche la famille : « chaud », « chauffer ». Le son « o » s\'y écrit au, et « échauffement » garde les mêmes lettres.'),
-    O('u9-spo-310', 3, T, 'Avant le départ de la régate, la skippeuse consulte la', 'mét…', 'météo', 'pour connaître la force du vent.', '« La météo » est un nom féminin, le début du mot « météorologie » : il ne finit pas par -eau, mais par un simple o, comme la radio.'),
+    O('u9-spo-310', 3, T, 'Avant le départ de la régate, la skippeuse consulte la', 'mét…', 'météo', 'pour connaître la force du vent.', '« Météo » est le début du mot « météorologie » : il finit par un simple o, comme la radio. C\'est un mot à mémoriser.'),
 
     // Palier 4 : saisie, avec des pièges (noms féminins, pluriels en -x)
     O('u9-spo-401', 4, T, 'Au soleil, la skieuse protège sa', 'p…', 'peau', 'avec de la crème.', 'Piège : « la peau » est féminin, et pourtant il finit par -eau. C\'est une des deux exceptions avec « l\'eau ».'),
@@ -101,7 +101,7 @@
     L('u10-spo-306', 3, T, 'Chaque matin du stage, l\'entraîneur', 'rév…', 'réveille', 'les joueurs à sept heures.', 'Ici, ce n\'est pas le nom « un réveil », mais le verbe « réveiller » : un verbe prend toujours la fin longue, il réveille.'),
     L('u10-spo-307', 3, T, 'Chaque soir, les pisteurs', 'patrou…', 'patrouillent', 'sur les pistes pour vérifier que personne n\'est resté en haut.', 'C\'est le verbe « patrouiller » : un verbe prend toujours la fin longue, puis -ent au pluriel : ils patrouillent.'),
     L('u10-spo-308', 3, T, 'Avant le match, les joueurs mangent des', 'nou…s', 'nouilles', '.', 'On dit « une nouille » : avec « une », la fin est longue, -ouille. Au pluriel, on ajoute un s.'),
-    L('u10-spo-309', 3, T, 'Pendant la course d\'orientation, Léa saute les', 'brouss…s', 'broussailles', '.', 'On dit « une broussaille » : avec « une », la fin est longue, -aille. Au pluriel, on ajoute un s.'),
+    L('u10-spo-309', 3, T, 'Pendant la course d\'orientation, Léa saute par-dessus les', 'brouss…s', 'broussailles', '.', 'On dit « une broussaille » : avec « une », la fin est longue, -aille. Au pluriel, on ajoute un s.'),
     L('u10-spo-310', 3, T, 'Ce stage propose un large', 'évent…', 'éventail', 'de sports d\'hiver.', 'On dit « un éventail » : avec « un », la fin est courte, -ail, sans e à la fin.'),
 
     // Palier 4 : saisie, avec les pièges de la carte (-ueil, noms masculins à fin longue)

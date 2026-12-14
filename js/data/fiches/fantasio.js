@@ -49,9 +49,9 @@ LettresBank.fiche('fantasio', {
     ]
   },
   quiz: [
-    { q: 'Dans quelle ville se passe la pièce ?', choix: ['Munich', 'Vienne', 'Mantoue', 'Venise'], ok: 0 },
-    { q: 'Quel personnage Fantasio choisit-il d\'incarner à la cour ?', choix: ['le bouffon', 'le médecin', 'le cuisinier', 'le jardinier'], ok: 0 },
-    { q: 'Qui la princesse Elsbeth doit-elle épouser ?', choix: ['le prince de Mantoue', 'le roi de Bavière', 'Spark', 'le duc de Milan'], ok: 0 }
+    { q: 'Avec qui le prince de Mantoue échange-t-il ses habits ?', choix: ['son aide de camp', 'son cuisinier', 'un valet de chambre', 'un musicien'], ok: 0 },
+    { q: 'Qu\'est-ce que Fantasio pêche au bout d\'un hameçon ?', choix: ['la perruque du prince', 'la couronne du roi', 'le chapeau de Spark', 'le voile de la princesse'], ok: 0 },
+    { q: 'Avec Spark, que dit Fantasio qu\'il aimerait être ?', choix: ['ce monsieur qui passe', 'le roi de Bavière', 'un grand général', 'un capitaine de navire'], ok: 0 }
   ],
   carte: { nom: 'Alfred de Musset', dates: '1810-1857', fait: 'Après l\'échec de sa première pièce, il a écrit un théâtre à lire, qu\'il appelait « Un spectacle dans un fauteuil ». Ces pièces sont pourtant devenues des classiques de la scène.' }
 });

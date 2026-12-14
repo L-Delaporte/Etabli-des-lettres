@@ -9,6 +9,7 @@ LettresBank.fiche('marbacka', {
   avant: {
     resume: 'Selma est une petite fille d\'une ferme suédoise, il y a plus de cent cinquante ans. Un matin, ses jambes ne la portent plus. Toute la famille décide alors de partir au bord de la mer, à Strömstad, en espérant que l\'air marin l\'aidera à marcher de nouveau.',
     conseils: [
+      'Le texte suédois est libre de droits, mais on le lit en français dans une traduction qui peut être encore protégée : cherche-le en bibliothèque.',
       'Ce n\'est pas un roman : le livre est fait de courts souvenirs. Tu peux en lire un ou deux par jour.',
       'Commence par « Le voyage à Strömstad », la partie qui se lit le plus comme une histoire.',
       'Beaucoup de personnes passent dans ces pages. Retiens surtout la famille, les autres ne font souvent qu\'une apparition.',
@@ -48,7 +49,7 @@ LettresBank.fiche('marbacka', {
     ]
   },
   quiz: [
-    { q: 'Où la famille part-elle pour aider Selma à marcher de nouveau ?', choix: ['au bord de la mer', 'à la montagne', 'dans une grande ville', 'au milieu d\'une forêt'], ok: 0 },
+    { q: 'Quel grand lac la famille traverse-t-elle en bateau à vapeur, en route vers Strömstad ?', choix: ['le lac Vänern', 'le lac Vättern', 'le lac Mälar', 'le lac Siljan'], ok: 0 },
     { q: 'Que fait la grand-mère chaque matin avec les enfants ?', choix: ['elle raconte des histoires', 'elle ramasse des œufs', 'elle joue du piano', 'elle fait du pain'], ok: 0 },
     { q: 'Quel oiseau se trouve dans la cabine du capitaine ?', choix: ['un oiseau de paradis', 'un perroquet', 'un albatros', 'un canari'], ok: 0 }
   ],

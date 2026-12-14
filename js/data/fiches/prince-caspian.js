@@ -48,7 +48,7 @@ LettresBank.fiche('prince-caspian', {
     ]
   },
   quiz: [
-    { q: 'Où sont les quatre enfants quand la magie les emporte ?', choix: ['dans une gare', 'dans une armoire', 'sur un bateau', 'dans un grenier'], ok: 0 },
+    { q: 'Qu\'est-ce que les enfants trouvent à manger, le premier jour sur l\'île ?', choix: ['des pommes', 'des noix de coco', 'des oranges', 'des figues'], ok: 0 },
     { q: 'Qui est Trompillon ?', choix: ['un nain', 'un faune', 'un géant', 'un centaure'], ok: 0 },
     { q: 'Quel lien de famille y a-t-il entre Miraz et Caspian ?', choix: ['Miraz est son oncle', 'Miraz est son père', 'Miraz est son frère', 'Miraz est son cousin'], ok: 0 }
   ],

@@ -46,8 +46,8 @@ LettresBank.fiche('chat-livres', {
     ]
   },
   quiz: [
-    { q: 'À qui appartenait la librairie où Rintarō passe son temps ?', choix: ['à son grand-père', 'à son père', 'à sa tante', 'à son professeur'], ok: 0 },
-    { q: 'Qui vient demander de l\'aide à Rintarō ?', choix: ['un chat qui parle', 'un hibou', 'un renard', 'un chien'], ok: 0 },
+    { q: 'À quoi ressemble le chat qui surgit dans la librairie ?', choix: ['un chat tigré', 'un chat tout noir', 'un chat blanc', 'un chat siamois'], ok: 0 },
+    { q: 'Que fait aux livres le professeur rencontré dans l\'un des labyrinthes ?', choix: ['il les réduit à de courts résumés', 'il les recopie à la main', 'il les traduit dans une langue inventée', 'il les cache au fond d\'un puits'], ok: 0 },
     { q: 'Qui est Sayo Yuzuki pour Rintarō ?', choix: ['la déléguée de sa classe', 'sa cousine', 'sa voisine de palier', 'une cliente de la librairie'], ok: 0 }
   ],
   carte: { nom: 'Sōsuke Natsukawa', dates: 'né en 1978', fait: 'Médecin dans la région de Nagano, au Japon, il écrit ses romans à côté de son métier.' }

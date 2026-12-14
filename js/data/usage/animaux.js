@@ -51,7 +51,7 @@
     M('u1-ani-405', 4, T, 'Une', 'perdri…', 'perdrix', 'picore des graines au bord du champ.', 'Piège ! « Perdrix » finit par un x muet, comme « prix ». C\'est un mot à mémoriser.'),
     M('u1-ani-406', 4, T, 'Loin d\'être sale, le', 'por…', 'porc', 'se roule dans la boue pour protéger sa peau du soleil.', 'Piège ! Pense au « porcelet », le petit du porc : on y entend le c. « Porc » finit donc par un c muet.'),
     M('u1-ani-407', 4, T, 'L\'', 'escargo…', 'escargot', 'sort ses cornes après la pluie.', 'Piège ! « Escargot » finit par un t muet que l\'on n\'entend jamais. Retiens-le comme « mot » et « pot ».'),
-    M('u1-ani-408', 4, T, 'Dans la forêt, le', 'cer…', 'cerf', 'porte de grands bois sur la tête.', 'Piège ! Le f de « cerf » ne se prononce pas, et aucun mot courant de la famille ne l\'aide. À mémoriser.'),
+    M('u1-ani-408', 4, T, 'Dans la forêt, le', 'cer…', 'cerf', 'porte de grands bois sur la tête.', 'Piège ! Le f de « cerf » est souvent muet, et aucun mot courant de la famille ne l\'aide. À mémoriser.'),
     M('u1-ani-409', 4, T, 'Le', 'crapau…', 'crapaud', 'chante le soir au bord de la mare.', 'Piège ! « Crapaud » finit par un d muet, comme « chaud ». C\'est un mot à mémoriser.'),
     M('u1-ani-410', 4, T, 'À midi, le soigneur sert le', 'repa…', 'repas', 'des otaries.', 'Piège ! « Repas » finit par un s muet, comme « pas ». Aucun mot de la famille ne l\'aide : à mémoriser.')
   ]);
@@ -199,7 +199,7 @@
     B('u4-ani-403', 4, T, 'En automne, l\'ours prend de l\'', 'embo…point', 'embonpoint', 'avant de dormir.', 'Piège ! « Embonpoint » est une exception : on garde le n devant le p du milieu. À mémoriser.'),
     B('u4-ani-404', 4, T, 'Le', 'ma…chot', 'manchot', 'plonge dans l\'eau glacée.', 'Piège ! La lettre suivante est un c, pas m, b ou p : on écrit donc n, comme dans « un ange ».'),
     B('u4-ani-405', 4, T, 'Dans le sous-bois, un', 'dai…', 'daim', 'aux taches blanches broute en silence.', 'Piège ! Aucune lettre ne suit, la règle ne joue pas, et pourtant « daim » finit par un m, comme « faim ». À mémoriser.'),
-    B('u4-ani-406', 4, T, 'L\'', 'a…tilope', 'antilope', 'boit à la rivière avec son troupeau.', 'Piège ! La lettre suivante est un t, pas m, b ou p : on écrit n. Le p arrive plus loin, sans « an » devant.'),
+    B('u4-ani-406', 4, T, 'L\'', 'a…tilope', 'antilope', 'boit à la rivière avec son troupeau.', 'Piège ! La lettre suivante est un t, pas m, b ou p : on écrit n, comme presque toujours. Le p arrive plus loin, sans « an » devant.'),
     B('u4-ani-407', 4, T, 'Le', 'pi…gouin', 'pingouin', 'vole au ras des vagues.', 'Piège ! La lettre suivante est un g, pas m, b ou p : on écrit donc n, comme dans « un ange ».'),
     B('u4-ani-408', 4, T, 'En hiver, le lièvre variable devient blanc pour se cacher dans les champs', 'e…eigés', 'enneigés', '.', 'Piège ! Après le son « an », la lettre suivante est un n, pas m, b ou p : on écrit donc deux n, comme dans « ennui ».'),
     B('u4-ani-409', 4, T, 'Le', 'sa…glier', 'sanglier', 'cherche des glands sous les chênes.', 'Piège ! La lettre suivante est un g, pas m, b ou p : on écrit donc n, comme dans « une sangle ».'),

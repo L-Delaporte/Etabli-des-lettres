@@ -50,7 +50,7 @@ LettresBank.fiche('deux-lotte', {
   quiz: [
     { q: 'De quelle ville vient Luise ?', choix: ['Vienne', 'Munich', 'Berlin', 'Salzbourg'], ok: 0 },
     { q: 'De quelle ville vient Lotte ?', choix: ['Munich', 'Vienne', 'Hambourg', 'Zurich'], ok: 0 },
-    { q: 'Où Luise et Lotte se rencontrent-elles ?', choix: ['dans une colonie de vacances', 'à l\'école', 'dans un train', 'chez le médecin'], ok: 0 }
+    { q: 'Quel est le métier du père de Luise, à Vienne ?', choix: ['compositeur', 'peintre', 'architecte', 'médecin'], ok: 0 }
   ],
   carte: { nom: 'Erich Kästner', dates: '1899-1974', fait: 'Ses livres ont été interdits par les nazis. Il est pourtant resté en Allemagne, et il a continué à écrire pour les enfants après la guerre.' }
 });

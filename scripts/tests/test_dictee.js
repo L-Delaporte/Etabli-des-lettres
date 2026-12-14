@@ -77,6 +77,32 @@ check(tagsOf('Il regarde le paysage.', 'Il regarde le péizage.')[0] === 'dict.u
 // Copie vide : rien de juste, sans planter
 check(D.correct(SRC, '').wordsOk === 0, 'copie vide');
 
+// Saisies réalistes : rien de juste ne doit être compté faux, une erreur ne compte qu'une fois
+{
+  const all = (src, copy) => D.correct(src, copy).entries.every(e => e.ok);
+  check(all('À midi, Éloïse arrive.', 'A midi, Eloïse arrive.'), 'majuscule accentuée sans accent acceptée');
+  check(D.correct('À midi.', 'A midi.').entries[0].advice === 'majuscule-accent', 'avec un conseil');
+  check(all('Ma sœur a un cœur d\'or.', 'Ma soeur a un coeur d\'or.'), '« oe » pour « œ »');
+  check(all('Il a vingt et un ans et trois cents billes.', 'Il a vingt-et-un ans et trois-cents billes.'), 'nombres de 1990');
+  check(all('Il a vingt-et-un ans.', 'Il a vingt et un ans.'), 'nombres sans traits d\'union');
+  check(all('Les fruits mûrissent, les poires sont mûres.', 'Les fruits murissent, les poires sont mures.'), 'mûr de 1990');
+  check(all('Des sandwichs, des matchs, une clé, un événement.', 'Des sandwiches, des matches, une clef, un évènement.'), 'graphies doubles');
+  check(all('Ils essaieront et balaient.', 'Ils essayeront et balayent.'), 'verbes en -ayer');
+  check(all('Il attend…', 'Il attend...'), '« ... » pour « … »');
+  check(all('Les poneys attendent {leur|homo.leur-leurs|leurs} repas.', 'Les poneys attendent leurs repas.'), 'graphie indécidable à l\'oreille');
+  check(!all('Les poneys attendent {leur|homo.leur-leurs} repas.', 'Les poneys attendent leurs repas.'), 'sans variante, leurs reste faux');
+  const dig = D.correct('Il est né en mille neuf cent soixante-neuf.', 'Il est né en 1969.');
+  check(dig.entries.filter(e => !e.ok).length === 1 && dig.counts['dict.chiffres'] === 1, 'nombre en chiffres : une seule faute');
+  const hy = D.correct('Où vas-tu ?', 'Où vas tu ?');
+  check(hy.counts['dict.trait-union'] === 1 && !hy.counts['dict.ajout'] && hy.wordsOk === 1, 'trait d\'union oublié : une seule faute');
+  const hz = D.correct('Tout à coup, il part.', 'Tout-à-coup, il part.');
+  check(hz.counts['dict.trait-union'] === 1 && hz.entries.filter(e => !e.ok).length === 1, 'trait d\'union en trop : une seule faute');
+  const maj = D.correct('Le chat dort.', 'le chat dort.');
+  check(maj.counts['dict.majuscule'] === 1 && maj.wordsOk === 3 && D.score(maj) > 90, 'majuscule oubliée : le mot n\'est pas perdu');
+  check(!all('Il a mangé.', 'Il a manger.'), 'une vraie faute reste une faute');
+  ['dict.chiffres', 'dict.trait-union'].forEach(t => check(D.helpFor(t).card, `${t} a une carte`));
+}
+
 // Contenu des dictées : forme (scripts/tests/check_dictees.js) et salles complètes
 {
   const { problems } = require('./check_dictees');

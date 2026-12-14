@@ -207,7 +207,7 @@
 
     // Palier 4
     ZL('h12-esp-401', 4, T, 'Cette comète, l\'astronome', 'l\'a', 'repérée la première.', 'On peut dire « l\'astronome l\'avait repérée » : c\'est le verbe avoir, avec « l\' » devant. On écrit « l\'a ».'),
-    ZR('h12-esp-402', 4, T, 'Les astronautes adorent les messages des enfants : ils', 'leur', 'répondent toujours.', 'Devant le verbe « répondent », on peut dire « ils lui répondent » : « leur » ne prend alors jamais de s.'),
+    ZR('h12-esp-402', 4, T, 'Les astronautes adorent les messages des enfants : ils', 'leur', 'répondent toujours.', 'Devant le verbe « répondent », on peut dire « ils lui répondent » : le pronom personnel « leur », devant un verbe, ne prend jamais de s.'),
     ZG('h12-esp-403', 4, T, 'Ma tante, qui travaille à l\'observatoire, est toujours', 'prête', 'à répondre à nos questions.', 'Le mot est loin de « ma tante », mais elle est préparée : « prêt à », au féminin. On écrit « prête ».'),
     ZQ('h12-esp-404', 4, T, '', 'Quant', 'aux comètes, elles reviennent régulièrement près du Soleil.', '« lorsque aux comètes » ne marche pas. Le mot est suivi de « aux » : c\'est « quant », avec un t.'),
     ZP('h12-esp-405', 4, T, 'Le ciel est', 'plutôt', 'clair ce soir : sortons le télescope !', 'Cela veut dire « assez clair ». On ne peut pas dire « plus tard clair » : on écrit « plutôt » en un mot.'),

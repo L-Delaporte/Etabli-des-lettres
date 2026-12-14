@@ -49,8 +49,8 @@ LettresBank.fiche('hobbit', {
     ]
   },
   quiz: [
-    { q: 'Combien de nains viennent chez Bilbo ?', choix: ['treize', 'sept', 'douze', 'neuf'], ok: 0 },
-    { q: 'Comment s\'appelle le magicien qui entraîne Bilbo dans l\'aventure ?', choix: ['Gandalf', 'Thorin', 'Elrond', 'Balin'], ok: 0 },
+    { q: 'Dans la forêt, quel nain tombe dans la rivière enchantée et s\'endort ?', choix: ['Bombur', 'Balin', 'Fili', 'Thorin'], ok: 0 },
+    { q: 'Comment Gandalf fait-il accepter les nains chez Beorn ?', choix: ['il les fait entrer deux par deux', 'il les déguise en marchands', 'il les présente comme des elfes', 'il les cache dans une charrette'], ok: 0 },
     { q: 'Comment s\'appelle le dragon de la Montagne Solitaire ?', choix: ['Smaug', 'Fafnir', 'Glaurung', 'Thror'], ok: 0 }
   ],
   carte: { nom: 'J. R. R. Tolkien', dates: '1892-1973', fait: 'Professeur à Oxford, il a inventé des langues entières, comme celles des elfes, avant même d\'écrire ses histoires.' }

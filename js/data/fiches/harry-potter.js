@@ -50,9 +50,9 @@ LettresBank.fiche('harry-potter', {
     ]
   },
   quiz: [
-    { q: 'D\'où part le train pour l\'école des sorciers ?', choix: ['de la voie 9 ¾', 'de la voie 7 ½', 'de la voie 12', 'de la voie 3 ¼'], ok: 0 },
-    { q: 'Comment appelle-t-on les gens qui n\'ont pas de pouvoirs magiques ?', choix: ['les Moldus', 'les Gnomes', 'les Mortels', 'les Profanes'], ok: 0 },
-    { q: 'Où Harry dort-il chez les Dursley au début du livre ?', choix: ['dans un placard sous l\'escalier', 'au grenier', 'dans la cave', 'dans le salon'], ok: 0 }
+    { q: 'Que fabrique l\'entreprise que dirige l\'oncle Vernon ?', choix: ['des perceuses', 'des voitures', 'des aspirateurs', 'des tondeuses'], ok: 0 },
+    { q: 'Quel cadeau Hagrid fait-il à Harry pour son premier Noël à l\'école ?', choix: ['une flûte en bois', 'une écharpe rouge', 'un petit chaudron', 'une boussole'], ok: 0 },
+    { q: 'Comment s\'appelle l\'esprit frappeur qui sème le désordre au château ?', choix: ['Peeves', 'Rusard', 'Firenze', 'Ollivander'], ok: 0 }
   ],
   carte: { nom: 'J. K. Rowling', dates: 'née en 1965', fait: 'L\'idée de Harry lui est venue en 1990, dans un train en retard entre Manchester et Londres.' }
 });

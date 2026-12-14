@@ -5,7 +5,7 @@ LettresBank.auteur('ferenc-molnar', {
   pays: 'Hongrie',
   photo: { texte: 'Carl Van Vechten, domaine public', lien: 'https://commons.wikimedia.org/wiki/File:Ferenc_Moln%C3%A1r_1941.jpg' },
   bio: [
-    'Ferenc Molnár naît à Budapest, en Hongrie, dans une famille juive. Son père est médecin. Il s\'appelle en réalité Neumann : Molnár, qui veut dire « meunier » en hongrois, est le nom d\'un personnage de l\'une de ses pièces.',
+    'Ferenc Molnár naît à Budapest, en Hongrie, dans une famille juive. Son père est médecin. Il s\'appelle en réalité Neumann. Jeune homme, il prend un nom hongrois, Molnár, qui veut dire « meunier ».',
     'Il étudie le droit, mais devient vite journaliste, puis auteur de théâtre. Ses comédies sont jouées dans toute l\'Europe et souvent adaptées au cinéma.',
     'Pour échapper aux persécutions nazies, il s\'exile en Suisse, puis aux États-Unis, où il finit sa vie. À Budapest, des statues représentent les jeunes héros de son roman le plus célèbre.'
   ],

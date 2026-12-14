@@ -6,7 +6,7 @@ LettresBank.auteur('michael-ende', {
   bio: [
     'Michael Ende naît en Bavière, dans le sud de l\'Allemagne. Il grandit parmi les tableaux de son père, un peintre qui représente des mondes de rêve. Il veut d\'abord devenir comédien, puis il se met à écrire.',
     'Son premier livre pour enfants, l\'histoire de Jim Bouton et d\'un chauffeur de locomotive, reçoit un grand prix en 1961. Installé en Italie, il écrit ensuite Momo et L\'Histoire sans fin, lus dans le monde entier.',
-    'En 1984, L\'Histoire sans fin devient un film. Michael Ende le déteste tellement qu\'il fait retirer son nom du générique !'
+    'En 1984, L\'Histoire sans fin devient un film. Michael Ende le déteste tellement qu\'il demande qu\'on retire son nom du générique !'
   ],
   complet: false,
   livres: [

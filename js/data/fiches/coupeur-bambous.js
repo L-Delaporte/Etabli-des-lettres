@@ -2,7 +2,7 @@
 LettresBank.fiche('coupeur-bambous', {
   auteur: [
     'Personne ne sait qui a écrit ce conte. Il a été composé au Japon vers la fin du IXe siècle ou au début du Xe, à l\'époque de Heian, quand la cour de l\'empereur vivait à Kyōto. Son auteur était sans doute un lettré qui connaissait bien les textes chinois et bouddhiques.',
-    'C\'est le plus ancien récit en prose japonaise qui nous soit parvenu. Le texte qui nous est parvenu est écrit en japonais, et non en chinois, la langue savante de l\'époque.',
+    'C\'est le plus ancien récit en prose japonaise qui nous soit parvenu. Il est écrit en japonais, et non en chinois, la langue savante de l\'époque.',
     'Un siècle plus tard, la romancière Murasaki Shikibu le cite dans son grand roman, le Dit du Genji, et l\'appelle l\'ancêtre de tous les récits.',
     'Le texte a été recopié à la main pendant des siècles. Aujourd\'hui encore, tous les enfants japonais connaissent la princesse Kaguya.'
   ],

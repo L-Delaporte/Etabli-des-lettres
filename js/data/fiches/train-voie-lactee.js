@@ -50,8 +50,8 @@ LettresBank.fiche('train-voie-lactee', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appelle la fête qui a lieu le soir où commence le voyage ?', choix: ['la fête du Centaure', 'la fête de la Lune', 'la fête des Lanternes', 'la fête du Soleil'], ok: 0 },
-    { q: 'Comment s\'appelle l\'ami de Giovanni qui voyage avec lui ?', choix: ['Campanella', 'Zanelli', 'Marcello', 'Ichirō'], ok: 0 },
+    { q: 'Que part chercher Giovanni pour sa mère, le soir de la fête ?', choix: ['du lait', 'du pain', 'du riz', 'du thé'], ok: 0 },
+    { q: 'Qu\'a d\'extraordinaire le billet vert de Giovanni ?', choix: ['il permet d\'aller n\'importe où', 'il change de couleur la nuit', 'il est fait d\'or pur', 'il donne l\'heure exacte'], ok: 0 },
     { q: 'Où Giovanni travaille-t-il après l\'école ?', choix: ['dans une imprimerie', 'dans une boulangerie', 'dans une gare', 'chez un horloger'], ok: 0 }
   ],
   carte: { nom: 'Kenji Miyazawa', dates: '1896-1933', fait: 'Passionné d\'astronomie et de minéraux, il a remanié ce récit pendant des années sans jamais le considérer comme terminé.' }

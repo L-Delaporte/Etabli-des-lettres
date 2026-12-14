@@ -51,7 +51,7 @@ LettresBank.fiche('edda', {
   },
   quiz: [
     { q: 'Comment s\'appelle l\'arbre qui relie les mondes ?', choix: ['Yggdrasil', 'Asgard', 'Midgard', 'Mjöllnir'], ok: 0 },
-    { q: 'Quelle est l\'arme de Thor ?', choix: ['un marteau', 'une lance', 'une épée', 'un arc'], ok: 0 },
+    { q: 'Quels animaux tirent le char de Thor ?', choix: ['deux boucs', 'deux chevaux', 'deux loups', 'deux ours'], ok: 0 },
     { q: 'Qu\'a donné Odin pour boire à la source du savoir ?', choix: ['un œil', 'sa lance', 'son cheval', 'sa couronne'], ok: 0 }
   ],
   carte: { nom: 'Snorri Sturluson', dates: '1179-1241', fait: 'Chef puissant et « diseur des lois » en Islande, il a aussi écrit une grande histoire des rois de Norvège.' }

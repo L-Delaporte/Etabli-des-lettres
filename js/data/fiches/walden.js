@@ -50,7 +50,7 @@ LettresBank.fiche('walden', {
   },
   quiz: [
     { q: 'Près de quelle ville se trouve l\'étang de Walden ?', choix: ['Concord', 'Boston', 'New York', 'Philadelphie'], ok: 0 },
-    { q: 'Quel légume Thoreau cultive-t-il dans le champ qui donne son nom à un chapitre ?', choix: ['des haricots', 'des carottes', 'des choux', 'des tomates'], ok: 0 },
+    { q: 'Combien de chaises Thoreau a-t-il dans sa cabane ?', choix: ['trois', 'une', 'deux', 'cinq'], ok: 0 },
     { q: 'Combien de temps Thoreau a-t-il vécu dans sa cabane au bord de l\'étang ?', choix: ['un peu plus de deux ans', 'six mois', 'dix ans', 'un seul été'], ok: 0 }
   ],
   carte: { nom: 'Henry David Thoreau', dates: '1817-1862', fait: 'Il a aussi écrit La Désobéissance civile, un texte qui a inspiré plus tard Gandhi et Martin Luther King.' }

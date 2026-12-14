@@ -10,7 +10,7 @@
     // Palier 1 : QCM ces / ses / c'est / s'est
     CS('h5-spo-101', 1, T, 'Le gardien de but enfile', 'ses', 'gants et son maillot jaune.', 'Au singulier, on dirait « son gant », comme « son maillot » : les gants sont à lui. On écrit « ses ».'),
     CS('h5-spo-102', 1, T, 'Le judoka plie', 'ses', 'affaires et range son kimono dans son sac.', 'On dirait « son affaire », comme « son kimono » : ce sont les affaires du judoka, les siennes. C\'est « ses ».'),
-    CS('h5-spo-103', 1, T, 'Le cycliste vérifie', 'ses', 'freins avant la course.', 'Au singulier, on dirait « son frein » : les freins sont au cycliste, ce sont les siens. On écrit « ses ».'),
+    CS('h5-spo-103', 1, T, 'Le cycliste vérifie', 'ses', 'freins et son casque avant la course.', 'Au singulier, on dirait « son frein », comme « son casque » : les freins sont au cycliste, ce sont les siens. On écrit « ses ».'),
     CS('h5-spo-104', 1, T, 'Regarde', 'ces', 'nageurs-là : ils plongent en même temps !', 'On montre les nageurs du doigt, ceux-là. Au singulier, on dirait « ce nageur-là » : c\'est « ces ».'),
     CS('h5-spo-105', 1, T, '', 'Ces', 'médailles que tu vois là ont été gagnées par notre club.', 'On montre des médailles précises, celles que tu vois là. Au singulier : « cette médaille ». On écrit « ces ».'),
     CS('h5-spo-106', 1, T, 'Pour la course de demain, je choisis', 'ces', 'chaussures-ci.', 'On montre les chaussures, celles-ci. Au singulier, on dirait « cette chaussure-ci » : c\'est donc « ces ».'),

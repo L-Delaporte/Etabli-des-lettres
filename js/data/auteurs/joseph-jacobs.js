@@ -13,9 +13,9 @@ LettresBank.auteur('joseph-jacobs', {
   livres: [
     ['Les Fables d\'Ésope', '1889'],
     ['Contes de fées anglais', '1890', 'contes-anglais'],
-    ['Celtic Fairy Tales (Contes de fées celtes)', '1892'],
-    ['Indian Fairy Tales (Contes de fées indiens)', '1892'],
-    ['More English Fairy Tales (Autres contes de fées anglais)', '1894'],
-    ['More Celtic Fairy Tales (Autres contes de fées celtes)', '1894']
+    ['Contes de fées celtes', '1892'],
+    ['Contes de fées indiens', '1892'],
+    ['Autres contes de fées anglais', '1894'],
+    ['Autres contes de fées celtes', '1894']
   ]
 });

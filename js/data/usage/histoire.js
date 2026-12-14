@@ -23,7 +23,7 @@
     M('u1-his-201', 2, T, "Le", "chan…", "chant", "des moines résonne sous les voûtes de l'abbaye.", "Pense au verbe « chanter » ou à « chanteur » : on y entend le t. Le mot « chant » finit par un t muet."),
     M('u1-his-202', 2, T, "Le messager du roi traverse la campagne au", "galo…", "galop", ".", "Pense au verbe « galoper » : on y entend le p. Le mot « galop » finit donc par un p muet."),
     M('u1-his-203', 2, T, "Près du four brûlant, la jeune verrière essuie son", "fron…", "front", ".", "Pense à « frontal » ou à « frontière » : le t s'y entend. Le mot « front » garde donc un t muet."),
-    M('u1-his-204', 2, T, "Le", "réci…", "récit", "de la vie de Saint Louis a été écrit par son ami Joinville.", "Pense au verbe « réciter » : on y entend le t. Le mot « récit » finit donc par un t muet."),
+    M('u1-his-204', 2, T, "Le", "réci…", "récit", "de la vie de saint Louis a été écrit par son ami Joinville.", "Pense au verbe « réciter » : on y entend le t. Le mot « récit » finit donc par un t muet."),
     M('u1-his-205', 2, T, "Léonard de Vinci a donné à la Joconde un", "regar…", "regard", "plein de mystère.", "Pense au verbe « regarder » : on y entend le d. Le mot « regard » finit donc par un d muet."),
     M('u1-his-206', 2, T, "L'", "ar…", "art", "du vitrail colore la lumière des cathédrales.", "Pense à « artiste » ou à « artisan » : on y entend le t. Le mot « art » finit donc par un t muet."),
     M('u1-his-207', 2, T, "Les marchands vikings tirent leurs bateaux au", "bor…", "bord", "de la plage.", "Pense à « border » ou à « bordure » : le d s'y entend. Le mot « bord » finit donc par un d muet."),
@@ -95,7 +95,7 @@
 
     // Palier 4 : saisie, exceptions et familles qui ne doublent pas pareil
     D('u2-his-401', 4, T, "Du sommet de la tour Eiffel, on peut", "a…ercevoir", "apercevoir", "tout Paris.", "Piège ! « Apercevoir » commence par ap- mais ne prend qu'un seul p. C'est une exception à mémoriser."),
-    D('u2-his-402', 4, T, "Selon la tradition, Saint Louis écoute chacun avec patience pour", "a…aiser", "apaiser", "les disputes.", "Piège ! « Apaiser » ne prend qu'un seul p. Pense à « la paix », qu'on retrouve dedans."),
+    D('u2-his-402', 4, T, "Selon la tradition, saint Louis écoute chacun avec patience pour", "a…aiser", "apaiser", "les disputes.", "Piège ! « Apaiser » ne prend qu'un seul p. Pense à « la paix », qu'on retrouve dedans."),
     D('u2-his-403', 4, T, "Au XIXe siècle, les jeunes peintres apprennent leur art dans une", "a…adémie", "académie", "de dessin.", "Piège ! « Académie » commence par ac-, mais ne prend qu'un seul c. C'est une exception à mémoriser."),
     D('u2-his-404', 4, T, "En 1889, Paris organise une grande exposition en l'", "ho…eur", "honneur", "du centenaire de la Révolution.", "Le mot « honneur » prend deux n. Attention : sa famille ne double pas toujours, comme « honorer »."),
     D('u2-his-405', 4, T, "Les Grecs organisent les Jeux olympiques pour", "ho…orer", "honorer", "le dieu Zeus.", "Piège ! « Honneur » a deux n, mais « honorer » n'en a qu'un. Une même famille ne double pas toujours."),
@@ -112,7 +112,7 @@
     A('u3-his-102', 1, T, "Le château de Chenonceau enjambe une", "rivi…re", "rivière", ", le Cher.", "Coupe : ri-viè-re. Devant la syllabe « re » au e muet, on écrit è, comme dans « père ».", ["riviére", "riviere", "riviêre"]),
     A('u3-his-103', 1, T, "Le 14 juillet est la", "f…te", "fête", "nationale de la France.", "L'accent circonflexe remplace un ancien s, qu'on retrouve dans « festival » et « festivités ».", ["fète", "fete", "féte"]),
     A('u3-his-104', 1, T, "Jules Ferry rend l'", "…cole", "école", "gratuite pour tous les enfants.", "Coupe : é-co-le. Le e finit la syllabe et se dit « é » : il prend un accent aigu.", ["ecole", "ècole", "êcole"]),
-    A('u3-his-105', 1, T, "Blanche de Castille est la", "m…re", "mère", "de Saint Louis.", "Coupe : mè-re. Devant la syllabe « re » au e muet, on écrit è, comme dans « rivière ».", ["mére", "mere", "mêre"]),
+    A('u3-his-105', 1, T, "Blanche de Castille est la", "m…re", "mère", "de saint Louis.", "Coupe : mè-re. Devant la syllabe « re » au e muet, on écrit è, comme dans « rivière ».", ["mére", "mere", "mêre"]),
     A('u3-his-106', 1, T, "Robin des Bois et ses compagnons vivent dans la", "for…t", "forêt", "de Sherwood.", "L'accent circonflexe remplace un ancien s, qu'on retrouve dans « forestier », celui qui garde la forêt.", ["forèt", "foret", "forét"]),
     A('u3-his-107', 1, T, "Au village gaulois, la", "ch…vre", "chèvre", "donne du lait pour le fromage.", "Coupe : chè-vre. Devant la syllabe « vre » au e muet, on écrit è, comme dans « lièvre ».", ["chévre", "chevre", "chêvre"]),
     A('u3-his-108', 1, T, "La statue de la Liberté porte une couronne sur la", "t…te", "tête", ".", "L'accent circonflexe remplace un ancien s : en ancien français, on écrivait « teste ».", ["tète", "tete", "téte"]),
@@ -128,7 +128,7 @@
     A('u3-his-206', 2, T, "Le Concorde traverse l'océan Atlantique comme un", "…clair", "éclair", ".", "Coupe : é-clair. Le e finit la syllabe et se dit « é » : il prend un accent aigu."),
     A('u3-his-207', 2, T, "Les Grecs inventent le", "th…âtre", "théâtre", "il y a plus de deux mille cinq cents ans.", "Coupe : thé-â-tre. Le e finit la syllabe et se dit « é » : il prend un accent aigu."),
     A('u3-his-208', 2, T, "Au port, chaque", "p…cheur", "pêcheur", "vend ses poissons sur le quai.", "C'est un mot à mémoriser : comme « la pêche », « pêcheur » porte un accent circonflexe sur le e."),
-    A('u3-his-209', 2, T, "Selon la tradition, Saint Louis rend la justice sous un", "ch…ne", "chêne", "à Vincennes.", "C'est un mot à mémoriser : le e de « chêne » porte un accent circonflexe, comme dans « forêt »."),
+    A('u3-his-209', 2, T, "Selon la tradition, saint Louis rend la justice sous un", "ch…ne", "chêne", "à Vincennes.", "C'est un mot à mémoriser : le e de « chêne » porte un accent circonflexe, comme dans « forêt »."),
     A('u3-his-210', 2, T, "En Italie, le peintre Raphaël a été l'", "él…ve", "élève", "du Pérugin.", "Coupe : é-lè-ve. Devant la syllabe « ve » au e muet, on écrit è. Le premier e, lui, prend un accent aigu."),
 
     // Palier 3 : saisie
@@ -151,7 +151,7 @@
     A('u3-his-405', 4, T, "Pour la fête du village, le seigneur offre un grand", "f…stin", "festin", ".", "Piège ! Coupe : fes-tin. Le s se prononce dans la syllabe du e : pas d'accent, même si « fête » en a un."),
     A('u3-his-406', 4, T, "Chez les Incas, un", "m…ssager", "messager", "court porter les nouvelles de relais en relais.", "Piège ! On entend « è », mais le e est suivi de deux s : pas d'accent, comme dans « message »."),
     A('u3-his-407', 4, T, "Pendant l'", "hiv…r", "hiver", ", les paysans du Moyen Âge réparent leurs outils.", "Piège ! Coupe : hi-ver. Le r final se prononce dans la syllabe du e : pas d'accent."),
-    A('u3-his-408', 4, T, "Sur une paroi de Lascaux, on admire un", "c…rf", "cerf", "aux grands bois.", "Piège ! Le r se prononce dans la même syllabe que le e, et le f reste muet : pas d'accent."),
+    A('u3-his-408', 4, T, "Sur une paroi de Lascaux, on admire un", "c…rf", "cerf", "aux grands bois.", "Piège ! Le r se prononce dans la même syllabe que le e, et le f est souvent muet : pas d'accent."),
     A('u3-his-409', 4, T, "Quelques années", "apr…s", "après", "1789, la France adopte le mètre.", "Attention ! Ici, le e est à la fin du mot, devant un s muet, et se dit « è » : on écrit è, comme dans « très »."),
     A('u3-his-410', 4, T, "Sur le chantier de la cathédrale, le maître d'œuvre est le", "ch…f", "chef", "de tous les ouvriers.", "Piège ! Le f se prononce dans la même syllabe que le e : « chef » s'écrit sans accent.")
   ]);
@@ -188,7 +188,7 @@
     B('u4-his-304', 3, T, "Les moines de Cîteaux choisissent une vie", "hu…ble", "humble", "et simple.", "Devant le b, on écrit m au lieu de n : humble. Ici, le u fait le son « un » devant le b."),
     B('u4-his-305', 3, T, "Le château de Chambord est un bel", "exe…ple", "exemple", "de l'art de la Renaissance.", "Devant le p, on écrit m au lieu de n : un exemple, comme un temple."),
     B('u4-his-306', 3, T, "Le jardinier Le Nôtre cherche toujours à", "e…bellir", "embellir", "les jardins du roi.", "Devant le b, on écrit m au lieu de n : embellir, rendre plus beau. Pense au mot « belle »."),
-    B('u4-his-307', 3, T, "Dans la galerie des Glaces, Louis XIV donne des bals", "so…ptueux", "somptueux", ".", "Devant le p, on écrit m au lieu de n : somptueux, comme un temple. Ce mot veut dire « magnifique »."),
+    B('u4-his-307', 3, T, "À Versailles, Louis XIV donne des fêtes et des bals", "so…ptueux", "somptueux", ".", "Devant le p, on écrit m au lieu de n : somptueux, comme un temple. Ce mot veut dire « magnifique »."),
     B('u4-his-308', 3, T, "Même la pluie ne peut", "e…pêcher", "empêcher", "les coureurs du Tour de France de rouler.", "Devant le p, on écrit m au lieu de n : empêcher, comme emporter."),
     B('u4-his-309', 3, T, "Aux Jeux olympiques de Paris, en 1924, le nageur américain Johnny Weissmuller", "re…porte", "remporte", "trois médailles d'or.", "Devant le p, on écrit m au lieu de n : remporter, comme remplir."),
     B('u4-his-310', 3, T, "À Versailles, Marie-Antoinette fait bâtir un hameau", "cha…pêtre", "champêtre", "avec une ferme et un moulin.", "Devant le p, on écrit m au lieu de n : champêtre, comme un champ et la campagne."),
@@ -196,9 +196,9 @@
     // Palier 4 : saisie, exceptions et n devant les autres lettres
     B('u4-his-401', 4, T, "Au XIXe siècle, les enfants achètent parfois un", "bo…bon", "bonbon", "chez l'épicier du village.", "Piège ! Devant le b, « bonbon » garde son n : c'est une exception, comme « bonbonne »."),
     B('u4-his-402', 4, T, "En 1909, le vol de Blériot ne dure qu'une demi-heure environ ;", "néa…moins", "néanmoins", ", il traverse toute la Manche.", "Piège ! Devant le m, « néanmoins » garde son n : c'est une exception à mémoriser."),
-    B('u4-his-403', 4, T, "Les frères Lumière vont", "i…venter", "inventer", "le cinématographe.", "Piège ! Devant le v, on écrit n, pas m : inventer. Le m ne va que devant m, b et p."),
-    B('u4-his-404', 4, T, "Dès son", "e…fance", "enfance", ", Mozart joue à Versailles devant la cour du roi Louis XV.", "Piège ! Devant le f, on écrit n : l'enfance, comme un enfant. Seuls m, b et p appellent le m."),
-    B('u4-his-405', 4, T, "En 1783, la montgolfière va s'", "e…voler", "envoler", "au-dessus d'Annonay.", "Piège ! Pense à « voler » : devant le v, on écrit n. On ne met un m que devant m, b et p."),
+    B('u4-his-403', 4, T, "Les frères Lumière vont", "i…venter", "inventer", "le cinématographe.", "Piège ! Devant le v, on écrit n, pas m : inventer. Le m va devant m, b et p ; ailleurs, on écrit presque toujours n."),
+    B('u4-his-404', 4, T, "Dès son", "e…fance", "enfance", ", Mozart joue à Versailles devant la cour du roi Louis XV.", "Piège ! Devant le f, on écrit n : l'enfance, comme un enfant. Ce sont presque toujours m, b et p qui appellent le m."),
+    B('u4-his-405', 4, T, "En 1783, la montgolfière va s'", "e…voler", "envoler", "au-dessus d'Annonay.", "Piège ! Pense à « voler » : devant le v, on écrit n. On met un m devant m, b et p ; ailleurs, presque toujours un n."),
     B('u4-his-406', 4, T, "Marie Curie étudie un rayonnement", "i…visible", "invisible", ": la radioactivité.", "Piège ! Devant le v de « visible », on écrit n : invisible, comme inventer."),
     B('u4-his-407', 4, T, "Le Machu Picchu, la cité des Incas, est perché sur une", "mo…tagne", "montagne", "des Andes.", "Piège ! Devant le t, on écrit n : une montagne. Le t ne fait pas fermer les lèvres, alors que m, b et p, si."),
     B('u4-his-408', 4, T, "Fier de son joyeux", "embo…point", "embonpoint", ", le cuisinier du château goûte chaque sauce.", "Piège ! « Embonpoint » vient de « en bon point » : devant le p, il garde son n. Seul le premier « em », devant le b, prend un m."),

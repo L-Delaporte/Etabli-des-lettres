@@ -3,7 +3,7 @@ LettresBank.fiche('barbier-seville', {
   auteur: [
     'Pierre-Augustin Caron naît à Paris en 1732, fils d\'un horloger. Horloger lui-même, il invente très jeune un nouveau mécanisme pour les montres. Il prend ensuite le nom de Beaumarchais et devient professeur de harpe des filles du roi Louis XV.',
     'Sa vie ressemble à un roman : affaires, procès retentissants, missions secrètes pour le roi. Entre deux aventures, il écrit pour le théâtre. Une première version du Barbier, avec de la musique, est refusée par les Comédiens italiens.',
-    'La pièce est enfin jouée à la Comédie-Française le 23 février 1775. Trop longue, elle ennuie le public. En quelques jours, Beaumarchais la coupe et la resserre en quatre actes : le 26 février, c\'est un triomphe.',
+    'La pièce est enfin jouée à la Comédie-Française le 23 février 1775. Trop longue, elle ennuie le public. En quelques jours, Beaumarchais la coupe et la resserre en quatre actes : deux ou trois jours plus tard, c\'est un triomphe.',
     'Figaro devient aussitôt célèbre. Beaumarchais le fait revenir dans Le Mariage de Figaro, et en 1816 le compositeur italien Rossini tire de la pièce un opéra joué dans le monde entier.'
   ],
   avant: {
@@ -51,9 +51,9 @@ LettresBank.fiche('barbier-seville', {
     ]
   },
   quiz: [
-    { q: 'Quel métier exerce Figaro au début de la pièce ?', choix: ['barbier', 'aubergiste', 'notaire', 'soldat'], ok: 0 },
+    { q: 'Au premier acte, comment Rosine fait-elle parvenir un billet au comte ?', choix: ['elle le laisse tomber de la fenêtre', 'elle le glisse sous la porte', 'elle le cache dans un bouquet', 'elle le confie à un mendiant'], ok: 0 },
     { q: 'Quel nom le comte Almaviva se donne-t-il pour cacher qui il est ?', choix: ['Lindor', 'Léandre', 'Bazile', 'Chérubin'], ok: 0 },
-    { q: 'Qui veut épouser Rosine en la gardant enfermée ?', choix: ['Bartholo, son tuteur', 'Bazile, son professeur', 'Figaro, le barbier', 'l\'Alcade, le juge'], ok: 0 }
+    { q: 'Quelle arme Bazile conseille-t-il à Bartholo contre le comte ?', choix: ['la calomnie', 'la flatterie', 'un procès', 'la patience'], ok: 0 }
   ],
   carte: { nom: 'Beaumarchais', dates: '1732-1799', fait: 'Horloger, musicien, homme d\'affaires et agent secret du roi, il a aussi défendu le droit des auteurs de théâtre à être payés pour leurs pièces.' }
 });

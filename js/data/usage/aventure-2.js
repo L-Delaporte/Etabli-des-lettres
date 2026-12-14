@@ -32,7 +32,7 @@
     S('u5-ave-210', 2, T, 'Notre guide', 'tra…e', 'trace', 'le chemin sur la carte avec un crayon.', 'Devant le e, le c chante « s » : il trace. Pense à « une trace », qui s\'écrit aussi avec un c.'),
 
     // Palier 3 : saisie, mots un peu plus longs
-    S('u5-ave-301', 3, T, 'Un perroquet', 'oi…eau', 'oiseau', 'de toutes les couleurs se pose sur le hamac.', 'Entre oi et eau, un seul s chante « z » : un oiseau. Avec deux s, on entendrait « s ».'),
+    S('u5-ave-301', 3, T, 'Un perroquet,', 'oi…eau', 'oiseau', 'de toutes les couleurs, se pose sur le hamac.', 'Entre oi et eau, un seul s chante « z » : un oiseau. Avec deux s, on entendrait « s ».'),
     S('u5-ave-302', 3, T, 'Avant de partir, nous comptons nos', 'provi…ions', 'provisions', 'de riz et de fruits secs.', 'Entre deux voyelles, un seul s chante « z » : pro-vi-sion. Avec deux s, on entendrait « s ».'),
     S('u5-ave-303', 3, T, 'La carte du pirate est un objet', 'pré…ieux', 'précieux', 'pour toute l\'équipe.', 'Devant le i, le c fait « s » sans cédille : précieux. Au féminin aussi, on garde le c : précieuse.'),
     S('u5-ave-304', 3, T, 'Chaque soir, le campement', 're…oit', 'reçoit', 'la visite d\'un renard curieux.', 'Devant le o, le c ferait « k ». La cédille garde le son « s » du verbe recevoir : il reçoit.'),
@@ -46,7 +46,7 @@
     // Palier 4 : pièges (désert / dessert, base / basse, cousin / coussin, un seul s après une consonne)
     S('u5-ave-401', 4, T, 'Au campement, une banane grillée sert de', 'de…ert', 'dessert', '.', 'Piège ! Le dessert se mange : on entend « s », donc ss. Avec un seul s, ce serait le désert de sable.'),
     S('u5-ave-402', 4, T, 'Dans le hamac, Zoé glisse un', 'cou…in', 'coussin', 'sous sa tête.', 'Piège ! On entend « s », donc ss : un coussin. Avec un seul s, ce serait un cousin, de la famille.'),
-    S('u5-ave-403', 4, T, 'Grâce à une', 'ru…e', 'ruse', 'astucieuse, Tom ouvre le vieux coffre.', 'Piège ! Ici, on entend « z » : une ruse, avec un seul s entre deux voyelles. Deux s donneraient « russe ».'),
+    S('u5-ave-403', 4, T, 'Grâce à une', 'ru…e', 'ruse', 'habile, Tom ouvre le vieux coffre.', 'Piège ! Ici, on entend « z » : une ruse, avec un seul s entre deux voyelles. Deux s donneraient « russe ».'),
     S('u5-ave-404', 4, T, 'En été, la rivière est', 'ba…e', 'basse', ': on la traverse à pied.', 'Piège ! On entend « s » : une rivière basse, avec ss. Avec un seul s, on lirait « base », un autre mot.'),
     S('u5-ave-405', 4, T, 'Le chien de l\'équipe s\'', 'élan…a', 'élança', 'vers la rivière en jappant de joie.', 'Piège ! Devant le a, le c ferait « k ». Il faut la cédille pour garder le son « s » d\'élancer : il s\'élança.'),
     S('u5-ave-406', 4, T, 'Sur la plage de l\'île, chacun plante son', 'para…ol', 'parasol', 'avant de déballer le pique-nique.', 'Piège ! On entend « s » entre deux voyelles, et pourtant un seul s : parasol est formé de « para » et de « sol » (le soleil). Le s reste celui de « sol ».'),
@@ -95,7 +95,7 @@
 
     // Palier 4 : pièges (ge devant a ou o, gu qu'on n'entend pas)
     G('u6-ave-401', 4, T, 'Une', 'oran…ade', 'orangeade', 'bien fraîche attend les marcheurs au refuge.', 'Piège ! Devant le a, le g serait dur. Il faut garder le e d\'orange pour entendre « j » : une orangeade.'),
-    G('u6-ave-402', 4, T, 'Dans la cabane, un vieux', 'bou…oir', 'bougeoir', 'éclaire la carte au trésor.', 'Piège ! Devant le o, le g serait dur. Le e garde le son « j » de bouger : un bougeoir.'),
+    G('u6-ave-402', 4, T, 'Dans la cabane, un vieux', 'bou…oir', 'bougeoir', 'éclaire la carte au trésor.', 'Piège ! Devant le o, le g serait dur. Le e garde le son « j » de « bougie » : un bougeoir.'),
     G('u6-ave-403', 4, T, 'L\'', 'ai…ille', 'aiguille', 'de la boussole pointe vers la grotte.', 'Piège ! Devant le i, le g serait doux. Le u garde le g dur : une aiguille.'),
     G('u6-ave-404', 4, T, 'La petite exploratrice est très', 'coura…euse', 'courageuse', 'sur le pont de cordes.', 'Piège ! Devant le e, le g est doux tout seul : courageuse. Un u rendrait le g dur : « couragueuse » serait faux.'),
     G('u6-ave-405', 4, T, 'Un', 'diri…able', 'dirigeable', 'survole lentement la jungle.', 'Piège ! Devant le a, le g serait dur. On garde le e pour entendre « j », comme dans diriger : un dirigeable.'),
@@ -172,7 +172,7 @@
     // Palier 2 : saisie, le verbe de la famille aide
     N('u8-ave-201', 2, T, 'La', 'prépara…', 'préparation', 'des sacs prend toute la soirée.', 'Pense au verbe « préparer » : le nom de la famille finit par -tion, comme récréation.'),
     N('u8-ave-202', 2, T, 'Notre', 'destina…', 'destination', ': une île au milieu du lac.', '-tion est la fin la plus fréquente : une destination. Le t s\'y prononce « s ».'),
-    N('u8-ave-203', 2, T, 'Autour du feu, la', 'conversa…', 'conversation', 'parle de trésors et de pirates.', 'Pense au verbe « converser » : le nom de la famille finit par -tion, la fin la plus fréquente.'),
+    N('u8-ave-203', 2, T, 'Autour du feu, la', 'conversa…', 'conversation', 'porte sur les trésors et les pirates.', 'Pense au verbe « converser » : le nom de la famille finit par -tion, la fin la plus fréquente.'),
     N('u8-ave-204', 2, T, 'Grâce à la radio, la', 'transmi…', 'transmission', 'du message est rapide.', 'Le verbe est « transmettre » : avec les verbes en -mettre, le nom finit par -ssion, comme permission.'),
     N('u8-ave-205', 2, T, 'Ce voyage est une belle', 'occa…', 'occasion', 'de voir des singes.', 'On entend « zion » : c\'est -sion avec un seul s, comme une décision.'),
     N('u8-ave-206', 2, T, 'Perdus dans la brume, les explorateurs analysent la', 'situa…', 'situation', 'avec calme.', 'Pense au verbe « situer » : le nom de la famille finit par -tion, la fin la plus fréquente.'),

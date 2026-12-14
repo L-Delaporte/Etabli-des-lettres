@@ -82,7 +82,7 @@
     I('c2-voy-210', 2, T, 'Il y a cent ans, peu de familles', 'connaître', 'connaissaient', 'les voyages en avion.', '« Il y a cent ans » décrit un état passé : imparfait. On part de « nous connaissons » : radical connaiss-, puis -aient.'),
 
     // Palier 3 : saisie, être et avoir, -cer et -ger, -ier et -yer avec nous et vous
-    I('c2-voy-301', 3, T, 'Autrefois, la gare de mon village', 'être', 'était', 'toute petite et entourée de champs.', '« Autrefois » indique l\'imparfait. « Être » est le seul verbe qui change de radical : ét-, puis -ait : elle était.'),
+    I('c2-voy-301', 3, T, 'Autrefois, la gare de mon village', 'être', 'était', 'toute petite et entourée de champs.', '« Autrefois » indique l\'imparfait. « Être » est le seul verbe dont l\'imparfait ne se forme pas à partir de « nous …ons » : radical ét-, puis -ait, elle était.'),
     I('c2-voy-302', 3, T, 'À cette époque, nous', 'avoir', 'avions', 'une vieille caravane bleue.', '« À cette époque » indique l\'imparfait. On part de « nous avons » : radical av-, puis -ions : nous avions.'),
     I('c2-voy-303', 3, T, 'Chaque été, il y a longtemps, nous', 'étudier', 'étudiions', 'la carte avant chaque randonnée.', 'Habitude passée : imparfait. Le radical « étudi- » finit par i, puis vient -ions : deux i, nous étudiions.'),
     I('c2-voy-304', 3, T, 'Autrefois, vous', 'oublier', 'oubliiez', 'votre brosse à dents dans chaque hôtel.', '« Autrefois » indique l\'imparfait. Le radical « oubli- » finit par i, puis vient -iez : deux i, vous oubliiez.'),

@@ -49,8 +49,8 @@ LettresBank.fiche('je-suis-chat', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appelle le chat qui raconte l\'histoire ?', choix: ['il n\'a pas de nom', 'Kuro', 'Tama', 'Mikeko'], ok: 0 },
-    { q: 'Quel est le métier du maître du chat ?', choix: ['professeur', 'médecin', 'marchand', 'policier'], ok: 0 },
+    { q: 'Le jour de l\'An, qu\'est-ce qui reste collé aux dents du chat ?', choix: ['un gâteau de riz', 'un caramel au miel', 'une arête de poisson', 'une boulette de viande'], ok: 0 },
+    { q: 'Quel passe-temps le maître essaie-t-il en prenant le chat pour modèle ?', choix: ['l\'aquarelle', 'la sculpture', 'la photographie', 'la poterie'], ok: 0 },
     { q: 'Qui est Kuro ?', choix: ['le chat du tireur de pousse-pousse', 'le frère du maître', 'le chien des voisins', 'un ancien élève'], ok: 0 }
   ],
   carte: { nom: 'Natsume Sōseki', dates: '1867-1916', fait: 'Considéré comme l\'un des plus grands romanciers japonais modernes, il a longtemps figuré sur les billets de 1 000 yens.' }

@@ -52,7 +52,7 @@ LettresBank.fiche('reveries', {
   quiz: [
     { q: 'Combien de promenades le livre compte-t-il ?', choix: ['dix', 'cinq', 'sept', 'douze'], ok: 0 },
     { q: 'Sur quel lac se trouve l\'île de Saint-Pierre, où Rousseau a été si heureux ?', choix: ['le lac de Bienne', 'le lac Léman', 'le lac d\'Annecy', 'le lac de Côme'], ok: 0 },
-    { q: 'Quelle activité occupe Rousseau pendant ses promenades ?', choix: ['étudier les plantes', 'pêcher à la ligne', 'peindre des paysages', 'chasser le gibier'], ok: 0 }
+    { q: 'Quels animaux Rousseau aide-t-il à installer sur la petite île voisine ?', choix: ['des lapins', 'des chèvres', 'des poules', 'des moutons'], ok: 0 }
   ],
   carte: { nom: 'Jean-Jacques Rousseau', dates: '1712-1778', fait: 'Musicien autant qu\'écrivain, il a composé un opéra, Le Devin du village, et a longtemps gagné sa vie en copiant des partitions.' }
 });

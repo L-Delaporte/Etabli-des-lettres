@@ -48,7 +48,7 @@ LettresBank.fiche('samguk-yusa', {
     ]
   },
   quiz: [
-    { q: 'Quels animaux veulent devenir humains au début du recueil ?', choix: ['une ourse et un tigre', 'un renard et un loup', 'une grue et une tortue', 'un dragon et un cerf'], ok: 0 },
+    { q: 'Quel animal, agenouillé près d\'un puits, signale l\'œuf d\'où naît le premier roi de Silla ?', choix: ['un cheval blanc', 'un cerf blanc', 'une grue blanche', 'un tigre blanc'], ok: 0 },
     { q: 'Que mangent-ils dans la grotte pendant l\'épreuve ?', choix: ['de l\'armoise et de l\'ail', 'du riz et du thé', 'des châtaignes et du miel', 'des poissons et des algues'], ok: 0 },
     { q: 'Qui est le fondateur légendaire du premier royaume coréen ?', choix: ['Dangun', 'Hwanung', 'Il-yeon', 'Jumong'], ok: 0 }
   ],

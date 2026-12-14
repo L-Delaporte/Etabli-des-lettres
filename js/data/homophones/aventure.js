@@ -179,7 +179,7 @@
     L('h4-ave-403', 4, T, 'Nos amis nous attendent', 'là', '-bas, près du feu.'),
     R('h4-ave-404', 4, T, 'Je', 'leur', 'ai donné ma plus belle photo du glacier.'),
     R('h4-ave-405', 4, T, 'Le chef de l\'expédition', 'leur', 'a confié la boussole.'),
-    R('h4-ave-406', 4, T, 'Les deux sœurs rangent', 'leurs', 'jumelles dans un étui.', '« jumelles » (l\'instrument pour voir loin) s\'emploie toujours au pluriel : même pour une seule paire, on écrit « leurs jumelles ».'),
+    R('h4-ave-406', 4, T, 'Les deux sœurs rangent', 'leurs', 'jumelles dans un étui.', '« jumelles » (l\'instrument pour voir loin) s\'emploie presque toujours au pluriel : même pour une seule paire, on écrit « leurs jumelles ».'),
     R('h4-ave-407', 4, T, 'Les campeurs ont monté', 'leur', 'grande tente commune près de la rivière.', 'Devant un nom au singulier (une seule tente), « leur » ne prend pas de s.'),
     L('h4-ave-408', 4, T, 'La pirogue glisse sur l\'eau : Sam', 'la', 'dirige avec une longue perche.'),
     L('h4-ave-409', 4, T, 'Retrouvons-nous', 'là', 'où le sentier se sépare en deux.'),

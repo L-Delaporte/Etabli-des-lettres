@@ -47,9 +47,9 @@ LettresBank.fiche('moumine-hiver', {
     ]
   },
   quiz: [
-    { q: 'Que fait la famille de Moumine pendant l\'hiver ?', choix: ['elle dort', 'elle part en voyage', 'elle pêche', 'elle construit un bateau'], ok: 0 },
+    { q: 'Où Tou-ticki s\'est-elle installée pour passer l\'hiver ?', choix: ['dans la cabine de bain', 'dans la cave de la maison', 'dans le grenier', 'dans une grotte'], ok: 0 },
     { q: 'Quel objet de la maison sert de luge ?', choix: ['un plateau en argent', 'un tiroir', 'une porte', 'un tapis'], ok: 0 },
-    { q: 'Que découvre Moumine pour la première fois de sa vie ?', choix: ['la neige', 'la mer', 'la forêt', 'une grande ville'], ok: 0 }
+    { q: 'Que font les habitants de la vallée pour fêter le retour du soleil ?', choix: ['un grand feu de joie', 'un banquet de crêpes', 'une course de luge', 'une danse sur la glace'], ok: 0 }
   ],
   carte: { nom: 'Tove Jansson', dates: '1914-2001', fait: 'Elle a aussi illustré des éditions suédoises d\'Alice au pays des merveilles, de La Chasse au Snark et du Hobbit.' }
 });

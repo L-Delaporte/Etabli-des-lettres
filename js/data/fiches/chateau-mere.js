@@ -50,7 +50,7 @@ LettresBank.fiche('chateau-mere', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appelle le nouvel ami de Marcel dans les collines ?', choix: ['Lili', 'Paul', 'Jules', 'Joseph'], ok: 0 },
+    { q: 'Qui donne à Joseph la clé qui permet de longer le canal ?', choix: ['un de ses anciens élèves', 'le maire du village', 'l\'oncle Jules', 'un garde forestier'], ok: 0 },
     { q: 'Comment s\'appelle la mère de Marcel ?', choix: ['Augustine', 'Rose', 'Isabelle', 'Marie'], ok: 0 },
     { q: 'Que sait faire Lili mieux que personne ?', choix: ['poser des pièges dans les collines', 'jouer du violon', 'conduire une charrette', 'pêcher en mer'], ok: 0 }
   ],

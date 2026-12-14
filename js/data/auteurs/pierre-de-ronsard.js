@@ -11,7 +11,7 @@ LettresBank.auteur('pierre-de-ronsard', {
   ],
   complet: false,
   livres: [
-    ['Odes et Amours', '1550', 'amours-ronsard'],
+    ['Odes et Amours (Les Odes, 1550 ; Les Amours, 1552)', '1550-1552', 'amours-ronsard'],
     ['Continuation des Amours', '1555'],
     ['Les Hymnes', '1555-1556'],
     ['Nouvelle Continuation des Amours', '1556'],

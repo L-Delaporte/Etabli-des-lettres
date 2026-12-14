@@ -48,9 +48,9 @@ LettresBank.fiche('belle-bete', {
     ]
   },
   quiz: [
-    { q: 'Quel cadeau Belle demande-t-elle à son père ?', choix: ['une rose', 'une robe', 'un collier', 'un livre'], ok: 0 },
-    { q: 'Combien d\'enfants le marchand a-t-il ?', choix: ['six', 'trois', 'quatre', 'sept'], ok: 0 },
-    { q: 'Où la famille part-elle vivre après la ruine du marchand ?', choix: ['à la campagne', 'au bord de la mer', 'dans un autre pays', 'chez un cousin du roi'], ok: 0 }
+    { q: 'Quelle question la Bête pose-t-elle à Belle chaque soir ?', choix: ['si elle veut être sa femme', 'si elle aime les roses', 'si elle veut visiter le palais', 'si elle connaît son nom'], ok: 0 },
+    { q: 'Au palais, grâce à quel objet Belle peut-elle voir son père ?', choix: ['un grand miroir', 'une boule de cristal', 'une fenêtre magique', 'un tableau animé'], ok: 0 },
+    { q: 'Que doit faire Belle pour revenir au palais depuis la maison de son père ?', choix: ['poser sa bague sur la table', 'cueillir une rose', 'frapper trois fois des mains', 'dire le nom de la Bête'], ok: 0 }
   ],
   carte: { nom: 'Jeanne-Marie Leprince de Beaumont', dates: '1711-1780', fait: 'Gouvernante à Londres, elle a écrit de nombreux livres pour instruire les enfants, et surtout les jeunes filles.' }
 });

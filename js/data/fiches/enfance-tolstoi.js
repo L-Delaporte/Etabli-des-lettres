@@ -51,9 +51,9 @@ LettresBank.fiche('enfance-tolstoi', {
     ]
   },
   quiz: [
-    { q: 'Quel âge a Nikolenka au début du livre ?', choix: ['dix ans', 'six ans', 'treize ans', 'quinze ans'], ok: 0 },
-    { q: 'Quelle est la nationalité du précepteur Karl Ivanovitch ?', choix: ['allemand', 'français', 'anglais', 'italien'], ok: 0 },
-    { q: 'Dans quelle ville le père emmène-t-il les garçons ?', choix: ['Moscou', 'Saint-Pétersbourg', 'Kiev', 'Paris'], ok: 0 }
+    { q: 'Qu\'est-ce qui réveille Nikolenka le premier matin ?', choix: ['Karl Ivanovitch chasse une mouche', 'Volodia lui jette un oreiller', 'Maman ouvre les rideaux', 'une cloche sonne dans la cour'], ok: 0 },
+    { q: 'Que prépare Nikolenka pour la fête de sa grand-mère ?', choix: ['un poème', 'une lettre', 'une chanson', 'une broderie'], ok: 0 },
+    { q: 'Pendant la chasse, quelle maladresse fait Nikolenka ?', choix: ['il laisse filer un lièvre', 'il tombe de cheval', 'il perd les chiens', 'il casse son fusil'], ok: 0 }
   ],
   carte: { nom: 'Léon Tolstoï', dates: '1828-1910', fait: 'Il a vécu presque toute sa vie à Iasnaïa Poliana, le domaine où il était né, et il y a ouvert une école pour les enfants des paysans.' }
 });

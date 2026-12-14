@@ -4,7 +4,7 @@ LettresBank.fiche('fourberies-scapin', {
     'Molière, de son vrai nom Jean-Baptiste Poquelin, naît à Paris en 1622. Il est à la fois auteur, comédien et chef de troupe. Après des années de tournée en province, il s\'installe à Paris et devient l\'auteur de comédies préféré de Louis XIV.',
     'En 1671, il écrit cette comédie en prose pour son théâtre du Palais-Royal, à Paris. Il s\'inspire d\'une comédie latine de Térence, Phormion, et des comédiens italiens de la commedia dell\'arte, avec leurs valets malins et leurs vieillards avares.',
     'Une scène célèbre est empruntée à une comédie de Cyrano de Bergerac, Le Pédant joué : Molière la reprend et la rend inoubliable. À l\'époque, on empruntait volontiers des idées aux autres auteurs.',
-    'Le critique Boileau trouvait certaines scènes trop proches de la farce, indignes d\'un grand auteur. Le public, lui, a donné raison à Molière : la pièce est aujourd\'hui l\'une de ses plus jouées.'
+    'Le critique Boileau trouvait certaines scènes trop proches de la farce, indignes d\'un grand auteur. Le temps, lui, a donné raison à Molière : la pièce est aujourd\'hui l\'une de ses plus jouées.'
   ],
   avant: {
     resume: 'Naples. Pendant le voyage de son père, le jeune Octave s\'est marié en secret. Mais voilà que le père est de retour, avec d\'autres projets pour son fils. Son ami Léandre a, lui aussi, de gros soucis. Une seule personne peut les tirer d\'affaire : Scapin, le valet aux mille ruses.',
@@ -52,8 +52,8 @@ LettresBank.fiche('fourberies-scapin', {
     ]
   },
   quiz: [
-    { q: 'Dans quelle ville se passe la pièce ?', choix: ['Naples', 'Paris', 'Venise', 'Rome'], ok: 0 },
-    { q: 'Quel est le métier de Scapin ?', choix: ['valet', 'médecin', 'notaire', 'marchand'], ok: 0 },
+    { q: 'Comment s\'appelle la jeune fille qu\'Octave a épousée en secret ?', choix: ['Hyacinthe', 'Zerbinette', 'Lucile', 'Isabelle'], ok: 0 },
+    { q: 'Qui retient Zerbinette, la jeune fille que Léandre aime ?', choix: ['des Égyptiens', 'des pirates', 'des comédiens', 'des religieuses'], ok: 0 },
     { q: 'Où Scapin prétend-il que Léandre est retenu ?', choix: ['sur une galère turque', 'dans une prison', 'dans une auberge', 'sur une île déserte'], ok: 0 }
   ],
   carte: { nom: 'Molière', dates: '1622-1673', fait: 'Il était à la fois auteur, comédien et chef de troupe : il jouait lui-même les grands rôles comiques de ses pièces.' }

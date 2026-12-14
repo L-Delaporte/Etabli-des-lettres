@@ -7,7 +7,8 @@
  * perd jamais. Une question de rappel d'un palier déjà validé revient toutes les REVIEW_EVERY questions.
  *
  * Route des trophées : chaque route compte ses trophées ; une terre s'ouvre quand la route atteint son
- * palier de trophées (`gate` dans routes.js). On gagne des trophées, on n'en perd jamais.
+ * palier de trophées (`gate` dans routes.js), ou dès que le coffre de la terre précédente est ouvert.
+ * On gagne des trophées, on n'en perd jamais.
  * Après les 4 étoiles, le gardien de la terre (10 phrases, 9 justes) garde le coffre.
  * Test de positionnement : 3 phrases par palier ; un palier réussi sans faute est validé d'office.
  * Carnet de lacunes : chaque erreur ajoute son étiquette ; au-delà d'un seuil, une quête de remédiation s'ouvre.
@@ -152,17 +153,23 @@ window.LettresEngine = {
   routeTrophies(rayonId) {
     return window.LettresStorage.load().routes[rayonId] || 0;
   },
-  /** Une terre est ouverte quand son contenu existe et que sa route a atteint son palier de trophées. */
+  /**
+   * Une terre est ouverte quand son contenu existe et que sa route a atteint son palier de trophées,
+   * ou quand le coffre de la terre précédente est ouvert (l'élève qui a tout réussi n'attend jamais).
+   */
   isTerreOpen(terreId) {
     const f = this.findTerre(terreId);
     if (!f || !(f.terre.bank || (f.terre.dictees && this.dicteesOfTerre(terreId).length))) return false;
-    return this.routeTrophies(f.rayon.id) >= (f.terre.gate || 0);
+    if (this.routeTrophies(f.rayon.id) >= (f.terre.gate || 0)) return true;
+    const prev = f.index > 0 && f.rayon.terres[f.index - 1];
+    return !!(prev && window.LettresStorage.getTerre(prev.id).chestOpened);
   },
-  /** Prochaine terre à ouvrir sur une route (palier de trophées non atteint), ou null. */
+  /** Prochaine terre fermée sur une route (palier de trophées non atteint, coffre précédent fermé), ou null. */
   nextGate(rayonId) {
     const r = window.LETTRES_RAYONS.find(x => x.id === rayonId);
     const have = this.routeTrophies(rayonId);
-    return (r && r.terres.find(t => (t.gate || 0) > have)) || null;
+    return (r && r.terres.find((t, i) => (t.gate || 0) > have
+      && !(i > 0 && window.LettresStorage.getTerre(r.terres[i - 1].id).chestOpened))) || null;
   },
   correctText(item) {
     if (item.kind === 'input') return item.answer;
@@ -479,7 +486,10 @@ window.LettresEngine = {
   // ---------------------------------------------------------------------------------------------
   placementAvailable(terreId) {
     const p = window.LettresStorage.getTerre(terreId);
-    return !p.placed && !(p.attempts > 0) && this.countValidatedTiers(p) === 0;
+    if (p.placed || p.attempts > 0 || this.countValidatedTiers(p) > 0) return false;
+    // Seulement si chaque palier a assez de phrases pour un test complet
+    const bank = this.bankOf(terreId);
+    return [1, 2, 3, 4].every(t => bank.filter(it => it.tier === t).length >= this.PLACEMENT.PER_TIER);
   },
   startPlacement(terreId) {
     const bank = this.bankOf(terreId);
@@ -488,8 +498,7 @@ window.LettresEngine = {
     this.newState('placement', { terreId, queue });
     window.LettresStorage.update(d => {
       const p = d.terres[terreId] || window.LettresStorage.emptyTerre();
-      p.placed = true; // une seule fois par terre, même interrompu
-      d.terres[terreId] = p;
+      d.terres[terreId] = p; // « placed » n'est posé qu'à la fin : un rechargement accidentel ne consomme pas le test
       d.user.lastTerre = terreId;
       return d;
     });
@@ -507,6 +516,7 @@ window.LettresEngine = {
     const rayon = this.rayonOfState(s);
     window.LettresStorage.update(d => {
       const p = d.terres[s.terreId] || window.LettresStorage.emptyTerre();
+      p.placed = true; // une seule fois par terre
       for (let t = 1; t <= tiers; t++) if (!p.validatedTiers.includes(t)) p.validatedTiers.push(t);
       p.validatedTiers.sort();
       d.terres[s.terreId] = p;
@@ -565,7 +575,7 @@ window.LettresEngine = {
   // ---------------------------------------------------------------------------------------------
   // Dictées (correction : js/dictee.js)
   // ---------------------------------------------------------------------------------------------
-  DICTEE: { BASE: 10, PER_POINT: 0.5, GAP_MAX: 2, PASS: 80, STARS: 3 },
+  DICTEE: { BASE: 10, MIN_BASE: 30, PER_POINT: 0.5, GAP_MAX: 2, PASS: 80, STARS: 3 },
   /** Les anciennes dictées (niveaux 1, 2, 3, sans champ terre) sont rangées dans les terres 2, 6 et 10. */
   LEVEL_TERRE: { 1: 2, 2: 6, 3: 10 },
   dicteeTerre(x) {
@@ -633,7 +643,8 @@ window.LettresEngine = {
       const prev = d.dictees[id];
       out.first = !prev;
       const before = prev ? prev.best : 0;
-      if (!prev) out.trophies = this.DICTEE.BASE + Math.round(score * this.DICTEE.PER_POINT);
+      // Prime de première fois seulement pour une vraie tentative (une copie presque vide ne rapporte rien)
+      if (!prev) out.trophies = (score >= this.DICTEE.MIN_BASE ? this.DICTEE.BASE : 0) + Math.round(score * this.DICTEE.PER_POINT);
       else if (score > before) out.trophies = Math.round((score - before) * this.DICTEE.PER_POINT);
       out.improved = !!prev && score > before;
       out.best = Math.max(before, score);

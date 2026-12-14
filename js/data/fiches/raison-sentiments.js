@@ -50,9 +50,9 @@ LettresBank.fiche('raison-sentiments', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appelle la grande maison que les sœurs Dashwood doivent quitter ?', choix: ['Norland', 'Netherfield', 'Pemberley', 'Mansfield'], ok: 0 },
+    { q: 'À qui appartient le cottage où s\'installent les Dashwood ?', choix: ['à un cousin de leur mère', 'au colonel Brandon', 'à Edward Ferrars', 'à leur demi-frère'], ok: 0 },
     { q: 'Laquelle des sœurs est passionnée de musique et de poésie ?', choix: ['Marianne', 'Elinor', 'Margaret', 'les trois sœurs'], ok: 0 },
-    { q: 'Dans quelle région d\'Angleterre se trouve leur cottage ?', choix: ['le Devon', 'le Kent', 'le Yorkshire', 'le Norfolk'], ok: 0 }
+    { q: 'Avec qui Elinor et Marianne partent-elles séjourner à Londres ?', choix: ['avec Mrs Jennings', 'avec leur mère', 'avec le colonel Brandon', 'avec Fanny Dashwood'], ok: 0 }
   ],
   carte: { nom: 'Jane Austen', dates: '1775-1817', fait: 'Le futur roi George IV aimait ses romans : il en gardait une collection dans chacune de ses résidences.' }
 });

@@ -173,11 +173,11 @@
     N('u8-myt-201', 2, T, 'Chaque dieu reçoit une', 'invita…ion', 'invitation', 'au grand festin de l\'Olympe.', 'Pense au verbe « inviter » : on y voit le t. On écrit donc invitation.'),
     N('u8-myt-202', 2, T, 'Au musée, on admire une', 'collec…ion', 'collection', 'de vases grecs.', 'Pense au verbe « collecter » : on y voit le t. On écrit donc collection.'),
     N('u8-myt-203', 2, T, 'Les élèves ont la', 'permi…ion', 'permission', 'de lire des mythes en classe.', 'Le verbe est « permettre ». Avec les verbes en -mettre, on écrit -ssion : la permission.'),
-    N('u8-myt-204', 2, T, 'La classe part en', 'excur…ion', 'excursion', 'pour visiter un temple grec.', 'Après la lettre r, on trouve -sion avec un seul s : une excursion, l\'exemple de la carte.'),
+    N('u8-myt-204', 2, T, 'La classe part en', 'excur…ion', 'excursion', 'pour visiter un temple grec.', 'Ici, après la lettre r, on trouve -sion avec un seul s : une excursion, l\'exemple de la carte.'),
     N('u8-myt-205', 2, T, 'Selon la', 'tradi…ion', 'tradition', 'grecque, Zeus habite sur l\'Olympe.', '-tion est la fin la plus fréquente : la tradition, comme une addition ou la natation.'),
     N('u8-myt-206', 2, T, 'Poséidon veille sur la', 'naviga…ion', 'navigation', 'des marins.', 'Pense à « navigateur » : on y voit le t. On écrit donc navigation.'),
     N('u8-myt-207', 2, T, 'Tout le monde regarde le bouclier d\'Achille avec', 'admira…ion', 'admiration', '.', 'Pense à « admirateur » : on y voit le t. On écrit donc admiration.'),
-    N('u8-myt-208', 2, T, 'Il existe plusieurs', 'ver…ions', 'versions', 'de ce mythe.', 'Après la lettre r, on trouve -sion avec un seul s : une version, l\'exemple de la carte.'),
+    N('u8-myt-208', 2, T, 'Il existe plusieurs', 'ver…ions', 'versions', 'de ce mythe.', 'Ici, après la lettre r, on trouve -sion avec un seul s : une version, l\'exemple de la carte.'),
     N('u8-myt-209', 2, T, 'Chaque matin, les deux corbeaux d\'Odin partent dans toutes les', 'direc…ions', 'directions', '.', 'Pense à « directeur » : on y voit le t. On écrit donc direction.'),
     N('u8-myt-210', 2, T, 'Les mythes sont nés de l\'', 'imagina…ion', 'imagination', 'des anciens Grecs.', 'Pense à « imaginatif » : on y entend le t. On écrit donc imagination.'),
 

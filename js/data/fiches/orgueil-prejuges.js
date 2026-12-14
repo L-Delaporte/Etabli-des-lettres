@@ -3,7 +3,7 @@ LettresBank.fiche('orgueil-prejuges', {
   auteur: [
     'Jane Austen naît en 1775 à Steventon, un village du sud de l\'Angleterre où son père est pasteur. Elle grandit dans une famille nombreuse qui aime les livres, le théâtre joué à la maison et les histoires lues à voix haute.',
     'Elle écrit une première version du roman à un peu plus de vingt ans, sous le titre « Premières impressions ». Son père propose le manuscrit à un éditeur de Londres, qui le refuse sans même l\'avoir lu.',
-    'Jane Austen retravaille longuement son texte. Il paraît enfin en 1813, sans nom d\'auteur : la couverture indique seulement qu\'il est de l\'auteur de Raison et Sentiments, son premier roman publié.',
+    'Jane Austen retravaille longuement son texte. Il paraît enfin en 1813, sans nom d\'auteur : la page de titre indique seulement qu\'il est de l\'auteur de Raison et Sentiments, son premier roman publié.',
     'Le livre a du succès dès sa sortie, et il n\'a jamais cessé d\'être lu. Il est aujourd\'hui l\'un des romans anglais les plus aimés au monde, et il a été adapté de très nombreuses fois.'
   ],
   avant: {
@@ -51,8 +51,8 @@ LettresBank.fiche('orgueil-prejuges', {
     ]
   },
   quiz: [
-    { q: 'Combien de filles ont Mr et Mrs Bennet ?', choix: ['cinq', 'trois', 'quatre', 'six'], ok: 0 },
-    { q: 'Quelle maison Mr Bingley loue-t-il au début du roman ?', choix: ['Netherfield', 'Longbourn', 'Rosings', 'Thornfield'], ok: 0 },
+    { q: 'Quel est le métier de Mr Collins, le cousin des Bennet ?', choix: ['pasteur', 'avocat', 'officier', 'médecin'], ok: 0 },
+    { q: 'Qui accepte d\'épouser Mr Collins ?', choix: ['Charlotte Lucas', 'Mary Bennet', 'Caroline Bingley', 'Kitty Bennet'], ok: 0 },
     { q: 'Qui est l\'aînée des sœurs Bennet ?', choix: ['Jane', 'Elizabeth', 'Lydia', 'Mary'], ok: 0 }
   ],
   carte: { nom: 'Jane Austen', dates: '1775-1817', fait: 'De son vivant, ses romans ont paru sans son nom. Le premier était simplement signé « par une dame ».' }

@@ -7,7 +7,7 @@ LettresBank.auteur('henry-wadsworth-longfellow', {
   bio: [
     'Henry Wadsworth Longfellow naît à Portland, sur la côte est des États-Unis. À dix-huit ans, on lui propose déjà de devenir professeur de langues. Il part d\'abord trois ans en Europe, où il apprend le français, l\'espagnol, le portugais et l\'allemand.',
     'Il enseigne longtemps à l\'université Harvard, puis quitte son poste pour se consacrer à l\'écriture. Ses poèmes, simples et musicaux, racontent souvent l\'histoire de l\'Amérique.',
-    'On les connaît si bien là-bas que, dans la version américaine de Tintin, le capitaine Haddock en récite quelques vers sur son bateau !'
+    'On les connaît si bien là-bas que, dans la version anglaise de Tintin, le capitaine Haddock en récite quelques vers sur son bateau !'
   ],
   complet: false,
   livres: [

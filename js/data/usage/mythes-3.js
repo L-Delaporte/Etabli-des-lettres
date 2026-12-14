@@ -69,26 +69,26 @@
 
   LettresBank.add('us-10', [
     // Palier 1 : QCM, un ou une devant le nom
-    L('u10-myt-101', 1, T, 'Le berger Aristée soigne une', 'ab…', 'abeille', 'tombée de la ruche.', 'Avec « une », la fin est longue : une abeille, avec -eille. Le e final marque le féminin.', ['abeil', 'abeile', 'abeye']),
+    L('u10-myt-101', 1, T, 'Le berger Aristée soigne une', 'ab…', 'abeille', 'tombée de la ruche.', 'Avec « une », la fin est longue : une abeille, avec -eille. Ce nom féminin finit par -lle.', ['abeil', 'abeile', 'abeye']),
     L('u10-myt-102', 1, T, 'Sur son île, Ulysse a un', 'rév…', 'réveil', 'plein de surprises.', 'Avec « un », la fin est courte : un réveil, sans e final. C\'est un nom masculin.', ['réveille', 'réveile', 'révei']),
     L('u10-myt-103', 1, T, 'Le coiffeur du roi Midas aperçoit une', 'or…', 'oreille', 'd\'âne sous son bonnet.', 'Avec « une », la fin est longue : une oreille, avec -eille, comme une abeille.', ['oreil', 'oreile', 'aureille']),
     L('u10-myt-104', 1, T, 'Héphaïstos fabrique un', 'faut…', 'fauteuil', 'd\'or pour sa mère Héra.', 'Avec « un », la fin est courte : un fauteuil, avec -euil, sans e final.', ['fauteuille', 'fauteil', 'fauteuile']),
-    L('u10-myt-105', 1, T, 'Apollon choisit une', 'f…', 'feuille', 'de laurier pour sa couronne.', 'Avec « une », la fin est longue : une feuille, avec -euille. Le e final marque le féminin.', ['feuil', 'feille', 'feuile']),
-    L('u10-myt-106', 1, T, 'À Olympie, le vainqueur reçoit une couronne, pas une', 'méd…', 'médaille', '.', 'Avec « une », la fin est longue : une médaille, avec -aille. Le e final marque le féminin.', ['médail', 'médaile', 'médaye']),
+    L('u10-myt-105', 1, T, 'Apollon choisit une', 'f…', 'feuille', 'de laurier pour sa couronne.', 'Avec « une », la fin est longue : une feuille, avec -euille. Ce nom féminin finit par -lle.', ['feuil', 'feille', 'feuile']),
+    L('u10-myt-106', 1, T, 'À Olympie, le vainqueur reçoit une couronne, pas une', 'méd…', 'médaille', '.', 'Avec « une », la fin est longue : une médaille, avec -aille. Ce nom féminin finit par -lle.', ['médail', 'médaile', 'médaye']),
     L('u10-myt-107', 1, T, 'Hypnos est le dieu grec du', 'somm…', 'sommeil', '.', 'On dit « le sommeil » : c\'est un nom masculin, donc la fin est courte, -eil, comme un réveil.', ['sommeille', 'someil', 'sommeile']),
-    L('u10-myt-108', 1, T, 'La déesse égyptienne Héqet ressemble à une', 'gren…', 'grenouille', '.', 'Avec « une », la fin est longue : une grenouille, avec -ouille. Le e final marque le féminin.', ['grenouil', 'grenouile', 'grenoulle']),
+    L('u10-myt-108', 1, T, 'La déesse égyptienne Héqet ressemble à une', 'gren…', 'grenouille', '.', 'Avec « une », la fin est longue : une grenouille, avec -ouille. Ce nom féminin finit par -lle.', ['grenouil', 'grenouile', 'grenoulle']),
     L('u10-myt-109', 1, T, 'Les visiteurs entrent dans le temple d\'Athéna par un haut', 'port…', 'portail', '.', 'Avec « un », la fin est courte : un portail, avec -ail, sans e final. Pense à « une porte ».', ['portaille', 'portaile', 'portai']),
     L('u10-myt-110', 1, T, 'Déméter porte une', 'corb…', 'corbeille', 'remplie d\'épis et de fruits.', 'Avec « une », la fin est longue : une corbeille, avec -eille, comme une abeille.', ['corbeil', 'corbeile', 'corbeye']),
 
     // Palier 2 : saisie, noms courants
     L('u10-myt-201', 2, T, 'Thétis tient le petit Achille par le talon, pas par un', 'ort…', 'orteil', '.', 'Avec « un », la fin est courte : un orteil, avec -eil, sans e final, comme un réveil.'),
-    L('u10-myt-202', 2, T, 'Le toit de la cabane de Baucis est couvert d\'une', 'p…', 'paille', 'bien sèche.', 'Avec « une », la fin est longue : une paille, avec -aille. Le e final marque le féminin.'),
+    L('u10-myt-202', 2, T, 'Le toit de la cabane de Baucis est couvert d\'une', 'p…', 'paille', 'bien sèche.', 'Avec « une », la fin est longue : une paille, avec -aille. Ce nom féminin finit par -lle.'),
     L('u10-myt-203', 2, T, 'Hermès raconte son voyage à Zeus sans oublier un', 'dét…', 'détail', '.', 'Avec « un », la fin est courte : un détail, avec -ail, sans e final, comme un portail.'),
     L('u10-myt-204', 2, T, 'Le géant Atlas est d\'une', 't…', 'taille', 'immense.', 'Avec « une », la fin est longue : une taille, avec -aille, comme une paille ou une médaille.'),
     L('u10-myt-205', 2, T, 'Baucis attend ses invités sur le', 's…', 'seuil', 'de sa petite maison.', 'Avec « le », c\'est un nom masculin : la fin est courte, -euil, comme un fauteuil.'),
     L('u10-myt-206', 2, T, 'Un', 'écur…', 'écureuil', 'nommé Ratatosk court le long du grand arbre Yggdrasil.', 'Avec « un », la fin est courte : un écureuil, avec -euil, comme un fauteuil. Pas de e final.'),
     L('u10-myt-207', 2, T, 'Le palais de Poséidon est décoré d\'un', 'cor…', 'corail', 'rouge.', 'Avec « un », la fin est courte : un corail, avec -ail, sans e final, comme un détail.'),
-    L('u10-myt-208', 2, T, 'Sur la queue du dieu marin Triton brille une', 'éc…', 'écaille', 'argentée.', 'Avec « une », la fin est longue : une écaille, avec -aille. Le e final marque le féminin.'),
+    L('u10-myt-208', 2, T, 'Sur la queue du dieu marin Triton brille une', 'éc…', 'écaille', 'argentée.', 'Avec « une », la fin est longue : une écaille, avec -aille. Ce nom féminin finit par -lle.'),
     L('u10-myt-209', 2, T, 'Sur le navire Argo, Tiphys tient le', 'gouvern…', 'gouvernail', '.', 'Avec « le », c\'est un nom masculin : la fin est courte, -ail, comme un portail.'),
     L('u10-myt-210', 2, T, 'Aucun cheval n\'est', 'par…', 'pareil', 'à Sleipnir, qui a huit pattes.', 'Pareil se rapporte à « aucun cheval », un masculin : la fin est courte, -eil. Au féminin : pareille.'),
 
@@ -164,7 +164,7 @@
     I('u11-myt-407', 4, T, 'Les nymphes vivent tout', 'pr…', 'près', 'des rivières et des fontaines.', 'Piège ! Près, qui veut dire « pas loin », prend un accent grave et un s. Ne le confonds pas avec « prêt ».'),
     I('u11-myt-408', 4, T, 'Héraclès soulève le rocher', 's…', 'sans', 'le moindre effort.', 'Piège ! Sans, le contraire de « avec », s\'écrit -ans. Ne le confonds pas avec « sang » ni « cent ».'),
     I('u11-myt-409', 4, T, 'Avant de bâtir Rome, Romulus trace d\'', 'ab…', 'abord', 'un sillon tout autour de la future ville.', 'Piège ! D\'abord ne prend jamais de s, même s\'il finit par une consonne muette : c\'est un d, comme dans « bord ».'),
-    I('u11-myt-410', 4, T, 'Sleipnir galope', 'tellem…', 'tellement', 'vite qu\'il dépasse le vent.', 'Tellement est un adverbe en -ment, fait sur « telle » avec deux l. Comme tous les adverbes, il est invariable.')
+    I('u11-myt-410', 4, T, 'Sleipnir galope', 'tellem…', 'tellement', 'vite qu\'il dépasse le vent.', 'Tellement est un adverbe en -ment, fait sur « telle » avec deux l. Comme presque tous les adverbes, il est invariable.')
   ]);
 
   LettresBank.add('us-12', [
@@ -208,7 +208,7 @@
     Mu('u12-myt-401', 4, T, 'Les Grecs écoutent avec', 'respe…', 'respect', 'les avis de la déesse Athéna.', 'Piège ! Pense à « respecter » : on y entend le c et le t. « Respect » finit par deux lettres muettes.'),
     Do('u12-myt-402', 4, T, 'Le Parthénon se dresse sur une', 'co…ine', 'colline', 'au-dessus d\'Athènes.', 'Piège ! Colline prend deux l, mais un seul n : col-li-ne. C\'est un mot à mémoriser.'),
     Ac('u12-myt-403', 4, T, 'Le', 'v…rger', 'verger', 'du roi Alcinoos donne des fruits toute l\'année.', 'Piège ! Coupe : ver-ger. Le r se prononce dans la même syllabe que le e : pas d\'accent.'),
-    Mb('u12-myt-404', 4, T, 'La lyre d\'Orphée peut', 'e…chanter', 'enchanter', 'même les pierres.', 'Piège ! Devant le c, on écrit n : enchanter. Le m ne vient que devant m, b et p.'),
+    Mb('u12-myt-404', 4, T, 'La lyre d\'Orphée peut', 'e…chanter', 'enchanter', 'même les pierres.', 'Piège ! Devant le c, on écrit n : enchanter. Le m vient devant m, b et p ; ailleurs, presque toujours n.'),
     Ss('u12-myt-405', 4, T, 'Apollon voyage sur un char tiré par des', '…ygnes', 'cygnes', '.', 'Piège ! Devant y, le c se prononce « s » : un cygne, l\'oiseau blanc. Le « signe », lui, est une marque.'),
     Gu('u12-myt-406', 4, T, 'Le dieu Hermès est un messager', 'infati…able', 'infatigable', '.', 'Piège ! « Fatiguer » prend un u, mais devant a le g est déjà dur : infatigable s\'écrit sans u.'),
     Sa('u12-myt-407', 4, T, 'Pour le spectacle sur les Muses, la classe répète une', '…orégraphie', 'chorégraphie', '.', 'Piège ! Dans ce mot grec, ch se prononce « k », comme dans « chorale », et ph se prononce « f ».'),

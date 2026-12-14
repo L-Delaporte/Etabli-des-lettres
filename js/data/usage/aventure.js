@@ -201,7 +201,7 @@
     B('u4-ave-405', 4, T, 'Au loin, les sommets', 'e…eigés', 'enneigés', 'brillent sous le soleil du matin.', 'Piège ! Devant un n, on écrit n et non m : en-neigé, couvert de neige, avec en- devant. Les deux n se suivent.'),
     B('u4-ave-406', 4, T, 'Avant l\'aube, le', 'cha…', 'chant', 'des oiseaux réveille tout le campement.', 'Piège ! On entend la même chose que « un champ », mais ici c\'est le chant, de la famille de « chanter » : n devant le t.'),
     B('u4-ave-407', 4, T, 'Dans le ciel du désert brillent des étoiles', 'i…ombrables', 'innombrables', '.', 'Piège ! Devant un n, on écrit n et non m : in-nombrable, qu\'on ne peut pas compter. Les deux n se suivent.'),
-    B('u4-ave-408', 4, T, 'Cette', 'ave…ture', 'aventure', 'restera notre plus beau souvenir.', 'Piège ! La lettre suivante est un t, pas m, b ou p : on écrit donc n, comme dans « le vent ».'),
+    B('u4-ave-408', 4, T, 'Cette', 'ave…ture', 'aventure', 'restera notre plus beau souvenir.', 'Piège ! La lettre suivante est un t, pas m, b ou p : on écrit presque toujours n, comme dans « le vent ».'),
     B('u4-ave-409', 4, T, 'Le vieux guide connaît le', 'no…', 'nom', 'de chaque étoile du ciel austral.', 'Piège ! Rien ne suit le son « on », et pourtant on écrit m : un nom, comme dans « prénom ». À mémoriser.'),
     B('u4-ave-410', 4, T, 'Les amis partent', 'e…semble', 'ensemble', 'vers la vallée.', 'Piège ! Devant le s, on écrit n : en-semble. Mais plus loin, devant le b, on écrit bien m : ensemble.')
   ]);

@@ -48,9 +48,9 @@ LettresBank.fiche('regain', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appelle le village presque abandonné du roman ?', choix: ['Aubignane', 'Manosque', 'Saint-Maurice', 'Combray'], ok: 0 },
-    { q: 'Quel est le métier de Gédémus ?', choix: ['rémouleur', 'forgeron', 'berger', 'boulanger'], ok: 0 },
-    { q: 'Dans quelle région se déroule le roman ?', choix: ['la Haute-Provence', 'la Bretagne', 'les Vosges', 'la Normandie'], ok: 0 }
+    { q: 'Que la Mamèche promet-elle à Panturle avant de disparaître ?', choix: ['de lui amener une femme', 'de lui laisser sa maison', 'de lui apprendre à labourer', 'de revenir pour l\'été'], ok: 0 },
+    { q: 'Que Panturle se met-il à cultiver sur le plateau ?', choix: ['du blé', 'de la vigne', 'des oliviers', 'de la lavande'], ok: 0 },
+    { q: 'Pourquoi Gédémus, revenu à Aubignane, réclame-t-il de l\'argent ?', choix: ['pour acheter un âne', 'pour réparer sa meule', 'pour payer ses dettes', 'pour repartir en ville'], ok: 0 }
   ],
   carte: { nom: 'Jean Giono', dates: '1895-1970', fait: 'Il a passé presque toute sa vie à Manosque, en Haute-Provence, le pays qu\'il a fait vivre dans ses romans.' }
 });

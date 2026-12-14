@@ -49,9 +49,9 @@ LettresBank.fiche('charlotte', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appelle la fillette qui s\'occupe de Wilbur au début ?', choix: ['Fern', 'Mary', 'Heidi', 'Lucy'], ok: 0 },
+    { q: 'Pour quelle somme Wilbur est-il vendu à M. Zuckerman ?', choix: ['six dollars', 'un dollar', 'vingt dollars', 'cent dollars'], ok: 0 },
     { q: 'Quel animal est Templeton ?', choix: ['un rat', 'une oie', 'un mouton', 'un chat'], ok: 0 },
-    { q: 'Chez qui Wilbur part-il vivre ?', choix: ['chez l\'oncle de Fern', 'chez le voisin du village', 'chez la maîtresse d\'école', 'chez le grand-père de Fern'], ok: 0 }
+    { q: 'Où Templeton va-t-il chercher des mots imprimés pour Charlotte ?', choix: ['à la décharge', 'à l\'école du village', 'dans le grenier', 'dans la boîte aux lettres'], ok: 0 }
   ],
   carte: { nom: 'E. B. White', dates: '1899-1985', fait: 'Journaliste réputé pour sa langue claire, il a aussi revu et complété un petit guide de style que des générations d\'Américains ont utilisé pour apprendre à bien écrire.' }
 });

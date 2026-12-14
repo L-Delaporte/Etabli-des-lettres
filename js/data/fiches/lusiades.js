@@ -52,7 +52,7 @@ LettresBank.fiche('lusiades', {
   quiz: [
     { q: 'Quelle déesse protège les marins portugais ?', choix: ['Vénus', 'Junon', 'Minerve', 'Diane'], ok: 0 },
     { q: 'Quel dieu cherche à barrer la route aux Portugais ?', choix: ['Bacchus', 'Mars', 'Apollon', 'Vulcain'], ok: 0 },
-    { q: 'Combien de chants compte Les Lusiades ?', choix: ['dix', 'quatre', 'vingt-quatre', 'douze'], ok: 0 }
+    { q: 'Combien de chants compte le poème des Lusiades ?', choix: ['dix', 'quatre', 'vingt-quatre', 'douze'], ok: 0 }
   ],
   carte: { nom: 'Luís de Camões', dates: 'vers 1524-1580', fait: 'Soldat et voyageur, il a passé de longues années en Asie. Le 10 juin, jour de sa mort, est devenu la fête nationale du Portugal.' }
 });

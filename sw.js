@@ -7,7 +7,7 @@
  *
  * NE PAS éditer à la main la liste ci-dessous ni CACHE_NAME : lancer `node scripts/build_versions.js`.
  */
-const CACHE_NAME = 'etabli-lettres-b781eb5168';
+const CACHE_NAME = 'etabli-lettres-29dac03258';
 const RUNTIME_CACHE = 'etabli-lettres-ressources';
 
 // @precache-start
@@ -17,37 +17,37 @@ const PRECACHE_URLS = [
   './manifest.json',
   './js/theme.js?v=dd0d98108d',
   './css/fonts.css?v=02a9e537e6',
-  './css/app.css?v=112ca1002e',
-  './css/livres.css?v=3862630506',
-  './js/checker.js?v=7f015bad0c',
-  './js/data/taxonomy.js?v=4558c498f8',
-  './js/data/astuces.js?v=0141799705',
-  './js/data/routes.js?v=22d2d60704',
+  './css/app.css?v=d446ae3e94',
+  './css/livres.css?v=3a02e1fa15',
+  './js/checker.js?v=8fd53e94f5',
+  './js/data/taxonomy.js?v=6b8d2c227b',
+  './js/data/astuces.js?v=03d3421517',
+  './js/data/routes.js?v=f736f01862',
   './js/data/cosmetics.js?v=f76d925cb8',
-  './js/data/livres.js?v=2f0c735521',
+  './js/data/livres.js?v=9922753068',
   './js/data/portraits.js?v=8f454bea95',
   './js/data/liens_livres.js?v=d457ce6daa',
-  './js/data/refs_livres.js?v=1fe914f79c',
+  './js/data/refs_livres.js?v=9ae8a1c961',
   './js/data/bank_tools.js?v=34cc5bcf49',
-  './js/data/manifest.js?v=fe168c4414',
-  './js/data/img_versions.js?v=8bedc7a8f0',
+  './js/data/manifest.js?v=22023d4b99',
+  './js/data/img_versions.js?v=8446088b73',
   './js/data/bank_homo1.js?v=1fab9ffd4b',
   './js/data/bank_homo2.js?v=21ef99eeff',
-  './js/data/dictees/espace.js?v=9efc37b819',
-  './js/data/dictees/animaux.js?v=b9520863ce',
-  './js/data/dictees/sport.js?v=b17962e75b',
-  './js/data/dictees/oceans.js?v=6b76ea617a',
-  './js/data/dictees/aventure.js?v=de68cf5647',
-  './js/data/dictees/mystere.js?v=d281a0a0ab',
-  './js/data/dictees/mythes.js?v=0127c52c29',
-  './js/data/dictees/cuisine.js?v=873182751f',
-  './js/data/dictees/voyages.js?v=f6ac88eb36',
-  './js/data/dictees/inventions.js?v=da5a257ba7',
-  './js/data/dictees/histoire.js?v=c92d0cd4f5',
-  './js/dictee.js?v=9e58bc0aca',
-  './js/storage.js?v=384663e036',
-  './js/engine.js?v=282737ceae',
-  './js/app.js?v=ce096fc9e8',
+  './js/data/dictees/espace.js?v=7ddd1d6fe6',
+  './js/data/dictees/animaux.js?v=a3c7a3813d',
+  './js/data/dictees/sport.js?v=ea344cfd4a',
+  './js/data/dictees/oceans.js?v=1bc58b9d8c',
+  './js/data/dictees/aventure.js?v=665322c0d2',
+  './js/data/dictees/mystere.js?v=963ada6be0',
+  './js/data/dictees/mythes.js?v=e315e81a6a',
+  './js/data/dictees/cuisine.js?v=4defa5664a',
+  './js/data/dictees/voyages.js?v=d0a73d8a69',
+  './js/data/dictees/inventions.js?v=1bafc26185',
+  './js/data/dictees/histoire.js?v=8340b9a2fb',
+  './js/dictee.js?v=a5511efedf',
+  './js/storage.js?v=23d8659002',
+  './js/engine.js?v=ad0e813ad1',
+  './js/app.js?v=41c73be289',
   './img/gardiens/acc-01-mini.webp?v=d8ad5fc0',
   './img/gardiens/acc-02-mini.webp?v=e9653276',
   './img/gardiens/acc-03-mini.webp?v=c68cd2cc',
@@ -477,21 +477,40 @@ const PRECACHE_URLS = [
 ];
 // @precache-end
 
+/** Le cœur du site (pages, scripts, styles) doit être en cache ; une image manquante ne bloque pas l'installation. */
+const isShell = u => !/\/img\//.test(u);
+
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(PRECACHE_URLS)).then(() => self.skipWaiting()));
+  event.waitUntil(caches.open(CACHE_NAME).then(cache => Promise.all(PRECACHE_URLS.map(u =>
+    cache.add(u).catch(err => { if (isShell(u)) throw err; })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', event => {
   event.waitUntil(caches.keys()
     .then(keys => Promise.all(keys.filter(k => k !== CACHE_NAME && k !== RUNTIME_CACHE).map(k => caches.delete(k))))
-    // L'audio des dictées n'est plus gardé : on efface celui des versions précédentes
-    .then(() => caches.open(RUNTIME_CACHE)).then(c => c.keys().then(reqs => Promise.all(reqs.filter(r => isAudio(new URL(r.url))).map(r => c.delete(r)))))
+    .then(() => caches.open(RUNTIME_CACHE)).then(c => c.keys().then(reqs => {
+      // L'audio des dictées n'est plus gardé ; d'un fichier versionné (?v=), seule la dernière version reste
+      const latest = new Map();
+      reqs.forEach(r => { const u = new URL(r.url); if (u.search.includes('v=')) latest.set(u.pathname, r.url); });
+      return Promise.all(reqs.filter(r => {
+        const u = new URL(r.url);
+        return isAudio(u) || (u.search.includes('v=') && latest.get(u.pathname) !== r.url);
+      }).map(r => c.delete(r)));
+    }))
     .then(() => self.clients.claim()));
 });
 
 /** Audio des dictées : téléchargé seulement quand on fait la dictée, jamais mis en cache. */
 function isAudio(url) {
   return /\/audio\/.+\.mp3$/.test(url.pathname);
+}
+
+/** Réseau, abandonné au bout de ms millisecondes (réseau très lent : la copie en cache s'affiche). */
+function fetchWithin(full, ms) {
+  return new Promise((resolve, reject) => {
+    const timer = setTimeout(() => reject(new Error('lent')), ms);
+    full.then(res => { clearTimeout(timer); resolve(res); }, err => { clearTimeout(timer); reject(err); });
+  });
 }
 
 self.addEventListener('fetch', event => {
@@ -508,10 +527,13 @@ self.addEventListener('fetch', event => {
     })));
     return;
   }
-  event.respondWith(fetch(req).then(res => {
+  const full = fetch(req);
+  const network = req.mode === 'navigate' ? fetchWithin(full, 3000) : full;
+  event.respondWith(network.then(res => {
     if (res.ok) { const copy = res.clone(); caches.open(RUNTIME_CACHE).then(c => c.put(req, copy)); }
     return res;
   }).catch(() => caches.match(req, { ignoreSearch: req.mode === 'navigate' })
-    .then(hit => hit || (req.mode === 'navigate' ? caches.match('./index.html') : undefined))
+    // Pas de copie de cette page : on attend le réseau, puis l'application en secours
+    .then(hit => hit || (req.mode === 'navigate' ? full.catch(() => caches.match('./index.html')) : undefined))
     .then(hit => hit || new Response('Hors ligne', { status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8' } }))));
 });

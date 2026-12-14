@@ -144,8 +144,8 @@
     V('a3-mys-310', 3, T, 'Vous', 'dire', 'dites', 'le mot de passe à voix basse.', 'Le sujet est « vous » : le verbe dire fait « vous dites », sans -ez.'),
 
     // Palier 4 : saisie, pièges (inversion, sujet éloigné, pronom complément, « qui », deux sujets)
-    V('a3-mys-401', 4, T, 'Au fond du coffre', 'briller', 'brillent', 'trois pièces d\'or.', 'Qui est-ce qui brille ? « Trois pièces d\'or », placé après le verbe : pluriel, donc -ent.'),
-    V('a3-mys-402', 4, T, 'Dans la vieille malle', 'dormir', 'dorment', 'des lettres oubliées.', 'Qui est-ce qui dort ? « Des lettres oubliées », placé après le verbe : pluriel, elles dorment.'),
+    V('a3-mys-401', 4, T, 'Au fond du coffre', 'briller', 'brillent', 'trois pièces d\'or.', 'Qui est-ce qui brille ? « Trois pièces d\'or », placées après le verbe : pluriel, donc -ent.'),
+    V('a3-mys-402', 4, T, 'Dans la vieille malle', 'dormir', 'dorment', 'des lettres oubliées.', 'Qui est-ce qui dort ? « Des lettres oubliées », placées après le verbe : pluriel, elles dorment.'),
     V('a3-mys-403', 4, T, 'Les traces de pas dans la boue', 'mener', 'mènent', 'au cabanon.', 'Qui est-ce qui mène ? « Les traces », pas « la boue » : pluriel, elles mènent, avec un accent grave.'),
     V('a3-mys-404', 4, T, 'Le carnet des jeunes détectives', 'contenir', 'contient', 'des dizaines de codes.', 'Qui est-ce qui contient ? « Le carnet », pas « les détectives » : singulier, il contient.'),
     V('a3-mys-405', 4, T, 'Les enquêteurs nous', 'appeler', 'appellent', 'pour une nouvelle énigme.', '« Nous » est ici un complément ; le sujet est « les enquêteurs » : pluriel, ils appellent, avec deux l.'),
@@ -194,12 +194,12 @@
     C('a4-mys-310', 3, T, 'Les indices de cette énigme', 'conduire', 'conduisent', 'au grenier.', 'Qui est-ce qui conduit ? « Les indices », pas « l\'énigme » : pluriel, ils conduisent.'),
 
     // Palier 4 : saisie, pièges mélangés
-    C('a4-mys-401', 4, T, 'Sur la carte ancienne', 'apparaître', 'apparaissent', 'deux croix rouges.', 'Qui est-ce qui apparaît ? « Deux croix rouges », placé après le verbe : pluriel, elles apparaissent.'),
+    C('a4-mys-401', 4, T, 'Sur la carte ancienne', 'apparaître', 'apparaissent', 'deux croix rouges.', 'Qui est-ce qui apparaît ? « Deux croix rouges », placées après le verbe : pluriel, elles apparaissent.'),
     C('a4-mys-402', 4, T, 'Chaque détective', 'recevoir', 'reçoit', 'une loupe et un carnet.', 'Le sujet « chaque détective » est au singulier : le verbe fait « il reçoit », avec une cédille.'),
     C('a4-mys-403', 4, T, 'Le parchemin et la boussole semblent', 'ancien', 'anciens', '.', 'Un nom masculin et un nom féminin ensemble : l\'adjectif se met au masculin pluriel, anciens.'),
     C('a4-mys-404', 4, T, 'Zoé trouve de petites clés', 'doré', 'dorées', 'sous la pierre.', 'Les deux adjectifs parlent de « clés » (féminin pluriel) : « dorées » prend e et s, comme « petites ».'),
     C('a4-mys-405', 4, T, 'Les lettres de ce mystérieux code secret', 'former', 'forment', 'un mot.', 'Qui est-ce qui forme un mot ? « Les lettres », pas « le code » : pluriel, le verbe prend -ent.'),
-    C('a4-mys-406', 4, T, 'Derrière la bibliothèque se', 'trouver', 'trouvent', 'deux portes secrètes.', 'Qui est-ce qui se trouve là ? « Deux portes secrètes », placé après le verbe : pluriel, donc -ent.'),
+    C('a4-mys-406', 4, T, 'Derrière la bibliothèque se', 'trouver', 'trouvent', 'deux portes secrètes.', 'Qui est-ce qui se trouve là ? « Deux portes secrètes », placées après le verbe : pluriel, donc -ent.'),
     C('a4-mys-407', 4, T, 'Ce sont mes amis qui nous', 'aider', 'aident', 'à résoudre l\'énigme.', '« Qui » remplace « mes amis » (pluriel) et « nous » n\'est pas le sujet : le verbe prend -ent.'),
     C('a4-mys-408', 4, T, 'Le sac et la casquette du détective restent', 'introuvable', 'introuvables', 'depuis ce matin.', 'Un nom masculin et un nom féminin ensemble : l\'adjectif se met au masculin pluriel, avec un s.'),
     C('a4-mys-409', 4, T, 'Lina déroule une longue carte', 'mystérieux', 'mystérieuse', '.', 'Les deux adjectifs parlent de « une carte » (féminin singulier) : « mystérieux » devient « mystérieuse ».'),

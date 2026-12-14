@@ -20,7 +20,7 @@ LettresBank.auteur('denis-diderot', {
     ['Le Père de famille', '1758'],
     ['Jacques le fataliste et son maître', '1796', 'jacques-fataliste'],
     ['La Religieuse', '1796'],
-    ['Le Neveu de Rameau', '1821'],
+    ['Le Neveu de Rameau', '1805, en allemand'],
     ['Le Rêve de d\'Alembert', '1830']
   ]
 });

@@ -10,7 +10,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-cui-03', theme: 'cuisine', level: 2, title: 'Le pain du matin',
-    text: 'Il fait encore nuit quand le boulanger allume son four. Il pétrit la pâte avec ses mains {et|homo.et-est} la laisse {reposer|dict.e-er} un long moment. Bientôt, les baguettes {croustillantes|acc.adjectif} {sortent|acc.sujet-verbe} du four. Une bonne odeur {se|homo.ce-se} répand dans toute la rue. Les enfants {achètent|acc.sujet-verbe} {leurs|homo.leur-leurs} croissants avant l\'école, et le boulanger leur souhaite une belle journée.'
+    text: 'Il fait encore nuit quand le boulanger allume son four. Il pétrit la pâte avec ses mains {et|homo.et-est} la laisse {reposer|dict.e-er} un long moment. Bientôt, les baguettes {croustillantes|acc.adjectif} {sortent|acc.sujet-verbe} du four. Une bonne odeur {se|homo.ce-se} répand dans toute la rue. Les enfants {achètent|acc.sujet-verbe} {leurs|homo.leur-leurs|leur} {croissants|acc.pluriel-nom|croissant} avant l\'école, et le boulanger leur souhaite une belle journée.'
   },
   {
     id: 'd-cui-04', theme: 'cuisine', level: 2, title: 'La soupe du potager',
@@ -38,7 +38,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-cui-t01-3', theme: 'cuisine', terre: 1, title: 'Le goûter de Léa',
-    text: 'Il {est|homo.et-est} quatre {heures|acc.pluriel-nom}. Léa sort du pain {et|homo.et-est} du chocolat. Elle {a|homo.a-a} une idée : un goûter {à|homo.a-a} partager ! Ses {amies|acc.pluriel-nom} {arrivent|acc.sujet-verbe} {et|homo.et-est} tout le monde se régale.'
+    text: 'Il {est|homo.et-est} quatre {heures|acc.pluriel-nom}. Léa sort du pain {et|homo.et-est} du chocolat. Elle {a|homo.a-a} une idée : un goûter {à|homo.a-a} partager ! Ses {amies|acc.pluriel-nom|amis} {arrivent|acc.sujet-verbe} {et|homo.et-est} tout le monde se régale.'
   },
   {
     id: 'd-cui-t01-4', theme: 'cuisine', terre: 1, defi: true, title: 'La pizza de Malo',
@@ -50,7 +50,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-cui-t02-4', theme: 'cuisine', terre: 2, defi: true, title: 'Le grand pique-nique',
-    text: 'Dimanche, Léa et ses cousins {ont|homo.on-ont} un projet : un pique-nique au bord de la Loire. {On|homo.on-ont} remplit les {paniers|acc.pluriel-nom} de {gâteaux|acc.pluriel-nom} et de {fruits|acc.pluriel-nom}. Léa porte {son|homo.son-sont} panier en osier. Sur l\'herbe, les {nappes|acc.pluriel-nom} {sont|homo.son-sont} couvertes de {bonnes|acc.adjectif} choses !'
+    text: 'Dimanche, Léa et ses cousins {ont|homo.on-ont} un projet : un {pique-nique|dict.trait-union|piquenique} au bord de la Loire. {On|homo.on-ont} remplit les {paniers|acc.pluriel-nom} de {gâteaux|acc.pluriel-nom} et de {fruits|acc.pluriel-nom}. Léa porte {son|homo.son-sont} panier en osier. Sur l\'herbe, les {nappes|acc.pluriel-nom} {sont|homo.son-sont} couvertes de {bonnes|acc.adjectif} choses !'
   },
   {
     id: 'd-cui-t03-1', theme: 'cuisine', terre: 3, title: 'La tarte aux pommes',
@@ -74,7 +74,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-cui-t04-2', theme: 'cuisine', terre: 4, title: 'Le couscous du dimanche',
-    text: 'Chaque dimanche, Inès {aidait|conj.imparfait} son père à {préparer|dict.e-er} un couscous. Il {coupait|conj.imparfait} les courgettes et les carottes, puis elle {ajoutait|conj.imparfait} les pois chiches. La semoule {gonflait|conj.imparfait} doucement dans le plat. Les cousins {arrivaient|conj.imparfait} avec {leurs|homo.leur-leurs} desserts. Tout le monde {était|conj.imparfait} {invité|dict.e-er} à table, et le repas {durait|conj.imparfait} jusqu\'au soir.'
+    text: 'Chaque dimanche, Inès {aidait|conj.imparfait} son père à {préparer|dict.e-er} un couscous. Il {coupait|conj.imparfait} les courgettes et les carottes, puis elle {ajoutait|conj.imparfait} les pois chiches. La semoule {gonflait|conj.imparfait} doucement dans le plat. Les cousins {arrivaient|conj.imparfait} avec {leurs|homo.leur-leurs|leur} {desserts|acc.pluriel-nom|dessert}. Tout le monde {était|conj.imparfait} {invité|dict.e-er} à table, et le repas {durait|conj.imparfait} jusqu\'au soir.'
   },
   {
     id: 'd-cui-t04-3', theme: 'cuisine', terre: 4, title: 'Devant la vitrine',
@@ -82,7 +82,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-cui-t04-4', theme: 'cuisine', terre: 4, defi: true, title: 'Le repas du monde',
-    text: 'Chaque année, notre classe {organisait|conj.imparfait} un repas du monde. Chaque famille {apportait|conj.imparfait} un plat d\'un pays qu\'elle {aimait|conj.imparfait}. Nina {cuisinait|conj.imparfait} des nems et Malo {proposait|conj.imparfait} une paella {dorée|acc.adjectif}. Les parents {posaient|conj.imparfait} {leurs|homo.leur-leurs} plats sur une longue table. Le maître {leur|homo.leur-leurs} {demandait|conj.imparfait} de {raconter|dict.e-er} {leur|homo.leur-leurs} recette. Quel voyage pour nos papilles !'
+    text: 'Chaque année, notre classe {organisait|conj.imparfait} un repas du monde. Chaque famille {apportait|conj.imparfait} un plat d\'un pays qu\'elle {aimait|conj.imparfait}. Nina {cuisinait|conj.imparfait} des nems et Malo {proposait|conj.imparfait} une paella {dorée|acc.adjectif}. Les parents {posaient|conj.imparfait} {leurs|homo.leur-leurs|leur} {plats|acc.pluriel-nom|plat} sur une longue table. Le maître {leur|homo.leur-leurs} {demandait|conj.imparfait} de {raconter|dict.e-er} {leur|homo.leur-leurs|leurs} {recette|acc.pluriel-nom|recettes}. Quel voyage pour nos papilles !'
   }
 ]);
 
@@ -94,7 +94,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-cui-t05-2', theme: 'cuisine', terre: 5, title: 'Le jour des biscuits',
-    text: 'Malo s\'est levé tôt, car aujourd\'hui, c\'est le jour des biscuits. Il {sortira|conj.futur} la farine, le beurre et le sucre. Sa sœur {cassera|conj.futur} les œufs dans un grand bol. Ensemble, ils {formeront|conj.futur} des étoiles et des {cœurs|acc.pluriel-nom}. Bientôt, {ses|homo.ces-ses} amis {arriveront|conj.futur} pour le goûter. {Ces|homo.ces-ses} biscuits {dorés|acc.adjectif} {disparaîtront|conj.futur} en un clin d\'œil !'
+    text: 'Malo s\'est levé tôt, car aujourd\'hui, c\'est le jour des biscuits. Il {sortira|conj.futur} la farine, le beurre et le sucre. Sa sœur {cassera|conj.futur} les œufs dans un grand bol. Ensemble, ils {formeront|conj.futur} des étoiles et des {cœurs|acc.pluriel-nom}. Bientôt, {ses|homo.ces-ses} amis {arriveront|conj.futur} pour le goûter. {Ces|homo.ces-ses|ses} biscuits {dorés|acc.adjectif} {disparaîtront|conj.futur} en un clin d\'œil !'
   },
   {
     id: 'd-cui-t05-3', theme: 'cuisine', terre: 5, title: 'Le couscous de Mamie',
@@ -158,7 +158,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-cui-t09-3', theme: 'cuisine', terre: 9, title: 'Un pique-nique au bord de la Loire',
-    text: 'Dimanche, Léa et Hugo ont préparé un pique-nique pour la famille. Les sandwichs qu\'ils ont {garnis|acc.pp-avoir} de crudités tenaient à peine dans le panier. Hugo avait {cuisiné|dict.e-er} une salade de pâtes aux herbes. Au bord de la Loire, ils ont {étalé|conj.passe-compose} une grande nappe {à|homo.a-a} carreaux. Il y avait un {peu|homo.peu-peut} de vent, mais le soleil brillait. Pour le dessert, Léa a sorti les {cerises|acc.pluriel-nom} qu\'elle avait {lavées|acc.pp-avoir} le matin. On {peut|homo.peu-peut} dire que ce repas en plein air était parfait !'
+    text: 'Dimanche, Léa et Hugo ont préparé un {pique-nique|dict.trait-union|piquenique} pour la famille. Les sandwichs qu\'ils ont {garnis|acc.pp-avoir} de crudités tenaient à peine dans le panier. Hugo avait {cuisiné|dict.e-er} une salade de pâtes aux herbes. Au bord de la Loire, ils ont {étalé|conj.passe-compose} une grande nappe {à|homo.a-a} carreaux. Il y avait un {peu|homo.peu-peut} de vent, mais le soleil brillait. Pour le dessert, Léa a sorti les {cerises|acc.pluriel-nom} qu\'elle avait {lavées|acc.pp-avoir} le matin. On {peut|homo.peu-peut} dire que ce repas en plein air était parfait !'
   },
   {
     id: 'd-cui-t09-4', theme: 'cuisine', terre: 9, defi: true, title: 'Le concours de pâtisserie',
@@ -198,10 +198,10 @@ LettresBank.dictees([
   },
   {
     id: 'd-cui-t12-3', theme: 'cuisine', terre: 12, title: 'Le potager sur le toit',
-    text: 'Sur le toit de l\'école de Nina, en pleine ville, pousse un potager étonnant. Les élèves l\'ont {aménagé|conj.passe-compose} l\'an dernier avec un jardinier du quartier. Ils ont {installé|conj.passe-compose} de grands bacs en bois, qu\'ils ont {remplis|acc.pp-avoir} de terre et de compost. Aujourd\'hui, les tomates, les {aubergines|acc.pluriel-nom} {et|homo.et-est} les poivrons {ont|homo.on-ont} mûri sous le soleil de septembre. Nina et ses camarades les ont {cueillis|acc.pp-avoir} avec précaution, puis ils les ont {portés|acc.pp-avoir} à la cantine. Le cuisinier, ravi, {leur|homo.leur-leurs} a proposé de préparer ensemble une ratatouille. Chacun {peut|homo.peu-peut} maintenant dire fièrement : {ces|homo.ces-ses} légumes, c\'est nous qui les avons fait pousser !'
+    text: 'Sur le toit de l\'école de Nina, en pleine ville, pousse un potager étonnant. Les élèves l\'ont {aménagé|acc.pp-avoir} l\'an dernier avec un jardinier du quartier. Ils ont {installé|conj.passe-compose} de grands bacs en bois, qu\'ils ont {remplis|acc.pp-avoir} de terre et de compost. Aujourd\'hui, les tomates, les {aubergines|acc.pluriel-nom} {et|homo.et-est} les poivrons {ont|homo.on-ont} mûri sous le soleil de septembre. Nina et ses camarades les ont {cueillis|acc.pp-avoir} avec précaution, puis ils les ont {portés|acc.pp-avoir} à la cantine. Le cuisinier, ravi, {leur|homo.leur-leurs} a proposé de préparer ensemble une ratatouille. Chacun {peut|homo.peu-peut} maintenant dire fièrement : {ces|homo.ces-ses} légumes, c\'est nous qui les avons fait pousser !'
   },
   {
     id: 'd-cui-t12-4', theme: 'cuisine', terre: 12, defi: true, title: 'Le grand repas de la rue',
-    text: 'Chaque année, les habitants de la rue des Tilleuls {dressent|acc.sujet-verbe} une immense table au milieu de la chaussée. {Tous|homo.tout-tous} apportent un plat de {leur|homo.leur-leurs} pays {ou|homo.ou-ou} de leur région. Cette fois, Malo et sa mère avaient préparé une tarte aux {mirabelles|acc.pluriel-nom}, {plutôt|homo.plus-tot} que leur éternel clafoutis. À côté des beignets {dorés|acc.adjectif} {et|homo.et-est} des boulettes à la sauce tomate, la tarte a {trouvé|conj.passe-compose} sa place sans peine. Vers le soir, un voisin a sorti sa guitare. Alors, les petits et les grands ont {chanté|conj.passe-compose} ensemble jusqu\'à la nuit. Les recettes qu\'ils ont {échangées|acc.pp-avoir} ce jour-là {voyageront|conj.futur} désormais d\'une cuisine à l\'autre. Quelle belle fête !'
+    text: 'Chaque année, les habitants de la rue des Tilleuls {dressent|acc.sujet-verbe} une immense table au milieu de la chaussée. {Tous|homo.tout-tous} apportent un plat de {leur|homo.leur-leurs|leurs} pays {ou|homo.ou-ou} de {leur|homo.leur-leurs|leurs} {région|acc.pluriel-nom|régions}. Cette fois, Malo et sa mère avaient préparé une tarte aux {mirabelles|acc.pluriel-nom}, {plutôt|homo.plus-tot} que leur éternel clafoutis. À côté des beignets {dorés|acc.adjectif} {et|homo.et-est} des boulettes à la sauce tomate, la tarte a {trouvé|conj.passe-compose} sa place sans peine. Vers le soir, un voisin a sorti sa guitare. Alors, les petits et les grands ont {chanté|conj.passe-compose} ensemble jusqu\'à la nuit. Les recettes qu\'ils ont {échangées|acc.pp-avoir} ce jour-là {voyageront|conj.futur} désormais d\'une cuisine à l\'autre. Quelle belle fête !'
   }
 ]);

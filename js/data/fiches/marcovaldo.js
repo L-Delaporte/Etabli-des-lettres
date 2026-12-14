@@ -49,9 +49,9 @@ LettresBank.fiche('marcovaldo', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appelle la femme de Marcovaldo ?', choix: ['Domitilla', 'Lucia', 'Isabella', 'Giulia'], ok: 0 },
+    { q: 'Avec quels insectes Marcovaldo prétend-il soigner les rhumatismes ?', choix: ['des guêpes', 'des abeilles', 'des fourmis', 'des coccinelles'], ok: 0 },
     { q: 'Que découvre Marcovaldo en ville dans la toute première histoire ?', choix: ['des champignons', 'un trésor', 'un chat perdu', 'une source d\'eau'], ok: 0 },
-    { q: 'Selon quoi les histoires du livre sont-elles rangées ?', choix: ['les saisons', 'les jours de la semaine', 'les quartiers de la ville', 'l\'âge des enfants'], ok: 0 }
+    { q: 'Où Marcovaldo essaie-t-il de dormir au frais, par une nuit d\'été ?', choix: ['sur un banc du jardin public', 'sur le toit de son immeuble', 'dans une barque sur le fleuve', 'dans la cave de son entreprise'], ok: 0 }
   ],
   carte: { nom: 'Italo Calvino', dates: '1923-1985', fait: 'Né à Cuba, il a grandi en Italie et a aussi recueilli et réécrit les contes populaires de toutes les régions italiennes.' }
 });

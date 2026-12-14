@@ -29,8 +29,22 @@ ko('connaitre', 'connaître');
 
 // Réponse vide, accent seul
 n++; assert.strictEqual(C.check('   ', 'à').empty, true);
-n++; assert.strictEqual(C.check('a', 'à').accentOnly, true);
+n++; assert.strictEqual(C.check('élèves', 'élève').accentOnly, false);
+n++; assert.strictEqual(C.check('eleve', 'élève').accentOnly, true);
 n++; assert.strictEqual(C.check('est', 'et').accentOnly, false);
+// « a » pour « à », « ou » pour « où » : un autre mot, pas un oubli d'accent
+n++; assert.strictEqual(C.check('a', 'à').accentOnly, false);
+n++; assert.strictEqual(C.check('ou', 'où').accentOnly, false);
+n++; assert.strictEqual(C.check('la maison', 'là maison').accentOnly, false);
+
+// Saisies réalistes : ligature en deux lettres, point final du téléphone, espace après l'apostrophe, tirets
+ok('coeur', 'cœur'); ok('soeurs', 'sœurs'); ok('Oeil', 'œil');
+n++; assert.strictEqual(C.check('coeur', 'cœur').ligature, true);
+ko('coeur', 'cour');
+ok('à.', 'à'); ok('plus tôt.', 'plus tôt'); ok('mangé,', 'mangé');
+ko('.', 'à');
+ok('c\' est', 'c\'est'); ok('c \'est', 'c\'est');
+ok('peut‑être', 'peut-être'); ok('peut–être', 'peut-être'); ok('c′est', 'c\'est'); ok('plus​tôt', 'plustôt');
 
 // Différence lettre à lettre
 const d = C.diff('aparaitre', 'apparaître');
@@ -43,7 +57,10 @@ n++; assert.ok(d.some(s => s.op === 'add' && s.s.includes('p')), 'le p manquant 
   const R = w => C.rectif1990(w);
   const eq = (a, b) => { n++; assert.strictEqual(R(a), b, `rectif1990(${a})`); };
   eq('îles', 'iles'); eq('goûte', 'goute'); eq('connaît', 'connait'); eq('Fraîches', 'Fraiches'); eq('oignons', 'ognons');
-  eq('mûrs', null); eq('sûre', null); eq('dû', null); eq('jeûne', null); eq('forêt', null); eq('chats', null);
+  eq('mûr', null); eq('sûr', null); eq('dû', null); eq('jeûne', null); eq('forêt', null); eq('chats', null);
+  // 1990 : l'accent ne reste qu'au masculin singulier de mûr et sûr ; croître et le subjonctif le gardent
+  eq('mûrs', 'murs'); eq('sûre', 'sure'); eq('mûrissent', 'murissent'); eq('sûrement', 'surement'); eq('jeûner', 'jeuner');
+  eq('gît', 'git'); eq('eût', null); eq('croît', null); eq('crû', null); eq('vînmes', null); eq('fût', null);
   ok('iles', 'îles', [R('îles')]);
   const W = loadSite();
   const items = Object.values(W.LETTRES_BANK).flat().filter(it => it.kind === 'input' && it.base && /[îû]/.test(it.answer) && R(it.answer));

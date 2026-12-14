@@ -7,7 +7,7 @@ LettresBank.auteur('maurice-leblanc', {
   bio: [
     'Maurice Leblanc naît à Rouen, en Normandie. Il admire les écrivains Flaubert et Maupassant et rêve de leur ressembler. À Paris, il devient journaliste et publie des romans sérieux, qui se vendent peu.',
     'En 1905, un magazine lui commande une histoire de voleur. Il invente Arsène Lupin, et le succès est immédiat. Le personnage finit par lui faire de l\'ombre : il essaie même de s\'en débarrasser, mais doit vite le faire revenir !',
-    'Il vit longtemps à Étretat, au bord de la mer. Sa maison, le Clos Lupin, se visite, tout près de la fameuse Aiguille creuse.'
+    'Il vit longtemps à Étretat, au bord de la mer. Sa maison, le Clos Lupin, se visite, tout près de l\'Aiguille d\'Étretat, la fameuse « Aiguille creuse » du roman.'
   ],
   complet: false,
   livres: [

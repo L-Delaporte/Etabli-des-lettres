@@ -54,7 +54,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-esp-t03-1', theme: 'espace', terre: 3, title: 'Le robot martien',
-    text: 'Sur Mars, un robot roule entre les pierres {rouges|acc.adjectif}. Il cherche des traces d\'eau {ancienne|acc.adjectif}. Le soir, il {se|homo.ce-se} repose et envoie des photos {nettes|acc.adjectif} vers la Terre. Les savants {se|homo.ce-se} demandent {où|homo.ou-ou} il ira demain : vers la colline {ou|homo.ou-ou} vers le cratère ?'
+    text: 'Sur Mars, un robot roule entre les pierres {rouges|acc.adjectif}. Il cherche des traces d\'eau {ancienne|acc.adjectif|anciennes}. Le soir, il {se|homo.ce-se} repose et envoie des photos {nettes|acc.adjectif} vers la Terre. Les savants {se|homo.ce-se} demandent {où|homo.ou-ou} il ira demain : vers la colline {ou|homo.ou-ou} vers le cratère ?'
   },
   {
     id: 'd-esp-t03-2', theme: 'espace', terre: 3, title: 'Un point orangé dans la nuit',
@@ -70,7 +70,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-esp-t04-1', theme: 'espace', terre: 4, title: 'Les bergers et les étoiles',
-    text: 'Autrefois, les bergers {observaient|conj.imparfait} le ciel pendant {leurs|homo.leur-leurs} longues nuits. Ils {donnaient|conj.imparfait} des noms aux groupes d\'étoiles et {inventaient|conj.imparfait} des histoires pour {expliquer|dict.e-er} {leur|homo.leur-leurs} forme. Grâce à ces figures, ils {pouvaient|conj.imparfait} {retrouver|dict.e-er} {leur|homo.leur-leurs} chemin {ou|homo.ou-ou} {deviner|dict.e-er} la saison. Aujourd\'hui, nous utilisons encore ces noms.'
+    text: 'Autrefois, les bergers {observaient|conj.imparfait} le ciel pendant {leurs|homo.leur-leurs} longues nuits. Ils {donnaient|conj.imparfait} des noms aux groupes d\'étoiles et {inventaient|conj.imparfait} des histoires pour {expliquer|dict.e-er} {leur|homo.leur-leurs|leurs} {forme|acc.pluriel-nom|formes}. Grâce à ces figures, ils {pouvaient|conj.imparfait} {retrouver|dict.e-er} {leur|homo.leur-leurs|leurs} {chemin|acc.pluriel-nom|chemins} {ou|homo.ou-ou} {deviner|dict.e-er} la saison. Aujourd\'hui, nous utilisons encore ces noms.'
   },
   {
     id: 'd-esp-t04-2', theme: 'espace', terre: 4, title: 'Sous la coupole du planétarium',
@@ -82,7 +82,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-esp-t04-4', theme: 'espace', terre: 4, title: 'La nuit des étoiles filantes', defi: true,
-    text: 'Chaque vendredi, Nina {et|homo.et-est} Malo {retrouvaient|conj.imparfait} {leurs|homo.leur-leurs} amis au club d\'astronomie. {Ce|homo.ce-se} soir-là, des étoiles filantes {devaient|conj.imparfait} {traverser|dict.e-er} le ciel. Les enfants {préparaient|conj.imparfait} {leurs|homo.leur-leurs} couvertures {et|homo.et-est} {leur|homo.leur-leurs} carnet. Vers minuit, une première traînée {filait|conj.imparfait} enfin dans le ciel : la pluie d\'étoiles {commençait|conj.imparfait} ! Tout le club {applaudissait|conj.imparfait} de joie.'
+    text: 'Chaque vendredi, Nina {et|homo.et-est} Malo {retrouvaient|conj.imparfait} {leurs|homo.leur-leurs} amis au club d\'astronomie. {Ce|homo.ce-se} soir-là, des étoiles filantes {devaient|conj.imparfait} {traverser|dict.e-er} le ciel. Les enfants {préparaient|conj.imparfait} {leurs|homo.leur-leurs} couvertures {et|homo.et-est} {leur|homo.leur-leurs|leurs} {carnet|acc.pluriel-nom|carnets}. Vers minuit, une première traînée {filait|conj.imparfait} enfin dans le ciel : la pluie d\'étoiles {commençait|conj.imparfait} ! Tout le club {applaudissait|conj.imparfait} de joie.'
   }
 ]);
 
@@ -105,7 +105,7 @@ LettresBank.dictees([
     text: 'Plus tard, je {serai|conj.futur} astronaute. Un matin, j\'{enfilerai|conj.futur} ma combinaison blanche et je {saluerai|conj.futur} mes amis. Sur la Lune, je {sauterai|conj.futur} très haut, car on y pèse bien moins lourd. {Ces|homo.ces-ses} bonds {amuseront|conj.futur} mon équipage. Mon amie Inès s\'est promis de venir aussi. C\'est elle qui {plantera|conj.futur} {ses|homo.ces-ses} graines dans notre petite serre lunaire.'
   },
   {
-    id: 'd-esp-t06-3', theme: 'espace', terre: 6, title: 'Qui a vu la station',
+    id: 'd-esp-t06-3', theme: 'espace', terre: 6, title: 'Qui a vu la station ?',
     text: 'Hier soir, Tom {a|homo.a-a} {repéré|conj.passe-compose} un point lumineux qui {glissait|conj.imparfait} sans bruit. Était-ce une étoile filante ? Non : il {a|homo.a-a} {reconnu|conj.passe-compose} la station spatiale ! Sa sœur {a|homo.a-a} {consulté|conj.passe-compose} une carte du ciel sur la tablette. Les astronautes {ont|homo.on-ont} {survolé|conj.passe-compose} notre maison à toute vitesse. Quelle surprise ! Tom leur {a|homo.a-a} fait un grand signe de la main. Ont-ils {aperçu|conj.passe-compose} son geste ?'
   },
   {
@@ -114,11 +114,11 @@ LettresBank.dictees([
   },
   {
     id: 'd-esp-t07-1', theme: 'espace', terre: 7, title: 'Le retour des astronautes',
-    text: 'Après six mois dans l\'espace, deux astronautes {sont|homo.son-sont} {revenues|acc.pp-etre} sur Terre. Leur capsule {est|homo.et-est} {descendue|acc.pp-etre} doucement sous un immense parachute. Elle s\'est {posée|acc.pp-etre} dans une vaste plaine. Les équipes au sol {sont|homo.son-sont} vite {arrivées|acc.pp-etre}. Une jeune médecin les attendait {là|homo.la-la}, avec des couvertures et des sourires. Les deux voyageuses {sont|homo.son-sont} {restées|acc.pp-etre} assises un moment : marcher demande un peu d\'entraînement après {la|homo.la-la} vie en apesanteur.'
+    text: 'Après six mois dans l\'espace, deux astronautes {sont|homo.son-sont} {revenues|acc.pp-etre|revenus} sur Terre. Leur capsule {est|homo.et-est} {descendue|acc.pp-etre} doucement sous un immense parachute. Elle s\'est {posée|acc.pp-etre} dans une vaste plaine. Les équipes au sol {sont|homo.son-sont} vite {arrivées|acc.pp-etre}. Une jeune médecin les attendait {là|homo.la-la}, avec des couvertures et des sourires. Les deux voyageuses {sont|homo.son-sont} {restées|acc.pp-etre} assises un moment : marcher demande un peu d\'entraînement après {la|homo.la-la} vie en apesanteur.'
   },
   {
     id: 'd-esp-t07-2', theme: 'espace', terre: 7, title: 'La lunette de Malo',
-    text: 'Pour son anniversaire, Malo a reçu une lunette astronomique. Son oncle {la|homo.la-la} lui a offerte en souriant. Le soir même, toute la famille {est|homo.et-est} {montée|acc.pp-etre} sur la terrasse. Les nuages {sont|homo.son-sont} {partis|acc.pp-etre} et Jupiter {est|homo.et-est} {apparue|acc.pp-etre} au-dessus des toits. Malo l\'a observée longtemps. Ses quatre plus grosses lunes {étaient|conj.imparfait} {là|homo.la-la}, alignées comme des perles. Sa petite sœur {est|homo.et-est} {restée|acc.pp-etre} près de lui jusqu\'à minuit.'
+    text: 'Pour son anniversaire, Malo a reçu une lunette astronomique. Son oncle {la|homo.la-la} lui a offerte en souriant. Le soir même, toute la famille {est|homo.et-est} {montée|acc.pp-etre} sur la terrasse. Les nuages {sont|homo.son-sont} {partis|acc.pp-etre} et Jupiter {est|homo.et-est} {apparue|acc.pp-etre|apparu} au-dessus des toits. Malo l\'a {observée|acc.pp-avoir|observé} longtemps. Ses quatre plus grosses lunes {étaient|conj.imparfait} {là|homo.la-la}, alignées comme des perles. Sa petite sœur {est|homo.et-est} {restée|acc.pp-etre} près de lui jusqu\'à minuit.'
   },
   {
     id: 'd-esp-t07-3', theme: 'espace', terre: 7, title: 'Les deux robots de Mars',
@@ -142,7 +142,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-esp-t08-4', theme: 'espace', terre: 8, defi: true, title: 'La petite planète bleue',
-    text: 'Un soir, Hugo {reçut|conj.passe-simple} un message de l\'observatoire. Une astronome {avait|conj.imparfait} découvert une planète autour d\'une étoile voisine. {Quand|homo.quand-quant} il {lut|conj.passe-simple} la nouvelle, il {courut|conj.passe-simple} prévenir sa sœur. {Tous|homo.tout-tous} les deux {allumèrent|conj.passe-simple} l\'ordinateur et {regardèrent|conj.passe-simple} un dessin d\'artiste. La planète y {semblait|conj.imparfait} bleue, peut-être couverte d\'océans. {Quant|homo.quand-quant} à son nom, les savants {proposèrent|conj.passe-simple} un concours aux écoles. {Toute|homo.tout-tous} la classe de Hugo {participa|conj.passe-simple}. Son idée {plut|conj.passe-simple}, et la planète {fut|conj.passe-simple} baptisée Aurore.'
+    text: 'Un soir, Hugo {reçut|conj.passe-simple} un message de l\'observatoire. Une astronome {avait|conj.plus-que-parfait} découvert une planète autour d\'une étoile voisine. {Quand|homo.quand-quant} il {lut|conj.passe-simple} la nouvelle, il {courut|conj.passe-simple} prévenir sa sœur. {Tous|homo.tout-tous} les deux {allumèrent|conj.passe-simple} l\'ordinateur et {regardèrent|conj.passe-simple} un dessin d\'artiste. La planète y {semblait|conj.imparfait} bleue, peut-être couverte d\'océans. {Quant|homo.quand-quant} à son nom, les savants {proposèrent|conj.passe-simple} un concours aux écoles. {Toute|homo.tout-tous} la classe de Hugo {participa|conj.passe-simple}. Son idée {plut|conj.passe-simple}, et la planète {fut|conj.passe-simple} baptisée Aurore.'
   }
 ]);
 
@@ -166,7 +166,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-esp-t10-3', theme: 'espace', terre: 10, title: 'Les vendredis de l\'observatoire',
-    text: 'Dans la petite ville {où|homo.ou-ou} habite Malo se dresse un vieil observatoire. Chaque vendredi soir, s\'y {retrouvent|acc.sujet-verbe} des curieux de tout âge. Le guide, qui connaît le ciel par cœur, {leur|homo.leur-leurs} montre les planètes {visibles|acc.adjectif}. Vénus, que l\'on appelle aussi l\'étoile du berger, brille la première. Puis {apparaissent|acc.sujet-verbe} Jupiter {et|homo.et-est} ses lunes, que le grand télescope révèle une {à|homo.a-a} une. Malo, qui note tout dans son cahier, {pose|acc.sujet-verbe} mille questions. Le guide sourit : rien ne lui plaît autant que les esprits qui {ont|homo.on-ont} soif de découvertes.'
+    text: 'Dans la petite ville {où|homo.ou-ou} habite Malo se dresse un vieil observatoire. Chaque vendredi soir, s\'y {retrouvent|acc.sujet-verbe} des curieux de tout âge. Le guide, qui connaît le ciel par cœur, {leur|homo.leur-leurs} montre les planètes {visibles|acc.adjectif}. Vénus, que l\'on appelle aussi l\'étoile du berger, brille la première. Puis {apparaissent|acc.sujet-verbe} Jupiter {et|homo.et-est} ses lunes, que le grand télescope révèle une {à|homo.a-a} une. Malo, qui note tout dans son cahier, {pose|acc.sujet-verbe} mille questions. Le guide sourit : rien ne lui plaît autant que les esprits qui {ont|homo.on-ont} soif de {découvertes|acc.pluriel-nom|découverte}.'
   },
   {
     id: 'd-esp-t10-4', theme: 'espace', terre: 10, title: 'La comète de l\'été', defi: true,
@@ -178,11 +178,11 @@ LettresBank.dictees([
   },
   {
     id: 'd-esp-t11-2', theme: 'espace', terre: 11, title: 'Un exposé sur Saturne',
-    text: 'Pour son exposé, Nina a choisi Saturne {plutôt|homo.plus-tot} que Mars. Elle trouve {ses|homo.ces-ses} anneaux tellement beaux ! Pendant toute une semaine, elle a lu des livres et regardé des photos. Elle a appris que {ces|homo.ces-ses} anneaux {sont|homo.son-sont} faits de glace {et|homo.et-est} de rochers. Certains {sont|homo.son-sont} {minuscules|acc.adjectif} comme des grains de sable, d\'autres aussi gros qu\'une maison. Saturne est si légère qu\'elle pourrait flotter sur l\'eau, si l\'on {trouvait|conj.imparfait} une baignoire assez grande ! Le jour de l\'exposé, ses camarades {ont|homo.on-ont} beaucoup ri. La maîtresse l\'a {félicitée|acc.pp-avoir} pour son travail si soigné.'
+    text: 'Pour son exposé, Nina a choisi Saturne {plutôt|homo.plus-tot} que Mars. Elle trouve {ses|homo.ces-ses} anneaux tellement beaux ! Pendant toute une semaine, elle a lu des livres et regardé des photos. Elle a appris que {ces|homo.ces-ses|ses} anneaux {sont|homo.son-sont} faits de glace {et|homo.et-est} de rochers. Certains {sont|homo.son-sont} {minuscules|acc.adjectif} comme des grains de sable, d\'autres aussi gros qu\'une maison. Saturne est si légère qu\'elle pourrait flotter sur l\'eau, si l\'on {trouvait|conj.imparfait} une baignoire assez grande ! Le jour de l\'exposé, ses camarades {ont|homo.on-ont} beaucoup ri. La maîtresse l\'a {félicitée|acc.pp-avoir} pour son travail si soigné.'
   },
   {
     id: 'd-esp-t11-3', theme: 'espace', terre: 11, title: 'Le potager des étoiles',
-    text: 'À bord de la station spatiale, deux astronautes, Inès {et|homo.et-est} Tom, {cultivent|acc.sujet-verbe} un petit potager. Sans pesanteur, les tiges ne savent pas {où|homo.ou-ou} pousser : une lampe {leur|homo.leur-leurs} montre le chemin. Les graines qu\'ils ont {semées|acc.pp-avoir} il y a un mois {ont|homo.on-ont} déjà donné de jolies salades. Hier, ils les ont {goûtées|acc.pp-avoir} pour la première fois. Elles étaient {plutôt|homo.plus-tot} croquantes et très fraîches. Les savants veulent savoir si les plantes {peuvent|acc.sujet-verbe} grandir aussi bien que sur Terre. Un jour, peut-être, les voyageurs qui partiront vers Mars {mangeront|conj.futur} les légumes de {leur|homo.leur-leurs} propre jardin.'
+    text: 'À bord de la station spatiale, deux astronautes, Inès {et|homo.et-est} Tom, {cultivent|acc.sujet-verbe} un petit potager. Sans pesanteur, les tiges ne savent pas {où|homo.ou-ou} pousser : une lampe {leur|homo.leur-leurs} montre le chemin. Les graines qu\'ils ont {semées|acc.pp-avoir} il y a un mois {ont|homo.on-ont} déjà donné de jolies salades. Hier, ils les ont {goûtées|acc.pp-avoir} pour la première fois. Elles étaient {plutôt|homo.plus-tot} croquantes et très fraîches. Les savants veulent savoir si les plantes {peuvent|acc.sujet-verbe} grandir aussi bien que sur Terre. Un jour, peut-être, les voyageurs qui partiront vers Mars {mangeront|conj.futur} les légumes de {leur|homo.leur-leurs|leurs} {propre|acc.adjectif|propres} {jardin|acc.pluriel-nom|jardins}.'
   },
   {
     id: 'd-esp-t11-4', theme: 'espace', terre: 11, title: 'Une nuit au refuge', defi: true,
@@ -202,6 +202,6 @@ LettresBank.dictees([
   },
   {
     id: 'd-esp-t12-4', theme: 'espace', terre: 12, title: 'La fusée en carton', defi: true,
-    text: 'Un mercredi pluvieux, Tom {et|homo.et-est} Léa ont décidé de {fabriquer|dict.e-er} une fusée. Les cartons qu\'ils avaient {gardés|acc.pp-avoir} dans le garage {sont|homo.son-sont} devenus une cabine, un nez pointu {et|homo.et-est} deux ailerons {argentés|acc.adjectif}. Léa a peint les hublots, tandis que Tom bricolait un tableau de bord avec des bouchons. Quand {tout|homo.tout-tous} fut prêt, les deux astronautes se {sont|homo.son-sont} {installés|acc.pp-etre} à bord. Dix, neuf, huit… Le décollage {a|homo.a-a} eu lieu dans un grand éclat de rire ! Ils ont survolé la Lune, salué Saturne {et|homo.et-est} frôlé une comète. Le soir, {quand|homo.quand-quant} leurs parents les {ont|homo.on-ont} appelés pour le dîner, ils {ont|homo.on-ont} répondu en riant. Ils rentreraient {plutôt|homo.plus-tot} demain : la Voie lactée était bien trop belle !'
+    text: 'Un mercredi pluvieux, Tom {et|homo.et-est} Léa ont décidé de {fabriquer|dict.e-er} une fusée. Les cartons qu\'ils avaient {gardés|acc.pp-avoir} dans le garage {sont|homo.son-sont} devenus une cabine, un nez pointu {et|homo.et-est} deux ailerons {argentés|acc.adjectif}. Léa a peint les hublots, tandis que Tom bricolait un tableau de bord avec des bouchons. Quand {tout|homo.tout-tous} a été prêt, les deux astronautes se {sont|homo.son-sont} {installés|acc.pp-etre} à bord. Dix, neuf, huit… Le décollage {a|homo.a-a} eu lieu dans un grand éclat de rire ! Ils ont survolé la Lune, salué Saturne {et|homo.et-est} frôlé une comète. Le soir, {quand|homo.quand-quant} leurs parents les {ont|homo.on-ont} appelés pour le dîner, ils {ont|homo.on-ont} répondu en riant. Ils rentreraient {plutôt|homo.plus-tot} demain : la Voie lactée était bien trop belle !'
   }
 ]);

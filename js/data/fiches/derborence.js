@@ -46,9 +46,9 @@ LettresBank.fiche('derborence', {
     ]
   },
   quiz: [
-    { q: 'Dans quel canton suisse se passe l\'histoire ?', choix: ['le Valais', 'le canton de Genève', 'le Tessin', 'le canton de Berne'], ok: 0 },
-    { q: 'Qui est Thérèse pour Antoine ?', choix: ['sa jeune femme', 'sa sœur', 'sa voisine', 'sa cousine'], ok: 0 },
-    { q: 'Que font Antoine et Séraphin à Derborence au début du roman ?', choix: ['ils gardent les bêtes à l\'alpage', 'ils construisent un pont', 'ils cherchent de l\'or', 'ils chassent le chamois'], ok: 0 }
+    { q: 'Comment s\'appelle le village d\'Antoine et de Thérèse ?', choix: ['Aïre', 'Sion', 'Bex', 'Martigny'], ok: 0 },
+    { q: 'Quelle nouvelle concerne Thérèse pendant que son mari est absent ?', choix: ['elle attend un enfant', 'elle hérite d\'une ferme', 'elle part vivre en ville', 'elle devient institutrice'], ok: 0 },
+    { q: 'Combien de temps après l\'éboulement Antoine reparaît-il au village ?', choix: ['sept semaines', 'trois jours', 'deux ans', 'six mois'], ok: 0 }
   ],
   carte: { nom: 'Charles-Ferdinand Ramuz', dates: '1878-1947', fait: 'Il a écrit le texte de l\'Histoire du soldat, mise en musique par Igor Stravinsky en 1918, et son portrait a figuré sur un billet suisse de 200 francs.' }
 });

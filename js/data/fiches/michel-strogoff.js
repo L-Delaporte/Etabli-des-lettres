@@ -49,7 +49,7 @@ LettresBank.fiche('michel-strogoff', {
     ]
   },
   quiz: [
-    { q: 'Vers quelle ville Michel Strogoff doit-il porter le message du tsar ?', choix: ['Irkoutsk', 'Saint-Pétersbourg', 'Odessa', 'Kiev'], ok: 0 },
+    { q: 'Sous quel faux nom Michel Strogoff voyage-t-il ?', choix: ['Nicolas Korpanoff', 'Pierre Alexeieff', 'Dimitri Sokoloff', 'Serge Wassilieff'], ok: 0 },
     { q: 'Comment s\'appelle la jeune fille qui voyage avec Michel ?', choix: ['Nadia', 'Marfa', 'Olga', 'Sonia'], ok: 0 },
     { q: 'Quel est le métier d\'Harry Blount et d\'Alcide Jolivet ?', choix: ['journalistes', 'médecins', 'marchands', 'soldats'], ok: 0 }
   ],

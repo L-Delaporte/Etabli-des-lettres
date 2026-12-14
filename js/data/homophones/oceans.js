@@ -110,7 +110,7 @@
     U('h3-oce-203', 2, T, 'Le récif', 'où', 'vivent ces poissons est protégé.'),
     U('h3-oce-204', 2, T, 'La baleine à bosse peut mesurer quinze', 'ou', 'seize mètres.'),
     U('h3-oce-205', 2, T, 'Les scientifiques suivent les tortues pour savoir', 'où', 'elles pondent.'),
-    U('h3-oce-206', 2, T, 'En mer, on navigue à la voile', 'ou', 'à moteur.'),
+    U('h3-oce-206', 2, T, 'En mer, on navigue à la voile', 'ou', 'au moteur.'),
     U('h3-oce-207', 2, T, 'L\'île', 'où', 'nous passons l\'été a un vieux phare.'),
     U('h3-oce-208', 2, T, 'Les marins utilisent une boussole', 'ou', 'un GPS pour se repérer.'),
     U('h3-oce-209', 2, T, 'Montre-moi', 'où', 'se trouve la Grande Barrière de corail sur la carte.'),

@@ -53,7 +53,7 @@ LettresBank.fiche('grillon-foyer', {
     ]
   },
   quiz: [
-    { q: 'Quel est le métier de John Peerybingle ?', choix: ['voiturier', 'forgeron', 'horloger', 'meunier'], ok: 0 },
+    { q: 'Qui Tackleton, le marchand de jouets, doit-il épouser ?', choix: ['une amie d\'enfance de Dot', 'la sœur de Dot', 'la fille de Caleb', 'la bonne d\'enfants'], ok: 0 },
     { q: 'Avec quel objet le grillon fait-il un concours de chant ?', choix: ['une bouilloire', 'une horloge', 'un violon', 'une cloche'], ok: 0 },
     { q: 'Que fabrique Caleb Plummer ?', choix: ['des jouets', 'des chaussures', 'des montres', 'des chapeaux'], ok: 0 }
   ],

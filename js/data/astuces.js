@@ -83,14 +83,14 @@ window.LETTRES_ASTUCES = {
   },
   'ce-se': {
     title: 'ce / se',
-    test: 'Remplace par « me » : si ça marche, c\'est « se ».',
+    test: 'Mets la phrase avec « je » : si le mot devient « me » (il se lave → je me lave), c\'est « se ».',
     options: ['ou', 'où', 'ce', 'se'],
     pair: ['se', 'ce'],
     sub: 'me',
     works: 'se',
-    why: '« se » va avec un verbe : il se lave, ils se parlent (je me lave). « ce » montre une chose : ce livre, ce matin (au pluriel : ces livres).',
-    others: '« ou » et « où » ne commencent pas par le son « s » : ils ne vont pas dans cette phrase.',
-    trap: '« Ce » devant un nom se met au pluriel en « ces » : « ce chat » → « ces chats ». « se » ne change jamais devant un nom.'
+    why: '« se » va avec un verbe : il se lave, ils se parlent, il se souvient (je me souviens). « ce » montre une chose : ce livre, ce matin (au pluriel : ces livres).',
+    others: '« ou » et « où » ne commencent pas par le son « s » : ils ne vont pas dans cette phrase. « ce » s\'écrit aussi devant qui, que, dont et le verbe être : ce que je vois, ce sont mes amis.',
+    trap: '« Ce » devant un nom se met au pluriel en « ces » : « ce chat » → « ces chats ». « se », lui, n\'est jamais devant un nom : il accompagne toujours un verbe (il se lève).'
   },
   // Terre 4 : la / l'a / là / las, puis leur / leurs.
   'la-la': {
@@ -104,7 +104,7 @@ window.LETTRES_ASTUCES = {
       'là': { sub: 'ici', noHyphen: true, note: '« là » indique un lieu : on peut le remplacer par « ici » (là-bas et là-haut gardent aussi l\'accent).' },
       las: { note: '« las » veut dire « fatigué » : il est las, elle est lasse.' }
     },
-    why: '« l\'a » est le verbe avoir avec « l\' » devant (il l\'a vu = il l\'avait vu). « la » accompagne un nom (la mer) ou le remplace (je la vois). « là » indique un lieu.',
+    why: '« l\'a » est le verbe avoir avec « l\' » devant (il l\'a vu = il l\'avait vu ; avec tu : tu l\'as vu = tu l\'avais vu). « la » accompagne un nom (la mer) ou le remplace (je la vois). « là » indique un lieu.',
     others: '« là » se remplace par « ici » ; « las » veut dire fatigué.',
     trap: '« Il la regarde » : pas de verbe avoir, donc « la ». Mais « il l\'a regardé » : on peut dire « il l\'avait regardé ».'
   },
@@ -120,7 +120,7 @@ window.LETTRES_ASTUCES = {
     },
     why: 'Devant un verbe, « leur » veut dire « à eux » : il est invariable (je leur parle = je lui parle). Devant un nom, il s\'accorde : leur maison (une seule), leurs maisons (plusieurs).',
     others: '',
-    trap: '« Ils prennent leur sac » : chacun a un seul sac, « leur » reste au singulier. Demande-toi : combien de sacs chacun a-t-il ?'
+    trap: '« Ils prennent leur sac » : chacun a un seul sac, on écrit le plus souvent « leur » au singulier (« leurs sacs » n\'est pas faux). Demande-toi : combien de sacs chacun a-t-il ?'
   },
 
   // Terres 5 à 11 des Sosies : chaque question porte aussi sa propre explication (note).
@@ -166,7 +166,7 @@ window.LETTRES_ASTUCES = {
     works: 'plus tôt',
     why: '« plus tôt » parle du temps, c\'est le contraire de « plus tard ». « plutôt » veut dire « de préférence » ou « assez ».',
     others: '',
-    trap: '« Je préfère plutôt le thé » : on ne peut pas dire « plus tard le thé ». En un mot !'
+    trap: '« Il fait plutôt froid » (assez froid) : « il fait plus tard froid » ne veut rien dire. En un mot !'
   },
   'quand-quant': {
     needsNote: true,
@@ -181,7 +181,7 @@ window.LETTRES_ASTUCES = {
     },
     why: '« quand » parle du moment : quand il pleut. « quant » est toujours suivi de « à », « au » ou « aux » : quant à moi.',
     others: '« qu\'en » = « que en » : il ne pense qu\'en anglais.',
-    trap: '« Quand » dans une question aussi : quand pars-tu ? (à quel moment ?)'
+    trap: '« Quand » dans une question aussi : quand pars-tu ? Ici, « lorsque » ne marche pas : pense à « à quel moment ? ».'
   },
   'tout-tous': {
     needsNote: true,
@@ -197,12 +197,12 @@ window.LETTRES_ASTUCES = {
     },
     why: 'Devant un nom, « tout » s\'accorde comme un adjectif : masculin ou féminin, singulier ou pluriel.',
     others: 'Seul, il peut remplacer un groupe : « Ils sont tous là » (tous les enfants), « Tout va bien ».',
-    trap: '« Tous les jours » mais « tout le jour » : regarde « les » ou « le » devant le nom.'
+    trap: '« Tous les jours » mais « tout le jour » : regarde « les » ou « le » devant le nom. Devant un adjectif, « tout » veut dire « très » : « ils sont tout contents » (très contents), « ils sont tous contents » (tous les enfants).'
   },
   'quel-quelle': {
     needsNote: true,
     title: 'quel / quelle / qu\'elle',
-    test: 'Remplace par « qu\'il » : si ça marche, c\'est « qu\'elle » (que + elle).',
+    test: 'Remplace par « qu\'il » : si ça marche, c\'est « qu\'elle » (que + elle). Au pluriel : « qu\'ils » → « qu\'elles ».',
     options: ['quel', 'quelle', 'quelles', 'qu\'elle'],
     pair: ['qu\'elle', 'quelle'],
     sub: 'qu\'il',
@@ -228,19 +228,19 @@ window.LETTRES_ASTUCES = {
     },
     why: '« peut » et « peux » viennent du verbe pouvoir. « peu » veut dire « pas beaucoup » : un peu de sucre.',
     others: '« peux » va avec je et tu ; « peut » avec il, elle, on.',
-    trap: '« Peut-être » s\'écrit avec un t : on pourrait dire « pouvait être ».'
+    trap: '« Peut-être » s\'écrit avec un t : il vient du verbe pouvoir (« cela peut être »).'
   },
   'ni-ny': {
     needsNote: true,
     title: 'ni / n\'y',
-    test: 'Si tu peux ajouter « là » ou « à cela » (il n\'y va pas = il ne va pas là), c\'est « n\'y ».',
+    test: 'Enlève le « ne » (et le « pas » s\'il y en a un) : s\'il reste « y » (il n\'y a pas → il y a ; il n\'y va pas → il y va), c\'est « n\'y ». Sinon, c\'est « ni ».',
     options: ['ni', 'n\'y'],
     pair: ['n\'y', 'ni'],
     sub: 'ne… là',
     works: 'n\'y',
     why: '« n\'y » = « ne » + « y » (là, à cela) : je n\'y pense pas. « ni » relie deux choses qu\'on refuse : ni chaud ni froid.',
     others: '',
-    trap: '« Il n\'y a ni pain ni lait » : les deux dans la même phrase ! Teste chaque mot.'
+    trap: '« Il n\'y a ni pain ni lait » : les deux dans la même phrase ! Sans le « ne », il reste « il y a » : c\'est « n\'y ». Les deux « ni » relient le pain et le lait.'
   },
   'sans-sen': {
     needsNote: true,
@@ -255,13 +255,13 @@ window.LETTRES_ASTUCES = {
       cent: { note: '« cent » est le nombre 100 : cent pages.' }
     },
     why: '« sans » est le contraire de « avec » : sans sucre. « s\'en » = « se » + « en », devant un verbe : elle s\'en souvient.',
-    others: '« sent » se remplace par « sentait » ; « cent » est un nombre.',
-    trap: '« Il s\'en va sans bruit » : les deux à la suite ! Le contraire de « avec » marche seulement pour le second.'
+    others: '« sent » se remplace par « sentait » ; « cent » est un nombre. Se prononcent aussi de la même façon : je sens, tu sens, le sang.',
+    trap: '« Il s\'en va sans bruit » : les deux dans la même phrase ! Le contraire de « avec » marche seulement pour le second.'
   },
   'dans-den': {
     needsNote: true,
     title: 'dans / d\'en / dent',
-    test: 'Si tu peux remplacer par « de cela » ou « de ces choses », c\'est « d\'en » : avant d\'en manger.',
+    test: 'Si tu peux dire la phrase avec « de cela » ou « de ces choses » (en le plaçant après le verbe), c\'est « d\'en » : avant d\'en manger = avant de manger de cela.',
     options: ['dans', 'd\'en', 'dent'],
     pair: ['d\'en', 'dans'],
     sub: 'de cela',
@@ -271,7 +271,7 @@ window.LETTRES_ASTUCES = {
     },
     why: '« dans » indique où l\'on est, ou dans combien de temps : dans la boîte, dans une heure. « d\'en » = « de » + « en », devant un verbe.',
     others: '« dent » est un nom : on peut dire « une dent ».',
-    trap: '« Il est content d\'en avoir trouvé » : « d\'en » est toujours suivi d\'un verbe.'
+    trap: '« Il est content d\'en avoir trouvé » : « d\'en » est presque toujours suivi d\'un verbe (sauf dans d\'en haut, d\'en bas, d\'en face).'
   },
   'mes-mais': {
     needsNote: true,
@@ -288,7 +288,7 @@ window.LETTRES_ASTUCES = {
     },
     why: '« mais » relie deux idées qui s\'opposent : petit mais rapide. « mes » montre ce qui est à moi.',
     others: '« met » et « mets » viennent du verbe mettre : remplace par « mettait » ou « mettais ».',
-    trap: '« Je mets mes bottes, mais il pleut » : trois sosies dans une seule phrase !'
+    trap: '« Je mets mes bottes, mais j\'oublie mon parapluie » : trois sosies dans une seule phrase !'
   },
   'pres-pret': {
     needsNote: true,
@@ -342,9 +342,9 @@ window.LETTRES_ASTUCES = {
   'pluriel-nom': {
     kind: 'form',
     title: 'Le pluriel des noms',
-    test: 'Regarde le petit mot devant le nom : les, des, mes, ces, deux, plusieurs… Alors le nom prend un s, parfois un x.',
+    test: 'Regarde le petit mot devant le nom : les, des, mes, ces, deux, plusieurs… Alors le nom prend un s, parfois un x. S\'il finit déjà par s, x ou z, il ne change pas : des souris, des prix, des nez.',
     why: 'On n\'entend pas le s du pluriel : c\'est le petit mot devant (le déterminant) qui prévient qu\'il y en a plusieurs.',
-    others: 'Les mots en -eau et -eu prennent un x (des bateaux, des jeux). Les mots en -al font -aux (des chevaux), sauf bal, carnaval, chacal, festival, récital et régal.',
+    others: 'Les mots en -eau et -eu prennent un x (des bateaux, des jeux), sauf pneu et bleu (des pneus, des bleus). Les mots en -al font -aux (des chevaux), sauf quelques-uns : bal, carnaval, chacal, festival, récital, régal. Quelques mots en -ail font aussi -aux : des travaux, des vitraux.',
     trap: 'Sept mots en -ou prennent un x : « Viens, mon chou, mon bijou, mon joujou, sur mes genoux, et jette des cailloux à ce hibou plein de poux ! » Les autres prennent un s : des trous, des clous.'
   },
   'accord-adj': {
@@ -359,7 +359,7 @@ window.LETTRES_ASTUCES = {
     kind: 'form',
     title: 'Le verbe et son sujet',
     test: 'Demande « Qui est-ce qui… ? » devant le verbe pour trouver le sujet, puis remplace-le par il ou ils.',
-    why: 'Le verbe s\'accorde avec son sujet. Avec ils ou elles, il prend -ent au présent, même si on ne l\'entend pas : ils chantent.',
+    why: 'Le verbe s\'accorde avec son sujet. Avec ils ou elles, il prend le plus souvent -ent au présent, même si on ne l\'entend pas : ils chantent (mais ils sont, ils ont, ils font, ils vont).',
     others: 'Avec tu, le verbe prend presque toujours un s : tu chantes, tu finis. Avec je, regarde la terminaison : je chante, je finis.',
     trap: '« Je les regarde » : « les » est devant le verbe, mais ce n\'est pas le sujet. Le sujet, c\'est « je » : pas de -ent.'
   },
@@ -368,7 +368,7 @@ window.LETTRES_ASTUCES = {
     title: 'La chaîne d\'accords',
     test: 'Trouve le chef de la chaîne (le nom ou le sujet), puis donne ses marques à tous les mots qui dépendent de lui.',
     why: 'Dans « Les petites souris grises courent », le nom « souris » commande : le déterminant, les adjectifs et le verbe portent tous sa marque du pluriel.',
-    others: 'Fais le trajet à voix haute : « les… petites… souris… grises… courent ». À chaque mot, demande : à qui je m\'accorde ?',
+    others: 'Fais le trajet à voix haute : « les… petites… souris… grises… courent ». À chaque mot, demande : avec qui je m\'accorde ?',
     trap: 'Le sujet peut être loin du verbe, ou placé après lui : « Sur la branche chantent deux oiseaux ». Qui est-ce qui chante ? Deux oiseaux.'
   },
 
@@ -384,7 +384,7 @@ window.LETTRES_ASTUCES = {
   'pp-avoir': {
     kind: 'form',
     title: 'Le participe passé avec avoir',
-    test: 'Avec « avoir », pose la question « quoi ? » après le verbe. Si la réponse est placée AVANT, le participe s\'accorde avec elle.',
+    test: 'Avec « avoir », pose la question « qui ? » ou « quoi ? » après le verbe. Si la réponse est placée AVANT, le participe s\'accorde avec elle.',
     why: '« J\'ai cueilli des fleurs » : la réponse à « quoi ? » vient après, pas d\'accord. « Les fleurs que j\'ai cueillies » : elle vient avant, on accorde.',
     others: 'Les petits mots « la, l\', les, que » placés devant avoir annoncent souvent un accord : je les ai vues.',
     trap: 'Jamais d\'accord avec le sujet quand on emploie avoir : « elles ont chanté ».'
@@ -402,14 +402,14 @@ window.LETTRES_ASTUCES = {
     hyphen1990: true,
     title: 'Les nombres en lettres',
     test: '« Vingt » et « cent » prennent un s quand ils sont multipliés et finissent le nombre : quatre-vingts, trois cents, mais quatre-vingt-deux, trois cent dix.',
-    why: 'Les autres nombres ne changent jamais : mille reste mille (deux mille). On met des traits d\'union entre les nombres plus petits que cent (vingt-trois).',
-    others: 'Depuis 1990, on peut aussi mettre des traits d\'union partout : deux-cent-trois. Les deux écritures sont justes.',
+    why: 'Mille ne change jamais (deux mille). Million et milliard sont des noms : ils prennent un s (deux millions), et vingt et cent gardent leur s devant eux (deux cents millions). On met des traits d\'union entre les nombres plus petits que cent, sauf autour de « et » : vingt-trois, mais vingt et un.',
+    others: 'Depuis 1990, on peut aussi mettre des traits d\'union partout : deux-cent-trois, vingt-et-un. Les deux écritures sont justes.',
     trap: '« Les années quatre-vingt » : ici, vingt veut dire « le quatre-vingtième » et ne prend pas de s.'
   },
   'tout-meme': {
     kind: 'form',
     title: 'tout et même',
-    test: 'Devant un nom, « tout » et « même » s\'accordent (toutes les filles, les mêmes jeux). Devant un adjectif, « tout » veut dire « très » et reste « tout »… sauf devant un féminin qui commence par une consonne : toute petite.',
+    test: 'Devant un nom, « tout » et « même » s\'accordent (toutes les filles, les mêmes jeux). Devant un adjectif, « tout » veut dire « très » et reste « tout »… sauf devant un féminin qui commence par une consonne ou un h aspiré : toute petite, toute honteuse.',
     why: '« Même » s\'accorde quand il veut dire « pareil » : les mêmes livres. Il ne change pas quand il veut dire « aussi » : même les enfants rient.',
     others: '« Tous » se prononce « touss » quand il remplace un nom : ils sont tous venus.',
     trap: '« Elles sont tout émues » (devant une voyelle), mais « elles sont toutes contentes » (devant une consonne).'
@@ -427,7 +427,7 @@ window.LETTRES_ASTUCES = {
     title: 'Le pluriel des mots composés',
     test: 'Coupe le mot en deux : seuls les noms et les adjectifs peuvent prendre la marque du pluriel. Un verbe ou un petit mot ne change pas : des tire-bouchons, des après-midi.',
     why: 'Demande-toi ce que veut dire chaque morceau : des choux-fleurs (des choux qui sont des fleurs) ; des porte-monnaie (ils portent la monnaie).',
-    others: 'Depuis 1990, on peut accorder le second mot dans « verbe + nom » : des porte-monnaies, des après-midis. Les deux écritures sont justes.',
+    others: 'Depuis 1990, dans « verbe + nom » et « petit mot + nom », on peut aussi mettre la marque du pluriel au second mot : des gratte-ciels, des après-midis. Les deux écritures sont justes.',
     trap: '« Des arcs-en-ciel » : seul « arc » prend un s, car il n\'y a qu\'un ciel.'
   },
 
@@ -437,30 +437,30 @@ window.LETTRES_ASTUCES = {
     title: 'Le passé composé',
     test: 'Auxiliaire (avoir ou être) au présent + participe passé. Pour trouver la fin du participe, mets-le au féminin : prise → pris, finie → fini, écrite → écrit.',
     why: 'Verbes en -er : -é (chanté). Verbes comme finir : -i (fini). Beaucoup d\'autres : -is, -it, -u (pris, dit, vu).',
-    others: 'On emploie être avec les verbes de mouvement (aller, venir, partir, arriver…) et les verbes en « se ».',
+    others: 'Une quinzaine de verbes (aller, venir, partir, arriver, entrer, sortir, monter, descendre, naître, rester, tomber, devenir, retourner…) et les verbes pronominaux (en « se ») prennent être. Courir, marcher, sauter prennent avoir : j\'ai couru.',
     trap: '« Il a mis » (mise) mais « il a fini » (finie) : le féminin fait entendre la dernière lettre.'
   },
   'conditionnel': {
     kind: 'form',
     title: 'Le conditionnel',
-    test: 'Infinitif + terminaisons de l\'imparfait : je chanterais, tu finirais, ils prendraient. Après « si + imparfait », c\'est le conditionnel.',
+    test: 'Radical du futur + terminaisons de l\'imparfait : je chanterais, tu finirais, ils prendraient, je serais, j\'irais. Avec « si + imparfait », l\'autre verbe se met au conditionnel : si j\'avais le temps, je viendrais.',
     why: 'Le conditionnel dit ce qui arriverait si une condition était remplie : si j\'avais des ailes, je volerais.',
     others: 'Avec « je », futur et conditionnel se ressemblent : je chanterai (demain, c\'est sûr), je chanterais (si je pouvais). Remplace « je » par « nous » : nous chanterons, nous chanterions.',
-    trap: '« Si » n\'est jamais suivi du conditionnel : « si j\'avais » (et non « si j\'aurais »).'
+    trap: 'Le « si » qui pose une condition n\'est pas suivi du conditionnel : « si j\'avais » (et non « si j\'aurais »).'
   },
   'imperatif': {
     kind: 'form',
     title: 'L\'impératif',
-    test: 'Trois personnes seulement, sans sujet : chante, chantons, chantez. Les verbes en -er n\'ont pas de s à la 2e personne : range ta chambre.',
+    test: 'Trois personnes seulement, sans sujet : chante, chantons, chantez. Les verbes en -er n\'ont pas de s à la 2e personne du singulier : range ta chambre.',
     why: 'L\'impératif donne un ordre ou un conseil. On reprend le présent sans le sujet, mais « tu ranges » devient « range ».',
-    others: 'Les autres verbes gardent leur s : finis, prends, viens. Être et avoir sont irréguliers : sois, soyons, soyez ; aie, ayons, ayez.',
+    others: 'La plupart des autres verbes gardent leur s : finis, prends, viens. Mais ouvrir, offrir, cueillir font comme les verbes en -er (ouvre, offre, cueille), et on dit aussi va, sache. Être et avoir sont irréguliers : sois, soyons, soyez ; aie, ayons, ayez.',
     trap: 'Devant « en » et « y », on rajoute un s pour faire la liaison : vas-y, manges-en.'
   },
   'passe-simple': {
     kind: 'form',
     title: 'Le passé simple',
     test: 'Verbes en -er : -ai, -as, -a, -âmes, -âtes, -èrent (il chanta, ils chantèrent). Les autres : -is, -it, -irent ou -us, -ut, -urent (il finit, il prit, il voulut).',
-    why: 'Le passé simple raconte les actions courtes et terminées d\'un récit : soudain, le loup sortit du bois.',
+    why: 'Le passé simple raconte les actions qui font avancer le récit, vues comme terminées, qu\'elles soient courtes ou longues : soudain, le loup sortit du bois.',
     others: 'Venir et tenir font -ins : il vint, ils vinrent. Être : il fut ; avoir : il eut.',
     trap: 'Avec « il », un verbe en -er ne prend jamais de t au passé simple : il chanta (et non il chantat).'
   },
@@ -469,7 +469,7 @@ window.LETTRES_ASTUCES = {
     title: 'Le plus-que-parfait',
     test: 'Auxiliaire à l\'imparfait (j\'avais, j\'étais) + participe passé : j\'avais fini, elle était partie.',
     why: 'Il raconte une action passée qui a eu lieu AVANT une autre action passée : quand je suis arrivé, le train était parti.',
-    others: 'Choisis l\'auxiliaire comme au passé composé : être pour les verbes de mouvement et ceux en « se », avoir pour les autres.',
+    others: 'Choisis l\'auxiliaire comme au passé composé : être avec une quinzaine de verbes (aller, venir, partir, arriver, entrer, sortir, monter, descendre, naître, rester, tomber, retourner…) et avec les verbes pronominaux ; avoir pour les autres, même courir, marcher, sauter (j\'avais couru).',
     trap: 'Avec être, le participe s\'accorde : elles étaient arrivées.'
   },
   'subjonctif': {
@@ -483,7 +483,7 @@ window.LETTRES_ASTUCES = {
   'participes': {
     kind: 'form',
     title: 'Le participe présent et l\'adjectif en -ant',
-    test: 'Avec « en » ou suivi d\'un complément, c\'est un participe présent : il ne change jamais (en chantant, des enfants riant aux éclats).',
+    test: 'Avec « en » (c\'est alors un gérondif) ou suivi d\'un complément, la forme en -ant est un verbe : elle ne change jamais (en chantant, des enfants riant aux éclats).',
     why: 'Le participe présent montre une action. Quand le mot décrit seulement une qualité, c\'est un adjectif qui s\'accorde : des histoires passionnantes.',
     others: 'Certains adjectifs changent d\'orthographe : fatiguant (participe) / fatigant (adjectif), précédant / précédent.',
     trap: '« Des chiens obéissant à leur maître » (ils obéissent) mais « des chiens obéissants » (une qualité).'
@@ -499,7 +499,7 @@ window.LETTRES_ASTUCES = {
     test: 'Coupe le verbe en deux : le radical (chant-) et la terminaison. Verbes en -er : -e, -es, -e, -ons, -ez, -ent.',
     why: 'Le radical porte le sens du verbe, la terminaison dit qui fait l\'action. Avec « finir » et ses cousins : -is, -is, -it, -issons, -issez, -issent.',
     others: 'Les verbes en -cer et -ger gardent le son doux : nous commençons, nous mangeons. Appeler et jeter doublent la consonne : j\'appelle, il jette.',
-    trap: 'Beaucoup de verbes en -ir, -re et -oir font -s, -s, -t : je prends, tu prends, il prend ; je peux, tu peux, il peut.'
+    trap: 'Beaucoup de verbes en -ir, -re et -oir font -s, -s, -t : je pars, tu pars, il part ; je lis, il lit ; je vois, il voit. Attention : la plupart des verbes en -dre gardent leur d (je prends, il prend), et pouvoir, vouloir font -x, -x, -t (je peux, tu veux, il peut).'
   },
   'conj-imparfait': {
     kind: 'form',
@@ -512,10 +512,10 @@ window.LETTRES_ASTUCES = {
   'conj-futur': {
     kind: 'form',
     title: 'Le futur',
-    test: 'Prends l\'infinitif en entier et ajoute les terminaisons du verbe avoir : -ai, -as, -a, -ons, -ez, -ont. Je chanter-ai.',
+    test: 'Pour la plupart des verbes, prends l\'infinitif et ajoute les terminaisons du verbe avoir : -ai, -as, -a, -ons, -ez, -ont. Je chanter-ai.',
     why: 'C\'est pour cela qu\'on entend toujours un r avant la terminaison : je chanterai, tu finiras, ils prendront (le e final de « prendre » tombe).',
-    others: 'Les verbes en -ier, -ouer, -uer gardent leur e muet : il criera, je jouerai, tu continueras.',
-    trap: 'Des verbes très courants changent de radical : être → je serai, avoir → j\'aurai, aller → j\'irai, faire → je ferai, venir → je viendrai, voir → je verrai, pouvoir → je pourrai.'
+    others: 'Les verbes en -ier, -ouer, -uer gardent leur e muet : il criera, je jouerai, tu continueras. D\'autres verbes en -er changent un peu : appeler → j\'appellerai, jeter → je jetterai, acheter → j\'achèterai, nettoyer → je nettoierai.',
+    trap: 'Des verbes très courants changent de radical : être → je serai, avoir → j\'aurai, aller → j\'irai, faire → je ferai, venir → je viendrai, voir → je verrai, pouvoir → je pourrai, courir → je courrai, envoyer → j\'enverrai.'
   },
   'e-er': {
     kind: 'form',
@@ -541,17 +541,17 @@ window.LETTRES_ASTUCES = {
   'us-double': {
     kind: 'form',
     title: 'Les consonnes doubles',
-    test: 'Au début du mot, ap-, ac-, ef-, of- doublent souvent la consonne : apporter, accrocher, effacer, offrir. Pour la fin, pense au masculin : bel → belle, cadet → cadette, bon → bonne.',
-    why: 'La consonne double ne change pas le son de la consonne, mais souvent celui de la voyelle d\'avant : on entend « è » dans « belle » et « nette ».',
+    test: 'Au début du mot, ap-, ac-, ef-, of- doublent souvent la consonne : apporter, accrocher, effacer, offrir. Pour la fin, retiens les féminins en -elle, -ette, -enne, -onne : belle, cadette, ancienne, bonne (mais complète, secrète, inquiète).',
+    why: 'Le plus souvent, la consonne double ne change pas le son de la consonne (sauf ss : rose / brosse), mais celui de la voyelle d\'avant : on entend « è » dans « belle » et « nette ».',
     others: 'Il y a des exceptions à connaître : apercevoir, apaiser, acacia et académie n\'ont qu\'une consonne.',
-    trap: 'Les mots d\'une même famille ne doublent pas toujours pareil : « honneur » mais « honorer », « sonner » mais « sonore ».'
+    trap: 'Les mots d\'une même famille ne doublent pas toujours la consonne : « honneur » mais « honorer », « sonner » mais « sonore ».'
   },
   'us-accent': {
     kind: 'form',
     title: 'é, è, ê',
     test: 'Coupe le mot en syllabes. Un e qui finit la syllabe et se prononce « é » prend un accent aigu : é-té. Devant une syllabe avec un e muet, c\'est souvent è : pè-re, ri-viè-re.',
     why: 'L\'accent circonflexe remplace souvent un ancien s, qu\'on retrouve dans la famille : forêt → forestier, fête → festin, hôpital → hospitalier.',
-    others: 'Pas d\'accent sur un e suivi de deux consonnes, ou d\'une consonne prononcée dans la même syllabe : belle, verte, mer, sec.',
+    others: 'Pas d\'accent sur un e suivi d\'une consonne double (belle, terre) ou d\'une consonne qui finit la syllabe (ver-te, mer, sec). Mais mè-tre, é-crire : là, le e finit la syllabe et prend un accent.',
     trap: 'Un accent peut changer le mot : « sur » et « sûr », « du » et « dû », « a » et « à ».'
   },
   'us-m-mbp': {
@@ -559,13 +559,13 @@ window.LETTRES_ASTUCES = {
     title: 'm devant m, b, p',
     test: 'Regarde la lettre qui suit : devant m, b ou p, on écrit m au lieu de n. Une jambe, une pompe, emmener, impossible.',
     why: 'Pour dire m, b et p, les lèvres se ferment : le m, qui se prononce lui aussi lèvres fermées, va avec eux.',
-    others: 'Partout ailleurs, on écrit n : un ange, une montagne, un enfant.',
+    others: 'Devant les autres consonnes, on écrit n : un ange, une montagne, un enfant. À la fin d\'un mot, on trouve n ou m : un lapin, mais un parfum, la faim.',
     trap: 'Quelques exceptions gardent leur n : bonbon, bonbonne, néanmoins et embonpoint.'
   },
   'us-s-ss': {
     kind: 'form',
     title: 's, ss, c, ç',
-    test: 'Entre deux voyelles, un seul s chante « z » : une rose. Pour entendre « s », double-le : une brosse, un poisson.',
+    test: 'Entre deux voyelles, un seul s chante « z » : une rose. Pour entendre « s », double-le : une brosse, un poisson. (Quelques mots formés de deux mots font exception : un parasol, un tournesol.)',
     why: 'Le c fait « s » devant e, i, y (une cerise, un cygne). Devant a, o, u, il lui faut une cédille pour garder ce son : un garçon, un reçu.',
     others: 'Au début d\'un mot ou après une consonne, un seul s suffit pour faire « s » : un sac, une danse.',
     trap: 'poison / poisson, désert / dessert : une lettre de plus et le mot change de sens. Lis à voix haute pour vérifier.'
@@ -582,23 +582,23 @@ window.LETTRES_ASTUCES = {
     kind: 'form',
     title: 'Les mots savants : h, ph, th, y, ch',
     test: 'Pense à un mot de la famille : les lettres savantes s\'y retrouvent toujours. Pharmacie → pharmacien, théâtre → théâtral, rythme → rythmique.',
-    why: 'Ces lettres viennent du grec ancien : ph se prononce « f », th « t », y « i », et ch parfois « k ».',
+    why: 'Dans les mots savants, ces lettres viennent souvent du grec ancien : ph se prononce « f », th « t », y « i », et ch parfois « k ».',
     others: 'Le h du début ne se prononce pas : l\'heure, l\'hiver. Mais le h « aspiré » empêche la liaison : les héros.',
-    trap: '« ch » se prononce « k » dans les mots savants (une chorale, un orchestre, une chrysalide), mais pas dans chocolat ou chameau.'
+    trap: '« ch » se prononce « k » dans certains mots savants (une chorale, un orchestre, une chrysalide), mais pas dans la chimie, ni dans chocolat ou chameau.'
   },
   'us-tion': {
     kind: 'form',
     title: '-tion, -ssion, -sion',
     test: 'Cherche le verbe de la même famille : s\'il contient un t, c\'est souvent -tion (inventer → invention, adopter → adoption). Avec les verbes en -mettre, c\'est -ssion (permettre → permission).',
-    why: '-tion est la fin la plus fréquente : la récréation, une addition, la natation. Le t s\'y prononce « s ».',
-    others: 'Quand on entend « zion », c\'est -sion avec un seul s : une décision, la télévision. Après l ou r, on trouve aussi -sion : une version, une excursion.',
+    why: '-tion est la fin la plus fréquente : la récréation, une addition, la natation. Le t s\'y prononce « s », sauf après un s : une question.',
+    others: 'Quand on entend « zion », c\'est -sion avec un seul s : une décision, la télévision. Après l ou r, on trouve aussi -sion : une version, une excursion. Et quelques mots finissent par -xion : la réflexion.',
     trap: 'Quelques noms très courants sont en -ssion : la passion, une impression, la discussion. Retiens-les.'
   },
   'us-o-au-eau': {
     kind: 'form',
     title: 'o, au, eau',
-    test: 'Cherche le féminin ou un mot de la famille : chaud → chaude (au), gros → grosse (o). Si rien n\'aide, souviens-toi que -eau finit très souvent les noms masculins : un bateau, un oiseau.',
-    why: 'Au milieu d\'un mot, on trouve surtout o (une tomate, un vélo) ou au (une sauce, un automne). -eau est presque toujours à la fin.',
+    test: 'Cherche un mot de la famille : si tu y entends « al », écris au (chaud → chaleur) ; si tu y entends « el », écris eau (chapeau → chapelier, nouveau → nouvelle). Si rien n\'aide, souviens-toi que -eau finit très souvent les noms masculins : un bateau, un oiseau.',
+    why: 'Au milieu d\'un mot, on trouve surtout o (une tomate, une pomme) ou au (une sauce, une épaule). -eau est presque toujours à la fin.',
     others: 'Les mots en -eau font leur pluriel en x : des bateaux. Ceux en -au aussi (des tuyaux), sauf landau et sarrau.',
     trap: 'Un nom féminin ne finit jamais en -eau, sauf « l\'eau » et « la peau ».'
   },
@@ -606,7 +606,7 @@ window.LETTRES_ASTUCES = {
     kind: 'form',
     title: '-ail ou -aille, -eil ou -eille',
     test: 'Regarde le petit mot devant le nom : avec « un », la fin est courte : un travail, un réveil, un fauteuil. Avec « une », la fin est longue : une paille, une abeille, une feuille, une grenouille.',
-    why: 'C\'est le e final qui marque le féminin : il s\'accroche à la fin longue.',
+    why: 'La plupart des noms féminins de cette famille s\'écrivent avec la fin longue, terminée par un e muet ; les masculins gardent la fin courte.',
     others: 'Pour les verbes, c\'est toujours la forme longue : je travaille, il se réveille, tu fouilles.',
     trap: 'Quelques noms masculins ont la fin longue : un portefeuille, un millefeuille. Et après c ou g, on écrit -ueil : l\'accueil, l\'orgueil.'
   },
@@ -633,7 +633,7 @@ window.LETTRES_ASTUCES = {
   'voc-prefixes': {
     kind: 'choice',
     title: 'Les préfixes',
-    test: 'Cache le début du mot : s\'il reste un mot qui existe, tu as trouvé un préfixe. Défaire → faire, revoir → voir, impoli → poli.',
+    test: 'Cache le début du mot : s\'il reste un mot qui existe ET que son sens se retrouve, tu as trouvé un préfixe. Défaire → faire, revoir → voir, impoli → poli. Mais un « repas » n\'est pas un « pas » refait : pas de préfixe.',
     why: 'Le préfixe change le sens du mot : dé-, in-, mal- disent souvent le contraire ; re- veut dire « encore ».',
     others: 'pré- veut dire « avant » (la préhistoire), sur- « au-dessus » ou « trop » (surcharger), sous- « en dessous » (un sous-marin).',
     trap: 'Devant m, b, p, in- devient im- (impossible) ; devant l, il- (illisible) ; devant r, ir- (irréel).'
@@ -657,7 +657,7 @@ window.LETTRES_ASTUCES = {
   'voc-contraires': {
     kind: 'choice',
     title: 'Les contraires',
-    test: 'Mets le mot et son contraire dans la même phrase : « Il est généreux » / « Il est avare ». Si les deux phrases disent l\'opposé, c\'est le bon.',
+    test: 'Mets le mot, puis son contraire, à la même place dans la phrase : « Il est généreux » / « Il est avare ». Si les deux phrases disent l\'opposé, c\'est le bon.',
     why: 'Le contraire (on dit aussi l\'antonyme) dit l\'opposé. On le forme parfois avec un préfixe (heureux → malheureux), parfois avec un autre mot (grand → petit).',
     others: 'Garde la même nature : le contraire d\'un verbe est un verbe (monter → descendre), celui d\'un nom est un nom (la joie → la tristesse).',
     trap: 'Le contraire dépend du sens : pour un sac, le contraire de « léger » est « lourd » ; pour une faute, c\'est « grave ».'
@@ -673,7 +673,7 @@ window.LETTRES_ASTUCES = {
   'voc-polysemie': {
     kind: 'choice',
     title: 'Les mots à plusieurs sens',
-    test: 'Regarde les mots qui entourent : « le chat chasse la souris » ou « je clique avec la souris ». Les voisins du mot donnent le sens.',
+    test: 'Regarde les mots qui l\'entourent :« le chat chasse la souris » ou « je clique avec la souris ». Les voisins du mot donnent le sens.',
     why: 'Beaucoup de mots ont plusieurs sens. Le dictionnaire les numérote : 1, 2, 3…',
     others: 'Pour vérifier, remplace le mot par une explication : « le petit rongeur » ou « l\'appareil qu\'on fait glisser ». Une seule colle à la phrase.',
     trap: 'Ne pars pas du premier sens qui te vient : « la glace » peut être un miroir, de l\'eau gelée ou un dessert.'
@@ -727,17 +727,17 @@ window.LETTRES_ASTUCES = {
     kind: 'choice',
     title: 'Le sujet du verbe',
     test: 'Encadre avec « C\'est… qui » (ou « Ce sont… qui ») : « Ce sont les oiseaux qui chantent ». Ce qui se trouve entre les deux, c\'est le sujet.',
-    why: 'Le sujet dit qui fait l\'action, et il commande l\'accord du verbe : les oiseaux chantent.',
+    why: 'Le sujet dit de qui ou de quoi parle le verbe, et il commande son accord : les oiseaux chantent.',
     others: 'Tu peux aussi demander « Qui est-ce qui chante ? », ou remplacer le sujet par il, elle, ils, elles.',
     trap: 'Le sujet n\'est pas toujours devant le verbe : dans « Au loin chantent les oiseaux », il est placé après.'
   },
   'gram-types-phrases': {
     kind: 'choice',
     title: 'Types et formes de phrases',
-    test: 'Demande-toi ce que fait la phrase : elle raconte (déclarative), elle pose une question (interrogative, ?), elle crie une émotion (exclamative, !), elle donne un ordre (injonctive).',
-    why: 'Chaque phrase a un type, et aussi une forme : affirmative ou négative. « Il ne pleut pas » est déclarative ET négative.',
+    test: 'Demande-toi ce que fait la phrase : elle raconte ou décrit (déclarative), elle pose une question (interrogative, ?), elle donne un ordre ou un conseil (impérative). Il y a trois types de phrases.',
+    why: 'Chaque phrase a un type, et des formes s\'y ajoutent : affirmative ou négative, et parfois exclamative (!). « Il ne pleut pas » est déclarative ET négative ; « Comme il fait beau ! » est déclarative ET exclamative.',
     others: 'La forme négative se repère avec deux petits mots autour du verbe : ne… pas, ne… jamais, ne… plus, ne… rien.',
-    trap: 'Une phrase injonctive peut finir par un point ou par un point d\'exclamation : « Ferme la porte. » Regarde le verbe à l\'impératif, pas seulement le point.'
+    trap: 'Une phrase impérative peut finir par un point ou par un point d\'exclamation : « Ferme la porte. » Regarde le verbe à l\'impératif, pas seulement le point. Le point d\'exclamation ne change pas le type.'
   },
   'gram-det-pronoms': {
     kind: 'choice',
@@ -750,7 +750,7 @@ window.LETTRES_ASTUCES = {
   'gram-cod': {
     kind: 'choice',
     title: 'Le complément d\'objet direct',
-    test: 'Pose « qui ? » ou « quoi ? » juste après le verbe : « Léa mange quoi ? une pomme ». Puis remplace par « le, la, les » : « Léa la mange ». Si ça marche, c\'est le COD.',
+    test: 'Pose « qui ? » ou « quoi ? » juste après le verbe : « Léa mange quoi ? sa pomme ». Puis remplace par « le, la, les » : « Léa la mange ». Si ça marche, c\'est le COD.',
     why: 'Le COD complète le verbe directement, sans petit mot entre les deux. On ne peut pas le déplacer en tête de phrase.',
     others: 'Le COD peut être un groupe nominal (une pomme), un pronom (je la vois) ou un verbe à l\'infinitif (je veux partir).',
     trap: '« Il marche longtemps » : longtemps répond à « combien de temps ? », pas à « quoi ? ». Ce n\'est pas un COD.'
@@ -758,7 +758,7 @@ window.LETTRES_ASTUCES = {
   'gram-coi': {
     kind: 'choice',
     title: 'COD ou COI ?',
-    test: 'Cherche un petit mot (à, de) entre le verbe et le complément : « Il parle à sa sœur ». Remplace par « lui, leur » : « Il lui parle » → COI. Avec « le, la, les », c\'est un COD.',
+    test: 'Cherche un petit mot (à, de) entre le verbe et le complément, et pose la question avec lui : « Il parle à qui ? à sa sœur ». Si la question est « où ? », c\'est un lieu, pas un COI. Remplace par « lui, leur » (à quelqu\'un), « en » (de quelque chose) ou « y » (à quelque chose) : il lui parle, elle en rêve, il y pense → COI. Avec « le, la, les », c\'est un COD.',
     why: 'Le COI complète le verbe indirectement, grâce à une préposition : on parle À quelqu\'un, on se souvient DE quelque chose.',
     others: 'Pose la question avec la préposition : « Il parle à qui ? », « Elle rêve de quoi ? ».',
     trap: '« Lui » et « le » se ressemblent, pas leur rôle : « je lui parle » (COI), « je le vois » (COD).'
@@ -766,7 +766,7 @@ window.LETTRES_ASTUCES = {
   'gram-cc': {
     kind: 'choice',
     title: 'Les compléments circonstanciels',
-    test: 'Déplace ou supprime le groupe : « Ce matin, je cours au parc » → « Je cours ». Si la phrase tient encore, c\'est un complément circonstanciel. Pose ensuite la question : où ? quand ? comment ? pourquoi ?',
+    test: 'Déplace le groupe, puis supprime-le : « Ce matin, je cours au parc » → « Je cours au parc ce matin » → « Je cours au parc ». S\'il se déplace ET se supprime, c\'est un complément circonstanciel. Pose ensuite la question : où ? quand ? comment ? pourquoi ?',
     why: 'Ces compléments disent dans quelles circonstances se passe l\'action : le lieu (où ?), le temps (quand ?), la manière (comment ?), la cause (pourquoi ?).',
     others: 'Un COD, lui, ne se déplace pas : « Une pomme, je mange » sonne faux.',
     trap: 'La même préposition peut indiquer le lieu ou le temps : « dans la forêt » (où ?), « dans une heure » (quand ?). C\'est la question qui décide.'
@@ -784,13 +784,13 @@ window.LETTRES_ASTUCES = {
     title: 'Les propositions',
     test: 'Compte les verbes conjugués : autant de verbes conjugués, autant de propositions. « Le chat dort | et le chien aboie » : deux verbes, deux propositions.',
     why: 'Les propositions peuvent être juxtaposées (séparées par une virgule ou un point-virgule), coordonnées (reliées par et, mais, car…) ou subordonnées (introduites par qui, que, quand, parce que…).',
-    others: 'Pour retenir les conjonctions de coordination : « Mais où est donc Ornicar ? » (mais, ou, et, donc, or, ni, car).',
+    others: 'Les conjonctions de coordination sont mais, ou, et, or, ni, car. « Donc » relie aussi deux idées, mais c\'est un adverbe : il peut changer de place (il est donc venu).',
     trap: 'Un infinitif ne compte pas : « Je veux partir » n\'a qu\'un verbe conjugué, donc une seule proposition.'
   },
   'gram-relatives': {
     kind: 'choice',
     title: 'La proposition relative',
-    test: 'Repère le pronom relatif (qui, que, dont, où), puis le nom juste avant lui : c\'est l\'antécédent. « Le livre que je lis » : « que » reprend « livre ».',
+    test: 'Repère le pronom relatif (qui, que, dont, où), puis le nom qu\'il reprend, placé avant lui : c\'est l\'antécédent. « Le livre que je lis » : « que » reprend « livre ».',
     why: 'La relative joue le rôle d\'un adjectif : elle donne une précision sur un nom, son antécédent.',
     others: 'Tu peux la supprimer : « Le livre que je lis est passionnant » → « Le livre est passionnant ». La phrase reste correcte.',
     trap: '« Que » n\'est pas toujours un relatif : dans « Je crois que tu as raison », il n\'y a pas de nom devant lui. C\'est une conjonction.'
@@ -798,7 +798,7 @@ window.LETTRES_ASTUCES = {
   'gram-invariables': {
     kind: 'choice',
     title: 'Adverbe, préposition ou conjonction ?',
-    test: 'Les conjonctions de coordination : « Mais où est donc Ornicar ? ». Une préposition introduit un groupe (à, de, dans, pour, sans, avec). Un adverbe précise un verbe ou un adjectif (vite, très, souvent).',
+    test: 'Les conjonctions de coordination relient : mais, ou, et, or, ni, car (« donc » est un adverbe). Une préposition introduit un groupe (à, de, dans, pour, sans, avec). Un adverbe précise un verbe ou un adjectif (vite, très, souvent).',
     why: 'Ces mots ne changent jamais, mais n\'ont pas le même rôle : la conjonction relie, la préposition introduit un complément, l\'adverbe nuance.',
     others: 'Les conjonctions de subordination introduisent une proposition : quand, que, si, comme, puisque, lorsque, parce que.',
     trap: '« Avant » peut être une préposition (avant le repas) ou un adverbe (il était venu avant). Regarde s\'il est suivi d\'un groupe de mots.'
@@ -828,7 +828,7 @@ window.LETTRES_ASTUCES = {
     title: 'À qui renvoie ce mot ?',
     test: 'Remplace le petit mot (il, elle, le, celui-ci) par chacun des noms qui le précèdent, et relis la phrase : un seul garde le sens.',
     why: 'Pour ne pas répéter, l\'auteur reprend un nom par un pronom (il, la, leur) ou par un autre groupe (le vieil homme, l\'animal).',
-    others: 'Regarde le genre et le nombre : « elles » ne peut reprendre qu\'un nom féminin pluriel.',
+    others: 'Regarde le genre et le nombre : « elles » ne peut reprendre qu\'un nom féminin pluriel, ou plusieurs noms féminins (Léa et Zoé).',
     trap: 'Le nom le plus proche n\'est pas toujours le bon : « Tom appela son chien, puis il ferma la porte » : c\'est Tom qui ferme la porte.'
   },
   'lire-chronologie': {

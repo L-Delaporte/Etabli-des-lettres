@@ -139,7 +139,7 @@
     TT('h7-ave-305', 3, T, 'Au coin du feu, grand-mère nous a raconté', 'toute', 'l\'histoire du trésor englouti.', 'L\'apostrophe cache le genre : on dit « une histoire », c\'est féminin singulier. On écrit « toute », avec un e.'),
     QE('h7-ave-306', 3, T, 'Elsa serre la sangle de sa lampe frontale de peur', 'qu\'elle', 'ne glisse dans le ravin.', 'On peut dire « de peur qu\'il ne glisse » : le test marche, c\'est « que » + « elle », donc « qu\'elle ».'),
     QE('h7-ave-307', 3, T, '', 'Quelle', 'aventure, cette nuit dans la cabane perchée !', 'On s\'exclame sur « aventure », un nom féminin singulier : on écrit « quelle », avec -le.'),
-    QE('h7-ave-308', 3, T, 'Sais-tu dans', 'quel', 'pays lointain s\'élève la plus haute montagne du monde ?', '« Pays » est un nom masculin singulier, et « qu\'il pays » n\'a pas de sens : on écrit « quel ».'),
+    QE('h7-ave-308', 3, T, 'Sais-tu dans', 'quel', 'massif lointain s\'élève la plus haute montagne du monde ?', '« Massif » est un nom masculin singulier, et « qu\'il massif » n\'a pas de sens : on écrit « quel ».'),
     QE('h7-ave-309', 3, T, 'Le guide nous montre', 'quelles', 'baies on peut manger dans la forêt.', '« Baies » est un nom féminin pluriel : on écrit « quelles », avec -les et un s.'),
     QE('h7-ave-310', 3, T, 'Dans sa dernière lettre, ma tante, partie depuis trois mois, raconte', 'qu\'elle', 'a traversé l\'Atlantique en voilier.', 'Le mot est loin de « ma tante », mais on peut dire « il raconte qu\'il a traversé » : c\'est « que » + « elle », donc « qu\'elle ».'),
 

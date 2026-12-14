@@ -161,20 +161,20 @@
     N('u8-inv-101', 1, T, 'Le jury admire la nouvelle', 'inven…ion', 'invention', 'de Chloé.', 'Cherche le verbe : inventer contient un t, donc on écrit invention, avec -tion.', ['invenssion', 'invension', 'invencion']),
     N('u8-inv-102', 1, T, 'L\'', 'impre…ion', 'impression', 'du livre prend une heure.', 'Impression fait partie des noms très courants en -ssion, comme passion et discussion : retiens-le.', ['impretion', 'impresion', 'imprecion']),
     N('u8-inv-103', 1, T, 'Grâce à ses caméras, ce robot a une', 'vi…ion', 'vision', 'très nette.', 'On entend « zion » : c\'est -sion avec un seul s, comme la télévision. Pense au mot « visible ».', ['vission', 'vition', 'vicion']),
-    N('u8-inv-104', 1, T, 'La', 'créa…ion', 'création', 'du robot a pris deux ans.', 'Cherche le verbe : créer donne création. Les mots en -ation s\'écrivent avec -tion.', ['créassion', 'créasion', 'créacion']),
+    N('u8-inv-104', 1, T, 'La', 'créa…ion', 'création', 'du robot a pris deux ans.', 'Cherche le verbe : créer donne création. Le son « assion » s\'écrit presque toujours -ation, sauf dans passion et compassion.', ['créassion', 'créasion', 'créacion']),
     N('u8-inv-105', 1, T, 'La calculatrice fait une', 'addi…ion', 'addition', 'en un éclair.', '-tion est la fin la plus fréquente : une addition. Le t s\'y prononce « s », comme dans la récréation.', ['addission', 'addision', 'addicion']),
     N('u8-inv-106', 1, T, 'Le musée expose une', 'collec…ion', 'collection', 'de vieilles machines.', 'Après le c qu\'on entend, c\'est -tion : collection. Pense à « collectionner », avec un t.', ['collecssion', 'collecsion', 'colleccion']),
     N('u8-inv-107', 1, T, 'Le petit robot demande la', 'permi…ion', 'permission', 'avant d\'ouvrir la porte.', 'Avec les verbes en -mettre, c\'est -ssion : permettre donne permission.', ['permition', 'permision', 'permicion']),
-    N('u8-inv-108', 1, T, 'La', 'répara…ion', 'réparation', 'de la machine est terminée.', 'Cherche le verbe : réparer donne réparation. Les mots en -ation s\'écrivent avec -tion.', ['réparassion', 'réparasion', 'réparacion']),
+    N('u8-inv-108', 1, T, 'La', 'répara…ion', 'réparation', 'de la machine est terminée.', 'Cherche le verbe : réparer donne réparation. Le son « assion » s\'écrit presque toujours -ation, sauf dans passion et compassion.', ['réparassion', 'réparasion', 'réparacion']),
     N('u8-inv-109', 1, T, 'La nouvelle', 'ver…ion', 'version', 'du logiciel est plus rapide.', 'Version est un mot à retenir : on écrit -sion avec un seul s, comme une excursion.', ['vertion', 'verssion', 'vercion']),
     N('u8-inv-110', 1, T, 'Le robot fait', 'atten…ion', 'attention', 'aux obstacles.', '-tion est la fin la plus fréquente : attention. Pense à « attentif », avec le même t.', ['attenssion', 'attension', 'attencion']),
 
     // Palier 2 : saisie, le verbe de la famille aide
-    N('u8-inv-201', 2, T, 'La', 'fabrica…ion', 'fabrication', 'des vélos se fait à la main.', 'Cherche le verbe : fabriquer donne fabrication. Les mots en -ation s\'écrivent avec -tion.'),
+    N('u8-inv-201', 2, T, 'La', 'fabrica…ion', 'fabrication', 'des vélos se fait à la main.', 'Cherche le verbe : fabriquer donne fabrication. Le son « assion » s\'écrit presque toujours -ation, sauf dans passion et compassion.'),
     N('u8-inv-202', 2, T, 'Les ingénieurs cherchent une', 'solu…ion', 'solution', 'contre la pollution.', '-tion est la fin la plus fréquente : une solution. Le t s\'y prononce « s ».'),
     N('u8-inv-203', 2, T, 'Ce robot a une', 'mi…ion', 'mission', 'importante : nettoyer la plage.', 'Mission est un nom courant en -ssion : on entend « s » et on écrit deux s, comme dans permission.'),
     N('u8-inv-204', 2, T, 'Après l\'expérience, la chimiste écrit sa', 'conclu…ion', 'conclusion', '.', 'On entend « zion » : c\'est -sion avec un seul s, comme une décision.'),
-    N('u8-inv-205', 2, T, 'Le savant note chaque', 'observa…ion', 'observation', 'dans son carnet.', 'Cherche le verbe : observer donne observation. Les mots en -ation s\'écrivent avec -tion.'),
+    N('u8-inv-205', 2, T, 'Le savant note chaque', 'observa…ion', 'observation', 'dans son carnet.', 'Cherche le verbe : observer donne observation. Le son « assion » s\'écrit presque toujours -ation, sauf dans passion et compassion.'),
     N('u8-inv-206', 2, T, 'Le robot change de', 'direc…ion', 'direction', 'devant le mur.', 'Pense à « directeur » ou « direct », avec un t : on écrit la direction, avec -tion.'),
     N('u8-inv-207', 2, T, 'La machine à vapeur avance grâce à la', 'pre…ion', 'pression', '.', 'Pense au verbe « presser », avec deux s : on écrit la pression, avec -ssion.'),
     N('u8-inv-208', 2, T, 'La machine à vapeur a lancé la', 'révolu…ion', 'révolution', 'industrielle.', '-tion est la fin la plus fréquente : la révolution. Le t s\'y prononce « s ».'),
@@ -182,7 +182,7 @@
     N('u8-inv-210', 2, T, 'Chaque printemps, la machine passe une', 'révi…ion', 'révision', 'complète.', 'On entend « zion » : c\'est -sion avec un seul s. Pense au verbe « réviser ».'),
 
     // Palier 3 : saisie, mots plus longs
-    N('u8-inv-301', 3, T, 'L\'inventeur fait une', 'démonstra…ion', 'démonstration', 'devant la classe.', 'Cherche le verbe : démontrer donne démonstration. Les mots en -ation s\'écrivent avec -tion.'),
+    N('u8-inv-301', 3, T, 'L\'inventeur fait une', 'démonstra…ion', 'démonstration', 'devant la classe.', 'Cherche le verbe : démontrer donne démonstration. Le son « assion » s\'écrit presque toujours -ation, sauf dans passion et compassion.'),
     N('u8-inv-302', 3, T, 'Grâce à la', 'compre…ion', 'compression', 'de l\'air, ce moteur gagne en puissance.', 'Pense au verbe « compresser », avec deux s : on écrit la compression, avec -ssion.'),
     N('u8-inv-303', 3, T, 'Le panneau noir chauffe l\'eau par', 'absorp…ion', 'absorption', 'de la lumière du soleil.', 'Absorber donne absorption : le b devient p, puis on écrit -tion. C\'est un mot à retenir.'),
     N('u8-inv-304', 3, T, 'Cette imprimante fabrique des objets en trois', 'dimen…ions', 'dimensions', '.', 'Dimension est un mot à retenir : on entend « sion » et on écrit -sion, avec un seul s.'),

@@ -102,7 +102,7 @@
     PT('h6-oce-406', 4, T, 'Pour garder le poisson bien frais, les pêcheurs préfèrent lever leurs filets une heure', 'plus tôt', 'que d\'habitude.', '« Préfèrent » dit déjà la préférence : le mot qui suit parle du moment. On peut dire « une heure plus tard » : c\'est « plus tôt ».'),
     QQ('h6-oce-407', 4, T, '', 'Quand', 'pars-tu en mer : plutôt le matin ou plutôt le soir ?', 'C\'est une question sur le moment : « à quel moment pars-tu ? ». On écrit « quand », comme « lorsque ».'),
     PT('h6-oce-408', 4, T, 'Quant à moi, je préfère plonger près du bord', 'plutôt', 'qu\'au large.', '« Quant à moi » veut dire « pour ma part ». Ici, on plonge près du bord « de préférence » : c\'est « plutôt ».'),
-    PT('h6-oce-409', 4, T, 'Les tortues pondent plutôt la nuit : inutile d\'arriver sur la plage deux heures', 'plus tôt', '.', '« Plutôt la nuit » veut dire « de préférence ». Mais ici, on peut dire « deux heures plus tard » : on parle de l\'heure, c\'est « plus tôt ».'),
+    PT('h6-oce-409', 4, T, 'Les tortues pondent plutôt la nuit : ce soir, nous irons sur la plage deux heures', 'plus tôt', 'que d\'habitude.', '« Plutôt la nuit » veut dire « de préférence ». Mais ici, on peut dire « deux heures plus tard » : on parle de l\'heure, c\'est « plus tôt ».'),
     QQ('h6-oce-410', 4, T, 'Je ne nage', 'qu\'en', 'eau calme ; quant à mon cousin, il adore les vagues.', '« Ne… qu\'en eau calme » veut dire « seulement en eau calme » : c\'est « que » + « en ». Plus loin, « quant à » a un t.')
   ]);
 
@@ -148,12 +148,12 @@
     QE('h7-oce-402', 4, T, 'Quelle belle plongée ! Je pense', 'qu\'elle', 'restera mon plus beau souvenir.', '« Quelle » va avec « plongée ». Ici, on peut dire « je pense qu\'il restera » : c\'est « qu\'elle ».'),
     TT('h7-oce-403', 4, T, 'Quel spectacle : ce sont', 'tous', 'les dauphins de la baie qui sautent !', '« Quel » va avec « spectacle ». Ici, « les dauphins » est masculin pluriel : on écrit « tous ».'),
     QE('h7-oce-404', 4, T, 'Toute la classe se demande', 'quelle', 'est la profondeur du récif.', '« Toute » va avec « la classe ». Ici, le mot va avec « la profondeur », féminin singulier : « quelle ».'),
-    TT('h7-oce-405', 4, T, 'Les coquillages qu\'elle a trouvés, Nina les a', 'tous', 'rangés dans une boîte.', 'Le mot remplace « les coquillages », masculin pluriel, placé loin au début : on écrit « tous ».'),
+    TT('h7-oce-405', 4, T, 'Les coquillages qu\'elle a trouvés, Nina les a', 'tous', 'rangés dans une boîte.', 'Le mot remplace « les coquillages », masculin pluriel, placés loin au début : on écrit « tous ».'),
     QE('h7-oce-406', 4, T, 'Cette tortue est si ancienne :', 'quel', 'âge peut-elle bien avoir ?', 'Tout parle de la tortue au féminin, mais le mot va avec « âge », masculin (un âge). « Qu\'il âge » ne marche pas : c\'est « quel ».'),
     TT('h7-oce-407', 4, T, 'La mer est si calme qu\'elle reflète', 'tout', 'le ciel.', '« Qu\'elle » = que + elle. Ici, « le ciel » est masculin singulier : on écrit « tout », sans s.'),
     QE('h7-oce-408', 4, T, 'Cette tortue est si âgée', 'qu\'elle', 'a sûrement vu passer tous les bateaux du port.', 'On peut dire « il est si âgé qu\'il a vu passer » : ça marche, c\'est donc « qu\'elle » (que + elle).'),
     TT('h7-oce-409', 4, T, 'Quelles vagues ! Elles ont recouvert', 'toutes', 'les traces de pas sur la plage.', '« Quelles » va avec « vagues ». Ici, « les traces » est féminin pluriel : on écrit « toutes ».'),
-    QE('h7-oce-410', 4, T, 'Tu as visité tous ces récifs : dis-moi', 'quelles', 'sont tes plongées préférées.', 'Le mot va avec « tes plongées », féminin pluriel, placé après le verbe : on écrit « quelles ».')
+    QE('h7-oce-410', 4, T, 'Tu as visité tous ces récifs : dis-moi', 'quelles', 'sont tes plongées préférées.', 'Le mot va avec « tes plongées », féminin pluriel, placées après le verbe : on écrit « quelles ».')
   ]);
 
   LettresBank.add('homo-8', [

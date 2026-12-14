@@ -50,8 +50,8 @@ LettresBank.fiche('tchouang-tseu', {
     ]
   },
   quiz: [
-    { q: 'En quel animal Tchouang-tseu rêve-t-il qu\'il s\'est changé ?', choix: ['un papillon', 'un tigre', 'une grue', 'un poisson'], ok: 0 },
-    { q: 'À quelle grande pensée chinoise Tchouang-tseu est-il rattaché ?', choix: ['le taoïsme', 'le bouddhisme', 'le confucianisme', 'le légisme'], ok: 0 },
+    { q: 'Quel animal le cuisinier découpe-t-il devant le prince, avec une adresse parfaite ?', choix: ['un bœuf', 'un cochon', 'un mouton', 'un cerf'], ok: 0 },
+    { q: 'Que fait Tchouang-tseu quand les envoyés d\'un roi viennent lui proposer un poste ?', choix: ['il pêche à la ligne', 'il fait la sieste', 'il coupe du bois', 'il garde des moutons'], ok: 0 },
     { q: 'Comment s\'appelle l\'ami avec qui Tchouang-tseu aime discuter ?', choix: ['Houei-tseu', 'Lao-tseu', 'Mencius', 'Sun-tseu'], ok: 0 }
   ],
   carte: { nom: 'Tchouang-tseu (Zhuangzi)', dates: 'IVe siècle av. J.-C.', fait: 'L\'histoire où il rêve d\'être un papillon est l\'une des plus célèbres de la pensée chinoise : elle est lue et commentée depuis plus de deux mille ans.' }

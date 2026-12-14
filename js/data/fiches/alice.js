@@ -49,7 +49,7 @@ LettresBank.fiche('alice', {
     ]
   },
   quiz: [
-    { q: 'Que sort le Lapin Blanc de son gilet ?', choix: ['une montre', 'une clé', 'un mouchoir', 'une carte'], ok: 0 },
+    { q: 'En quoi se transforme le bébé de la Duchesse ?', choix: ['en cochon', 'en chat', 'en lapin', 'en canard'], ok: 0 },
     { q: 'Sur quoi la Chenille est-elle assise ?', choix: ['un champignon', 'une feuille de nénuphar', 'une théière', 'une pierre'], ok: 0 },
     { q: 'Quel animal peut disparaître en ne laissant que son sourire ?', choix: ['le chat', 'le lapin', 'le loir', 'le dodo'], ok: 0 }
   ],

@@ -60,7 +60,7 @@
     // Palier 1 : QCM, verbes courants au singulier et avec « ils »
     J('c10-mys-101', 1, T, 'Il faut que tu', 'être', 'sois', 'attentif à chaque indice du jardin.', 'Après « il faut que », on met le subjonctif. « Être » est irrégulier : que je sois, que tu sois, avec un s.', ['es', 'seras', 'soit']),
     J('c10-mys-102', 1, T, 'Pour que mon frère', 'pouvoir', 'puisse', 'lire Le Mystère de la chambre jaune, Zoé allume sa lampe.', '« Pour que » exprime un but : subjonctif. « Pouvoir » devient « puiss- » : avec « mon frère » (il), puisse.', ['peut', 'pourra', 'puissent']),
-    J('c10-mys-103', 1, T, 'Il faut que j\'', 'aller', 'aille', 'au grenier chercher la loupe de grand-mère.', 'Après « il faut que », subjonctif. « Aller » est irrégulier : que j\'aille, avec la terminaison -e.', ['vais', 'irai', 'ailles']),
+    J('c10-mys-103', 1, T, 'Il faut que j\'', 'aller', 'aille', 'au grenier chercher la loupe de grand-mère.', 'Après « il faut que », subjonctif. « Aller » est irrégulier : que j\'aille, avec la terminaison -e.', ['allais', 'irai', 'ailles']),
     J('c10-mys-104', 1, T, 'Maman veut que je', 'faire', 'fasse', 'le jeu de piste avec mon cousin.', '« Vouloir que » exprime un souhait : subjonctif. « Faire » devient « fass- » : que je fasse, en -e.', ['fais', 'ferai', 'fassent']),
     J('c10-mys-105', 1, T, 'Il faut que tu', 'savoir', 'saches', 'lire ce code secret avant ce soir.', 'Après « il faut que », subjonctif. « Savoir » devient « sach- » : avec « tu », la terminaison est -es, saches.', ['sais', 'sauras', 'sache']),
     J('c10-mys-106', 1, T, 'Le détective attend que les témoins', 'venir', 'viennent', 'raconter ce qu\'ils ont vu.', '« Attendre que » demande le subjonctif. « Venir » devient « vienn- » : avec « les témoins » (ils), viennent.', ['venaient', 'viendront', 'vienne']),
@@ -195,14 +195,14 @@
     J2('c12-mys-210', 2, T, 'Pour que tu', 'comprendre', 'comprennes', 'le code, je vais te donner un indice.', '« Pour que » exprime un but : subjonctif. « Comprendre » devient « comprenn- » : avec « tu », comprennes.'),
 
     // Palier 3 : saisie
-    Q2('c12-mys-301', 3, T, 'Quand le gardien est revenu, les visiteuses', 'être ou avoir', 'étaient', 'reparties vers la salle des cartes.', 'Elles sont reparties avant son retour : plus-que-parfait. « Repartir » prend être : étaient, et reparties s\'accorde.'),
+    Q2('c12-mys-301', 3, T, 'Quand le gardien est revenu, les visiteuses', 'être ou avoir', 'étaient', 'déjà reparties vers la salle des cartes.', '« Déjà » : elles sont reparties avant son retour, c\'est le plus-que-parfait. « Repartir » prend être : étaient, et reparties s\'accorde.'),
     A2('c12-mys-302', 3, T, 'Les lanternes,', 'éclairer', 'éclairant', 'le chemin, guident les enquêteurs.', 'Le mot est suivi d\'un complément (« le chemin ») : participe présent, invariable même après « les lanternes ».'),
     P('c12-mys-303', 3, T, 'En ce moment, vous', 'faire', 'faites', 'un plan du manoir, et nous vous aidons.', '« En ce moment » et « nous aidons » indiquent le présent. « Faire » est irrégulier : vous faites, et non vous faisez.'),
     I('c12-mys-304', 3, T, 'À cette époque, nous', 'commencer', 'commencions', 'chaque partie par une énigme.', '« À cette époque » décrit une habitude passée : imparfait. Avec « nous », -ions ; devant le i, pas de cédille.'),
     F('c12-mys-305', 3, T, 'Quand tu seras grande, tu', 'devenir', 'deviendras', 'une enquêtrice célèbre.', '« Quand tu seras grande » annonce le futur. « Devenir » change de radical, « deviendr- » : tu deviendras.'),
     E('c12-mys-306', 3, T, 'Vous', 'cacher', 'cachez', 'le message, puis vous effacez vos traces.', '« Vous effacez » est au présent : « vous » demande la terminaison -ez. Comme « vous prenez » : cachez.'),
     D('c12-mys-307', 3, T, 'À ta place, je', 'courir', 'courrais', 'vite montrer cet indice à la bibliothécaire.', '« À ta place » imagine une situation : conditionnel. « Courir » prend deux r, celui du radical et celui de -rais : je courrais.'),
-    O('c12-mys-308', 3, T, '', 'être', 'Soyez', 'attentifs, les enfants : l\'indice est tout près !', 'On parle à plusieurs enfants (« attentifs ») : impératif avec « vous ». « Être » est irrégulier : soyez.'),
+    O('c12-mys-308', 3, T, '', 'être', 'Soyez', 'attentifs, les enfants : votre indice est tout près !', 'On parle à plusieurs enfants (« votre indice ») : impératif avec « vous ». « Être » est irrégulier : soyez.'),
     S('c12-mys-309', 3, T, 'Tout à coup, nous', 'entendre', 'entendîmes', 'une petite clochette et courûmes au jardin.', '« Tout à coup » et « courûmes » : passé simple. Avec « nous », « entendre » prend -îmes, avec un accent.'),
     C('c12-mys-310', 3, T, 'Hier, mes cousins ont', 'peindre', 'peint', 'des flèches pour le jeu de piste.', '« Hier » et « ont » forment le passé composé. Au féminin on dit « peinte » : le participe est peint, en -int.'),
 
@@ -210,7 +210,7 @@
     J2('c12-mys-401', 4, T, 'Bien que nous', 'avoir', 'ayons', 'peu d\'indices, nous gardons le sourire.', '« Bien que » demande le subjonctif. « Avoir » est irrégulier : que nous ayons, sans i après le y.'),
     A2('c12-mys-402', 4, T, 'Les deux empreintes sont', 'différer', 'différentes', ': elles viennent de deux bottes.', 'Le mot décrit les empreintes : c\'est un adjectif, accordé au féminin pluriel. L\'adjectif s\'écrit en -ent : différentes.'),
     Q2('c12-mys-403', 4, T, 'Les jumelles racontèrent qu\'elles s\'', 'être ou avoir', 'étaient', 'cachées derrière le rideau la veille.', '« La veille » : plus-que-parfait. « Se cacher » est un verbe en « se » : il prend être, à l\'imparfait, s\'étaient.'),
-    F('c12-mys-404', 4, T, 'Demain, c\'est promis, je', 'revenir', 'reviendrai', 'avec la clé du grenier.', '« Demain, c\'est promis » : un futur certain. Avec « je », la terminaison est -rai, sans s : je reviendrai.'),
+    F('c12-mys-404', 4, T, 'Demain, c\'est promis, je', 'revenir', 'reviendrai', 'avec la clé du grenier et nous ouvrirons enfin la malle.', '« Demain, c\'est promis » et « ouvrirons » : un futur certain. Avec « je », la terminaison est -rai, sans s : je reviendrai.'),
     D('c12-mys-405', 4, T, 'Si j\'étais détective, je', 'résoudre', 'résoudrais', 'les énigmes du quartier.', '« Si j\'étais » appelle le conditionnel, avec -rais : je résoudrais. Remplace par « nous » : nous résoudrions.'),
     E('c12-mys-406', 4, T, 'Voici tous les indices qu\'il nous a fallu', 'rassembler', 'rassembler', 'pour résoudre l\'énigme.', 'Piège : « a fallu » n\'est pas suivi d\'un participe, il sous-entend « rassembler les indices ». Remplace par « prendre » : il nous a fallu prendre, donc rassembler.'),
     I('c12-mys-407', 4, T, 'Chaque été, il y a longtemps, nous', 'envoyer', 'envoyions', 'des messages codés à nos cousins du village.', '« Chaque été, il y a longtemps » : habitude passée, imparfait. Radical « envoy- » plus -ions : le y est suivi d\'un i, envoyions.'),

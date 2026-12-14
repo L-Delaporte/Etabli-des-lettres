@@ -49,8 +49,8 @@ LettresBank.fiche('contes-bretons', {
   },
   quiz: [
     { q: 'Dans quelle langue Luzel a-t-il entendu ces contes ?', choix: ['le breton', 'le latin', 'l\'occitan', 'le gallois'], ok: 0 },
-    { q: 'À quel moment se racontait-on ces contes ?', choix: ['à la veillée', 'au marché', 'à l\'église', 'à l\'école'], ok: 0 },
-    { q: 'Quel personnage les héros de ces contes arrivent-ils à tromper ?', choix: ['le diable', 'le pape', 'le roi de France', 'la lune'], ok: 0 }
+    { q: 'Dans « N\'oun-Doaré », que veut dire en breton le nom du héros ?', choix: ['« je ne sais pas »', '« le petit roi »', '« né en mer »', '« fils du vent »'], ok: 0 },
+    { q: 'Dans « N\'oun-Doaré », quelle arme le héros choisit-il à la foire ?', choix: ['une vieille épée rouillée', 'un arc de chasseur', 'une lance de chevalier', 'une hache de bûcheron'], ok: 0 }
   ],
   carte: { nom: 'François-Marie Luzel', dates: '1821-1895', fait: 'Il notait les contes et les chansons en breton, mot à mot, sous la dictée des conteurs, puis les traduisait fidèlement en français.' }
 });

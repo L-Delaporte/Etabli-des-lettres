@@ -7,7 +7,7 @@ LettresBank.auteur('marivaux', {
   bio: [
     'Pierre Carlet de Chamblain de Marivaux naît à Paris. Il écrit des romans, des pièces de théâtre, et même des journaux dont il est le seul rédacteur.',
     'En 1720, il perd presque tout son argent dans la faillite d\'une banque. Il doit alors vivre de sa plume. Il confie beaucoup de ses comédies aux Comédiens italiens, dont il aime le jeu vif et joyeux.',
-    'Ses personnages se déguisent, hésitent et tournent autour de leurs sentiments. Cette façon de parler d\'amour a reçu un nom : le marivaudage. C\'est aussi à lui qu\'on doit l\'expression « tomber amoureux ».'
+    'Ses personnages se déguisent, hésitent et tournent autour de leurs sentiments. Cette façon de parler d\'amour a reçu un nom : le marivaudage. Il emploie si souvent l\'expression « tomber amoureux » qu\'on l\'a longtemps crue de lui !'
   ],
   complet: false,
   livres: [

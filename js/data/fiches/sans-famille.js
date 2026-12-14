@@ -53,7 +53,7 @@ LettresBank.fiche('sans-famille', {
   quiz: [
     { q: 'Comment s\'appelle le chien le plus savant de la troupe de Vitalis ?', choix: ['Capi', 'Zerbino', 'Pataud', 'Médor'], ok: 0 },
     { q: 'Quel animal est Joli-Cœur ?', choix: ['un singe', 'un perroquet', 'un chien', 'un ours'], ok: 0 },
-    { q: 'Dans quel village Rémi a-t-il grandi ?', choix: ['Chavanon', 'Combray', 'Tarascon', 'Aubagne'], ok: 0 }
+    { q: 'Quel cadeau Rémi rêve-t-il d\'offrir à mère Barberin ?', choix: ['une vache', 'une chèvre', 'une horloge', 'un manteau'], ok: 0 }
   ],
   carte: { nom: 'Hector Malot', dates: '1830-1907', fait: 'Auteur de nombreux romans, il a aussi écrit En famille, en 1893, l\'histoire d\'une jeune orpheline pleine de courage.' }
 });

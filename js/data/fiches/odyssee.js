@@ -52,8 +52,8 @@ LettresBank.fiche('odyssee', {
     ]
   },
   quiz: [
-    { q: 'Sur quelle île Ulysse est-il roi ?', choix: ['Ithaque', 'la Crète', 'la Sicile', 'Chypre'], ok: 0 },
-    { q: 'Comment s\'appelle la femme d\'Ulysse ?', choix: ['Pénélope', 'Hélène', 'Calypso', 'Andromaque'], ok: 0 },
+    { q: 'Comment s\'appelle la princesse phéacienne qui découvre Ulysse sur la plage ?', choix: ['Nausicaa', 'Ariane', 'Médée', 'Antigone'], ok: 0 },
+    { q: 'Quelle ruse Pénélope emploie-t-elle pour faire patienter ses prétendants ?', choix: ['elle défait la nuit son tissage', 'elle se dit gravement malade', 'elle part en voyage', 'elle cache la couronne'], ok: 0 },
     { q: 'Quelle déesse protège Ulysse ?', choix: ['Athéna', 'Héra', 'Aphrodite', 'Artémis'], ok: 0 }
   ],
   carte: { nom: 'Homère', dates: 'VIIIe siècle av. J.-C.', fait: 'Les Grecs l\'imaginaient en poète aveugle. On lui attribue l\'Iliade et l\'Odyssée, les plus anciennes épopées grecques.' }

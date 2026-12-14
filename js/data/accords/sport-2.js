@@ -66,7 +66,7 @@
     H('a6-spo-106', 1, T, 'Les judokas ont', 'saluer', 'salué', 'leur professeur avant le combat.', 'Ils ont salué qui ? « leur professeur », placé après le verbe : avec « avoir », pas d\'accord, salué.', ['salués', 'saluées', 'saluer']),
     H('a6-spo-107', 1, T, 'Hier, Léa a', 'nager', 'nagé', 'pendant une heure sans s\'arrêter.', 'Avec « avoir », pas d\'accord avec le sujet « Léa ». Il n\'y a pas de réponse à « quoi ? » : nagé.', ['nagée', 'nagés', 'nager']),
     H('a6-spo-108', 1, T, 'Les grimpeuses ont', 'atteindre', 'atteint', 'le sommet de la falaise.', 'Elles ont atteint quoi ? « le sommet », placé après le verbe : avec « avoir », le participe reste « atteint ».', ['atteintes', 'atteinte', 'atteins']),
-    H('a6-spo-109', 1, T, 'L\'entraîneur a', 'choisir', 'choisi', 'les joueurs de la finale.', 'Il a choisi qui ? « les joueurs », placé après le verbe : avec « avoir », le participe ne s\'accorde pas.', ['choisis', 'choisit', 'choisir']),
+    H('a6-spo-109', 1, T, 'L\'entraîneur a', 'choisir', 'choisi', 'les joueurs de la finale.', 'Il a choisi qui ? « les joueurs », placés après le verbe : avec « avoir », le participe ne s\'accorde pas.', ['choisis', 'choisit', 'choisir']),
     H('a6-spo-110', 1, T, 'Les cyclistes ont', 'terminer', 'terminé', 'l\'étape sous un grand soleil.', 'Avec « avoir », pas d\'accord avec le sujet. La réponse à « quoi ? », « l\'étape », est après le verbe : terminé.', ['terminés', 'terminer', 'terminées']),
 
     // Palier 2 : saisie, toujours sans accord
@@ -94,12 +94,12 @@
     H('a6-spo-310', 3, T, 'Les lunettes de natation que j\'ai', 'retrouver', 'retrouvées', 'étaient au fond de mon sac.', 'J\'ai retrouvé quoi ? « que », c\'est-à-dire « les lunettes », placé avant : accord au féminin pluriel.'),
 
     // Palier 4 : saisie, pièges
-    H('a6-spo-401', 4, T, 'Quelle belle victoire vous avez', 'remporter', 'remportée', 'dimanche !', 'Vous avez remporté quoi ? « quelle belle victoire », placé avant le verbe : accord au féminin, remportée.'),
+    H('a6-spo-401', 4, T, 'Quelle belle victoire vous avez', 'remporter', 'remportée', 'dimanche !', 'Vous avez remporté quoi ? « quelle belle victoire », placée avant le verbe : accord au féminin, remportée.'),
     H('a6-spo-402', 4, T, 'Des médailles d\'or ? Cette nageuse en a', 'gagner', 'gagné', 'beaucoup.', 'Le petit mot « en » placé avant n\'entraîne pas d\'accord : le participe reste « gagné ».'),
     H('a6-spo-403', 4, T, 'Les deux heures que la finale a', 'durer', 'duré', 'nous ont semblé bien courtes.', 'La finale a duré combien de temps, et non quoi : « que » indique une durée, donc pas d\'accord, duré.'),
     H('a6-spo-404', 4, T, 'Les deux buts que notre équipe a', 'marquer', 'marqués', 'nous donnent la victoire.', 'Le sujet est « notre équipe », mais l\'accord se fait avec « que », c\'est-à-dire « les deux buts » : marqués.'),
     H('a6-spo-405', 4, T, 'Ces chaussures de course, ma sœur les a', 'user', 'usées', 'en un seul été.', 'Elle a usé quoi ? « les », qui remplace « ces chaussures », placé avant : accord au féminin pluriel, usées.'),
-    H('a6-spo-406', 4, T, 'Combien de médailles le nageur a-t-il', 'gagner', 'gagnées', 'pendant sa carrière ?', 'Il a gagné quoi ? « combien de médailles », placé avant le verbe : accord au féminin pluriel, gagnées.'),
+    H('a6-spo-406', 4, T, 'Combien de médailles le nageur a-t-il', 'gagner', 'gagnées', 'pendant sa carrière ?', 'Il a gagné quoi ? « combien de médailles », placées avant le verbe : accord au féminin pluriel, gagnées.'),
     H('a6-spo-407', 4, T, 'Ces exercices, l\'entraîneuse nous les a', 'faire', 'fait', 'répéter dix fois.', '« Fait » suivi d\'un infinitif ne s\'accorde jamais : « les » est ce qu\'on répète, pas ce qu\'on fait.'),
     H('a6-spo-408', 4, T, 'Les photos qu\'a', 'prendre', 'prises', 'le photographe du club sont superbes.', 'Le sujet « le photographe » est placé après le verbe. Il a pris quoi ? « que », les photos, placé avant : prises.'),
     H('a6-spo-409', 4, T, 'Mes skis, je les ai', 'laisser', 'laissés', 'au pied des pistes.', 'J\'ai laissé quoi ? « les », qui remplace « mes skis », placé avant le verbe : accord au masculin pluriel.'),
@@ -190,7 +190,7 @@
     N('a8-spo-306', 3, T, 'La grande course de ski a réuni', '201', 'deux cent un', 'skieurs.', '« Cent » est multiplié par deux, mais il est suivi de « un » : il ne prend pas de s, deux cent un.'),
     N('a8-spo-307', 3, T, 'Le sommet du mont Blanc culmine à plus de', '4 800', 'quatre mille huit cents', 'mètres.', '« Mille » ne prend jamais de s. « Cent », multiplié par huit et à la fin du nombre, prend un s.'),
     N('a8-spo-308', 3, T, 'Pendant cette étape, le cycliste a pédalé', '180', 'cent quatre-vingts', 'kilomètres.', '« Vingt » est multiplié par quatre et termine le nombre : il prend un s. « Cent », seul, n\'en prend pas.'),
-    N('a8-spo-309', 3, T, 'Cet été, la piscine municipale a accueilli', '1 200', 'mille deux cents', 'nageurs.', 'On n\'écrit pas « un » devant « mille ». « Cent », multiplié par deux et à la fin du nombre, prend un s.'),
+    N('a8-spo-309', 3, T, 'Cet été, la piscine municipale a accueilli', '1 200', 'mille deux cents', 'nageurs.', 'On n\'écrit pas « un » devant « mille ». « Cent », multiplié par deux et à la fin du nombre, prend un s.', { variants: ['douze cents', 'douze-cents'] }),
     N('a8-spo-310', 3, T, 'Le club de basket de mon village a été fondé en', '1920', 'mille neuf cent vingt', '.', '« Cent » est suivi de « vingt » : pas de s. « Vingt » n\'est pas multiplié : pas de s non plus.'),
 
     // Palier 4 : saisie, pièges
@@ -200,9 +200,9 @@
     N('a8-spo-404', 4, T, 'Au départ du trail, Lucas porte le dossard numéro', '200', 'deux cent', '.', 'Ici, le nombre indique un rang (le deux-centième dossard) : « cent » ne prend pas de s, même multiplié.'),
     N('a8-spo-405', 4, T, 'Les coureurs de ce trail montent jusqu\'à', '2 280', 'deux mille deux cent quatre-vingts', 'mètres d\'altitude.', '« Mille » ne change pas, « cent » est suivi d\'un nombre : pas de s. « Vingt », multiplié et à la fin, prend un s.'),
     N('a8-spo-406', 4, T, 'Ce champion de tennis a brillé dans les années', '80', 'quatre-vingt', '.', 'Dans « les années quatre-vingt », le nombre désigne un rang, comme « la page quatre-vingt » : vingt ne prend pas de s.'),
-    N('a8-spo-407', 4, T, 'Un semi-marathon fait un peu plus de', '21', 'vingt et un', 'kilomètres.', 'Dans « vingt et un », le petit mot « et » remplace le trait d\'union, et « vingt » ne prend pas de s.'),
+    N('a8-spo-407', 4, T, 'Un semi-marathon fait un peu plus de', '21', 'vingt et un', 'kilomètres.', 'Dans « vingt et un », le petit mot « et » remplace le trait d\'union (depuis 1990, on peut aussi écrire vingt-et-un), et « vingt » ne prend pas de s.'),
     N('a8-spo-408', 4, T, 'Le jour de la grande course, la ville a accueilli', '300 000', 'trois cent mille', 'visiteurs.', '« Cent » est suivi de « mille » : il ne termine pas le nombre, donc pas de s. « Mille » ne change jamais.'),
     N('a8-spo-409', 4, T, 'Pendant les vacances, la patinoire a reçu', '4 080', 'quatre mille quatre-vingts', 'visiteurs.', '« Mille » ne prend jamais de s. « Vingt », multiplié par quatre et à la fin du nombre, prend un s.'),
-    N('a8-spo-410', 4, T, 'En une saison, le club a réussi', '1 280', 'mille deux cent quatre-vingts', 'paniers.', 'Pas de « un » devant « mille ». « Cent » est suivi d\'un nombre : pas de s. « Vingt », multiplié et à la fin, prend un s.')
+    N('a8-spo-410', 4, T, 'En une saison, le club a réussi', '1 280', 'mille deux cent quatre-vingts', 'paniers.', 'Pas de « un » devant « mille ». « Cent » est suivi d\'un nombre : pas de s. « Vingt », multiplié et à la fin, prend un s.', { variants: ['douze cent quatre-vingts', 'douze-cent-quatre-vingts'] })
   ]);
 })();

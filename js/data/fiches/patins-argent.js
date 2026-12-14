@@ -50,9 +50,9 @@ LettresBank.fiche('patins-argent', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appelle la petite sœur de Hans ?', choix: ['Gretel', 'Hilda', 'Katrinka', 'Anna'], ok: 0 },
-    { q: 'Dans quel pays se passe l\'histoire ?', choix: ['la Hollande', 'la Norvège', 'la Suisse', 'le Danemark'], ok: 0 },
-    { q: 'En quoi sont faits les patins de Hans et Gretel au début ?', choix: ['en bois', 'en argent', 'en fer', 'en os'], ok: 0 }
+    { q: 'Quel objet Mère Brinker garde-t-elle en secret, sans savoir d\'où il vient ?', choix: ['une montre en argent', 'un collier de perles', 'une clé de fer', 'un vieux livre'], ok: 0 },
+    { q: 'Jusqu\'à quelle ville Peter et ses amis vont-ils en patins ?', choix: ['La Haye', 'Rotterdam', 'Utrecht', 'Groningue'], ok: 0 },
+    { q: 'Que Hilda demande-t-elle à Hans de lui sculpter ?', choix: ['une chaîne', 'un petit bateau', 'une paire de sabots', 'une cuillère'], ok: 0 }
   ],
   carte: { nom: 'Mary Mapes Dodge', dates: '1831-1905', fait: 'Elle a dirigé pendant plus de trente ans St. Nicholas, une célèbre revue pour enfants où ont écrit Mark Twain et Rudyard Kipling.' }
 });

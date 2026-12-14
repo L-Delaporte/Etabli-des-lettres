@@ -51,9 +51,9 @@ LettresBank.fiche('robin-hood', {
     ]
   },
   quiz: [
-    { q: 'Dans quelle forêt vivent Robin et ses compagnons ?', choix: ['Sherwood', 'Brocéliande', 'la Forêt-Noire', 'Arden'], ok: 0 },
+    { q: 'Quel prix le shérif promet-il au vainqueur du grand concours de tir, pour attirer Robin ?', choix: ['une flèche d\'or', 'une coupe d\'argent', 'un cheval blanc', 'une épée de roi'], ok: 0 },
     { q: 'Où Robin rencontre-t-il Petit Jean pour la première fois ?', choix: ['sur un pont étroit', 'dans une auberge', 'au marché de Nottingham', 'au château du shérif'], ok: 0 },
-    { q: 'Quel est le grand talent de Robin ?', choix: ['le tir à l\'arc', 'la musique', 'l\'équitation', 'la cuisine'], ok: 0 }
+    { q: 'Comment Robin traverse-t-il la rivière, la première fois qu\'il rencontre Frère Tuck ?', choix: ['sur le dos du moine', 'dans une barque', 'sur un tronc d\'arbre', 'sur son cheval'], ok: 0 }
   ],
   carte: { nom: 'Howard Pyle', dates: '1853-1911', fait: 'Il écrivait ses livres et les illustrait lui-même. Après Robin des Bois, il a raconté toute la légende du roi Arthur en quatre volumes.' }
 });

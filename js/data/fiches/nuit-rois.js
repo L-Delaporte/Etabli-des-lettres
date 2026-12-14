@@ -52,8 +52,8 @@ LettresBank.fiche('nuit-rois', {
     ]
   },
   quiz: [
-    { q: 'Quel nom Viola prend-elle quand elle se déguise en garçon ?', choix: ['Césario', 'Curio', 'Valentin', 'Antonio'], ok: 0 },
-    { q: 'Dans quel pays se passe la pièce ?', choix: ['l\'Illyrie', 'l\'Écosse', 'le Danemark', 'l\'Égypte'], ok: 0 },
+    { q: 'Après sa visite, que fait porter Olivia à Césario par Malvolio ?', choix: ['une bague', 'une lettre', 'un mouchoir', 'une fleur'], ok: 0 },
+    { q: 'Comment s\'appelle le frère jumeau de Viola ?', choix: ['Sébastien', 'Antonio', 'Orsino', 'Valentin'], ok: 0 },
     { q: 'De quelle couleur sont les bas que Malvolio met pour plaire à Olivia ?', choix: ['jaunes', 'rouges', 'verts', 'bleus'], ok: 0 }
   ],
   carte: { nom: 'William Shakespeare', dates: '1564-1616', fait: 'Il était père de jumeaux, un garçon et une fille, comme les jumeaux de La Nuit des rois.' }

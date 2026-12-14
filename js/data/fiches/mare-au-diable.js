@@ -50,9 +50,9 @@ LettresBank.fiche('mare-au-diable', {
     ]
   },
   quiz: [
-    { q: 'Quel est le métier de Germain ?', choix: ['laboureur', 'meunier', 'forgeron', 'berger'], ok: 0 },
+    { q: 'Que fait cuire la petite Marie sous la cendre, la nuit près de la mare ?', choix: ['des perdrix', 'des pommes de terre', 'des œufs', 'des poissons'], ok: 0 },
     { q: 'Comment s\'appelle la jument de Germain ?', choix: ['la Grise', 'la Blanche', 'la Brune', 'la Belle'], ok: 0 },
-    { q: 'Quel travail la petite Marie part-elle faire ?', choix: ['bergère', 'servante d\'auberge', 'couturière', 'lavandière'], ok: 0 }
+    { q: 'Quel âge a Germain au début du roman ?', choix: ['vingt-huit ans', 'dix-neuf ans', 'trente-cinq ans', 'quarante-deux ans'], ok: 0 }
   ],
   carte: { nom: 'George Sand', dates: '1804-1876', fait: 'Dans sa maison de Nohant, elle recevait artistes et écrivains, et son fils Maurice y avait installé un théâtre de marionnettes.' }
 });

@@ -1,5 +1,5 @@
 /** Fichier généré par scripts/build_refs_livres.js : ne pas modifier à la main.
- * Exercices et dictées qui évoquent un livre de la librairie (1699 phrases, 76 livres). */
+ * Exercices et dictées qui évoquent un livre de la librairie (1701 phrases, 76 livres). */
 window.LETTRES_REFS_LIVRES = {
 "a1-ave-101":"ile-tresor",
 "a1-ave-207":"tom-sawyer",
@@ -39,6 +39,7 @@ window.LETTRES_REFS_LIVRES = {
 "a10-myt-305":"odyssee",
 "a10-myt-307":"edda",
 "a10-myt-403":"odyssee",
+"a10-myt-405":"edda",
 "a10-myt-407":"edda",
 "a10-myt-409":"legendes-schwab",
 "a10-spo-204":"robin-hood",
@@ -233,6 +234,7 @@ window.LETTRES_REFS_LIVRES = {
 "a9-myt-201":"odyssee",
 "a9-myt-202":"edda",
 "a9-myt-210":"metamorphoses",
+"a9-myt-305":"edda",
 "a9-myt-307":"metamorphoses",
 "a9-myt-310":"edda",
 "a9-myt-401":"legendes-schwab",
@@ -489,6 +491,7 @@ window.LETTRES_REFS_LIVRES = {
 "c9-mys-204":"sherlock-holmes",
 "c9-myt-101":"heros-kingsley",
 "c9-myt-103":"odyssee",
+"c9-myt-105":"legendes-schwab",
 "c9-myt-201":"argonautiques",
 "c9-myt-207":"edda",
 "c9-myt-209":"argonautiques",
@@ -608,7 +611,6 @@ window.LETTRES_REFS_LIVRES = {
 "g12-myt-404":"odyssee",
 "g12-myt-406":"odyssee",
 "g12-myt-408":"argonautiques",
-"g12-oce-103":"fille-de-la-mer",
 "g12-spo-103":"cyrano",
 "g12-voy-103":"rayon-vert",
 "g2-his-202":"fables",

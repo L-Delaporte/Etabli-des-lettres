@@ -50,8 +50,8 @@ LettresBank.fiche('fables-florian', {
     ]
   },
   quiz: [
-    { q: 'Dans Le Grillon, quel insecte le grillon admire-t-il ?', choix: ['un papillon', 'une abeille', 'une fourmi', 'une libellule'], ok: 0 },
-    { q: 'Quel animal veut montrer la lanterne magique ?', choix: ['le singe', 'le renard', 'le chat', 'le perroquet'], ok: 0 },
+    { q: 'Dans Le Danseur de corde et le Balancier, que fait le danseur pour paraître plus habile ?', choix: ['il jette son balancier', 'il ferme les yeux', 'il danse sur un pied', 'il marche à reculons'], ok: 0 },
+    { q: 'Qu\'a oublié le singe qui montre la lanterne magique à ses amis ?', choix: ['d\'allumer sa lanterne', 'de fermer les volets', 'de peindre ses images', 'd\'inviter le public'], ok: 0 },
     { q: 'Avec quel oiseau le lapin est-il ami ?', choix: ['une sarcelle', 'une pie', 'un corbeau', 'une cigogne'], ok: 0 }
   ],
   carte: { nom: 'Jean-Pierre Claris de Florian', dates: '1755-1794', fait: 'Enfant, il a été reçu par Voltaire, qui le surnommait « Florianet ». Il est entré à l\'Académie française à 33 ans.' }

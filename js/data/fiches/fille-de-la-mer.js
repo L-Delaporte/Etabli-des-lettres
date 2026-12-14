@@ -7,7 +7,7 @@ LettresBank.fiche('fille-de-la-mer', {
     'En 1999, elle est la première Portugaise à recevoir le prix Camões, la plus haute récompense de la littérature en langue portugaise.'
   ],
   avant: {
-    resume: 'Un garçon vit dans une maison blanche, sur les dunes, face à la mer. Un jour, en explorant les rochers, il fait une rencontre incroyable : une toute petite fille qui vit dans l\'océan, avec un poulpe, un crabe et un poisson pour amis.',
+    resume: 'Un garçon vit dans une maison blanche, tout près de la plage. Un jour, en explorant les rochers, il fait une rencontre incroyable : une petite fille qui vit dans l\'océan, avec trois drôles d\'amis.',
     conseils: [
       'C\'est un conte très court : lis-le d\'une traite, ou en deux fois, au calme.',
       'L\'autrice est poétesse : prends le temps de savourer les descriptions de la mer, des couleurs et des lumières.',

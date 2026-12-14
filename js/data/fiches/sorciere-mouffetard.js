@@ -48,9 +48,9 @@ LettresBank.fiche('sorciere-mouffetard', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appelle la petite fille du premier conte ?', choix: ['Nadia', 'Marinette', 'Zazie', 'Lucie'], ok: 0 },
+    { q: 'Que la vieille dame demande-t-elle à Nadia de lui apporter de l\'épicerie ?', choix: ['une boîte de sauce tomate', 'un pot de confiture', 'un paquet de sucre', 'une bouteille de lait'], ok: 0 },
     { q: 'Quel est le métier de Papa Saïd ?', choix: ['épicier', 'boulanger', 'facteur', 'cordonnier'], ok: 0 },
-    { q: 'Dans quelle ville se trouvent la rue Broca et la rue Mouffetard ?', choix: ['Paris', 'Marseille', 'Lyon', 'Bordeaux'], ok: 0 }
+    { q: 'Dans quel journal la sorcière trouve-t-elle sa recette ?', choix: ['le Journal des Sorcières', 'la Gazette des Fées', 'le Petit Parisien', 'l\'Écho de la rue Broca'], ok: 0 }
   ],
   carte: { nom: 'Pierre Gripari', dates: '1925-1990', fait: 'Il inventait ses contes avec les enfants de la rue Broca : il les leur racontait, et eux proposaient des idées.' }
 });

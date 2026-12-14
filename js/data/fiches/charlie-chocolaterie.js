@@ -49,9 +49,9 @@ LettresBank.fiche('charlie-chocolaterie', {
     ]
   },
   quiz: [
-    { q: 'Combien de tickets d\'or Willy Wonka a-t-il cachés ?', choix: ['cinq', 'trois', 'sept', 'dix'], ok: 0 },
+    { q: 'Quel enfant trouve le tout premier ticket d\'or ?', choix: ['Augustus Gloop', 'Veruca Salt', 'Violet Beauregarde', 'Mike Teavee'], ok: 0 },
     { q: 'Qui accompagne Charlie pendant la visite de la chocolaterie ?', choix: ['grand-papa Joe', 'sa mère', 'son père', 'grand-maman Joséphine'], ok: 0 },
-    { q: 'Quel est le nom de famille de Charlie ?', choix: ['Bucket', 'Wonka', 'Gloop', 'Salt'], ok: 0 }
+    { q: 'Dans la salle des noix, quels animaux trient les noix ?', choix: ['des écureuils', 'des singes', 'des souris', 'des perroquets'], ok: 0 }
   ],
   carte: { nom: 'Roald Dahl', dates: '1916-1990', fait: 'Avant d\'écrire pour les enfants, il a été pilote dans l\'aviation britannique pendant la Seconde Guerre mondiale.' }
 });

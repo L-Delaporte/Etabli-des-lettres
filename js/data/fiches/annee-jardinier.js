@@ -9,6 +9,7 @@ LettresBank.fiche('annee-jardinier', {
   avant: {
     resume: 'Le jardinage, un loisir tranquille ? Pas du tout ! De janvier à décembre, Karel Čapek suit un jardinier amateur qui surveille le ciel, lutte avec son tuyau d\'arrosage et rêve déjà de la saison suivante. Chaque mois apporte ses joies et ses petites catastrophes.',
     conseils: [
+      'Le texte tchèque de Karel Čapek est libre de droits, mais on le lit en français dans une traduction qui peut être encore protégée : cherche-le en bibliothèque.',
       'Lis un chapitre par mois, au bon moment de l\'année, ou tout le livre en quelques soirées : les deux marchent très bien.',
       'Ne te laisse pas arrêter par les noms de plantes. Tu peux les survoler sans rien perdre de l\'humour.',
       'Pas besoin d\'avoir un jardin : remplace les plantes par ta propre passion, et tu te reconnaîtras sûrement.',
@@ -49,7 +50,7 @@ LettresBank.fiche('annee-jardinier', {
   },
   quiz: [
     { q: 'Qui a dessiné les illustrations du livre ?', choix: ['Josef, le frère de l\'auteur', 'un voisin de l\'auteur', 'la mère de l\'auteur', 'un jardinier de Prague'], ok: 0 },
-    { q: 'Au début du livre, quel objet du jardin se montre impossible à maîtriser ?', choix: ['le tuyau d\'arrosage', 'la brouette', 'l\'échelle', 'le râteau'], ok: 0 },
+    { q: 'Selon l\'auteur, que voit-on surtout d\'un jardinier au travail ?', choix: ['son derrière', 'son chapeau', 'ses mains', 'ses bottes'], ok: 0 },
     { q: 'Que fait le jardinier au mois d\'août ?', choix: ['il part en vacances', 'il vend son jardin', 'il plante un sapin', 'il construit une serre'], ok: 0 }
   ],
   carte: { nom: 'Karel Čapek', dates: '1890-1938', fait: 'De tous ses loisirs, le jardinage est celui qu\'il a gardé jusqu\'à la fin de sa vie, dans sa maison de Prague.' }

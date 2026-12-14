@@ -52,7 +52,7 @@ LettresBank.fiche('capitaine-fracasse', {
   },
   quiz: [
     { q: 'Comment s\'appelle le vieux serviteur de Sigognac ?', choix: ['Pierre', 'Blazius', 'Scapin', 'Léandre'], ok: 0 },
-    { q: 'Dans quelle région se trouve le château de Sigognac ?', choix: ['les Landes', 'la Bretagne', 'l\'Alsace', 'la Normandie'], ok: 0 },
+    { q: 'Comment s\'appelle le vieux cheval de Sigognac ?', choix: ['Bayard', 'Tonnerre', 'Fanfaron', 'Pégase'], ok: 0 },
     { q: 'Qui est Béelzébuth, au château de Sigognac ?', choix: ['un vieux chat noir', 'un cheval de guerre', 'un comédien', 'un voisin jaloux'], ok: 0 }
   ],
   carte: { nom: 'Théophile Gautier', dates: '1811-1872', fait: 'Avant d\'être écrivain, il voulait être peintre : dans ses livres, il décrit les couleurs, les tissus et les lumières comme sur une toile.' }

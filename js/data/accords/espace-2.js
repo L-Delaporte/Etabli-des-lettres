@@ -79,7 +79,7 @@
     H('a6-esp-207', 2, T, 'Pendant les vacances, elles ont', 'voir', 'vu', 'une éclipse de Soleil.', 'Elles ont vu quoi ? « une éclipse », placée après le verbe : avec « avoir », le participe reste « vu ».'),
     H('a6-esp-208', 2, T, 'Les fusées ont', 'transporter', 'transporté', 'des vivres jusqu\'à la station.', 'Elles ont transporté quoi ? « des vivres », placés après le verbe : avec « avoir », le participe ne change pas.'),
     H('a6-esp-209', 2, T, 'Ma grand-mère a', 'lire', 'lu', 'un livre passionnant : De la Terre à la Lune.', 'Elle a lu quoi ? « un livre », placé après le verbe : avec « avoir », on n\'accorde pas avec le sujet, on écrit « lu ».'),
-    H('a6-esp-210', 2, T, 'La sonde New Horizons a', 'mettre', 'mis', 'plus de neuf ans pour atteindre Pluton.', 'La sonde a mis quoi ? « plus de neuf ans », placé après le verbe : avec « avoir », le participe reste « mis ».'),
+    H('a6-esp-210', 2, T, 'La sonde New Horizons a', 'mettre', 'mis', 'plus de neuf ans pour atteindre Pluton.', 'La sonde a mis quoi ? « plus de neuf ans », placés après le verbe : avec « avoir », le participe reste « mis ».'),
 
     // Palier 3 : saisie, la réponse à « quoi ? » est placée avant (que, la, l', les) : accord
     H('a6-esp-301', 3, T, 'Les étoiles que nous avons', 'observer', 'observées', 'brillaient très fort.', 'Nous avons observé quoi ? « que », c\'est-à-dire « les étoiles », placé avant : accord au féminin pluriel.'),
@@ -100,10 +100,10 @@
     H('a6-esp-404', 4, T, 'Cette nébuleuse colorée, le télescope spatial l\'a', 'photographier', 'photographiée', 'en grand détail.', 'Le télescope a photographié quoi ? « l\' », qui remplace « cette nébuleuse », placé avant : accord au féminin.'),
     H('a6-esp-405', 4, T, 'Les combinaisons, les astronautes les ont', 'mettre', 'mises', 'avant la sortie dans l\'espace.', 'Ils ont mis quoi ? « les », qui remplace « les combinaisons », placé avant : mis devient « mises ».'),
     H('a6-esp-406', 4, T, 'La lunette que Papi m\'a', 'offrir', 'offerte', 'grossit cinquante fois.', 'Papi a offert quoi ? « que », c\'est-à-dire « la lunette » (« m\' » veut dire « à moi ») : offert devient « offerte ».'),
-    H('a6-esp-407', 4, T, 'Les astronomes annoncent que la sonde a', 'photographier', 'photographié', 'deux petites lunes inconnues.', 'Piège : ce « que » ne remplace aucun nom, il annonce la nouvelle. La sonde a photographié quoi ? « deux petites lunes », placé après : pas d\'accord.'),
+    H('a6-esp-407', 4, T, 'Les astronomes annoncent que la sonde a', 'photographier', 'photographié', 'deux petites lunes inconnues.', 'Piège : ce « que » ne remplace aucun nom, il annonce la nouvelle. La sonde a photographié quoi ? « deux petites lunes », placées après : pas d\'accord.'),
     H('a6-esp-408', 4, T, 'Ces images de Saturne, qui les a', 'prendre', 'prises', '?', 'On a pris quoi ? « les », qui remplace « ces images », placé avant le verbe : pris devient « prises ».'),
     H('a6-esp-409', 4, T, 'La maquette du système solaire que mes frères ont', 'fabriquer', 'fabriquée', 'tourne toute seule.', '« Que » remplace « la maquette », pas « le système solaire » : accord au féminin singulier, fabriquée.'),
-    H('a6-esp-410', 4, T, 'Avant le départ, la directrice de la mission leur a', 'souhaiter', 'souhaité', 'bonne chance.', 'Piège : « leur » veut dire « à eux » et répond à « à qui ? », pas à « quoi ? ». Elle a souhaité quoi ? « bonne chance », placé après : pas d\'accord.')
+    H('a6-esp-410', 4, T, 'Avant le départ, la directrice de la mission leur a', 'souhaiter', 'souhaité', 'bonne chance.', 'Piège : « leur » veut dire « à eux » et répond à « à qui ? », pas à « quoi ? ». Elle a souhaité quoi ? « bonne chance », placée après : pas d\'accord.')
   ]);
 
   LettresBank.add('acc-7', [
@@ -167,13 +167,13 @@
     N('a8-esp-107', 1, T, 'Une journée sur Mars dure environ', '24', 'vingt-quatre', 'heures et quarante minutes.', 'On met un trait d\'union entre les nombres plus petits que cent, et « vingt » n\'est pas multiplié : vingt-quatre.', ['vingt quatre', 'vingts-quatre', 'vint-quatre']),
     N('a8-esp-108', 1, T, 'Ce satellite fait le tour de la Terre en', '90', 'quatre-vingt-dix', 'minutes environ.', '« Vingt » est suivi de « dix » : il ne termine pas le nombre et ne prend donc pas de s, quatre-vingt-dix.', ['quatre-vingts-dix', 'quatre-vingt-dixs', 'quatres-vingt-dix']),
     N('a8-esp-109', 1, T, 'Le planétarium de notre ville peut accueillir', '300', 'trois cents', 'visiteurs.', '« Cent » est multiplié par trois et termine le nombre : il prend un s, trois cents.', ['trois cent', 'troi cents', 'trois cens']),
-    N('a8-esp-110', 1, T, 'Notre classe a lâché', '21', 'vingt et un', 'petits ballons pour la fête de l\'espace.', 'Dans « vingt et un », le petit mot « et » remplace le trait d\'union, et « vingt » n\'est pas multiplié : pas de s.', ['vingts et un', 'vint et un', 'vingts-et-un']),
+    N('a8-esp-110', 1, T, 'Notre classe a lâché', '21', 'vingt et un', 'petits ballons pour la fête de l\'espace.', 'Dans « vingt et un », le petit mot « et » remplace le trait d\'union (depuis 1990, on peut aussi écrire vingt-et-un), et « vingt » n\'est pas multiplié : pas de s.', ['vingts et un', 'vint et un', 'vingts-et-un']),
 
     // Palier 2 : saisie, nombres courants avec vingt, cent et mille
     N('a8-esp-201', 2, T, 'Les astronautes restent environ', '180', 'cent quatre-vingts', 'jours dans la station.', '« Vingt » est multiplié par quatre et termine le nombre : il prend un s. « Cent », seul, n\'en prend pas.'),
     N('a8-esp-202', 2, T, 'Les premiers pas sur la Lune ont lieu en', '1969', 'mille neuf cent soixante-neuf', '.', '« Mille » ne change jamais, et « cent » est suivi de « soixante-neuf » : pas de s, mille neuf cent soixante-neuf.'),
     N('a8-esp-203', 2, T, 'La Lune met environ', '27', 'vingt-sept', 'jours pour faire le tour de la Terre.', 'Entre les nombres plus petits que cent, on met un trait d\'union : vingt-sept, sans s à « vingt ».'),
-    N('a8-esp-204', 2, T, 'Saturne possède plus de', '250', 'deux cent cinquante', 'lunes connues.', '« Cent » est multiplié par deux, mais il est suivi de « cinquante » : il ne prend pas de s.'),
+    N('a8-esp-204', 2, T, 'Saturne a des centaines de lunes ; sur notre affiche, nous en avons dessiné', '250', 'deux cent cinquante', '.', '« Cent » est multiplié par deux, mais il est suivi de « cinquante » : il ne prend pas de s.'),
     N('a8-esp-205', 2, T, 'Mon livre sur les planètes a', '300', 'trois cents', 'pages et beaucoup de photos.', '« Cent » est multiplié par trois et termine le nombre : il prend un s, trois cents.'),
     N('a8-esp-206', 2, T, 'À la surface de Vénus, la température dépasse', '460', 'quatre cent soixante', 'degrés.', '« Cent » est multiplié par quatre, mais il est suivi de « soixante » : il ne prend pas de s.'),
     N('a8-esp-207', 2, T, 'Chaque été, le centre spatial reçoit', '5 000', 'cinq mille', 'visiteurs curieux.', '« Mille » ne prend jamais de s, même quand il est multiplié par cinq : on écrit « cinq mille ».'),
@@ -191,7 +191,7 @@
     N('a8-esp-307', 3, T, 'Un jour sur Vénus dure', '243', 'deux cent quarante-trois', 'jours terrestres.', '« Cent » est suivi de « quarante-trois » : pas de s. Un trait d\'union relie « quarante » et « trois ».'),
     N('a8-esp-308', 3, T, 'Le diamètre de la Lune mesure environ', '3 500', 'trois mille cinq cents', 'kilomètres.', '« Mille » ne prend jamais de s. « Cent », multiplié par cinq, termine le nombre : il prend un s.'),
     N('a8-esp-309', 3, T, 'L\'astronome Clyde Tombaugh découvre Pluton en', '1930', 'mille neuf cent trente', '.', '« Mille » reste invariable, et « cent » est suivi de « trente » : il ne prend pas de s.'),
-    N('a8-esp-310', 3, T, 'La fusée transporte', '1 200', 'mille deux cents', 'litres d\'eau pour la station.', 'On n\'écrit pas « un » devant « mille ». « Cent », multiplié par deux, termine le nombre : deux cents.'),
+    N('a8-esp-310', 3, T, 'La fusée transporte', '1 200', 'mille deux cents', 'litres d\'eau pour la station.', 'On n\'écrit pas « un » devant « mille ». « Cent », multiplié par deux, termine le nombre : deux cents.', { variants: ['douze cents', 'douze-cents'] }),
 
     // Palier 4 : saisie, pièges (vingt et cent devant mille, et un, soixante et onze)
     N('a8-esp-401', 4, T, 'La Lune se trouve à environ', '384 000', 'trois cent quatre-vingt-quatre mille', 'kilomètres de la Terre.', '« Cent » et « vingt » sont suivis d\'autres nombres : pas de s. « Mille » ne prend jamais de s.'),
@@ -200,7 +200,7 @@
     N('a8-esp-404', 4, T, 'Le satellite prend', '80 000', 'quatre-vingt mille', 'photos de la Terre chaque année.', 'Piège : devant « mille », « vingt » ne termine pas le nombre. Il ne prend donc pas de s, quatre-vingt mille.'),
     N('a8-esp-405', 4, T, 'Le diamètre de Jupiter atteint environ', '140 000', 'cent quarante mille', 'kilomètres.', 'On n\'écrit pas « un » devant « cent », « cent » est suivi d\'un nombre, et « mille » est invariable.'),
     N('a8-esp-406', 4, T, 'Pour voir les comètes, ouvre ton livre à la page', '280', 'deux cent quatre-vingt', '.', 'Piège : ici le nombre donne un rang, la deux cent quatre-vingtième page. « Cent » et « vingt » ne prennent alors pas de s.'),
-    N('a8-esp-407', 4, T, 'Cette étoile se trouve à', '71', 'soixante et onze', 'années-lumière de nous.', 'Comme « vingt et un », on écrit « soixante et onze » avec « et », sans trait d\'union.'),
+    N('a8-esp-407', 4, T, 'Cette étoile se trouve à', '71', 'soixante et onze', 'années-lumière de nous.', 'Comme « vingt et un », on écrit « soixante et onze » avec « et », sans trait d\'union. Depuis 1990, on peut aussi écrire soixante-et-onze.'),
     N('a8-esp-408', 4, T, 'Les ingénieurs vérifient', '21 600', 'vingt et un mille six cents', 'pièces de la sonde.', '« Vingt et un » s\'écrit avec « et », « mille » ne prend jamais de s, et « cent », multiplié par six et à la fin, prend un s.'),
     N('a8-esp-409', 4, T, 'Le vieux télescope de l\'observatoire fête cette année ses', '91', 'quatre-vingt-onze', 'ans.', 'Piège : on dit « soixante et onze », mais « quatre-vingt-onze », sans « et ». « Vingt » est suivi de « onze » : pas de s.'),
     N('a8-esp-410', 4, T, 'Le télescope spatial Hubble part en orbite en', '1990', 'mille neuf cent quatre-vingt-dix', '.', '« Cent » et « vingt » sont suivis d\'autres nombres : aucun des deux ne prend de s. « Mille » reste invariable.')

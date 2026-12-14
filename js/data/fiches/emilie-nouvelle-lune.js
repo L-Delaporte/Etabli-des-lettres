@@ -50,8 +50,8 @@ LettresBank.fiche('emilie-nouvelle-lune', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appelle la ferme où vit Émilie ?', choix: ['la Nouvelle Lune', 'les Pignons verts', 'la Pleine Lune', 'les Trois Chênes'], ok: 0 },
-    { q: 'Que rêve de devenir Émilie ?', choix: ['écrivain', 'institutrice', 'peintre', 'musicienne'], ok: 0 },
+    { q: 'Comment les Murray décident-ils lequel d\'entre eux va recueillir Émilie ?', choix: ['en tirant au sort', 'en votant à main levée', 'en laissant Émilie choisir', 'en demandant au pasteur'], ok: 0 },
+    { q: 'Quel est le métier du père d\'Ilse, la camarade d\'Émilie ?', choix: ['médecin', 'pasteur', 'instituteur', 'forgeron'], ok: 0 },
     { q: 'Sur quelle île se passe le roman ?', choix: ['l\'Île-du-Prince-Édouard', 'Terre-Neuve', 'l\'île de Vancouver', 'l\'île d\'Anticosti'], ok: 0 }
   ],
   carte: { nom: 'Lucy Maud Montgomery', dates: '1874-1942', fait: 'Elle a grandi à Cavendish, sur l\'Île-du-Prince-Édouard, l\'île où se passent ses romans les plus célèbres, Anne et Émilie.' }

@@ -51,7 +51,7 @@ LettresBank.fiche('zadig', {
     ]
   },
   quiz: [
-    { q: 'Dans quelle ville vit Zadig au début du livre ?', choix: ['Babylone', 'Bagdad', 'Memphis', 'Athènes'], ok: 0 },
+    { q: 'Comment Zadig règle-t-il la querelle sur le pied avec lequel entrer au temple ?', choix: ['il y entre à pieds joints', 'il y entre à reculons', 'il y entre à cloche-pied', 'il y entre pieds nus'], ok: 0 },
     { q: 'Quels animaux Zadig décrit-il sans les avoir jamais vus ?', choix: ['la chienne de la reine et le cheval du roi', 'le chat du mage et l\'âne du marchand', 'le chameau du roi et le chien du ministre', 'l\'oiseau de la reine et le bœuf du roi'], ok: 0 },
     { q: 'Quel est le sous-titre du livre ?', choix: ['ou la Destinée', 'ou l\'Optimisme', 'ou le Hasard', 'ou la Sagesse'], ok: 0 }
   ],

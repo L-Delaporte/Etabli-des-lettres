@@ -50,9 +50,9 @@ LettresBank.fiche('magicien-oz', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appelle le chien de Dorothée ?', choix: ['Toto', 'Rocky', 'Milou', 'Médor'], ok: 0 },
-    { q: 'Dans quel État américain vit Dorothée au début du livre ?', choix: ['le Kansas', 'le Texas', 'la Floride', 'l\'Alaska'], ok: 0 },
-    { q: 'Que voudrait obtenir l\'Épouvantail ?', choix: ['une cervelle', 'un cœur', 'du courage', 'une maison'], ok: 0 }
+    { q: 'Dans le livre, en quoi sont les souliers magiques de Dorothée ?', choix: ['en argent', 'en rubis', 'en or', 'en verre'], ok: 0 },
+    { q: 'Que doit porter chaque visiteur de la Cité d\'émeraude ?', choix: ['des lunettes vertes', 'un chapeau pointu', 'des gants blancs', 'une cape dorée'], ok: 0 },
+    { q: 'Qui sort le Lion du champ de fleurs où il s\'est endormi ?', choix: ['des milliers de souris', 'des singes ailés', 'un grand aigle', 'les gardes de la cité'], ok: 0 }
   ],
   carte: { nom: 'L. Frank Baum', dates: '1856-1919', fait: 'Après le succès du Magicien d\'Oz, il a écrit encore treize livres sur ce pays, pour répondre aux lettres de ses jeunes lecteurs.' }
 });

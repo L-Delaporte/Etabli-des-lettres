@@ -94,7 +94,7 @@
     G('u6-voy-310', 3, T, 'Au loin, la silhouette', 'élé…ante', 'élégante', 'd\'un voilier glisse sur la mer calme.', 'Devant le a, le g est dur : élégante. N\'ajoute pas de e, qui ferait entendre « éléjante ».'),
 
     // Palier 4 : pièges
-    G('u6-voy-401', 4, T, 'Nous marchons avec un guide sur un', '…lacier', 'glacier', 'des Alpes.', 'Piège ! Devant une consonne comme le l, le g est toujours dur : un glacier. Le u ne sert à rien ici.'),
+    G('u6-voy-401', 4, T, 'Nous marchons avec un guide sur un', '…lacier', 'glacier', 'des Alpes.', 'Piège ! Devant le l, le g est toujours dur : un glacier. Le u ne sert à rien ici.'),
     G('u6-voy-402', 4, T, 'En Grèce, je mange une', 'fi…e', 'figue', 'bien sucrée.', 'Piège ! On n\'entend pas le u, mais il est indispensable : sans lui, on lirait « fije ».'),
     G('u6-voy-403', 4, T, 'Ma grand-mère', 'voya…ait', 'voyageait', 'souvent en bateau.', 'Piège ! Devant le a, on glisse un e pour garder le son « j » du verbe voyager : elle voyageait.'),
     G('u6-voy-404', 4, T, 'Sur la terrasse, je bois une', 'oran…ade', 'orangeade', 'bien froide.', 'Piège ! Devant le a, le g serait dur. On garde le e d\'orange pour entendre « j » : une orangeade.'),
@@ -160,7 +160,7 @@
     // Palier 1 : QCM, -tion, -ssion ou -sion
     N('u8-voy-101', 1, T, 'Quelle est la', 'destina…', 'destination', 'de ce train rouge ?', '-tion est la fin la plus fréquente : destination. Le t s\'y prononce « s », comme dans natation.', ['destinassion', 'destinasion', 'destinacion']),
     N('u8-voy-102', 1, T, 'Papa a fait la', 'réserva…', 'réservation', 'de l\'hôtel sur internet.', 'Pense au verbe « réserver » : on dit réservation, avec la fin -tion, la plus fréquente.', ['réservassion', 'réservasion', 'réservacion']),
-    N('u8-voy-103', 1, T, 'Demain, nous partons en', 'excur…', 'excursion', 'en bateau.', 'Après le r, on trouve -sion : une excursion. C\'est l\'exemple de la carte, à retenir.', ['excurtion', 'excurssion', 'excurcion']),
+    N('u8-voy-103', 1, T, 'Demain, nous partons en', 'excur…', 'excursion', 'en bateau.', 'Ici, après le r, on trouve -sion : une excursion. C\'est l\'exemple de la carte, à retenir.', ['excurtion', 'excurssion', 'excurcion']),
     N('u8-voy-104', 1, T, 'Le capitaine nous donne la', 'permi…', 'permission', 'de visiter sa cabine.', 'Le verbe est « permettre » : avec les verbes en -mettre, on écrit -ssion : permission.', ['permition', 'permision', 'permicion']),
     N('u8-voy-105', 1, T, 'Nous attendons le métro à la', 'sta…', 'station', 'Opéra.', '-tion est la fin la plus courante : la station. Le t s\'y prononce « s », comme dans récréation.', ['stassion', 'stasion', 'stacion']),
     N('u8-voy-106', 1, T, 'Dans notre chambre d\'hôtel, il y a une', 'télévi…', 'télévision', '.', 'On entend « zion » : c\'est -sion avec un seul s. C\'est l\'exemple de la carte.', ['télévition', 'télévission', 'télévizion']),
@@ -184,7 +184,7 @@
     // Palier 3 : saisie, mots plus longs
     N('u8-voy-301', 3, T, 'Il y a beaucoup de', 'circula…', 'circulation', 'sur la route des vacances.', 'Pense au verbe « circuler » : on dit circulation, avec la fin -tion, la plus fréquente.'),
     N('u8-voy-302', 3, T, 'Dans le train, j\'ai une longue', 'discu…', 'discussion', 'avec ma voisine.', 'Discussion est un nom courant en -ssion. Pense au verbe « discuter » pour le sens, mais retiens ss.'),
-    N('u8-voy-303', 3, T, 'Au cinéma de Londres, le film passe en', 'ver…', 'version', 'anglaise.', 'Après le r, on trouve -sion : une version. C\'est un exemple de la carte, à retenir.'),
+    N('u8-voy-303', 3, T, 'Au cinéma de Londres, le film passe en', 'ver…', 'version', 'anglaise.', 'Ici, après le r, on trouve -sion : une version. C\'est un exemple de la carte, à retenir.'),
     N('u8-voy-304', 3, T, 'Le capitaine du voilier utilise une carte de', 'naviga…', 'navigation', '.', 'Pense au verbe « naviguer » : on dit navigation, avec la fin -tion, la plus fréquente.'),
     N('u8-voy-305', 3, T, 'Pour la longue randonnée dans les Pyrénées, chacun emporte des', 'provi…', 'provisions', 'd\'eau et de fruits secs.', 'On entend « zion » : c\'est -sion avec un seul s, au pluriel ici : des provisions, comme une occasion.'),
     N('u8-voy-306', 3, T, 'Ce séjour au soleil est un vrai moment d\'', 'éva…', 'évasion', '.', 'On entend « zion » : c\'est -sion avec un seul s, comme dans occasion.'),
@@ -196,13 +196,13 @@
     // Palier 4 : pièges
     N('u8-voy-401', 4, T, 'Nous dormons dans une', 'pen…', 'pension', 'tenue par une famille grecque.', 'Piège ! On entend « sion » après le n : c\'est -sion avec un seul s, une pension. À retenir.'),
     N('u8-voy-402', 4, T, '« Bon voyage ! » est une', 'expre…', 'expression', 'très utilisée.', 'Piège ! On pense à -tion, mais c\'est un nom en -ssion. Pense à « expressif », qui garde déjà ss.'),
-    N('u8-voy-403', 4, T, 'Une semaine à Londres, c\'est une vraie', 'immer…', 'immersion', 'dans l\'anglais.', 'Piège ! Après le r, on trouve -sion avec un seul s : une immersion, comme une excursion.'),
+    N('u8-voy-403', 4, T, 'Une semaine à Londres, c\'est une vraie', 'immer…', 'immersion', 'dans l\'anglais.', 'Piège ! Ici, après le r, on trouve -sion avec un seul s : une immersion, comme une excursion.'),
     N('u8-voy-404', 4, T, 'Au restaurant, on nous sert une grosse', 'por…', 'portion', 'de frites.', 'Piège ! Après le r, on trouve parfois -sion (version), mais ici c\'est -tion : une portion.'),
     N('u8-voy-405', 4, T, 'Au Sénégal, un groupe joue des', 'percu…', 'percussions', 'sur la plage.', 'Piège ! C\'est un nom en -ssion, au pluriel : des percussions. Pense au verbe « percuter » pour le sens.'),
     N('u8-voy-406', 4, T, 'En', 'conclu…', 'conclusion', ', ce voyage était parfait !', 'Piège ! On entend « zion » : c\'est -sion avec un seul s. Pense au verbe « conclure », sans t.'),
     N('u8-voy-407', 4, T, 'À cause des turbulences, le pilote annonce une courte', 'interrup…', 'interruption', 'du service à bord.', 'Piège ! Le verbe « interrompre » n\'a pas de t, et pourtant on écrit -tion : après le p, c\'est toujours -ption.'),
     N('u8-voy-408', 4, T, 'L\'', 'ascen…', 'ascension', 'du mont Blanc demande souvent deux jours.', 'Piège ! Après le n, c\'est -sion avec un seul s : une ascension. C\'est un mot à retenir, comme pension.'),
-    N('u8-voy-409', 4, T, 'Au bureau de change de l\'aéroport, la', 'conver…', 'conversion', 'de nos euros en dollars est rapide.', 'Piège ! Le verbe « convertir » a un t, mais après le r on écrit -sion : une conversion, comme une version.'),
+    N('u8-voy-409', 4, T, 'Au bureau de change de l\'aéroport, la', 'conver…', 'conversion', 'de nos euros en dollars est rapide.', 'Piège ! Malgré le t de « convertir », on écrit -sion : une conversion, comme une version. C\'est un mot à retenir.'),
     N('u8-voy-410', 4, T, 'Au Japon, enlever ses souliers à l\'entrée est une', 'tradi…', 'tradition', '.', 'Piège ! Ce n\'est pas -ssion : c\'est -tion. Pense à « traditionnel », qui garde le t.')
   ]);
 })();

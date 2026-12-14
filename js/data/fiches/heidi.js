@@ -48,7 +48,7 @@ LettresBank.fiche('heidi', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appelle la tante qui conduit Heidi chez son grand-père ?', choix: ['Dete', 'Clara', 'Brigitte', 'Barbel'], ok: 0 },
+    { q: 'À Francfort, que met Heidi de côté pour la grand-mère de Peter ?', choix: ['des petits pains blancs', 'des pommes rouges', 'des morceaux de sucre', 'des bougies neuves'], ok: 0 },
     { q: 'Que fait Peter chaque jour ?', choix: ['il garde les chèvres', 'il va à l\'école en ville', 'il coupe du bois', 'il fabrique des fromages'], ok: 0 },
     { q: 'Où Heidi dort-elle chez son grand-père ?', choix: ['dans le foin, sous le toit', 'dans un grand lit à rideaux', 'près du poêle de la cuisine', 'dans l\'étable des chèvres'], ok: 0 }
   ],

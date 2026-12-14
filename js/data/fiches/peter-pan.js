@@ -50,8 +50,8 @@ LettresBank.fiche('peter-pan', {
     ]
   },
   quiz: [
-    { q: 'Que perd Peter Pan dans la maison des Darling ?', choix: ['son ombre', 'son chapeau', 'sa flûte', 'son épée'], ok: 0 },
-    { q: 'Qui veille sur les enfants Darling dans leur chambre ?', choix: ['une chienne, Nana', 'une gouvernante', 'leur grand-mère', 'un chat'], ok: 0 },
+    { q: 'Pour faire une blague, que verse M. Darling dans la gamelle de Nana ?', choix: ['son médicament', 'du vinaigre', 'de l\'encre', 'du café'], ok: 0 },
+    { q: 'Que construisent les enfants perdus pour Wendy au Pays imaginaire ?', choix: ['une petite maison', 'un radeau', 'une tour de guet', 'un igloo'], ok: 0 },
     { q: 'Comment s\'appelle la petite fée amie de Peter ?', choix: ['Clochette', 'Wendy', 'Mirabelle', 'Mélusine'], ok: 0 }
   ],
   carte: { nom: 'James Matthew Barrie', dates: '1860-1937', fait: 'Il a offert les droits de Peter Pan à un grand hôpital pour enfants de Londres, en 1929.' }

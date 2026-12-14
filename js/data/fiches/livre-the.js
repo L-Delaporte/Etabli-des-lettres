@@ -52,7 +52,7 @@ LettresBank.fiche('livre-the', {
   quiz: [
     { q: 'Dans quelle langue Okakura a-t-il écrit Le Livre du thé ?', choix: ['en anglais', 'en japonais', 'en chinois', 'en français'], ok: 0 },
     { q: 'À quel art Okakura consacre-t-il tout un chapitre, en plus du thé ?', choix: ['l\'art des fleurs', 'le tir à l\'arc', 'la calligraphie', 'la cuisine'], ok: 0 },
-    { q: 'Quelle pensée chinoise, venue de Lao-tseu, Okakura présente-t-il ?', choix: ['le taoïsme', 'le confucianisme', 'le stoïcisme', 'le légisme'], ok: 0 }
+    { q: 'Que fait Rikyū quand son fils a fini de balayer parfaitement l\'allée du jardin ?', choix: ['il secoue un arbre pour semer des feuilles', 'il ratisse le sable en grands cercles', 'il pose une lanterne près du chemin', 'il plante une fleur au bord de l\'allée'], ok: 0 }
   ],
   carte: { nom: 'Okakura Kakuzō', dates: '1863-1913', fait: 'Il a écrit en anglais pour faire comprendre l\'art et la pensée de l\'Asie aux lecteurs d\'Europe et d\'Amérique.' }
 });

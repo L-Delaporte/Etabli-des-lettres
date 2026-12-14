@@ -49,7 +49,7 @@ LettresBank.fiche('vacances-nicolas', {
   quiz: [
     { q: 'Comment s\'appelle la colonie de vacances de Nicolas ?', choix: ['le Camp Bleu', 'le Camp Vert', 'le Camp du Soleil', 'le Camp des Pins'], ok: 0 },
     { q: 'Comment s\'appelle l\'équipe de Nicolas à la colonie ?', choix: ['Œil-de-Lynx', 'Patte-d\'Ours', 'Aile-d\'Aigle', 'Queue-de-Renard'], ok: 0 },
-    { q: 'Où Nicolas loge-t-il avec ses parents, au bord de la mer ?', choix: ['à l\'hôtel', 'sous une tente', 'sur un bateau', 'chez sa mémé'], ok: 0 }
+    { q: 'Comment s\'appelle l\'hôtel où Nicolas passe ses vacances avec ses parents ?', choix: ['le Beau-Rivage', 'le Grand Hôtel', 'le Bellevue', 'l\'Hôtel des Pins'], ok: 0 }
   ],
   carte: { nom: 'René Goscinny', dates: '1926-1977', fait: 'Iznogoud, son célèbre vizir de bande dessinée, est né d\'une histoire racontée aux enfants dans Les Vacances du petit Nicolas.' }
 });

@@ -51,7 +51,7 @@ LettresBank.fiche('saga-erik', {
     ]
   },
   quiz: [
-    { q: 'Quel est le surnom d\'Érik ?', choix: ['le Rouge', 'le Blond', 'le Sage', 'le Grand'], ok: 0 },
+    { q: 'Quel surnom donne-t-on à Leif après qu\'il a sauvé des naufragés en mer ?', choix: ['le Chanceux', 'le Hardi', 'le Sage', 'le Généreux'], ok: 0 },
     { q: 'Sur quelle terre Érik et ses compagnons s\'installent-ils ?', choix: ['le Groenland', 'l\'Irlande', 'les îles Féroé', 'la Norvège'], ok: 0 },
     { q: 'Quel nom les voyageurs donnent-ils à la terre où pousse la vigne ?', choix: ['le Vinland', 'le Markland', 'l\'Helluland', 'le Jutland'], ok: 0 }
   ],

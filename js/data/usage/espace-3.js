@@ -70,11 +70,11 @@
   LettresBank.add('us-10', [
     // Palier 1 : QCM, un ou une devant le nom
     L('u10-esp-101', 1, T, 'Chaque étoile du ciel est un', 'sol…', 'soleil', 'très lointain.', 'Avec « un », la fin est courte : un soleil, comme un réveil. Il n\'y a pas de e à la fin.', ['soleille', 'solei', 'soleile']),
-    L('u10-esp-102', 1, T, 'En lisant Micromégas, je rêve des anneaux de Saturne, une vraie', 'merv…', 'merveille', '.', 'Avec « une », la fin est longue : une merveille, comme une abeille. Le e final marque le féminin.', ['merveil', 'merveile', 'merveye']),
+    L('u10-esp-102', 1, T, 'En lisant Micromégas, je rêve des anneaux de Saturne, une vraie', 'merv…', 'merveille', '.', 'Avec « une », la fin est longue : une merveille, comme une abeille. Ce nom féminin finit par -lle.', ['merveil', 'merveile', 'merveye']),
     L('u10-esp-103', 1, T, 'Le', 'trav…', 'travail', 'des astronautes commence tôt le matin.', 'Avec « le », c\'est un nom masculin : la fin est courte, -ail, comme dans « un éventail ».', ['travaille', 'travaile', 'travai']),
-    L('u10-esp-104', 1, T, 'L\'astronaute reçoit une', 'méd…', 'médaille', 'pour sa mission réussie.', 'Avec « une », la fin est longue : -aille, comme une paille. Le e final marque le féminin.', ['médail', 'médaile', 'médaye']),
+    L('u10-esp-104', 1, T, 'L\'astronaute reçoit une', 'méd…', 'médaille', 'pour sa mission réussie.', 'Avec « une », la fin est longue : -aille, comme une paille. Ce nom féminin finit par -lle.', ['médail', 'médaile', 'médaye']),
     L('u10-esp-105', 1, T, 'Le pilote s\'attache dans son', 'faut…', 'fauteuil', 'avant le décollage.', 'Avec « son », c\'est un nom masculin : la fin est courte, un fauteuil, sans e final, comme un seuil.', ['fauteuille', 'fauteil', 'fautueil']),
-    L('u10-esp-106', 1, T, 'Sur une', 'f…', 'feuille', ', Lina dessine les huit planètes du système solaire.', 'Avec « une », la fin est longue : une feuille, avec -euille. Le e final marque le féminin.', ['feuil', 'feille', 'feuile']),
+    L('u10-esp-106', 1, T, 'Sur une', 'f…', 'feuille', ', Lina dessine les huit planètes du système solaire.', 'Avec « une », la fin est longue : une feuille, avec -euille. Ce nom féminin finit par -lle.', ['feuil', 'feille', 'feuile']),
     L('u10-esp-107', 1, T, 'Dans la station, un', 'rév…', 'réveil', 'sonne pour lancer la journée.', 'Avec « un », la fin est courte : un réveil, sans e. Le verbe, lui, prend la forme longue : il se réveille.', ['réveille', 'réveile', 'révei']),
     L('u10-esp-108', 1, T, 'L\'astronaute vérifie sa', 'bout…', 'bouteille', 'd\'air avant de sortir.', 'Avec « sa », c\'est un nom féminin : la fin est longue, -eille, comme une abeille.', ['bouteil', 'bouteile', 'boutteille']),
     L('u10-esp-109', 1, T, 'Avec ce casque, l\'astronaute entend la radio dans une seule', 'or…', 'oreille', '.', 'C\'est une oreille : avec « une », la fin est longue, -eille, comme une abeille ou une bouteille.', ['oreil', 'oreile', 'aureille']),
@@ -83,7 +83,7 @@
     // Palier 2 : saisie, noms courants
     L('u10-esp-201', 2, T, 'Après sa sortie dans l\'espace, l\'astronaute a besoin de', 'somm…', 'sommeil', '.', 'On dit « le sommeil » : c\'est un nom masculin, donc la fin est courte, -eil, comme un réveil.'),
     L('u10-esp-202', 2, T, 'Le', 'port…', 'portail', 'de l\'observatoire s\'ouvre à la tombée de la nuit.', 'Avec « le », c\'est un nom masculin : la fin est courte, -ail, comme un travail.'),
-    L('u10-esp-203', 2, T, 'En apesanteur, les astronautes boivent avec une', 'p…', 'paille', '.', 'Avec « une », la fin est longue : une paille, avec -aille. Le e final marque le féminin.'),
+    L('u10-esp-203', 2, T, 'En apesanteur, les astronautes boivent avec une', 'p…', 'paille', '.', 'Avec « une », la fin est longue : une paille, avec -aille. Ce nom féminin finit par -lle.'),
     L('u10-esp-204', 2, T, 'Dans sa botte, l\'astronaute bouge chaque', 'ort…', 'orteil', 'pour se réchauffer.', 'On dit « un orteil » : c\'est un nom masculin, donc la fin est courte, -eil, sans e, comme un réveil.'),
     L('u10-esp-205', 2, T, 'Le commandant donne un', 'cons…', 'conseil', 'à la jeune astronaute.', 'Avec « un », la fin est courte : un conseil, comme un soleil. Il n\'y a pas de e à la fin.'),
     L('u10-esp-206', 2, T, 'La', 't…', 'taille', 'd\'une étoile peut dépasser cent fois celle du Soleil.', 'Avec « la », c\'est un nom féminin : la fin est longue, -aille, comme une paille.'),

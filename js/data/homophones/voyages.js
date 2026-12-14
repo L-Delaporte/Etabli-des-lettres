@@ -190,10 +190,10 @@
     L('h4-voy-402', 4, T, 'La tour de Pise penche tellement que Zoé', 'la', 'regarde, bouche bée.'),
     L('h4-voy-403', 4, T, 'Le car nous attend', 'là', '-bas, sur le parking.'),
     R('h4-voy-404', 4, T, 'Pour remercier nos hôtes, je', 'leur', 'ai offert un bouquet de fleurs.'),
-    R('h4-voy-405', 4, T, 'Les touristes ont égaré leurs billets ; heureusement, l\'agent de la gare', 'leur', 'en remet de nouveaux.', 'Devant un verbe, « leur » veut dire « à eux » : il ne prend jamais de s, même quand il remplace plusieurs personnes.'),
+    R('h4-voy-405', 4, T, 'Les touristes ont égaré leurs billets ; heureusement, l\'agent de la gare', 'leur', 'en remet de nouveaux.', 'Devant un verbe, le pronom personnel « leur » veut dire « à eux » : il ne prend jamais de s, même quand il remplace plusieurs personnes.'),
     L('h4-voy-406', 4, T, 'Où est le plan du métro ? Je crois que Nina', 'l\'a', 'emporté.'),
     R('h4-voy-407', 4, T, 'Les jumeaux accrochent', 'leur', 'grande carte du monde au-dessus du bureau.', 'Devant un nom au singulier (une seule carte), « leur » ne prend pas de s.'),
-    R('h4-voy-408', 4, T, 'Les passagers descendent du bateau ; le capitaine les salue et', 'leur', 'souhaite un excellent séjour.', '« Les » et « leur » remplacent tous deux les passagers, mais « leur », placé devant le verbe, ne prend jamais de s.'),
+    R('h4-voy-408', 4, T, 'Les passagers descendent du bateau ; le capitaine les salue et', 'leur', 'souhaite un excellent séjour.', '« Les » et « leur » remplacent tous deux les passagers, mais le pronom personnel « leur », placé devant le verbe, ne prend jamais de s.'),
     L('h4-voy-409', 4, T, 'Notre cousine habite au Portugal et nous', 'la', 'retrouvons chaque été à Porto.'),
     R('h4-voy-410', 4, T, 'Ces souvenirs du Japon, mes grands-parents les gardent précieusement dans', 'leur', 'vieille malle en bois.', 'Les souvenirs sont nombreux, mais il n\'y a qu\'une malle : devant un nom au singulier, « leur » ne prend pas de s.')
   ]);

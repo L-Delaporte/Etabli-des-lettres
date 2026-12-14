@@ -40,7 +40,7 @@
     M('u1-spo-306', 3, T, 'Le public est', 'surpri…', 'surpris', 'par le saut du jeune champion.', 'Au féminin, on dit « surprise » : on entend le s, qui chante « z ». « Surpris » garde un s muet.'),
     M('u1-spo-307', 3, T, 'Après une belle remontée, la cycliste termine au premier', 'ran…', 'rang', '.', 'Pense à « ranger » et à « rangée » : on y entend le g. Le mot « rang » finit donc par un g muet, pas par un t.'),
     M('u1-spo-308', 3, T, 'Le marathonien est un coureur de', 'fon…', 'fond', 'très endurant.', 'Pense à « profond » et à « profondeur » : on y entend le d. Le mot « fond » finit donc par un d muet.'),
-    M('u1-spo-309', 3, T, 'L\'arbitre donne un petit coup de', 'siffle…', 'sifflet', 'pour lancer le match.', 'Pense au verbe « siffloter » : on y entend le t. Le mot « sifflet » finit donc par un t muet.'),
+    M('u1-spo-309', 3, T, 'L\'arbitre donne un petit coup de', 'siffle…', 'sifflet', 'pour lancer le match.', 'Pense à « siffloter », où l\'on entend un t. Le mot « sifflet », lui, finit par un t muet.'),
     M('u1-spo-310', 3, T, 'Au basket, le ballon fait un grand', 'rebon…', 'rebond', 'sur le panneau.', 'Pense au verbe « rebondir » : on y entend le d. Le mot « rebond » finit donc par un d muet, pas un t.'),
 
     // Palier 4 : pièges (judo, numéro, sirop, et des lettres muettes autres que t)
@@ -52,7 +52,7 @@
     M('u1-spo-406', 4, T, 'Après le match, les joueurs boivent un verre de', 'siro…', 'sirop', 'bien frais.', 'Piège ! « Siroter » a un t, mais « sirop » finit par un p muet. C\'est un mot à mémoriser.'),
     M('u1-spo-407', 4, T, 'Le nageur tend les', 'bra…', 'bras', 'devant lui pour glisser dans l\'eau.', 'Piège ! Pense à « brassard » : on y entend le s. Même pour un seul bras, le mot finit par un s muet.'),
     M('u1-spo-408', 4, T, 'Au concours de tir à l\'arc, Robin des Bois est le grand', 'favor…', 'favori', 'de tous les archers.', 'Piège ! Au féminin, on dit « favorite », mais le masculin « favori » n\'a pas de t muet. À mémoriser !'),
-    M('u1-spo-409', 4, T, 'Le skieur serre son bâton dans son', 'poin…', 'poing', '.', 'Piège ! Pense à « poignet » et à « poignée » : on y entend le g. « Poing » finit donc par un g muet.'),
+    M('u1-spo-409', 4, T, 'Le skieur serre son bâton dans son', 'poin…', 'poing', '.', 'Piège ! Pense à « poignet » et à « poignée » : on y voit le g. « Poing » finit donc par un g muet.'),
     M('u1-spo-410', 4, T, 'La cavalière lance son cheval au', 'galo…', 'galop', 'dans la grande prairie.', 'Piège ! Pense au verbe « galoper » : on y entend le p. « Galop » finit donc par un p muet, pas un t.')
   ]);
 
@@ -70,7 +70,7 @@
     D('u2-spo-110', 1, T, 'Pour aller au stade, Lina roule sur sa', 'trottine…e', 'trottinette', 'bleue.', 'La fin -ette double le t : trottinette, comme raquette et chouette. On entend « è » devant les deux t.', ['trottinete', 'trottinète', 'trotinète']),
 
     // Palier 2 : saisie, les mêmes débuts et les mêmes finales
-    D('u2-spo-201', 2, T, 'Le skieur va', 'a…rocher', 'approcher', 'doucement du bord de la piste.', 'Au début du mot, ap- double souvent le p : approcher, comme apprendre et apporter.'),
+    D('u2-spo-201', 2, T, 'Le skieur va s\'', 'a…rocher', 'approcher', 'doucement du bord de la piste.', 'Au début du mot, ap- double souvent le p : approcher, comme apprendre et apporter.'),
     D('u2-spo-202', 2, T, 'Grâce à l\'entraînement, l\'équipe va', 'a…omplir', 'accomplir', 'un exploit.', 'Au début du mot, ac- double souvent le c : accomplir, comme accélérer et accrocher.'),
     D('u2-spo-203', 2, T, 'Le capitaine va', 'a…eler', 'appeler', 'tous les joueurs pour la photo.', 'Au début du mot, ap- double souvent le p : appeler, comme apprendre et approcher.'),
     D('u2-spo-204', 2, T, 'Le casque est un', 'a…essoire', 'accessoire', 'indispensable pour faire du vélo.', 'Au début du mot, ac- double souvent le c : accessoire, comme accélérer. Ici, les deux c se disent « ks ».'),
@@ -196,13 +196,13 @@
     // Palier 4 : pièges (n devant les autres lettres, et l'exception bonbon)
     B('u4-spo-401', 4, T, 'Après l\'entraînement, le coach offre un', 'bo…bon', 'bonbon', 'à chaque enfant.', 'Piège ! « Bonbon » est une exception : il garde son n devant le b. C\'est un mot à mémoriser.'),
     B('u4-spo-402', 4, T, 'La', 're…contre', 'rencontre', 'entre les deux équipes commence à midi.', 'Piège ! La lettre suivante est un c, pas m, b ou p : on écrit donc n, comme dans « encore ».'),
-    B('u4-spo-403', 4, T, 'Cette saison, notre équipe de volley est', 'i…vincible', 'invincible', '.', 'Piège ! Devant le v, on écrit n, pas m : invincible. Le m ne va que devant m, b et p.'),
-    B('u4-spo-404', 4, T, 'Le marathon demande beaucoup d\'', 'e…durance', 'endurance', '.', 'Piège ! Devant le d, on écrit n : endurance, comme « endormir ». Le m ne va que devant m, b et p.'),
-    B('u4-spo-405', 4, T, 'Le', 'plo…geon', 'plongeon', 'de Clara fait à peine une éclaboussure.', 'Piège ! Devant le g, on écrit n : un plongeon. Le m ne va que devant m, b et p.'),
+    B('u4-spo-403', 4, T, 'Cette saison, notre équipe de volley est', 'i…vincible', 'invincible', '.', 'Piège ! Devant le v, on écrit n, pas m : invincible. Le m va devant m, b et p ; ailleurs, on écrit presque toujours n.'),
+    B('u4-spo-404', 4, T, 'Le marathon demande beaucoup d\'', 'e…durance', 'endurance', '.', 'Piège ! Devant le d, on écrit n : endurance, comme « endormir ». Le m va devant m, b et p ; ailleurs, on écrit presque toujours n.'),
+    B('u4-spo-405', 4, T, 'Le', 'plo…geon', 'plongeon', 'de Clara fait à peine une éclaboussure.', 'Piège ! Devant le g, on écrit n : un plongeon. Le m va devant m, b et p ; ailleurs, on écrit presque toujours n.'),
     B('u4-spo-406', 4, T, 'Notre équipe a perdu la finale ;', 'néa…moins', 'néanmoins', ', elle a très bien joué.', 'Piège ! « Néanmoins » est une exception : il garde un n devant le m. C\'est un mot à mémoriser, comme « bonbon ».'),
-    B('u4-spo-407', 4, T, 'Mon frère veut s\'', 'i…scrire', 'inscrire', 'au club de natation.', 'Piège ! Devant le s, on écrit n, pas m : inscrire. Le m ne va que devant m, b et p.'),
+    B('u4-spo-407', 4, T, 'Mon frère veut s\'', 'i…scrire', 'inscrire', 'au club de natation.', 'Piège ! Devant le s, on écrit n, pas m : inscrire. Le m va devant m, b et p ; ailleurs, on écrit presque toujours n.'),
     B('u4-spo-408', 4, T, 'Dès le coup d\'envoi, notre équipe prend la', 'mai…mise', 'mainmise', 'sur le ballon.', 'Piège ! « Mainmise », c\'est la main qu\'on met sur quelque chose : main + mise. Le n de « main » reste devant le m.'),
-    B('u4-spo-409', 4, T, 'Avant le match, chaque joueuse va', 'e…filer', 'enfiler', 'son maillot.', 'Piège ! Devant le f, on écrit n, pas m : enfiler. Le m ne va que devant m, b et p.'),
+    B('u4-spo-409', 4, T, 'Avant le match, chaque joueuse va', 'e…filer', 'enfiler', 'son maillot.', 'Piège ! Devant le f, on écrit n, pas m : enfiler. Le m va devant m, b et p ; ailleurs, on écrit presque toujours n.'),
     B('u4-spo-410', 4, T, 'Pris à', 'contrete…ps', 'contretemps', ', le défenseur ne peut pas arrêter l\'attaquant.', 'Piège ! Dans « contretemps », on n\'entend pas le p, mais il est là : devant lui, on écrit m, comme dans « le temps ».')
   ]);
 })();

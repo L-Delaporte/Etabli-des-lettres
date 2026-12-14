@@ -7,7 +7,7 @@ LettresBank.fiche('contes-magyars', {
     'En Hongrie, on l\'appelle affectueusement « Elek apó », c\'est-à-dire « grand-père Elek ». En hongrois, le nom de famille se place avant le prénom : là-bas, il est donc Benedek Elek.'
   ],
   avant: {
-    resume: 'Un arbre si haut que personne n\'en a jamais vu la cime, deux frères lancés sur la trace d\'un cerf merveilleux… Les contes et légendes hongrois mêlent la magie, la ruse et les vieux récits du peuple magyar.',
+    resume: 'Un arbre extraordinaire, des frères lancés sur la trace d\'un cerf merveilleux… Les contes et légendes hongrois mêlent la magie, la ruse et les vieux récits du peuple magyar.',
     conseils: [
       'Les contes sont indépendants les uns des autres : lis-les dans l\'ordre que tu veux, un ou deux par soir.',
       'Selon les traductions, le choix des contes et leurs titres changent. Cherche ceux que l\'on te conseille plus bas.',
@@ -50,7 +50,7 @@ LettresBank.fiche('contes-magyars', {
   quiz: [
     { q: 'Jusqu\'où monte l\'arbre extraordinaire d\'un conte célèbre du recueil ?', choix: ['jusqu\'au ciel', 'jusqu\'au toit du château', 'jusqu\'à la cime d\'une montagne', 'jusqu\'à la fenêtre d\'une tour'], ok: 0 },
     { q: 'Combien de frères partent à la poursuite du cerf merveilleux ?', choix: ['deux', 'trois', 'sept', 'douze'], ok: 0 },
-    { q: 'Quel animal les deux frères suivent-ils dans la légende ?', choix: ['un cerf', 'un aigle', 'un loup', 'un ours'], ok: 0 }
+    { q: 'Selon la légende du cerf merveilleux, de quels peuples ces frères chasseurs sont-ils les ancêtres ?', choix: ['les Huns et les Magyars', 'les Francs et les Gaulois', 'les Grecs et les Romains', 'les Vikings et les Saxons'], ok: 0 }
   ],
   carte: { nom: 'Elek Benedek', dates: '1859-1929', fait: 'Les Hongrois l\'appellent « Elek apó », grand-père Elek : il a passé sa vie à raconter et à écrire des contes pour les enfants.' }
 });

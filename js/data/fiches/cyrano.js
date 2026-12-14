@@ -53,7 +53,7 @@ LettresBank.fiche('cyrano', {
     ]
   },
   quiz: [
-    { q: 'Quel trait physique fait souffrir Cyrano ?', choix: ['un nez immense', 'une cicatrice au visage', 'des oreilles décollées', 'une voix aiguë'], ok: 0 },
+    { q: 'Pour retenir de Guiche devant chez Roxane, d\'où Cyrano prétend-il tomber ?', choix: ['de la Lune', 'd\'un nuage', 'du clocher', 'd\'un arbre'], ok: 0 },
     { q: 'Comment s\'appelle le pâtissier qui aime les poètes ?', choix: ['Ragueneau', 'Le Bret', 'Montfleury', 'Lignière'], ok: 0 },
     { q: 'Dans quelle compagnie servent Cyrano et Christian ?', choix: ['les cadets de Gascogne', 'les mousquetaires du roi', 'les gardes du cardinal', 'les chevau-légers'], ok: 0 }
   ],

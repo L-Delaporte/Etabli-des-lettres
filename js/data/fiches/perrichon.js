@@ -51,9 +51,9 @@ LettresBank.fiche('perrichon', {
     ]
   },
   quiz: [
-    { q: 'Quel était le métier de monsieur Perrichon ?', choix: ['carrossier', 'boulanger', 'notaire', 'horloger'], ok: 0 },
-    { q: 'Comment s\'appelle la fille de monsieur Perrichon ?', choix: ['Henriette', 'Lucile', 'Angélique', 'Rosine'], ok: 0 },
-    { q: 'Quel glacier la famille Perrichon va-t-elle visiter ?', choix: ['la mer de Glace', 'le glacier du Rhône', 'le glacier d\'Aletsch', 'le glacier des Bossons'], ok: 0 }
+    { q: 'Que vient demander Majorin à Perrichon, à la gare ?', choix: ['de lui prêter de l\'argent', 'de l\'emmener en voyage', 'de lui garder son chien', 'de porter une lettre'], ok: 0 },
+    { q: 'Dans le livre de l\'auberge, comment Perrichon écrit-il le mot « mer » ?', choix: ['« mère »', '« maire »', '« merre »', '« mair »'], ok: 0 },
+    { q: 'Qu\'est-ce que Perrichon offre à sa fille à la gare ?', choix: ['un carnet', 'un éventail', 'un châle', 'un guide des Alpes'], ok: 0 }
   ],
   carte: { nom: 'Eugène Labiche', dates: '1815-1888', fait: 'Auteur de plus de cent cinquante comédies, souvent écrites avec des amis, il est entré à l\'Académie française en 1880.' }
 });

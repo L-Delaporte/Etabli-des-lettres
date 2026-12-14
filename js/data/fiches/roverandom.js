@@ -46,8 +46,8 @@ LettresBank.fiche('roverandom', {
     ]
   },
   quiz: [
-    { q: 'Pourquoi le magicien se fâche-t-il contre Rover ?', choix: ['parce que Rover l\'a mordu', 'parce que Rover a mangé son repas', 'parce que Rover dort trop', 'parce que Rover a cassé sa baguette'], ok: 0 },
-    { q: 'En quoi Rover est-il transformé ?', choix: ['en jouet', 'en chat', 'en statue', 'en poisson'], ok: 0 },
+    { q: 'Pourquoi Rover devient-il « Roverandom » sur la Lune ?', choix: ['le chien lunaire s\'appelle déjà Rover', 'le magicien lui jette un nouveau sort', 'le goéland se trompe de nom', 'le garçon lui donne ce surnom'], ok: 0 },
+    { q: 'Que reçoit Rover sur la Lune pour suivre le chien lunaire ?', choix: ['des ailes', 'une baguette magique', 'des bottes de sept lieues', 'un collier d\'étoiles'], ok: 0 },
     { q: 'Quel animal emmène Rover jusqu\'à la Lune ?', choix: ['un goéland', 'un dragon', 'un cheval ailé', 'une chauve-souris'], ok: 0 }
   ],
   carte: { nom: 'J. R. R. Tolkien', dates: '1892-1973', fait: 'Il a inventé Roverandom pour consoler son fils Michael, qui avait perdu son petit chien en plomb sur une plage.' }

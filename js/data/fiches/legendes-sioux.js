@@ -47,7 +47,7 @@ LettresBank.fiche('legendes-sioux', {
     ]
   },
   quiz: [
-    { q: 'Quel animal est Iktomi ?', choix: ['une araignée', 'un coyote', 'un corbeau', 'un serpent'], ok: 0 },
+    { q: 'À qui Iktomi offre-t-il sa couverture, avant de revenir la reprendre ?', choix: ['à un grand rocher', 'à un vieil arbre', 'au Coyote', 'à la rivière'], ok: 0 },
     { q: 'Que veut dire le nom de Zitkala-Ša ?', choix: ['Oiseau rouge', 'Petite rivière', 'Vent du nord', 'Étoile du matin'], ok: 0 },
     { q: 'Quel est le grand défaut d\'Iktomi ?', choix: ['il veut toujours tromper les autres', 'il a peur de tout', 'il est très paresseux', 'il ne parle jamais'], ok: 0 }
   ],

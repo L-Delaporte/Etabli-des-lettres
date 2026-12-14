@@ -13,7 +13,7 @@
     CS('h5-inv-103', 1, T, 'Le robot lève', 'ses', 'deux bras et tourne sa tête vers nous.', 'On dirait « son bras », comme « sa tête » : les bras sont au robot, ce sont les siens. On écrit « ses ».'),
     CS('h5-inv-104', 1, T, '', 'Ces', 'ampoules-là s\'allument dès qu\'on frappe dans les mains.', 'On montre des ampoules précises, celles-là. Au singulier, on dirait « cette ampoule-là » : c\'est « ces ».'),
     CS('h5-inv-105', 1, T, 'Au musée, on admire', 'ces', 'machines-là, construites il y a deux siècles.', 'On montre les machines du doigt, celles-là. Au singulier, on dirait « cette machine-là » : on écrit « ces ».'),
-    CS('h5-inv-106', 1, T, 'Un chewing-gum qui ne perd jamais son goût :', 'c\'est', 'une invention de Willy Wonka.', 'On peut dire « cela est une invention de Willy Wonka » : on présente le chewing-gum, c\'est donc « c\'est ».'),
+    CS('h5-inv-106', 1, T, 'Un bonbon qu\'on peut sucer sans jamais le finir :', 'c\'est', 'une invention de Willy Wonka.', 'On peut dire « cela est une invention de Willy Wonka » : on présente le bonbon, c\'est donc « c\'est ».'),
     CS('h5-inv-107', 1, T, '', 'C\'est', 'Gutenberg qui a fait connaître l\'imprimerie en Europe.', 'On peut dire « cela est Gutenberg qui… » : la phrase présente un inventeur. On écrit « c\'est ».'),
     CS('h5-inv-108', 1, T, 'La machine', 's\'est', 'arrêtée à la fin du programme.', 'Avec « je », on dirait « je me suis arrêté » : c\'est le verbe « s\'arrêter », donc « s\'est ».'),
     CS('h5-inv-109', 1, T, 'Le robot', 's\'est', 'tourné vers la porte du laboratoire.', 'C\'est le verbe « se tourner » : avec « je », on dirait « je me suis tourné ». On écrit donc « s\'est ».'),

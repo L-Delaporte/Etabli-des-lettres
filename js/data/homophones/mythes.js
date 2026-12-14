@@ -180,7 +180,7 @@
     R('h4-myt-404', 4, T, 'Les voyageurs étaient perdus ; Hermès', 'leur', 'a montré le chemin.'),
     L('h4-myt-405', 4, T, 'Ce message, la déesse Iris, messagère des dieux,', 'l\'a', 'porté le long de l\'arc-en-ciel.'),
     L('h4-myt-406', 4, T, 'La princesse Psyché ? Éros', 'la', 'regarde avec tendresse.'),
-    R('h4-myt-407', 4, T, 'Les dieux nordiques admirent les trésors des nains, qui les', 'leur', 'offrent volontiers.', 'Devant un verbe, « leur » est un pronom (il veut dire « à eux ») : il ne prend jamais de s, même après « les ».'),
+    R('h4-myt-407', 4, T, 'Les dieux nordiques admirent les trésors des nains, qui les', 'leur', 'offrent volontiers.', 'Devant un verbe, « leur » est un pronom personnel (il veut dire « à eux ») : il ne prend jamais de s, même après « les ».'),
     R('h4-myt-408', 4, T, 'Les héros arrivent : Athéna', 'leur', 'offre des boucliers brillants.'),
     R('h4-myt-409', 4, T, 'Les jumeaux Castor et Pollux brillent côte à côte dans', 'leur', 'constellation.', 'Devant un nom au singulier (une seule constellation), « leur » ne prend pas de s.'),
     L('h4-myt-410', 4, T, 'La toison d\'or ? Jason la découvre', 'là', ', suspendue à la branche d\'un chêne.')

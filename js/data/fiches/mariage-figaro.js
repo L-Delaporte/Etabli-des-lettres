@@ -51,9 +51,9 @@ LettresBank.fiche('mariage-figaro', {
     ]
   },
   quiz: [
-    { q: 'Qui Figaro veut-il épouser ?', choix: ['Suzanne', 'Rosine', 'Fanchette', 'Marceline'], ok: 0 },
+    { q: 'À l\'acte I, où Chérubin finit-il caché, sous une robe ?', choix: ['dans un grand fauteuil', 'sous la table', 'dans la cheminée', 'derrière un paravent'], ok: 0 },
     { q: 'Quel est le rôle de Chérubin au château ?', choix: ['page', 'jardinier', 'juge', 'musicien du roi'], ok: 0 },
-    { q: 'Près de quelle ville se trouve le château du comte ?', choix: ['Séville', 'Madrid', 'Paris', 'Naples'], ok: 0 }
+    { q: 'À l\'acte II, comment Chérubin s\'échappe-t-il de chez la comtesse ?', choix: ['il saute par la fenêtre', 'il passe par une porte secrète', 'il se cache dans un coffre', 'il descend par la cheminée'], ok: 0 }
   ],
   carte: { nom: 'Beaumarchais', dates: '1732-1799', fait: 'Il s\'est battu pour que les auteurs de théâtre soient payés pour leurs pièces : il a fondé la première société des auteurs dramatiques.' }
 });

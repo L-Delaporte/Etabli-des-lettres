@@ -48,8 +48,8 @@ LettresBank.fiche('maison-winnie', {
     ]
   },
   quiz: [
-    { q: 'Pour qui Winnie et Porcinet construisent-ils une maison ?', choix: ['pour l\'âne', 'pour le hibou', 'pour le lapin', 'pour le tigre'], ok: 0 },
-    { q: 'Quel nouvel animal arrive dans la forêt ?', choix: ['un tigre qui bondit', 'un renard rusé', 'un grand cerf', 'un écureuil'], ok: 0 },
+    { q: 'D\'où viennent les bâtons que Winnie et Porcinet prennent pour la maison ?', choix: ['de l\'abri que l\'âne s\'était fait', 'de la maison du hibou', 'd\'un vieux pont cassé', 'd\'un arbre tombé dans l\'orage'], ok: 0 },
+    { q: 'Après avoir goûté à tout, qu\'aime manger le nouveau venu bondissant ?', choix: ['le fortifiant du petit kangourou', 'le miel du garde-manger de Winnie', 'les glands que garde Porcinet', 'les chardons préférés de l\'âne'], ok: 0 },
     { q: 'Que lâche-t-on du haut du pont dans le jeu de Winnie ?', choix: ['des bâtons', 'des pots de miel', 'des ballons', 'des chapeaux'], ok: 0 }
   ],
   carte: { nom: 'A. A. Milne', dates: '1882-1956', fait: 'Il a inventé pour son fils le jeu des bâtons lâchés d\'un pont. Il existe aujourd\'hui un championnat du monde, en Angleterre !' }

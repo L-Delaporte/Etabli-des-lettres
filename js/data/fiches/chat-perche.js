@@ -49,9 +49,9 @@ LettresBank.fiche('chat-perche', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appellent les deux sœurs ?', choix: ['Delphine et Marinette', 'Lucie et Margot', 'Claudine et Fadette', 'Alice et Wendy'], ok: 0 },
-    { q: 'Où vivent les deux fillettes ?', choix: ['dans une ferme', 'dans un château', 'dans un appartement à Paris', 'au bord de la mer'], ok: 0 },
-    { q: 'Qu\'y a-t-il d\'extraordinaire dans leur ferme ?', choix: ['les animaux parlent', 'il neige toute l\'année', 'la maison vole', 'les jouets bougent la nuit'], ok: 0 }
+    { q: 'Dans « Le Paon », quel animal de la ferme rêve de devenir aussi beau qu\'un paon ?', choix: ['le cochon', 'le canard', 'le chien', 'le chat'], ok: 0 },
+    { q: 'Dans « L\'Éléphant », quel animal se retrouve changé en éléphant ?', choix: ['une petite poule blanche', 'le vieux cheval', 'le chat de la ferme', 'un petit cochon rose'], ok: 0 },
+    { q: 'Dans « Le Canard et la Panthère », que décide de faire le canard ?', choix: ['faire le tour du monde', 'devenir roi de la ferme', 'apprendre à chanter', 'construire une cabane'], ok: 0 }
   ],
   carte: { nom: 'Marcel Aymé', dates: '1902-1967', fait: 'Il est aussi l\'auteur du Passe-Muraille, une nouvelle célèbre sur un homme qui découvre qu\'il peut traverser les murs.' }
 });

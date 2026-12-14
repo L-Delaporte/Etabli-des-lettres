@@ -207,7 +207,7 @@
 
     // Palier 4
     ZL('h12-voy-401', 4, T, 'Cette jolie valise rouge, papa', 'l\'a', 'achetée à Istanbul.', 'On peut dire « papa l\'avait achetée » : c\'est le verbe avoir, avec « l\' » devant. On écrit « l\'a ».'),
-    ZR('h12-voy-402', 4, T, 'Les guides aiment les touristes curieux : ils', 'leur', 'montrent des coins secrets.', 'Devant le verbe « montrent », on peut dire « ils lui montrent » : « leur » ne prend alors jamais de s.'),
+    ZR('h12-voy-402', 4, T, 'Les guides aiment les touristes curieux : ils', 'leur', 'montrent des coins secrets.', 'Devant le verbe « montrent », on peut dire « ils lui montrent » : le pronom personnel « leur », devant un verbe, ne prend jamais de s.'),
     ZT('h12-voy-403', 4, T, 'La randonneuse', 's\'est', 'arrêtée pour admirer le glacier.', 'Avec « je », on dirait « je me suis arrêtée » : c\'est le verbe « s\'arrêter ». On écrit donc « s\'est ».'),
     ZQ('h12-voy-404', 4, T, '', 'Quant', 'à moi, je préfère les trains de nuit.', '« Lorsque à moi » ne marche pas. Le mot est suivi de « à » : on écrit « quant », avec un t.'),
     ZP('h12-voy-405', 4, T, 'Pour aller à Bruxelles, prenons', 'plutôt', 'le train que la voiture.', 'Cela veut dire « de préférence le train ». « plus tard le train » n\'a pas de sens : on écrit « plutôt ».'),

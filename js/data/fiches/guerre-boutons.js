@@ -49,9 +49,9 @@ LettresBank.fiche('guerre-boutons', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appelle le village de Lebrac et de sa bande ?', choix: ['Longeverne', 'Velrans', 'Tarascon', 'Saint-Sauveur'], ok: 0 },
-    { q: 'Que prennent les enfants à leurs ennemis comme trophées ?', choix: ['leurs boutons', 'leurs casquettes', 'leurs billes', 'leurs cahiers'], ok: 0 },
-    { q: 'Qui est le chef de la bande de Longeverne ?', choix: ['Lebrac', 'La Crique', 'le Petit Gibus', 'l\'Aztec des Gués'], ok: 0 }
+    { q: 'Quel garçon est le trésorier de la bande et garde le butin sur lui ?', choix: ['Tintin', 'La Crique', 'Camus', 'le Petit Gibus'], ok: 0 },
+    { q: 'Qui, amoureuse de Lebrac, recoud les habits abîmés de la bande ?', choix: ['la sœur de Tintin', 'la sœur de Camus', 'la mère des Gibus', 'la fille du maître'], ok: 0 },
+    { q: 'Quel garçon révèle aux Velrans l\'emplacement de la cabane ?', choix: ['Bacaillé', 'La Crique', 'Camus', 'Tintin'], ok: 0 }
   ],
   carte: { nom: 'Louis Pergaud', dates: '1882-1915', fait: 'Instituteur de village dans le Doubs, il a reçu le prix Goncourt en 1910 pour ses histoires d\'animaux sauvages.' }
 });

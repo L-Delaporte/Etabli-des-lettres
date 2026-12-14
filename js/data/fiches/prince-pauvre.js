@@ -49,9 +49,9 @@ LettresBank.fiche('prince-pauvre', {
     ]
   },
   quiz: [
-    { q: 'Qui est le père du prince Édouard ?', choix: ['le roi Henri VIII', 'le roi Richard Cœur de Lion', 'le roi Jacques Ier', 'le roi Guillaume le Conquérant'], ok: 0 },
-    { q: 'Dans quelle ville se passe le début du roman ?', choix: ['Londres', 'Paris', 'Édimbourg', 'Oxford'], ok: 0 },
+    { q: 'À son premier dîner au palais, que fait Tom de l\'eau parfumée servie pour se rincer les doigts ?', choix: ['il la boit', 'il s\'en lave le visage', 'il la jette par la fenêtre', 'il la verse sur son pain'], ok: 0 },
+    { q: 'Qui sont Nan et Bet ?', choix: ['les sœurs jumelles de Tom', 'deux servantes du palais', 'les cousines du prince', 'les filles du père André'], ok: 0 },
     { q: 'Qui a appris à lire à Tom Canty ?', choix: ['le père André, un vieux prêtre', 'sa mère', 'un maître d\'école du palais', 'Miles Hendon'], ok: 0 }
   ],
-  carte: { nom: 'Mark Twain', dates: '1835-1910', fait: 'Né l\'année du passage de la comète de Halley, il avait annoncé qu\'il partirait avec elle : il s\'est éteint en 1910, à son retour.' }
+  carte: { nom: 'Mark Twain', dates: '1835-1910', fait: 'Né l\'année du passage de la comète de Halley, il avait annoncé qu\'il partirait avec elle : il s\'est éteint en 1910, l\'année de son retour.' }
 });

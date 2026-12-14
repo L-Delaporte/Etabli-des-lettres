@@ -51,9 +51,9 @@ LettresBank.fiche('perceval', {
     ]
   },
   quiz: [
-    { q: 'Où le héros a-t-il grandi ?', choix: ['dans une forêt isolée', 'dans un château royal', 'dans un monastère', 'sur une île'], ok: 0 },
-    { q: 'Qui a élevé le héros ?', choix: ['sa mère', 'son oncle', 'un ermite', 'le roi Arthur'], ok: 0 },
-    { q: 'Que veut devenir le jeune homme après avoir vu passer des cavaliers ?', choix: ['chevalier', 'moine', 'marchand', 'troubadour'], ok: 0 }
+    { q: 'Pour qui le garçon prend-il les chevaliers quand il les voit de près ?', choix: ['pour des anges', 'pour des marchands', 'pour des voleurs', 'pour des rois'], ok: 0 },
+    { q: 'Comment s\'appelle la jeune dame du château en difficulté qu\'il vient aider ?', choix: ['Blanchefleur', 'Guenièvre', 'Iseut', 'Laudine'], ok: 0 },
+    { q: 'Que fait l\'homme qu\'il aperçoit sur la rivière, juste avant le château du Graal ?', choix: ['il pêche dans une barque', 'il chasse au faucon', 'il fait boire son cheval', 'il lave du linge'], ok: 0 }
   ],
   carte: { nom: 'Chrétien de Troyes', dates: 'XIIe siècle', fait: 'Il est le premier écrivain à parler du Graal. Son dernier roman, resté inachevé, a inspiré des siècles de légendes.' }
 });

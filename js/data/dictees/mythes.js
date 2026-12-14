@@ -82,7 +82,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-myt-t04-4', theme: 'mythes', terre: 4, defi: true, title: 'La cruche magique',
-    text: 'Deux vieux époux {habitaient|conj.imparfait} une cabane au toit de paille. Ils {étaient|conj.imparfait} pauvres, mais {leur|homo.leur-leurs} cœur {était|conj.imparfait} généreux. Un soir, ils ont accueilli deux voyageurs {fatigués|acc.adjectif} sans {hésiter|dict.e-er}. Pendant le repas, la cruche {se|homo.ce-se} {remplissait|conj.imparfait} toute seule ! Les visiteurs {étaient|conj.imparfait} Zeus {et|homo.et-est} Hermès : ils {voulaient|conj.imparfait} {récompenser|dict.e-er} {leurs|homo.leur-leurs} hôtes.'
+    text: 'Deux vieux époux {habitaient|conj.imparfait} une cabane au toit de paille. Ils {étaient|conj.imparfait} pauvres, mais {leur|homo.leur-leurs|leurs} {cœur|acc.pluriel-nom|cœurs} {était|conj.imparfait|étaient} généreux. Un soir, ils ont accueilli deux voyageurs {fatigués|acc.adjectif} sans {hésiter|dict.e-er}. Pendant le repas, la cruche {se|homo.ce-se} {remplissait|conj.imparfait} toute seule ! Les visiteurs {étaient|conj.imparfait} Zeus {et|homo.et-est} Hermès : ils {voulaient|conj.imparfait} {récompenser|dict.e-er} {leurs|homo.leur-leurs} hôtes.'
   }
 ]);
 
@@ -102,7 +102,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-myt-t05-4', theme: 'mythes', terre: 5, defi: true, title: 'Une déesse et ses deux chats',
-    text: 'Inès prépare le spectacle de l\'école. Elle {jouera|conj.futur} une déesse du Nord qui voyage dans un char tiré par deux grands chats. Hier, sa grand-mère s\'est mise à coudre sa cape. {Ses|homo.ces-ses} amis {fabriqueront|conj.futur} les chats. {Ces|homo.ces-ses} deux félins {glisseront|conj.futur} sur la scène et le public {applaudira|conj.futur}. C\'est sûr, Inès {saluera|conj.futur} avec {ses|homo.ces-ses} compagnons {fidèles|acc.adjectif} !'
+    text: 'Inès prépare le spectacle de l\'école. Elle {jouera|conj.futur} une déesse du Nord qui voyage dans un char tiré par deux grands chats. Hier, sa grand-mère s\'est mise à coudre sa cape. {Ses|homo.ces-ses} amis {fabriqueront|conj.futur} les chats. {Ces|homo.ces-ses} deux félins {glisseront|conj.futur} sur la scène et le public {applaudira|conj.futur}. C\'est sûr, Inès {saluera|conj.futur} avec {ses|homo.ces-ses|ces} compagnons {fidèles|acc.adjectif} !'
   },
   {
     id: 'd-myt-t06-3', theme: 'mythes', terre: 6, title: 'Le dieu à tête d\'ibis',
@@ -114,7 +114,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-myt-t07-1', theme: 'mythes', terre: 7, title: 'La barque du Soleil',
-    text: 'Ce matin, Nina {est|homo.et-est} {arrivée|acc.pp-etre} en classe avec un livre sur l\'Égypte ancienne. {Ses|homo.ces-ses} camarades se {sont|homo.son-sont} {installés|acc.pp-etre} autour d\'elle. Sur une page {dorée|acc.adjectif}, le dieu Râ voyage dans une barque à travers le ciel. C\'est le Soleil qui avance du matin au soir. La maîtresse {est|homo.et-est} {venue|acc.pp-etre} voir {la|homo.la-la} page et {a|homo.a-a} souri. Les enfants {sont|homo.son-sont} {restés|acc.pp-etre} {là|homo.la-la} jusqu\'à la sonnerie.'
+    text: 'Ce matin, Nina {est|homo.et-est} {arrivée|acc.pp-etre} en classe avec un livre sur l\'Égypte ancienne. {Ses|homo.ces-ses} camarades se {sont|homo.son-sont} {installés|acc.pp-etre} autour d\'elle. Sur une page {dorée|acc.adjectif}, le dieu {Râ|dict.accent|Ra} voyage dans une barque à travers le ciel. C\'est le Soleil qui avance du matin au soir. La maîtresse {est|homo.et-est} {venue|acc.pp-etre} voir {la|homo.la-la} page et {a|homo.a-a} souri. Les enfants {sont|homo.son-sont} {restés|acc.pp-etre} {là|homo.la-la} jusqu\'à la sonnerie.'
   },
   {
     id: 'd-myt-t07-2', theme: 'mythes', terre: 7, title: 'Le voyage de Jason',
@@ -122,7 +122,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-myt-t07-3', theme: 'mythes', terre: 7, title: 'Les deux corbeaux d\'Odin',
-    text: 'Dans les légendes nordiques, le dieu Odin a deux corbeaux qui parcourent le monde. Ce matin, les deux oiseaux {sont|homo.son-sont} {partis|acc.pp-etre} au lever du jour. Ils {sont|homo.son-sont} {passés|acc.pp-etre} au-dessus des forêts, des fjords et des villages {enneigés|acc.adjectif}. Le soir venu, ils {sont|homo.son-sont} {revenus|acc.pp-etre} près d\'Odin. Le premier s\'est posé {là|homo.la-la}, sur son épaule droite, {et|homo.et-est} le second sur {la|homo.la-la} gauche. Ils lui {ont|homo.on-ont} tout raconté à l\'oreille.'
+    text: 'Dans les légendes nordiques, le dieu Odin a deux corbeaux qui parcourent le monde. Ce matin, les deux oiseaux {sont|homo.son-sont} {partis|acc.pp-etre} au lever du jour. Ils {sont|homo.son-sont} {passés|acc.pp-etre} au-dessus des forêts, des {fjords|dict.usage|fiords} et des villages {enneigés|acc.adjectif}. Le soir venu, ils {sont|homo.son-sont} {revenus|acc.pp-etre} près d\'Odin. Le premier s\'est posé {là|homo.la-la}, sur son épaule droite, {et|homo.et-est} le second sur {la|homo.la-la} gauche. Ils lui {ont|homo.on-ont} tout raconté à l\'oreille.'
   },
   {
     id: 'd-myt-t07-4', theme: 'mythes', terre: 7, defi: true, title: 'Le scarabée du matin',
@@ -142,7 +142,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-myt-t08-4', theme: 'mythes', terre: 8, defi: true, title: 'Le chant des Muses',
-    text: 'Un soir d\'été, Apollon {prit|conj.passe-simple} sa lyre au sommet d\'une montagne. {Tout|homo.tout-tous} devint silencieux autour de lui. {Quand|homo.quand-quant} il {commença|conj.passe-simple} à jouer, les neuf Muses {arrivèrent|conj.passe-simple} en dansant. L\'une {chanta|conj.passe-simple} l\'histoire des héros, une autre récita des poèmes, une troisième {observa|conj.passe-simple} les étoiles. Les bergers de la vallée {levèrent|conj.passe-simple} les yeux. {Quant|homo.quand-quant} aux oiseaux, ils se turent pour écouter. Cette nuit-là, {tous|homo.tout-tous} {gardèrent|conj.passe-simple} cette musique dans leur cœur.'
+    text: 'Un soir d\'été, Apollon {prit|conj.passe-simple} sa lyre au sommet d\'une montagne. {Tout|homo.tout-tous} devint silencieux autour de lui. {Quand|homo.quand-quant} il {commença|conj.passe-simple} à jouer, les neuf Muses {arrivèrent|conj.passe-simple} en dansant. L\'une {chanta|conj.passe-simple} l\'histoire des héros, une autre récita des poèmes, une troisième {observa|conj.passe-simple} les étoiles. Les bergers de la vallée {levèrent|conj.passe-simple} les yeux. {Quant|homo.quand-quant} aux oiseaux, ils se turent pour écouter. Cette nuit-là, {tous|homo.tout-tous} {gardèrent|conj.passe-simple} cette musique dans {leur|homo.leur-leurs|leurs} {cœur|acc.pluriel-nom|cœurs}.'
   }
 ]);
 
@@ -150,7 +150,7 @@ LettresBank.dictees([
 LettresBank.dictees([
   {
     id: 'd-myt-t09-1', theme: 'mythes', terre: 9, title: 'Les sandales d\'Hermès',
-    text: 'Pour la fête de l\'école, Inès devait jouer Hermès, le messager des dieux grecs. Sa mère l\'a {aidée|acc.pp-avoir} à fabriquer son costume. Les petites {ailes|acc.pluriel-nom} qu\'elles ont {découpées|acc.pp-avoir} dans du carton doré ornent ses sandales {et|homo.et-est} son casque. Selon la légende, Hermès {peut|homo.peu-peut} voler plus vite que le vent. Inès, elle, avance un {peu|homo.peu-peut} lentement, car ses ailes {glissent|acc.sujet-verbe} sans arrêt. Mais le public l\'a tellement {applaudie|acc.pp-avoir} qu\'elle a salué trois fois en riant !'
+    text: 'Pour la fête de l\'école, Inès devait jouer Hermès, le messager des dieux grecs. Sa mère l\'a {aidée|acc.pp-avoir} à fabriquer son costume. Les petites {ailes|acc.pluriel-nom} qu\'elles ont {découpées|acc.pp-avoir} dans du carton doré ornent ses sandales {et|homo.et-est} son casque. Selon la légende, Hermès {peut|homo.peu-peut} voler plus vite que le vent. Inès, elle, avançait un {peu|homo.peu-peut} lentement, car ses ailes {glissaient|conj.imparfait} sans arrêt. Mais le public l\'a tellement {applaudie|acc.pp-avoir} qu\'elle a salué trois fois en riant !'
   },
   {
     id: 'd-myt-t09-2', theme: 'mythes', terre: 9, title: 'Le marteau du tonnerre',
@@ -190,7 +190,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-myt-t12-1', theme: 'mythes', terre: 12, title: 'Les neuf Muses',
-    text: 'Selon les Grecs, neuf sœurs veillaient sur les arts : on les {appelait|conj.imparfait} les Muses. Chacune d\'elles avait son domaine. L\'une protégeait la danse, une autre la poésie, une autre encore l\'astronomie. Quand un poète ne trouvait plus ses mots, il {leur|homo.leur-leurs} demandait de l\'inspiration. Ces déesses {ont|homo.on-ont} laissé {leurs|homo.leur-leurs} traces dans notre langue : le mot musique vient de {leur|homo.leur-leurs} nom, tout comme le mot musée. Tom l\'a appris en classe {et|homo.et-est} il a aussitôt voulu vérifier. Au musée, il a cherché {toutes|homo.tout-tous} les statues de Muses. Il en a trouvé six, {ravissantes|acc.adjectif} et très {anciennes|acc.adjectif}. Les trois autres, il les {cherchera|conj.futur} lors de sa prochaine visite.'
+    text: 'Selon les Grecs, neuf sœurs veillaient sur les arts : on les {appelait|conj.imparfait} les Muses. Chacune d\'elles avait son domaine. L\'une protégeait la danse, une autre la poésie, une autre encore l\'astronomie. Quand un poète ne trouvait plus ses mots, il {leur|homo.leur-leurs} demandait de l\'inspiration. Ces déesses {ont|homo.on-ont} laissé {leurs|homo.leur-leurs|leur} {traces|acc.pluriel-nom|trace} dans notre langue : le mot musique vient de {leur|homo.leur-leurs} nom, tout comme le mot musée. Tom l\'a appris en classe {et|homo.et-est} il a aussitôt voulu vérifier. Au musée, il a cherché {toutes|homo.tout-tous} les statues de Muses. Il en a trouvé six, {ravissantes|acc.adjectif} et très {anciennes|acc.adjectif}. Les trois autres, il les {cherchera|conj.futur} lors de sa prochaine visite.'
   },
   {
     id: 'd-myt-t12-2', theme: 'mythes', terre: 12, title: 'Les corbeaux d\'Odin',

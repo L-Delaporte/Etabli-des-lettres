@@ -50,7 +50,7 @@ LettresBank.fiche('dieux-irlande', {
     ]
   },
   quiz: [
-    { q: 'Qui a réuni et réécrit ces récits irlandais ?', choix: ['Lady Gregory', 'W. B. Yeats', 'Joseph Jacobs', 'Lady Charlotte Guest'], ok: 0 },
+    { q: 'En quels oiseaux les enfants de Lir sont-ils changés ?', choix: ['en cygnes', 'en corbeaux', 'en mouettes', 'en aigles'], ok: 0 },
     { q: 'Comment s\'appelle la troupe de chasseurs et de guerriers de Finn ?', choix: ['les Fianna', 'la Table ronde', 'les Tuatha', 'les Vikings'], ok: 0 },
     { q: 'Quel poisson est lié à la sagesse dans la jeunesse de Finn ?', choix: ['un saumon', 'une truite', 'un brochet', 'une anguille'], ok: 0 }
   ],

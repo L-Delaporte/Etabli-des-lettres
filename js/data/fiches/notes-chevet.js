@@ -49,7 +49,7 @@ LettresBank.fiche('notes-chevet', {
     ]
   },
   quiz: [
-    { q: 'Au service de qui Sei Shōnagon vit-elle à la cour ?', choix: ['l\'impératrice', 'un général', 'un moine', 'un marchand'], ok: 0 },
+    { q: 'Quel animal du palais a reçu un rang de noblesse, comme une dame de la cour ?', choix: ['un chat', 'un chien', 'un cheval', 'un perroquet'], ok: 0 },
     { q: 'Au printemps, quel moment de la journée l\'autrice préfère-t-elle ?', choix: ['l\'aube', 'midi', 'le soir', 'la nuit'], ok: 0 },
     { q: 'Quelle forme d\'écriture revient très souvent dans ce livre ?', choix: ['des listes', 'des lettres d\'amour', 'des contes de fées', 'des pièces de théâtre'], ok: 0 }
   ],

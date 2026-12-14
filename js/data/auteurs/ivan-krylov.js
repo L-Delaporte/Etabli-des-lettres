@@ -7,7 +7,7 @@ LettresBank.auteur('ivan-krylov', {
   bio: [
     'Ivan Krylov perd son père très jeune. La famille est pauvre, mais il reste des livres à la maison, et le garçon apprend presque tout seul. Il parle français et italien, et il joue du violon.',
     'Adolescent, il écrit une comédie et la propose à un libraire. Comme paiement, il choisit des livres de Molière, de Racine et de Boileau !',
-    'Après des pièces et des journaux moqueurs, il trouve le succès avec ses fables. Il travaille aussi longtemps à la grande bibliothèque de Saint-Pétersbourg. Il y invente des règles de classement très pratiques, et le nombre de livres russes passe de quelques-uns à des milliers.'
+    'Après des pièces et des journaux moqueurs, il trouve le succès avec ses fables. Il travaille aussi longtemps à la grande bibliothèque de Saint-Pétersbourg. Il y range et catalogue les livres russes, dont la collection grandit beaucoup.'
   ],
   complet: false,
   livres: [

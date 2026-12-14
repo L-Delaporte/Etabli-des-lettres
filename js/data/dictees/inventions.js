@@ -22,7 +22,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-inv-06', theme: 'inventions', level: 3, title: 'Le four du soleil',
-    text: 'Pendant les vacances, Léo passait ses journées dans l\'atelier de {son|homo.son-sont} grand-père. Un matin, ils {ont|homo.on-ont} décidé de construire un four solaire. Ils ont recouvert l\'intérieur d\'une vieille boîte en carton avec du papier d\'aluminium. Ainsi, les rayons du soleil {rebondissaient|acc.chaine} vers le fond. Au centre, ils ont posé une petite casserole {noire|acc.adjectif}. Léo {se|homo.ce-se} demandait si {leur|homo.leur-leurs} four allait vraiment {marcher|dict.e-er}. Vers midi, le chocolat {a|homo.a-a} fondu sur les {gâteaux|acc.pluriel-nom} {et|homo.et-est} tout le jardin sentait bon. Grand-père était fier de son jeune apprenti.'
+    text: 'Pendant les vacances, Léo passait ses journées dans l\'atelier de {son|homo.son-sont} grand-père. Un matin, ils {ont|homo.on-ont} décidé de construire un four solaire. Ils ont recouvert l\'intérieur d\'une vieille boîte en carton avec du papier d\'aluminium. Ainsi, les rayons du soleil {rebondissaient|acc.sujet-verbe} vers le fond. Au centre, ils ont posé une petite casserole {noire|acc.adjectif}. Léo {se|homo.ce-se} demandait si {leur|homo.leur-leurs} four allait vraiment {marcher|dict.e-er}. Vers midi, le chocolat {a|homo.a-a} fondu sur les {gâteaux|acc.pluriel-nom} {et|homo.et-est} tout le jardin sentait bon. Grand-père était fier de son jeune apprenti.'
   }
 ]);
 
@@ -70,7 +70,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-inv-t04-1', theme: 'inventions', terre: 4, title: 'Le moulin à eau',
-    text: 'Autrefois, au bord de la rivière, le meunier {travaillait|conj.imparfait} dans son moulin. Le courant {faisait|conj.imparfait} {tourner|dict.e-er} une grande roue. À l\'intérieur, deux meules {écrasaient|conj.imparfait} le blé. Les paysans {apportaient|conj.imparfait} {leurs|homo.leur-leurs} sacs de grains, {et|homo.et-est} le meunier {leur|homo.leur-leurs} {rendait|conj.imparfait} une farine bien {blanche|acc.adjectif}.'
+    text: 'Autrefois, au bord de la rivière, le meunier {travaillait|conj.imparfait} dans son moulin. Le courant {faisait|conj.imparfait} {tourner|dict.e-er} une grande roue. À l\'intérieur, deux meules {écrasaient|conj.imparfait} le blé. Les paysans {apportaient|conj.imparfait} {leurs|homo.leur-leurs|leur} {sacs|acc.pluriel-nom|sac} de grains, {et|homo.et-est} le meunier {leur|homo.leur-leurs} {rendait|conj.imparfait} une farine bien {blanche|acc.adjectif}.'
   },
   {
     id: 'd-inv-t04-2', theme: 'inventions', terre: 4, title: 'Avant le réfrigérateur',
@@ -78,11 +78,11 @@ LettresBank.dictees([
   },
   {
     id: 'd-inv-t04-3', theme: 'inventions', terre: 4, title: 'Le club de robotique',
-    text: 'L\'an dernier, Malo {et|homo.et-est} Inès {passaient|conj.imparfait} {leurs|homo.leur-leurs} mercredis au club de robotique. Ils {programmaient|conj.imparfait} un robot qui {devait|conj.imparfait} {ramasser|dict.e-er} des balles. Au début, il tournait en rond. Les deux amis {cherchaient|conj.imparfait} {leur|homo.leur-leurs} erreur sans se {décourager|dict.e-er}. Bientôt, le robot {rapportait|conj.imparfait} chaque balle en chantant !'
+    text: 'L\'an dernier, Malo {et|homo.et-est} Inès {passaient|conj.imparfait} {leurs|homo.leur-leurs|leur} {mercredis|acc.pluriel-nom|mercredi} au club de robotique. Ils {programmaient|conj.imparfait} un robot qui {devait|conj.imparfait} {ramasser|dict.e-er} des balles. Au début, il tournait en rond. Les deux amis {cherchaient|conj.imparfait} {leur|homo.leur-leurs} erreur sans se {décourager|dict.e-er}. Bientôt, le robot {rapportait|conj.imparfait} chaque balle en chantant !'
   },
   {
     id: 'd-inv-t04-4', theme: 'inventions', terre: 4, title: 'Le train à vapeur', defi: true,
-    text: 'Autrefois, les locomotives {fonctionnaient|conj.imparfait} {à|homo.a-a} la vapeur. Le chauffeur {jetait|conj.imparfait} du charbon dans le foyer. L\'eau {bouillait|conj.imparfait} {et|homo.et-est} la vapeur {poussait|conj.imparfait} les pistons. Près des voies, les enfants {agitaient|conj.imparfait} la main pour {saluer|dict.e-er} le train. Le mécanicien {leur|homo.leur-leurs} {répondait|conj.imparfait} d\'un coup de sifflet. Derrière {leurs|homo.leur-leurs} fenêtres, les voyageurs {riaient|conj.imparfait}.'
+    text: 'Autrefois, les locomotives {fonctionnaient|conj.imparfait} {à|homo.a-a} la vapeur. Le chauffeur {jetait|conj.imparfait} du charbon dans le foyer. L\'eau {bouillait|conj.imparfait} {et|homo.et-est} la vapeur {poussait|conj.imparfait} les pistons. Près des voies, les enfants {agitaient|conj.imparfait} la main pour {saluer|dict.e-er} le train. Le mécanicien {leur|homo.leur-leurs} {répondait|conj.imparfait} d\'un coup de sifflet. Derrière {leurs|homo.leur-leurs|leur} {fenêtres|acc.pluriel-nom|fenêtre}, les voyageurs {riaient|conj.imparfait}.'
   }
 ]);
 
@@ -90,11 +90,11 @@ LettresBank.dictees([
 LettresBank.dictees([
   {
     id: 'd-inv-t05-1', theme: 'inventions', terre: 5, title: 'Le robot jardinier',
-    text: 'Samedi prochain, Inès {présentera|conj.futur} son robot jardinier à la fête du quartier. Il {arrosera|conj.futur} les tomates et {ramassera|conj.futur} les feuilles {sèches|acc.adjectif}. {Ses|homo.ces-ses} deux bras {souples|acc.adjectif} {porteront|conj.futur} un petit panier. C\'est une machine patiente et soigneuse. Grâce à elle, tous {ces|homo.ces-ses} légumes {pousseront|conj.futur} mieux, et les voisins {viendront|conj.futur} admirer la récolte !'
+    text: 'Samedi prochain, Inès {présentera|conj.futur} son robot jardinier à la fête du quartier. Il {arrosera|conj.futur} les tomates et {ramassera|conj.futur} les feuilles {sèches|acc.adjectif}. {Ses|homo.ces-ses} deux bras {souples|acc.adjectif} {porteront|conj.futur} un petit panier. C\'est une machine patiente et soigneuse. Grâce à elle, tous {ces|homo.ces-ses|ses} légumes {pousseront|conj.futur} mieux, et les voisins {viendront|conj.futur} admirer la récolte !'
   },
   {
     id: 'd-inv-t05-2', theme: 'inventions', terre: 5, title: 'Le carnet de Malo',
-    text: 'Malo garde {ses|homo.ces-ses} meilleures idées dans un carnet bleu. Ce soir, il {dessinera|conj.futur} une machine qui plie les chaussettes. Demain, il {cherchera|conj.futur} des ressorts, des {boulons|acc.pluriel-nom} et des {engrenages|acc.pluriel-nom}. C\'est son plus beau projet de l\'année ! Bientôt, {ces|homo.ces-ses} croquis {orneront|conj.futur} le mur de sa chambre, et sa petite sœur {voudra|conj.futur} essayer la machine la première.'
+    text: 'Malo garde {ses|homo.ces-ses} meilleures idées dans un carnet bleu. Ce soir, il {dessinera|conj.futur} une machine qui plie les chaussettes. Demain, il {cherchera|conj.futur} des ressorts, des {boulons|acc.pluriel-nom} et des {engrenages|acc.pluriel-nom}. C\'est son plus beau projet de l\'année ! Bientôt, {ces|homo.ces-ses|ses} croquis {orneront|conj.futur} le mur de sa chambre, et sa petite sœur {voudra|conj.futur} essayer la machine la première.'
   },
   {
     id: 'd-inv-t05-3', theme: 'inventions', terre: 5, title: 'La ville de demain',
@@ -122,7 +122,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-inv-t07-3', theme: 'inventions', terre: 7, title: 'Douze secondes dans les airs',
-    text: 'Au début du siècle dernier, deux frères américains sont {partis|acc.pp-etre} vers une plage pleine de vent. Ils avaient construit un avion avec un moteur et deux grandes ailes de toile. Un matin de décembre, l\'appareil a quitté le sol. Il est {resté|conj.passe-compose} douze secondes dans les airs ! Quelques témoins sont {venus|acc.pp-etre} admirer {la|homo.la-la} scène. {Là|homo.la-la}, au bord de la mer, l\'histoire de l\'avion venait de commencer.'
+    text: 'Au début du siècle dernier, deux frères américains sont {partis|acc.pp-etre} vers une plage pleine de vent. Ils avaient construit un avion avec un moteur et deux grandes ailes de toile. Un matin de décembre, l\'appareil a quitté le sol. Il est {resté|acc.pp-etre} douze secondes dans les airs ! Quelques témoins sont {venus|acc.pp-etre} admirer {la|homo.la-la} scène. {Là|homo.la-la}, au bord de la mer, l\'histoire de l\'avion venait de commencer.'
   },
   {
     id: 'd-inv-t07-4', theme: 'inventions', terre: 7, title: 'L\'atelier de l\'horloger', defi: true,
@@ -178,7 +178,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-inv-t11-2', theme: 'inventions', terre: 11, title: 'La station météo de la cour',
-    text: 'Cette semaine, les élèves de la classe de Hugo {ont|homo.on-ont} construit une station météo. Au lieu d\'acheter des appareils coûteux, ils ont tout fabriqué eux-mêmes. Quatre gobelets {fixés|acc.adjectif} sur deux baguettes {croisées|acc.adjectif} forment un anémomètre : il tourne d\'autant plus vite que le vent souffle fort. Une bouteille {coupée|acc.adjectif} en deux sert de pluviomètre. Chaque matin, Hugo arrive un {peu|homo.peu-peut} plus tôt pour noter les mesures. Les résultats qu\'il a {recueillis|acc.pp-avoir} {sont|homo.son-sont} affichés près du tableau. Hier, la girouette indiquait un vent du nord, {et|homo.et-est} {toute|homo.tout-tous} la classe a deviné que le froid {arriverait|dict.e-er}. Elle avait vu juste !'
+    text: 'Cette semaine, les élèves de la classe de Hugo {ont|homo.on-ont} construit une station météo. Au lieu d\'acheter des appareils coûteux, ils ont tout fabriqué eux-mêmes. Quatre gobelets {fixés|acc.adjectif} sur deux baguettes {croisées|acc.adjectif} forment un anémomètre : il tourne d\'autant plus vite que le vent souffle fort. Une bouteille {coupée|acc.adjectif} en deux sert de pluviomètre. Chaque matin, Hugo arrive un {peu|homo.peu-peut} plus tôt pour noter les mesures. Les résultats qu\'il a {recueillis|acc.pp-avoir} {sont|homo.son-sont} affichés près du tableau. Hier, la girouette indiquait un vent du nord, {et|homo.et-est} {toute|homo.tout-tous} la classe a deviné que le froid {arriverait|conj.conditionnel}. Elle avait vu juste !'
   },
   {
     id: 'd-inv-t11-3', theme: 'inventions', terre: 11, title: 'Des lettres en métal',
@@ -194,7 +194,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-inv-t12-2', theme: 'inventions', terre: 12, title: 'Les bouchons transformés',
-    text: 'Depuis la rentrée, Inès et Tom collectent les bouchons en plastique que leurs voisins jettent. Un samedi, avec le père d\'Inès, ils ont {fabriqué|conj.passe-compose} une drôle de machine dans le garage. Cette petite presse chauffe doucement les bouchons {broyés|acc.adjectif}. Les morceaux {fondus|acc.adjectif} prennent la forme d\'un moule, {et|homo.et-est} il en sort de jolis porte-clés {colorés|acc.adjectif}. Au concours des jeunes inventeurs, le jury les a {félicités|acc.pp-avoir} pour {leur|homo.leur-leurs} idée. {Quant|homo.quand-quant} aux visiteurs, ils voulaient {tous|homo.tout-tous} repartir avec un souvenir. Les deux amis {ont|homo.on-ont} déjà de nouveaux projets : la semaine prochaine, ils {essaieront|conj.futur} de fabriquer des toupies. Leur atelier ne {chômera|conj.futur} pas de sitôt !'
+    text: 'Depuis la rentrée, Inès et Tom collectent les bouchons en plastique que {leurs|homo.leur-leurs|leur} {voisins|acc.pluriel-nom|voisin} {jettent|acc.sujet-verbe|jette}. Un samedi, avec le père d\'Inès, ils ont {fabriqué|conj.passe-compose} une drôle de machine dans le garage. Cette petite presse chauffe doucement les bouchons {broyés|acc.adjectif}. Les morceaux {fondus|acc.adjectif} prennent la forme d\'un moule, {et|homo.et-est} il en sort de jolis {porte-clés|acc.mots-composes|porte-clefs} {colorés|acc.adjectif}. Au concours des jeunes inventeurs, le jury les a {félicités|acc.pp-avoir} pour {leur|homo.leur-leurs} idée. {Quant|homo.quand-quant} aux visiteurs, ils voulaient {tous|homo.tout-tous} repartir avec un souvenir. Les deux amis {ont|homo.on-ont} déjà de nouveaux projets : la semaine prochaine, ils {essaieront|conj.futur} de fabriquer des toupies. Leur atelier ne {chômera|conj.futur} pas de sitôt !'
   },
   {
     id: 'd-inv-t12-3', theme: 'inventions', terre: 12, title: 'Les carnets de Léonard',

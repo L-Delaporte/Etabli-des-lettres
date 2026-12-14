@@ -96,7 +96,7 @@
     // Palier 4 : saisie, accord avec la réponse placée avant, dans des phrases trompeuses
     H('a6-mys-401', 4, T, 'Les énigmes que Lina nous a', 'proposer', 'proposées', 'étaient très drôles.', '« Nous » ne répond pas à « quoi ? ». Lina a proposé quoi ? « que », c\'est-à-dire « les énigmes » : proposées.'),
     H('a6-mys-402', 4, T, 'Le carnet des enquêtrices, Hugo l\'a', 'oublier', 'oublié', 'sur un banc du parc.', 'Hugo a oublié quoi ? « l\' », qui remplace « le carnet », masculin singulier : le participe reste « oublié ».'),
-    H('a6-mys-403', 4, T, 'Combien d\'énigmes as-tu', 'résoudre', 'résolues', 'depuis le début du jeu de piste ?', 'Tu as résolu quoi ? « combien d\'énigmes », placé avant le verbe : accord au féminin pluriel, résolues.'),
+    H('a6-mys-403', 4, T, 'Combien d\'énigmes as-tu', 'résoudre', 'résolues', 'depuis le début du jeu de piste ?', 'Tu as résolu quoi ? « combien d\'énigmes », placées avant le verbe : accord au féminin pluriel, résolues.'),
     H('a6-mys-404', 4, T, 'Le stylo et la règle que la détective a', 'examiner', 'examinés', 'portent les mêmes empreintes.', '« Que » remplace un nom masculin et un nom féminin, placés avant : accord au masculin pluriel, examinés.'),
     H('a6-mys-405', 4, T, 'Des indices, la détective en a', 'trouver', 'trouvé', 'trois sous le vieux tapis.', 'Piège : « en » est placé avant, mais il ne fait pas accorder le participe. Avec « avoir », on écrit trouvé.'),
     H('a6-mys-406', 4, T, 'Toutes ces devinettes, c\'est mon oncle qui les a', 'inventer', 'inventées', '.', 'Mon oncle a inventé quoi ? « les », qui remplace « ces devinettes », placé avant : accord au féminin pluriel.'),
@@ -179,7 +179,7 @@
     N('a8-mys-207', 2, T, 'La carte au trésor indique', '310', 'trois cent dix', 'pas vers le nord.', '« Cent » est suivi de « dix » : il ne termine pas le nombre et ne prend donc pas de s.'),
     N('a8-mys-208', 2, T, 'Le vieux recueil compte', '99', 'quatre-vingt-dix-neuf', 'énigmes à résoudre.', '« Vingt » est suivi de « dix-neuf » : pas de s, et des traits d\'union entre tous les mots.'),
     N('a8-mys-209', 2, T, 'Le collier disparu vaut plus de', '5 000', 'cinq mille', 'euros.', '« Mille » ne prend jamais de s : on écrit « cinq mille », sans s à la fin.'),
-    N('a8-mys-210', 2, T, 'Le jeu de piste cache', '21', 'vingt et un', 'indices dans le parc.', 'Pour 21, on écrit « vingt et un » avec « et », sans trait d\'union. « Un » va avec « indices », masculin.'),
+    N('a8-mys-210', 2, T, 'Le jeu de piste cache', '21', 'vingt et un', 'indices dans le parc.', 'Pour 21, on écrit « vingt et un » avec « et », sans trait d\'union (ou vingt-et-un depuis 1990). « Un » va avec « indices », masculin.'),
 
     // Palier 3 : saisie, nombres plus longs et dates
     N('a8-mys-301', 3, T, 'Le livre des énigmes contient', '480', 'quatre cent quatre-vingts', 'devinettes.', '« Cent » est suivi d\'un nombre : pas de s. « Vingt », multiplié par quatre, termine le nombre : quatre-vingts.'),
@@ -197,9 +197,9 @@
     N('a8-mys-401', 4, T, 'Le concours d\'énigmes du journal reçoit', '80 000', 'quatre-vingt mille', 'réponses par an.', 'Piège : devant « mille », « vingt » ne termine pas le nombre. Il ne prend donc pas de s, quatre-vingt mille.'),
     N('a8-mys-402', 4, T, 'Plus de', '200 000', 'deux cent mille', 'personnes jouent chaque année à ce jeu d\'énigmes.', 'Piège : « cent » est suivi de « mille », il ne termine pas le nombre. Pas de s, et « mille » reste invariable.'),
     N('a8-mys-403', 4, T, 'Le grand puzzle de la carte au trésor compte', '1800', 'mille huit cents', 'pièces.', '« Cent » est multiplié par huit et termine le nombre : il prend un s, mille huit cents.', { variants: ['dix-huit cents', 'dix-huit-cents'] }),
-    N('a8-mys-404', 4, T, 'Le carnet secret de Margot compte', '71', 'soixante et onze', 'pages.', 'Comme « vingt et un », on écrit « soixante et onze » avec « et », sans trait d\'union.'),
+    N('a8-mys-404', 4, T, 'Le carnet secret de Margot compte', '71', 'soixante et onze', 'pages.', 'Comme « vingt et un », on écrit « soixante et onze » avec « et », sans trait d\'union. Depuis 1990, on peut aussi écrire soixante-et-onze.'),
     N('a8-mys-405', 4, T, 'La grande carte au trésor compte', '2 080', 'deux mille quatre-vingts', 'cases.', '« Mille » est invariable. « Vingt », multiplié par quatre, termine le nombre : il prend un s.'),
-    N('a8-mys-406', 4, T, 'Le dernier indice est caché dans la chambre', '101', 'cent un', 'de l\'hôtel.', 'Pas de « un » devant « cent », et pas de « et » : on écrit « cent un », sans s ni trait d\'union.'),
+    N('a8-mys-406', 4, T, 'Le dernier indice est caché dans la chambre', '101', 'cent un', 'de l\'hôtel.', 'Pas de « un » devant « cent », et pas de « et » : on écrit « cent un », sans s. L\'écriture traditionnelle ne met pas de trait d\'union ; depuis 1990, on peut aussi écrire cent-un.'),
     N('a8-mys-407', 4, T, 'Les romans d\'Agatha Christie se sont vendus à plus de', '2 000 000 000', 'deux milliards', 'd\'exemplaires.', 'Piège : « milliard » n\'est pas un nombre comme « mille », c\'est un nom : il prend un s, deux milliards.'),
     N('a8-mys-408', 4, T, 'Le vieux registre du château contient', '581', 'cinq cent quatre-vingt-un', 'noms.', '« Cent » et « vingt » sont suivis d\'autres nombres : aucun s. Pas de « et » après quatre-vingt.'),
     N('a8-mys-409', 4, T, 'Le jeu de piste dure exactement', '41', 'quarante et une', 'minutes.', 'Piège : « minutes » est un nom féminin, alors « un » devient « une » : quarante et une minutes.'),

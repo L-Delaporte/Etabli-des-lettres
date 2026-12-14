@@ -56,7 +56,7 @@
 
   LettresBank.add('voc-2', [
     // Palier 1 : dé-, in-, re-, mal-, pré-, sur-
-    P('v2-cui-101', 1, T, 'Quel mot veut dire le contraire de [congeler] des framboises ?', 'décongeler', ['recongeler', 'surgeler', 'précongeler'], 'Congeler vient du latin congelare, de gelu, « gel ». Le préfixe dé-, du latin de-, défait l\'action : décongeler.'),
+    P('v2-cui-101', 1, T, 'Quel mot veut dire le contraire de [congeler] des framboises ?', 'décongeler', ['recongeler', 'surgeler', 'précongeler'], 'Congeler vient du latin congelare, de gelu, « gel ». Le préfixe dé-, du latin dis-, défait l\'action : décongeler.'),
     P('v2-cui-102', 1, T, 'Quel verbe veut dire « [faire] encore » la recette des cookies ?', 'refaire', ['défaire', 'surfaire', 'parfaire'], 'Faire vient du latin facere. Le préfixe re-, venu du latin, marque la répétition : refaire, c\'est faire de nouveau.'),
     P('v2-cui-103', 1, T, 'Quel mot veut dire le contraire de [couvrir] la casserole ?', 'découvrir', ['recouvrir', 'couvercle', 'découper'], 'Couvrir vient du latin cooperire, « couvrir entièrement ». Avec dé-, découvrir, c\'est ôter ce qui couvre ; couverture en vient aussi.'),
     P('v2-cui-104', 1, T, 'Pour la pâte à crêpes, quel mot veut dire « [lire] encore » la recette ?', 'relire', ['délire', 'élire', 'relier'], 'Lire vient du latin legere, « cueillir, lire ». Re- marque la répétition : relire la recette, c\'est la lire de nouveau.'),
@@ -144,7 +144,7 @@
     S('v3-cui-406', 4, T, 'Quel nom ne désigne PAS une [personne] ?', 'compotier', ['pâtissier', 'poissonnier', 'fromager'], 'Compotier vient de compote, du latin composita, « mélangée ». Ici, -ier nomme un récipient : la coupe à compote.'),
     S('v3-cui-407', 4, T, 'Dans quel mot -ette ne veut-il PAS dire « [petit] » ?', 'assiette', ['maisonnette', 'fourchette', 'gouttelette'], 'Assiette vient du latin populaire assedita, de assidere, « être assis » : d\'abord la place des convives à table, puis le plat.'),
     S('v3-cui-408', 4, T, 'L\'adjectif savant en -able qui veut dire « qu\'on peut [boire] », pour l\'eau du robinet ?', 'potable', ['portable', 'notable', 'palpable'], 'Potable vient du latin potabilis, de potare, « boire », comme potion. Le suffixe -able signifie « qu\'on peut ».'),
-    S('v3-cui-409', 4, T, 'Quel mot est un [adverbe] fabriqué avec -ment ?', 'goulûment', ['aliment', 'condiment', 'assortiment'], 'Goulu vient de gueule, du latin gula, « gosier ». L\'adverbe goulûment, formé avec -ment, prend un accent circonflexe.'),
+    S('v3-cui-409', 4, T, 'Quel mot est un [adverbe] fabriqué avec -ment ?', 'goulûment', ['aliment', 'condiment', 'assortiment'], 'Goulu vient de gueule, du latin gula, « gosier ». L\'adverbe goulûment, formé avec -ment, prend souvent un accent circonflexe (on écrit aussi goulument).'),
     S('v3-cui-410', 4, T, 'Dans « Le [saucier] prépare les sauces du restaurant », que désigne -ier ?', 'un métier', ['un récipient', 'un arbre', 'une action'], 'Sauce vient du latin salsa, « chose salée », de sal. Dans une brigade de cuisine, le saucier prépare fonds et sauces.')
   ]);
 

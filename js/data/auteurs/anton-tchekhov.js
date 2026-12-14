@@ -5,7 +5,7 @@ LettresBank.auteur('anton-tchekhov', {
   pays: 'Russie',
   photo: { texte: 'domaine public', lien: 'https://commons.wikimedia.org/wiki/File:Anton_Chekhov_with_bow-tie_sepia_image.jpg' },
   bio: [
-    'Anton Tchekhov naît en 1860 à Taganrog, au sud de la Russie. Après l\'école, il doit aider à l\'épicerie de son père. Il étudie ensuite la médecine à Moscou et écrit des histoires drôles pour les journaux, afin de nourrir sa famille.',
+    'Anton Tchekhov naît en 1860 à Taganrog, au sud de la Russie. Écolier, il doit aider après les cours à l\'épicerie de son père. Il étudie ensuite la médecine à Moscou et écrit des histoires drôles pour les journaux, afin de nourrir sa famille.',
     'Devenu médecin, il n\'arrête jamais d\'écrire : il publie plus de six cents textes, surtout des nouvelles et des pièces de théâtre.',
     'Il donne un conseil resté célèbre : si un fusil est accroché au mur au début d\'une pièce, il doit servir avant la fin. Sinon, il faut l\'enlever !'
   ],

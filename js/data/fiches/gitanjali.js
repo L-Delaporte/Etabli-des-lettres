@@ -49,9 +49,9 @@ LettresBank.fiche('gitanjali', {
     ]
   },
   quiz: [
-    { q: 'Quel prix Tagore reçoit-il en 1913 pour ce recueil ?', choix: ['le prix Nobel de littérature', 'le prix Goncourt', 'le prix Pulitzer', 'le prix Femina'], ok: 0 },
+    { q: 'Dans le premier poème, à quel instrument le poète se compare-t-il ?', choix: ['une flûte de roseau', 'une harpe aux cordes d\'or', 'un tambour de fête', 'une cloche de temple'], ok: 0 },
     { q: 'Quel écrivain français a traduit ces poèmes ?', choix: ['André Gide', 'Victor Hugo', 'Paul Verlaine', 'Jules Verne'], ok: 0 },
-    { q: 'Dans quelle langue Tagore a-t-il d\'abord écrit ses poèmes ?', choix: ['le bengali', 'le sanskrit', 'l\'hindi', 'le persan'], ok: 0 }
+    { q: 'Sur le rivage de la mer, avec quoi les enfants font-ils leurs bateaux ?', choix: ['des feuilles sèches', 'des morceaux d\'écorce', 'du papier plié', 'des tiges de roseau'], ok: 0 }
   ],
   carte: { nom: 'Rabindranath Tagore', dates: '1861-1941', fait: 'Poète, musicien et peintre, il a écrit les paroles des hymnes nationaux de l\'Inde et du Bangladesh. Il fut le premier non-Européen à recevoir le prix Nobel de littérature.' }
 });

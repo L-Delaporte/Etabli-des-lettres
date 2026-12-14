@@ -14,11 +14,11 @@ LettresBank.dictees([
   },
   {
     id: 'd-voy-04', theme: 'voyages', level: 2, title: 'Une journée à Paris',
-    text: 'Léa visite Paris avec sa grand-mère. Ce matin, elles {montent|acc.sujet-verbe} en haut de la tour Eiffel. De {là|homo.la-la}, les toits gris {et|homo.et-est} les {ponts|acc.pluriel-nom} de la Seine {ressemblent|acc.sujet-verbe} {à|homo.a-a} une maquette. L\'après-midi, elles {se|homo.ce-se} promènent dans un grand jardin fleuri. Le soir, Léa {a|homo.a-a} écrit une carte postale à ses parents pour {raconter|dict.e-er} sa journée.'
+    text: 'Léa visite Paris avec sa grand-mère. Ce matin, elles {montent|acc.sujet-verbe} en haut de la tour Eiffel. De {là|homo.la-la}, les toits gris {et|homo.et-est} les {ponts|acc.pluriel-nom} de la Seine {ressemblent|acc.sujet-verbe} {à|homo.a-a} une maquette. L\'après-midi, elles {se|homo.ce-se} promènent dans un grand jardin fleuri. Le soir, Léa écrit une carte postale à ses parents pour {raconter|dict.e-er} sa journée.'
   },
   {
     id: 'd-voy-05', theme: 'voyages', level: 3, title: 'Les dunes dorées',
-    text: 'L\'été dernier, Samir {a|homo.a-a} traversé une partie du désert avec {son|homo.son-sont} oncle. Chaque matin, les {dromadaires|acc.pluriel-nom} {attendaient|acc.sujet-verbe} près des tentes. Ils avançaient lentement sur les dunes {dorées|acc.adjectif}, et le sable chaud brillait sous le soleil. À midi, la petite caravane {se|homo.ce-se} reposait à l\'ombre des palmiers d\'une oasis. On buvait du thé à la menthe {ou|homo.ou-ou} {on|homo.on-ont} écoutait les histoires du guide. Le soir, le ciel {était|dict.e-er} couvert d\'étoiles. Samir n\'a jamais oublié ces nuits {merveilleuses|acc.adjectif} où le silence était si doux.'
+    text: 'L\'été dernier, Samir {a|homo.a-a} traversé une partie du désert avec {son|homo.son-sont} oncle. Chaque matin, les {dromadaires|acc.pluriel-nom} {attendaient|acc.sujet-verbe} près des tentes. Ils avançaient lentement sur les dunes {dorées|acc.adjectif}, et le sable chaud brillait sous le soleil. À midi, la petite caravane {se|homo.ce-se} reposait à l\'ombre des palmiers d\'une oasis. On buvait du thé à la menthe {ou|homo.ou-ou} {on|homo.on-ont} écoutait les histoires du guide. Le soir, le ciel {était|conj.imparfait} couvert d\'étoiles. Samir n\'a jamais oublié ces nuits {merveilleuses|acc.adjectif} où le silence était si doux.'
   },
   {
     id: 'd-voy-06', theme: 'voyages', level: 3, title: 'Des lumières dans le ciel',
@@ -70,7 +70,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-voy-t04-1', theme: 'voyages', terre: 4, title: 'Le train à vapeur',
-    text: 'Autrefois, mon grand-père {prenait|conj.imparfait} un train à vapeur pour {aller|dict.e-er} chez ses cousins. La locomotive {soufflait|conj.imparfait} de gros nuages blancs. Les voyageurs {mangeaient|conj.imparfait} {leur|homo.leur-leurs} goûter en regardant les vaches. Le contrôleur {leur|homo.leur-leurs} {souriait|conj.imparfait} toujours. Aujourd\'hui, il adore nous {raconter|dict.e-er} ces souvenirs.'
+    text: 'Autrefois, mon grand-père {prenait|conj.imparfait} un train à vapeur pour {aller|dict.e-er} chez ses cousins. La locomotive {soufflait|conj.imparfait} de gros nuages blancs. Les voyageurs {mangeaient|conj.imparfait} {leur|homo.leur-leurs|leurs} {goûter|acc.pluriel-nom|goûters} en regardant les vaches. Le contrôleur {leur|homo.leur-leurs} {souriait|conj.imparfait} toujours. Aujourd\'hui, il adore nous {raconter|dict.e-er} ces souvenirs.'
   },
   {
     id: 'd-voy-t04-2', theme: 'voyages', terre: 4, title: 'Les ponts de Venise',
@@ -82,7 +82,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-voy-t04-4', theme: 'voyages', terre: 4, defi: true, title: 'Les bus rouges de Londres',
-    text: 'Quand Malo {habitait|conj.imparfait} à Londres, il {adorait|conj.imparfait} {monter|dict.e-er} dans les bus rouges à deux {étages|acc.pluriel-nom}. Avec ses voisins, il s\'installait toujours en haut, tout devant. De là, ils {admiraient|conj.imparfait} les {parcs|acc.pluriel-nom}, les ponts et la grande horloge. Parfois, des touristes {leur|homo.leur-leurs} {demandaient|conj.imparfait} {leur|homo.leur-leurs} chemin. Malo {était|conj.imparfait} fier de les {aider|dict.e-er} !'
+    text: 'Quand Malo {habitait|conj.imparfait} à Londres, il {adorait|conj.imparfait} {monter|dict.e-er} dans les bus rouges à deux {étages|acc.pluriel-nom}. Avec ses voisins, il s\'installait toujours en haut, tout devant. De là, ils {admiraient|conj.imparfait} les {parcs|acc.pluriel-nom}, les ponts et la grande horloge. Parfois, des touristes {leur|homo.leur-leurs} {demandaient|conj.imparfait} {leur|homo.leur-leurs|leurs} {chemin|acc.pluriel-nom|chemins}. Malo {était|conj.imparfait} fier de les {aider|dict.e-er} !'
   }
 ]);
 
@@ -102,7 +102,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-voy-t05-4', theme: 'voyages', terre: 5, title: 'Le grand rêve de Nina', defi: true,
-    text: 'Plus tard, Nina {fera|conj.futur} le tour du monde. Elle {glissera|conj.futur} dans {ses|homo.ces-ses} {valises|acc.pluriel-nom} un carnet et une boussole. Elle {admirera|conj.futur} les {pyramides|acc.pluriel-nom} d\'Égypte et les temples du Japon. Tout a commencé un soir : sa tante s\'est assise près d\'elle avec un vieil atlas. C\'est en tournant {ces|homo.ces-ses} pages {jaunies|acc.adjectif} que son rêve {est|homo.et-est} né.'
+    text: 'Plus tard, Nina {fera|conj.futur} le tour du monde. Elle {glissera|conj.futur} dans {ses|homo.ces-ses} {valises|acc.pluriel-nom} un carnet et une boussole. Elle {admirera|conj.futur} les {pyramides|acc.pluriel-nom} d\'Égypte et les temples du Japon. Tout a commencé un soir : sa tante s\'est assise près d\'elle avec un vieil atlas. C\'est en tournant {ces|homo.ces-ses|ses} pages {jaunies|acc.adjectif} que son rêve {est|homo.et-est} né.'
   },
   {
     id: 'd-voy-t06-3', theme: 'voyages', terre: 6, title: 'Au musée des trains',
@@ -162,11 +162,11 @@ LettresBank.dictees([
   },
   {
     id: 'd-voy-t09-4', theme: 'voyages', terre: 9, defi: true, title: 'La valise aux autocollants',
-    text: 'Dans le grenier, Léa a découvert la vieille valise de son grand-père. Les {autocollants|acc.pluriel-nom} qu\'il avait {collés|acc.pp-avoir} dessus racontaient {tous|homo.tout-tous} ses voyages : Londres, Venise, Lisbonne et Rome. Léa {a|homo.a-a} demandé {à|homo.a-a} son grand-père de lui raconter ces voyages. Il en a raconté quelques-uns, un {peu|homo.peu-peut} rêveur. Les {souvenirs|acc.pluriel-nom} qu\'il a {partagés|acc.pp-avoir} ce soir-là {étaient|conj.imparfait} drôles {et|homo.et-est} tendres. Cet été, Léa partira avec cette valise. Elle {peut|homo.peu-peut} déjà imaginer le premier autocollant qu\'elle y ajoutera !'
+    text: 'Dans le grenier, Léa a découvert la vieille valise de son grand-père. Les {autocollants|acc.pluriel-nom} qu\'il avait {collés|acc.pp-avoir} dessus racontaient {tous|homo.tout-tous} ses voyages : Londres, Venise, Lisbonne et Rome. Léa {a|homo.a-a} demandé {à|homo.a-a} son grand-père de lui raconter {ces|homo.ces-ses|ses} voyages. Il en a raconté quelques-uns, un {peu|homo.peu-peut} rêveur. Les {souvenirs|acc.pluriel-nom} qu\'il a {partagés|acc.pp-avoir} ce soir-là {étaient|conj.imparfait} drôles {et|homo.et-est} tendres. Cet été, Léa partira avec cette valise. Elle {peut|homo.peu-peut} déjà imaginer le premier autocollant qu\'elle y ajoutera !'
   },
   {
     id: 'd-voy-t10-3', theme: 'voyages', terre: 10, title: 'Les gondoles de Venise',
-    text: 'À Venise, Hugo {et|homo.et-est} sa mère ont loué une petite chambre qui donnait sur un canal. Chaque matin, sous {leur|homo.leur-leurs} fenêtre, {glissaient|acc.sujet-verbe} de longues {gondoles|acc.pluriel-nom} noires. Les {gondoliers|acc.pluriel-nom} qui les {conduisaient|acc.sujet-verbe} chantaient parfois. Hugo aimait les ruelles étroites {où|homo.ou-ou} l\'on se perd {et|homo.et-est} {où|homo.ou-ou} l\'on se retrouve toujours. Les masques que les artisans peignaient dans {leurs|homo.leur-leurs} ateliers le {fascinaient|acc.sujet-verbe}. Le dernier soir, sur la grande place, {jouait|acc.sujet-verbe} un petit orchestre qu\'ils {ont|homo.on-ont} écouté jusqu\'à la nuit.'
+    text: 'À Venise, Hugo {et|homo.et-est} sa mère ont loué une petite chambre qui donnait sur un canal. Chaque matin, sous {leur|homo.leur-leurs|leurs} {fenêtre|acc.pluriel-nom|fenêtres}, {glissaient|acc.sujet-verbe} de longues {gondoles|acc.pluriel-nom} noires. Les {gondoliers|acc.pluriel-nom} qui les {conduisaient|acc.sujet-verbe} chantaient parfois. Hugo aimait les ruelles étroites {où|homo.ou-ou} l\'on se perd {et|homo.et-est} {où|homo.ou-ou} l\'on se retrouve toujours. Les masques que les artisans peignaient dans {leurs|homo.leur-leurs} ateliers le {fascinaient|acc.sujet-verbe}. Le dernier soir, sur la grande place, {jouait|acc.sujet-verbe} un petit orchestre qu\'ils {ont|homo.on-ont} écouté jusqu\'à la nuit.'
   },
   {
     id: 'd-voy-t10-4', theme: 'voyages', terre: 10, defi: true, title: 'Le train des nuages',

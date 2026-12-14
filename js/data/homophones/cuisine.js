@@ -182,7 +182,7 @@
     L('h4-cui-406', 4, T, 'Avant de servir la sauce, le chef', 'la', 'goûte une dernière fois.'),
     R('h4-cui-407', 4, T, 'Les invités ont adoré le dessert : nous', 'leur', 'avons donné la recette.'),
     L('h4-cui-408', 4, T, 'Ce n\'est pas', 'là', 'que je range la farine, mais dans le placard du haut.', 'Ici, le mot désigne un endroit : on pourrait dire « pas ici », donc « là » avec l\'accent, à ne pas confondre avec « la farine ».'),
-    R('h4-cui-409', 4, T, 'Les apprentis attendent : le chef', 'leur', 'tend les cuillères pour goûter les sauces.', 'Devant le verbe « tend », « leur » veut dire « à eux » : il ne prend jamais de s, même si des mots au pluriel suivent.'),
+    R('h4-cui-409', 4, T, 'Les apprentis attendent : le chef', 'leur', 'tend les cuillères pour goûter les sauces.', 'Devant le verbe « tend », « leur » veut dire « à eux » : c\'est le pronom personnel, qui ne prend jamais de s, même si des mots au pluriel suivent.'),
     L('h4-cui-410', 4, T, 'Il restait un macaron et Zoé', 'l\'a', 'croqué avec le sourire.')
   ]);
 })();

@@ -50,8 +50,8 @@ LettresBank.fiche('boite-malachite', {
     ]
   },
   quiz: [
-    { q: 'Dans quelles montagnes se passent les contes ?', choix: ['l\'Oural', 'les Alpes', 'le Caucase', 'les Pyrénées'], ok: 0 },
-    { q: 'De quelle couleur est la malachite ?', choix: ['verte', 'rouge', 'bleue', 'noire'], ok: 0 },
+    { q: 'En quel animal la Maîtresse de la Montagne peut-elle se changer ?', choix: ['en lézard', 'en chouette', 'en renard', 'en écureuil'], ok: 0 },
+    { q: 'Dans le conte La Boîte de malachite, à qui les bijoux de la boîte vont-ils parfaitement ?', choix: ['à la fille de Stepan', 'à la femme de Stepan', 'à la mère de Stepan', 'à la sœur de Stepan'], ok: 0 },
     { q: 'Que rêve de créer le jeune Danilo ?', choix: ['une fleur de pierre', 'une couronne d\'or', 'une horloge', 'un miroir magique'], ok: 0 }
   ],
   carte: { nom: 'Pavel Bajov', dates: '1879-1950', fait: 'Fils d\'un ouvrier de l\'Oural, il a fait des vieilles histoires de mineurs des contes très lus en Russie, dont Prokofiev a tiré un ballet.' }

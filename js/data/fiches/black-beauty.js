@@ -51,8 +51,8 @@ LettresBank.fiche('black-beauty', {
     ]
   },
   quiz: [
-    { q: 'Qui raconte l\'histoire de Black Beauty ?', choix: ['le cheval lui-même', 'son premier maître', 'un jeune palefrenier', 'la jument Ginger'], ok: 0 },
-    { q: 'Quelle marque blanche Black Beauty porte-t-il sur le front ?', choix: ['une étoile', 'un croissant', 'une longue raie', 'un cœur'], ok: 0 },
+    { q: 'Qui choisit le nom de « Black Beauty » pour le jeune cheval ?', choix: ['la femme de son nouveau maître', 'le fermier Grey, son premier maître', 'John Manly, le cocher', 'Ginger, la jument alezane'], ok: 0 },
+    { q: 'À Londres, quel travail Black Beauty fait-il pendant des années ?', choix: ['il tire un fiacre', 'il travaille dans un cirque', 'il court des courses', 'il tire une péniche'], ok: 0 },
     { q: 'Quel animal est Merrylegs, qui promène les enfants de la maison ?', choix: ['un petit poney', 'un chien de chasse', 'un âne', 'une jument de trait'], ok: 0 }
   ],
   carte: { nom: 'Anna Sewell', dates: '1820-1878', fait: 'Blessée aux chevilles dans sa jeunesse, elle se déplaçait en voiture à cheval. Black Beauty est le seul livre qu\'elle a écrit.' }

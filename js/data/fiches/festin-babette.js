@@ -51,7 +51,7 @@ LettresBank.fiche('festin-babette', {
   },
   quiz: [
     { q: 'Comment s\'appellent les deux sœurs ?', choix: ['Martine et Philippa', 'Marthe et Marie', 'Anna et Ingrid', 'Sophie et Karen'], ok: 0 },
-    { q: 'Dans quel pays se trouve le village de l\'histoire ?', choix: ['en Norvège', 'en France', 'en Islande', 'en Écosse'], ok: 0 },
+    { q: 'Comment Babette obtient-elle l\'argent qui paie le grand dîner ?', choix: ['elle gagne à la loterie', 'elle reçoit un héritage', 'elle vend ses bijoux', 'elle fait un emprunt'], ok: 0 },
     { q: 'Quel est le talent de Philippa quand elle est jeune ?', choix: ['le chant', 'la peinture', 'la danse', 'la cuisine'], ok: 0 }
   ],
   carte: { nom: 'Karen Blixen', dates: '1885-1962', fait: 'Elle a dirigé une plantation de café au Kenya pendant près de vingt ans, et l\'a racontée dans son livre La Ferme africaine.' }

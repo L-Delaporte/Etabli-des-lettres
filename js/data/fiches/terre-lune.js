@@ -49,9 +49,9 @@ LettresBank.fiche('terre-lune', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appelle le club des artilleurs ?', choix: ['le Gun-Club', 'le Reform-Club', 'le Club des savants', 'le Lunar-Club'], ok: 0 },
-    { q: 'Dans quelle ville le club a-t-il son siège ?', choix: ['Baltimore', 'New York', 'Boston', 'Chicago'], ok: 0 },
-    { q: 'Qui est le président du club ?', choix: ['Impey Barbicane', 'J.-T. Maston', 'Phileas Fogg', 'le capitaine Nicholl'], ok: 0 }
+    { q: 'Quel nom donne-t-on au canon géant ?', choix: ['la Columbiad', 'la Grosse Bertha', 'la Lunaire', 'l\'Américaine'], ok: 0 },
+    { q: 'Dans quel État américain le canon est-il finalement construit ?', choix: ['la Floride', 'la Californie', 'le Maryland', 'la Virginie'], ok: 0 },
+    { q: 'De quel pays vient Michel Ardan, qui veut voyager dans le projectile ?', choix: ['de France', 'd\'Angleterre', 'd\'Italie', 'd\'Allemagne'], ok: 0 }
   ],
   carte: { nom: 'Jules Verne', dates: '1828-1905', fait: 'Un siècle avant les missions Apollo, il imaginait déjà un départ vers la Lune depuis la Floride.' }
 });

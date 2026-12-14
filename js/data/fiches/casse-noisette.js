@@ -51,9 +51,9 @@ LettresBank.fiche('casse-noisette', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appelle le frère de Marie ?', choix: ['Fritz', 'Hans', 'Karl', 'Otto'], ok: 0 },
+    { q: 'Qu\'arrive-t-il à Casse-Noisette quand on lui fait casser des noix trop dures ?', choix: ['il perd des dents', 'il perd un bras', 'sa tête se décolle', 'son manteau se déchire'], ok: 0 },
     { q: 'Comment s\'appelle le parrain des enfants ?', choix: ['Drosselmeier', 'Stahlbaum', 'Hitzig', 'Pirlipat'], ok: 0 },
-    { q: 'Quelle fête célèbre la famille au début du conte ?', choix: ['Noël', 'Pâques', 'le Nouvel An', 'un anniversaire'], ok: 0 }
+    { q: 'Quel jouet mécanique le parrain Drosselmeier offre-t-il aux enfants ?', choix: ['un château', 'un moulin à eau', 'un bateau à voiles', 'un cirque de bois'], ok: 0 }
   ],
   carte: { nom: 'E. T. A. Hoffmann', dates: '1776-1822', fait: 'Juge, compositeur et dessinateur, il a changé son prénom Wilhelm en Amadeus par amour pour la musique de Mozart.' }
 });

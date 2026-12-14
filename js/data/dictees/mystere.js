@@ -6,7 +6,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-mys-02', theme: 'mystere', level: 1, title: 'Le message à l\'envers',
-    text: 'Entre deux livres, Clara découvre un message {codé|dict.e-er}. Les {lettres|acc.pluriel-nom} {sont|homo.son-sont} {écrites|acc.adjectif} {à|homo.a-a} l\'envers. Avec un miroir, elle lit enfin la phrase : rendez-vous sous le grand chêne à midi ! C\'est {son|homo.son-sont} ami Jules qui organise un jeu de piste.'
+    text: 'Entre deux livres, Clara découvre un message {codé|dict.e-er}. Les {lettres|acc.pluriel-nom} {sont|homo.son-sont} {écrites|acc.pp-etre} {à|homo.a-a} l\'envers. Avec un miroir, elle lit enfin la phrase : rendez-vous sous le grand chêne à midi ! C\'est {son|homo.son-sont} ami Jules qui organise un jeu de piste.'
   },
   {
     id: 'd-mys-03', theme: 'mystere', level: 2, title: 'Les clés de la boulangerie',
@@ -14,7 +14,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-mys-04', theme: 'mystere', level: 2, title: 'Des traces dans la neige',
-    text: 'Ce matin, le jardin {est|homo.et-est} couvert de neige fraîche. Près de la cabane, Malo et Jade {repèrent|acc.sujet-verbe} des empreintes {étranges|acc.adjectif}. Elles {sont|homo.son-sont} petites {et|homo.et-est} {ovales|acc.adjectif}, avec quatre doigts. Les enfants {ouvrent|acc.sujet-verbe} {leur|homo.leur-leurs} livre sur les animaux pour {comparer|dict.e-er}. La réponse est claire : un renard {a|homo.a-a} traversé le jardin pendant la nuit !'
+    text: 'Ce matin, le jardin {est|homo.et-est} couvert de neige fraîche. Près de la cabane, Malo et Jade {repèrent|acc.sujet-verbe} des empreintes {étranges|acc.adjectif}. Elles {sont|homo.son-sont} petites {et|homo.et-est} {ovales|acc.adjectif}, avec quatre doigts. Les enfants {ouvrent|acc.sujet-verbe} {leur|homo.leur-leurs|leurs} {livre|acc.pluriel-nom|livres} sur les animaux pour {comparer|dict.e-er}. La réponse est claire : un renard {a|homo.a-a} traversé le jardin pendant la nuit !'
   },
   {
     id: 'd-mys-05', theme: 'mystere', level: 3, title: 'La statue qui voyageait',
@@ -70,7 +70,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-mys-t04-1', theme: 'mystere', terre: 4, title: 'Le gourmand du verger',
-    text: 'L\'été dernier, les cerises du verger {disparaissaient|conj.imparfait} chaque matin. Mes cousins {voulaient|conj.imparfait} {démasquer|dict.e-er} le gourmand. Ils {guettaient|conj.imparfait} les arbres avec {leurs|homo.leur-leurs} jumelles et {leur|homo.leur-leurs} carnet. Le coupable {était|conj.imparfait} un merle rusé : il {venait|conj.imparfait} {picorer|dict.e-er} {à|homo.a-a} l\'aube avec ses petits !'
+    text: 'L\'été dernier, les cerises du verger {disparaissaient|conj.imparfait} chaque matin. Mes cousins {voulaient|conj.imparfait} {démasquer|dict.e-er} le gourmand. Ils {guettaient|conj.imparfait} les arbres avec {leurs|homo.leur-leurs} jumelles et {leur|homo.leur-leurs|leurs} {carnet|acc.pluriel-nom|carnets}. Le coupable {était|conj.imparfait} un merle rusé : il {venait|conj.imparfait} {picorer|dict.e-er} {à|homo.a-a} l\'aube avec ses petits !'
   },
   {
     id: 'd-mys-t04-2', theme: 'mystere', terre: 4, title: 'Les codes de grand-mère',
@@ -82,7 +82,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-mys-t04-4', theme: 'mystere', terre: 4, title: 'La chasse aux énigmes', defi: true,
-    text: 'Chaque année, pour l\'anniversaire des jumeaux, papa {préparait|conj.imparfait} une chasse aux énigmes. Chaque indice {était|conj.imparfait} {caché|dict.e-er} dans un lieu : sous un coussin, dans un livre {ou|homo.ou-ou} au fond d\'une botte. Les invités {devaient|conj.imparfait} {déchiffrer|dict.e-er} des messages {codés|acc.adjectif} pour {avancer|dict.e-er}. À la fin, ils {trouvaient|conj.imparfait} {leurs|homo.leur-leurs} cadeaux et {leur|homo.leur-leurs} gâteau {préféré|dict.e-er} !'
+    text: 'Chaque année, pour l\'anniversaire des jumeaux, papa {préparait|conj.imparfait} une chasse aux énigmes. Chaque indice {était|conj.imparfait} {caché|dict.e-er} dans un lieu : sous un coussin, dans un livre {ou|homo.ou-ou} au fond d\'une botte. Les invités {devaient|conj.imparfait} {déchiffrer|dict.e-er} des messages {codés|acc.adjectif} pour {avancer|dict.e-er}. À la fin, ils {trouvaient|conj.imparfait} {leurs|homo.leur-leurs|leur} {cadeaux|acc.pluriel-nom|cadeau} et {leur|homo.leur-leurs} gâteau {préféré|dict.e-er} !'
   }
 ]);
 
@@ -118,7 +118,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-mys-t07-2', theme: 'mystere', terre: 7, title: 'Les chaussettes disparues',
-    text: 'Depuis lundi, plusieurs {chaussettes|acc.pluriel-nom} de Hugo {sont|homo.son-sont} {parties|acc.pp-etre} du panier à linge. Hugo {est|homo.et-est} {resté|acc.pp-etre} caché derrière la porte toute la soirée. Soudain, sa chienne {est|homo.et-est} {entrée|acc.pp-etre} sans bruit. Elle {a|homo.a-a} pris une chaussette dans sa gueule, puis elle l\'a emportée sous le lit. {Là|homo.la-la}, Hugo a découvert un vrai trésor : toutes les chaussettes étaient {entassées|acc.adjectif} dans un coin, bien au chaud !'
+    text: 'Depuis lundi, plusieurs {chaussettes|acc.pluriel-nom} de Hugo {sont|homo.son-sont} {parties|acc.pp-etre} du panier à linge. Hugo {est|homo.et-est} {resté|acc.pp-etre} caché derrière la porte toute la soirée. Soudain, sa chienne {est|homo.et-est} {entrée|acc.pp-etre} sans bruit. Elle {a|homo.a-a} pris une chaussette dans sa gueule, puis elle l\'a emportée sous le lit. {Là|homo.la-la}, Hugo a découvert un vrai trésor : toutes les chaussettes étaient {entassées|acc.pp-etre} dans un coin, bien au chaud !'
   },
   {
     id: 'd-mys-t07-3', theme: 'mystere', terre: 7, title: 'Le mot de passe oublié',
@@ -198,7 +198,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-mys-t12-3', theme: 'mystere', terre: 12, title: 'Le mot de passe',
-    text: 'Les enfants du quartier ont construit une cabane au fond du parc. Pour y entrer, il faut connaître le mot de passe, qui change chaque semaine. Cette fois, Nina {a|homo.a-a} reçu un message {étrange|acc.adjectif}, rempli de lettres sans aucun sens. Une note précise que chaque lettre {a|homo.a-a} été remplacée par la suivante de l\'alphabet. Nina reprend {son|homo.son-sont} crayon et, lettre après lettre, déchiffre patiemment le mot {mystérieux|acc.adjectif} : soleil ! Devant la cabane, {ses|homo.ces-ses} amis l\'attendaient déjà, {impatients|acc.adjectif}. {Quand|homo.quand-quant} elle prononce le mot, la porte s\'ouvre sous les {applaudissements|acc.pluriel-nom}. Nina a gagné le droit d\'inventer le prochain code. Elle {cachera|conj.futur} son message dans les {premières|acc.adjectif} lettres d\'un poème.'
+    text: 'Les enfants du quartier ont construit une cabane au fond du parc. Pour y entrer, il faut connaître le mot de passe, qui change chaque semaine. Cette fois, Nina {a|homo.a-a} reçu un message {étrange|acc.adjectif}, rempli de lettres sans aucun sens. Une note précise que chaque lettre {a|homo.a-a} été remplacée par la suivante de l\'alphabet. Nina reprend {son|homo.son-sont} crayon et, lettre après lettre, déchiffre patiemment le mot {mystérieux|acc.adjectif} : soleil ! Devant la cabane, {ses|homo.ces-ses} amis l\'attendent déjà, {impatients|acc.adjectif}. {Quand|homo.quand-quant} elle prononce le mot, la porte s\'ouvre sous les {applaudissements|acc.pluriel-nom}. Nina a gagné le droit d\'inventer le prochain code. Elle {cachera|conj.futur} son message dans les {premières|acc.adjectif} lettres d\'un poème.'
   },
   {
     id: 'd-mys-t12-4', theme: 'mystere', terre: 12, defi: true, title: 'Le piano muet',

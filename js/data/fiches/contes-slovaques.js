@@ -49,7 +49,7 @@ LettresBank.fiche('contes-slovaques', {
   },
   quiz: [
     { q: 'À quoi la plus jeune princesse compare-t-elle son amour pour son père ?', choix: ['au sel', 'à l\'or', 'au miel', 'au pain'], ok: 0 },
-    { q: 'Dans le conte du sel, qui demande aux princesses combien elles l\'aiment ?', choix: ['leur père, le roi', 'leur mère, la reine', 'un vieux magicien', 'un prince voisin'], ok: 0 },
+    { q: 'Dans le conte du sel, que fait le roi, vexé par la réponse de sa plus jeune fille ?', choix: ['il la chasse du château', 'il l\'enferme dans une tour', 'il la marie à un berger', 'il lui donne tout son or'], ok: 0 },
     { q: 'Combien de filles a le roi dans le conte du sel ?', choix: ['trois', 'deux', 'sept', 'douze'], ok: 0 }
   ],
   carte: { nom: 'Pavol Dobšinský', dates: '1828-1885', fait: 'Pasteur de village, il a passé sa vie à recueillir les contes de son peuple, à une époque où la langue slovaque était tenue à l\'écart.' }

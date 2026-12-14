@@ -50,7 +50,7 @@ LettresBank.fiche('legendes-boheme', {
   },
   quiz: [
     { q: 'Quelle ville Libuše voit-elle dans sa vision ?', choix: ['Prague', 'Vienne', 'Brno', 'Budapest'], ok: 0 },
-    { q: 'Qui conduit le peuple jusqu\'en Bohême ?', choix: ['l\'ancêtre Čech', 'Krok', 'Přemysl', 'Libuše'], ok: 0 },
+    { q: 'Que fait Přemysl quand les envoyés de Libuše viennent le chercher ?', choix: ['il laboure son champ', 'il pêche dans la rivière', 'il garde ses moutons', 'il coupe du bois'], ok: 0 },
     { q: 'Combien de filles a le sage Krok ?', choix: ['trois', 'deux', 'quatre', 'sept'], ok: 0 }
   ],
   carte: { nom: 'Alois Jirásek', dates: '1851-1930', fait: 'Professeur d\'histoire, il a écrit de nombreux romans pour faire connaître aux Tchèques le passé de leur pays.' }

@@ -49,8 +49,8 @@ LettresBank.fiche('fables-esope', {
     ]
   },
   quiz: [
-    { q: 'Qui fait la course contre le lièvre ?', choix: ['la tortue', 'l\'escargot', 'le hérisson', 'la grenouille'], ok: 0 },
-    { q: 'Que fait la cigale pendant que les fourmis travaillent ?', choix: ['elle chante', 'elle dort', 'elle voyage', 'elle construit sa maison'], ok: 0 },
+    { q: 'Dans Borée et le Soleil, que veulent-ils faire ôter au voyageur ?', choix: ['son manteau', 'son chapeau', 'ses sandales', 'son sac'], ok: 0 },
+    { q: 'Dans Le Renard et le Bouc, où les deux animaux se retrouvent-ils ?', choix: ['au fond d\'un puits', 'dans une cage', 'sur une île', 'dans un terrier'], ok: 0 },
     { q: 'Selon la tradition, qui était Ésope ?', choix: ['un esclave', 'un roi', 'un général', 'un prêtre'], ok: 0 }
   ],
   carte: { nom: 'Ésope', dates: 'VIe siècle av. J.-C.', fait: 'Selon la tradition, cet esclave célèbre pour son esprit est à l\'origine de centaines de fables, que l\'on raconte encore aujourd\'hui.' }

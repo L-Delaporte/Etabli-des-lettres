@@ -10,11 +10,11 @@ LettresBank.dictees([
   },
   {
     id: 'd-ave-03', theme: 'aventure', level: 2, title: 'Le camp au bord du lac',
-    text: 'Ce soir, les jeunes explorateurs {installent|acc.sujet-verbe} {leurs|homo.leur-leurs} tentes au bord d\'un lac tranquille. Maya ramasse du bois sec {et|homo.et-est} son frère prépare une soupe chaude. Ils {ont|homo.on-ont} marché toute la journée {à|homo.a-a} travers les collines. Maintenant, {on|homo.on-ont} entend les {grenouilles|acc.pluriel-nom} {chanter|dict.e-er} et les premières étoiles {brillent|acc.sujet-verbe} sur l\'eau.'
+    text: 'Ce soir, les jeunes explorateurs {installent|acc.sujet-verbe} {leurs|homo.leur-leurs|leur} {tentes|acc.pluriel-nom|tente} au bord d\'un lac tranquille. Maya ramasse du bois sec {et|homo.et-est} son frère prépare une soupe chaude. Ils {ont|homo.on-ont} marché toute la journée {à|homo.a-a} travers les collines. Maintenant, {on|homo.on-ont} entend les {grenouilles|acc.pluriel-nom} {chanter|dict.e-er} et les premières étoiles {brillent|acc.sujet-verbe} sur l\'eau.'
   },
   {
     id: 'd-ave-04', theme: 'aventure', level: 2, title: 'La grotte aux cristaux',
-    text: 'Avec {leurs|homo.leur-leurs} lampes frontales, Inès {et|homo.et-est} son grand-père {entrent|acc.sujet-verbe} dans une grotte. Le passage {est|homo.et-est} étroit, puis il s\'ouvre sur une salle immense. Partout, des {cristaux|acc.pluriel-nom} {brillants|acc.adjectif} scintillent comme des étoiles. Inès veut tout {photographier|dict.e-er}. Son grand-père sourit : il {a|homo.a-a} découvert cette merveille quand il avait son âge.'
+    text: 'Avec {leurs|homo.leur-leurs|leur} {lampes|acc.pluriel-nom|lampe} {frontales|acc.adjectif|frontale}, Inès {et|homo.et-est} son grand-père {entrent|acc.sujet-verbe} dans une grotte. Le passage {est|homo.et-est} étroit, puis il s\'ouvre sur une salle immense. Partout, des {cristaux|acc.pluriel-nom} {brillants|acc.adjectif} scintillent comme des étoiles. Inès veut tout {photographier|dict.e-er}. Son grand-père sourit : il {a|homo.a-a} découvert cette merveille quand il avait son âge.'
   },
   {
     id: 'd-ave-05', theme: 'aventure', level: 3, title: 'Au-dessus des nuages',
@@ -70,7 +70,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-ave-t04-1', theme: 'aventure', terre: 4, title: 'L\'été au refuge',
-    text: 'L\'été dernier, Tom {passait|conj.imparfait} ses vacances dans un refuge de montagne. Chaque matin, il {aidait|conj.imparfait} les gardiens {à|homo.a-a} {préparer|dict.e-er} le petit déjeuner. Les randonneurs {posaient|conj.imparfait} {leurs|homo.leur-leurs} sacs {et|homo.et-est} Tom {leur|homo.leur-leurs} {apportait|conj.imparfait} le pain {et|homo.et-est} le miel. Ensuite, ils {aimaient|conj.imparfait} {bavarder|dict.e-er} avec lui.'
+    text: 'L\'été dernier, Tom {passait|conj.imparfait} ses vacances dans un refuge de montagne. Chaque matin, il {aidait|conj.imparfait} les gardiens {à|homo.a-a} {préparer|dict.e-er} le petit déjeuner. Les randonneurs {posaient|conj.imparfait} {leurs|homo.leur-leurs|leur} {sacs|acc.pluriel-nom|sac} {et|homo.et-est} Tom {leur|homo.leur-leurs} {apportait|conj.imparfait} le pain {et|homo.et-est} le miel. Ensuite, ils {aimaient|conj.imparfait} {bavarder|dict.e-er} avec lui.'
   },
   {
     id: 'd-ave-t04-2', theme: 'aventure', terre: 4, title: 'Le carnet de l\'explorateur',
@@ -82,7 +82,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-ave-t04-4', theme: 'aventure', terre: 4, defi: true, title: 'Les peintures de la grotte',
-    text: 'Il y a longtemps, deux explorateurs {cherchaient|conj.imparfait} une grotte {cachée|acc.adjectif} dans la montagne. Ils {suivaient|conj.imparfait} {leur|homo.leur-leurs} boussole {et|homo.et-est} une carte {usée|acc.adjectif}. Les bergers {leur|homo.leur-leurs} {montraient|conj.imparfait} les sentiers. Au fond de la grotte, des peintures {anciennes|acc.adjectif} {couvraient|conj.imparfait} les murs. Émerveillés, les deux amis {recopiaient|conj.imparfait} ces dessins dans {leurs|homo.leur-leurs} carnets pour les {montrer|dict.e-er} ensuite.'
+    text: 'Il y a longtemps, deux explorateurs {cherchaient|conj.imparfait} une grotte {cachée|acc.adjectif} dans la montagne. Ils {suivaient|conj.imparfait} {leur|homo.leur-leurs} boussole {et|homo.et-est} une carte {usée|acc.adjectif}. Les bergers {leur|homo.leur-leurs} {montraient|conj.imparfait} les sentiers. Au fond de la grotte, des peintures {anciennes|acc.adjectif} {couvraient|conj.imparfait} les murs. Émerveillés, les deux amis {recopiaient|conj.imparfait} ces dessins dans {leurs|homo.leur-leurs|leur} {carnets|acc.pluriel-nom|carnet} pour les {montrer|dict.e-er} ensuite.'
   }
 ]);
 
@@ -102,7 +102,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-ave-t05-4', theme: 'aventure', terre: 5, defi: true, title: 'Cap sur l\'île minuscule',
-    text: 'Cet été, Hugo {embarquera|conj.futur} sur le voilier de sa tante. Elle s\'est procuré une carte des îles. Ils {navigueront|conj.futur} vers une île minuscule. Hugo {surveillera|conj.futur} la boussole et sa tante {tiendra|conj.futur} la barre. Sur la plage, ils {chercheront|conj.futur} {ces|homo.ces-ses} palmiers dessinés sur la carte. Ils {trouveront|conj.futur} peut-être des coquillages rares. C\'est sûr, {ses|homo.ces-ses} vacances {seront|conj.futur} inoubliables !'
+    text: 'Cet été, Hugo {embarquera|conj.futur} sur le voilier de sa tante. Elle s\'est procuré une carte des îles. Ils {navigueront|conj.futur} vers une île minuscule. Hugo {surveillera|conj.futur} la boussole et sa tante {tiendra|conj.futur} la barre. Sur la plage, ils {chercheront|conj.futur} {ces|homo.ces-ses} palmiers dessinés sur la carte. Ils {trouveront|conj.futur} peut-être des coquillages rares. C\'est sûr, {ses|homo.ces-ses|ces} vacances {seront|conj.futur} inoubliables !'
   },
   {
     id: 'd-ave-t06-3', theme: 'aventure', terre: 6, title: 'La cabane de la clairière',
@@ -126,7 +126,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-ave-t07-4', theme: 'aventure', terre: 7, defi: true, title: 'Les deux cents marches du phare',
-    text: 'L\'été dernier, Hugo et Léa {sont|homo.son-sont} {allés|acc.pp-etre} sur une petite île. Le gardien du phare les attendait {là|homo.la-la}, sur le quai. Il leur a montré l\'escalier : deux cents marches ! Léa {est|homo.et-est} {montée|acc.pp-etre} la première. En haut, une énorme lampe brillait. Le gardien l\'a nettoyée le matin même. Les enfants {sont|homo.son-sont} {restés|acc.pp-etre} {là|homo.la-la} jusqu\'au soir. Quand la lumière s\'est {allumée|acc.pp-etre}, ils {sont|homo.son-sont} {devenus|acc.pp-etre} silencieux : quelle merveille !'
+    text: 'L\'été dernier, Hugo et Léa {sont|homo.son-sont} {allés|acc.pp-etre} sur une petite île. Le gardien du phare les attendait {là|homo.la-la}, sur le quai. Il leur a montré l\'escalier : deux cents marches ! Léa {est|homo.et-est} {montée|acc.pp-etre} la première. En haut, une énorme lampe brillait. Le gardien l\'avait {nettoyée|acc.pp-avoir} le matin même. Les enfants {sont|homo.son-sont} {restés|acc.pp-etre} {là|homo.la-la} jusqu\'au soir. Quand la lumière s\'est {allumée|acc.pp-etre}, ils {sont|homo.son-sont} {devenus|acc.pp-etre} silencieux : quelle merveille !'
   },
   {
     id: 'd-ave-t08-1', theme: 'aventure', terre: 8, title: 'La carte du vieil explorateur',
@@ -162,7 +162,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-ave-t09-4', theme: 'aventure', terre: 9, defi: true, title: 'La chasse au trésor de l\'école',
-    text: 'Pour la fête de l\'école, la maîtresse a caché un coffre au fond du parc. Elle a remis à chaque équipe une carte qu\'elle avait {dessinée|acc.pp-avoir}. Léa tenait la boussole, Tom lisait les {indices|acc.pluriel-nom} {et|homo.et-est} Malo comptait les pas. Les énigmes qu\'ils ont {résolues|acc.pp-avoir} étaient un {peu|homo.peu-peut} difficiles, mais personne n\'a abandonné. Près du chêne, la terre semblait retournée. Qui {peut|homo.peu-peut} deviner {ce|homo.ce-se} qu\'ils ont trouvé ? Des {livres|acc.pluriel-nom} d\'aventure, que les trois amis ont {partagés|acc.pp-avoir} avec {toutes|homo.tout-tous} les équipes !'
+    text: 'Pour la fête de l\'école, la maîtresse a caché un coffre au fond du parc. Elle a remis à chaque équipe une carte qu\'elle avait {dessinée|acc.pp-avoir}. Léa tenait la boussole, Tom lisait les {indices|acc.pluriel-nom} {et|homo.et-est} Malo comptait les pas. Les énigmes qu\'ils ont {résolues|acc.pp-avoir} étaient un {peu|homo.peu-peut} difficiles, mais personne n\'a abandonné. Près du chêne, la terre semblait retournée. Qui {peut|homo.peu-peut} deviner {ce|homo.ce-se} qu\'ils ont trouvé ? Des {livres|acc.pluriel-nom} d\'{aventure|acc.pluriel-nom|aventures}, que les trois amis ont {partagés|acc.pp-avoir} avec {toutes|homo.tout-tous} les équipes !'
   },
   {
     id: 'd-ave-t10-3', theme: 'aventure', terre: 10, title: 'La source cachée',

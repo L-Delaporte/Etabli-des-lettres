@@ -1,7 +1,7 @@
 /** Fiche complète : Légendes d'Australie (Katie Langloh Parker). */
 LettresBank.fiche('legendes-australie', {
   auteur: [
-    'Catherine Stow, connue sous le nom de K. Langloh Parker, naît en 1856 en Australie-Méridionale. Après son mariage, elle s\'installe dans une grande ferme d\'élevage du bush, près de la rivière Narran, en Nouvelle-Galles du Sud.',
+    'Catherine Field, connue sous le nom de K. Langloh Parker, naît en 1856 en Australie-Méridionale. Après son mariage, elle s\'installe dans une grande ferme d\'élevage du bush, près de la rivière Narran, en Nouvelle-Galles du Sud.',
     'Autour de la ferme vivent des familles yuwaalaraay (on écrit aussi Euahlayi), un peuple aborigène de la région. Elle passe beaucoup de temps à écouter leurs conteurs et note leurs histoires, en gardant les noms des animaux dans leur langue.',
     'Le livre paraît en 1896, avec une préface du savant écossais Andrew Lang, grand amateur de contes. C\'est l\'un des premiers recueils de récits aborigènes destinés aux enfants.',
     'Ces histoires appartiennent aux Yuwaalaraay, qui les transmettent depuis de très nombreuses générations. Le livre n\'en donne qu\'une version écrite par une femme d\'origine européenne, mais il a fait découvrir au monde la richesse de leur tradition.'
@@ -49,7 +49,7 @@ LettresBank.fiche('legendes-australie', {
   },
   quiz: [
     { q: 'Quel animal est Dinewan ?', choix: ['l\'émeu', 'le kangourou', 'le koala', 'le kookaburra'], ok: 0 },
-    { q: 'Près de quelle rivière l\'autrice a-t-elle recueilli ces histoires ?', choix: ['la Narran', 'le Mississippi', 'le Nil', 'la Tamise'], ok: 0 },
+    { q: 'Près de quelle rivière l\'autrice a-t-elle recueilli ces histoires ?', choix: ['la Narran', 'le Murray', 'la Murrumbidgee', 'la Snowy'], ok: 0 },
     { q: 'Quel personnage est Bahloo dans ces récits ?', choix: ['la Lune', 'le Soleil', 'la pluie', 'le vent'], ok: 0 }
   ],
   carte: { nom: 'K. Langloh Parker', dates: '1856-1940', fait: 'Elle a consacré plusieurs livres aux récits et à la vie des Yuwaalaraay, qu\'elle avait longuement écoutés dans le bush.' }

@@ -47,9 +47,9 @@ LettresBank.fiche('fermier-gilles', {
     ]
   },
   quiz: [
-    { q: 'Quel animal est Garm ?', choix: ['un chien', 'un cheval', 'une vache', 'un corbeau'], ok: 0 },
+    { q: 'Que le roi envoie-t-il à Gilles pour le remercier d\'avoir chassé le géant ?', choix: ['une vieille épée', 'un cheval blanc', 'une couronne d\'or', 'un sac de pièces'], ok: 0 },
     { q: 'Comment s\'appelle le dragon ?', choix: ['Chrysophylax', 'Smaug', 'Fáfnir', 'Galathée'], ok: 0 },
-    { q: 'Quel visiteur inattendu Gilles fait-il fuir au début de l\'histoire ?', choix: ['un géant', 'un loup', 'un sorcier', 'un voleur'], ok: 0 }
+    { q: 'Qui fabrique une cotte de mailles pour Gilles avant qu\'il parte ?', choix: ['le forgeron', 'le meunier', 'le curé', 'le roi'], ok: 0 }
   ],
   carte: { nom: 'J. R. R. Tolkien', dates: '1892-1973', fait: 'Jeune homme, il a travaillé pour un grand dictionnaire anglais. Il y étudiait surtout l\'histoire de mots commençant par la lettre W.' }
 });

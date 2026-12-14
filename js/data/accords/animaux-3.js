@@ -105,15 +105,15 @@
     R('a10-ani-310', 3, T, 'Dans la clairière se sont', 'réunir', 'réunis', 'les jeunes cerfs.', 'Le sujet est placé après le verbe : qui s\'est réuni ? « Les jeunes cerfs », masculin pluriel : réunis.'),
 
     // Palier 4 : saisie, pièges de la carte
-    R('a10-ani-401', 4, T, 'Les chattes se sont', 'lécher', 'léché', 'les pattes avec soin.', 'Elles ont léché quoi ? « Les pattes », placé après le verbe : le participe ne s\'accorde pas, léché.'),
+    R('a10-ani-401', 4, T, 'Les chattes se sont', 'lécher', 'léché', 'les pattes avec soin.', 'Elles ont léché quoi ? « Les pattes », placées après le verbe : le participe ne s\'accorde pas, léché.'),
     R('a10-ani-402', 4, T, 'Les deux perruches se sont', 'parler', 'parlé', 'toute la matinée.', 'Piège : on parle À quelqu\'un. « Se » n\'est pas ce qu\'on parle : le participe ne s\'accorde pas, parlé.'),
     R('a10-ani-403', 4, T, 'Les deux soigneuses se sont', 'sourire', 'souri', 'en voyant le girafon se lever.', 'Piège : on sourit À quelqu\'un. « Se » n\'est pas ce qu\'on sourit : le participe reste « souri ».'),
-    R('a10-ani-404', 4, T, 'La vétérinaire s\'est', 'laver', 'lavé', 'les mains avant de soigner le chiot.', 'Elle a lavé quoi ? « Les mains », placé après le verbe : le participe ne s\'accorde pas, lavé.'),
+    R('a10-ani-404', 4, T, 'La vétérinaire s\'est', 'laver', 'lavé', 'les mains avant de soigner le chiot.', 'Elle a lavé quoi ? « Les mains », placées après le verbe : le participe ne s\'accorde pas, lavé.'),
     R('a10-ani-405', 4, T, 'Les mouettes se sont', 'répondre', 'répondu', 'd\'un rocher à l\'autre.', 'Piège : on répond À quelqu\'un. « Se » n\'est pas ce qu\'on répond : le participe ne s\'accorde pas.'),
     R('a10-ani-406', 4, T, 'Les deux ânesses se sont', 'plaire', 'plu', 'dès le premier jour.', 'Piège : on plaît À quelqu\'un. « Se » n\'est pas ce qu\'on plaît : le participe reste « plu ».'),
     R('a10-ani-407', 4, T, 'La biche s\'est', 'gratter', 'gratté', 'le cou contre un tronc.', 'Elle a gratté quoi ? « Le cou », placé après le verbe : le participe ne s\'accorde pas, gratté.'),
     R('a10-ani-408', 4, T, 'Les nids que les hirondelles se sont', 'construire', 'construits', 'sont faits de boue.', 'Elles ont construit quoi ? « Que », mis pour « les nids », placé avant : accord au masculin pluriel.'),
-    R('a10-ani-409', 4, T, 'Les deux perroquets se sont', 'partager', 'partagé', 'une grosse mangue.', 'Ils ont partagé quoi ? « Une grosse mangue », placé après le verbe : le participe ne s\'accorde pas.'),
+    R('a10-ani-409', 4, T, 'Les deux perroquets se sont', 'partager', 'partagé', 'une grosse mangue.', 'Ils ont partagé quoi ? « Une grosse mangue », placée après le verbe : le participe ne s\'accorde pas.'),
     R('a10-ani-410', 4, T, 'En entendant le renard, les poules se sont', 'rendre', 'rendu', 'compte du danger.', 'Piège : elles ont rendu quoi ? « Compte », placé après le verbe : le participe ne s\'accorde pas, rendu.'),
   ]);
 
@@ -144,11 +144,11 @@
 
     // Palier 3 : saisie, verbes et petits mots qui ne changent pas
     W('a11-ani-301', 3, T, 'Nous passons nos', 'après-midi', 'après-midi', 'à observer les écureuils.', '« Après » est un petit mot qui ne change pas : des après-midi. On admet aussi « après-midis » depuis 1990.', { variants: ['après-midis'] }),
-    W('a11-ani-302', 3, T, 'Les', 'garde-manger', 'garde-manger', 'des écureuils sont remplis de noisettes.', '« Garde » est un verbe et « manger » aussi : rien ne change. On admet aussi « garde-mangers ».', { variants: ['garde-mangers'] }),
-    W('a11-ani-303', 3, T, 'Pour la sortie à la ferme, les élèves ont pris leurs', 'porte-monnaie', 'porte-monnaie', 'dans leur sac.', '« Porte » est un verbe et la monnaie ne se compte pas : des porte-monnaie. On admet aussi « porte-monnaies ».', { variants: ['porte-monnaies'] }),
+    W('a11-ani-302', 3, T, 'Les', 'garde-manger', 'garde-manger', 'des écureuils sont remplis de noisettes.', '« Garde » vient du verbe « garder », et « le manger » (la nourriture) ne change pas : des garde-manger. On admet aussi « garde-mangers ».', { variants: ['garde-mangers'] }),
+    W('a11-ani-303', 3, T, 'Pour la sortie à la ferme, les élèves ont pris leurs', 'porte-monnaie', 'porte-monnaie', 'dans leur sac.', '« Porte » est un verbe et la monnaie ne se compte pas : des porte-monnaie. On admet aussi « porte-monnaies ».', { variants: ['porte-monnaies', 'portemonnaies'] }),
     W('a11-ani-304', 3, T, 'Les', 'garde-fou', 'garde-fous', 'du petit pont protègent les chèvres.', '« Garde » est un verbe : il ne change pas. Seul le second mot prend un s, des garde-fous.'),
-    W('a11-ani-305', 3, T, 'Les', 'pique-nique', 'pique-niques', 'au bord de l\'étang attirent les canards.', '« Pique » est un verbe : il ne change pas. Seul « nique » prend un s, des pique-niques.'),
-    W('a11-ani-306', 3, T, 'Au zoo, des', 'haut-parleur', 'haut-parleurs', 'annoncent le repas des otaries.', 'Ici « haut » veut dire « fort » (ils parlent haut) : il ne change pas. Seul « parleur » prend un s.'),
+    W('a11-ani-305', 3, T, 'Les', 'pique-nique', 'pique-niques', 'au bord de l\'étang attirent les canards.', '« Pique » est un verbe : il ne change pas. Seul « nique » prend un s, des pique-niques.', { variants: ['piqueniques'] }),
+    W('a11-ani-306', 3, T, 'Au zoo, des', 'haut-parleur', 'haut-parleurs', 'annoncent le repas des otaries.', 'Ici « haut » veut dire « fort » (ils parlent haut) : il ne change pas. Seul « parleur » prend un s.', { variants: ['hautparleurs'] }),
     W('a11-ani-307', 3, T, 'Les', 'chef-d\'œuvre', 'chefs-d\'œuvre', 'de ce peintre représentent des chevaux.', 'Seul « chef » prend un s : « œuvre » reste au singulier. On écrit donc des chefs-d\'œuvre.'),
     W('a11-ani-308', 3, T, 'Devant l\'enclos des kangourous, des parents portent leurs bébés dans des', 'porte-bébé', 'porte-bébés', '.', '« Porte » est un verbe : il ne change pas. Seul le nom « bébé » prend un s, des porte-bébés.'),
     W('a11-ani-309', 3, T, 'Après le bain, le toiletteur sèche les caniches avec deux', 'sèche-cheveux', 'sèche-cheveux', '.', '« Sèche » est un verbe et « cheveux » est déjà au pluriel : le mot ne change pas, des sèche-cheveux.'),
@@ -157,7 +157,7 @@
     // Palier 4 : saisie, pièges
     W('a11-ani-401', 4, T, 'La vétérinaire veille sur les', 'nouveau-né', 'nouveau-nés', 'de la bergerie.', 'Piège : « nouveau » veut dire « nouvellement » (nés depuis peu) et ne change pas. Seul « né » prend un s, des nouveau-nés.'),
     W('a11-ani-402', 4, T, 'Mes deux', 'arrière-grand-mère', 'arrière-grands-mères', 'ont toujours eu des chats.', '« Arrière » ne change pas ; « grand » et « mère » prennent un s. On admet aussi « arrière-grand-mères ».', { variants: ['arrière-grand-mères'] }),
-    W('a11-ani-403', 4, T, 'Les petits cochons ont tous la queue en', 'tire-bouchon', 'tire-bouchon', '.', 'Piège : chaque cochon a une seule queue, roulée comme un tire-bouchon. Le mot reste au singulier.'),
+    W('a11-ani-403', 4, T, 'Les petits cochons ont tous la queue en', 'tire-bouchon', 'tire-bouchon', '.', 'Piège : chaque cochon a une seule queue, roulée comme un tire-bouchon. Le mot reste au singulier.', { variants: ['tirebouchon'] }),
     W('a11-ani-404', 4, T, 'Chaque', 'rouge-gorge', 'rouge-gorge', 'défend son coin de jardin en chantant.', 'Piège : après « chaque », le nom reste au singulier. On écrit donc « rouge-gorge », sans s.'),
     W('a11-ani-405', 4, T, 'Les', 'va-et-vient', 'va-et-vient', 'des fourmis autour de la fourmilière m\'amusent.', 'Piège : « va » et « vient » sont des verbes, « et » un petit mot. Rien ne change : des va-et-vient.'),
     W('a11-ani-406', 4, T, 'Le soigneur passe deux', 'demi-heure', 'demi-heures', 'par jour avec les bébés singes.', 'Piège : « demi » placé devant le nom ne change jamais. Seul « heure » prend un s, deux demi-heures.'),
@@ -173,7 +173,7 @@
     A('a12-ani-102', 1, T, 'La vétérinaire soigne une chienne très', 'doux', 'douce', 'avec ses petits.', 'L\'adjectif parle de « une chienne », féminin singulier : « doux » devient « douce » au féminin.', ['doux', 'douse', 'douces']),
     V('a12-ani-103', 1, T, 'Chaque soir, les grenouilles de la mare', 'chanter', 'chantent', 'sous la lune.', 'Qui est-ce qui chante ? « Les grenouilles de la mare », au pluriel : le verbe prend -ent, elles chantent.', ['chante', 'chantes', 'chanter']),
     E('a12-ani-104', 1, T, 'Avant l\'averse, les deux juments sont', 'rentrer', 'rentrées', 'à l\'écurie.', 'Avec « être », le participe s\'accorde avec le sujet « les deux juments », féminin pluriel : rentrées.', ['rentré', 'rentrés', 'rentrer']),
-    H('a12-ani-105', 1, T, 'L\'écureuil a', 'cacher', 'caché', 'des noisettes sous la mousse.', 'Avec « avoir », pas d\'accord avec le sujet. Il a caché quoi ? « Des noisettes », placé après le verbe : caché.', ['cachées', 'cachés', 'cacher']),
+    H('a12-ani-105', 1, T, 'L\'écureuil a', 'cacher', 'caché', 'des noisettes sous la mousse.', 'Avec « avoir », pas d\'accord avec le sujet. Il a caché quoi ? « Des noisettes », placées après le verbe : caché.', ['cachées', 'cachés', 'cacher']),
     K('a12-ani-106', 1, T, 'Les flamants', 'rose', 'roses', 'dorment sur une seule patte.', '« Rose » fait partie des couleurs qui s\'accordent, comme mauve ou fauve : des flamants roses.', ['rose', 'rosent', 'rosées']),
     N('a12-ani-107', 1, T, 'Le troupeau compte', '80', 'quatre-vingts', 'brebis et deux béliers.', '« Vingt » est multiplié par quatre et termine le nombre : il prend un s, quatre-vingts.', ['quatre-vingt', 'quatre vingt', 'quatres-vingts']),
     X('a12-ani-108', 1, T, 'Le nid du roitelet est', 'tout', 'tout', 'petit et bien caché dans le lierre.', 'Devant l\'adjectif « petit », « tout » veut dire « très ». Le nid est masculin singulier : on écrit « tout ».', ['tous', 'toute', 'toutes']),
@@ -185,7 +185,7 @@
     A('a12-ani-202', 2, T, 'Deux marmottes', 'joueur', 'joueuses', 'se poursuivent dans l\'herbe.', 'L\'adjectif parle de « deux marmottes », féminin pluriel : « joueur » devient « joueuses ».'),
     V('a12-ani-203', 2, T, 'Les castors', 'construire', 'construisent', 'leur hutte avec des branches et de la boue.', 'Qui est-ce qui construit ? « Les castors », au pluriel : le verbe se conjugue comme « ils construisent ».'),
     E('a12-ani-204', 2, T, 'À la fin de l\'été, les vaches sont', 'descendre', 'descendues', 'de l\'alpage.', 'Avec « être », le participe s\'accorde avec le sujet « les vaches », féminin pluriel : descendues.'),
-    H('a12-ani-205', 2, T, 'La soigneuse a', 'préparer', 'préparé', 'des fruits pour les singes.', 'Avec « avoir » : elle a préparé quoi ? « Des fruits », placé après le verbe. Pas d\'accord : préparé.'),
+    H('a12-ani-205', 2, T, 'La soigneuse a', 'préparer', 'préparé', 'des fruits pour les singes.', 'Avec « avoir » : elle a préparé quoi ? « Des fruits », placés après le verbe. Pas d\'accord : préparé.'),
     K('a12-ani-206', 2, T, 'Le perroquet a des plumes', 'vert', 'vertes', 'et un bec crochu.', '« Vert » est une couleur simple : elle s\'accorde avec « des plumes », féminin pluriel, vertes.'),
     N('a12-ani-207', 2, T, 'Ce grand parc abrite', '300', 'trois cents', 'espèces d\'oiseaux.', '« Cent » est multiplié par trois et termine le nombre : il prend un s, trois cents.'),
     X('a12-ani-208', 2, T, 'Nés le même printemps, les deux poulains de la jument grise ont les', 'même', 'mêmes', 'yeux sombres.', '« Même » veut dire « pareil » et accompagne « yeux », au pluriel : il prend un s, les mêmes yeux.'),

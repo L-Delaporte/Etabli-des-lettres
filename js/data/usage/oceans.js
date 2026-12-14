@@ -200,7 +200,7 @@
     B('u4-oce-404', 4, T, 'Sur le voilier, une', 'bo…bonne', 'bonbonne', 'd\'eau douce attend l\'équipage.', 'Piège ! « Bonbonne » est une exception, comme « bonbon » : il garde son n devant le b.'),
     B('u4-oce-405', 4, T, 'Minuscule mais précieux, le', 'pla…cton', 'plancton', 'nourrit certaines des plus grandes baleines.', 'Piège ! La lettre suivante est un c, pas m, b ou p : on écrit donc n, comme dans « blanc ».'),
     B('u4-oce-406', 4, T, 'Arrivé dans la baie, le marin jette l\'', 'a…cre', 'ancre', 'pour que le voilier ne dérive pas.', 'Piège ! La lettre suivante est un c, pas m, b ou p : on écrit donc n. L\'ancre retient le bateau.'),
-    B('u4-oce-407', 4, T, 'Ondulant au gré du courant, la méduse déploie ses longs', 'te…tacules', 'tentacules', 'urticants.', 'Piège ! La lettre suivante est un t, pas m, b ou p : on écrit donc n. Des tentacules.'),
+    B('u4-oce-407', 4, T, 'Ondulant au gré du courant, la méduse déploie ses longs', 'te…tacules', 'tentacules', 'urticants.', 'Piège ! La lettre suivante est un t, pas m, b ou p : on écrit presque toujours n. Des tentacules.'),
     B('u4-oce-408', 4, T, 'Une', 'la…gouste', 'langouste', 'se cache entre deux rochers.', 'Piège ! La lettre suivante est un g, pas m, b ou p : on écrit donc n, comme dans « ange ».'),
     B('u4-oce-409', 4, T, 'Le cormoran fait un', 'plo…geon', 'plongeon', 'pour attraper un poisson.', 'Piège ! La lettre suivante est un g, pas m, b ou p : on écrit donc n, comme dans « plonger ».'),
     B('u4-oce-410', 4, T, 'Le', 'ma…chot', 'manchot', 'glisse sur le ventre jusqu\'à l\'eau.', 'Piège ! La lettre suivante est un c, pas m, b ou p : on écrit donc n. Un manchot, comme « blanc ».')

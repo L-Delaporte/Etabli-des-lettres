@@ -7,7 +7,7 @@ LettresBank.auteur('selma-lagerlof', {
   bio: [
     'Selma Lagerlöf grandit à Mårbacka, un domaine de la campagne suédoise. Sa grand-mère lui raconte les légendes du pays, et elle ne les oubliera jamais. Elle devient institutrice, puis publie son premier roman en 1891.',
     'Des enseignants lui demandent un livre pour apprendre la géographie de la Suède aux écoliers. Au lieu d\'un manuel, elle invente le voyage de Nils sur le dos d\'une oie.',
-    'En 1909, elle est la première femme à recevoir le prix Nobel de littérature. L\'année suivante, elle réalise un vieux rêve : racheter Mårbacka, la maison de son enfance, que sa famille avait perdue.'
+    'En 1909, elle est la première femme à recevoir le prix Nobel de littérature. Elle réalise aussi un vieux rêve : racheter Mårbacka, le domaine de son enfance, que sa famille avait perdu.'
   ],
   complet: false,
   livres: [

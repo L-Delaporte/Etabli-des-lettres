@@ -49,9 +49,9 @@ LettresBank.fiche('centre-terre', {
     ]
   },
   quiz: [
-    { q: 'Dans quelle ville vit le professeur Lidenbrock ?', choix: ['Hambourg', 'Paris', 'Londres', 'Reykjavik'], ok: 0 },
-    { q: 'Dans quel pays se trouve le volcan par lequel on doit descendre ?', choix: ['l\'Islande', 'l\'Italie', 'la Norvège', 'le Japon'], ok: 0 },
-    { q: 'Quel lien unit Axel au professeur Lidenbrock ?', choix: ['il est son neveu', 'il est son fils', 'il est son domestique', 'il est son guide'], ok: 0 }
+    { q: 'Qui a écrit, il y a des siècles, le message codé du parchemin ?', choix: ['un alchimiste islandais', 'un moine de Hambourg', 'un pirate norvégien', 'un roi du Danemark'], ok: 0 },
+    { q: 'Par le cratère de quel volcan les voyageurs commencent-ils leur descente ?', choix: ['le Sneffels', 'le Vésuve', 'l\'Hekla', 'le Fuji-Yama'], ok: 0 },
+    { q: 'Quel jour de la semaine Hans tient-il à recevoir son salaire ?', choix: ['le samedi', 'le dimanche', 'le lundi', 'le vendredi'], ok: 0 }
   ],
   carte: { nom: 'Jules Verne', dates: '1828-1905', fait: 'Il est l\'un des écrivains les plus traduits au monde : ses romans se lisent dans des dizaines de langues.' }
 });

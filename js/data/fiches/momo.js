@@ -49,9 +49,9 @@ LettresBank.fiche('momo', {
     ]
   },
   quiz: [
-    { q: 'Où vit Momo ?', choix: ['dans les ruines d\'un amphithéâtre', 'dans une tour d\'horloge', 'dans un orphelinat', 'sur un bateau'], ok: 0 },
+    { q: 'Comment la tortue qui guide Momo se fait-elle comprendre ?', choix: ['des mots apparaissent sur sa carapace', 'elle chuchote à l\'oreille de Momo', 'elle trace des lettres dans le sable', 'elle répond en hochant la tête'], ok: 0 },
     { q: 'Quel est le métier de Beppo ?', choix: ['balayeur des rues', 'horloger', 'cuisinier', 'maçon'], ok: 0 },
-    { q: 'Quel est le grand don de Momo ?', choix: ['savoir écouter', 'chanter juste', 'compter très vite', 'deviner l\'avenir'], ok: 0 }
+    { q: 'Que fument sans arrêt les messieurs gris ?', choix: ['de petits cigares gris', 'de longues pipes noires', 'des cigarettes dorées', 'des herbes parfumées'], ok: 0 }
   ],
   carte: { nom: 'Michael Ende', dates: '1929-1995', fait: 'Fils d\'un peintre, il a aussi écrit L\'Histoire sans fin et a dessiné lui-même les illustrations de Momo.' }
 });

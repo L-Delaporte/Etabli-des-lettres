@@ -11,7 +11,7 @@ LettresBank.auteur('sophia-de-mello-breyner-andresen', {
   ],
   complet: false,
   livres: [
-    ['Malgré les ruines et la mort', '1944'],
+    ['Poesia', '1944'],
     ['La Petite Fille de la mer', '1958', 'fille-de-la-mer'],
     ['La Fée Oriane', '1958'],
     ['Contes exemplaires', '1962'],

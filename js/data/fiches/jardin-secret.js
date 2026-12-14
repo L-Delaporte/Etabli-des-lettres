@@ -50,8 +50,8 @@ LettresBank.fiche('jardin-secret', {
     ]
   },
   quiz: [
-    { q: 'Dans quel pays Mary a-t-elle grandi ?', choix: ['en Inde', 'en Australie', 'en Égypte', 'au Canada'], ok: 0 },
-    { q: 'Dans quelle région d\'Angleterre se trouve le manoir ?', choix: ['le Yorkshire', 'les Cornouailles', 'le Kent', 'le pays de Galles'], ok: 0 },
+    { q: 'Comment s\'appelle le frère de Martha, qui sait parler aux animaux ?', choix: ['Dickon', 'Colin', 'Tom', 'Will'], ok: 0 },
+    { q: 'Quel jouet la mère de Martha envoie-t-elle à Mary ?', choix: ['une corde à sauter', 'une poupée de chiffon', 'un cerceau de bois', 'une balle de laine'], ok: 0 },
     { q: 'Quel oiseau devient l\'ami de Mary dans les jardins ?', choix: ['un rouge-gorge', 'une pie', 'un merle', 'une mésange'], ok: 0 }
   ],
   carte: { nom: 'Frances Hodgson Burnett', dates: '1849-1924', fait: 'Née à Manchester, elle partit adolescente aux États-Unis et écrivit d\'abord pour aider sa famille.' }

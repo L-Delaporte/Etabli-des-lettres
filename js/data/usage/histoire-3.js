@@ -69,7 +69,7 @@
 
   LettresBank.add('us-10', [
     // Palier 1 : QCM, un ou une devant le nom
-    L('u10-his-101', 1, T, 'Dans La Gloire de mon père, Marcel observe une', 'ab…', 'abeille', 'sur une fleur.', 'Devant « une », c\'est la forme longue : abeille, avec -eille. Le e final marque le féminin.', ['abeil', 'abeile', 'abeye']),
+    L('u10-his-101', 1, T, 'Dans La Gloire de mon père, Marcel observe une', 'ab…', 'abeille', 'sur une fleur.', 'Devant « une », c\'est la forme longue : abeille, avec -eille. Ce nom féminin finit par -lle.', ['abeil', 'abeile', 'abeye']),
     L('u10-his-102', 1, T, 'Au XIXe siècle, un horloger français invente un', 'rév…', 'réveil', 'réglable.', 'Devant « un », c\'est la forme courte : réveil, avec -eil, sans e final.', ['réveille', 'réveile', 'révei']),
     L('u10-his-103', 1, T, 'À la cour de France, le jeune Mozart a une', 'or…', 'oreille', 'extraordinaire.', 'Devant « une », c\'est la forme longue : oreille, avec -eille, comme abeille.', ['oreil', 'oreile', 'aureille']),
     L('u10-his-104', 1, T, 'À l\'Académie française, chaque membre a son', 'faut…', 'fauteuil', '.', 'Devant « son », un nom masculin : la forme est courte, fauteuil avec -euil, sans e.', ['fauteuille', 'fauteil', 'fauteuile']),
@@ -127,7 +127,7 @@
     I('u11-his-106', 1, T, 'Le Tour de France existe', 'depui…', 'depuis', '1903.', 'Depuis contient le petit mot « puis » : il finit par un s muet.', ['depui', 'depuit', 'depuix']),
     I('u11-his-107', 1, T, 'Le copiste écrit le texte,', 'ensui…', 'ensuite', 'l\'enlumineur peint les images.', 'Ensuite, c\'est « en suite » en un seul mot : il finit par -te, comme « la suite ».', ['ensuit', 'ensuitte', 'ensuis']),
     I('u11-his-108', 1, T, 'Les marchands restent', 'pend…', 'pendant', 'plusieurs semaines à la foire de Troyes.', 'Pendant finit par -ant et un t muet, comme souvent et maintenant. Il est invariable.', ['pendan', 'pendent', 'pendand']),
-    I('u11-his-109', 1, T, 'Selon la tradition, Saint Louis rend', 'souv…', 'souvent', 'la justice sous un chêne.', 'Souvent finit par -ent et un t muet. Ce mot invariable ne prend jamais de s.', ['souvant', 'souven', 'souvents']),
+    I('u11-his-109', 1, T, 'Selon la tradition, saint Louis rend', 'souv…', 'souvent', 'la justice sous un chêne.', 'Souvent finit par -ent et un t muet. Ce mot invariable ne prend jamais de s.', ['souvant', 'souven', 'souvents']),
     I('u11-his-110', 1, T, 'Léo sait', 'mainten…', 'maintenant', 'que Lutèce est l\'ancien nom de Paris.', 'Maintenant finit par -ant et un t muet, comme pendant. Il ne change jamais.', ['maintenan', 'maintenent', 'maintenants']),
 
     // Palier 2 : saisie, petits mots fréquents
@@ -188,7 +188,7 @@
     Ss('u12-his-205', 2, T, 'L\'instituteur de 1882 commence sa', 'le…on', 'leçon', 'par une phrase écrite au tableau.', 'Devant o, le c prend une cédille pour faire le son « s » : leçon, comme maçon.'),
     Gu('u12-his-206', 2, T, 'Le Concorde vole bien au-dessus du moindre', 'nua…e', 'nuage', '.', 'Devant e, le g se prononce « j » tout seul : nuage. Aucune lettre à ajouter.'),
     Sa('u12-his-207', 2, T, 'Louis Braille invente un', 'al…abet', 'alphabet', 'que l\'on lit du bout des doigts.', 'Alphabet vient des deux premières lettres grecques, alpha et bêta : le son « f » s\'écrit ph.'),
-    Ti('u12-his-208', 2, T, 'Au XIXe siècle, le baron Haussmann dirige la', 'transforma…', 'transformation', 'de Paris.', 'Transformer donne transformation : les noms en « -ation » s\'écrivent presque toujours -tion.'),
+    Ti('u12-his-208', 2, T, 'Au XIXe siècle, le baron Haussmann dirige la', 'transforma…', 'transformation', 'de Paris.', 'Transformer donne transformation : le son « assion » s\'écrit presque toujours -ation.'),
     Ai('u12-his-209', 2, T, 'À Chartres, un', 'vitr…', 'vitrail', 'raconte une histoire en couleurs.', 'Avec « un », c\'est la forme courte : vitrail, avec -ail, sans e final. Pense à « vitre ».'),
     In('u12-his-210', 2, T, 'Après vingt-quatre ans de voyage, Marco Polo retrouve', 'enf…', 'enfin', 'Venise.', 'Enfin réunit « en » et « fin » : rien après le n. Ce mot ne change jamais.'),
 
@@ -208,7 +208,7 @@
     Mu('u12-his-401', 4, T, 'La Déclaration de 1789 demande le', 'respe…', 'respect', 'des droits de chaque citoyen.', 'Piège ! « Respecter » fait entendre le c et le t : respect finit par deux lettres muettes, -ct.'),
     Do('u12-his-402', 4, T, 'Bibracte, la ville gauloise, est bâtie sur une', 'co…ine', 'colline', ', le mont Beuvray.', 'Piège ! Colline double le l mais garde un seul n : col-li-ne. Mot à retenir.'),
     Ac('u12-his-403', 4, T, 'Le', 'v…rger', 'verger', 'du monastère donne des pommes et des poires.', 'Piège ! Coupe : ver-ger. Le e est suivi d\'un r dans la même syllabe : pas d\'accent.'),
-    Mb('u12-his-404', 4, T, 'Depuis plus de trois siècles, les fables de La Fontaine continuent d\'', 'e…chanter', 'enchanter', 'les écoliers.', 'Piège ! Devant c, on écrit n : enchanter. Le m ne s\'écrit que devant m, b et p.'),
+    Mb('u12-his-404', 4, T, 'Depuis plus de trois siècles, les fables de La Fontaine continuent d\'', 'e…chanter', 'enchanter', 'les écoliers.', 'Piège ! Devant c, on écrit n : enchanter. Le m s\'écrit devant m, b et p ; ailleurs, presque toujours n.'),
     Ss('u12-his-405', 4, T, 'Dans les jardins de Versailles, des', '…ygnes', 'cygnes', 'glissent sur le Grand Canal.', 'Piège ! Devant y, le c se dit « s » : le cygne est l\'oiseau ; le « signe » est une marque.'),
     Gu('u12-his-406', 4, T, 'Marie Curie est une chercheuse', 'infati…able', 'infatigable', '.', 'Piège ! « Fatiguer » prend un u, mais devant a le g est déjà dur : infatigable, sans u.'),
     Sa('u12-his-407', 4, T, 'Pour la fête de l\'école, la classe répète la', '…orégraphie', 'chorégraphie', 'd\'une danse de la Renaissance.', 'Piège ! Ce mot grec s\'écrit ch prononcé « k », comme dans « chœur », puis ph prononcé « f ».'),

@@ -51,7 +51,7 @@ LettresBank.fiche('eloge-folie', {
     ]
   },
   quiz: [
-    { q: 'Qui prend la parole dans ce livre ?', choix: ['la Folie', 'la Sagesse', 'la Vérité', 'la Fortune'], ok: 0 },
+    { q: 'Où la Folie dit-elle être née ?', choix: ['dans les îles Fortunées', 'sur le mont Olympe', 'dans la ville d\'Athènes', 'au fond d\'une grotte'], ok: 0 },
     { q: 'À quel ami Érasme dédie-t-il son livre ?', choix: ['Thomas More', 'Rabelais', 'Montaigne', 'Luther'], ok: 0 },
     { q: 'En quelle langue Érasme a-t-il écrit l\'Éloge de la folie ?', choix: ['en latin', 'en néerlandais', 'en français', 'en anglais'], ok: 0 }
   ],

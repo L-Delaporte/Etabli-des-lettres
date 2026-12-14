@@ -23,7 +23,7 @@ LettresBank.auteur('mark-twain', {
     ['Un Yankee à la cour du roi Arthur', '1889'],
     ['Le Billet d\'un million de livres', '1893'],
     ['Tom Sawyer en voyage', '1894'],
-    ['La Saga de Jeanne d\'Arc', '1895'],
+    ['Jeanne d\'Arc', '1895'],
     ['Tom Sawyer détective', '1896'],
     ['En suivant l\'équateur', '1897'],
     ['Le Journal d\'Ève', '1905']

@@ -51,7 +51,7 @@ LettresBank.fiche('tulipe-noire', {
     ]
   },
   quiz: [
-    { q: 'Dans quelle ville promet-on un prix pour une tulipe noire ?', choix: ['Harlem', 'Dordrecht', 'Amsterdam', 'Rotterdam'], ok: 0 },
+    { q: 'Quel est le métier du père de Rosa ?', choix: ['geôlier', 'jardinier', 'aubergiste', 'bourgmestre'], ok: 0 },
     { q: 'Comment s\'appelle le voisin jaloux de Cornélius ?', choix: ['Isaac Boxtel', 'Gryphus', 'Jean de Witt', 'van Systens'], ok: 0 },
     { q: 'Avec quel instrument ce voisin espionne-t-il le jardin ?', choix: ['un télescope', 'un miroir', 'une loupe', 'un périscope'], ok: 0 }
   ],

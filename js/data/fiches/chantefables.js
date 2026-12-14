@@ -3,7 +3,7 @@ LettresBank.fiche('chantefables', {
   auteur: [
     'Robert Desnos naît à Paris en 1900. Jeune homme, il rejoint les surréalistes, des poètes et des peintres qui veulent libérer l\'imagination et jouer avec les mots. Il devient ensuite journaliste et invente des émissions de radio très populaires.',
     'Pendant la Seconde Guerre mondiale, alors que la France est occupée, il écrit pour les enfants de petits poèmes joyeux, faciles à retenir. Ses Chantefables paraissent en 1944 : des poèmes faits pour être dits ou chantés.',
-    'Desnos est aussi un résistant. Arrêté en 1944, il est déporté et meurt en 1945, peu après la fin de la guerre. Ses Chantefleurs, consacrées aux fleurs, paraissent après sa mort et rejoignent les Chantefables.',
+    'Desnos est aussi un résistant. Il est arrêté en 1944 et ne revient pas de la guerre. Ses Chantefleurs, consacrées aux fleurs, paraissent quelques années plus tard et rejoignent les Chantefables.',
     'Ces poèmes sont devenus des classiques de l\'école. Beaucoup ont été mis en musique et sont chantés dans les classes depuis des générations.'
   ],
   avant: {
@@ -50,7 +50,7 @@ LettresBank.fiche('chantefables', {
   quiz: [
     { q: 'Quel est le métier de Jonathan, dans Le Pélican ?', choix: ['capitaine', 'boulanger', 'jardinier', 'facteur'], ok: 0 },
     { q: 'De quoi parlent surtout les Chantefleurs ?', choix: ['des fleurs', 'des étoiles', 'des saisons', 'des oiseaux'], ok: 0 },
-    { q: 'Quelle bête a une taille extraordinaire dans le poème le plus célèbre du recueil ?', choix: ['une fourmi', 'une souris', 'une coccinelle', 'une sauterelle'], ok: 0 }
+    { q: 'Quelles langues parle la fourmi de dix-huit mètres ?', choix: ['le français, le latin et le javanais', 'l\'anglais, le russe et le chinois', 'l\'italien, le grec et l\'arabe', 'l\'espagnol, l\'allemand et le turc'], ok: 0 }
   ],
   carte: { nom: 'Robert Desnos', dates: '1900-1945', fait: 'Poète surréaliste, il a aussi été un homme de radio, et ses émissions des années 1930 ont eu un grand succès.' }
 });

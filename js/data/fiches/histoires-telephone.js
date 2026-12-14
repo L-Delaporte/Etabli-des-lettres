@@ -48,8 +48,8 @@ LettresBank.fiche('histoires-telephone', {
     ]
   },
   quiz: [
-    { q: 'Pourquoi les histoires de M. Bianchi doivent-elles être courtes ?', choix: ['parce que l\'appel coûte cher', 'parce que sa fille s\'endort vite', 'parce qu\'il est fatigué', 'parce que sa batterie est faible'], ok: 0 },
-    { q: 'Quel est le métier de M. Bianchi ?', choix: ['représentant de commerce', 'conducteur de train', 'boulanger', 'facteur'], ok: 0 },
+    { q: 'Quel conte célèbre un grand-père raconte-t-il tout de travers ?', choix: ['le Petit Chaperon rouge', 'la Belle au bois dormant', 'Blanche-Neige', 'le Petit Poucet'], ok: 0 },
+    { q: 'Dans une histoire, quel monument un homme essaie-t-il de voler ?', choix: ['le Colisée', 'la cathédrale de Milan', 'le pont du Rialto', 'la fontaine de Trevi'], ok: 0 },
     { q: 'De quoi est fait le palais construit à Bologne ?', choix: ['de crème glacée', 'de chocolat', 'de sucre', 'de verre'], ok: 0 }
   ],
   carte: { nom: 'Gianni Rodari', dates: '1920-1980', fait: 'En 1970, il a reçu le prix Hans-Christian-Andersen, la plus haute récompense de la littérature pour la jeunesse.' }

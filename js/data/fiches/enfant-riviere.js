@@ -47,9 +47,9 @@ LettresBank.fiche('enfant-riviere', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appelle le garçon qui raconte l\'histoire ?', choix: ['Pascalet', 'Pascal', 'Marcel', 'Bargabot'], ok: 0 },
-    { q: 'Qui veille sur le garçon à la maison ?', choix: ['sa tante Martine', 'sa grand-mère', 'sa sœur aînée', 'son oncle'], ok: 0 },
-    { q: 'Dans quelle région se passe l\'histoire ?', choix: ['en Provence', 'en Bretagne', 'en Alsace', 'en Normandie'], ok: 0 }
+    { q: 'Comment s\'appelle le garçon dont Pascalet devient l\'ami ?', choix: ['Gatzo', 'Constantin', 'Mathias', 'Félicien'], ok: 0 },
+    { q: 'Pourquoi Pascalet reste-t-il seul au mas avec Tante Martine ?', choix: ['ses parents partent en voyage', 'ses parents sont malades', 'ses parents vont aux vendanges', 'ses parents déménagent'], ok: 0 },
+    { q: 'Comment Pascalet arrive-t-il sur l\'île de la rivière ?', choix: ['sa barque part à la dérive', 'il traverse à la nage', 'Bargabot l\'y conduit', 'il passe sur un vieux pont'], ok: 0 }
   ],
   carte: { nom: 'Henri Bosco', dates: '1888-1976', fait: 'Né à Avignon, il a vécu de longues années au Maroc. Il a reçu le prix Renaudot en 1945 pour Le Mas Théotime.' }
 });

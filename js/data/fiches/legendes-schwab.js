@@ -52,7 +52,7 @@ LettresBank.fiche('legendes-schwab', {
   },
   quiz: [
     { q: 'Quel cadeau Prométhée fait-il aux hommes ?', choix: ['le feu', 'la roue', 'l\'écriture', 'la monnaie'], ok: 0 },
-    { q: 'Combien de travaux Héraclès doit-il accomplir ?', choix: ['douze', 'sept', 'vingt', 'neuf'], ok: 0 },
+    { q: 'Après le déluge, que Deucalion et Pyrrha jettent-ils derrière eux pour faire naître de nouveaux hommes ?', choix: ['des pierres', 'des graines', 'des coquillages', 'des plumes'], ok: 0 },
     { q: 'Quel char Phaéton veut-il conduire ?', choix: ['le char du Soleil', 'le char de la Lune', 'le char de Zeus', 'le char d\'Arès'], ok: 0 }
   ],
   carte: { nom: 'Gustav Schwab', dates: '1792-1850', fait: 'Poète souabe, il a aussi écrit des ballades restées célèbres, comme Le Cavalier et le lac de Constance.' }

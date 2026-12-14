@@ -51,7 +51,7 @@ LettresBank.fiche('jeu-amour-hasard', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appelle la femme de chambre de Silvia ?', choix: ['Lisette', 'Dorine', 'Toinette', 'Suzanne'], ok: 0 },
+    { q: 'Quel nom prend Dorante quand il se fait passer pour un valet ?', choix: ['Bourguignon', 'Frontin', 'Pasquin', 'Lubin'], ok: 0 },
     { q: 'Comment s\'appelle le valet de Dorante ?', choix: ['Arlequin', 'Scapin', 'Figaro', 'Sganarelle'], ok: 0 },
     { q: 'Qui est Mario ?', choix: ['le frère de Silvia', 'le père de Dorante', 'un ami d\'Arlequin', 'le notaire de la famille'], ok: 0 }
   ],

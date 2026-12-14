@@ -69,7 +69,7 @@ window.LettresStorage = {
     out.user.lastTerre = this.isSafeId(u.lastTerre) ? u.lastTerre : '';
 
     if (isObj(data.terres)) {
-      Object.keys(data.terres).filter(k => this.isSafeId(k)).forEach(k => {
+      Object.keys(data.terres).filter(k => this.isSafeId(k)).slice(0, 2000).forEach(k => {
         const s = data.terres[k];
         if (!isObj(s)) return;
         const t = this.emptyTerre();
@@ -96,17 +96,17 @@ window.LettresStorage = {
     }
 
     if (isObj(data.routes)) {
-      Object.keys(data.routes).filter(k => this.isSafeId(k)).forEach(k => { out.routes[k] = num(data.routes[k]); });
+      Object.keys(data.routes).filter(k => this.isSafeId(k)).slice(0, 2000).forEach(k => { out.routes[k] = num(data.routes[k]); });
     }
     if (isObj(data.gaps)) {
-      Object.keys(data.gaps).filter(k => this.isSafeId(k)).forEach(k => {
+      Object.keys(data.gaps).filter(k => this.isSafeId(k)).slice(0, 2000).forEach(k => {
         const g = data.gaps[k];
         if (!isObj(g)) return;
         out.gaps[k] = { n: num(g.n), days: days(g.days), last: num(g.last) };
       });
     }
     if (isObj(data.astuces)) {
-      Object.keys(data.astuces).filter(k => this.isSafeId(k)).forEach(k => {
+      Object.keys(data.astuces).filter(k => this.isSafeId(k)).slice(0, 2000).forEach(k => {
         const a = data.astuces[k];
         if (!isObj(a)) return;
         out.astuces[k] = { at: isDay(a.at) ? a.at : '', days: days(a.days) };
@@ -114,7 +114,7 @@ window.LettresStorage = {
     }
     if (isObj(data.quests)) out.quests.done = num(data.quests.done);
     if (isObj(data.dictees)) {
-      Object.keys(data.dictees).filter(k => this.isSafeId(k)).forEach(k => {
+      Object.keys(data.dictees).filter(k => this.isSafeId(k)).slice(0, 2000).forEach(k => {
         const x = data.dictees[k];
         if (!isObj(x)) return;
         out.dictees[k] = { best: Math.min(100, num(x.best)), attempts: num(x.attempts), last: isDay(x.last) ? x.last : '' };
@@ -147,24 +147,47 @@ window.LettresStorage = {
     return out;
   },
 
+  // Dernière lecture : texte brut → données normalisées (en JSON), pour ne pas tout revérifier à chaque appel
+  _cache: { raw: null, json: null },
+  /** Vrai quand la progression vient d'une version plus récente du site : on n'écrit plus, pour ne rien perdre. */
+  newer: false,
+  /** Faux quand le navigateur refuse d'enregistrer : la progression ne dure que le temps de la visite. */
+  persistent: true,
+
+  readRaw() {
+    if (this._memory !== null) return this._memory;
+    try { return window.localStorage.getItem(this.KEY); } catch (e) { this.persistent = false; return null; }
+  },
+
   load() {
-    try {
-      if (this._memory !== null) return this.normalize(JSON.parse(this._memory));
-      const raw = window.localStorage.getItem(this.KEY);
-      return this.normalize(raw ? JSON.parse(raw) : null);
-    } catch (e) {
-      return this.normalize(null);
-    }
+    const raw = this.readRaw();
+    if (raw !== null && raw === this._cache.raw) return JSON.parse(this._cache.json);
+    let parsed = null;
+    try { parsed = raw ? JSON.parse(raw) : null; } catch (e) { parsed = null; }
+    this.newer = !!(parsed && Number.isFinite(parsed.version) && parsed.version > this.VERSION);
+    const out = this.normalize(parsed);
+    this._cache = { raw, json: JSON.stringify(out) };
+    return out;
   },
 
   save(data) {
+    if (this.newer) return; // une version plus récente du site a écrit ici : ne pas effacer ses champs
     const json = JSON.stringify(this.normalize(data));
+    if (this._memory !== null) {
+      // Repli en mémoire : on retente le vrai stockage (place libérée, autre onglet…)
+      try { window.localStorage.setItem(this.KEY, json); this._memory = null; this.persistent = true; return; } catch (e) { this._memory = json; return; }
+    }
     try {
-      if (this._memory !== null) { this._memory = json; return; }
       window.localStorage.setItem(this.KEY, json);
     } catch (e) {
       this._memory = json;
+      this.persistent = false;
     }
+  },
+
+  /** Demande au navigateur de ne pas effacer la progression quand l'appareil manque de place. */
+  askPersist() {
+    try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {}); } catch (e) { /* sans effet */ }
   },
 
   /** Modifie la progression par une fonction et l'enregistre. Renvoie les données à jour. */
@@ -186,14 +209,22 @@ window.LettresStorage = {
 
   /** Importe un fichier exporté. Renvoie true si le contenu était reconnu. */
   importJson(text) {
-    let parsed;
-    try { parsed = JSON.parse(text); } catch (e) { return false; }
-    if (!parsed || parsed.app !== 'etabli-des-lettres' || !parsed.data) return false;
-    this.save(parsed.data);
+    const data = this.previewImport(text);
+    if (!data) return false;
+    this.newer = false;
+    this.save(data);
     return true;
+  },
+  /** Lit un fichier exporté sans rien enregistrer : données normalisées, ou null si le fichier n'est pas reconnu. */
+  previewImport(text) {
+    let parsed;
+    try { parsed = JSON.parse(text); } catch (e) { return null; }
+    if (!parsed || parsed.app !== 'etabli-des-lettres' || !parsed.data) return null;
+    return this.normalize(parsed.data);
   },
 
   reset() {
+    this.newer = false;
     this.save(this.defaults());
   }
 };

@@ -62,7 +62,7 @@
     J('c10-voy-102', 1, T, 'Je veux que nous', 'visiter', 'visitions', 'le château de Versailles cet été.', '« Je veux que » demande le subjonctif. Avec « nous », la terminaison est -ions, et non -ons : que nous visitions.', ['visitons', 'visiterons', 'visitiez']),
     J('c10-voy-103', 1, T, 'Il faut que le sac de Modestine', 'être', 'soit', 'bien attaché.', '« Il faut que » demande le subjonctif. Le verbe être est irrégulier : qu\'il soit, avec -t à la 3e personne.', ['est', 'sera', 'sois']),
     J('c10-voy-104', 1, T, 'Pour que vous', 'avoir', 'ayez', 'une belle vue, réservez une place près du hublot.', '« Pour que » exprime un but : subjonctif. Avoir est irrégulier : que vous ayez, avec un y et -ez.', ['avez', 'aurez', 'ayons']),
-    J('c10-voy-105', 1, T, 'Avant le voyage, il faut que j\'', 'aller', 'aille', 'chercher mon passeport à la mairie.', '« Il faut que » demande le subjonctif. « Aller » est irrégulier : que j\'aille, avec -e et sans s.', ['vais', 'irai', 'ailles']),
+    J('c10-voy-105', 1, T, 'Avant le voyage, il faut que j\'', 'aller', 'aille', 'chercher mon passeport à la mairie.', '« Il faut que » demande le subjonctif. « Aller » est irrégulier : que j\'aille, avec -e et sans s.', ['allais', 'irai', 'ailles']),
     J('c10-voy-106', 1, T, 'Mes parents veulent que je', 'faire', 'fasse', 'ma valise tout seul cette fois.', '« Veulent que » demande le subjonctif. « Faire » change de radical : que je fasse, avec -e.', ['fais', 'ferai', 'fasses']),
     J('c10-voy-107', 1, T, 'Il faut que les voyageurs', 'prendre', 'prennent', 'le métro pour aller à l\'aéroport.', '« Il faut que » demande le subjonctif. « Prendre » double le n : qu\'ils prennent, avec -ent.', ['prendront', 'prenaient', 'prenne']),
     J('c10-voy-108', 1, T, 'Pour que tu', 'pouvoir', 'puisses', 'admirer les Alpes, je te laisse la place près de la fenêtre.', '« Pour que » exprime un but : subjonctif. « Pouvoir » change de radical : que tu puisses, avec -es.', ['peux', 'pourras', 'puisse']),
@@ -184,7 +184,7 @@
     // Palier 2 : saisie
     A2('c12-voy-201', 2, T, 'En', 'visiter', 'visitant', 'le musée de l\'Acropole, nous avons vu des statues très anciennes.', 'Après « en », c\'est un gérondif : le participe présent est invariable. On écrit en visitant, avec -ant.'),
     Pr('c12-voy-202', 2, T, 'Regarde, en ce moment, l\'avion', 'atterrir', 'atterrit', 'sur la piste de Nice !', '« Regarde » et « en ce moment » : présent. « Atterrir » se conjugue comme « finir » ; avec « il », -it : il atterrit.'),
-    Im('c12-voy-203', 2, T, 'Autrefois, Bashō et Sora', 'traverser', 'traversaient', 'à pied le nord du Japon.', '« Autrefois » indique un passé qui durait : imparfait. Avec « Bashō et Sora » (ils), la terminaison est -aient.'),
+    Im('c12-voy-203', 2, T, 'Autrefois, chaque année, les pèlerins japonais', 'traverser', 'traversaient', 'à pied les montagnes du nord, comme le poète Bashō.', '« Autrefois » et « chaque année » : une habitude passée, c\'est l\'imparfait. Avec « les pèlerins » (ils), la terminaison est -aient.'),
     Fu('c12-voy-204', 2, T, 'Demain, quand le car arrivera, le guide', 'compter', 'comptera', 'les élèves.', '« Demain » et « arrivera » annoncent le futur. On garde l\'infinitif et on ajoute -a : il comptera.'),
     C('c12-voy-205', 2, T, 'Ce matin, j\'ai', 'écrire', 'écrit', 'une carte postale à ma grand-mère.', '« Ce matin » et l\'auxiliaire « ai » forment le passé composé. Au féminin, « écrite » : le participe finit par -t.'),
     D('c12-voy-206', 2, T, 'Si nous habitions à Venise, nous', 'aller', 'irions', 'à l\'école en vaporetto.', '« Si nous habitions » est à l\'imparfait : la suite est au conditionnel. « Aller » devient ir- ; avec « nous », -ions.'),
@@ -194,7 +194,7 @@
     E('c12-voy-210', 2, T, 'Les touristes ont', 'photographier', 'photographié', 'la Sagrada Família à Barcelone.', 'Après l\'auxiliaire avoir (ont), on écrit le participe passé : remplace par « vendu », c\'est -é.'),
 
     // Palier 3 : saisie
-    Q2('c12-voy-301', 3, T, 'Quand nous sommes arrivés à Bruges, la pluie, qui tombait depuis l\'aube,', EA, 'avait', 'enfin cessé.', 'Le sujet, « la pluie », est loin du verbe. Elle s\'est arrêtée avant notre arrivée : « cesser » prend avoir, elle avait cessé.'),
+    Q2('c12-voy-301', 3, T, 'Quand nous sommes arrivés à Bruges, la pluie, qui tombait depuis l\'aube,', EA, 'avait', 'déjà cessé.', 'Le sujet, « la pluie », est loin du verbe. « Déjà » : elle s\'est arrêtée avant notre arrivée, c\'est le plus-que-parfait ; « cesser » prend avoir, elle avait cessé.'),
     D('c12-voy-302', 3, T, 'À ta place, je', 'monter', 'monterais', 'en haut de la tour pour voir toute la ville.', '« À ta place » donne un conseil : conditionnel. Avec « je », la terminaison est -rais : je monterais.'),
     Fu('c12-voy-303', 3, T, 'Quand tu seras à New York, tu', 'voir', 'verras', 'la statue de la Liberté.', '« Quand tu seras » annonce le futur. « Voir » change de radical : tu verras, avec -as.'),
     Im('c12-voy-304', 3, T, 'Quand nous vivions à Rome, nous', 'manger', 'mangions', 'une glace place Navone chaque dimanche.', '« Quand nous vivions » et « chaque dimanche » : habitude passée, imparfait. Devant -ions, pas de e après le g.'),
@@ -203,10 +203,10 @@
     Pr('c12-voy-307', 3, T, 'En ce moment, vous', 'faire', 'faites', 'le tour de l\'Islande en camping-car.', '« En ce moment » indique le présent. « Faire » est irrégulier avec « vous » : vous faites, sans -ez.'),
     C('c12-voy-308', 3, T, 'Hier, Malo a', 'découvrir', 'découvert', 'les canaux d\'Amsterdam en bateau.', '« Hier » et l\'auxiliaire « a » forment le passé composé. Le participe de « découvrir » est « découvert », en -ert.'),
     A2('c12-voy-309', 3, T, 'Les sentiers', 'serpenter', 'serpentant', 'entre les vignes mènent au village.', 'Le mot a un complément, « entre les vignes » : c\'est un participe présent, invariable malgré « les sentiers ».'),
-    O('c12-voy-310', 3, T, 'Les enfants,', 'être', 'soyez', 'prudents sur le quai : le train arrive !', 'On parle à plusieurs enfants : impératif avec « vous », sans sujet. « Être » est irrégulier : soyez, et non « êtes ».'),
+    O('c12-voy-310', 3, T, 'Les enfants,', 'être', 'soyez', 'prudents sur le quai et tenez bien vos sacs : le train arrive !', 'On parle à plusieurs enfants (« tenez bien vos sacs ») : impératif avec « vous », sans sujet. « Être » est irrégulier : soyez, et non « êtes ».'),
 
     // Palier 4 : saisie, pièges
-    Fu('c12-voy-401', 4, T, 'Demain, c\'est promis, j\'', 'envoyer', 'enverrai', 'une photo de la tour de Pise à mamie.', '« Demain, c\'est promis » : futur certain. « Envoyer » fait enverr- au futur ; avec « je », -rai sans s.'),
+    Fu('c12-voy-401', 4, T, 'Demain, c\'est promis, j\'', 'envoyer', 'enverrai', 'une photo de la tour de Pise à mamie, et elle la recevra aussitôt.', '« Demain, c\'est promis » et « recevra » : futur certain. « Envoyer » fait enverr- au futur ; avec « je », -rai sans s.'),
     D('c12-voy-402', 4, T, 'Si le train passait par Lyon, je', 'courir', 'courrais', 'embrasser mes cousins sur le quai.', '« Si le train passait » : conditionnel. « Courir » prend deux r (courr- + -ais) : je courrais, à ne pas confondre avec « je courais ».'),
     S('c12-voy-403', 4, T, 'Ce jour-là, nous', 'faire', 'fîmes', 'le tour du lac à pied, puis nous rentrâmes au refuge.', '« Ce jour-là » et « rentrâmes » : récit au passé simple. « Faire » fait « nous fîmes », avec un accent circonflexe.'),
     Im('c12-voy-404', 4, T, 'Chaque hiver, il y a longtemps, ma mère et moi', 'skier', 'skiions', 'dans les Vosges.', '« Il y a longtemps » : imparfait d\'habitude. « Ma mère et moi », c\'est « nous » : ski + -ions, avec deux i.'),

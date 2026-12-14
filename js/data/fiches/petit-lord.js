@@ -51,8 +51,8 @@ LettresBank.fiche('petit-lord', {
     ]
   },
   quiz: [
-    { q: 'Quel est le métier de M. Hobbs, l\'ami de Cédric ?', choix: ['épicier', 'boulanger', 'facteur', 'cocher'], ok: 0 },
-    { q: 'Dans quelle ville vit Cédric au début de l\'histoire ?', choix: ['New York', 'Londres', 'Boston', 'Liverpool'], ok: 0 },
+    { q: 'Où la mère de Cédric habite-t-elle en Angleterre ?', choix: ['dans une maison à part', 'dans une aile du château', 'chez l\'avocat, à Londres', 'dans une auberge du village'], ok: 0 },
+    { q: 'Quel animal le comte offre-t-il à Cédric ?', choix: ['un poney', 'un perroquet', 'un faucon', 'un agneau'], ok: 0 },
     { q: 'Qu\'offre Dick à Cédric avant son départ ?', choix: ['un foulard rouge', 'une montre', 'un chien', 'une paire de bottes'], ok: 0 }
   ],
   carte: { nom: 'Frances Hodgson Burnett', dates: '1849-1924', fait: 'Elle cousait pour ses fils des costumes en velours. Grâce à son Petit Lord, ils sont devenus à la mode !' }

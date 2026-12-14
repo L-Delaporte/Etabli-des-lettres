@@ -92,7 +92,7 @@
     S('h2-ani-403', 4, T, 'Où', 'sont', 'passés les moutons qui broutaient dans le pré du haut ?'),
     S('h2-ani-404', 4, T, 'Le lapin dresse', 'son', 'oreille gauche.'),
     S('h2-ani-405', 4, T, 'La jument retrouve', 'son', 'écurie après la balade.'),
-    O('h2-ani-406', 4, T, 'Mes amis et moi,', 'on', 'a nourri les chèvres de la ferme.'),
+    O('h2-ani-406', 4, T, 'Les chèvres de la ferme,', 'on', 'les a nourries ce matin.'),
     O('h2-ani-407', 4, T, 'Mes cousins disent qu\'', 'on', 'voit des marmottes là-haut.'),
     O('h2-ani-408', 4, T, 'Grâce au vétérinaire,', 'on', 'a soigné la patte du chat.'),
     O('h2-ani-409', 4, T, 'Les poussins', 'ont', 'tous suivi leur mère jusqu\'à la mare.')

@@ -50,7 +50,7 @@ LettresBank.fiche('contes-pouchkine', {
     ]
   },
   quiz: [
-    { q: 'De quelle couleur est le petit poisson pêché par le vieil homme ?', choix: ['d\'or', 'd\'argent', 'bleu', 'rouge'], ok: 0 },
+    { q: 'Que demande le vieux pêcheur au petit poisson, en échange de sa liberté ?', choix: ['rien du tout', 'un filet neuf', 'une bourse d\'or', 'une barque neuve'], ok: 0 },
     { q: 'Que demande d\'abord la vieille femme au petit poisson ?', choix: ['une auge neuve', 'un palais', 'un manteau de fourrure', 'un coffre d\'or'], ok: 0 },
     { q: 'Dans « Le Coq d\'or », à quoi sert le coq offert au tsar ?', choix: ['à l\'avertir d\'un danger', 'à le réveiller le matin', 'à trouver des trésors', 'à pondre des œufs d\'or'], ok: 0 }
   ],

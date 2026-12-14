@@ -49,9 +49,9 @@ LettresBank.fiche('gloire-pere', {
     ]
   },
   quiz: [
-    { q: 'Quel est le métier du père de Marcel ?', choix: ['instituteur', 'boulanger', 'médecin', 'facteur'], ok: 0 },
+    { q: 'Où le petit Marcel apprend-il à lire, tout jeune ?', choix: ['dans la classe de son père', 'chez sa tante Rose', 'chez le curé du quartier', 'à la maison avec sa mère'], ok: 0 },
     { q: 'Comment s\'appelle le petit frère de Marcel ?', choix: ['Paul', 'Jules', 'Joseph', 'Lili'], ok: 0 },
-    { q: 'Dans quelle région se passent les vacances de Marcel ?', choix: ['la Provence', 'la Bretagne', 'la Normandie', 'les Alpes'], ok: 0 }
+    { q: 'Comment s\'appelle la maison de vacances de la famille ?', choix: ['la Bastide Neuve', 'le Mas des Oliviers', 'la Villa des Cigales', 'la Ferme du Garlaban'], ok: 0 }
   ],
   carte: { nom: 'Marcel Pagnol', dates: '1895-1974', fait: 'Auteur de théâtre et cinéaste, il a été en 1946 le premier cinéaste élu à l\'Académie française.' }
 });

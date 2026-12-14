@@ -50,7 +50,7 @@
     O('u9-oce-305', 3, T, 'En', '…tomne', 'automne', ', la plage est calme et presque vide.', 'L\'automne est un mot à mémoriser : il commence par au, et il garde un m muet devant le n.'),
     O('u9-oce-306', 3, T, 'Une', '…tarie', 'otarie', 'joue avec un ballon dans l\'eau.', 'Au milieu ou au début d\'un mot, on trouve surtout o. « Otarie » est un mot à mémoriser avec un simple o.'),
     O('u9-oce-307', 3, T, 'Le capitaine allume la', 'radi…', 'radio', 'du bateau.', 'La radio finit par un simple o, comme la photo, le vélo ou le piano : c\'est un mot à mémoriser.'),
-    O('u9-oce-308', 3, T, 'Malo regarde une', 'vidé…', 'vidéo', 'sur les baleines.', '« Vidéo » est un nom féminin : il ne finit donc pas par -eau. Comme la radio, la vidéo finit par un simple o.'),
+    O('u9-oce-308', 3, T, 'Malo regarde une', 'vidé…', 'vidéo', 'sur les baleines.', '« Vidéo » finit par un simple o, comme « radio » et « photo » : c\'est un mot à mémoriser.'),
     O('u9-oce-309', 3, T, 'Les enfants rament dans un petit', 'can…', 'canot', '.', 'Pense au « canotage », la promenade en canot : on y entend le t. On écrit donc « canot » avec ot.'),
     O('u9-oce-310', 3, T, 'Lina enfile ses', 'ch…ssons', 'chaussons', 'de plongée.', 'Pense à la « chaussure » et au verbe « chausser » : toute la famille s\'écrit avec au.'),
 
@@ -197,7 +197,7 @@
     Ac('u12-oce-302', 3, T, 'Le moniteur prépare le', 'mat…riel', 'matériel', 'de plongée.', 'Coupe en syllabes : ma-té-riel. Le e finit la syllabe et se dit « é » : il prend un accent aigu.'),
     Mb('u12-oce-303', 3, T, 'Le capitaine attend la fin de la', 'te…pête', 'tempête', 'pour quitter le port.', 'La lettre qui suit est un p : devant m, b ou p, on écrit m au lieu de n. On écrit « tempête ».'),
     Ss('u12-oce-304', 3, T, 'Depuis le bateau, Lina', 'aper…oit', 'aperçoit', 'une baleine.', 'Devant o, le c fait « k ». Pour qu\'il fasse le son « s », on lui met une cédille : il aperçoit.'),
-    Gu('u12-oce-305', 3, T, 'Le petit bateau', 'tan…e', 'tangue', 'sur les vagues.', 'Devant e, le g devient doux. Pour garder le son dur de « tangue », on ajoute un u : gu.'),
+    Gu('u12-oce-305', 3, T, 'Le petit bateau', 'tan…e', 'tangue', 'sur les vagues.', 'Devant e, le g devient doux. Pour garder le son dur, on ajoute un u : il tangue, comme une langue.'),
     Sa('u12-oce-306', 3, T, 'Un', '…élicoptère', 'hélicoptère', 'survole la plage.', 'C\'est un mot savant venu du grec, qui commence par un h muet : l\'hélice, l\'hélicoptère.'),
     Ti('u12-oce-307', 3, T, 'Le scaphandre est une belle', 'inven…', 'invention', '.', 'Pense au verbe « inventer » : il contient un t. On écrit donc -tion : une invention.'),
     Ea('u12-oce-308', 3, T, 'Au large, un', 'ép…lard', 'épaulard', ', l\'autre nom de l\'orque, chasse avec sa famille.', 'Pense à l\'« épaule » : ce mot de la même famille garde son au au milieu. L\'épaulard est un autre nom de l\'orque.'),

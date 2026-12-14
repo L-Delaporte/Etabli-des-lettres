@@ -58,7 +58,7 @@
 
   LettresBank.add('acc-6', [
     // Palier 1 : QCM, la réponse à « quoi ? » est après le verbe, ou il n'y en a pas
-    H('a6-voy-101', 1, T, 'À Pékin, nous avons', 'visiter', 'visité', 'la Cité interdite.', 'Avec « avoir », on ne regarde pas le sujet. Nous avons visité quoi ? « La Cité interdite », placé après : pas d\'accord.', ['visitée', 'visités', 'visiter']),
+    H('a6-voy-101', 1, T, 'À Pékin, nous avons', 'visiter', 'visité', 'la Cité interdite.', 'Avec « avoir », on ne regarde pas le sujet. Nous avons visité quoi ? « La Cité interdite », placée après : pas d\'accord.', ['visitée', 'visités', 'visiter']),
     H('a6-voy-102', 1, T, 'Mes cousines ont', 'prendre', 'pris', 'le train pour Barcelone.', 'Avec « avoir », jamais d\'accord avec le sujet. Elles ont pris quoi ? « Le train », placé après : pas d\'accord.', ['prises', 'prise', 'prendre']),
     H('a6-voy-103', 1, T, 'Maman a', 'acheter', 'acheté', 'une carte de la ville à la gare.', 'Maman a acheté quoi ? « Une carte », placée après le verbe : avec « avoir », le participe ne s\'accorde pas.', ['achetée', 'achetés', 'acheter']),
     H('a6-voy-104', 1, T, 'Les pilotes ont', 'atterrir', 'atterri', 'sans secousse à Montréal.', 'Avec « avoir », on ne s\'accorde pas avec « les pilotes », et rien ne répond à « quoi ? » : atterri, sans s.', ['atterris', 'atterrie', 'atterrit']),
@@ -166,7 +166,7 @@
     N('a8-voy-106', 1, T, 'Le car de la colonie a parcouru', '92', 'quatre-vingt-douze', 'kilomètres avant la pause.', '« Vingt » est suivi d\'un autre nombre, « douze » : il ne prend pas de s, quatre-vingt-douze.', ['quatre-vingts-douze', 'quatres-vingt-douze', 'quatre-vingt douze']),
     N('a8-voy-107', 1, T, 'Notre hôtel à Prague compte', '205', 'deux cent cinq', 'chambres.', '« Cent » est multiplié par deux, mais il est suivi de « cinq » : il ne termine pas le nombre, pas de s.', ['deux cents cinq', 'deux cent cinqs', 'deux cents-cinq']),
     N('a8-voy-108', 1, T, 'Le mont Blanc mesure plus de', '4 000', 'quatre mille', 'mètres.', '« Mille » ne prend jamais de s, même multiplié par quatre : quatre mille.', ['quatre milles', 'quatres mille', 'quatres milles']),
-    N('a8-voy-109', 1, T, 'Dans ce train de nuit, il y a', '71', 'soixante et onze', 'couchettes.', 'Pour 71, on dit « soixante et onze » : le petit mot « et » remplace le trait d\'union, et rien ne prend de s.', ['soixante-onze', 'soixantes et onze', 'soixante et onzes']),
+    N('a8-voy-109', 1, T, 'Dans ce train de nuit, il y a', '71', 'soixante et onze', 'couchettes.', 'Pour 71, on dit « soixante et onze » : le petit mot « et » remplace le trait d\'union (depuis 1990, on peut aussi écrire soixante-et-onze), et rien ne prend de s.', ['soixante-onze', 'soixantes et onze', 'soixante et onzes']),
     N('a8-voy-110', 1, T, 'Mon carnet de voyage compte déjà', '100', 'cent', 'pages remplies de dessins.', '« Cent » tout seul n\'est pas multiplié : il ne prend pas de s, et on ne dit pas « un cent ».', ['cents', 'un cent', 'cens']),
 
     // Palier 2 : saisie, nombres courants avec vingt, cent et mille
@@ -190,7 +190,7 @@
     N('a8-voy-306', 3, T, 'Le musée du Louvre expose environ', '35 000', 'trente-cinq mille', 'œuvres d\'art.', 'Un trait d\'union relie « trente » et « cinq », et « mille » ne prend jamais de s : trente-cinq mille.'),
     N('a8-voy-307', 3, T, 'Le car a roulé', '380', 'trois cent quatre-vingts', 'kilomètres jusqu\'à la mer.', '« Cent » est suivi d\'autres nombres : pas de s. « Vingt », multiplié par quatre et à la fin, prend un s.'),
     N('a8-voy-308', 3, T, 'Ce trek au Népal grimpe jusqu\'à', '5 200', 'cinq mille deux cents', 'mètres d\'altitude.', '« Mille » ne prend jamais de s. « Cent », multiplié par deux et à la fin du nombre, prend un s.'),
-    N('a8-voy-309', 3, T, 'Ma correspondante habite à', '1 280', 'mille deux cent quatre-vingts', 'kilomètres de chez moi.', '« Mille » est invariable, « cent » est suivi d\'autres nombres, mais « vingt » finit le nombre : quatre-vingts.'),
+    N('a8-voy-309', 3, T, 'Ma correspondante habite à', '1 280', 'mille deux cent quatre-vingts', 'kilomètres de chez moi.', '« Mille » est invariable, « cent » est suivi d\'autres nombres, mais « vingt » finit le nombre : quatre-vingts.', { variants: ['douze cent quatre-vingts', 'douze-cent-quatre-vingts'] }),
     N('a8-voy-310', 3, T, 'Pendant le voyage, nous avons pris', '297', 'deux cent quatre-vingt-dix-sept', 'photos.', '« Cent » est suivi d\'autres nombres, et « vingt » de « dix-sept » : ni l\'un ni l\'autre ne prend de s.'),
 
     // Palier 4 : saisie, pièges (vingt et cent devant mille, cent un, vingt et un mille)
@@ -198,11 +198,11 @@
     N('a8-voy-402', 4, T, 'Ce festival de cerfs-volants accueille', '200 000', 'deux cent mille', 'visiteurs chaque année.', '« Cent » est multiplié par deux, mais il est suivi de « mille » : il ne prend pas de s, deux cent mille.'),
     N('a8-voy-403', 4, T, 'Le chemin qui monte au monastère compte', '101', 'cent un', 'marches.', '« Cent » n\'est pas multiplié : pas de s. Après cent, on ne met pas « et » : on écrit « cent un ».'),
     N('a8-voy-404', 4, T, 'Le guide de Rome raconte la visite du Colisée à la page', '200', 'deux cent', '.', 'Piège : ici, le nombre indique un rang (la deux-centième page) : « cent » ne prend pas de s, page deux cent.'),
-    N('a8-voy-405', 4, T, 'Cette grande gare voit passer', '21 000', 'vingt et un mille', 'trains par an.', 'On écrit « vingt et un » avec « et », sans s. « Mille » ne prend jamais de s : vingt et un mille.'),
+    N('a8-voy-405', 4, T, 'Cette grande gare voit passer', '21 000', 'vingt et un mille', 'trains par mois.', 'On écrit « vingt et un » avec « et », sans s. « Mille » ne prend jamais de s : vingt et un mille.'),
     N('a8-voy-406', 4, T, 'Au dernier étage de l\'hôtel, notre chambre porte le numéro', '300', 'trois cent', '.', 'Piège : « numéro trois cent » indique un rang (la trois-centième chambre) : « cent » ne prend pas de s.'),
     N('a8-voy-407', 4, T, 'Cet été, nous avons parcouru', '1 480', 'mille quatre cent quatre-vingts', 'kilomètres en train à travers l\'Europe.', '« Mille » ne change pas et « cent » est suivi d\'autres nombres, mais « vingt » finit le nombre : quatre-vingts.'),
     N('a8-voy-408', 4, T, 'En Tanzanie, le Kilimandjaro culmine à', '5 895', 'cinq mille huit cent quatre-vingt-quinze', 'mètres.', '« Mille » est invariable. « Cent » et « vingt » sont suivis d\'autres nombres : aucun des deux ne prend de s.'),
     N('a8-voy-409', 4, T, 'Plus de', '300 000', 'trois cent mille', 'personnes visitent ce château chaque été.', '« Cent » est multiplié par trois, mais il est suivi de « mille » : il ne prend pas de s, trois cent mille.'),
-    N('a8-voy-410', 4, T, 'Le Grand Canyon atteint près de', '1 800', 'mille huit cents', 'mètres de profondeur.', '« Mille » ne prend jamais de s, et on ne dit pas « un mille ». « Cent », multiplié par huit et à la fin, prend un s.')
+    N('a8-voy-410', 4, T, 'Le Grand Canyon atteint près de', '1 800', 'mille huit cents', 'mètres de profondeur.', '« Mille » ne prend jamais de s, et on ne dit pas « un mille ». « Cent », multiplié par huit et à la fin, prend un s.', { variants: ['dix-huit cents', 'dix-huit-cents'] })
   ]);
 })();

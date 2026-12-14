@@ -197,7 +197,7 @@
     XCS('h12-myt-303', 3, T, 'Freyja caresse', 'ses', 'propres chats, ceux qui tirent son char.', 'On dirait « son propre chat », comme « son char » : les chats sont à Freyja, ce sont les siens. On écrit « ses ».'),
     XE('h12-myt-304', 3, T, 'Isis cherche Osiris dans toute l\'Égypte', 'et', 'finit par le retrouver.', 'Le mot est devant un verbe, mais « Isis était finit » ne veut rien dire. On peut dire « et puis finit par le retrouver » : il relie deux actions, c\'est « et ».'),
     XO('h12-myt-305', 3, T, 'Dans l\'Égypte ancienne,', 'on', 'écrivait sur des feuilles de papyrus.', 'On peut dire « il écrivait » : c\'est le pronom « on ». « Avaient écrivait » n\'a pas de sens.'),
-    XR('h12-myt-306', 3, T, 'Les dieux aiment Idunn, car elle', 'leur', 'offre des pommes de jeunesse.', 'Devant le verbe « offre », on peut dire « elle lui offre » : ici, « leur » ne prend jamais de s.'),
+    XR('h12-myt-306', 3, T, 'Les dieux aiment Idunn, car elle', 'leur', 'offre des pommes de jeunesse.', 'Devant le verbe « offre », on peut dire « elle lui offre » : le pronom personnel « leur », devant un verbe, ne prend jamais de s.'),
     XL('h12-myt-307', 3, T, 'Le feu ? Prométhée', 'l\'a', 'offert aux humains.', 'On peut dire « Prométhée l\'avait offert » : c\'est « l\' » + le verbe avoir, donc « l\'a ».'),
     XCE('h12-myt-308', 3, T, 'Selon les Grecs, le phénix', 's\'est', 'posé sur le temple du Soleil, en Égypte.', 'Avec « je », on dirait « je me suis posé » : c\'est le verbe « se poser », donc « s\'est ».'),
     XTT('h12-myt-309', 3, T, 'Les dieux d\'Asgard sont', 'tous', 'venus au grand festin du géant Ægir.', 'Aucun nom ne suit le mot : il remplace « les dieux », plus haut dans la phrase. C\'est masculin pluriel : « tous ».'),

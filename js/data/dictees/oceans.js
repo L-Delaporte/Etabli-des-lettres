@@ -74,7 +74,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-oce-t04-2', theme: 'oceans', terre: 4, title: 'Les gardiens de phare',
-    text: 'Autrefois, un gardien {habitait|conj.imparfait} dans chaque phare. Le soir, il {devait|conj.imparfait} {allumer|dict.e-er} la lampe {et|homo.et-est} {surveiller|dict.e-er} la mer. Les gardiens {notaient|conj.imparfait} le vent et les vagues dans {leurs|homo.leur-leurs} {carnets|acc.pluriel-nom}. Aujourd\'hui, les phares {fonctionnent|acc.sujet-verbe} {seuls|acc.adjectif}, mais on aime encore {monter|dict.e-er} {leurs|homo.leur-leurs} escaliers en colimaçon.'
+    text: 'Autrefois, un gardien {habitait|conj.imparfait} dans chaque phare. Le soir, il {devait|conj.imparfait} {allumer|dict.e-er} la lampe {et|homo.et-est} {surveiller|dict.e-er} la mer. Les gardiens {notaient|conj.imparfait} le vent et les vagues dans {leurs|homo.leur-leurs|leur} {carnets|acc.pluriel-nom|carnet}. Aujourd\'hui, les phares {fonctionnent|acc.sujet-verbe} {seuls|acc.adjectif}, mais on aime encore {monter|dict.e-er} {leurs|homo.leur-leurs} escaliers en colimaçon.'
   },
   {
     id: 'd-oce-t04-3', theme: 'oceans', terre: 4, title: 'Le ferry vers l\'île',
@@ -90,7 +90,7 @@ LettresBank.dictees([
 LettresBank.dictees([
   {
     id: 'd-oce-t05-1', theme: 'oceans', terre: 5, title: 'La chasse aux coquillages',
-    text: 'Demain, la marée {sera|conj.futur} très basse. Nina {ira|conj.futur} sur la plage avec {ses|homo.ces-ses} cousins. Ils {chercheront|conj.futur} des coquillages entre les rochers. {Ces|homo.ces-ses} petits {trésors|acc.pluriel-nom} {brillent|acc.sujet-verbe} au soleil comme des bijoux. C\'est sûr, elle en {trouvera|conj.futur} de toutes les couleurs. Le soir, les enfants {rangeront|conj.futur} {leurs|homo.leur-leurs} plus beaux coquillages dans une boîte en bois.'
+    text: 'Demain, la marée {sera|conj.futur} très basse. Nina {ira|conj.futur} sur la plage avec {ses|homo.ces-ses} cousins. Ils {chercheront|conj.futur} des coquillages entre les rochers. {Ces|homo.ces-ses} petits {trésors|acc.pluriel-nom} {brillent|acc.sujet-verbe} au soleil comme des bijoux. C\'est sûr, elle en {trouvera|conj.futur} de toutes les couleurs. Le soir, les enfants {rangeront|conj.futur} {leurs|homo.leur-leurs|leur} plus {beaux|acc.adjectif|beau} {coquillages|acc.pluriel-nom|coquillage} dans une boîte en bois.'
   },
   {
     id: 'd-oce-t05-2', theme: 'oceans', terre: 5, title: 'Une journée au phare',
@@ -110,7 +110,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-oce-t06-4', theme: 'oceans', terre: 6, title: 'La bouteille de la marée', defi: true,
-    text: 'Hier soir, la marée {a|homo.a-a} {laissé|conj.passe-compose} un drôle d\'objet sur le sable. Léa et Tom {ont|homo.on-ont} couru pour le voir. Quelle surprise : une vieille bouteille de verre bleu ! Dedans, ils {ont|homo.on-ont} {trouvé|conj.passe-compose} un message : bonjour, qui lira ces mots ? Une classe de l\'autre côté de la baie {a|homo.a-a} {écrit|conj.passe-compose} ce petit mot. Les enfants {ont|homo.on-ont} {répondu|conj.passe-compose} sur une jolie carte. Quelle belle amitié commence !'
+    text: 'Hier soir, la marée {a|homo.a-a} {laissé|conj.passe-compose} un drôle d\'objet sur le sable. Léa et Tom {ont|homo.on-ont} couru pour le voir. Quelle surprise : une vieille bouteille de verre {bleu|acc.couleurs|bleue} ! Dedans, ils {ont|homo.on-ont} {trouvé|conj.passe-compose} un message : bonjour, qui lira ces mots ? Une classe de l\'autre côté de la baie {a|homo.a-a} {écrit|conj.passe-compose} ce petit mot. Les enfants {ont|homo.on-ont} {répondu|conj.passe-compose} sur une jolie carte. Quelle belle amitié commence !'
   },
   {
     id: 'd-oce-t07-1', theme: 'oceans', terre: 7, title: 'La pêche à pied',
@@ -162,7 +162,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-oce-t09-4', theme: 'oceans', terre: 9, defi: true, title: 'Bulle, le dauphin du port',
-    text: "Cet été, un jeune dauphin, que les enfants ont {surnommé|conj.passe-compose} Bulle, s'est installé au port. Il {nageait|conj.imparfait} autour des {bateaux|acc.pluriel-nom} {et|homo.et-est} {saluait|conj.imparfait} les pêcheurs. Un jour, il a sauté si haut que {tous|homo.tout-tous} les passagers ont applaudi. Les images qu'Hugo a {filmées|acc.pp-avoir} ont fait le tour de l'école. Un dauphin {peut|homo.peu-peut} aller loin en {peu|homo.peu-peut} de temps. À la fin de l'été, Bulle {est|homo.et-est} parti rejoindre sa famille. Hugo garde les vidéos qu'il a {tournées|acc.pp-avoir} et espère revoir son ami."
+    text: "Cet été, un jeune dauphin, que les enfants ont {surnommé|acc.pp-avoir} Bulle, s'est installé au port. Il {nageait|conj.imparfait} autour des {bateaux|acc.pluriel-nom} {et|homo.et-est} {saluait|conj.imparfait} les pêcheurs. Un jour, il a sauté si haut que {tous|homo.tout-tous} les passagers ont applaudi. Les images qu'Hugo a {filmées|acc.pp-avoir} ont fait le tour de l'école. Un dauphin {peut|homo.peu-peut} aller loin en {peu|homo.peu-peut} de temps. À la fin de l'été, Bulle {est|homo.et-est} parti rejoindre sa famille. Hugo garde les vidéos qu'il a {tournées|acc.pp-avoir} et espère revoir son ami."
   },
   {
     id: 'd-oce-t10-3', theme: 'oceans', terre: 10, title: 'Une nuit au phare',
@@ -170,7 +170,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-oce-t10-4', theme: 'oceans', terre: 10, defi: true, title: 'Le jardin sous la mer',
-    text: "Dans la petite crique où Léa a appris à plonger {vivent|acc.sujet-verbe} des centaines de poissons. Ce matin, la monitrice, que tous les enfants {adorent|acc.sujet-verbe}, l'emmène explorer les herbiers. Sous l'eau {ondulent|acc.sujet-verbe} de longues {herbes|acc.pluriel-nom} {vertes|acc.adjectif} {où|homo.ou-ou} {se|homo.ce-se} {cachent|acc.sujet-verbe} des hippocampes. Léa n'en avait jamais vu ! Ces petits poissons, qui {nagent|acc.sujet-verbe} debout, s'y accrochent avec {leur|homo.leur-leurs} queue. Quand la monitrice fait signe de remonter, Léa sourit encore derrière son masque. Sur le bateau qui les {ramène|acc.sujet-verbe} au port, elle raconte à {tous|homo.tout-tous} ses amis la rencontre qu'elle a {faite|acc.pp-avoir}."
+    text: "Dans la petite crique où Léa a appris à plonger {vivent|acc.sujet-verbe} des centaines de poissons. Ce matin, la monitrice, que tous les enfants {adorent|acc.sujet-verbe}, l'emmène explorer les herbiers. Sous l'eau {ondulent|acc.sujet-verbe} de longues {herbes|acc.pluriel-nom} {vertes|acc.adjectif} {où|homo.ou-ou} {se|homo.ce-se} {cachent|acc.sujet-verbe} des hippocampes. Léa n'en avait jamais vu ! Ces petits poissons, qui {nagent|acc.sujet-verbe} debout, s'y accrochent avec {leur|homo.leur-leurs|leurs} {queue|acc.pluriel-nom|queues}. Quand la monitrice fait signe de remonter, Léa sourit encore derrière son masque. Sur le bateau qui les {ramène|acc.sujet-verbe} au port, elle raconte à {tous|homo.tout-tous} ses amis la rencontre qu'elle a {faite|acc.pp-avoir}."
   },
   {
     id: 'd-oce-t11-1', theme: 'oceans', terre: 11, title: 'Le pêcheur du matin',
@@ -178,7 +178,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-oce-t11-2', theme: 'oceans', terre: 11, title: "Le tunnel de l'aquarium",
-    text: "Pendant la sortie scolaire, la classe de Malo a visité un immense aquarium. Dès l'entrée, les élèves se sont {retrouvés|acc.pp-etre} devant un tunnel de verre. Au-dessus de {leurs|homo.leur-leurs} têtes {passaient|acc.sujet-verbe} des raies {élégantes|acc.adjectif} {et|homo.et-est} des bancs de sardines {argentées|acc.adjectif}. La guide leur a expliqué que certaines tortues marines {vivent|acc.sujet-verbe} plus de cinquante ans. Malo, d'habitude {plutôt|homo.plus-tot} discret, posait question sur question. Il a même appris qu'une pieuvre {peut|homo.peu-peut} changer de couleur en un instant. Le soir, il a {raconté|conj.passe-compose} sa journée à ses parents, sans oublier aucun détail. Ils lui ont promis d'y retourner ensemble pendant les vacances."
+    text: "Pendant la sortie scolaire, la classe de Malo a visité un immense aquarium. Dès l'entrée, les élèves se sont {retrouvés|acc.pp-etre} devant un tunnel de verre. Au-dessus de {leurs|homo.leur-leurs} têtes {passaient|acc.sujet-verbe} des raies {élégantes|acc.adjectif} {et|homo.et-est} des bancs de sardines {argentées|acc.adjectif|argentés}. La guide leur a expliqué que certaines tortues marines {vivent|acc.sujet-verbe} plus de cinquante ans. Malo, d'habitude {plutôt|homo.plus-tot} discret, posait question sur question. Il a même appris qu'une pieuvre {peut|homo.peu-peut} changer de couleur en un instant. Le soir, il a {raconté|conj.passe-compose} sa journée à ses parents, sans oublier aucun détail. Ils lui ont promis d'y retourner ensemble pendant les vacances."
   },
   {
     id: 'd-oce-t11-3', theme: 'oceans', terre: 11, title: 'Les phoques de la baie',

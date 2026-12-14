@@ -48,8 +48,8 @@ LettresBank.fiche('livre-ami', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appelle le narrateur du livre ?', choix: ['Pierre Nozière', 'Pierre Bezoukhov', 'Pierre Gringoire', 'Pierre Aronnax'], ok: 0 },
-    { q: 'Dans quelle ville Pierre a-t-il passé son enfance ?', choix: ['Paris', 'Lyon', 'Bordeaux', 'Marseille'], ok: 0 },
+    { q: 'Quand il veut devenir un saint, sur quoi le petit Pierre grimpe-t-il dans la cuisine ?', choix: ['sur la fontaine', 'sur le buffet', 'sur la table', 'sur une échelle'], ok: 0 },
+    { q: 'Quel objet de son camarade Fontanet le petit Pierre maltraite-t-il sans cesse ?', choix: ['sa casquette', 'son cartable', 'son écharpe', 'sa toupie'], ok: 0 },
     { q: 'Comment s\'appelle la petite fille de la deuxième partie ?', choix: ['Suzanne', 'Marcelle', 'Claudine', 'Henriette'], ok: 0 }
   ],
   carte: { nom: 'Anatole France', dates: '1844-1924', fait: 'Fils d\'un libraire des quais de la Seine, il a grandi parmi les livres et a reçu le prix Nobel de littérature en 1921.' }

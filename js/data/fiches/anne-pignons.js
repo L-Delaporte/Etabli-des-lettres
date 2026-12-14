@@ -49,8 +49,8 @@ LettresBank.fiche('anne-pignons', {
     ]
   },
   quiz: [
-    { q: 'Qu\'attendaient Matthew et Marilla quand Anne est arrivée ?', choix: ['un garçon', 'une institutrice', 'une cuisinière', 'un neveu de Rachel Lynde'], ok: 0 },
-    { q: 'De quelle couleur sont les cheveux d\'Anne ?', choix: ['roux', 'blonds', 'noirs', 'bruns'], ok: 0 },
+    { q: 'Que sert Anne à Diana par erreur, au lieu du sirop de framboise ?', choix: ['du vin de groseille', 'du thé froid', 'du jus de pomme', 'du lait de chèvre'], ok: 0 },
+    { q: 'Quel bijou de Marilla Anne est-elle accusée d\'avoir perdu ?', choix: ['une broche en améthyste', 'un collier de perles', 'une bague en or', 'un bracelet d\'argent'], ok: 0 },
     { q: 'Comment s\'appelle le village où vit Anne ?', choix: ['Avonlea', 'Cavendish', 'Concord', 'Kingsport'], ok: 0 }
   ],
   carte: { nom: 'Lucy Maud Montgomery', dates: '1874-1942', fait: 'Son manuscrit refusé par plusieurs éditeurs a dormi dans une boîte à chapeau avant de devenir l\'un des romans les plus lus du Canada.' }

@@ -48,7 +48,7 @@ LettresBank.fiche('restaurant-commandes', {
     ]
   },
   quiz: [
-    { q: 'Où les deux chasseurs se sont-ils perdus ?', choix: ['dans la montagne', 'au bord de la mer', 'dans une grande ville', 'sur une île'], ok: 0 },
+    { q: 'Au restaurant, que les chasseurs doivent-ils étaler sur leur visage et leurs mains ?', choix: ['de la crème', 'de l\'huile', 'du miel', 'de la farine'], ok: 0 },
     { q: 'Qui envoie une carte postale à Ichirō ?', choix: ['un chat sauvage', 'un renard', 'un corbeau', 'un ours'], ok: 0 },
     { q: 'Comment Miyazawa appelait-il le pays rêvé de ses contes ?', choix: ['Ihatov', 'Iwate', 'Hokkaidō', 'Edo'], ok: 0 }
   ],

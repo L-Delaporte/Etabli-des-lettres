@@ -38,7 +38,7 @@
     DD('h9-his-206', 2, T, 'Le petit copiste entre dans la bibliothèque du monastère et il est ravi', 'd\'en', 'découvrir les trésors.', 'On peut dire « ravi de découvrir les trésors de cela », de la bibliothèque : c\'est « de » + « en », devant un verbe.'),
     DD('h9-his-207', 2, T, 'Les jardins zen du Japon sont si paisibles que les visiteurs rêvent', 'd\'en', 'faire le tour.', 'On peut dire « rêvent de faire le tour de ces jardins » : c\'est « de » + « en », avant un verbe. On écrit « d\'en ».'),
     DD('h9-his-208', 2, T, 'Les hommes de la préhistoire perçaient parfois une', 'dent', 'de cerf pour en faire une perle de collier.', '« Dent » est ici un nom : une dent de cerf. Ce n\'est ni un lieu ni « de cela ».'),
-    DD('h9-his-209', 2, T, 'Les sculpteurs de la préhistoire taillaient l\'ivoire, c\'est-à-dire la longue', 'dent', 'du mammouth.', 'La défense du mammouth est une très longue dent : c\'est un nom, « une dent ». On écrit « dent », ni « dans » ni « d\'en ».'),
+    DD('h9-his-209', 2, T, 'Les sculpteurs de la préhistoire taillaient l\'ivoire de la défense, cette longue', 'dent', 'du mammouth.', 'La défense du mammouth est une très longue dent : c\'est un nom, « une dent ». On écrit « dent », ni « dans » ni « d\'en ».'),
     DD('h9-his-210', 2, T, 'Les Incas ont bâti le Machu Picchu', 'dans', 'les montagnes des Andes.', 'Le mot indique un lieu : au milieu des montagnes. Il est suivi d\'un nom, pas d\'un verbe : c\'est « dans ».'),
 
     // Palier 3 : saisie, 5 sans / s'en / sent / cent puis 5 dans / d'en / dent
@@ -197,7 +197,7 @@
     XCS('h12-his-303', 3, T, 'Marie Curie relit', 'ses', 'propres carnets, ceux de ses recherches sur le radium.', 'On dirait « son propre carnet » : les carnets sont à Marie Curie, ce sont les siens. On écrit « ses ».'),
     XE('h12-his-304', 3, T, 'Gutenberg assemble une page de lettres en métal', 'et', 'l\'imprime sur sa presse.', 'Le mot est devant un verbe, mais « Gutenberg était l\'imprime » ne veut rien dire. On peut dire « et puis l\'imprime » : il relie deux actions, c\'est « et ».'),
     XO('h12-his-305', 3, T, 'Au Moyen Âge,', 'on', 'écrivait les livres sur du parchemin.', 'On peut dire « il écrivait » : c\'est le pronom « on ». « Avaient écrivait » n\'a pas de sens.'),
-    XR('h12-his-306', 3, T, 'Les enfants aiment Charles Perrault, car ses contes', 'leur', 'offrent des fées et des citrouilles magiques.', 'Devant le verbe « offrent », on peut dire « ses contes lui offrent » : ici, « leur » ne prend jamais de s.'),
+    XR('h12-his-306', 3, T, 'Les enfants aiment Charles Perrault, car ses contes', 'leur', 'offrent des fées et des citrouilles magiques.', 'Devant le verbe « offrent », on peut dire « ses contes lui offrent » : le pronom personnel « leur », devant un verbe, ne prend jamais de s.'),
     XL('h12-his-307', 3, T, 'La photographie ? Nicéphore Niépce', 'l\'a', 'inventée vers 1826.', 'On peut dire « Niépce l\'avait inventée » : c\'est « l\' » + le verbe avoir, donc « l\'a ».'),
     XCE('h12-his-308', 3, T, 'En 1783, devant le roi, une montgolfière', 's\'est', 'élevée au-dessus de Versailles.', 'Avec « je », on dirait « je me suis élevé » : c\'est le verbe « s\'élever », donc « s\'est ».'),
     XTT('h12-his-309', 3, T, 'Les habitants du village sont', 'tous', 'venus voir passer le Tour de France.', 'Aucun nom ne suit le mot : il remplace « les habitants », plus haut dans la phrase. C\'est masculin pluriel : « tous ».'),

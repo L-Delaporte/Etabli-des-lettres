@@ -11,9 +11,9 @@ LettresBank.auteur('charles-kingsley', {
   ],
   complet: false,
   livres: [
-    ['Hypathia', '1853'],
+    ['Hypatie', '1853'],
     ['Glaucus, or the Wonders of the Shore', '1855'],
-    ['Cap à l\'ouest !', '1855'],
+    ['Westward Ho!', '1855'],
     ['Les Héros', '1856', 'heros-kingsley'],
     ['Il y a deux ans', '1857'],
     ['Les Bébés d\'eau', '1863'],

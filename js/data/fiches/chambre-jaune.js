@@ -53,7 +53,7 @@ LettresBank.fiche('chambre-jaune', {
   quiz: [
     { q: 'Quel est le métier de Rouletabille ?', choix: ['reporter', 'policier', 'avocat', 'médecin'], ok: 0 },
     { q: 'Qui raconte l\'histoire ?', choix: ['Sainclair, l\'ami de Rouletabille', 'Rouletabille lui-même', 'le professeur Stangerson', 'le père Jacques'], ok: 0 },
-    { q: 'Comment s\'appelle le château où se passe l\'histoire ?', choix: ['le Glandier', 'le Val-Fleuri', 'Mortemart', 'les Tilleuls'], ok: 0 }
+    { q: 'Quel animal de la mère Agenoux appelle-t-on « la Bête du Bon Dieu » ?', choix: ['un chat', 'un chien', 'un hibou', 'un corbeau'], ok: 0 }
   ],
   carte: { nom: 'Gaston Leroux', dates: '1868-1927', fait: 'Avant d\'écrire des romans, il a été avocat puis grand reporter. Il est aussi l\'auteur du Fantôme de l\'Opéra.' }
 });

@@ -7,7 +7,7 @@ LettresBank.auteur('ivan-tourgueniev', {
   bio: [
     'Ivan Tourgueniev grandit dans le vaste domaine d\'une mère riche et très autoritaire. Pour lui échapper, il part à la chasse dans les bois. Ces longues marches lui donnent l\'amour de la nature et la matière de son premier grand livre.',
     'Il étudie à Moscou, à Saint-Pétersbourg, puis à Berlin. À l\'université, il a pour professeur d\'histoire un certain Nicolas Gogol !',
-    'Il passe ensuite une grande partie de sa vie hors de Russie, surtout en France. Il y a pour amis Flaubert, Victor Hugo, George Sand et Jules Verne, et il aide les écrivains des deux pays à se faire connaître.'
+    'Il passe ensuite une grande partie de sa vie hors de Russie, surtout en France. Il y a pour amis Flaubert, George Sand, Zola et Daudet, et il aide les écrivains des deux pays à se faire connaître.'
   ],
   complet: false,
   livres: [

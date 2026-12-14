@@ -46,7 +46,7 @@
     M('a9-myt-302', 3, T, 'Athéna est', 'tout', 'tout', 'heureuse : les Athéniens ont choisi son olivier.', 'Devant « heureuse », qui commence par un h muet, « tout » veut dire « très » et ne change pas : tout heureuse.'),
     M('a9-myt-303', 3, T, 'Quand sa mère Rhéa le cache dans une grotte de Crète, loin de Cronos, Zeus est encore', 'tout', 'tout', 'petit.', 'Devant l\'adjectif « petit », « tout » veut dire « très » : il parle de Zeus, masculin singulier, et reste « tout ».'),
     M('a9-myt-304', 3, T, 'Après avoir chanté devant les dieux, les neuf Muses sont', 'tout', 'toutes', 'fières de leur succès.', 'Devant « fières », adjectif féminin pluriel qui commence par une consonne, « tout » s\'accorde : toutes fières.'),
-    M('a9-myt-305', 3, T, 'Freya est', 'tout', 'tout', 'émue devant le collier d\'or forgé par les nains.', 'Devant « émue », qui commence par une voyelle, « tout » veut dire « très » et reste « tout », même au féminin.'),
+    M('a9-myt-305', 3, T, 'Freyja est', 'tout', 'tout', 'émue devant le collier d\'or forgé par les nains.', 'Devant « émue », qui commence par une voyelle, « tout » veut dire « très » et reste « tout », même au féminin.'),
     M('a9-myt-306', 3, T, 'La déesse Bastet devient', 'tout', 'toute', 'douce quand elle prend la forme d\'un chat.', 'Devant « douce », un adjectif féminin qui commence par une consonne, « tout » s\'accorde : toute douce.'),
     M('a9-myt-307', 3, T, 'En écoutant la lyre d\'Orphée, les nymphes de la forêt restent', 'tout', 'tout', 'étonnées.', 'Devant « étonnées », qui commence par une voyelle, « tout » veut dire « très » et ne change pas, même au féminin pluriel.'),
     M('a9-myt-308', 3, T, 'Sous des noms différents, Grecs et Romains prêtent à leurs dieux les', 'même', 'mêmes', 'pouvoirs et les mêmes colères.', '« Mêmes » veut dire « pareils » et parle du nom « pouvoirs », au pluriel : il prend un s.'),
@@ -104,11 +104,11 @@
     R('a10-myt-310', 3, T, 'Selon les Égyptiens, les abeilles nées des larmes de Râ se sont', 'répandre', 'répandues', 'sur la terre.', 'Le sujet « les abeilles » est féminin pluriel : le participe « répandu » prend -es, répandues.'),
 
     // Palier 4 (saisie) : les pièges de la carte
-    R('a10-myt-401', 4, T, 'Avant de tisser, Athéna s\'est', 'laver', 'lavé', 'les mains dans une source.', 'Elle a lavé quoi ? « les mains », placé après le verbe : le participe ne s\'accorde pas, lavé.'),
+    R('a10-myt-401', 4, T, 'Avant de tisser, Athéna s\'est', 'laver', 'lavé', 'les mains dans une source.', 'Elle a lavé quoi ? « les mains », placées après le verbe : le participe ne s\'accorde pas, lavé.'),
     R('a10-myt-402', 4, T, 'Les jumeaux Apollon et Artémis se sont', 'sourire', 'souri', 'en voyant leur mère Léto.', 'On sourit À quelqu\'un : « se » ne répond pas à la question « qui ? ». Pas d\'accord, souri.'),
     R('a10-myt-403', 4, T, 'Ulysse et Nausicaa se sont', 'parler', 'parlé', 'sur la plage de l\'île des Phéaciens.', 'On parle À quelqu\'un : « se » veut dire « l\'un à l\'autre ». Il ne répond pas à « qui ? » : pas d\'accord, parlé.'),
     R('a10-myt-404', 4, T, 'Sur la scène, les neuf Muses se sont', 'succéder', 'succédé', 'pour chanter les exploits des héros.', 'On succède À quelqu\'un : « se » ne répond pas à « qui ? ». Le participe ne s\'accorde pas, succédé.'),
-    R('a10-myt-405', 4, T, 'La déesse Freya s\'est', 'mettre', 'mis', 'autour du cou le collier Brísingamen.', 'Elle a mis quoi ? « le collier », placé après le verbe : le participe ne s\'accorde pas, mis.'),
+    R('a10-myt-405', 4, T, 'La déesse Freyja s\'est', 'mettre', 'mis', 'autour du cou le collier Brísingamen.', 'Elle a mis quoi ? « le collier », placé après le verbe : le participe ne s\'accorde pas, mis.'),
     R('a10-myt-406', 4, T, 'La lyre qu\'Hermès s\'est', 'fabriquer', 'fabriquée', 'est faite d\'une carapace de tortue.', 'Il a fabriqué quoi ? « que », mis pour « la lyre », placé avant : le participe s\'accorde, fabriquée.'),
     R('a10-myt-407', 4, T, 'Les Valkyries se sont', 'apercevoir', 'aperçues', 'de l\'arrivée d\'Odin dans la grande salle.', '« S\'apercevoir de » s\'emploie toujours avec « se » : le participe s\'accorde avec « les Valkyries », aperçues.'),
     R('a10-myt-408', 4, T, 'Les Muses se sont', 'rendre', 'rendu', 'compte du talent du jeune berger Hésiode.', 'Elles ont rendu quoi ? « compte », placé après le verbe : le participe ne s\'accorde pas, rendu.'),
@@ -118,7 +118,7 @@
 
   LettresBank.add('acc-11', [
     // Palier 1 (QCM) : noms composés courants
-    D('a11-myt-101', 1, T, 'Après la pluie, la déesse Iris fait apparaître des', 'arc-en-ciel', 'arcs-en-ciel', 'dans le ciel.', 'Seul « arc » est un nom qui peut se compter : il prend un s. Il n\'y a qu\'un ciel, donc « ciel » ne change pas.', ['arc-en-ciels', 'arcs-en-ciels', 'arc-en-ciel']),
+    D('a11-myt-101', 1, T, 'Après la pluie, la déesse Iris fait apparaître des', 'arc-en-ciel', 'arcs-en-ciel', 'au-dessus de la mer.', 'Seul « arc » est un nom qui peut se compter : il prend un s. Il n\'y a qu\'un ciel, donc « ciel » ne change pas.', ['arc-en-ciels', 'arcs-en-ciels', 'arc-en-ciel']),
     D('a11-myt-102', 1, T, 'Héraclès, Persée et Achille sont des', 'demi-dieu', 'demi-dieux', 'célèbres.', '« Demi » placé devant le nom ne change jamais ; seul le nom « dieu » prend la marque du pluriel, un x.', ['demis-dieux', 'demi-dieus', 'demi-dieu']),
     D('a11-myt-103', 1, T, 'Au musée, nous admirons les', 'chef-d\'œuvre', 'chefs-d\'œuvre', 'de la Grèce antique.', 'Ce sont des chefs qui sont « d\'œuvre » : seul le premier nom, « chef », prend un s. « D\'œuvre » ne change pas.', ['chef-d\'œuvres', 'chefs-d\'œuvres', 'chef-d\'œuvre']),
     D('a11-myt-104', 1, T, 'Les', 'bas-relief', 'bas-reliefs', 'du temple de Karnak montrent le dieu Amon.', '« Bas » finit déjà par s, et le nom « relief » prend un s au pluriel, après « les » : des bas-reliefs.', ['bas-relief', 'bas-reliefes', 'bass-reliefs']),
@@ -149,7 +149,7 @@
     D('a11-myt-305', 3, T, 'Zeus est le fils de Cronos : ses filles Athéna et Artémis sont donc des', 'petite-fille', 'petites-filles', 'de Cronos.', '« Petite » est un adjectif et « fille » un nom : les deux prennent un s au pluriel, des petites-filles.'),
     D('a11-myt-306', 3, T, 'Les', 'oiseau-lyre', 'oiseaux-lyres', 'd\'Australie doivent leur nom à leur queue, qui rappelle la lyre d\'Apollon.', '« Oiseau » et « lyre » sont deux noms : les deux prennent la marque du pluriel, un x pour « oiseaux », un s pour « lyres ».'),
     D('a11-myt-307', 3, T, 'Dans les', 'basse-cour', 'basses-cours', 'de l\'Égypte ancienne, les oies sont liées au dieu Amon.', '« Basse » est un adjectif et « cour » un nom : les deux prennent un s au pluriel, des basses-cours.'),
-    D('a11-myt-308', 3, T, 'Les', 'garde-manger', 'garde-manger', 'des temples égyptiens contiennent du pain et du miel pour les dieux.', '« Garde » vient du verbe « garder » et « manger » est un verbe : rien ne change. On admet aussi garde-mangers.', { variants: ['garde-mangers'] }),
+    D('a11-myt-308', 3, T, 'Les', 'garde-manger', 'garde-manger', 'des temples égyptiens contiennent du pain et du miel pour les dieux.', '« Garde » vient du verbe « garder », et « le manger » (la nourriture) ne change pas : des garde-manger. On admet aussi garde-mangers.', { variants: ['garde-mangers'] }),
     D('a11-myt-309', 3, T, 'Les nymphes des forêts dansent dans les', 'sous-bois', 'sous-bois', 'au clair de lune.', '« Sous » est un petit mot qui ne change pas, et « bois » finit déjà par s : sous-bois reste invariable.'),
     D('a11-myt-310', 3, T, 'Pour trouver la légende de Thor, tape les', 'mot-clé', 'mots-clés', '« marteau » et « Asgard ».', '« Mot » et « clé » sont deux noms : les deux prennent un s au pluriel, des mots-clés.', { variants: ['mots-clefs'] }),
 
@@ -157,12 +157,12 @@
     D('a11-myt-401', 4, T, 'Gaïa et Ouranos sont les', 'arrière-grand-parent', 'arrière-grands-parents', 'du dieu Apollon.', '« Arrière » est un petit mot qui ne change pas ; « grand » et « parent » prennent un s : arrière-grands-parents.'),
     D('a11-myt-402', 4, T, 'La déesse Hathor, qui veille sur les mères, accueille avec joie les', 'nouveau-né', 'nouveau-nés', '.', '« Nouveau » veut dire ici « nouvellement » (nés depuis peu) : il ne change pas. Seul « né » prend un s : des nouveau-nés.'),
     D('a11-myt-403', 4, T, 'À New York, une statue d\'Atlas portant le ciel se dresse au pied des', 'gratte-ciel', 'gratte-ciel', '.', '« Gratte » vient du verbe « gratter » et il n\'y a qu\'un ciel : rien ne change. On admet aussi gratte-ciels.', { variants: ['gratte-ciels'] }),
-    D('a11-myt-404', 4, T, 'À Athènes, les boutiques vendent des', 'porte-monnaie', 'porte-monnaie', 'décorés de la chouette d\'Athéna.', '« Porte » vient du verbe « porter » et ne change pas ; « monnaie » reste au singulier. On admet aussi porte-monnaies.', { variants: ['porte-monnaies'] }),
+    D('a11-myt-404', 4, T, 'À Athènes, les boutiques vendent des', 'porte-monnaie', 'porte-monnaie', 'décorés de la chouette d\'Athéna.', '« Porte » vient du verbe « porter » et ne change pas ; « monnaie » reste au singulier. On admet aussi porte-monnaies.', { variants: ['porte-monnaies', 'portemonnaies'] }),
     D('a11-myt-405', 4, T, 'Eurydice et Psyché sont les', 'bien-aimé', 'bien-aimées', 'd\'Orphée et d\'Éros.', '« Bien » est un adverbe qui ne change jamais ; « aimé » s\'accorde avec Eurydice et Psyché, féminin pluriel : bien-aimées.'),
     D('a11-myt-406', 4, T, 'À la fête des légendes, les enfants font voler des', 'cerf-volant', 'cerfs-volants', 'en forme de Pégase.', '« Cerf » est un nom et « volant » un adjectif : les deux prennent un s au pluriel, des cerfs-volants.'),
     D('a11-myt-407', 4, T, 'Hestia et Hadès sont les', 'premier-né', 'premiers-nés', 'de Cronos et de Rhéa.', 'Contrairement à « nouveau » dans nouveau-nés, « premier » est un adjectif qui s\'accorde : un frère et une sœur, masculin pluriel, premiers-nés.'),
     D('a11-myt-408', 4, T, 'Dans les forêts autrefois consacrées à Artémis, les', 'garde-chasse', 'gardes-chasse', 'veillent aujourd\'hui sur les biches.', 'Ici « garde » est une personne, donc un nom : il prend un s, au contraire de garde-manger. On admet aussi gardes-chasses.', { variants: ['gardes-chasses'] }),
-    D('a11-myt-409', 4, T, 'Au musée, des', 'haut-parleur', 'haut-parleurs', 'racontent l\'histoire de chaque dieu grec.', 'Ici « haut » veut dire « fort, à voix haute » et ne change pas ; seul « parleur » prend un s : des haut-parleurs.'),
+    D('a11-myt-409', 4, T, 'Au musée, des', 'haut-parleur', 'haut-parleurs', 'racontent l\'histoire de chaque dieu grec.', 'Ici « haut » veut dire « fort, à voix haute » et ne change pas ; seul « parleur » prend un s : des haut-parleurs.', { variants: ['hautparleurs'] }),
     D('a11-myt-410', 4, T, 'Dans la grotte crétoise où Zeus a grandi vivent aujourd\'hui des', 'chauve-souris', 'chauves-souris', 'paisibles.', '« Chauve » est un adjectif qui prend un s ; « souris » finit déjà par s et ne change pas : des chauves-souris.')
   ]);
 

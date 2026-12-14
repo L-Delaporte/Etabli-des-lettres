@@ -48,7 +48,7 @@ LettresBank.fiche('kensuke', {
   },
   quiz: [
     { q: 'Comment s\'appelle le voilier de la famille ?', choix: ['Peggy Sue', 'Nautilus', 'Hispaniola', 'Mayflower'], ok: 0 },
-    { q: 'Quel animal fait le voyage avec Michael ?', choix: ['une chienne', 'un chat', 'un perroquet', 'un hamster'], ok: 0 },
+    { q: 'Quels grands singes Kensuké protège-t-il sur l\'île ?', choix: ['des orangs-outans', 'des gorilles', 'des chimpanzés', 'des babouins'], ok: 0 },
     { q: 'Dans quel océan se trouve l\'île ?', choix: ['le Pacifique', 'l\'Atlantique', 'l\'océan Indien', 'l\'océan Arctique'], ok: 0 }
   ],
   carte: { nom: 'Michael Morpurgo', dates: 'né en 1943', fait: 'Ancien instituteur, il a écrit plus de cent livres pour la jeunesse, dont Cheval de guerre, adapté au théâtre et au cinéma.' }

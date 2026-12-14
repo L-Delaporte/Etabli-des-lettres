@@ -49,7 +49,7 @@ LettresBank.fiche('jacques-fataliste', {
     ]
   },
   quiz: [
-    { q: 'Comment Jacques et son maître voyagent-ils ?', choix: ['à cheval', 'en diligence', 'à pied', 'en bateau'], ok: 0 },
+    { q: 'De quelle dame l\'hôtesse du Grand-Cerf raconte-t-elle l\'histoire ?', choix: ['Mme de La Pommeraye', 'Mme de Villeroy', 'Mme de Clermont', 'Mme de Beauvillier'], ok: 0 },
     { q: 'Où Jacques a-t-il été blessé à la guerre ?', choix: ['au genou', 'à l\'épaule', 'à la main', 'à l\'oreille'], ok: 0 },
     { q: 'Selon le capitaine de Jacques, où tout est-il écrit d\'avance ?', choix: ['sur le grand rouleau', 'dans un almanach', 'dans un vieux grimoire', 'sur les murs de l\'auberge'], ok: 0 }
   ],

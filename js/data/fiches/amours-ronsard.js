@@ -53,7 +53,7 @@ LettresBank.fiche('amours-ronsard', {
   quiz: [
     { q: 'Comment Ronsard nomme-t-il la jeune femme de ses premières Amours ?', choix: ['Cassandre', 'Hélène', 'Laure', 'Béatrice'], ok: 0 },
     { q: 'Quelle fleur le poète invite-t-il à aller voir dans « Mignonne, allons voir… » ?', choix: ['la rose', 'la violette', 'le lys', 'la tulipe'], ok: 0 },
-    { q: 'Combien de vers compte un sonnet ?', choix: ['quatorze', 'douze', 'dix', 'seize'], ok: 0 }
+    { q: 'Dans « Quand vous serez bien vieille », que fait Hélène le soir, auprès du feu ?', choix: ['elle file la laine', 'elle brode un voile', 'elle joue du luth', 'elle peint un portrait'], ok: 0 }
   ],
   carte: { nom: 'Pierre de Ronsard', dates: '1524-1585', fait: 'On l\'a surnommé « le prince des poètes ». Avec ses amis de la Pléiade, il a voulu rendre la poésie française aussi belle que celle des Grecs et des Latins.' }
 });

@@ -52,8 +52,8 @@ LettresBank.fiche('trois-mousquetaires', {
     ]
   },
   quiz: [
-    { q: 'De quelle région vient d\'Artagnan ?', choix: ['la Gascogne', 'la Bretagne', 'la Normandie', 'la Provence'], ok: 0 },
-    { q: 'Qui est le capitaine des mousquetaires du roi ?', choix: ['M. de Tréville', 'le cardinal de Richelieu', 'Planchet', 'le duc de Buckingham'], ok: 0 },
+    { q: 'De quelle couleur est le cheval de d\'Artagnan à son arrivée ?', choix: ['jaune', 'noir', 'blanc', 'gris'], ok: 0 },
+    { q: 'Combien de ferrets de diamants la reine a-t-elle donnés à Buckingham ?', choix: ['douze', 'six', 'dix', 'vingt'], ok: 0 },
     { q: 'Lequel de ces personnages est l\'un des trois mousquetaires ?', choix: ['Athos', 'Planchet', 'Tréville', 'Rochefort'], ok: 0 }
   ],
   carte: { nom: 'Alexandre Dumas', dates: '1802-1870', fait: 'Il a écrit des centaines de livres, souvent avec des collaborateurs. Ses cendres reposent au Panthéon depuis 2002.' }

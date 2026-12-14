@@ -48,9 +48,9 @@ LettresBank.fiche('memoires-ane', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appelle l\'âne qui raconte sa vie ?', choix: ['Cadichon', 'Médor', 'Aliboron', 'Grisou'], ok: 0 },
-    { q: 'Qui raconte l\'histoire ?', choix: ['l\'âne lui-même', 'la grand-mère', 'un des enfants', 'le fermier'], ok: 0 },
-    { q: 'Pourquoi l\'âne décide-t-il d\'écrire ses mémoires ?', choix: ['pour prouver que les ânes ne sont pas bêtes', 'pour devenir célèbre', 'pour retrouver sa mère', 'pour gagner de l\'argent'], ok: 0 }
+    { q: 'Comment s\'appelle le chien, grand ami de Cadichon ?', choix: ['Médor', 'Pataud', 'Azor', 'Finaud'], ok: 0 },
+    { q: 'Comment s\'appelle le petit garçon qui recueille Cadichon chez sa grand-mère ?', choix: ['Jacques', 'Gaston', 'Hector', 'Bertrand'], ok: 0 },
+    { q: 'Quel prix Cadichon remporte-t-il à la course d\'ânes ?', choix: ['une montre en argent', 'une médaille en or', 'une couronne de fleurs', 'un collier à grelots'], ok: 0 }
   ],
   carte: { nom: 'Comtesse de Ségur', dates: '1799-1874', fait: 'Née Sophie Rostopchine en Russie, elle a écrit ses premiers livres à près de soixante ans, pour ses petits-enfants.' }
 });

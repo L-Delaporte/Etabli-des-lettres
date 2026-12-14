@@ -52,7 +52,7 @@
     E('a5-oce-406', 4, T, 'Le groupe de tortues est', 'arriver', 'arrivé', 'sur la plage pendant la nuit.', 'Le chef est « le groupe », masculin singulier, et non « tortues » : avec « être », le participe reste arrivé.'),
     E('a5-oce-407', 4, T, 'Les filles du club de voile sont', 'rester', 'restées', 'au port pour réparer leur bateau.', 'Le chef est « les filles », féminin pluriel, et non « le club » : avec « être », le participe prend -es.'),
     E('a5-oce-408', 4, T, 'Hier soir, dans la baie, sont', 'arriver', 'arrivés', 'trois grands voiliers.', 'Le sujet est placé après le verbe : « trois grands voiliers », masculin pluriel. Le participe prend un s.'),
-    E('a5-oce-409', 4, T, 'Sur cette petite île sont', 'naître', 'nées', 'des centaines de tortues marines.', 'Qui est-ce qui est né ? « Des centaines de tortues marines », placé après : féminin pluriel, donc nées.'),
+    E('a5-oce-409', 4, T, 'Sur cette petite île sont', 'naître', 'nées', 'des centaines de tortues marines.', 'Qui est-ce qui est né ? « Des centaines de tortues marines », placées après : féminin pluriel, donc nées.'),
     E('a5-oce-410', 4, T, 'Ma tante, qui collectionnait les coquillages depuis l\'enfance, est', 'devenir', 'devenue', 'biologiste marine.', 'Le sujet « ma tante » est loin du verbe, mais c\'est bien lui le chef : féminin singulier, devenue.')
   ]);
 
@@ -96,7 +96,7 @@
     // Palier 4 : saisie, pièges (faux chef, sujet féminin pluriel sans accord, participes irréguliers)
     H('a6-oce-401', 4, T, 'Ces jeunes dauphins, les biologistes leur ont', 'donner', 'donné', 'des noms amusants.', 'Piège : « leur » répond à « à qui ? », pas à « quoi ? ». Ils ont donné quoi ? Des noms, placés après : donné.'),
     H('a6-oce-402', 4, T, 'La perle rare que mon frère a enfin', 'trouver', 'trouvée', 'brille dans sa main.', 'Il a trouvé quoi ? « que », qui remplace « la perle rare », placé avant : accord au féminin singulier.'),
-    H('a6-oce-403', 4, T, 'Quelles espèces les plongeurs ont-ils', 'observer', 'observées', 'autour de l\'épave ?', 'Ils ont observé quoi ? « Quelles espèces », placé avant le verbe dans la question : accord au féminin pluriel.'),
+    H('a6-oce-403', 4, T, 'Quelles espèces les plongeurs ont-ils', 'observer', 'observées', 'autour de l\'épave ?', 'Ils ont observé quoi ? « Quelles espèces », placées avant le verbe dans la question : accord au féminin pluriel.'),
     H('a6-oce-404', 4, T, 'Les mouettes qui ont', 'suivre', 'suivi', 'le bateau crient au-dessus du port.', 'Ici « qui » est le sujet. Elles ont suivi quoi ? « Le bateau », placé après : pas d\'accord, suivi.'),
     H('a6-oce-405', 4, T, 'Les histoires de marins que mon grand-père nous a', 'raconter', 'racontées', 'font rêver toute la famille.', 'Il a raconté quoi ? « que », c\'est-à-dire « les histoires » et non « marins » : accord au féminin pluriel.'),
     H('a6-oce-406', 4, T, 'Cette île, les explorateurs l\'ont', 'découvrir', 'découverte', 'il y a très longtemps.', 'Ils ont découvert quoi ? « l\' », qui remplace « cette île », placé avant : accord au féminin, découverte.'),
@@ -186,15 +186,15 @@
     N('a8-oce-302', 3, T, 'La Grande Barrière de corail s\'étend sur environ', '2 300', 'deux mille trois cents', 'kilomètres.', '« Mille » ne prend jamais de s. « Cent », multiplié par trois et en fin de nombre, prend un s.'),
     N('a8-oce-303', 3, T, 'Ce bateau de pêche a rapporté', '4 290', 'quatre mille deux cent quatre-vingt-dix', 'kilogrammes de sardines.', '« Mille » ne prend jamais de s. « Cent » est suivi d\'autres nombres, et « vingt » de « dix » : aucun s.'),
     N('a8-oce-304', 3, T, 'Pour atteindre la lanterne du phare, on gravit', '365', 'trois cent soixante-cinq', 'marches.', '« Cent » est suivi d\'autres nombres : pas de s. Un trait d\'union relie « soixante » et « cinq ».'),
-    N('a8-oce-305', 3, T, 'Pour son exposition, notre classe a rassemblé', '1 200', 'mille deux cents', 'coquillages.', '« Mille » ne change pas. « Cent » est multiplié par deux et termine le nombre : deux cents.'),
+    N('a8-oce-305', 3, T, 'Pour son exposition, notre classe a rassemblé', '1 200', 'mille deux cents', 'coquillages.', '« Mille » ne change pas. « Cent » est multiplié par deux et termine le nombre : deux cents.', { variants: ['douze cents', 'douze-cents'] }),
     N('a8-oce-306', 3, T, 'Le voyage des explorateurs a duré', '180', 'cent quatre-vingts', 'jours en mer.', '« Vingt » est multiplié par quatre et termine le nombre : il prend un s. « Cent », seul, n\'en prend pas.'),
     N('a8-oce-307', 3, T, 'Cette année, on a compté', '5 080', 'cinq mille quatre-vingts', 'nids de tortues sur l\'île.', '« Mille » ne prend jamais de s. « Vingt », multiplié et à la fin du nombre, prend un s : quatre-vingts.'),
-    N('a8-oce-308', 3, T, 'L\'éléphant de mer peut plonger à', '1 500', 'mille cinq cents', 'mètres de profondeur.', '« Mille » ne prend pas de s, et on ne met pas « un » devant. « Cent » finit le nombre : cinq cents.'),
+    N('a8-oce-308', 3, T, 'L\'éléphant de mer peut plonger à', '1 500', 'mille cinq cents', 'mètres de profondeur.', '« Mille » ne prend pas de s, et on ne met pas « un » devant. « Cent » finit le nombre : cinq cents.', { variants: ['quinze cents', 'quinze-cents'] }),
     N('a8-oce-309', 3, T, 'La grande course de voiliers réunit', '220', 'deux cent vingt', 'bateaux au départ.', '« Cent » est suivi de « vingt » : pas de s. « Vingt » n\'est pas multiplié : pas de s non plus.'),
     N('a8-oce-310', 3, T, 'Ce petit sous-marin jaune a déjà fait', '480', 'quatre cent quatre-vingts', 'plongées.', '« Cent » est suivi d\'autres nombres : pas de s. « Quatre-vingts » termine le nombre : vingt prend un s.'),
 
     // Palier 4 : saisie, pièges (et un, cent suivi, vingt caché, grands nombres)
-    N('a8-oce-401', 4, T, 'Ce vieux phare guide les marins depuis', '71', 'soixante et onze', 'ans.', 'Avec « et », on ne met pas de trait d\'union dans l\'écriture traditionnelle : soixante et onze.'),
+    N('a8-oce-401', 4, T, 'Ce vieux phare guide les marins depuis', '71', 'soixante et onze', 'ans.', 'Avec « et », on ne met pas de trait d\'union dans l\'écriture traditionnelle : soixante et onze. Depuis 1990, on peut aussi écrire soixante-et-onze.'),
     N('a8-oce-402', 4, T, 'Le port de plaisance accueille', '301', 'trois cent un', 'voiliers.', '« Cent » est multiplié par trois, mais suivi de « un » : il ne prend pas de s, et on n\'ajoute pas « et ».'),
     N('a8-oce-403', 4, T, 'Le navire des explorateurs a parcouru', '8 400', 'huit mille quatre cents', 'kilomètres.', '« Mille » reste invariable. « Cent », multiplié par quatre et à la fin du nombre, prend un s.'),
     N('a8-oce-404', 4, T, 'Le dessin de la pieuvre géante se trouve à la page', '80', 'quatre-vingt', 'de mon livre.', 'Piège : « page quatre-vingt » veut dire « la quatre-vingtième page ». Le nombre indique un rang : vingt reste sans s.'),

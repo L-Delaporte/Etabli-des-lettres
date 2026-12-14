@@ -50,7 +50,7 @@ LettresBank.fiche('ami-fritz', {
     ]
   },
   quiz: [
-    { q: 'Quel est le métier de David Sichel, le vieil ami de Fritz ?', choix: ['rabbin', 'médecin', 'notaire', 'instituteur'], ok: 0 },
+    { q: 'Que Fritz met-il en jeu dans son pari avec David ?', choix: ['son coin de vigne', 'sa plus belle pipe', 'son cheval de selle', 'sa maison de ville'], ok: 0 },
     { q: 'Qui est Suzel ?', choix: ['la fille du fermier de Fritz', 'la sœur de Fritz', 'la nièce du rabbin', 'une musicienne voyageuse'], ok: 0 },
     { q: 'De quel instrument joue Iôsef ?', choix: ['du violon', 'de la flûte', 'du piano', 'de l\'accordéon'], ok: 0 }
   ],

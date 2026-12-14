@@ -52,9 +52,9 @@ LettresBank.fiche('le-cid', {
     ]
   },
   quiz: [
-    { q: 'Dans quel pays se passe la pièce ?', choix: ['en Espagne', 'en Italie', 'en France', 'au Portugal'], ok: 0 },
+    { q: 'Quelle charge le roi vient-il de confier à Don Diègue, ce qui rend le comte jaloux ?', choix: ['gouverneur du prince', 'chef de son armée', 'ambassadeur au Portugal', 'trésorier du royaume'], ok: 0 },
     { q: 'Comment s\'appelle le père de Rodrigue ?', choix: ['Don Diègue', 'Don Fernand', 'Don Sanche', 'Don Gomès'], ok: 0 },
-    { q: 'Que veut dire « cœur » dans la question « Rodrigue, as-tu du cœur ? »', choix: ['du courage', 'de l\'amour', 'de la pitié', 'de la santé'], ok: 0 }
+    { q: 'Dans « Rodrigue, as-tu du cœur ? », que veut dire « cœur » ?',choix: ['du courage', 'de l\'amour', 'de la pitié', 'de la santé'], ok: 0 }
   ],
   carte: { nom: 'Pierre Corneille', dates: '1606-1684', fait: 'Avant de devenir l\'un des grands auteurs de tragédies de son siècle, il était avocat à Rouen, sa ville natale, où il a vécu la plus grande partie de sa vie.' }
 });

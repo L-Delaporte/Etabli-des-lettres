@@ -50,8 +50,8 @@ LettresBank.fiche('bylines', {
     ]
   },
   quiz: [
-    { q: 'De quelle ville vient le héros Ilia ?', choix: ['Mourom', 'Novgorod', 'Moscou', 'Kiev'], ok: 0 },
-    { q: 'Où Ilia reste-t-il assis pendant des années ?', choix: ['sur le poêle de l\'isba', 'sur un banc devant l\'église', 'dans une barque', 'sur un rocher'], ok: 0 },
+    { q: 'Que demandent les pèlerins à Ilia quand ils arrivent à l\'isba ?', choix: ['à boire', 'du pain', 'un lit pour la nuit', 'le chemin de Kiev'], ok: 0 },
+    { q: 'Combien de jours Volga chevauche-t-il avant de rejoindre le laboureur qu\'il entend au loin ?', choix: ['trois jours', 'un seul jour', 'sept jours', 'dix jours'], ok: 0 },
     { q: 'Quel est le métier de Mikoula Sélianinovitch ?', choix: ['laboureur', 'forgeron', 'pêcheur', 'marchand'], ok: 0 }
   ],
   carte: { nom: 'Pavel Rybnikov', dates: '1831-1885', fait: 'Exilé près du lac Onega, il y a découvert que les vieux chants héroïques russes étaient encore chantés par les paysans.' }

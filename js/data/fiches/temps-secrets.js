@@ -48,8 +48,8 @@ LettresBank.fiche('temps-secrets', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appelle la petite fille que Marcel rencontre dans les collines ?', choix: ['Isabelle', 'Augustine', 'Rose', 'Fanny'], ok: 0 },
-    { q: 'Pourquoi Lili est-il moins disponible cet été-là ?', choix: ['il aide son père aux champs', 'il est parti en ville', 'il apprend la musique', 'il voyage en mer'], ok: 0 },
+    { q: 'Sous quel nom le père d\'Isabelle signe-t-il ses poèmes ?', choix: ['Loïs de Montmajour', 'Edmond de Valbonne', 'Jules de Ferrières', 'Victor de Lauris'], ok: 0 },
+    { q: 'Dans quel lycée de Marseille Marcel fait-il son entrée ?', choix: ['le lycée Thiers', 'le lycée Mistral', 'le lycée Victor-Hugo', 'le lycée Pasteur'], ok: 0 },
     { q: 'Dans quelle classe Marcel entre-t-il au lycée ?', choix: ['en sixième', 'en troisième', 'en seconde', 'en terminale'], ok: 0 }
   ],
   carte: { nom: 'Marcel Pagnol', dates: '1895-1974', fait: 'À dix-huit ans, il fonde avec des camarades une revue littéraire appelée Fortunio.' }

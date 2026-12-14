@@ -135,7 +135,7 @@
     V('a3-his-309', 3, T, 'Les historiens', 'dire', 'disent', 'que Charlemagne s\'intéressait beaucoup aux écoles.', '« Les historiens » est au pluriel (ils) : « dire » donne « ils disent », avec -ent.'),
     V('a3-his-310', 3, T, 'Des visiteurs du monde entier', 'venir', 'viennent', 'admirer le Mont-Saint-Michel.', '« Des visiteurs » est au pluriel (ils) : « venir » donne « ils viennent », avec deux n.'),
     // Palier 4 (saisie) : inversion, éloignement, pronom complément, qui, deux sujets
-    V('a3-his-401', 4, T, 'Dans le château de Versailles', 'habiter', 'habitent', 'le roi et toute sa cour.', 'Qui est-ce qui habite là ? « Le roi et toute sa cour », placés après le verbe : pluriel, donc -ent.'),
+    V('a3-his-401', 4, T, 'Le roi et toute sa cour', 'habiter', 'habitent', 'dans le château de Versailles.', 'Qui est-ce qui habite là ? « Le roi et toute sa cour » : deux sujets réunis par « et », c\'est un pluriel, donc -ent.'),
     V('a3-his-402', 4, T, 'Sur le Grand Canal de Venise', 'glisser', 'glisse', 'une longue gondole noire.', 'Qui est-ce qui glisse ? « Une gondole », placée après le verbe : singulier, donc elle glisse.'),
     V('a3-his-403', 4, T, 'Les vitraux de la cathédrale', 'permettre', 'permettent', 'de raconter des histoires en images.', 'Le sujet est « les vitraux », pas « la cathédrale » : il est au pluriel, donc ils permettent.'),
     V('a3-his-404', 4, T, 'La collection des tableaux du Louvre', 'enchanter', 'enchante', 'les visiteurs.', 'Le sujet est « la collection », pas « les tableaux » : il est au singulier, donc elle enchante.'),

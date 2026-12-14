@@ -12,7 +12,7 @@ LettresBank.auteur('pierre-gripari', {
   complet: false,
   livres: [
     ['Lieutenant Tenant', '1962'],
-    ['La Sorcière de la rue Mouffetard', '1967', 'sorciere-mouffetard'],
+    ['Contes de la rue Broca (dont La Sorcière de la rue Mouffetard)', '1967', 'sorciere-mouffetard'],
     ['Histoire du prince Pipo, de Pipo le cheval et de la princesse Popi', '1976'],
     ['Pièces enfantines', '1977'],
     ['Nanasse et Gigantet', '1978'],

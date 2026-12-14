@@ -50,8 +50,8 @@ LettresBank.fiche('micromegas', {
     ]
   },
   quiz: [
-    { q: 'De quelle étoile vient Micromégas ?', choix: ['Sirius', 'l\'étoile Polaire', 'le Soleil', 'Véga'], ok: 0 },
-    { q: 'Sur quelle planète rencontre-t-il son compagnon de voyage ?', choix: ['Saturne', 'Mars', 'Jupiter', 'Vénus'], ok: 0 },
+    { q: 'Au bord de quelle mer les deux voyageurs arrivent-ils sur la Terre ?', choix: ['la mer Baltique', 'la mer Noire', 'la mer Rouge', 'la mer Caspienne'], ok: 0 },
+    { q: 'De quoi Micromégas se sert-il comme loupe pour voir les hommes ?', choix: ['d\'un diamant', 'd\'une goutte d\'eau', 'd\'un éclat de glace', 'd\'une bulle de savon'], ok: 0 },
     { q: 'Que veut dire le nom « Micromégas » ?', choix: ['petit-grand', 'grand voyageur', 'homme des étoiles', 'savant géant'], ok: 0 }
   ],
   carte: { nom: 'Voltaire', dates: '1694-1778', fait: 'Son vrai nom était François-Marie Arouet. Il a écrit des milliers de lettres et défendu toute sa vie la tolérance et la liberté de penser.' }

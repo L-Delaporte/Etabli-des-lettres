@@ -53,7 +53,7 @@ LettresBank.fiche('enleve', {
   quiz: [
     { q: 'Comment s\'appelle l\'oncle de David ?', choix: ['Ebenezer', 'Alan', 'Hoseason', 'Archibald'], ok: 0 },
     { q: 'Comment s\'appelle le navire sur lequel David se retrouve ?', choix: ['le Covenant', 'l\'Hispaniola', 'le Nautilus', 'le Pélican'], ok: 0 },
-    { q: 'Dans quel pays se passe le roman ?', choix: ['l\'Écosse', 'l\'Irlande', 'le pays de Galles', 'la Norvège'], ok: 0 }
+    { q: 'Quel objet Alan donne-t-il à David pour qu\'il se fasse reconnaître de ses amis ?', choix: ['un bouton d\'argent', 'une bague en or', 'une plume d\'aigle', 'une broche de clan'], ok: 0 }
   ],
   carte: { nom: 'Robert Louis Stevenson', dates: '1850-1894', fait: 'Il a passé ses dernières années aux Samoa, dans le Pacifique, où les habitants l\'appelaient « Tusitala », le conteur d\'histoires.' }
 });

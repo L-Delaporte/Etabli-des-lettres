@@ -52,7 +52,7 @@ LettresBank.fiche('vingt-ans-apres', {
     ]
   },
   quiz: [
-    { q: 'Quel ministre gouverne la France au début du roman ?', choix: ['Mazarin', 'Richelieu', 'Fouquet', 'Colbert'], ok: 0 },
+    { q: 'Quel métier exerce Planchet, l\'ancien valet de d\'Artagnan, au début du roman ?', choix: ['confiseur', 'aubergiste', 'boulanger', 'cordonnier'], ok: 0 },
     { q: 'Quel titre Porthos rêve-t-il d\'obtenir ?', choix: ['baron', 'cardinal', 'amiral', 'ambassadeur'], ok: 0 },
     { q: 'Où cache-t-on le matériel d\'évasion du duc de Beaufort ?', choix: ['dans un pâté', 'dans un livre', 'dans une guitare', 'dans une botte'], ok: 0 }
   ],

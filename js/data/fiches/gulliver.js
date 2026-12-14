@@ -49,8 +49,8 @@ LettresBank.fiche('gulliver', {
   },
   quiz: [
     { q: 'Comment s\'appelle le pays des tout petits hommes ?', choix: ['Lilliput', 'Brobdingnag', 'Laputa', 'Balnibarbi'], ok: 0 },
-    { q: 'Quel est le métier de Gulliver ?', choix: ['médecin de marine', 'horloger', 'cartographe', 'marchand'], ok: 0 },
-    { q: 'Quel est le prénom de Gulliver ?', choix: ['Lemuel', 'Samuel', 'Jonathan', 'Robinson'], ok: 0 }
+    { q: 'Combien de chevaux tirent le chariot qui emmène Gulliver à la capitale ?', choix: ['mille cinq cents', 'cinquante', 'deux cents', 'dix mille'], ok: 0 },
+    { q: 'Chez les géants, qui apprend à Gulliver la langue du pays ?', choix: ['la fille du fermier', 'la reine', 'le cuisinier du roi', 'un vieux savant'], ok: 0 }
   ],
   carte: { nom: 'Jonathan Swift', dates: '1667-1745', fait: 'Son livre a donné un mot à la langue française : « lilliputien », qui veut dire « tout petit ».' }
 });

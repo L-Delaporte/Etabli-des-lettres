@@ -52,8 +52,8 @@ LettresBank.fiche('contes-russes', {
   },
   quiz: [
     { q: 'Sur quoi est posée la maison de Baba Yaga ?', choix: ['des pattes de poule', 'un grand rocher', 'un nuage', 'un tronc d\'arbre'], ok: 0 },
-    { q: 'Que vient voler l\'Oiseau de feu dans le jardin du tsar ?', choix: ['des pommes d\'or', 'des roses', 'des cerises', 'des œufs d\'or'], ok: 0 },
-    { q: 'Comment s\'appelle la maison en rondins des paysans russes ?', choix: ['une isba', 'une datcha', 'un chalet', 'une yourte'], ok: 0 }
+    { q: 'Dans La Princesse grenouille, comment les fils du tsar trouvent-ils leur fiancée ?', choix: ['en tirant une flèche', 'en jetant une pomme', 'en lançant leur bonnet', 'en suivant un oiseau'], ok: 0 },
+    { q: 'Grâce au brochet, que font les seaux d\'Émélia ?', choix: ['ils rentrent seuls à la maison', 'ils se remplissent d\'or', 'ils se changent en oiseaux', 'ils se mettent à chanter'], ok: 0 }
   ],
   carte: { nom: 'Alexandre Afanassiev', dates: '1826-1871', fait: 'Il a réuni environ six cents contes venus de toute la Russie, publiés en huit fascicules de 1855 à 1863.' }
 });

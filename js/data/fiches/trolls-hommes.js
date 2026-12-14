@@ -8,6 +8,7 @@ LettresBank.fiche('trolls-hommes', {
   avant: {
     resume: 'Au fond des forêts suédoises, des trolls, des lutins et des esprits de l\'eau vivent tout près des fermes. Un jour, leur chemin croise celui d\'une fermière, d\'une jeune vachère ou d\'un apprenti cordonnier. Que faire quand l\'incroyable frappe à ta porte ?',
     conseils: [
+      'Le texte suédois est libre de droits, mais sa traduction française est récente et encore protégée : cherche-le en bibliothèque.',
       'Chaque histoire se lit toute seule, en une soirée. Commence par « L\'Échange », la plus célèbre.',
       'Lis-en une à voix haute : ces récits viennent de veillées où l\'on écoutait un conteur.',
       'Toutes les histoires ne parlent pas de magie. Certaines racontent simplement la vie des gens du Värmland.'

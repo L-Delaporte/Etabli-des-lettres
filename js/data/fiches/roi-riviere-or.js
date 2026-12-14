@@ -48,8 +48,8 @@ LettresBank.fiche('roi-riviere-or', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appellent les deux frères aînés de Gluck ?', choix: ['Schwartz et Hans', 'Fritz et Karl', 'Hans et Otto', 'Peter et Max'], ok: 0 },
-    { q: 'Comment appelle-t-on la vallée où vivent les trois frères ?', choix: ['la Vallée du Trésor', 'la Vallée d\'argent', 'la Vallée des Vents', 'la Vallée perdue'], ok: 0 },
+    { q: 'Quel objet précieux Gluck doit-il faire fondre pour ses frères ?', choix: ['sa chope en or', 'sa montre en or', 'sa bague en or', 'sa médaille en or'], ok: 0 },
+    { q: 'Que faut-il jeter dans la source de la rivière pour la changer en or ?', choix: ['trois gouttes d\'eau bénite', 'trois pièces d\'or', 'trois grains de sel', 'trois pétales de rose'], ok: 0 },
     { q: 'Que fait rôtir Gluck quand le visiteur frappe à la porte ?', choix: ['un gigot de mouton', 'un poulet', 'des châtaignes', 'un jambon'], ok: 0 }
   ],
   carte: { nom: 'John Ruskin', dates: '1819-1900', fait: 'Grand critique d\'art, il dessinait lui-même très bien et a passé sa vie à défendre la beauté de la nature et des Alpes.' }

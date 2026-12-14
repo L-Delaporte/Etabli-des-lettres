@@ -151,7 +151,7 @@
     K('u7-oce-405', 4, T, 'Lou fait un', 'sou…ait', 'souhait', 'en regardant une étoile filante au-dessus de la mer.', 'Piège ! Un h muet se cache au milieu : sou-hait. Pense au verbe « souhaiter », de la même famille.'),
     K('u7-oce-406', 4, T, 'Le moniteur de plongée est très', 'sympa…ique', 'sympathique', '.', 'Piège ! Ce mot savant cache un th au milieu, qui se prononce « t ». Pense à « la sympathie ».'),
     K('u7-oce-407', 4, T, 'Les enfants accueillent le bateau des pêcheurs avec', 'en…ousiasme', 'enthousiasme', '.', 'Piège ! Ce mot savant cache un th, qui se prononce « t » : en-thou-siasme. C\'est à mémoriser.'),
-    K('u7-oce-408', 4, T, 'La navigatrice gagne un', 'tro…ée', 'trophée', 'pour sa course à la voile.', 'Piège ! Ce nom masculin vient du grec : le son « f » s\'écrit ph, comme dans « dauphin ». C\'est à mémoriser.'),
+    K('u7-oce-408', 4, T, 'La navigatrice gagne un', 'tro…ée', 'trophée', 'pour sa course à la voile.', 'Piège ! Ce nom est masculin, et pourtant il finit par -ée. Il vient du grec : le son « f » s\'écrit ph, comme dans « dauphin ».'),
     K('u7-oce-409', 4, T, 'Les baleines se nourrissent de plancton, et le', '…toplancton', 'phytoplancton', 'produit une grande partie de l\'oxygène que nous respirons.', 'Piège ! Deux lettres grecques se suivent : ph pour « f » et y pour « i ». « Phyto » veut dire plante en grec.'),
     K('u7-oce-410', 4, T, 'Le capitaine a une', 'mé…ode', 'méthode', 'pour faire un nœud solide.', 'Piège ! Ce mot savant cache un th, qui se prononce « t ». Pense à « méthodique », de la même famille.')
   ]);

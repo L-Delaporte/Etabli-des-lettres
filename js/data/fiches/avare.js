@@ -52,9 +52,9 @@ LettresBank.fiche('avare', {
     ]
   },
   quiz: [
-    { q: 'Où Harpagon a-t-il caché ses dix mille écus ?', choix: ['dans son jardin', 'dans la cheminée', 'sous son lit', 'dans l\'écurie'], ok: 0 },
+    { q: 'Qui est le prêteur à qui Cléante veut emprunter de l\'argent ?', choix: ['son propre père', 'Valère, l\'intendant', 'le seigneur Anselme', 'Frosine, l\'intrigante'], ok: 0 },
     { q: 'Quels sont les deux métiers de maître Jacques ?', choix: ['cuisinier et cocher', 'jardinier et tailleur', 'notaire et valet', 'médecin et barbier'], ok: 0 },
-    { q: 'Comment s\'appellent les enfants d\'Harpagon ?', choix: ['Cléante et Élise', 'Valère et Mariane', 'Octave et Hyacinte', 'Damis et Angélique'], ok: 0 }
+    { q: 'Quels mots Harpagon répète-t-il pour vanter le mariage d\'Élise avec Anselme ?', choix: ['« sans dot »', '« quelle fortune »', '« à tout prix »', '« tant mieux »'], ok: 0 }
   ],
   carte: { nom: 'Molière', dates: '1622-1673', fait: 'La Comédie-Française, à Paris, est surnommée « la Maison de Molière », alors qu\'elle a été fondée sept ans après sa mort.' }
 });

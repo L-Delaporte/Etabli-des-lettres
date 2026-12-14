@@ -52,8 +52,8 @@ LettresBank.fiche('memoires-hadrien', {
     ]
   },
   quiz: [
-    { q: 'À qui Hadrien adresse-t-il sa longue lettre ?', choix: ['à Marc Aurèle', 'à Trajan', 'à Plotine', 'à Hermogène'], ok: 0 },
-    { q: 'Quel pays Hadrien admire-t-il plus que tout pour sa culture ?', choix: ['la Grèce', 'l\'Égypte', 'la Gaule', 'la Perse'], ok: 0 },
+    { q: 'Par quel événement du jour Hadrien commence-t-il sa lettre ?', choix: ['une visite chez son médecin', 'une séance au Sénat', 'une fête donnée à Athènes', 'le départ d\'une légion'], ok: 0 },
+    { q: 'Où Hadrien fait-il bâtir sa grande villa, non loin de Rome ?', choix: ['à Tibur', 'à Ostie', 'à Capri', 'à Naples'], ok: 0 },
     { q: 'Quel empereur règne avant Hadrien ?', choix: ['Trajan', 'Auguste', 'Néron', 'Vespasien'], ok: 0 }
   ],
   carte: { nom: 'Marguerite Yourcenar', dates: '1903-1987', fait: 'En 1980, elle est devenue la première femme élue à l\'Académie française.' }

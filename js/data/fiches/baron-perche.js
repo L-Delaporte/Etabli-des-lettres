@@ -51,9 +51,9 @@ LettresBank.fiche('baron-perche', {
     ]
   },
   quiz: [
-    { q: 'Quel plat Côme refuse-t-il de manger, au début du roman ?', choix: ['des escargots', 'des grenouilles', 'des huîtres', 'des champignons'], ok: 0 },
-    { q: 'Qui raconte l\'histoire de Côme ?', choix: ['son petit frère', 'sa sœur', 'son précepteur', 'son père'], ok: 0 },
-    { q: 'À quel siècle commence l\'histoire de Côme ?', choix: ['au XVIIIe siècle', 'au XVIe siècle', 'au XIIIe siècle', 'au XXe siècle'], ok: 0 }
+    { q: 'Sur quoi est assise la petite voisine que Côme rencontre au début, dans le jardin d\'à côté ?', choix: ['une balançoire', 'un banc de pierre', 'un âne', 'le bord d\'un puits'], ok: 0 },
+    { q: 'Que Côme fait-il découvrir au brigand qui se cache dans la forêt ?', choix: ['les romans', 'la musique', 'la peinture', 'les échecs'], ok: 0 },
+    { q: 'Contre quel danger Côme organise-t-il les gens du pays ?', choix: ['les incendies de forêt', 'les inondations', 'les tempêtes de neige', 'les nuées de sauterelles'], ok: 0 }
   ],
   carte: { nom: 'Italo Calvino', dates: '1923-1985', fait: 'Né à Cuba de parents botanistes, il a aussi rassemblé et réécrit deux cents contes populaires de toutes les régions d\'Italie.' }
 });

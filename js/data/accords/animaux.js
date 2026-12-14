@@ -145,7 +145,7 @@
 
     // Palier 4 : saisie, pièges (inversion, sujet éloigné, pronom complément, qui, deux sujets)
     V('a3-ani-401', 4, T, 'Chaque automne, au-dessus des marais,', 'passer', 'passent', 'de longs vols d\'oies sauvages.', 'Le sujet est placé après le verbe : qui passe ? « de longs vols », au pluriel, donc -ent.'),
-    V('a3-ani-402', 4, T, 'Sous la vieille souche', 'dormir', 'dorment', 'trois petits hérissons.', 'Qui est-ce qui dort ? « trois petits hérissons », placé après : pluriel, ils dorment.'),
+    V('a3-ani-402', 4, T, 'Sous la vieille souche', 'dormir', 'dorment', 'trois petits hérissons.', 'Qui est-ce qui dort ? « trois petits hérissons », placés après : pluriel, ils dorment.'),
     V('a3-ani-403', 4, T, 'Les poules des Contes du chat perché', 'picorer', 'picorent', 'des graines dans la cour.', 'Le sujet est « les poules », pas « le chat perché » : pluriel, le verbe prend -ent.'),
     V('a3-ani-404', 4, T, 'La chenille, après plusieurs semaines dans sa chrysalide,', 'devenir', 'devient', 'un papillon.', 'Le sujet « la chenille » est loin du verbe, mais il commande : singulier, elle devient.'),
     V('a3-ani-405', 4, T, 'Les chèvres nous', 'regarder', 'regardent', 'avec curiosité par-dessus la barrière.', '« Nous » n\'est pas le sujet : ce sont « les chèvres » qui regardent, au pluriel, donc -ent.'),
@@ -202,7 +202,7 @@
     C('a4-ani-406', 4, T, 'Le caméléon peut tourner ses deux', 'œil', 'yeux', 'dans des directions différentes.', 'Après « ses deux », pluriel : « œil » change complètement et devient « yeux ».'),
     C('a4-ani-407', 4, T, 'Ces jolis papillons, les enfants les', 'photographier', 'photographient', 'dans le jardin.', '« Les » devant le verbe n\'est pas le sujet : ce sont « les enfants » qui photographient.'),
     C('a4-ani-408', 4, T, 'Ces deux très', 'beau', 'belles', 'juments galopent dans la plaine.', 'L\'adjectif, avant le nom, parle de « juments » (féminin pluriel) : « beau » devient « belles ».'),
-    C('a4-ani-409', 4, T, 'Au bord de la mare', 'sauter', 'sautent', 'de petites grenouilles vertes.', 'Qui saute ? « de petites grenouilles », placé après le verbe : pluriel, elles sautent.'),
+    C('a4-ani-409', 4, T, 'Au bord de la mare', 'sauter', 'sautent', 'de petites grenouilles vertes.', 'Qui saute ? « de petites grenouilles », placées après le verbe : pluriel, elles sautent.'),
     C('a4-ani-410', 4, T, 'Le coq et la poule de mon grand-père sont très', 'matinal', 'matinaux', '.', '« Le coq » et « la poule » ensemble : masculin pluriel, et -al devient -aux, matinaux.')
   ]);
 })();

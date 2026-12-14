@@ -47,8 +47,8 @@ LettresBank.fiche('plus-grande-fleur', {
     ]
   },
   quiz: [
-    { q: 'Que découvre le garçon en haut de la colline ?', choix: ['une fleur qui se fane', 'un arbre couvert de fruits', 'un oiseau blessé', 'un vieux puits'], ok: 0 },
-    { q: 'Où le garçon va-t-il chercher de l\'eau ?', choix: ['à la rivière', 'à la fontaine du village', 'chez ses parents', 'dans un puits'], ok: 0 },
+    { q: 'Comment le garçon transporte-t-il l\'eau jusqu\'à la fleur ?', choix: ['dans le creux de ses mains', 'dans son grand chapeau', 'dans un seau de fer', 'dans une gourde de cuir'], ok: 0 },
+    { q: 'Que fait le garçon, épuisé, une fois la fleur arrosée ?', choix: ['il s\'endort près d\'elle', 'il rentre en courant', 'il cueille la fleur', 'il plante des graines'], ok: 0 },
     { q: 'Que dit le narrateur au début du livre ?', choix: ['qu\'il ne sait pas écrire pour les enfants', 'qu\'il a vécu cette histoire', 'qu\'il est jardinier', 'qu\'il a peur des fleurs'], ok: 0 }
   ],
   carte: { nom: 'José Saramago', dates: '1922-2010', fait: 'Premier écrivain de langue portugaise à recevoir le prix Nobel de littérature, en 1998.' }

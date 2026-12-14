@@ -102,7 +102,7 @@
     G('u6-cui-406', 4, T, 'Le caviar, ces petits œufs noirs, vient d\'un grand poisson : l\'', 'estur…on', 'esturgeon', '.', 'Devant le o, on glisse un e pour garder le g doux : l\'esturgeon, comme un pigeon. Sans lui, on lirait « esturgon ».'),
     G('u6-cui-407', 4, T, 'Je bois une', 'gor…ée', 'gorgée', 'de jus de pomme bien frais.', 'Le premier g est dur devant o, le second est doux devant é : une gorgée. Pense à « gorge ».'),
     G('u6-cui-408', 4, T, 'Avant de découper le rôti, le chef', 'ai…ise', 'aiguise', 'la lame de son couteau.', 'Ici, le u de gu se prononce : ai-gu-ise. Il faut l\'écrire, sinon on lirait « aijise ». Pense à « aiguille », de la même famille.'),
-    G('u6-cui-409', 4, T, 'Quand nous étions petits, nous', 'man…ions', 'mangions', 'chez mamie le dimanche.', 'Piège : devant i, le g est déjà doux, pas besoin de e : nous mangions. Le e glissé ne sert que devant a ou o, comme dans « nous mangeons ».'),
+    G('u6-cui-409', 4, T, 'Quand nous étions petits, nous', 'man…ions', 'mangions', 'chez mamie le dimanche.', 'Piège : devant i, le g est déjà doux, pas besoin de e : nous mangions. Le e glissé sert surtout devant a ou o, comme dans « nous mangeons ».'),
     G('u6-cui-410', 4, T, 'Pour le repas du dimanche, papa mijote un bœuf', 'bour…ignon', 'bourguignon', '.', 'Devant le i, il faut un u pour garder le g dur : bourguignon. Sans lui, on lirait « bourjignon ». Ce plat vient de Bourgogne.')
   ]);
 
@@ -191,7 +191,7 @@
     N('u8-cui-307', 3, T, 'Mamie sourit avec', 'émo…ion', 'émotion', 'en goûtant notre premier gâteau.', 'Pense à « émotif », de la même famille, qui contient un t : on écrit -tion. Une émotion.'),
     N('u8-cui-308', 3, T, 'Être fromager est une belle', 'profe…ion', 'profession', '.', 'Profession fait partie des noms courants en -ssion à retenir. Pense à « professionnel ».'),
     N('u8-cui-309', 3, T, 'Fais bien', 'atten…ion', 'attention', ': le plat sort du four, il est très chaud.', 'Pense à « attentif », de la même famille : on y entend le t. On écrit donc -tion.'),
-    N('u8-cui-310', 3, T, 'Notre classe part en', 'excur…ion', 'excursion', 'dans une ferme qui fabrique du fromage.', 'Après le r, la fin est -sion : une excursion, comme une version. Ici, un seul s suffit.'),
+    N('u8-cui-310', 3, T, 'Notre classe part en', 'excur…ion', 'excursion', 'dans une ferme qui fabrique du fromage.', 'Ici, après le r, la fin est -sion : une excursion, comme une version. Ici, un seul s suffit.'),
 
     // Palier 4 : pièges, la fin entendue ne suffit pas
     N('u8-cui-401', 4, T, 'Vérifie les', 'dimen…ions', 'dimensions', 'du moule avant d\'y mettre la pâte.', 'Attention : après le n, on écrit ici -sion, qui se prononce « s ». Les dimensions, comme une pension.'),

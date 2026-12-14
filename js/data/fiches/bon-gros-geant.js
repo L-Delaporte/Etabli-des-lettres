@@ -47,9 +47,9 @@ LettresBank.fiche('bon-gros-geant', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appelle la petite fille emportée par le géant ?', choix: ['Sophie', 'Matilda', 'Alice', 'Lucie'], ok: 0 },
+    { q: 'Avec quel instrument le géant souffle-t-il les rêves dans les chambres ?', choix: ['une longue trompette', 'une flûte en bois', 'un soufflet de forge', 'une paille de verre'], ok: 0 },
     { q: 'Que fait le Bon Gros Géant la nuit, dans les rues ?', choix: ['il souffle des rêves dans les chambres', 'il vole des bonbons', 'il compte les étoiles', 'il répare les toits'], ok: 0 },
-    { q: 'Où vit Sophie au début du livre ?', choix: ['dans un orphelinat', 'dans un château', 'dans une ferme', 'chez sa grand-mère'], ok: 0 }
+    { q: 'Combien d\'autres géants vivent au pays des géants, à côté du BGG ?', choix: ['neuf', 'trois', 'vingt', 'cent'], ok: 0 }
   ],
   carte: { nom: 'Roald Dahl', dates: '1916-1990', fait: 'Son géant est d\'abord apparu comme une histoire du soir racontée dans un autre de ses romans, Danny, champion du monde.' }
 });

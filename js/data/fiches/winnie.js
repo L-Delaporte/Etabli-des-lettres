@@ -50,8 +50,8 @@ LettresBank.fiche('winnie', {
     ]
   },
   quiz: [
-    { q: 'Quelle nourriture Winnie aime-t-il par-dessus tout ?', choix: ['le miel', 'les carottes', 'les glands', 'le fromage'], ok: 0 },
-    { q: 'Comment s\'appelle la forêt où vivent Winnie et ses amis ?', choix: ['la Forêt des Cent Acres', 'la Forêt des Mille Arbres', 'le Bois Joli', 'la Forêt Profonde'], ok: 0 },
+    { q: 'À quoi Winnie s\'accroche-t-il pour monter jusqu\'au nid des abeilles ?', choix: ['à un ballon', 'à un cerf-volant', 'à une échelle', 'à un hibou'], ok: 0 },
+    { q: 'Combien de temps Winnie reste-t-il coincé dans l\'entrée de chez Coco Lapin ?', choix: ['une semaine', 'une heure', 'une nuit', 'un mois'], ok: 0 },
     { q: 'Quel animal est Porcinet ?', choix: ['un petit cochon', 'un lapin', 'un hérisson', 'une souris'], ok: 0 }
   ],
   carte: { nom: 'A. A. Milne', dates: '1882-1956', fait: 'Enfant, il a eu pour professeur, dans l\'école de son père, le futur écrivain H. G. Wells, auteur de La Guerre des mondes.' }

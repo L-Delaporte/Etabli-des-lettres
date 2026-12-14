@@ -49,7 +49,7 @@ LettresBank.fiche('livre-merveilles', {
     ]
   },
   quiz: [
-    { q: 'Qui raconte les histoires aux enfants de Tanglewood ?', choix: ['Eustace Bright, un étudiant', 'leur grand-mère', 'un vieux marin', 'le maître d\'école'], ok: 0 },
+    { q: 'Comment s\'appellent les deux vieux époux de La Cruche miraculeuse ?', choix: ['Philémon et Baucis', 'Pyrame et Thisbé', 'Orphée et Eurydice', 'Deucalion et Pyrrha'], ok: 0 },
     { q: 'En quoi le roi Midas veut-il changer tout ce qu\'il touche ?', choix: ['en or', 'en argent', 'en pierre', 'en diamant'], ok: 0 },
     { q: 'Comment s\'appelle le cheval ailé du dernier conte ?', choix: ['Pégase', 'Bucéphale', 'Sleipnir', 'Rossinante'], ok: 0 }
   ],

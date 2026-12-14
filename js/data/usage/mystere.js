@@ -196,13 +196,13 @@
     // Palier 4 : saisie, pièges (exception, n devant les autres lettres, p muet)
     B('u4-mys-401', 4, T, 'Le message est roulé dans une vieille', 'bo…bonne', 'bonbonne', 'en verre.', 'Piège ! « Bonbonne » est une exception : on garde le n devant le b. C\'est un mot à mémoriser.'),
     B('u4-mys-402', 4, T, 'L\'', 'e…veloppe', 'enveloppe', 'fermée contient la solution.', 'Piège ! La lettre suivante est un v, pas m, b ou p : on écrit donc n, comme dans « un enfant ».'),
-    B('u4-mys-403', 4, T, 'Le message est écrit à l\'encre', 'i…visible', 'invisible', '.', 'Piège ! Devant le v, on écrit n, pas m : invisible. Le m ne va que devant m, b et p.'),
+    B('u4-mys-403', 4, T, 'Le message est écrit à l\'encre', 'i…visible', 'invisible', '.', 'Piège ! Devant le v, on écrit n, pas m : invisible. Le m va devant m, b et p ; ailleurs, on écrit presque toujours n.'),
     B('u4-mys-404', 4, T, 'Le chien a flairé un nouvel', 'i…dice', 'indice', '.', 'Piège ! La lettre suivante est un d, pas m, b ou p : on écrit donc n, comme dans « un ange ».'),
     B('u4-mys-405', 4, T, 'Les enquêteurs fouillent le grenier', 'e…semble', 'ensemble', '.', 'Piège ! Devant le s, on écrit n : en-. Mais plus loin, dans « semble », on écrit bien m devant le b.'),
     B('u4-mys-406', 4, T, 'L\'', 'i…specteur', 'inspecteur', 'examine la poignée de la porte.', 'Piège ! La lettre suivante est un s, pas m, b ou p : on écrit donc n, comme dans « ensemble ».'),
     B('u4-mys-407', 4, T, 'Le jeune', 'e…quêteur', 'enquêteur', 'note tout dans son carnet.', 'Piège ! La lettre suivante est un q, pas m, b ou p : on écrit donc n, comme dans « une montagne ».'),
     B('u4-mys-408', 4, T, 'Les traces mènent au milieu d\'un', 'cha…p', 'champ', 'de blé.', 'Piège ! On n\'entend pas le p, mais il est bien là : on écrit donc m devant lui, comme dans « le camp ».'),
     B('u4-mys-409', 4, T, 'Allongés dans l\'herbe, les enquêteurs admirent des étoiles', 'i…ombrables', 'innombrables', '.', 'Piège ! Devant un n, on garde n : in + nombrables donne deux n. Plus loin, « nombre » prend bien un m devant le b.'),
-    B('u4-mys-410', 4, T, 'Le faux détective a une barbe collée sous le', 'me…ton', 'menton', '.', 'Piège ! La lettre suivante est un t, pas m, b ou p : on écrit donc n, comme dans « un enfant ».')
+    B('u4-mys-410', 4, T, 'Le faux détective a une barbe collée sous le', 'me…ton', 'menton', '.', 'Piège ! La lettre suivante est un t, pas m, b ou p : on écrit presque toujours n, comme dans « un enfant ».')
   ]);
 })();

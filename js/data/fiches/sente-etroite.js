@@ -49,7 +49,7 @@ LettresBank.fiche('sente-etroite', {
     ]
   },
   quiz: [
-    { q: 'Combien de vers compte un haïku ?', choix: ['trois', 'deux', 'quatre', 'quatorze'], ok: 0 },
+    { q: 'D\'après le premier haïku du livre, que verra-t-on dans la cabane que Bashō a quittée ?', choix: ['des poupées', 'des livres', 'des lanternes', 'des pinceaux'], ok: 0 },
     { q: 'Comment s\'appelle le compagnon de route de Bashō ?', choix: ['Sora', 'Saigyō', 'Genji', 'Kaguya'], ok: 0 },
     { q: 'Vers quelle région du Japon Bashō part-il à pied ?', choix: ['le nord', 'le sud', 'les îles de l\'ouest', 'la capitale impériale'], ok: 0 }
   ],

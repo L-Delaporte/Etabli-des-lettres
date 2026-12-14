@@ -70,15 +70,15 @@
   LettresBank.add('us-10', [
     // Palier 1 : QCM, le petit mot devant le nom
     L('u10-mys-101', 1, T, 'Posé au', 'sol…', 'soleil', ', le papier laisse apparaître un message caché.', 'On dit « le soleil » : c\'est un nom masculin, donc la fin est courte, -eil, sans e final.', ['soleille', 'solei', 'soleile']),
-    L('u10-mys-102', 1, T, 'Une', 'ab…', 'abeille', 'guide les enfants jusqu\'à la ruche cachée.', 'Avec « une », la fin est longue : une abeille, avec -eille. Le e final marque le féminin.', ['abeil', 'abeile', 'abeye']),
-    L('u10-mys-103', 1, T, 'Le code secret est écrit sur une', 'f…', 'feuille', 'pliée en quatre.', 'Avec « une », la fin est longue : une feuille, avec -euille. Le e final marque le féminin.', ['feuil', 'feuile', 'feille']),
+    L('u10-mys-102', 1, T, 'Une', 'ab…', 'abeille', 'guide les enfants jusqu\'à la ruche cachée.', 'Avec « une », la fin est longue : une abeille, avec -eille. Ce nom féminin finit par -lle.', ['abeil', 'abeile', 'abeye']),
+    L('u10-mys-103', 1, T, 'Le code secret est écrit sur une', 'f…', 'feuille', 'pliée en quatre.', 'Avec « une », la fin est longue : une feuille, avec -euille. Ce nom féminin finit par -lle.', ['feuil', 'feuile', 'feille']),
     L('u10-mys-104', 1, T, 'La télécommande disparue était coincée dans le', 'faut…', 'fauteuil', '.', 'Avec « le », c\'est un nom masculin : la fin est courte, -euil, sans e final. Un fauteuil.', ['fauteuille', 'fauteil', 'fauteuile']),
     L('u10-mys-105', 1, T, 'Sur la plage, Tom ramasse une', 'bout…', 'bouteille', 'qui contient un message.', 'Avec « une », la fin est longue : une bouteille, avec -eille, comme une abeille.', ['bouteil', 'bouteile', 'boutaille']),
     L('u10-mys-106', 1, T, 'Chercher des indices est un', 'trav…', 'travail', 'de patience.', 'Avec « un », la fin est courte : un travail, avec -ail. Le verbe, lui, s\'écrit « il travaille ».', ['travaille', 'travaile', 'travai']),
-    L('u10-mys-107', 1, T, 'Au bord de la mare, une', 'gren…', 'grenouille', 'saute sur l\'indice numéro trois.', 'Avec « une », la fin est longue : une grenouille, avec -ouille. Le e final marque le féminin.', ['grenouil', 'grenouile', 'grenoulle']),
+    L('u10-mys-107', 1, T, 'Au bord de la mare, une', 'gren…', 'grenouille', 'saute sur l\'indice numéro trois.', 'Avec « une », la fin est longue : une grenouille, avec -ouille. Ce nom féminin finit par -lle.', ['grenouil', 'grenouile', 'grenoulle']),
     L('u10-mys-108', 1, T, 'Quelqu\'un a caché le', 'rév…', 'réveil', 'de papa dans le panier du chien.', 'Avec « le », c\'est un nom masculin : la fin est courte, un réveil, sans e à la fin.', ['réveille', 'réveile', 'révei']),
     L('u10-mys-109', 1, T, 'Le lapin dresse une', 'or…', 'oreille', 'au moindre bruit.', 'Avec « une », la fin est longue : une oreille, avec -eille, comme une abeille.', ['oreil', 'oreile', 'oraille']),
-    L('u10-mys-110', 1, T, 'L\'équipe gagnante reçoit une', 'méd…', 'médaille', 'en chocolat.', 'Avec « une », la fin est longue : une médaille, avec -aille. Le e final marque le féminin.', ['médail', 'médaile', 'médaye']),
+    L('u10-mys-110', 1, T, 'L\'équipe gagnante reçoit une', 'méd…', 'médaille', 'en chocolat.', 'Avec « une », la fin est longue : une médaille, avec -aille. Ce nom féminin finit par -lle.', ['médail', 'médaile', 'médaye']),
 
     // Palier 2 : saisie, noms courants
     L('u10-mys-201', 2, T, 'Le', 'porta…', 'portail', 'du parc grince : quelqu\'un vient d\'entrer.', 'Avec « le », c\'est un nom masculin : la fin est courte, -ail, comme dans « un travail ».'),

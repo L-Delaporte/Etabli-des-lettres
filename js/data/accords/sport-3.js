@@ -119,7 +119,7 @@
     D('a11-spo-110', 1, T, 'Le club range ses coupes dans deux', 'coffre-fort', 'coffres-forts', 'très solides.', '« Coffre » est un nom et « fort » un adjectif : les deux prennent la marque du pluriel, « coffres-forts ».', ['coffre-forts', 'coffres-fort', 'coffre-fort']),
 
     // Palier 2 : saisie, nom + adjectif, verbe ou petit mot + nom
-    D('a11-spo-201', 2, T, 'Le club de foot organise deux', 'pique-nique', 'pique-niques', 'au bord de la rivière.', '« Pique » vient du verbe « piquer » et ne change pas : seul « nique » prend un s, « pique-niques ».'),
+    D('a11-spo-201', 2, T, 'Le club de foot organise deux', 'pique-nique', 'pique-niques', 'au bord de la rivière.', '« Pique » vient du verbe « piquer » et ne change pas : seul « nique » prend un s, « pique-niques ».', { variants: ['piqueniques'] }),
     D('a11-spo-202', 2, T, 'À la cantine du stage de natation, nous avons mangé des', 'chou-fleur', 'choux-fleurs', 'gratinés.', 'Ce sont des choux qui ressemblent à des fleurs : deux noms, deux pluriels. « Chou » prend un x.'),
     D('a11-spo-203', 2, T, 'En hiver, les grimpeurs portent des', 'passe-montagne', 'passe-montagnes', 'bien chauds.', '« Passe » est un verbe, il ne change pas. Le nom « montagne » prend un s, « passe-montagnes ».'),
     D('a11-spo-204', 2, T, 'Les cyclistes accrochent leurs bidons sur des', 'porte-bidon', 'porte-bidons', 'en plastique.', '« Porte » est un verbe, il reste invariable. Le nom « bidon » prend un s, « porte-bidons ».'),
@@ -138,7 +138,7 @@
     D('a11-spo-305', 3, T, 'Les joueuses gardent leurs', 'porte-bonheur', 'porte-bonheur', 'dans leur sac de sport.', 'Un porte-bonheur porte DU bonheur : « porte » est un verbe et « bonheur » reste au singulier.', { variants: ['porte-bonheurs'] }),
     D('a11-spo-306', 3, T, 'Les', 'porte-parole', 'porte-parole', 'des deux clubs répondent aux journalistes.', 'Un porte-parole porte LA parole du groupe : « porte » est un verbe et « parole » reste au singulier.', { variants: ['porte-paroles'] }),
     D('a11-spo-307', 3, T, 'Au concours de saut, la cavalière a réussi trois', 'sans-faute', 'sans-faute', 'de suite.', 'Un sans-faute, c\'est un parcours sans aucune faute : « sans » ne change pas, « faute » non plus.', { variants: ['sans-fautes'] }),
-    D('a11-spo-308', 3, T, 'Avant d\'entrer dans la piscine, les enfants rangent leurs', 'porte-monnaie', 'porte-monnaie', 'au vestiaire.', 'Un porte-monnaie porte LA monnaie : « porte » est un verbe et « monnaie » reste au singulier.', { variants: ['porte-monnaies'] }),
+    D('a11-spo-308', 3, T, 'Avant d\'entrer dans la piscine, les enfants rangent leurs', 'porte-monnaie', 'porte-monnaie', 'au vestiaire.', 'Un porte-monnaie porte LA monnaie : « porte » est un verbe et « monnaie » reste au singulier.', { variants: ['porte-monnaies', 'portemonnaies'] }),
     D('a11-spo-309', 3, T, 'Un match de football se joue en deux', 'mi-temps', 'mi-temps', 'de quarante-cinq minutes.', '« Mi » ne change jamais, et « temps » a déjà un s au singulier : on écrit « deux mi-temps ».'),
     D('a11-spo-310', 3, T, 'Ce collectionneur garde des', 'timbre-poste', 'timbres-poste', 'sur les Jeux olympiques.', 'Ce sont des timbres pour la poste : seul « timbre » prend un s, « poste » reste au singulier.'),
 

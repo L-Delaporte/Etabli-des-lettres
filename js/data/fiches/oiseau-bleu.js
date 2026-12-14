@@ -50,9 +50,9 @@ LettresBank.fiche('oiseau-bleu', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appellent les deux enfants ?', choix: ['Tyltyl et Mytyl', 'Hänsel et Gretel', 'Tylô et Tylette', 'Jean et Marie'], ok: 0 },
+    { q: 'Qui la Chatte va-t-elle prévenir en secret pour gêner la quête des enfants ?', choix: ['la Nuit', 'le Temps', 'la fée Bérylune', 'la mère Tyl'], ok: 0 },
     { q: 'Que permet de voir le diamant du chapeau de Tyltyl ?', choix: ['l\'âme des choses', 'l\'avenir', 'les trésors cachés', 'les pensées des gens'], ok: 0 },
-    { q: 'Quel jour commence l\'histoire ?', choix: ['la veille de Noël', 'le jour de l\'An', 'le premier jour du printemps', 'le jour de Pâques'], ok: 0 }
+    { q: 'Que doit faire Tyltyl pour que le diamant agisse ?', choix: ['le tourner', 'le frotter', 'souffler dessus', 'le lancer en l\'air'], ok: 0 }
   ],
   carte: { nom: 'Maurice Maeterlinck', dates: '1862-1949', fait: 'Né à Gand, en Belgique, il a reçu le prix Nobel de littérature en 1911. Il écrivait en français.' }
 });

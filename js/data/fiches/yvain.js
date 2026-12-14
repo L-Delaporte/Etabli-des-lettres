@@ -50,9 +50,9 @@ LettresBank.fiche('yvain', {
     ]
   },
   quiz: [
-    { q: 'Quel animal accompagne Yvain ?', choix: ['un lion', 'un aigle', 'un loup', 'un cerf'], ok: 0 },
-    { q: 'Dans quelle forêt se trouve la fontaine merveilleuse ?', choix: ['Brocéliande', 'Sherwood', 'la forêt Noire', 'Fontainebleau'], ok: 0 },
-    { q: 'Qui raconte le premier l\'aventure de la fontaine ?', choix: ['Calogrenant', 'Gauvain', 'Keu', 'le roi Arthur'], ok: 0 }
+    { q: 'Quel objet magique permet à Yvain de se cacher dans le château ?', choix: ['un anneau qui rend invisible', 'un manteau couleur de brume', 'une épée forgée par les fées', 'un bouclier tout en miroir'], ok: 0 },
+    { q: 'Qui Yvain épouse-t-il après son aventure à la fontaine ?', choix: ['Laudine', 'Lunete', 'Guenièvre', 'Énide'], ok: 0 },
+    { q: 'Au bout de combien de temps Yvain a-t-il promis de revenir auprès de sa dame ?', choix: ['un an', 'un mois', 'sept ans', 'trois jours'], ok: 0 }
   ],
   carte: { nom: 'Chrétien de Troyes', dates: 'XIIe siècle', fait: 'Il a fait du roi Arthur et de ses chevaliers les héros de plusieurs romans, qui ont inspiré toute la littérature de chevalerie.' }
 });

@@ -49,8 +49,8 @@ LettresBank.fiche('swami', {
     ]
   },
   quiz: [
-    { q: 'Dans quelle ville vit Swami ?', choix: ['Malgudi', 'Bombay', 'Delhi', 'Calcutta'], ok: 0 },
-    { q: 'Quel sport passionne Swami et ses amis ?', choix: ['le cricket', 'le football', 'le hockey', 'le tennis'], ok: 0 },
+    { q: 'Dans quelle école Swami est-il élève au début du roman ?', choix: ['l\'Albert Mission School', 'la Saint Mary School', 'la Victoria School', 'la Queen\'s School'], ok: 0 },
+    { q: 'Dans le problème de calcul que lui donne son père, quels fruits intriguent Swami ?', choix: ['des mangues', 'des bananes', 'des oranges', 'des noix de coco'], ok: 0 },
     { q: 'Qui est le père de Rajam ?', choix: ['le chef de la police', 'le directeur de l\'école', 'un marchand de tissus', 'le médecin de la ville'], ok: 0 }
   ],
   carte: { nom: 'R. K. Narayan', dates: '1906-2001', fait: 'Il a inventé Malgudi, une petite ville d\'Inde du Sud où se passent presque tous ses romans et nouvelles, écrits en anglais.' }

@@ -162,7 +162,7 @@
     PP('h8-esp-102', 1, T, 'Les astronautes boivent un', 'peu', 'd\'eau avant de sortir.', '« Un peu d\'eau » veut dire « pas beaucoup d\'eau » : « un pouvait d\'eau » n\'a pas de sens. C\'est « peu ».'),
     PP('h8-esp-103', 1, T, 'Ce petit télescope coûte', 'peu', 'mais montre bien la Lune.', 'Cela veut dire « ne coûte pas beaucoup » : « coûte pouvait » ne veut rien dire. On écrit « peu ».'),
     PP('h8-esp-104', 1, T, 'Attends un', 'peu', ': la station spatiale va passer.', '« Attends un peu » veut dire « attends un petit moment ». Ce n\'est pas le verbe pouvoir : c\'est « peu ».'),
-    PP('h8-esp-105', 1, T, 'Dans Train de nuit dans la Voie lactée, on', 'peut', 'voir des gares de cristal.', 'On peut dire « on pouvait voir » : c\'est le verbe pouvoir avec « on », donc « peut ».'),
+    PP('h8-esp-105', 1, T, 'Dans Train de nuit dans la Voie lactée, on', 'peut', 'voyager parmi les étoiles.', 'On peut dire « on pouvait voyager » : c\'est le verbe pouvoir avec « on », donc « peut ».'),
     PP('h8-esp-106', 1, T, 'Un astronaute', 'peut', 'grandir de quelques centimètres dans l\'espace.', 'On peut dire « un astronaute pouvait grandir » : c\'est le verbe pouvoir, donc « peut ».'),
     PP('h8-esp-107', 1, T, 'La fusée', 'peut', 'décoller dès que le vent se calme.', 'On peut dire « la fusée pouvait décoller » : c\'est le verbe pouvoir avec « elle », donc « peut ».'),
     PP('h8-esp-108', 1, T, 'Tu', 'peux', 'me prêter tes jumelles pour voir la Lune ?', 'On peut dire « tu pouvais me prêter » : c\'est le verbe pouvoir. Avec « tu », on écrit « peux ».'),

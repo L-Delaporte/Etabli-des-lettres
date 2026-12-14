@@ -50,9 +50,9 @@ LettresBank.fiche('cristal-roche', {
     ]
   },
   quiz: [
-    { q: 'Quel est le métier du père de Konrad et Sanna ?', choix: ['cordonnier', 'boulanger', 'forgeron', 'berger'], ok: 0 },
-    { q: 'Quel jour les enfants partent-ils voir leurs grands-parents ?', choix: ['la veille de Noël', 'le jour de Pâques', 'le premier jour de l\'an', 'le jour de la Saint-Jean'], ok: 0 },
-    { q: 'Que doivent passer les enfants pour aller au bourg voisin ?', choix: ['un col de montagne', 'un grand lac', 'un large fleuve', 'une forêt de sapins'], ok: 0 }
+    { q: 'Que la grand-mère confie-t-elle aux enfants pour leur mère ?', choix: ['du café', 'du miel', 'du vin', 'du fromage'], ok: 0 },
+    { q: 'Comment s\'appelle le village de Konrad et Sanna ?', choix: ['Gschaid', 'Hallstatt', 'Gosau', 'Lienz'], ok: 0 },
+    { q: 'Comment s\'appelle le bourg où vivent les grands-parents ?', choix: ['Millsdorf', 'Salzbourg', 'Innsbruck', 'Bergdorf'], ok: 0 }
   ],
   carte: { nom: 'Adalbert Stifter', dates: '1805-1868', fait: 'Peintre autant qu\'écrivain, il a laissé de nombreux tableaux de paysages et fut inspecteur des écoles en Haute-Autriche.' }
 });

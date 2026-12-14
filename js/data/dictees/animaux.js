@@ -10,7 +10,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-ani-03', theme: 'animaux', level: 2, title: 'La sieste des lions',
-    text: 'Dans la savane, les lions {passent|acc.sujet-verbe} une grande partie de la journée {à|homo.a-a} dormir. Couchés à l\'ombre d\'un arbre, ils {se|homo.ce-se} reposent tranquillement. Pendant ce temps, les {lionceaux|acc.pluriel-nom} {jouent|acc.sujet-verbe} et mordillent la queue de {leur|homo.leur-leurs} mère. Elle ne {se|homo.ce-se} fâche jamais. Le soir, quand l\'air devient plus frais, toute la troupe va {marcher|dict.e-er} jusqu\'à la rivière.'
+    text: 'Dans la savane, les lions {passent|acc.sujet-verbe} une grande partie de la journée {à|homo.a-a} dormir. Couchés à l\'ombre d\'un arbre, ils {se|homo.ce-se} reposent tranquillement. Pendant ce temps, les {lionceaux|acc.pluriel-nom} {jouent|acc.sujet-verbe} et mordillent la queue de {leur|homo.leur-leurs|leurs} {mère|acc.pluriel-nom|mères}. Elle ne {se|homo.ce-se} fâche jamais. Le soir, quand l\'air devient plus frais, toute la troupe va {marcher|dict.e-er} jusqu\'à la rivière.'
   },
   {
     id: 'd-ani-04', theme: 'animaux', level: 2, title: 'La ruche du verger',
@@ -22,7 +22,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-ani-06', theme: 'animaux', level: 3, title: 'Les mercredis d\'Inès',
-    text: 'Tous les mercredis, Inès va au centre équestre de son village. Elle aide les moniteurs {à|homo.a-a} {soigner|dict.e-er} les poneys. D\'abord, elle remplit les seaux d\'eau fraîche et distribue le foin. Les poneys {attendent|acc.sujet-verbe} {leur|homo.leur-leurs} repas en hennissant doucement. Ensuite, Inès brosse {leurs|homo.leur-leurs} {crinières|acc.pluriel-nom} {emmêlées|acc.adjectif}. Le plus petit, un poney gris aux yeux très doux, {est|homo.et-est} son préféré. La semaine dernière, la monitrice lui {a|homo.a-a} proposé de le monter pour la première fois. Inès était si fière qu\'elle a souri toute la journée.'
+    text: 'Tous les mercredis, Inès va au centre équestre de son village. Elle aide les moniteurs {à|homo.a-a} {soigner|dict.e-er} les poneys. D\'abord, elle remplit les seaux d\'eau fraîche et distribue le foin. Les poneys {attendent|acc.sujet-verbe} {leur|homo.leur-leurs|leurs} repas en hennissant doucement. Ensuite, Inès brosse {leurs|homo.leur-leurs} {crinières|acc.pluriel-nom} {emmêlées|acc.adjectif}. Le plus petit, un poney gris aux yeux très doux, {est|homo.et-est} son préféré. La semaine dernière, la monitrice lui {a|homo.a-a} proposé de le monter pour la première fois. Inès était si fière qu\'elle a souri toute la journée.'
   }
 ]);
 
@@ -74,7 +74,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-ani-t04-2', theme: 'animaux', terre: 4, title: 'La douche des éléphants',
-    text: 'Quand j\'étais petit, j\'allais souvent au parc animalier avec mon père. En été, les soigneurs y {lavaient|conj.imparfait} les {éléphants|acc.pluriel-nom}. Ils {leur|homo.leur-leurs} {arrosaient|conj.imparfait} le dos avec un tuyau. Les éléphants {levaient|conj.imparfait} {leur|homo.leur-leurs} trompe {et|homo.et-est} {semblaient|conj.imparfait} {ravis|acc.adjectif}. Moi, j\'adorais les {regarder|dict.e-er}.'
+    text: 'Quand j\'étais petit, j\'allais souvent au parc animalier avec mon père. En été, les soigneurs y {lavaient|conj.imparfait} les {éléphants|acc.pluriel-nom}. Ils {leur|homo.leur-leurs} {arrosaient|conj.imparfait} le dos avec un tuyau. Les éléphants {levaient|conj.imparfait} {leur|homo.leur-leurs|leurs} {trompe|acc.pluriel-nom|trompes} {et|homo.et-est} {semblaient|conj.imparfait} {ravis|acc.adjectif}. Moi, j\'adorais les {regarder|dict.e-er}.'
   },
   {
     id: 'd-ani-t04-3', theme: 'animaux', terre: 4, title: 'Les hirondelles de la grange',
@@ -94,7 +94,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-ani-t05-2', theme: 'animaux', terre: 5, title: 'Les cachettes de l\'écureuil',
-    text: 'Cet automne, un écureuil s\'est installé dans le grand chêne du parc. C\'est un animal prévoyant. Avec {ses|homo.ces-ses} petites pattes, il enterre des {noisettes|acc.pluriel-nom} sous la mousse. Cet hiver, il {retrouvera|conj.futur} {ces|homo.ces-ses} {cachettes|acc.pluriel-nom} {secrètes|acc.adjectif} grâce à sa bonne mémoire. Celles qu\'il {oubliera|conj.futur} {donneront|conj.futur} peut-être de nouveaux arbres. Au printemps, nous {viendrons|conj.futur} le {saluer|dict.e-er}.'
+    text: 'Cet automne, un écureuil s\'est installé dans le grand chêne du parc. C\'est un animal prévoyant. Avec {ses|homo.ces-ses} petites pattes, il enterre des {noisettes|acc.pluriel-nom} sous la mousse. Cet hiver, il {retrouvera|conj.futur} {ces|homo.ces-ses|ses} {cachettes|acc.pluriel-nom} {secrètes|acc.adjectif} grâce à sa bonne mémoire. Celles qu\'il {oubliera|conj.futur} {donneront|conj.futur} peut-être de nouveaux arbres. Au printemps, nous {viendrons|conj.futur} le {saluer|dict.e-er}.'
   },
   {
     id: 'd-ani-t05-3', theme: 'animaux', terre: 5, title: 'Le stage de Léa',
@@ -102,7 +102,7 @@ LettresBank.dictees([
   },
   {
     id: 'd-ani-t05-4', theme: 'animaux', terre: 5, defi: true, title: 'Le grand voyage des hirondelles',
-    text: 'Sous le toit de la grange, les hirondelles {ont|homo.on-ont} élevé {leurs|homo.leur-leurs} petits. Bientôt, l\'automne {arrivera|conj.futur} et elles {partiront|conj.futur} vers l\'Afrique. C\'est un voyage immense ! {Ces|homo.ces-ses} oiseaux {voleront|conj.futur} pendant des semaines au-dessus des mers et des déserts. Au printemps, chaque hirondelle {retrouvera|conj.futur} {son|homo.son-sont} nid. Le fermier {sera|conj.futur} heureux de revoir {ses|homo.ces-ses} {jolies|acc.adjectif} voisines {bavardes|acc.adjectif}.'
+    text: 'Sous le toit de la grange, les hirondelles {ont|homo.on-ont} élevé {leurs|homo.leur-leurs} petits. Bientôt, l\'automne {arrivera|conj.futur} et elles {partiront|conj.futur} vers l\'Afrique. C\'est un voyage immense ! {Ces|homo.ces-ses} oiseaux {voleront|conj.futur} pendant des semaines au-dessus des mers et des déserts. Au printemps, chaque hirondelle {retrouvera|conj.futur} {son|homo.son-sont} nid. Le fermier {sera|conj.futur} heureux de revoir {ses|homo.ces-ses|ces} {jolies|acc.adjectif} voisines {bavardes|acc.adjectif}.'
   },
   {
     id: 'd-ani-t06-3', theme: 'animaux', terre: 6, title: 'La chouette de la grange',
@@ -190,18 +190,18 @@ LettresBank.dictees([
   },
   {
     id: 'd-ani-t12-1', theme: 'animaux', terre: 12, title: 'Une nuit à l\'étable',
-    text: 'Depuis plusieurs jours, toute la ferme attendait la naissance d\'un veau. La plus douce des vaches {était|conj.imparfait} {couchée|acc.pp-etre} dans la paille {fraîche|acc.adjectif}. Un soir, le fermier a appelé ses enfants : le moment {était|conj.imparfait} venu ! Léa {et|homo.et-est} Hugo se sont {installés|acc.pp-etre} sans bruit au fond de l\'étable. Quelques heures plus tard, un petit veau roux {est|homo.et-est} né. Très vite, il {essayait|conj.imparfait} déjà de {se|homo.ce-se} lever sur ses pattes {tremblantes|acc.adjectif}. Sa mère le léchait tendrement pour le réchauffer. Les enfants, qui n\'avaient jamais vu une telle scène, l\'ont {appelé|conj.passe-compose} Noisette. {Quant|homo.quand-quant} au fermier, il souriait {tout|homo.tout-tous} en ajoutant de la paille dans le box.'
+    text: 'Depuis plusieurs jours, toute la ferme attendait la naissance d\'un veau. La plus douce des vaches {était|conj.imparfait} {couchée|acc.pp-etre} dans la paille {fraîche|acc.adjectif}. Un soir, le fermier a appelé ses enfants : le moment {était|conj.plus-que-parfait} venu ! Léa {et|homo.et-est} Hugo se sont {installés|acc.pp-etre} sans bruit au fond de l\'étable. Quelques heures plus tard, un petit veau roux {est|homo.et-est} né. Très vite, il {essayait|conj.imparfait} déjà de {se|homo.ce-se} lever sur ses pattes {tremblantes|acc.adjectif}. Sa mère le léchait tendrement pour le réchauffer. Les enfants, qui n\'avaient jamais vu une telle scène, l\'ont {appelé|acc.pp-avoir} Noisette. {Quant|homo.quand-quant} au fermier, il souriait {tout|homo.tout-tous} en ajoutant de la paille dans le box.'
   },
   {
     id: 'd-ani-t12-2', theme: 'animaux', terre: 12, title: 'Le repas du panda',
-    text: 'Au parc zoologique, Nina a rencontré Malo, le soigneur des pandas. Elle a appris qu\'un panda géant {passe|acc.sujet-verbe} plus de dix heures par jour à manger du bambou. Chaque matin, Malo apporte des tiges {fraîches|acc.adjectif} qu\'il a {choisies|acc.pp-avoir} avec soin. Le panda les saisit avec ses pattes avant et les croque tranquillement, assis comme un enfant devant son goûter. {Quand|homo.quand-quant} il a fini, il s\'étire {et|homo.et-est} s\'endort dans un coin {ombragé|acc.adjectif}. Nina {a|homo.a-a} trouvé que ce gros animal ressemblait {à|homo.a-a} un ours en peluche. Malo a ri : selon lui, {ces|homo.ces-ses} gourmands {sont|homo.son-sont} surtout de grands rêveurs. Avant de partir, Nina lui a promis de revenir bientôt.'
+    text: 'Au parc zoologique, Nina a rencontré Malo, le soigneur des pandas. Elle a appris qu\'un panda géant {passe|acc.sujet-verbe} plus de dix heures par jour à manger du bambou. Chaque matin, Malo apporte des tiges {fraîches|acc.adjectif} qu\'il a {choisies|acc.pp-avoir} avec soin. Le panda les saisit avec ses pattes avant et les croque tranquillement, assis comme un enfant devant son goûter. {Quand|homo.quand-quant} il a fini, il s\'étire {et|homo.et-est} s\'endort dans un coin {ombragé|acc.adjectif}. Nina {a|homo.a-a} trouvé que ce gros animal ressemblait {à|homo.a-a} un ours en peluche. Malo a ri : selon lui, {ces|homo.ces-ses|ses} gourmands {sont|homo.son-sont} surtout de grands rêveurs. Avant de partir, Nina lui a promis de revenir bientôt.'
   },
   {
     id: 'd-ani-t12-3', theme: 'animaux', terre: 12, title: 'Les castors de la rivière',
-    text: 'Au bord de la Loire, mon grand-père connaît un endroit {où|homo.ou-ou} vivent des castors. Un soir de juin, il m\'y {a|homo.a-a} emmené. Nous nous sommes {cachés|acc.pp-etre} derrière un saule, sans faire le moindre bruit. Bientôt, une petite tête brune est apparue {à|homo.a-a} la surface de l\'eau. Le castor nageait vers la rive en tirant une branche plus longue que lui. Grand-père m\'a expliqué que ces animaux {construisent|acc.sujet-verbe} des barrages avec du bois {et|homo.et-est} de la boue. Grâce à {leurs|homo.leur-leurs} dents {solides|acc.adjectif}, ils {peuvent|acc.sujet-verbe} couper de jeunes arbres. Leurs barrages créent des mares {où|homo.ou-ou} {viennent|acc.sujet-verbe} ensuite vivre des grenouilles {et|homo.et-est} des libellules. En rentrant, j\'ai remercié grand-père pour cette belle soirée.'
+    text: 'Au bord de la Loire, mon grand-père connaît un endroit {où|homo.ou-ou} vivent des castors. Un soir de juin, il m\'y {a|homo.a-a} {emmené|acc.pp-avoir|emmenée}. Nous nous sommes {cachés|acc.pp-etre} derrière un saule, sans faire le moindre bruit. Bientôt, une petite tête brune est apparue {à|homo.a-a} la surface de l\'eau. Le castor nageait vers la rive en tirant une branche plus longue que lui. Grand-père m\'a expliqué que ces animaux {construisent|acc.sujet-verbe} des barrages avec du bois {et|homo.et-est} de la boue. Grâce à {leurs|homo.leur-leurs} dents {solides|acc.adjectif}, ils {peuvent|acc.sujet-verbe} couper de jeunes arbres. Leurs barrages créent des mares {où|homo.ou-ou} {viennent|acc.sujet-verbe} ensuite vivre des grenouilles {et|homo.et-est} des libellules. En rentrant, j\'ai remercié grand-père pour cette belle soirée.'
   },
   {
     id: 'd-ani-t12-4', theme: 'animaux', terre: 12, defi: true, title: 'Le rendez-vous des grues',
-    text: 'Chaque automne, des milliers de grues cendrées {traversent|acc.sujet-verbe} la France pour rejoindre des pays plus chauds. Cette année, Tom {et|homo.et-est} sa grand-mère {sont|homo.son-sont} allés les admirer au bord d\'un grand lac {où|homo.ou-ou} elles {se|homo.ce-se} reposent. Ils {sont|homo.son-sont} {partis|acc.pp-etre} très tôt, {quand|homo.quand-quant} la brume couvrait encore les champs. Soudain, un concert de cris {étranges|acc.adjectif} a rempli le ciel. Des centaines d\'oiseaux gris arrivaient de {tous|homo.tout-tous} les côtés et {se|homo.ce-se} posaient sur la rive. Les jumelles que sa grand-mère lui avait {prêtées|acc.pp-avoir} permettaient à Tom de voir {leurs|homo.leur-leurs} longues pattes {et|homo.et-est} la tache rouge de {leur|homo.leur-leurs} tête. Il {gardera|conj.futur} ce matin magique dans sa mémoire.'
+    text: 'Chaque automne, des milliers de grues cendrées {traversent|acc.sujet-verbe} la France pour rejoindre des pays plus chauds. Cette année, Tom {et|homo.et-est} sa grand-mère {sont|homo.son-sont} allés les admirer au bord d\'un grand lac {où|homo.ou-ou} elles {se|homo.ce-se} reposent. Ils {sont|homo.son-sont} {partis|acc.pp-etre} très tôt, {quand|homo.quand-quant} la brume couvrait encore les champs. Soudain, un concert de cris {étranges|acc.adjectif} a rempli le ciel. Des centaines d\'oiseaux gris arrivaient de {tous|homo.tout-tous} les côtés et {se|homo.ce-se} posaient sur la rive. Les jumelles que sa grand-mère lui avait {prêtées|acc.pp-avoir} permettaient à Tom de voir {leurs|homo.leur-leurs} longues pattes {et|homo.et-est} la tache rouge de {leur|homo.leur-leurs|leurs} {tête|acc.pluriel-nom|têtes}. Il {gardera|conj.futur} ce matin magique dans sa mémoire.'
   }
 ]);

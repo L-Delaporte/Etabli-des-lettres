@@ -49,8 +49,8 @@ LettresBank.fiche('ronya', {
     ]
   },
   quiz: [
-    { q: 'Comment s\'appelle le père de Ronya ?', choix: ['Mattis', 'Borka', 'Birk', 'Lovis'], ok: 0 },
-    { q: 'Qu\'est-ce qui a fendu le château en deux ?', choix: ['la foudre', 'un tremblement de terre', 'les brigands', 'une tempête de neige'], ok: 0 },
+    { q: 'Où la bande de Borka s\'installe-t-elle en secret ?', choix: ['dans l\'autre moitié du château', 'dans un moulin abandonné', 'au bord du grand lac', 'dans une ferme voisine'], ok: 0 },
+    { q: 'Où Ronya et Birk partent-ils vivre tous les deux, dans la forêt ?', choix: ['dans une grotte', 'dans une cabane', 'dans un arbre creux', 'dans une vieille tour'], ok: 0 },
     { q: 'Qui est Birk ?', choix: ['le fils du chef de la bande rivale', 'le frère de Ronya', 'un lutin de la forêt', 'le plus vieux des brigands'], ok: 0 }
   ],
   carte: { nom: 'Astrid Lindgren', dates: '1907-2002', fait: 'Après sa mort, la Suède a créé en son honneur l\'un des plus grands prix de littérature pour la jeunesse au monde.' }

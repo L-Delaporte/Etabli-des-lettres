@@ -48,9 +48,9 @@ LettresBank.fiche('sherlock-holmes', {
     ]
   },
   quiz: [
-    { q: 'À quelle adresse habite Sherlock Holmes ?', choix: ['221B Baker Street', '10 Downing Street', '12 Oxford Street', '7 Fleet Street'], ok: 0 },
-    { q: 'Quel est le métier de Watson, l\'ami de Holmes ?', choix: ['médecin', 'policier', 'journaliste', 'avocat'], ok: 0 },
-    { q: 'Dans quelle ville vivent Holmes et Watson ?', choix: ['Londres', 'Édimbourg', 'Oxford', 'Dublin'], ok: 0 }
+    { q: 'Dans « La Ligue des rouquins », quel travail confie-t-on au client aux cheveux roux ?', choix: ['recopier une encyclopédie', 'garder un entrepôt', 'compter des pièces d\'or', 'traduire des lettres'], ok: 0 },
+    { q: 'Dans « Un scandale en Bohême », que le roi veut-il récupérer ?', choix: ['une photographie', 'une couronne', 'un testament', 'un collier'], ok: 0 },
+    { q: 'Dans « Les Hêtres rouges », qu\'exige-t-on de la jeune gouvernante pour l\'engager ?', choix: ['se couper les cheveux courts', 'ne jamais sortir du parc', 'parler allemand aux enfants', 'jouer du piano le soir'], ok: 0 }
   ],
   carte: { nom: 'Arthur Conan Doyle', dates: '1859-1930', fait: 'Médecin de formation, il s\'inspira d\'un de ses professeurs d\'Édimbourg, le docteur Joseph Bell, pour créer Holmes.' }
 });

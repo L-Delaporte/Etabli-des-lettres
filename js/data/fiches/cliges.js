@@ -52,8 +52,8 @@ LettresBank.fiche('cliges', {
     ]
   },
   quiz: [
-    { q: 'De quelle ville Alexandre, le père de Cligès, est-il le prince ?', choix: ['Constantinople', 'Rome', 'Jérusalem', 'Venise'], ok: 0 },
-    { q: 'Par quel roi Alexandre veut-il être fait chevalier ?', choix: ['le roi Arthur', 'le roi Marc', 'Charlemagne', 'le roi de France'], ok: 0 },
+    { q: 'Qu\'est-ce que Soredamor a cousu dans la chemise offerte à Alexandre ?', choix: ['un de ses cheveux d\'or', 'un fil d\'argent', 'une perle fine', 'son nom en lettres'], ok: 0 },
+    { q: 'Comment s\'appelle la nourrice magicienne de Fénice ?', choix: ['Thessala', 'Lunete', 'Brangien', 'Viviane'], ok: 0 },
     { q: 'Comment s\'appelle la jeune fille que Cligès aime ?', choix: ['Fénice', 'Énide', 'Laudine', 'Iseut'], ok: 0 }
   ],
   carte: { nom: 'Chrétien de Troyes', dates: 'XIIe siècle', fait: 'Il a écrit cinq romans de chevalerie en vers, imités et traduits ensuite dans toute l\'Europe.' }

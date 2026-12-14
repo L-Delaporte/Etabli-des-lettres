@@ -52,7 +52,7 @@ LettresBank.fiche('marc-aurele', {
   quiz: [
     { q: 'En quelle langue Marc Aurèle a-t-il écrit ses pensées ?', choix: ['en grec', 'en latin', 'en hébreu', 'en égyptien'], ok: 0 },
     { q: 'À quelle école de philosophie se rattache Marc Aurèle ?', choix: ['le stoïcisme', 'l\'épicurisme', 'le cynisme', 'le scepticisme'], ok: 0 },
-    { q: 'Pour qui Marc Aurèle écrivait-il ce livre ?', choix: ['pour lui-même', 'pour le Sénat', 'pour ses soldats', 'pour son professeur'], ok: 0 }
+    { q: 'À quelle pierre précieuse, qui garde son éclat quoi qu\'on dise, Marc Aurèle se compare-t-il ?', choix: ['l\'émeraude', 'le diamant', 'le rubis', 'le saphir'], ok: 0 }
   ],
   carte: { nom: 'Marc Aurèle', dates: 'IIe siècle (121-180)', fait: 'On l\'a surnommé « l\'empereur philosophe ». Il a écrit une partie de son livre dans des camps militaires, près du Danube.' }
 });

@@ -52,7 +52,7 @@ LettresBank.fiche('soirees-dikanka', {
     ]
   },
   quiz: [
-    { q: 'Quel est le métier de Roudy Panko, qui présente les histoires ?', choix: ['apiculteur', 'forgeron', 'meunier', 'cordonnier'], ok: 0 },
+    { q: 'Dans La Nuit de Noël, comment Vakoula se rend-il jusqu\'à Saint-Pétersbourg ?', choix: ['sur le dos du diable', 'dans un traîneau à rennes', 'sur une oie géante', 'à bord d\'un bateau'], ok: 0 },
     { q: 'Quel est le métier de Vakoula ?', choix: ['forgeron', 'apiculteur', 'pêcheur', 'charpentier'], ok: 0 },
     { q: 'Que vole le diable au début de La Nuit de Noël ?', choix: ['la lune', 'les cloches de l\'église', 'un sac de blé', 'le soleil'], ok: 0 }
   ],

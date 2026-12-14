@@ -6,8 +6,9 @@
  *   audio/<id>/<voix>-full.mp3   lecture complète, naturelle ;
  *   audio/<id>/<voix>-<n>.mp3    groupe n (1, 2…), lu un peu plus lentement, ponctuation dite.
  * Les groupes viennent de LettresDictee.segments : le site retrouve donc exactement le même découpage.
- * audio/index.json garde une empreinte du texte de chaque dictée : seules les dictées nouvelles ou modifiées
- * sont réenregistrées. `--force` refait tout ; `--only d-esp-01,d-ani-02` limite à quelques dictées.
+ * audio/index.json garde une empreinte de ce que dit la voix (texte lu et découpage en groupes) : seules les dictées
+ * dont l'audio change sont réenregistrées (une annotation {mot|étiquette} modifiée ne change rien à l'audio).
+ * L'enregistrement se fait dans un dossier temporaire : l'ancien audio reste en place si la synthèse échoue. `--force` refait tout ; `--only d-esp-01,d-ani-02` limite à quelques dictées.
  *
  * Prérequis (hors dépôt) : Piper dans un venv (PIPER_DIR, par défaut C:/Users/ldela/piper-tts) avec les modèles
  * voix/fr_FR-upmc-medium.onnx (voix jessica et pierre, CC BY-SA 4.0), et ffmpeg dans le PATH.
@@ -47,25 +48,34 @@ function scriptOf(d) {
   });
   return { plain, segs, said };
 }
-const hashOf = d => crypto.createHash('sha1').update(d.text).digest('hex').slice(0, 12);
+const sha = t => crypto.createHash('sha1').update(t).digest('hex').slice(0, 12);
+/** Ancienne empreinte (texte annoté complet) : sert seulement à reprendre les index enregistrés avant l'empreinte « spoken ». */
+const legacyHashOf = d => sha(d.text);
+const spokenHashOf = sc => sha([sc.plain, ...sc.said].join('\n'));
 
 const jobs = [];
 const fresh = {};
+const touched = [];
 for (const d of all) {
   if (only && !only.has(d.id)) continue;
-  const h = hashOf(d);
-  const { plain, segs, said } = scriptOf(d);
-  fresh[d.id] = { hash: h, segments: segs.length };
+  const sc = scriptOf(d);
+  const { plain, segs, said } = sc;
+  const h = spokenHashOf(sc);
+  fresh[d.id] = { spoken: h, segments: segs.length };
   const dir = path.join(OUT, d.id);
   const complete = VOICES.every(v => fs.existsSync(path.join(dir, `${v.id}-full.mp3`)) &&
     segs.every((_, i) => fs.existsSync(path.join(dir, `${v.id}-${i + 1}.mp3`))));
   // Sans entrée dans l'index (enregistrement interrompu), des fichiers complets sont repris tels quels
-  if (!force && complete && (!index[d.id] || index[d.id].hash === h)) continue;
-  fs.rmSync(dir, { recursive: true, force: true });
-  fs.mkdirSync(dir, { recursive: true });
+  const prev = index[d.id];
+  const same = !prev || (prev.spoken ? prev.spoken === h : prev.hash === legacyHashOf(d) && prev.segments === segs.length);
+  if (!force && complete && same) continue;
+  const tmp = `${dir}.tmp`;
+  fs.rmSync(tmp, { recursive: true, force: true });
+  fs.mkdirSync(tmp, { recursive: true });
+  touched.push(d.id);
   VOICES.forEach(v => {
-    jobs.push({ voice: v.id, model: v.model, speaker: v.speaker, text: plain, out: path.join(dir, `${v.id}-full`), slow: false });
-    said.forEach((t, i) => jobs.push({ voice: v.id, model: v.model, speaker: v.speaker, text: t, out: path.join(dir, `${v.id}-${i + 1}`), slow: true }));
+    jobs.push({ voice: v.id, model: v.model, speaker: v.speaker, text: plain, out: path.join(tmp, `${v.id}-full`), slow: false });
+    said.forEach((t, i) => jobs.push({ voice: v.id, model: v.model, speaker: v.speaker, text: t, out: path.join(tmp, `${v.id}-${i + 1}`), slow: true }));
   });
 }
 
@@ -78,7 +88,17 @@ if (!jobs.length) {
   console.log(`Synthèse de ${jobs.length} fichiers…`);
   const r = spawnSync(PY, ['-I', '-X', 'utf8', path.join(__dirname, 'piper_dictees.py'), jobFile], { stdio: 'inherit' });
   fs.rmSync(jobFile, { force: true });
-  if (r.status !== 0) { console.error('La synthèse a échoué.'); process.exit(1); }
+  if (r.status !== 0) {
+    touched.forEach(id => fs.rmSync(path.join(OUT, `${id}.tmp`), { recursive: true, force: true }));
+    console.error('La synthèse a échoué : l\'audio existant est conservé.');
+    process.exit(1);
+  }
+  // Tout a réussi : le nouvel audio remplace l'ancien
+  touched.forEach(id => {
+    const dir = path.join(OUT, id);
+    fs.rmSync(dir, { recursive: true, force: true });
+    fs.renameSync(`${dir}.tmp`, dir);
+  });
 }
 
 // Index : dictées présentes seulement (une dictée supprimée perd son audio).
@@ -86,7 +106,7 @@ const ids = new Set(all.map(d => d.id));
 const next = {};
 for (const d of all) next[d.id] = fresh[d.id] || index[d.id];
 for (const name of fs.existsSync(OUT) ? fs.readdirSync(OUT) : []) {
-  if (/^d-[a-z]{3}-\d{2}$/.test(name) && !ids.has(name)) fs.rmSync(path.join(OUT, name), { recursive: true, force: true });
+  if (/^d-[a-z]{3}-[\w-]+$/.test(name) && !ids.has(name)) fs.rmSync(path.join(OUT, name), { recursive: true, force: true });
 }
 fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(INDEX, JSON.stringify({ voices: VOICES.map(v => v.id), ...Object.fromEntries(Object.entries(next).filter(([, v]) => v)) }, null, 1) + '\n');

@@ -50,9 +50,9 @@ LettresBank.fiche('seigneur-anneaux', {
     ]
   },
   quiz: [
-    { q: 'Quel anniversaire Bilbon fête-t-il au début du livre ?', choix: ['son cent onzième', 'son centième', 'son quatre-vingt-dix-neuvième', 'son cent vingtième'], ok: 0 },
+    { q: 'Selon la coutume des hobbits, qui reçoit des cadeaux le jour d\'un anniversaire ?', choix: ['les invités', 'celui qui fête son anniversaire', 'seulement les enfants', 'les plus vieux du village'], ok: 0 },
     { q: 'Quel est le métier de Sam au début du livre ?', choix: ['jardinier', 'meunier', 'boulanger', 'aubergiste'], ok: 0 },
-    { q: 'Comment s\'appelle le pays des hobbits ?', choix: ['la Comté', 'le Val', 'la Montagne Solitaire', 'Lacville'], ok: 0 }
+    { q: 'Dans la Vieille Forêt, chez qui les hobbits trouvent-ils refuge ?', choix: ['Tom Bombadil', 'Elrond', 'le fermier Maggotte', 'Gandalf'], ok: 0 }
   ],
   carte: { nom: 'J. R. R. Tolkien', dates: '1892-1973', fait: 'Il a mis plus de dix ans à écrire Le Seigneur des anneaux. Bien avant, dès sa jeunesse, il inventait déjà des langues pour les elfes, avec leurs propres alphabets.' }
 });

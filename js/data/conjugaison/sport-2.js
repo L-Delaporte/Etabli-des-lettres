@@ -151,7 +151,7 @@
     O('c7-spo-405', 4, T, '', 'vouloir', 'Veuillez', 'vous installer dans les tribunes : le match va commencer.', 'Pour une demande polie à « vous », « vouloir » a un impératif très particulier : veuillez.'),
     O('c7-spo-406', 4, T, 'Ces barres de céréales sont pour l\'équipe :', 'prendre', 'prends', '-en deux, Lina, avant la course.', 'On parle à Lina : impératif avec « tu ». « Prendre » garde toujours son s, devant « en » aussi : prends-en.'),
     O('c7-spo-407', 4, T, '', 'envoyer', 'Envoie', 'le ballon vers l\'aile gauche, Nathan !', 'On parle à Nathan : impératif avec « tu ». « Envoyer » est un verbe en -er : envoie, avec un i et sans s.'),
-    O('c7-spo-408', 4, T, 'Tu as aimé ce tournoi de basket ?', 'parler', 'parles', '-en à tes amis du club !', 'Devant « en », un verbe en -er prend un s pour la liaison : parles-en. Sans « en », on écrit « parle ».'),
+    O('c7-spo-408', 4, T, 'Tu as aimé ce tournoi de basket ? Alors', 'parler', 'parles', '-en à tes amis du club !', 'Devant « en », un verbe en -er prend un s pour la liaison : parles-en. Sans « en », on écrit « parle ».'),
     O('c7-spo-409', 4, T, '', 'asseoir', 'Assieds', '-toi sur le banc, Ethan, et reprends ton souffle.', 'On parle à Ethan : impératif avec « tu ». « S\'asseoir » est irrégulier : assieds-toi (on admet aussi assois-toi).', { variants: ['Assois'] }),
     O('c7-spo-410', 4, T, '', 'dire', 'Dites', 'bravo à vos adversaires après chaque match, les joueurs.', 'On parle aux joueurs (« vos adversaires ») : impératif avec « vous ». « Dire » est irrégulier : dites, comme « vous dites ».')
   ]);
@@ -165,7 +165,7 @@
     S('c8-spo-105', 1, T, 'Soudain, le skieur', 'accélérer', 'accéléra', 'et passa la ligne en tête.', '« Soudain » et « passa » : passé simple. Avec « il », un verbe en -er finit par -a, sans t : accéléra.', ['accélérat', 'accélérait', 'accélérèrent']),
     S('c8-spo-106', 1, T, 'Ce jour-là, les cyclistes', 'grimper', 'grimpèrent', 'le col du Tourmalet, puis redescendirent vers la vallée.', '« Redescendirent » est au passé simple, ce verbe aussi. Avec « ils », un verbe en -er fait -èrent : grimpèrent.', ['grimperent', 'grimpaient', 'grimpa']),
     S('c8-spo-107', 1, T, 'Ce jour-là, je', 'marquer', 'marquai', 'mon premier panier à trois points, et toute l\'équipe me félicita.', '« Félicita » est au passé simple, ce verbe aussi. Avec « je », un verbe en -er fait -ai, sans s : marquai.', ['marquais', 'marqua', 'marquas']),
-    S('c8-spo-108', 1, T, 'Alors nous', 'entrer', 'entrâmes', 'sur le terrain sous les applaudissements.', '« Alors » marque une action terminée : passé simple. Avec « nous », un verbe en -er fait -âmes, avec un accent circonflexe.', ['entrames', 'entrions', 'entrèrent']),
+    S('c8-spo-108', 1, T, 'Alors nous', 'entrer', 'entrâmes', 'sur le terrain sous les applaudissements.', '« Alors » marque une action terminée : passé simple. Avec « nous », un verbe en -er fait -âmes, avec un accent circonflexe.', ['entrames', 'entrâtes', 'entrèrent']),
     S('c8-spo-109', 1, T, 'Soudain, la grimpeuse', 'attraper', 'attrapa', 'la dernière prise et toucha le sommet.', '« Soudain » et « toucha » : passé simple. Avec « elle », un verbe en -er finit par -a, sans t : attrapa.', ['attrapat', 'attrapait', 'attrapèrent']),
     S('c8-spo-110', 1, T, 'Ce jour-là, les judokas', 'saluer', 'saluèrent', 'le public, puis montèrent sur le tapis.', '« Montèrent » est au passé simple, ce verbe aussi. Avec « ils », un verbe en -er fait -èrent : saluèrent.', ['saluerent', 'saluaient', 'salua']),
 

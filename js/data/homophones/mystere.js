@@ -193,7 +193,7 @@
     R('h4-mys-405', 4, T, 'Les habitants du village étaient inquiets, alors on', 'leur', 'a rendu la cloche disparue.'),
     L('h4-mys-406', 4, T, 'La porte du grenier ? Un courant d\'air', 'l\'a', 'refermée derrière nous.', 'On peut dire « un courant d\'air l\'avait refermée » : c\'est « l\'a ». Le participe « refermée » s\'accorde avec « la porte », placée avant.'),
     L('h4-mys-407', 4, T, 'La boussole de Léo ? Je', 'la', 'lui ai rendue ce matin.', 'On ne peut pas remplacer par « l\'avait » : c\'est le pronom « la » (la boussole), suivi de « lui ai rendue ».'),
-    R('h4-mys-408', 4, T, 'Les visiteurs posent mille questions : les détectives', 'leur', 'présentent fièrement leurs découvertes.', 'Devant un verbe, « leur » est un pronom (= à eux) : il ne prend jamais de s.'),
+    R('h4-mys-408', 4, T, 'Les visiteurs posent mille questions : les détectives', 'leur', 'présentent fièrement leurs découvertes.', 'Devant un verbe, « leur » est un pronom personnel (= à eux) : il ne prend jamais de s.'),
     R('h4-mys-409', 4, T, 'Les jumeaux partagent', 'leur', 'chambre, où se cache un passage secret.', 'Devant un nom au singulier (une seule chambre), « leur » ne prend pas de s.'),
     L('h4-mys-410', 4, T, 'Ce jour-', 'là', ', personne ne se doutait que le coffre était vide.', 'Dans « ce jour-là », « là » renforce le nom et désigne un moment précis : il garde son accent.')
   ]);

@@ -49,9 +49,9 @@ LettresBank.fiche('emile-detectives', {
     ]
   },
   quiz: [
-    { q: 'Dans quelle ville Émile se rend-il ?', choix: ['Berlin', 'Munich', 'Hambourg', 'Dresde'], ok: 0 },
-    { q: 'Chez qui Émile part-il en vacances ?', choix: ['sa grand-mère', 'son oncle', 'son parrain', 'son instituteur'], ok: 0 },
-    { q: 'Quel est le métier de la mère d\'Émile ?', choix: ['coiffeuse', 'boulangère', 'couturière', 'institutrice'], ok: 0 }
+    { q: 'Quelle somme Émile emporte-t-il dans sa veste ?', choix: ['cent quarante marks', 'soixante marks', 'deux cents marks', 'mille marks'], ok: 0 },
+    { q: 'Quel chapeau porte l\'homme qu\'Émile poursuit dans Berlin ?', choix: ['un chapeau melon', 'un haut-de-forme', 'une casquette', 'un béret'], ok: 0 },
+    { q: 'Quelle bêtise Émile a-t-il faite à la statue de sa petite ville ?', choix: ['il lui a peint une moustache', 'il lui a volé son épée', 'il lui a cassé un bras', 'il l\'a fait basculer'], ok: 0 }
   ],
   carte: { nom: 'Erich Kästner', dates: '1899-1974', fait: 'En 1960, il reçoit le prix Hans Christian Andersen, la plus haute récompense pour un auteur de livres pour la jeunesse.' }
 });

@@ -196,7 +196,7 @@
     LA('h12-oce-301', 3, T, 'Ce coquillage, Lucie', 'l\'a', 'trouvé sous une algue.', 'On peut dire « Lucie l\'avait trouvé » : c\'est « le » + le verbe avoir. On écrit « l\'a ».'),
     A('h12-oce-302', 3, T, 'Le chalutier a mis le cap sur le port', 'à', 'la tombée de la nuit.', 'Le « a » de « a mis » est le verbe avoir. Ici, « avait la tombée de la nuit » n\'a pas de sens : c\'est « à ».'),
     OU('h12-oce-303', 3, T, 'Voici la plage', 'où', 'pondent les tortues marines.', '« où » indique un lieu, la plage. On ne peut pas dire « ou bien pondent » : on met un accent.'),
-    LR('h12-oce-304', 3, T, 'Les marins aiment les dauphins et', 'leur', 'parlent doucement.', 'Devant le verbe « parlent », on peut dire « lui parlent » : « leur » ne prend alors jamais de s.'),
+    LR('h12-oce-304', 3, T, 'Les marins aiment les dauphins et', 'leur', 'parlent doucement.', 'Devant le verbe « parlent », on peut dire « lui parlent » : le pronom personnel « leur », devant un verbe, ne prend jamais de s.'),
     SO('h12-oce-305', 3, T, 'Le phoque et', 'son', 'petit se chauffent au soleil sur la digue.', 'On peut dire « mon petit » : le petit est au phoque. « étaient petit » n\'a pas de sens : c\'est « son ».'),
     ON('h12-oce-306', 3, T, '', 'On', 'n\'aperçoit aucun bateau dans la brume.', 'On peut dire « Il n\'aperçoit aucun bateau » : c\'est « on ». Le « n\' » de la négation ne change rien.'),
     QU('h12-oce-307', 3, T, 'Les surfeurs restent à l\'eau,', 'quoique', 'les vagues, ce matin, soient bien petites.', 'Un groupe de mots s\'intercale. On peut dire « bien que les vagues soient petites » : c\'est « quoique ».'),

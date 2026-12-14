@@ -23,14 +23,14 @@ window.LETTRES_INTERESTS = [
 window.LETTRES_RAYONS = [
   {
     id: 'homophones', cover: 'img/rayons/rayon-1', name: 'Homophones', route: 'La route des Sosies', color: 'r1',
-    intro: 'Des mots qui se prononcent pareil mais ne s\'écrivent pas pareil. Démasquez-les, terre après terre.',
+    intro: 'Des mots qui se prononcent de la même façon, mais ne s\'écrivent pas de la même manière. Démasque-les, terre après terre.',
     terres: [
       { id: 'homo-1', gate: 0, name: 'La Clairière des Sosies', emoji: '🌿', sub: 'a / à · et / est', bank: 'homo-1', inputFrom: 3, img: 'img/terres/homo-01', gardien: { name: 'Les renardeaux jumeaux', img: 'img/gardiens/homo-01' } },
       { id: 'homo-2', gate: 400, name: 'Le Pont des Jumeaux', emoji: '🌉', sub: 'son / sont · on / ont', bank: 'homo-2', inputFrom: 2, img: 'img/terres/homo-02', gardien: { name: 'Le héron passeur', img: 'img/gardiens/homo-02' } },
       { id: 'homo-3', gate: 900, name: 'La Ruelle des Lanternes', emoji: '🏮', sub: 'ou / où · ce / se', bank: 'homo-3', inputFrom: 2, img: 'img/terres/homo-03', gardien: { name: 'Le chat allumeur', img: 'img/gardiens/homo-03' } },
       { id: 'homo-4', gate: 1500, name: 'Le Cabinet des Clés', emoji: '🗝️', sub: 'la / l\'a / là · leur / leurs', bank: 'homo-4', inputFrom: 2, img: 'img/terres/homo-04', gardien: { name: 'La tortue aux clés', img: 'img/gardiens/homo-04' } },
-      { id: 'homo-5', gate: 2200, name: 'Le Marais des Faux-Amis', emoji: '🌫️', sub: 'ces / ses / c\'est / s\'est / sait', bank: 'homo-5', inputFrom: 2, img: 'img/terres/homo-05', gardien: { name: 'La grenouille à lunettes', img: 'img/gardiens/homo-05' } },
-      { id: 'homo-6', gate: 3000, name: 'L\'Horloge du Plus-Tôt', emoji: '🕰️', sub: 'plus tôt / plutôt · quand / quant', bank: 'homo-6', inputFrom: 2, img: 'img/terres/homo-06', gardien: { name: 'L\'écureuil horloger', img: 'img/gardiens/homo-06' } },
+      { id: 'homo-5', gate: 2200, name: 'Le Marais des Sosies trompeurs', emoji: '🌫️', sub: 'ces / ses / c\'est / s\'est / sait', bank: 'homo-5', inputFrom: 2, img: 'img/terres/homo-05', gardien: { name: 'La grenouille à lunettes', img: 'img/gardiens/homo-05' } },
+      { id: 'homo-6', gate: 3000, name: 'L\'Horloge du Plus-Tôt', emoji: '🕰️', sub: 'plus tôt / plutôt · quand / quant / qu\'en', bank: 'homo-6', inputFrom: 2, img: 'img/terres/homo-06', gardien: { name: 'L\'écureuil horloger', img: 'img/gardiens/homo-06' } },
       { id: 'homo-7', gate: 3900, name: 'Le Théâtre des Masques', emoji: '🎭', sub: 'tout / tous · quel / qu\'elle', bank: 'homo-7', inputFrom: 2, img: 'img/terres/homo-07', gardien: { name: 'Le renard comédien', img: 'img/gardiens/homo-07' } },
       { id: 'homo-8', gate: 4900, name: 'Le Moulin des Peut-Être', emoji: '🌾', sub: 'peu / peut / peux · ni / n\'y', bank: 'homo-8', inputFrom: 2, img: 'img/terres/homo-08', gardien: { name: 'Le lièvre meunier', img: 'img/gardiens/homo-08' } },
       { id: 'homo-9', gate: 6000, name: 'Le Port des Sans-Souci', emoji: '⚓', sub: 'sans / s\'en · dans / d\'en', bank: 'homo-9', inputFrom: 2, img: 'img/terres/homo-09', gardien: { name: 'Le phoque capitaine', img: 'img/gardiens/homo-09' } },
@@ -41,7 +41,7 @@ window.LETTRES_RAYONS = [
   },
   {
     id: 'usage', cover: 'img/rayons/rayon-2', name: 'Orthographe d\'usage', route: 'La route des Lettres Muettes', color: 'r2',
-    intro: 'Le français cache des lettres qu\'on n\'entend pas. Mène l\'enquête : chaque mot a un indice qui les trahit.',
+    intro: 'Le français cache des lettres qu\'on n\'entend pas, et des sons qui s\'écrivent de plusieurs façons. Mène l\'enquête : chaque mot a des indices qui le trahissent.',
     terres: [
       { id: 'us-1', gate: 0, name: 'Le Jardin des Lettres Muettes', emoji: '🌷', sub: 'chat → chaton, dent → dentiste', bank: 'us-1', inputFrom: 2, img: 'img/terres/us-01', gardien: { name: 'L\'escargot botaniste', img: 'img/gardiens/us-01' } },
       { id: 'us-2', gate: 400, name: 'Le Moulin des Doubles', emoji: '🌬️', sub: 'apporter, belle, chouette, bonne', bank: 'us-2', inputFrom: 2, img: 'img/terres/us-02', gardien: { name: 'Le mulot boulanger', img: 'img/gardiens/us-02' } },
@@ -54,7 +54,7 @@ window.LETTRES_RAYONS = [
       { id: 'us-9', gate: 6000, name: 'Le Marché des [o]', emoji: '🥕', sub: 'un vélo, une sauce, un bateau', bank: 'us-9', inputFrom: 2, img: 'img/terres/us-09', gardien: { name: 'Le cochon primeur', img: 'img/gardiens/us-09' } },
       { id: 'us-10', gate: 7200, name: 'Le Phare des Finales', emoji: '🗼', sub: 'un réveil, une abeille, une feuille', bank: 'us-10', inputFrom: 2, img: 'img/terres/us-10', gardien: { name: 'La mouette gardienne de phare', img: 'img/gardiens/us-10' } },
       { id: 'us-11', gate: 8500, name: 'La Ruche des Invariables', emoji: '🐝', sub: 'toujours, beaucoup, longtemps', bank: 'us-11', inputFrom: 2, img: 'img/terres/us-11', gardien: { name: 'Le bourdon apiculteur', img: 'img/gardiens/us-11' } },
-      { id: 'us-12', gate: 10000, name: 'La Cime des Lettres', emoji: '🏔️', sub: 'toutes les lettres muettes mélangées', bank: 'us-12', inputFrom: 2, img: 'img/terres/us-12', gardien: { name: 'Le chamois guide de montagne', img: 'img/gardiens/us-12' } }
+      { id: 'us-12', gate: 10000, name: 'La Cime des Lettres', emoji: '🏔️', sub: 'toute l\'orthographe d\'usage mélangée', bank: 'us-12', inputFrom: 2, img: 'img/terres/us-12', gardien: { name: 'Le chamois guide de montagne', img: 'img/gardiens/us-12' } }
     ]
   },
   {
@@ -139,7 +139,7 @@ window.LETTRES_RAYONS = [
       { id: 'lire-3', gate: 900, name: 'Le Fil des Reprises', emoji: '🧵', sub: 'il, elle, celui-ci : qui est-ce ?', bank: 'lire-3', inputFrom: 9, img: 'img/terres/lire-03', gardien: { name: 'L\'araignée couturière', img: 'img/gardiens/lire-03' } },
       { id: 'lire-4', gate: 1500, name: 'La Frise des Événements', emoji: '📅', sub: 'd\'abord, ensuite, enfin', bank: 'lire-4', inputFrom: 9, img: 'img/terres/lire-04', gardien: { name: 'Le panda historien', img: 'img/gardiens/lire-04' } },
       { id: 'lire-5', gate: 2200, name: 'Le Bureau des Déductions', emoji: '🔍', sub: 'deviner ce qui n\'est pas écrit', bank: 'lire-5', inputFrom: 9, img: 'img/terres/lire-05', gardien: { name: 'Le basset détective', img: 'img/gardiens/lire-05' } },
-      { id: 'lire-6', gate: 3000, name: 'Le Jardin des Émotions', emoji: '🌸', sub: 'des joues qui rougissent : la timidité', bank: 'lire-6', inputFrom: 9, img: 'img/terres/lire-06', gardien: { name: 'Le papillon fleuriste', img: 'img/gardiens/lire-06' } },
+      { id: 'lire-6', gate: 3000, name: 'Le Jardin des Émotions', emoji: '🌸', sub: 'un grand sourire : la joie', bank: 'lire-6', inputFrom: 9, img: 'img/terres/lire-06', gardien: { name: 'Le papillon fleuriste', img: 'img/gardiens/lire-06' } },
       { id: 'lire-7', gate: 3900, name: 'La Loupe des Mots', emoji: '🔎', sub: 'deviner un mot inconnu', bank: 'lire-7', inputFrom: 9, img: 'img/terres/lire-07', gardien: { name: 'Le scarabée naturaliste', img: 'img/gardiens/lire-07' } },
       { id: 'lire-8', gate: 4900, name: 'Le Titre Secret', emoji: '🔖', sub: 'le meilleur titre, le meilleur résumé', bank: 'lire-8', inputFrom: 9, img: 'img/terres/lire-08', gardien: { name: 'Le hamster imprimeur', img: 'img/gardiens/lire-08' } },
       { id: 'lire-9', gate: 6000, name: 'Les Engrenages', emoji: '⚙️', sub: 'pourquoi ? et ensuite ?', bank: 'lire-9', inputFrom: 9, img: 'img/terres/lire-09', gardien: { name: 'La pieuvre mécanicienne', img: 'img/gardiens/lire-09' } },
@@ -154,13 +154,13 @@ window.LETTRES_RAYONS = [
     terres: [
       { id: 'gram-1', gate: 0, name: 'Le Chantier des Natures', emoji: '🏗️', sub: 'nom, verbe, adjectif, adverbe', bank: 'gram-1', inputFrom: 9, img: 'img/terres/gram-01', gardien: { name: 'Le raton laveur chef de chantier', img: 'img/gardiens/gram-01' } },
       { id: 'gram-2', gate: 400, name: 'La Tour du Sujet', emoji: '🗼', sub: 'Au loin chantent les oiseaux', bank: 'gram-2', inputFrom: 9, img: 'img/terres/gram-02', gardien: { name: 'Le faucon guetteur', img: 'img/gardiens/gram-02' } },
-      { id: 'gram-3', gate: 900, name: 'Le Kiosque des Phrases', emoji: '📰', sub: 'déclarative, interrogative, négative', bank: 'gram-3', inputFrom: 9, img: 'img/terres/gram-03', gardien: { name: 'Le pingouin marchand de journaux', img: 'img/gardiens/gram-03' } },
+      { id: 'gram-3', gate: 900, name: 'Le Kiosque des Phrases', emoji: '📰', sub: 'déclarative, interrogative, impérative · négative, exclamative', bank: 'gram-3', inputFrom: 9, img: 'img/terres/gram-03', gardien: { name: 'Le pingouin marchand de journaux', img: 'img/gardiens/gram-03' } },
       { id: 'gram-4', gate: 1500, name: 'L\'Atelier des Déterminants', emoji: '🧰', sub: 'le chat · je le vois', bank: 'gram-4', inputFrom: 9, img: 'img/terres/gram-04', gardien: { name: 'La mésange relieuse', img: 'img/gardiens/gram-04' } },
       { id: 'gram-5', gate: 2200, name: 'Le Pont du COD', emoji: '🌉', sub: 'Léa mange une pomme', bank: 'gram-5', inputFrom: 9, img: 'img/terres/gram-05', gardien: { name: 'Le ragondin pontonnier', img: 'img/gardiens/gram-05' } },
       { id: 'gram-6', gate: 3000, name: 'Le Pont du COI', emoji: '🌁', sub: 'il parle à sa sœur', bank: 'gram-6', inputFrom: 9, img: 'img/terres/gram-06', gardien: { name: 'Le crapaud gardien du péage', img: 'img/gardiens/gram-06' } },
       { id: 'gram-7', gate: 3900, name: 'La Place des Circonstances', emoji: '⛲', sub: 'où ? quand ? comment ? pourquoi ?', bank: 'gram-7', inputFrom: 9, img: 'img/terres/gram-07', gardien: { name: 'Le pigeon facteur', img: 'img/gardiens/gram-07' } },
       { id: 'gram-8', gate: 4900, name: 'Le Balcon de l\'Attribut', emoji: '🪴', sub: 'Léa est médecin', bank: 'gram-8', inputFrom: 9, img: 'img/terres/gram-08', gardien: { name: 'La girafe décoratrice', img: 'img/gardiens/gram-08' } },
-      { id: 'gram-9', gate: 6000, name: 'Le Labyrinthe des Propositions', emoji: '🌀', sub: 'Mais où est donc Ornicar ?', bank: 'gram-9', inputFrom: 9, img: 'img/terres/gram-09', gardien: { name: 'Le furet cartographe', img: 'img/gardiens/gram-09' } },
+      { id: 'gram-9', gate: 6000, name: 'Le Labyrinthe des Propositions', emoji: '🌀', sub: 'le chat dort et le chien aboie', bank: 'gram-9', inputFrom: 9, img: 'img/terres/gram-09', gardien: { name: 'Le furet cartographe', img: 'img/gardiens/gram-09' } },
       { id: 'gram-10', gate: 7200, name: 'L\'Escalier des Relatives', emoji: '🪜', sub: 'le livre que je lis', bank: 'gram-10', inputFrom: 9, img: 'img/terres/gram-10', gardien: { name: 'Le gecko couvreur', img: 'img/gardiens/gram-10' } },
       { id: 'gram-11', gate: 8500, name: 'La Boîte des Invariables', emoji: '📦', sub: 'vite, dans, mais, quand', bank: 'gram-11', inputFrom: 9, img: 'img/terres/gram-11', gardien: { name: 'Le tatou serrurier', img: 'img/gardiens/gram-11' } },
       { id: 'gram-12', gate: 10000, name: 'Le Palais de l\'Architecte', emoji: '🏰', sub: 'toute la grammaire mélangée', bank: 'gram-12', inputFrom: 9, img: 'img/terres/gram-12', gardien: { name: 'L\'ours architecte', img: 'img/gardiens/gram-12' } }

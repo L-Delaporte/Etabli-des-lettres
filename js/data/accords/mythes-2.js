@@ -97,11 +97,11 @@
     H('a6-myt-401', 4, T, 'La lyre d\'Apollon, c\'est le petit Hermès qui l\'a', 'fabriquer', 'fabriquée', 'avec une carapace de tortue.', '« L\' » remplace « la lyre », pas « Apollon » ni « Hermès » : placé avant, il donne l\'accord au féminin.'),
     H('a6-myt-402', 4, T, 'L\'olivier et la chouette, les Athéniens les ont', 'choisir', 'choisis', 'comme symboles d\'Athéna.', '« Les » remplace un nom masculin et un nom féminin : placé avant, il donne l\'accord au masculin pluriel.'),
     H('a6-myt-403', 4, T, 'La Toison d\'or que Jason et ses compagnons ont', 'rapporter', 'rapportée', 'brille comme le soleil.', 'Avec « avoir », on oublie le sujet. Ils ont rapporté quoi ? « que », c\'est-à-dire « la Toison », placé avant.'),
-    H('a6-myt-404', 4, T, 'Quels beaux cadeaux les dieux ont', 'offrir', 'offerts', 'aux mariés Cadmos et Harmonie !', 'Ils ont offert quoi ? « quels beaux cadeaux », placé avant le verbe : accord au masculin pluriel, offerts.'),
+    H('a6-myt-404', 4, T, 'Quels beaux cadeaux les dieux ont', 'offrir', 'offerts', 'aux mariés Cadmos et Harmonie !', 'Ils ont offert quoi ? « quels beaux cadeaux », placés avant le verbe : accord au masculin pluriel, offerts.'),
     H('a6-myt-405', 4, T, 'Des pommes d\'or des Hespérides, Héraclès en a', 'rapporter', 'rapporté', 'trois au roi Eurysthée.', 'Piège : le petit mot placé avant est « en », pas « les ». « En » ne commande pas l\'accord : le participe reste « rapporté ».'),
     H('a6-myt-406', 4, T, 'Ces belles histoires de dieux, les Égyptiens les ont', 'graver', 'gravées', 'sur les murs des temples.', '« Les » remplace « ces belles histoires », pas « dieux » : placé avant, il donne l\'accord au féminin pluriel.'),
     H('a6-myt-407', 4, T, 'Les noms que les Grecs ont', 'donner', 'donnés', 'aux constellations viennent souvent des mythes.', 'Ils ont donné quoi ? « que », c\'est-à-dire « les noms », placé avant : accord au masculin pluriel, donnés.'),
-    H('a6-myt-408', 4, T, 'Quelle déesse les Athéniens ont-ils', 'choisir', 'choisie', 'pour protéger leur ville ?', 'Ils ont choisi qui ? « quelle déesse », placé avant le verbe : le participe s\'accorde au féminin singulier.'),
+    H('a6-myt-408', 4, T, 'Quelle déesse les Athéniens ont-ils', 'choisir', 'choisie', 'pour protéger leur ville ?', 'Ils ont choisi qui ? « quelle déesse », placée avant le verbe : le participe s\'accorde au féminin singulier.'),
     H('a6-myt-409', 4, T, 'Les douze travaux qu\'Héraclès a', 'devoir', 'dû', 'accomplir le rendent célèbre dans toute la Grèce.', 'Piège : « que » répond à « accomplir quoi ? », pas à « dû ». Il a dû accomplir les travaux : le participe reste « dû ».'),
     H('a6-myt-410', 4, T, 'Le cheval Pégase, Bellérophon l\'a', 'apprivoiser', 'apprivoisé', 'avec une bride d\'or offerte par Athéna.', '« L\' » remplace « le cheval Pégase », masculin singulier, placé avant : l\'accord ne change rien, apprivoisé.')
   ]);
@@ -141,7 +141,7 @@
     K('a7-myt-307', 3, T, 'Les éclairs de Zeus remplissent le ciel de reflets', 'argent', 'argent', '.', '« Argent » est le nom d\'un métal : cette couleur vient d\'un nom et ne s\'accorde pas avec « des reflets ».'),
     K('a7-myt-308', 3, T, 'Les prêtres de la déesse Isis portent des tuniques', 'blanc', 'blanches', 'en lin.', '« Blanc » s\'accorde avec « des tuniques », féminin pluriel : au féminin, il devient « blanche », ici blanches.'),
     K('a7-myt-309', 3, T, 'Selon Hérodote, le phénix a des plumes', 'rouge', 'rouges', 'et d\'autres dorées.', '« Rouge » est une couleur simple : elle s\'accorde avec « des plumes », féminin pluriel, et prend un s.'),
-    K('a7-myt-310', 3, T, 'Les nains fabriquent pour la déesse Sif des cheveux', 'or', 'or', 'qui poussent comme des vrais.', '« Or » est le nom d\'un métal : cette couleur vient d\'un nom et ne s\'accorde pas avec « des cheveux ».'),
+    K('a7-myt-310', 3, T, 'Les nains fabriquent pour la déesse Sif des cheveux', 'or', 'or', 'qui poussent comme de vrais cheveux.', '« Or » est le nom d\'un métal : cette couleur vient d\'un nom et ne s\'accorde pas avec « des cheveux ».'),
 
     // Palier 4 : saisie, pièges (chef éloigné, deux noms, couleur composée après « sont » ou « semblent »)
     K('a7-myt-401', 4, T, 'La crinière et la queue du cheval Pégase sont', 'blanc', 'blanches', '.', 'Le chef est « la crinière et la queue », deux noms féminins, pas « cheval » : blanc devient « blanches ».'),
@@ -178,7 +178,7 @@
     N('a8-myt-206', 2, T, 'Le grand Sphinx de Gizeh mesure environ', '73', 'soixante-treize', 'mètres de long.', 'On met un trait d\'union entre les nombres plus petits que cent : soixante et treize s\'écrivent soixante-treize.'),
     N('a8-myt-207', 2, T, 'Dans un poème viking, Odin connaît', '18', 'dix-huit', 'chants magiques.', 'Les nombres plus petits que cent prennent un trait d\'union entre leurs morceaux : dix et huit donnent dix-huit.'),
     N('a8-myt-208', 2, T, 'La grande salle du temple d\'Amon, à Karnak, compte', '134', 'cent trente-quatre', 'colonnes.', '« Cent » n\'est pas multiplié : pas de s. Un trait d\'union relie « trente » et « quatre ».'),
-    N('a8-myt-209', 2, T, 'Les Égyptiens honorent plus de', '1 500', 'mille cinq cents', 'dieux et déesses.', 'Pas de « un » devant « mille », qui reste invariable. « Cent », multiplié par cinq, termine le nombre : cinq cents.'),
+    N('a8-myt-209', 2, T, 'Les Égyptiens honorent plus de', '1 500', 'mille cinq cents', 'dieux et déesses.', 'Pas de « un » devant « mille », qui reste invariable. « Cent », multiplié par cinq, termine le nombre : cinq cents.', { variants: ['quinze cents', 'quinze-cents'] }),
     N('a8-myt-210', 2, T, 'Le poète Hésiode dit aussi que le dieu Océan a', '3 000', 'trois mille', 'fils, les rivières.', '« Mille » ne prend jamais de s, même quand il est multiplié par trois : on écrit « trois mille ».'),
 
     // Palier 3 : saisie, nombres plus longs

@@ -48,7 +48,7 @@ LettresBank.fiche('contes-nemcova', {
     ]
   },
   quiz: [
-    { q: 'Qu\'est-ce que Káča aime par-dessus tout, à la fête du village ?', choix: ['danser', 'chanter', 'manger des gâteaux', 'raconter des histoires'], ok: 0 },
+    { q: 'Pour venir ni habillée ni nue, dans quoi la jeune fille de la montagne s\'enveloppe-t-elle ?', choix: ['dans un filet de pêche', 'dans un drap de lit', 'dans une cape de feuilles', 'dans un sac de toile'], ok: 0 },
     { q: 'Avec qui Káča finit-elle par danser ?', choix: ['avec le diable', 'avec un prince', 'avec un meunier', 'avec un ours'], ok: 0 },
     { q: 'Dans quelle région ont été recueillis la plupart de ces contes ?', choix: ['en Bohême', 'en Bretagne', 'en Sicile', 'en Écosse'], ok: 0 }
   ],

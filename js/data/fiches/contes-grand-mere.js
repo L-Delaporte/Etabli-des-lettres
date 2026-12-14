@@ -48,7 +48,7 @@ LettresBank.fiche('contes-grand-mere', {
     ]
   },
   quiz: [
-    { q: 'Que la petite bergère apprend-elle à filer ?', choix: ['un nuage rose', 'un rayon de soleil', 'une toile d\'araignée', 'des fils d\'or'], ok: 0 },
+    { q: 'Que cherchait Catherine le jour où elle a trouvé le nuage rose ?', choix: ['son agnelle', 'sa chèvre', 'son chien', 'sa vache'], ok: 0 },
     { q: 'Pour qui George Sand a-t-elle écrit ces contes ?', choix: ['ses petites-filles', 'ses élèves', 'le roi', 'ses voisins'], ok: 0 },
     { q: 'Dans quelle région George Sand vivait-elle ?', choix: ['le Berry', 'la Bretagne', 'la Provence', 'l\'Alsace'], ok: 0 }
   ],

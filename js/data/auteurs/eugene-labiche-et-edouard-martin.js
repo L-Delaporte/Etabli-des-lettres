@@ -11,21 +11,11 @@ LettresBank.auteur('eugene-labiche-et-edouard-martin', {
   ],
   complet: false,
   livres: [
-    ['Embrassons-nous, Folleville !', '1850'],
-    ['La Fille bien gardée', '1850'],
-    ['Un chapeau de paille d\'Italie', '1851'],
-    ['Le Misanthrope et l\'Auvergnat', '1852'],
     ['Les Petites Mains', '1859'],
     ['Le Voyage de monsieur Perrichon', '1860', 'perrichon'],
-    ['Les Deux Timides', '1860'],
     ['Les Vivacités du capitaine Tic', '1861'],
     ['La Poudre aux yeux', '1861'],
-    ['La Station Champbaudet', '1862'],
     ['Les 37 Sous de M. Montaudoin', '1862'],
-    ['La Cagnotte', '1864'],
-    ['Moi', '1864'],
-    ['La Grammaire', '1867'],
-    ['Les Trente Millions de Gladiator', '1875'],
-    ['La Cigale chez les fourmis', '1876']
+    ['Moi', '1864']
   ]
 });
