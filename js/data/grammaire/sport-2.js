@@ -202,6 +202,6 @@
     A('g8-spo-407', 4, T, 'Dans « Ma tante est [une passionnée de vélo] », ' + FCT, ATT, [COD, SUJ, CCL], 'Piège : le groupe commence par « une » comme un COD, mais le verbe est « être ». Ma tante = une passionnée.'),
     A('g8-spo-408', 4, T, 'Quelle forme de l\'[attribut] convient : « Mon frère et ma sœur restent … » ?', 'concentrés', ['concentrées', 'concentré', 'concentrée'], 'Piège : un garçon et une fille forment un sujet pluriel au masculin. L\'attribut s\'écrit donc « concentrés ».'),
     A('g8-spo-409', 4, T, 'Dans « Sur les pistes, le moniteur semble [un homme patient] », ' + FCT, ATT, [COD, SUJ, CCL], 'Piège : malgré « un », le verbe est « sembler ». Le moniteur = un homme patient : c\'est un attribut.'),
-    A('g8-spo-410', 4, T, 'Dans « Pendant le stage de ski, Hugo est tombé [malade] », ' + FCT, ATT, [COD, CCM, CCL], 'Piège : « tomber » dit d\'habitude une action, mais ici il veut dire « devenir ». Hugo = malade : c\'est un attribut.')
+    A('g8-spo-410', 4, T, 'Dans « Pendant le stage de ski, Hugo est tombé [amoureux] de la glisse », ' + FCT, ATT, [COD, CCM, CCL], 'Piège : « tomber » dit d\'habitude une action, mais ici il veut dire « devenir ». Hugo = amoureux : c\'est un attribut.')
   ]);
 })();

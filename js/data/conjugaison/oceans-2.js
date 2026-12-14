@@ -134,7 +134,7 @@
     // Palier 3 : saisie, être, avoir et verbes irréguliers
     O('c7-oce-301', 3, T, '', 'être', 'Sois', 'patient, Noé : les baleines vont bientôt remonter à la surface.', 'On parle à Noé : impératif avec « tu ». « Être » est irrégulier : sois, avec un s, comme « que tu sois ».'),
     O('c7-oce-302', 3, T, '', 'avoir', 'Ayez', 'toujours une gourde d\'eau sur le bateau, les amis.', 'On parle à plusieurs amis : impératif avec « vous ». « Avoir » est irrégulier : ayez, sans i après le y.'),
-    O('c7-oce-303', 3, T, '', 'être', 'Soyons', 'très calmes pour ne pas déranger les tortues marines.', '« Calmes » au pluriel et le groupe dont on fait partie : impératif avec « nous ». « Être » fait soyons.'),
+    O('c7-oce-303', 3, T, 'Toi et moi,', 'être', 'soyons', 'très calmes pour ne pas déranger les tortues marines.', '« Toi et moi », c\'est « nous » : impératif avec « nous ». « Être » fait soyons.'),
     O('c7-oce-304', 3, T, '', 'aller', 'Allez', 'voir le phare, les enfants : la vue est magnifique !', 'On parle aux enfants : impératif avec « vous ». « Aller » est irrégulier, mais avec « vous » c\'est allez.'),
     O('c7-oce-305', 3, T, '', 'faire', 'Faites', 'un grand signe au gardien du phare, les enfants !', 'On parle aux enfants : impératif avec « vous ». Piège : « faire » fait faites, et non « faisez ».'),
     O('c7-oce-306', 3, T, '', 'venir', 'Viens', 'vite voir ce gros crabe sous ton rocher, Lou !', 'On parle à Lou (« ton rocher ») : impératif avec « tu ». « Venir » fait viens, avec un s.'),

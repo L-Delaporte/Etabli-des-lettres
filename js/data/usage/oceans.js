@@ -33,7 +33,7 @@
 
     // Palier 3 : saisie, la famille est un peu moins évidente
     M('u1-oce-301', 3, T, 'Quand le jour décline, les chalutiers chargés de poissons regagnent lentement le', 'por…', 'port', 'de pêche.', 'Pense à « portuaire », qui parle du port : on y entend le t. Le mot « port » finit donc par un t muet.'),
-    M('u1-oce-302', 3, T, 'Le poulpe, ami de La Petite Fille de la mer, déroule ses huit', 'bra…', 'bras', 'couverts de ventouses.', 'Pense à la « brasse », la nage où l\'on tend les bras : on y entend le s. « Bras » finit par un s muet.'),
+    M('u1-oce-302', 3, T, 'Le poulpe, ami de la Petite Fille de la mer, déroule ses huit', 'bra…', 'bras', 'couverts de ventouses.', 'Pense à la « brasse », la nage où l\'on tend les bras : on y entend le s. « Bras » finit par un s muet.'),
     M('u1-oce-303', 3, T, 'Ce matin, sur la baie encore endormie, flotte un brouillard', 'épai…', 'épais', 'qui cache les voiliers.', 'Pense au féminin « épaisse » ou à « épaisseur » : on y entend le s. Le mot « épais » finit donc par un s muet.'),
     M('u1-oce-304', 3, T, 'Le plongeur attache une ceinture de', 'plom…', 'plomb', 'autour de sa taille.', 'Pense au « plombier » ou au verbe « plomber » : on y entend le b. Le mot « plomb » finit par un b muet.'),
     M('u1-oce-305', 3, T, 'Repéré par les océanographes, un', 'mon…', 'mont', 'sous-marin se dresse à des milliers de mètres de profondeur.', 'Pense à « montagne » ou au verbe « monter » : on y entend le t. Le mot « mont » finit donc par un t muet.'),

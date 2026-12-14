@@ -53,7 +53,7 @@
     P('c1-cui-407', 4, T, 'Aujourd\'hui, vous', 'faire', 'faites', 'des madeleines toutes dorées.', 'Avec « vous », « faire » est irrégulier au présent : on écrit « vous faites », jamais « vous faisez ».'),
     P('c1-cui-408', 4, T, 'À la fin du repas, vous', 'dire', 'dites', 'toujours merci au chef, et il vous sourit.', '« Il vous sourit », au présent, montre le présent. « Dire » est irrégulier : on écrit « vous dites », jamais « disez ».'),
     P('c1-cui-409', 4, T, 'Le marché couvert, où', 'aller', 'vont', 'flâner mes parents chaque samedi, sent bon les fraises.', 'Le sujet est placé après le verbe : qui va flâner ? « Mes parents » (ils). Au présent, « aller » change de radical : ils vont.'),
-    P('c1-cui-410', 4, T, 'Si tu veux, je', 'pouvoir', 'peux', 't\'aider à rouler les sushis.', '« Si tu veux » indique le présent. Avec « je », « pouvoir » fait « je peux », avec un x à la fin.')
+    P('c1-cui-410', 4, T, 'Si tu veux, je', 'pouvoir', 'peux', 't\'aider maintenant à rouler les sushis.', '« Maintenant » indique le présent. Avec « je », « pouvoir » fait « je peux », avec un x à la fin.')
   ]);
 
   LettresBank.add('conj-2', [

@@ -72,11 +72,11 @@
     // Palier 2 : saisie, toujours sans accord
     H('a6-his-201', 2, T, 'Les jardiniers de Le Nôtre ont', 'arroser', 'arrosé', 'les orangers du château de Versailles.', 'Ils ont arrosé quoi ? « les orangers », placés après : avec « avoir », pas d\'accord avec le sujet ni avec eux.'),
     H('a6-his-202', 2, T, 'Les bâtisseurs de la cathédrale ont', 'placer', 'placé', 'les vitraux dans les hautes fenêtres.', 'Ils ont placé quoi ? « les vitraux », placés après le verbe : avec « avoir », le participe reste « placé ».'),
-    H('a6-his-203', 2, T, 'Pendant le banquet, les Gaulois ont', 'manger', 'mangé', 'du porc rôti et des galettes.', 'Ils ont mangé quoi ? « du porc et des galettes », placés après : avec « avoir », le participe ne s\'accorde pas.'),
+    H('a6-his-203', 2, T, 'Pendant le banquet, les Gaulois ont', 'manger', 'mangé', 'du porc rôti et des galettes.', 'Ils ont mangé quoi ? « du porc rôti et des galettes », placés après : avec « avoir », le participe ne s\'accorde pas.'),
     H('a6-his-204', 2, T, 'L\'ingénieur Gustave Eiffel a', 'aider', 'aidé', 'le sculpteur Bartholdi à construire la statue de la Liberté.', 'Il a aidé qui ? « le sculpteur Bartholdi », placé après le verbe : avec « avoir », le participe ne s\'accorde pas.'),
     H('a6-his-205', 2, T, 'Il y a plus de deux mille ans, les Chinois ont', 'inventer', 'inventé', 'le papier.', 'Ils ont inventé quoi ? « le papier », placé après le verbe : avec « avoir », le participe reste « inventé ».'),
     H('a6-his-206', 2, T, 'À la cour de Louis XIV, la reine a', 'boire', 'bu', 'du chocolat chaud venu d\'Espagne.', 'Il n\'y a pas de réponse à « quoi ? » placée avant : avec « avoir », le participe de « boire » reste « bu ».'),
-    H('a6-his-207', 2, T, 'Dans leurs bibliothèques, les moines ont', 'protéger', 'protégé', 'les livres anciens et les manuscrits.', 'Ils ont protégé quoi ? « les livres et les manuscrits », placés après : avec « avoir », pas d\'accord.'),
+    H('a6-his-207', 2, T, 'Dans leurs bibliothèques, les moines ont', 'protéger', 'protégé', 'les livres anciens et les manuscrits.', 'Ils ont protégé quoi ? « les livres anciens et les manuscrits », placés après : avec « avoir », pas d\'accord.'),
     H('a6-his-208', 2, T, 'Pour la cour du roi, Molière a', 'créer', 'créé', 'de nombreuses comédies.', 'Il a créé quoi ? « de nombreuses comédies », placées après le verbe : avec « avoir », le participe reste « créé », avec deux é.'),
     H('a6-his-209', 2, T, 'Dans l\'Antiquité, les athlètes grecs ont', 'courir', 'couru', 'dans le stade d\'Olympie.', 'Il n\'y a pas de réponse à « quoi ? », et avec « avoir » on n\'accorde jamais avec le sujet : on écrit « couru ».'),
     H('a6-his-210', 2, T, 'Pierre et Marie Curie ont', 'avoir', 'eu', 'deux filles, Irène et Ève.', 'Ils ont eu quoi ? « deux filles », placées après le verbe : avec « avoir », le participe reste « eu ».'),
@@ -194,7 +194,7 @@
     N('a8-his-310', 3, T, 'Le jeu de piste du château propose', '99', 'quatre-vingt-dix-neuf', 'énigmes sur la vie au Moyen Âge.', '« Vingt » est suivi de « dix-neuf » : il ne termine pas le nombre, donc pas de s. Tout est relié par des traits d\'union.'),
 
     // Palier 4 : saisie, pièges (vingt et cent devant mille, et un, grands nombres)
-    N('a8-his-401', 4, T, 'Le grand vitrail de l\'église est fait de', '1 461', 'mille quatre cent soixante et un', 'morceaux de verre.', '« Mille » reste invariable, « cent » est suivi d\'un nombre, et l\'on écrit « soixante et un » avec « et ».'),
+    N('a8-his-401', 4, T, 'Le grand vitrail de l\'église est fait de', '1 461', 'mille quatre cent soixante et un', 'morceaux de verre.', '« Mille » reste invariable, « cent » est suivi d\'un nombre, et l\'on écrit « soixante et un » avec « et ».', { variants: ['quatorze cent soixante et un', 'quatorze-cent-soixante-et-un'] }),
     N('a8-his-402', 4, T, 'Le vieux dictionnaire de l\'école compte', '15 693', 'quinze mille six cent quatre-vingt-treize', 'mots.', '« Cent » et « vingt » sont suivis d\'autres nombres : aucun des deux ne prend de s. « Mille » reste invariable.'),
     N('a8-his-403', 4, T, 'Le nouveau jeu sur les grands explorateurs compte déjà', '80 000', 'quatre-vingt mille', 'joueurs.', 'Piège : devant « mille », « vingt » ne termine pas le nombre. Il ne prend donc pas de s, quatre-vingt mille.'),
     N('a8-his-404', 4, T, 'Chaque été, ce château de la Loire accueille', '200 000', 'deux cent mille', 'visiteurs venus admirer ses jardins.', 'Piège : devant « mille », « cent » ne termine pas le nombre. Il ne prend donc pas de s, deux cent mille.'),
@@ -203,6 +203,6 @@
     N('a8-his-407', 4, T, 'Sur le chantier de la cathédrale travaillent environ', '1 050', 'mille cinquante', 'ouvriers.', 'On n\'écrit pas « un » devant « mille », qui ne prend jamais de s, et « cinquante » ne change pas.'),
     N('a8-his-408', 4, T, 'Ouvre ton livre d\'histoire à la page', '200', 'deux cent', ': elle raconte l\'invention de l\'imprimerie.', 'Piège : « la page deux cent », c\'est la deux-centième page. Le nombre donne un rang : « cent » ne prend pas de s.'),
     N('a8-his-409', 4, T, 'Le chapitre', '80', 'quatre-vingt', 'de notre recueil raconte le voyage de Marco Polo.', 'Piège : « le chapitre quatre-vingt », c\'est le quatre-vingtième. Le nombre donne un rang : « vingt » ne prend pas de s.'),
-    N('a8-his-410', 4, T, 'La construction de la cathédrale d\'Amiens commence en l\'an', '1 220', 'mille deux cent vingt', '.', 'Dans une date, « mille » reste invariable. « Cent » est suivi de « vingt », et « vingt » n\'est pas multiplié : aucun s.')
+    N('a8-his-410', 4, T, 'La construction de la cathédrale d\'Amiens commence en l\'an', '1 220', 'mille deux cent vingt', '.', 'Dans une date, « mille » reste invariable. « Cent » est suivi de « vingt », et « vingt » n\'est pas multiplié : aucun s.', { variants: ['douze cent vingt', 'douze-cent-vingt', 'mil deux cent vingt'] })
   ]);
 })();

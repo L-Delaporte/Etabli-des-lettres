@@ -150,7 +150,7 @@
     L('h4-myt-107', 1, T, 'Ulysse accoste', 'là', 'où vivent les Phéaciens.'),
     L('h4-myt-108', 1, T, 'Regarde', 'là', '-haut : c\'est Pégase qui vole !'),
     L('h4-myt-109', 1, T, 'Le Graal se trouve-t-il', 'là', ', dans ce château ?'),
-    L('h4-myt-110', 1, T, 'Après sa longue marche, le héros est', 'las', '.'),
+    L('h4-myt-110', 1, T, 'Après sa longue marche, le héros est si', 'las', 'qu\'il s\'endort aussitôt.'),
     // Palier 2 : la / l'a / là (saisie)
     L('h4-myt-201', 2, T, 'La lampe magique ? Aladdin', 'la', 'frotte et un génie apparaît.'),
     L('h4-myt-202', 2, T, 'Le casque d\'invisibilité ? Persée', 'l\'a', 'reçu pour sa mission.'),

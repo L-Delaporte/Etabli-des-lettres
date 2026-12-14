@@ -28,7 +28,7 @@
     P('a1-voy-206', 2, T, 'Dans les jardins de Vienne, des parents poussent des', 'landau', 'landaus', 'sous les arbres.', 'Après « des », le nom est au pluriel ; « landau » fait exception aux noms en -au et prend un s.'),
     P('a1-voy-207', 2, T, 'Sur sa route, Bashō visite de nombreux', 'lieu', 'lieux', 'sacrés du nord du Japon.', 'Après « de nombreux », le nom est au pluriel ; les noms en -eu prennent un x : des lieux.'),
     P('a1-voy-208', 2, T, 'Les', 'tableau', 'tableaux', 'du musée du Louvre attirent des visiteurs du monde entier.', 'Après « les », le nom est au pluriel ; les noms en -eau prennent un x : des tableaux.'),
-    P('a1-voy-209', 2, T, 'Dans la baie d\'Halong, au Vietnam, de nombreuses', 'jonque', 'jonques', 'aux voiles rouges glissent entre les rochers.', 'Après « de nombreuses », il y a plusieurs jonques :le nom est au pluriel et prend un s.'),
+    P('a1-voy-209', 2, T, 'Dans la baie d\'Halong, au Vietnam, de nombreuses', 'jonque', 'jonques', 'aux voiles rouges glissent entre les rochers.', 'Après « de nombreuses », il y a plusieurs jonques : le nom est au pluriel et prend un s.'),
     P('a1-voy-210', 2, T, 'Dans le désert de Gobi, en Mongolie, des', 'chameau', 'chameaux', 'portent les bagages des voyageurs.', 'Après « des », le nom est au pluriel ; les noms en -eau prennent un x : des chameaux.'),
 
     // Palier 3 : saisie, -al, -ail, -ou, noms invariables

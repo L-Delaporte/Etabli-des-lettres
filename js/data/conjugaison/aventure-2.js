@@ -19,7 +19,7 @@
     C('c5-ave-109', 1, T, 'L\'été dernier, mon oncle a', 'explorer', 'exploré', 'une grotte pleine de stalactites.', '« L\'été dernier » et « a » forment le passé composé. Pour un verbe en -er, le participe finit par -é : exploré.', ['explorer', 'explorait', 'explorez']),
     C('c5-ave-110', 1, T, 'Ce soir-là, nous avons', 'bâtir', 'bâti', 'une cabane près du campement.', 'Après « nous avons », c\'est le participe passé. « Bâtir » fait comme « finir » : au féminin « bâtie », donc bâti.', ['bâtis', 'bâtit', 'bâtir']),
     // Palier 2 : saisie, participes en -é, -i et -u
-    C('c5-ave-201', 2, T, 'Dans Le Robinson suisse, la mère a', 'apercevoir', 'aperçu', 'un arbre géant pour la maison.', 'Après « a », le participe passé. « Apercevoir » donne un participe en -u, avec une cédille sous le c : aperçu.'),
+    C('c5-ave-201', 2, T, 'Dans Le Robinson suisse, la famille a', 'apercevoir', 'aperçu', 'un arbre géant pour la maison.', 'Après « a », le participe passé. « Apercevoir » donne un participe en -u, avec une cédille sous le c : aperçu.'),
     C('c5-ave-202', 2, T, 'Ce matin, nous avons', 'boire', 'bu', 'l\'eau claire d\'une source de montagne.', '« Ce matin » et « avons » forment le passé composé. Le participe passé de « boire » est très court : bu.'),
     C('c5-ave-203', 2, T, 'Pendant l\'expédition, tu as', 'lire', 'lu', 'le carnet de bord du capitaine.', 'Après l\'auxiliaire « as », on écrit le participe passé. Celui de « lire » finit par -u : lu.'),
     C('c5-ave-204', 2, T, 'Hier soir, les campeurs ont', 'entendre', 'entendu', 'le chant des grenouilles près du lac.', '« Hier soir » et « ont » annoncent le passé composé. Les verbes en -dre comme « entendre » font -u : entendu.'),
@@ -127,7 +127,7 @@
     O('c7-ave-301', 3, T, '', 'être', 'Sois', 'patient, Théo : le guide arrive bientôt avec les cartes.', 'On parle à Théo : impératif avec « tu ». « Être » est irrégulier : sois, avec un s.'),
     O('c7-ave-302', 3, T, '', 'avoir', 'Ayez', 'toujours une boussole dans votre sac, les randonneurs.', 'On parle aux randonneurs (« votre sac ») : impératif avec « vous ». « Avoir » est irrégulier : ayez.'),
     O('c7-ave-303', 3, T, '', 'faire', 'Faites', 'attention aux racines sur le sentier, les enfants.', 'On parle aux enfants : impératif avec « vous ». « Faire » est irrégulier : faites, comme « vous faites ».'),
-    O('c7-ave-304', 3, T, '', 'aller', 'Va', 'chercher du bois sec pour le feu de camp, Romane.', 'On parle à Romane : impératif avec « tu ». « Aller » se conjugue comme un verbe en -er : va, sans s.'),
+    O('c7-ave-304', 3, T, '', 'aller', 'Va', 'chercher du bois sec pour le feu de camp, Romane.', 'On parle à Romane : impératif avec « tu ». « Aller » est irrégulier, mais à l\'impératif il fait comme les verbes en -er : va, sans s.'),
     O('c7-ave-305', 3, T, '', 'être', 'Soyons', 'prudents et traversons la rivière un par un.', '« Traversons » montre qu\'on parle à nous. « Être » avec « nous » est irrégulier : soyons, avec un y.'),
     O('c7-ave-306', 3, T, '', 'avoir', 'Aie', 'confiance, Jade : ce pont de cordes est très solide.', 'On parle à Jade : impératif avec « tu ». « Avoir » est irrégulier : aie, sans s.'),
     O('c7-ave-307', 3, T, '', 'dire', 'Dis', 'à ton frère de nous rejoindre au campement, Élias.', 'On parle à Élias (« ton frère ») : impératif avec « tu ». « Dire » garde son s : dis.'),

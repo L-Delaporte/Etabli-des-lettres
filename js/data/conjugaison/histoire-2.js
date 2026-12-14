@@ -143,7 +143,7 @@
     O('c7-his-406', 4, T, '', 'vouloir', 'Veuillez', 'entrer dans la galerie des Glaces, chers visiteurs.', 'On parle poliment aux visiteurs : impératif avec « vous ». « Vouloir » est irrégulier : veuillez.'),
     O('c7-his-407', 4, T, '', 'nettoyer', 'Nettoie', 'bien tes pinceaux, Lou, avant de peindre ton enluminure.', 'On parle à Lou : impératif avec « tu ». Le y devient i devant le e muet, et pas de s : nettoie.'),
     O('c7-his-408', 4, T, '', 'rappeler', 'Rappelle', 'à Jules que Louis Braille avait quinze ans quand il a inventé son alphabet.', 'On parle à une seule personne : impératif avec « tu ». « Rappeler » double son l devant le e muet : rappelle.'),
-    O('c7-his-409', 4, T, '', 'savoir', 'Sache', 'que les Chinois tissaient déjà la soie il y a des milliers d\'années.', 'On s\'adresse à « tu » : impératif singulier. « Savoir » est irrégulier, sans s : sache, sachons, sachez.'),
+    O('c7-his-409', 4, T, '', 'savoir', 'Sache', ', Théo, que les Chinois tissaient déjà la soie il y a des milliers d\'années.', 'On parle à Théo : impératif avec « tu ». « Savoir » est irrégulier, sans s : sache, sachons, sachez.'),
     O('c7-his-410', 4, T, '', 'être', 'Soyez', 'curieux comme Léonard de Vinci, les enfants, et posez des questions !', 'On parle aux enfants (« posez ») : impératif avec « vous ». « Être » est irrégulier : soyez.')
   ]);
 

@@ -151,7 +151,7 @@
     F('c3-ani-405', 4, T, 'Bientôt, le nid des mésanges', 'abriter', 'abritera', 'une nichée d\'oisillons, qui s\'envoleront en juin.', '« Bientôt » et « s\'envoleront » annoncent le futur. Le sujet est « le nid », au singulier : on écrit -ra, il abritera.'),
     F('c3-ani-406', 4, T, 'Demain, quand vous serez à la ferme, nous vous', 'montrer', 'montrerons', 'les terriers des lapins de garenne.', '« Quand vous serez à la ferme » annonce le futur. Le sujet est « nous » ; « vous » est le complément : nous montrerons.'),
     F('c3-ani-407', 4, T, 'Quand vous rentrerez demain, vous nous', 'raconter', 'raconterez', 'votre safari en Afrique.', '« Quand vous rentrerez » annonce le futur. Le sujet est « vous » ; « nous » est le complément : vous raconterez.'),
-    F('c3-ani-408', 4, T, 'Dans dix ans, les petites tortues de ma grand-mère', 'être', 'seront', 'encore là, toujours aussi lentes.', '« Dans dix ans » annonce le futur. Le sujet est « les tortues » (elles) : être change de radical, elles seront.'),
+    F('c3-ani-408', 4, T, 'Dans dix ans, les petites tortues de ma grand-mère', 'être', 'seront', 'encore là, toujours aussi lentes.', '« Dans dix ans » annonce le futur. Le sujet est « les petites tortues » (elles) : être change de radical, elles seront.'),
     F('c3-ani-409', 4, T, 'Demain, pendant la balade, je', 'dessiner', 'dessinerai', 'les empreintes du cerf, et je les montrerai à papa.', '« Demain » et « je les montrerai » rendent le futur certain : avec « je », -rai sans s. « Je dessinerais » serait le conditionnel.'),
     F('c3-ani-410', 4, T, 'Quand nous arriverons au parc, vous', 'pouvoir', 'pourrez', 'nourrir les chèvres naines.', '« Quand nous arriverons » annonce le futur. Le sujet est « vous », pas « nous » : vous pourrez, avec deux r.')
   ]);
@@ -182,7 +182,7 @@
     E('c4-ani-210', 2, T, 'Tu as', 'photographier', 'photographié', 'un martin-pêcheur au bord de la rivière.', 'Après « as », l\'auxiliaire « avoir », on écrit le participe passé : on dirait « tu as vendu », donc -é.'),
 
     // Palier 3 : saisie, -er, -é ou -ez
-    E('c4-ani-301', 3, T, 'Le soir venu, le chien et vous', 'rentrer', 'rentrez', 'les moutons à la bergerie.', '« Le chien et vous », c\'est « vous » : au présent, on dirait « vous prenez », donc -ez, vous rentrez.'),
+    E('c4-ani-301', 3, T, 'En ce moment, le chien et vous', 'rentrer', 'rentrez', 'les moutons à la bergerie.', '« Le chien et vous », c\'est « vous » ; « en ce moment » montre le présent : on dirait « vous prenez », donc -ez, vous rentrez.'),
     E('c4-ani-302', 3, T, 'Après le passage du renard, le fermier a soigneusement', 'réparer', 'réparé', 'la clôture du poulailler.', '« Soigneusement » sépare l\'auxiliaire « a » du verbe : on dirait « a soigneusement vendu », donc -é.'),
     E('c4-ani-303', 3, T, 'Pour garder les perruches en bonne santé, il faudra chaque matin', 'changer', 'changer', 'l\'eau de leur abreuvoir.', '« Chaque matin » s\'intercale, mais « il faudra » commande le verbe : on dirait « il faudra chaque matin vendre », donc -er.'),
     E('c4-ani-304', 3, T, 'Assis sans bruit sous le vieux chêne, vous', 'écouter', 'écoutez', 'le rossignol qui chante dans la haie.', 'Le sujet est « vous » et « qui chante » est au présent : on dirait « vous prenez », la terminaison est -ez.'),
@@ -194,7 +194,7 @@
     E('c4-ani-310', 3, T, 'Pour les orangs-outans, qui aiment se balancer, la soigneuse a', 'installer', 'installé', 'un grand hamac de cordes.', 'Malgré l\'infinitif « se balancer » plus tôt, ce verbe suit l\'auxiliaire « a » : on dirait « a vendu », donc -é.'),
 
     // Palier 4 : saisie, les quatre formes, avec des pièges
-    E('c4-ani-401', 4, T, 'Autrefois, chaque soir, le vieux berger nous', 'raconter', 'racontait', 'des légendes de la montagne.', '« Nous » n\'est pas le sujet, c\'est « le berger » : habitude passée, on dirait « il nous vendait », donc -ait.'),
+    E('c4-ani-401', 4, T, 'Autrefois, chaque soir, le vieux berger nous', 'raconter', 'racontait', 'des légendes de la montagne.', '« Nous » n\'est pas le sujet, c\'est « le vieux berger » (il) : habitude passée, imparfait, donc -ait.'),
     E('c4-ani-402', 4, T, 'Vous allez', 'adorer', 'adorer', 'les bébés pandas du zoo !', 'Le verbe conjugué est « allez » ; le second reste à l\'infinitif : on dirait « vous allez vendre », donc -er.'),
     E('c4-ani-403', 4, T, 'Pour ne pas réveiller les faons, les promeneurs ont dû', 'contourner', 'contourner', 'les hautes herbes du pré.', 'Piège : après « ont », le participe est « dû » ; le verbe suivant reste à l\'infinitif : on dirait « ont dû vendre », donc -er.'),
     E('c4-ani-404', 4, T, 'Le soigneur se lève très tôt pour bien', 'préparer', 'préparer', 'le repas des éléphants.', 'La préposition « pour » est un peu plus loin, mais elle commande le verbe : on dirait « pour bien vendre », donc -er.'),

@@ -171,7 +171,7 @@
 
     // Palier 2 : saisie, nombres courants avec vingt, cent et mille
     N('a8-esp-201', 2, T, 'Les astronautes restent environ', '180', 'cent quatre-vingts', 'jours dans la station.', '« Vingt » est multiplié par quatre et termine le nombre : il prend un s. « Cent », seul, n\'en prend pas.'),
-    N('a8-esp-202', 2, T, 'Les premiers pas sur la Lune ont lieu en', '1969', 'mille neuf cent soixante-neuf', '.', '« Mille » ne change jamais, et « cent » est suivi de « soixante-neuf » : pas de s, mille neuf cent soixante-neuf.'),
+    N('a8-esp-202', 2, T, 'Les premiers pas sur la Lune ont lieu en', '1969', 'mille neuf cent soixante-neuf', '.', '« Mille » ne change jamais, et « cent » est suivi de « soixante-neuf » : pas de s, mille neuf cent soixante-neuf.', { variants: ['dix-neuf cent soixante-neuf', 'dix-neuf-cent-soixante-neuf', 'mil neuf cent soixante-neuf', 'mil-neuf-cent-soixante-neuf'] }),
     N('a8-esp-203', 2, T, 'La Lune met environ', '27', 'vingt-sept', 'jours pour faire le tour de la Terre.', 'Entre les nombres plus petits que cent, on met un trait d\'union : vingt-sept, sans s à « vingt ».'),
     N('a8-esp-204', 2, T, 'Saturne a des centaines de lunes ; sur notre affiche, nous en avons dessiné', '250', 'deux cent cinquante', '.', '« Cent » est multiplié par deux, mais il est suivi de « cinquante » : il ne prend pas de s.'),
     N('a8-esp-205', 2, T, 'Mon livre sur les planètes a', '300', 'trois cents', 'pages et beaucoup de photos.', '« Cent » est multiplié par trois et termine le nombre : il prend un s, trois cents.'),
@@ -184,13 +184,13 @@
     // Palier 3 : saisie, nombres plus longs
     N('a8-esp-301', 3, T, 'Les missions Apollo rapportent', '382', 'trois cent quatre-vingt-deux', 'kilogrammes de roches lunaires.', '« Cent » est suivi d\'autres nombres, et « vingt » est suivi de « deux » : aucun des deux ne prend de s.'),
     N('a8-esp-302', 3, T, 'La lumière voyage à près de', '300 000', 'trois cent mille', 'kilomètres par seconde.', '« Cent » est suivi de « mille » : il ne termine pas le nombre et ne prend pas de s. « Mille » reste invariable.'),
-    N('a8-esp-303', 3, T, 'Le premier satellite, Spoutnik, part dans l\'espace en', '1957', 'mille neuf cent cinquante-sept', '.', '« Mille » ne change jamais, et « cent » est suivi de « cinquante-sept » : il ne prend pas de s.'),
+    N('a8-esp-303', 3, T, 'Le premier satellite, Spoutnik, part dans l\'espace en', '1957', 'mille neuf cent cinquante-sept', '.', '« Mille » ne change jamais, et « cent » est suivi de « cinquante-sept » : il ne prend pas de s.', { variants: ['dix-neuf cent cinquante-sept', 'dix-neuf-cent-cinquante-sept', 'mil neuf cent cinquante-sept', 'mil-neuf-cent-cinquante-sept'] }),
     N('a8-esp-304', 3, T, 'La station spatiale vole à environ', '28 000', 'vingt-huit mille', 'kilomètres à l\'heure.', 'Un trait d\'union relie « vingt » et « huit », et « mille » ne prend jamais de s : vingt-huit mille.'),
     N('a8-esp-305', 3, T, 'Une année sur Mars dure', '687', 'six cent quatre-vingt-sept', 'jours terrestres.', '« Cent » et « vingt » sont tous deux suivis d\'un autre nombre : ni l\'un ni l\'autre ne prend de s.'),
     N('a8-esp-306', 3, T, 'Sur sa carte du ciel, Emma a noté', '280', 'deux cent quatre-vingts', 'étoiles.', '« Cent » est suivi d\'un nombre : pas de s. « Vingt », multiplié par quatre, termine le nombre : il prend un s.'),
-    N('a8-esp-307', 3, T, 'Un jour sur Vénus dure', '243', 'deux cent quarante-trois', 'jours terrestres.', '« Cent » est suivi de « quarante-trois » : pas de s. Un trait d\'union relie « quarante » et « trois ».'),
+    N('a8-esp-307', 3, T, 'Vénus met', '243', 'deux cent quarante-trois', 'jours terrestres pour faire un tour sur elle-même.', '« Cent » est suivi de « quarante-trois » : pas de s. Un trait d\'union relie « quarante » et « trois ».'),
     N('a8-esp-308', 3, T, 'Le diamètre de la Lune mesure environ', '3 500', 'trois mille cinq cents', 'kilomètres.', '« Mille » ne prend jamais de s. « Cent », multiplié par cinq, termine le nombre : il prend un s.'),
-    N('a8-esp-309', 3, T, 'L\'astronome Clyde Tombaugh découvre Pluton en', '1930', 'mille neuf cent trente', '.', '« Mille » reste invariable, et « cent » est suivi de « trente » : il ne prend pas de s.'),
+    N('a8-esp-309', 3, T, 'L\'astronome Clyde Tombaugh découvre Pluton en', '1930', 'mille neuf cent trente', '.', '« Mille » reste invariable, et « cent » est suivi de « trente » : il ne prend pas de s.', { variants: ['dix-neuf cent trente', 'dix-neuf-cent-trente', 'mil neuf cent trente', 'mil-neuf-cent-trente'] }),
     N('a8-esp-310', 3, T, 'La fusée transporte', '1 200', 'mille deux cents', 'litres d\'eau pour la station.', 'On n\'écrit pas « un » devant « mille ». « Cent », multiplié par deux, termine le nombre : deux cents.', { variants: ['douze cents', 'douze-cents'] }),
 
     // Palier 4 : saisie, pièges (vingt et cent devant mille, et un, soixante et onze)
@@ -203,6 +203,6 @@
     N('a8-esp-407', 4, T, 'Cette étoile se trouve à', '71', 'soixante et onze', 'années-lumière de nous.', 'Comme « vingt et un », on écrit « soixante et onze » avec « et », sans trait d\'union. Depuis 1990, on peut aussi écrire soixante-et-onze.'),
     N('a8-esp-408', 4, T, 'Les ingénieurs vérifient', '21 600', 'vingt et un mille six cents', 'pièces de la sonde.', '« Vingt et un » s\'écrit avec « et », « mille » ne prend jamais de s, et « cent », multiplié par six et à la fin, prend un s.'),
     N('a8-esp-409', 4, T, 'Le vieux télescope de l\'observatoire fête cette année ses', '91', 'quatre-vingt-onze', 'ans.', 'Piège : on dit « soixante et onze », mais « quatre-vingt-onze », sans « et ». « Vingt » est suivi de « onze » : pas de s.'),
-    N('a8-esp-410', 4, T, 'Le télescope spatial Hubble part en orbite en', '1990', 'mille neuf cent quatre-vingt-dix', '.', '« Cent » et « vingt » sont suivis d\'autres nombres : aucun des deux ne prend de s. « Mille » reste invariable.')
+    N('a8-esp-410', 4, T, 'Le télescope spatial Hubble part en orbite en', '1990', 'mille neuf cent quatre-vingt-dix', '.', '« Cent » et « vingt » sont suivis d\'autres nombres : aucun des deux ne prend de s. « Mille » reste invariable.', { variants: ['dix-neuf cent quatre-vingt-dix', 'dix-neuf-cent-quatre-vingt-dix', 'mil neuf cent quatre-vingt-dix', 'mil-neuf-cent-quatre-vingt-dix'] })
   ]);
 })();

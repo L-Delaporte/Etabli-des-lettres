@@ -56,6 +56,7 @@ n++; assert.ok(d.some(s => s.op === 'add' && s.s.includes('p')), 'le p manquant 
 {
   const R = w => C.rectif1990(w);
   const eq = (a, b) => { n++; assert.strictEqual(R(a), b, `rectif1990(${a})`); };
+  eq('boîtes', 'boites'); eq('croûtes', 'croutes'); eq('fîtes', null); eq('connûtes', null);
   eq('îles', 'iles'); eq('goûte', 'goute'); eq('connaît', 'connait'); eq('Fraîches', 'Fraiches'); eq('oignons', 'ognons');
   eq('mûr', null); eq('sûr', null); eq('dû', null); eq('jeûne', null); eq('forêt', null); eq('chats', null);
   // 1990 : l'accent ne reste qu'au masculin singulier de mûr et sûr ; croître et le subjonctif le gardent

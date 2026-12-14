@@ -61,7 +61,7 @@
     M('a9-voy-405', 4, T, 'Ces cartes postales sont superbes : je les garde', 'tout', 'toutes', 'dans mon carnet.', 'Ici, « toutes » remplace « ces cartes postales », féminin pluriel : il prend la marque du féminin pluriel.'),
     M('a9-voy-406', 4, T, 'Les habitants', 'même', 'mêmes', 'de Venise se perdent parfois dans ses ruelles.', 'Placé juste après le nom, « même » veut dire « eux-mêmes » : il s\'accorde avec « les habitants », mêmes.'),
     M('a9-voy-407', 4, T, 'Le car traverse des villages', 'tout', 'tout', 'petits et très colorés.', 'Devant l\'adjectif « petits », « tout » veut dire « très » : devant un masculin, il ne change pas, même au pluriel.'),
-    M('a9-voy-408', 4, T, 'Ton sac à dos ressemble au mien : nous avons acheté les', 'même', 'mêmes', 'à Lyon.', '« Les mêmes » remplace « les sacs à dos », au pluriel : « même » veut dire « pareils » et prend un s.'),
+    M('a9-voy-408', 4, T, 'Ton sac à dos ressemble au mien : nous avons acheté les', 'même', 'mêmes', 'à Lyon.', '« Les mêmes » remplace ton sac à dos et le mien, au pluriel : « même » veut dire « pareils » et prend un s.'),
     M('a9-voy-409', 4, T, '', 'tout', 'Tout', 'le long de la côte bretonne, on aperçoit des phares.', 'Devant « le long », nom masculin singulier, « tout » veut dire « sur toute la longueur » et reste « tout ».'),
     M('a9-voy-410', 4, T, 'Vue du sommet, la ville paraît', 'tout', 'tout', 'autre : minuscule et silencieuse.', '« Tout autre » veut dire « complètement différente » : « tout » porte sur l\'adjectif « autre », voyelle, et ne change pas.')
   ]);

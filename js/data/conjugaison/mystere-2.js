@@ -94,7 +94,7 @@
     D('c6-mys-310', 3, T, 'Si on entendait le signal, nous', 'courir', 'courrions', 'jusqu\'à la cabane secrète.', '« Si on entendait » est à l\'imparfait : conditionnel. « Courir » prend deux r : nous courrions.'),
 
     // Palier 4 : saisie, je + -rai (futur certain) ou -rais (si + imparfait)
-    D('c6-mys-401', 4, T, 'C\'est promis : si tu me prêtes ta lampe, demain j\'', 'éclairer', 'éclairerai', 'le fond de la cave.', 'Piège : « si » n\'appelle pas toujours le conditionnel. « Tu prêtes » est au présent : la suite est au futur, j\'éclairerai.'),
+    D('c6-mys-401', 4, T, 'C\'est promis : si tu me prêtes ta lampe, demain j\'', 'éclairer', 'éclairerai', 'le fond de la cave.', 'Piège : « si » n\'appelle pas toujours le conditionnel. « Tu me prêtes » est au présent : la suite est au futur, j\'éclairerai.'),
     D('c6-mys-402', 4, T, 'Je te le', 'rapporter', 'rapporterais', 'aussitôt si je retrouvais ton bracelet perdu.', 'La condition vient après le verbe : « si je retrouvais » est à l\'imparfait, donc conditionnel. Avec « je » : -rais.'),
     D('c6-mys-403', 4, T, 'Quand nous aurons le code, j\'', 'ouvrir', 'ouvrirai', 'le coffre devant toute la classe.', '« Quand nous aurons » est au futur : c\'est prévu. Futur avec « je » : -rai, sans s, j\'ouvrirai.'),
     D('c6-mys-404', 4, T, 'Au cas où j\'', 'oublier', 'oublierais', 'le code, je l\'ai noté au dos de mon carnet.', 'Pas de « si » ici, mais « au cas où » est toujours suivi du conditionnel. Avec « je » : oublier + -ais, j\'oublierais.'),
@@ -123,7 +123,7 @@
     O('c7-mys-201', 2, T, '', 'prendre', 'Prends', 'ta lampe de poche, Jules, on part en jeu de piste.', 'On parle à Jules : impératif avec « tu ». « Prendre » n\'est pas un verbe en -er : il garde son s, prends.'),
     O('c7-mys-202', 2, T, '', 'choisir', 'Choisis', 'une clé, Maëlle : une seule ouvre le coffre.', 'On parle à Maëlle : impératif avec « tu ». « Choisir » est comme « finir » : il garde son s, choisis.'),
     O('c7-mys-203', 2, T, 'Les enfants,', 'suivre', 'suivez', 'les flèches de craie jusqu\'au trésor.', 'On parle aux enfants : impératif avec « vous ». « Suivre » donne suivez, avec la terminaison -ez.'),
-    O('c7-mys-204', 2, T, '', 'réfléchir', 'Réfléchissons', 'ensemble à cette devinette du club.', '« Ensemble » : impératif avec « nous ». « Réfléchir » est comme « finir » : réfléchissons, avec -issons.'),
+    O('c7-mys-204', 2, T, 'Toi et moi,', 'réfléchir', 'réfléchissons', 'ensemble à cette devinette du club.', '« Toi et moi » veut dire « nous » : impératif avec « nous ». « Réfléchir » est comme « finir » : réfléchissons, avec -issons.'),
     O('c7-mys-205', 2, T, '', 'lire', 'Lis', 'la lettre à voix haute, Elsa, nous t\'écoutons.', 'On parle à Elsa : impératif avec « tu ». « Lire » n\'est pas en -er : il garde son s, lis.'),
     O('c7-mys-206', 2, T, 'Monsieur l\'inspecteur,', 'attendre', 'attendez', 'un instant : j\'ai trouvé un nouvel indice !', 'On s\'adresse poliment à l\'inspecteur : impératif avec « vous ». « Attendre » donne attendez, en -ez.'),
     O('c7-mys-207', 2, T, '', 'dessiner', 'Dessine', 'le plan du jardin sur ton carnet, Yanis.', 'On parle à Yanis (« ton carnet ») : impératif avec « tu ». Verbe en -er : pas de s, dessine.'),
@@ -133,7 +133,7 @@
 
     // Palier 3 : saisie, être, avoir et verbes irréguliers
     O('c7-mys-301', 3, T, '', 'être', 'Sois', 'patient, Arthur : la solution va venir.', 'On parle à Arthur : impératif avec « tu ». « Être » est irrégulier : sois, soyons, soyez.'),
-    O('c7-mys-302', 3, T, '', 'avoir', 'Ayez', 'confiance, les enquêteurs : nous touchons au but !', 'On parle aux enquêteurs : impératif avec « vous ». « Avoir » est irrégulier : aie, ayons, ayez, sans i.'),
+    O('c7-mys-302', 3, T, '', 'avoir', 'Ayez', 'confiance, les enquêteurs : nous touchons au but !', 'On parle aux enquêteurs : impératif avec « vous ». « Avoir » est irrégulier : aie, ayons, ayez, sans i après le y.'),
     O('c7-mys-303', 3, T, '', 'tenir', 'Tiens', 'bien la lanterne, Lola, pendant que je lis la carte.', 'On parle à Lola : impératif avec « tu ». « Tenir » n\'est pas en -er : il garde son s, tiens.'),
     O('c7-mys-304', 3, T, '', 'faire', 'Faites', 'silence, les amis : on écoute le message enregistré.', 'On parle aux amis : impératif avec « vous ». « Faire » est irrégulier : faites, comme « vous faites ».'),
     O('c7-mys-305', 3, T, '', 'venir', 'Viens', 'voir, Hugo : la clé était dans la poche du manteau !', 'On parle à Hugo : impératif avec « tu ». « Venir » n\'est pas en -er : il garde son s, viens.'),

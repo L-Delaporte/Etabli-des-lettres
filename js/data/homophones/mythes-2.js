@@ -27,12 +27,12 @@
     CE('h5-myt-205', 2, T, 'Au terme de sa longue vie, le phénix', 's\'est', 'envolé dans un éclat de lumière dorée.', 'C\'est le verbe « s\'envoler » : on dirait « je me suis envolé ». On écrit donc « s\'est ».'),
     CE('h5-myt-206', 2, T, 'Grâce à ses sandales ailées, Persée', 's\'est', 'élancé dans le ciel.', 'Avec « je », on dirait « je me suis élancé » : c\'est le verbe « s\'élancer », donc « s\'est ».'),
     CE('h5-myt-207', 2, T, 'Le vieux dieu Odin', 'sait', 'déchiffrer les runes, les lettres magiques du Nord.', 'On peut dire « Odin savait déchiffrer les runes » : c\'est le verbe savoir, donc « sait ».'),
-    CE('h5-myt-208', 2, T, 'Le sage centaure Chiron', 'sait', 'soigner les blessures avec des plantes.', 'On peut dire « Chiron savait soigner les malades » : c\'est le verbe savoir, on écrit « sait ».'),
+    CE('h5-myt-208', 2, T, 'Le sage centaure Chiron', 'sait', 'soigner les blessures avec des plantes.', 'On peut dire « Chiron savait soigner les blessures » : c\'est le verbe savoir, on écrit « sait ».'),
     CE('h5-myt-209', 2, T, 'Apollon joue de la lyre pour', 'ses', 'amies les Muses et pour sa sœur Artémis.', 'On dirait « son amie », comme « sa sœur » : ce sont les amies d\'Apollon, les siennes. On écrit « ses ».'),
     CE('h5-myt-210', 2, T, 'Odin voyage avec', 'ses', 'deux corbeaux et son cheval à huit pattes.', 'On dirait « son corbeau », comme « son cheval » : ce sont les corbeaux d\'Odin, les siens. C\'est « ses ».'),
 
     // Palier 3 : saisie, 5 ces / ses puis 5 c'est / s'est
-    CS('h5-myt-301', 3, T, 'Le dieu Thot, scribe infatigable des dieux, consigne dans', 'ses', 'rouleaux de papyrus le jugement des morts.', 'Le mot est loin de « Thot », mais au singulier on dirait « son rouleau » : les rouleaux sont à Thot, les siens. On écrit « ses ».'),
+    CS('h5-myt-301', 3, T, 'Le dieu Thot, scribe infatigable des dieux, consigne dans', 'ses', 'rouleaux de papyrus les paroles sacrées.', 'Le mot est loin de « Thot », mais au singulier on dirait « son rouleau » : les rouleaux sont à Thot, les siens. On écrit « ses ».'),
     CS('h5-myt-302', 3, T, 'Tu aperçois, perchés sur les colonnes du temple,', 'ces', 'oiseaux aux grands yeux ronds ? Ce sont des chouettes, l\'animal d\'Athéna.', 'On montre les oiseaux qu\'on aperçoit. Au singulier, on dirait « cet oiseau » : ce ne sont pas « les siens ». C\'est « ces ».'),
     CS('h5-myt-303', 3, T, 'Ce qu\'Ulysse redoute le plus en approchant de l\'île des sirènes,', 'c\'est', 'leur chant envoûtant.', 'Ce qui est redouté vient d\'abord, puis on le présente : « cela est leur chant ». On écrit « c\'est ».'),
     CS('h5-myt-304', 3, T, 'Ce matin encore, après avoir vaincu durant la nuit le serpent Apophis, le dieu Râ', 's\'est', 'levé à l\'horizon dans sa barque dorée.', 'Le verbe arrive tard dans la phrase. Avec « je », on dirait « je me suis levé » : c\'est le verbe « se lever », donc « s\'est ».'),

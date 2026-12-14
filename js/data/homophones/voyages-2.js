@@ -190,7 +190,7 @@
     NY('h8-voy-306', 3, T, 'La plage de sable blanc est superbe, mais, en plein midi, il', 'n\'y', 'a pas un seul coin d\'ombre.', 'C\'est l\'expression « il y a » avec « ne… pas » : « il n\'y a pas un seul coin d\'ombre ». On écrit « n\'y ».'),
     NY('h8-voy-307', 3, T, 'Pour rejoindre le port, nous ne prendrons', 'ni', 'le taxi ni le bus : la promenade le long des quais est trop belle.', 'On refuse deux choses : le taxi et le bus. On ne peut pas ajouter « là » : le mot les relie, on écrit « ni ».'),
     NY('h8-voy-308', 3, T, 'Le château est sur une île : on', 'n\'y', 'arrive pas sans prendre le bac.', 'On peut dire « on n\'arrive pas là sans le bac » : « y » veut dire « au château ». C\'est « ne » + « y », « n\'y ».'),
-    NY('h8-voy-309', 3, T, 'À l\'aube, la grande gare de Milan n\'est encore', 'ni', 'bruyante ni bondée : on y entend presque les pigeons.', 'On refuse deux idées : bruyante et pleine. Le mot les relie, on écrit « ni ».'),
+    NY('h8-voy-309', 3, T, 'À l\'aube, la grande gare de Milan n\'est encore', 'ni', 'bruyante ni bondée : on y entend presque les pigeons.', 'On refuse deux idées : bruyante et bondée. Le mot les relie, on écrit « ni ».'),
     NY('h8-voy-310', 3, T, 'Nous avons adoré ce camping, même s\'il', 'n\'y', 'avait pas de piscine.', 'C\'est « il y avait » avec « ne… pas » : « il n\'y avait pas de piscine ». On écrit « n\'y ».'),
 
     // Palier 4 : pièges

@@ -151,7 +151,7 @@
     K('a7-spo-405', 4, T, 'Les coureuses du relais portent des tenues', 'fauve', 'fauves', 'et noires.', '« Fauve » fait partie des couleurs qui s\'accordent : avec « des tenues », féminin pluriel, il prend un s.'),
     K('a7-spo-406', 4, T, 'Les tenues de nos gymnastes sont', 'rose bonbon', 'rose bonbon', '.', 'Seul, « rose » s\'accorde. Mais « rose bonbon » est une couleur faite de deux mots : elle reste invariable.'),
     K('a7-spo-407', 4, T, 'Les nouvelles lunettes de ski de mon père sont', 'ocre', 'ocre', '.', '« Ocre » est le nom d\'une terre colorée : cette couleur reste invariable, même avec « les lunettes ».'),
-    K('a7-spo-408', 4, T, 'La jeune skieuse fixe la piste de ses grands yeux', 'noisette', 'noisette', 'pleins de courage.', '« Noisette » est le nom d\'un fruit : invariable. Seuls rose, mauve, pourpre, fauve et écarlate font exception.'),
+    K('a7-spo-408', 4, T, 'La jeune skieuse fixe la piste de ses grands yeux', 'noisette', 'noisette', 'pleins de courage.', '« Noisette » est le nom d\'un fruit : invariable. Rose, mauve, pourpre, fauve et écarlate font partie des rares exceptions.'),
     K('a7-spo-409', 4, T, 'Les vestes des moniteurs de ski sont', 'bleu marine', 'bleu marine', '.', '« Bleu marine » est une couleur faite de deux mots : elle ne s\'accorde pas avec « les vestes ».'),
     K('a7-spo-410', 4, T, 'Après la course, les joues de mes sœurs semblent', 'rose', 'roses', 'de plaisir.', 'Après « semblent », la couleur parle de « les joues » : « rose » fait partie des couleurs qui s\'accordent.')
   ]);
@@ -185,18 +185,18 @@
     N('a8-spo-301', 3, T, 'Le Stade de France peut accueillir environ', '80 000', 'quatre-vingt mille', 'spectateurs.', '« Vingt » est suivi de « mille » : il ne termine pas le nombre et ne prend pas de s. « Mille » ne change jamais.'),
     N('a8-spo-302', 3, T, 'Le Tour de France fait environ', '3 500', 'trois mille cinq cents', 'kilomètres.', '« Mille » ne prend jamais de s. « Cent », multiplié par cinq et à la fin du nombre, prend un s.'),
     N('a8-spo-303', 3, T, 'Cette saison, notre gardienne a arrêté', '280', 'deux cent quatre-vingts', 'tirs.', '« Cent » est suivi d\'un autre nombre : pas de s. « Vingt », multiplié par quatre et à la fin, prend un s.'),
-    N('a8-spo-304', 3, T, 'Les premiers Jeux olympiques modernes ont eu lieu en', '1896', 'mille huit cent quatre-vingt-seize', '.', '« Mille » ne change pas, « cent » et « vingt » sont suivis d\'un autre nombre : aucun s.'),
+    N('a8-spo-304', 3, T, 'Les premiers Jeux olympiques modernes ont eu lieu en', '1896', 'mille huit cent quatre-vingt-seize', '.', '« Mille » ne change pas, « cent » et « vingt » sont suivis d\'un autre nombre : aucun s.', { variants: ['dix-huit cent quatre-vingt-seize', 'dix-huit-cent-quatre-vingt-seize'] }),
     N('a8-spo-305', 3, T, 'En quelques minutes, le téléphérique monte de', '580', 'cinq cent quatre-vingts', 'mètres.', '« Cent » est suivi d\'un autre nombre : pas de s. « Vingt », multiplié par quatre et à la fin, prend un s.'),
     N('a8-spo-306', 3, T, 'La grande course de ski a réuni', '201', 'deux cent un', 'skieurs.', '« Cent » est multiplié par deux, mais il est suivi de « un » : il ne prend pas de s, deux cent un.'),
     N('a8-spo-307', 3, T, 'Le sommet du mont Blanc culmine à plus de', '4 800', 'quatre mille huit cents', 'mètres.', '« Mille » ne prend jamais de s. « Cent », multiplié par huit et à la fin du nombre, prend un s.'),
     N('a8-spo-308', 3, T, 'Pendant cette étape, le cycliste a pédalé', '180', 'cent quatre-vingts', 'kilomètres.', '« Vingt » est multiplié par quatre et termine le nombre : il prend un s. « Cent », seul, n\'en prend pas.'),
     N('a8-spo-309', 3, T, 'Cet été, la piscine municipale a accueilli', '1 200', 'mille deux cents', 'nageurs.', 'On n\'écrit pas « un » devant « mille ». « Cent », multiplié par deux et à la fin du nombre, prend un s.', { variants: ['douze cents', 'douze-cents'] }),
-    N('a8-spo-310', 3, T, 'Le club de basket de mon village a été fondé en', '1920', 'mille neuf cent vingt', '.', '« Cent » est suivi de « vingt » : pas de s. « Vingt » n\'est pas multiplié : pas de s non plus.'),
+    N('a8-spo-310', 3, T, 'Le club de basket de mon village a été fondé en', '1920', 'mille neuf cent vingt', '.', '« Cent » est suivi de « vingt » : pas de s. « Vingt » n\'est pas multiplié : pas de s non plus.', { variants: ['dix-neuf cent vingt', 'dix-neuf-cent-vingt'] }),
 
     // Palier 4 : saisie, pièges
     N('a8-spo-401', 4, T, 'Les Jeux olympiques de Paris ont eu lieu en', '2024', 'deux mille vingt-quatre', '.', '« Mille » ne prend jamais de s, et on met un trait d\'union dans « vingt-quatre », plus petit que cent.'),
     N('a8-spo-402', 4, T, 'Pour la finale, le stade a accueilli', '80 400', 'quatre-vingt mille quatre cents', 'spectateurs.', '« Vingt » est suivi de « mille » : pas de s. « Cent », multiplié par quatre et à la fin, prend un s.'),
-    N('a8-spo-403', 4, T, 'Notre club de judo a ouvert ses portes en', '1980', 'mille neuf cent quatre-vingts', '.', '« Cent » est suivi d\'un autre nombre : pas de s. « Vingt », multiplié par quatre et à la fin, prend un s.'),
+    N('a8-spo-403', 4, T, 'Notre club de judo a ouvert ses portes en', '1980', 'mille neuf cent quatre-vingts', '.', '« Cent » est suivi d\'un autre nombre : pas de s. « Vingt », multiplié par quatre et à la fin, prend un s.', { variants: ['dix-neuf cent quatre-vingts', 'dix-neuf-cent-quatre-vingts'] }),
     N('a8-spo-404', 4, T, 'Au départ du trail, Lucas porte le dossard numéro', '200', 'deux cent', '.', 'Ici, le nombre indique un rang (le deux-centième dossard) : « cent » ne prend pas de s, même multiplié.'),
     N('a8-spo-405', 4, T, 'Les coureurs de ce trail montent jusqu\'à', '2 280', 'deux mille deux cent quatre-vingts', 'mètres d\'altitude.', '« Mille » ne change pas, « cent » est suivi d\'un nombre : pas de s. « Vingt », multiplié et à la fin, prend un s.'),
     N('a8-spo-406', 4, T, 'Ce champion de tennis a brillé dans les années', '80', 'quatre-vingt', '.', 'Dans « les années quatre-vingt », le nombre désigne un rang, comme « la page quatre-vingt » : vingt ne prend pas de s.'),

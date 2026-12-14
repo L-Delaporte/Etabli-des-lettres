@@ -16,7 +16,7 @@
     Q('c9-ani-106', 1, T, 'Quand le soigneur est passé, nous', EA, 'étions', 'déjà repartis vers la volière.', 'Nous sommes repartis avant son passage : plus-que-parfait. « Repartir » prend être ; avec « nous », l\'imparfait fait -ions.', ['avions', 'étaient', 'étais']),
     Q('c9-ani-107', 1, T, 'Quand le garde est venu, nous', EA, 'avions', 'déjà vu le chevreuil.', '« Déjà » montre une action finie avant sa venue. « Voir » prend avoir ; avec « nous », l\'imparfait fait -ions : nous avions.', ['étions', 'avaient', 'avais']),
     Q('c9-ani-108', 1, T, 'Quand la pluie a commencé, tu', EA, 'étais', 'déjà rentré à l\'écurie.', 'Tu es rentré avant la pluie : plus-que-parfait. « Rentrer » prend être ; avec « tu », l\'imparfait fait -ais : tu étais.', ['avais', 'était', 'étions']),
-    Q('c9-ani-109', 1, T, 'Quand papa est rentré, j\'', EA, 'avais', 'déjà nourri le chat.', '« Déjà » montre que le repas des animaux était fini avant son retour. « Nourrir » prend avoir ; avec « je », -ais : j\'avais.', ['étais', 'avait', 'avions']),
+    Q('c9-ani-109', 1, T, 'Quand papa est rentré, j\'', EA, 'avais', 'déjà nourri le chat.', '« Déjà » montre que le chat avait mangé avant son retour. « Nourrir » prend avoir ; avec « je », -ais : j\'avais.', ['étais', 'avait', 'avions']),
     Q('c9-ani-110', 1, T, 'Quand le soleil s\'est levé, le hibou', EA, 'était', 'déjà retourné dans son arbre.', 'Le hibou est rentré avant le lever du soleil : plus-que-parfait. « Retourner » prend être ; avec « il », -ait : il était.', ['avait', 'étaient', 'étais']),
 
     // Palier 2 : saisie, avoir ou être à toutes les personnes
@@ -172,7 +172,7 @@
   LettresBank.add('conj-12', [
     // Palier 1 : QCM, un temps par phrase
     Pr('c12-ani-101', 1, T, 'En ce moment, dans Le Vent dans les saules, la Taupe et le Rat', 'chercher', 'cherchent', 'un coin pour pique-niquer.', '« En ce moment » indique le présent. Avec « la Taupe et le Rat » (ils), un verbe en -er prend -ent : ils cherchent.', ['cherche', 'cherchaient', 'chercheront']),
-    Im('c12-ani-102', 1, T, 'Quand mon grand-père était petit, il', 'garder', 'gardait', 'les oies de la ferme chaque été.', '« Quand il était petit » et « chaque été » : une habitude passée, c\'est l\'imparfait. Avec « il », -ait.', ['garde', 'gardera', 'gardais']),
+    Im('c12-ani-102', 1, T, 'Quand mon grand-père était petit, il', 'garder', 'gardait', 'les oies de la ferme chaque été.', '« Quand mon grand-père était petit » et « chaque été » : une habitude passée, c\'est l\'imparfait. Avec « il », -ait.', ['garde', 'gardera', 'gardais']),
     Fu('c12-ani-103', 1, T, 'L\'été prochain, quand nous irons en Camargue, nous', 'voir', 'verrons', 'des flamants roses.', '« L\'été prochain » et « nous irons » annoncent le futur. « Voir » change de radical : nous verrons, avec -ons.', ['voyons', 'verrions', 'verront']),
     E('c12-ani-104', 1, T, 'Ce matin, le soigneur va', 'peigner', 'peigner', 'la crinière du poney.', 'Après le verbe « aller » (va), le second verbe reste à l\'infinitif : remplace par « vendre », c\'est -er.', ['peigné', 'peignait', 'peignez']),
     C('c12-ani-105', 1, T, 'Hier, nous avons', 'apercevoir', 'aperçu', 'un renard roux à l\'orée du bois.', '« Hier » et « avons » forment le passé composé. Le participe d\'« apercevoir » est « aperçu », avec une cédille et -u.', ['aperçus', 'aperçut', 'apercevoir']),
@@ -215,7 +215,7 @@
     O('c12-ani-406', 4, T, 'Ces graines sont pour les poules :', 'lancer', 'lances', '-en une poignée près du poulailler, Tom.', 'On parle à Tom : impératif. Devant « en », un verbe en -er prend un s pour la liaison : lances-en.'),
     J2('c12-ani-407', 4, T, 'Avant que vous', 'partir', 'partiez', 'du parc, allez dire au revoir aux loutres.', '« Avant que » demande le subjonctif. Avec « vous », la terminaison est -iez : que vous partiez.'),
     Q2('c12-ani-408', 4, T, 'Quand nous sommes arrivés, la lionne et ses petits', EA, 'étaient', 'déjà partis se reposer à l\'ombre.', '« La lionne et ses petits » = ils. « Partir » prend être : ils étaient partis, avant notre arrivée.'),
-    A2('c12-ani-409', 4, T, 'Les petites chèvres, très', 'obéir', 'obéissantes', ', suivent la bergère partout.', '« Très » montre une qualité : c\'est un adjectif, accordé avec « les chèvres », au féminin pluriel : obéissantes.'),
+    A2('c12-ani-409', 4, T, 'Les petites chèvres, très', 'obéir', 'obéissantes', ', suivent la bergère partout.', '« Très » montre une qualité : c\'est un adjectif, accordé avec « les petites chèvres », au féminin pluriel : obéissantes.'),
     C('c12-ani-410', 4, T, 'Hier soir, les vaches sont', 'rentrer', 'rentrées', 'seules à l\'étable.', 'Passé composé avec être : le participe s\'accorde avec « les vaches », féminin pluriel : rentrées.')
   ]);
 })();

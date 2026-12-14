@@ -107,7 +107,7 @@
 
   LettresBank.add('acc-11', [
     // Palier 1 : QCM, noms composés sans autre graphie admise
-    D('a11-spo-101', 1, T, 'Les', 'avant-centre', 'avant-centres', 'des deux équipes ont marqué un but.', '« Avant » est un petit mot qui ne change jamais : seul le nom « centre » prend la marque du pluriel.', ['avants-centres', 'avant-centre', 'avants-centre']),
+    D('a11-spo-101', 1, T, 'Les', 'avant-centre', 'avants-centres', 'des deux équipes ont marqué un but.', 'Ici, « avant » est un nom : un avant, c\'est un joueur placé devant. Les deux noms prennent un s, « avants-centres ».', ['avant-centres', 'avant-centre', 'avants-centre']),
     D('a11-spo-102', 1, T, 'Après l\'averse, deux', 'arc-en-ciel', 'arcs-en-ciel', 'sont apparus au-dessus du stade.', 'Il y a plusieurs arcs, mais un seul ciel : seul « arc » prend un s, « des arcs-en-ciel ».', ['arc-en-ciels', 'arcs-en-ciels', 'arc-en-ciel']),
     D('a11-spo-103', 1, T, 'Les cyclistes ont franchi trois', 'rond-point', 'ronds-points', 'avant l\'arrivée.', '« Rond » est un adjectif et « point » un nom : les deux mots prennent la marque du pluriel, « ronds-points ».', ['rond-points', 'ronds-point', 'rond-point']),
     D('a11-spo-104', 1, T, 'Les deux', 'demi-finale', 'demi-finales', 'de basket ont lieu samedi.', 'Placé devant un nom avec un trait d\'union, « demi » ne change jamais : seul « finale » prend un s.', ['demis-finales', 'demi-finale', 'demis-finale']),

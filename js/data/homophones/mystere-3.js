@@ -128,7 +128,7 @@
     QL('h11-mys-207', 2, T, '', 'Quelle que', 'soit la réponse, écris-la sur la carte.', 'Devant « soit », on écrit en deux mots et on accorde avec « la réponse », un nom féminin : « quelle que ».'),
     QL('h11-mys-208', 2, T, 'Nous trouverons la clé,', 'quelle que', 'soit la cachette choisie.', 'Le mot est devant « soit » : deux mots. On accorde avec « la cachette », féminin singulier : « quelle que ».'),
     QL('h11-mys-209', 2, T, 'Le chien a déterré', 'quelques', 'vieux boutons dorés.', 'Le chien a trouvé un petit nombre de boutons. Le mot est devant un nom au pluriel : on écrit « quelques ».'),
-    QL('h11-mys-210', 2, T, 'Ce vieux coffre cache', 'quelque', 'chose de précieux, j\'en suis sûr.', '« Quelque chose » s\'écrit en un mot, sans s : le mot est devant le nom « chose », pas devant « soit ».'),
+    QL('h11-mys-210', 2, T, 'Ce vieux coffre cache', 'quelque', 'chose de précieux, j\'en suis sûr.', 'Dans « quelque chose », « quelque » s\'écrit en un mot, sans s : le mot est devant le nom « chose », pas devant « soit ».'),
 
     // Palier 3 : saisie, 5 quoique / quoi que, 5 quelque / quel que
     QO('h11-mys-301', 3, T, 'Le témoin semble sincère,', 'quoique', 'son récit comporte quelques contradictions troublantes.', 'On peut dire « bien que son récit comporte quelques contradictions » : le test marche. On écrit « quoique », en un mot.'),
@@ -149,7 +149,7 @@
     QL('h11-mys-404', 4, T, 'Quoi que tu penses, nous suivrons la piste,', 'quel que', 'soit le chemin.', 'Le trou est devant « soit » : deux mots. « Quel » s\'accorde avec « le chemin », masculin singulier : « quel que ».'),
     QL('h11-mys-405', 4, T, '', 'Quelle que', 'soit la couleur de l\'enveloppe, quelques mots y sont cachés.', 'Devant « soit », deux mots, accordés avec « la couleur », féminin. Plus loin, « quelques » est devant un nom : un mot.'),
     QO('h11-mys-406', 4, T, 'Le mystère reste entier,', 'quoique', 'Simon ait quelques idées.', 'Le test marche : « bien que Simon ait quelques idées ». On écrit « quoique » en un mot, comme « quelques ».'),
-    QL('h11-mys-407', 4, T, 'Le chien de Mia, quoique tout petit, a flairé', 'quelque', 'chose sous le banc.', '« Quoique » est déjà écrit. Le trou est devant le nom « chose » : « quelque chose », en un mot et sans s.'),
+    QL('h11-mys-407', 4, T, 'Le chien de Mia, quoique tout petit, a flairé', 'quelque', 'chose sous le banc.', '« Quoique » est déjà écrit. Le trou est devant le nom « chose » : « quelque chose ». « Quelque » s\'écrit en un mot et sans s.'),
     QO('h11-mys-408', 4, T, 'Le cadenas reste fermé,', 'quoi que', 'fasse Malo avec ses quelques clés.', '« Bien que fasse Malo » ne veut rien dire. Le sens est « peu importe ce que fait Malo » : en deux mots, « quoi que ».'),
     QL('h11-mys-409', 4, T, 'Le gagnant,', 'quel que', 'soit le niveau du jeu, recevra une loupe dorée.', 'Le trou est devant « soit » : deux mots. On accorde avec « le niveau », un nom masculin singulier : « quel que ».'),
     QO('h11-mys-410', 4, T, '', 'Quoique', 'le suspect dise la vérité, les enquêteurs vérifient tout.', '« Dise » rappelle « quoi que tu dises », mais ici le verbe a déjà son complément, « la vérité ». On peut dire « bien que le suspect dise la vérité » : « quoique ».')

@@ -167,7 +167,7 @@
     N('u8-mys-107', 1, T, 'Pour monter au grenier, il faut la', 'permi…', 'permission', 'de grand-mère.', 'Le verbe est « permettre » : avec les verbes en -mettre, c\'est -ssion. On écrit donc permission.', ['permition', 'permision', 'permicion']),
     N('u8-mys-108', 1, T, 'Une longue', 'discu…', 'discussion', 'permet de trier tous les indices.', 'Discussion fait partie des noms courants en -ssion, comme passion. Discuter a un t, mais retiens bien ss ici.', ['discution', 'discusion', 'discucion']),
     N('u8-mys-109', 1, T, 'La', 'direc…', 'direction', 'de la flèche indique la cachette.', 'C\'est -tion, la fin la plus fréquente : la direction. Pense à « directeur », qui contient un t.', ['direcsion', 'direcssion', 'direccion']),
-    N('u8-mys-110', 1, T, 'À la', 'télévi…', 'télévision', ', on parle du chat retrouvé sur le toit.', 'On entend « zion » : c\'est -sion avec un seul s, comme la télévision. Pense à « vision ».', ['télévition', 'télévission', 'télévicion']),
+    N('u8-mys-110', 1, T, 'À la', 'télévi…', 'télévision', ', on parle du chat retrouvé sur le toit.', 'On entend « zion » : c\'est -sion avec un seul s, comme la décision. Pense à « vision ».', ['télévition', 'télévission', 'télévicion']),
 
     // Palier 2 : saisie
     N('u8-mys-201', 2, T, 'Les enquêteurs écrivent leur', 'observa…', 'observation', 'dans un carnet.', 'C\'est -tion, la fin la plus fréquente : une observation, comme la récréation.'),

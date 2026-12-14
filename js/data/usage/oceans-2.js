@@ -140,7 +140,7 @@
     K('u7-oce-306', 3, T, 'Le moniteur montre la', 'te…nique', 'technique', 'pour nager avec des palmes.', 'Dans ce mot savant, ch se prononce « k ». Pense à « technicien », de la même famille.'),
     K('u7-oce-307', 3, T, 'Dans la', 'm…ologie', 'mythologie', 'grecque, Poséidon est le dieu de la mer.', 'Ce mot vient du grec : y se prononce « i » et th « t ». Pense à « mythe », de la même famille.'),
     K('u7-oce-308', 3, T, 'Une', 'ar…éologue', 'archéologue', 'étudie une vieille épave au fond de la mer.', 'Dans ce mot savant, ch se prononce « k ». Pense à « archéologie », de la même famille.'),
-    K('u7-oce-309', 3, T, 'Un', '…dravion', 'hydravion', 'se pose en douceur sur l\'eau du lagon.', 'Ce mot savant commence par « hydro », l\'eau en grec : un h muet, puis un y qui se prononce « i ».'),
+    K('u7-oce-309', 3, T, 'Un', '…dravion', 'hydravion', 'se pose en douceur sur l\'eau du lagon.', 'Ce mot savant commence comme « hydro- », qui parle de l\'eau en grec : un h muet, puis un y qui se prononce « i ».'),
     K('u7-oce-310', 3, T, 'Le', 'c…cle', 'cycle', 'de l\'eau commence quand l\'eau des océans s\'évapore.', 'Ce mot vient du grec : y se prononce « i ». Pense à « cycliste » ou « bicyclette », de la même famille.'),
 
     // Palier 4 : pièges (h caché au milieu du mot, th inattendu)

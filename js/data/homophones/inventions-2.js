@@ -33,7 +33,7 @@
 
     // Palier 3 : saisie, 5 ces / ses puis 5 c'est / s'est / sait / ses
     CS('h5-inv-301', 3, T, 'Approche-toi :', 'ces', 'engrenages que tu aperçois sous la vitre datent de 1820.', 'Pas de « -ci » ni de « -là », mais on désigne les engrenages que tu vois. Au singulier : « cet engrenage ». C\'est « ces ».'),
-    CS('h5-inv-302', 3, T, 'Au fond de son laboratoire, Louis Pasteur, entouré de', 'ses', 'élèves, observait des cultures au microscope.', 'Le nom de Pasteur arrive après le mot. On dirait « son élève » : ce sont les élèves de Pasteur, les siens. On écrit « ses ».'),
+    CS('h5-inv-302', 3, T, 'Au fond de son laboratoire, Louis Pasteur, entouré de', 'ses', 'élèves, observait des cultures au microscope.', 'Le nom de Pasteur arrive avant le mot. On dirait « son élève » : ce sont les élèves de Pasteur, les siens. On écrit « ses ».'),
     CS('h5-inv-303', 3, T, 'Ce qui permet à cette lampe de briller sans piles,', 'c\'est', 'la petite dynamo cachée dans le manche.', 'La phrase reprend « ce qui permet… » : on peut dire « cela est la petite dynamo ». On écrit donc « c\'est ».'),
     CS('h5-inv-304', 3, T, 'Après des semaines de réglages minutieux, le moteur à vapeur du musée', 's\'est', 'remis à tourner.', 'Le verbe est loin du début. C\'est « se remettre » : avec « je », on dirait « je me suis remis ». On écrit « s\'est ».'),
     CS('h5-inv-305', 3, T, 'Les visiteurs se pressent autour de', 'ces', 'étranges machines volantes, exposées là depuis lundi.', 'On désigne les machines exposées là. Au singulier : « cette étrange machine ». Ce ne sont pas « les siennes » : « ces ».'),
@@ -114,7 +114,7 @@
     TT('h7-inv-104', 1, T, 'Le moteur a tourné', 'tout', 'le week-end sans s\'arrêter.', 'Le nom « week-end » est masculin et au singulier : « le week-end ». On écrit donc « tout ».'),
     TT('h7-inv-105', 1, T, 'Le Gun-Club calcule', 'tout', 'le trajet jusqu\'à la Lune.', 'Le nom « trajet » est masculin et au singulier : « le trajet ». On écrit donc « tout », sans s.'),
     TT('h7-inv-106', 1, T, 'Le soir,', 'toute', 'la famille teste le jeu inventé par Zoé.', 'Le nom « famille » est féminin et au singulier : « la famille ». On écrit donc « toute ».'),
-    TT('h7-inv-107', 1, T, '', 'Tous', 'les élèves du club ont reçu un kit de robotique.', 'Le nom « élèves » est au pluriel, et on parle du groupe des élèves : « les élèves ». On écrit « tous ».'),
+    TT('h7-inv-107', 1, T, '', 'Tous', 'les élèves du club, filles et garçons, ont reçu un kit de robotique.', 'Le nom « élèves » est au pluriel, et le groupe mêle filles et garçons : on accorde au masculin. On écrit « tous ».'),
     TT('h7-inv-108', 1, T, 'Le panneau solaire charge la batterie', 'toute', 'la journée.', 'Le nom « journée » est féminin et au singulier : « la journée ». On écrit donc « toute ».'),
     TT('h7-inv-109', 1, T, 'Mon cousin collectionne', 'toutes', 'les maquettes de machines volantes.', 'Le nom « maquettes » est féminin et au pluriel : « les maquettes ». On écrit donc « toutes ».'),
     TT('h7-inv-110', 1, T, 'On a rangé', 'toutes', 'les pièces neuves dans des boîtes.', 'Le nom « pièces » est féminin et au pluriel : « les pièces ». On écrit donc « toutes ».'),
@@ -127,7 +127,7 @@
     QE('h7-inv-205', 2, T, 'Dans', 'quelles', 'villes organise-t-on une fête de la science ?', 'Le mot va avec « villes », un nom féminin pluriel. « Qu\'il villes » ne va pas : c\'est « quelles ».'),
     QE('h7-inv-206', 2, T, 'Ma sœur dit', 'qu\'elle', 'construira un robot jardinier.', 'On peut dire « mon frère dit qu\'il construira » : c\'est « que » + « elle ». On écrit « qu\'elle ».'),
     QE('h7-inv-207', 2, T, 'La chercheuse espère', 'qu\'elle', 'trouvera la panne avant ce soir.', 'On peut dire « le chercheur espère qu\'il trouvera » : c\'est « que » + « elle ». On écrit « qu\'elle ».'),
-    QE('h7-inv-208', 2, T, 'Voici la lampe', 'qu\'elle', 'a fabriquée avec une boîte de conserve.', 'On peut dire « la lampe qu\'il a fabriquée » : c\'est « que » + « elle ». On écrit donc « qu\'elle ».'),
+    QE('h7-inv-208', 2, T, 'Ma cousine est fière : voici la lampe', 'qu\'elle', 'a fabriquée avec une boîte de conserve.', 'On peut dire « la lampe qu\'il a fabriquée » : c\'est « que » + « elle ». On écrit donc « qu\'elle ».'),
     QE('h7-inv-209', 2, T, '', 'Quel', 'bruit fait cette vieille presse à imprimer !', 'C\'est une exclamation sur le nom « bruit », masculin singulier. « Qu\'il bruit » ne va pas : « quel ».'),
     QE('h7-inv-210', 2, T, 'Je me demande', 'quel', 'prototype va gagner le concours.', 'Le mot va avec « prototype », un nom masculin singulier. « Qu\'il prototype » ne va pas : « quel ».'),
 

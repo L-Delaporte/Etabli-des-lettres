@@ -101,7 +101,7 @@
     G('u6-ave-405', 4, T, 'Un', 'diri…able', 'dirigeable', 'survole lentement la jungle.', 'Piège ! Devant le a, le g serait dur. On garde le e pour entendre « j », comme dans diriger : un dirigeable.'),
     G('u6-ave-406', 4, T, 'Au loin, on', 'distin…e', 'distingue', 'déjà le sommet enneigé.', 'Piège ! Devant le e, le g serait doux. Le u garde le g dur : on distingue, comme on distinguait.'),
     G('u6-ave-407', 4, T, 'Perché dans le vieux chêne, un', '…ai', 'geai', 'bleu imite le cri des autres oiseaux.', 'Piège ! Devant ai, un g seul serait dur : on lirait « gai ». Le e, qu\'on n\'entend pas, garde le son « j » : un geai.'),
-    G('u6-ave-408', 4, T, 'Après trois heures de marche, la montée vers le refuge semble très', 'fati…ante', 'fatigante', '.', 'Piège ! Devant le a, le g est dur tout seul : l\'adjectif s\'écrit fatigant, fatigante. Seul le participe du verbe garde le u : en se fatiguant.'),
+    G('u6-ave-408', 4, T, 'Après trois heures de marche, la montée vers le refuge semble très', 'fati…ante', 'fatigante', '.', 'Piège ! Devant le a, le g est dur tout seul : l\'adjectif s\'écrit fatigant, fatigante. Le verbe, lui, garde le u dans toutes ses formes : en se fatiguant.'),
     G('u6-ave-409', 4, T, 'Les enfants sont', 'intri…és', 'intrigués', 'par les signes gravés sur la pierre.', 'Piège ! Devant le é, le g serait doux. Il faut un u pour garder le g dur : intrigués, comme intrigue.'),
     G('u6-ave-410', 4, T, 'C\'est en', 'navi…ant', 'naviguant', 'sur le fleuve que les enfants ont observé des dauphins roses.', 'Piège ! Ici, c\'est le verbe naviguer au participe : il garde le u de son radical, même devant le a. Seuls l\'adjectif et le nom s\'écrivent navigant.')
   ]);

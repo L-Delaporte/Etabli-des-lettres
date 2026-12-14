@@ -141,7 +141,7 @@
     W('a11-cui-304', 3, T, 'Le magasin vend des', 'grille-pain', 'grille-pain', 'de toutes les couleurs.', 'Chacun grille du pain : « grille » est un verbe et « pain » reste au singulier. Depuis 1990, grille-pains est admis.', { variants: ['grille-pains'] }),
     W('a11-cui-305', 3, T, 'Les cantines utilisent de grands', 'lave-vaisselle', 'lave-vaisselle', 'très rapides.', 'Ils lavent la vaisselle : « lave » est un verbe et « vaisselle » ne change pas. Depuis 1990, lave-vaisselles est admis.', { variants: ['lave-vaisselles'] }),
     W('a11-cui-306', 3, T, 'Dans le tiroir, il y a deux', 'presse-purée', 'presse-purée', 'en métal.', 'Ils pressent la purée : « presse » est un verbe et « purée » ne change pas. Depuis 1990, presse-purées est admis.', { variants: ['presse-purées'] }),
-    W('a11-cui-307', 3, T, 'Au camp, les cuisiniers ont deux', 'ouvre-boîte', 'ouvre-boîtes', 'pour les conserves.', '« Ouvre » est un verbe et ne change pas ; on ouvre des boîtes, donc « boîte » prend un s : ouvre-boîtes.'),
+    W('a11-cui-307', 3, T, 'Au camp, les cuisiniers ont deux', 'ouvre-boîte', 'ouvre-boîtes', 'pour les conserves.', '« Ouvre » est un verbe et ne change pas ; on ouvre des boîtes, donc « boîte » prend un s : ouvre-boîtes.', { variants: ['ouvre-boites'] }),
     W('a11-cui-308', 3, T, 'Sur la table de Noël, on pose deux', 'casse-noix', 'casse-noix', 'à côté des noisettes.', '« Casse » est un verbe et ne change pas ; « noix » finit déjà par un x : le mot reste casse-noix.'),
     W('a11-cui-309', 3, T, 'Au café, on commande deux', 'croque-monsieur', 'croque-monsieur', 'avec une salade.', '« Croque » est un verbe et « monsieur » ne change pas : on écrit des croque-monsieur. Depuis 1990, croque-monsieurs est admis.', { variants: ['croque-monsieurs'] }),
     W('a11-cui-310', 3, T, 'Le traiteur garde les plats au chaud sur des', 'chauffe-plat', 'chauffe-plats', 'électriques.', '« Chauffe » est un verbe et ne change pas ; on chauffe des plats, donc « plat » prend un s : chauffe-plats.'),
@@ -201,7 +201,7 @@
     XN('a12-cui-406', 4, T, 'Ce marché accueille', '1200', 'mille deux cents', 'visiteurs chaque dimanche.', '« Mille » ne prend jamais de s ; « cent » est multiplié par deux et termine le nombre : deux cents.', { variants: ['douze cents', 'douze-cents'] }),
     XM('a12-cui-407', 4, T, 'Ma petite sœur est', 'tout', 'tout', 'émue devant son premier gâteau réussi.', '« Émue » est féminin, mais il commence par une voyelle : « tout », qui veut dire « très », ne change pas.'),
     XW('a12-cui-408', 4, T, 'Le poissonnier conseille deux', 'court-bouillon', 'courts-bouillons', 'différents pour cuire le saumon.', 'Ici, « court » n\'est pas un verbe mais un adjectif (un bouillon court, peu abondant) : les deux morceaux prennent un s.'),
-    XC('a12-cui-409', 4, T, 'Sur la table du goûter', 'trôner', 'trônent', 'un gâteau et une grande tarte aux prunes.', 'Qui est-ce qui trône ? « un gâteau et une tarte », deux sujets placés après : le verbe prend -ent.'),
+    XC('a12-cui-409', 4, T, 'Sur la table du goûter', 'trôner', 'trônent', 'un gâteau et une grande tarte aux prunes.', 'Qui est-ce qui trône ? « un gâteau et une grande tarte », deux sujets placés après : le verbe prend -ent.'),
     XK('a12-cui-410', 4, T, 'Ma tante a acheté des nappes', 'jaune citron', 'jaune citron', 'pour le pique-nique.', '« Jaune citron » est une couleur faite de deux mots : elle ne s\'accorde pas avec « des nappes ».')
   ]);
 })();

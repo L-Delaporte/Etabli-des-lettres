@@ -22,7 +22,7 @@
     // Palier 2 : saisie, mots courants du voyage
     S('u5-voy-201', 2, T, 'Ce matin, nous faisons la', 'vi…ite', 'visite', 'du château avec un guide.', 'Entre deux i, un seul s chante « z » : la visite. Deux s feraient entendre « s », ce qui ne va pas ici.'),
     S('u5-voy-202', 2, T, 'J\'écris l\'', 'adre…e', 'adresse', 'de l\'hôtel dans mon carnet.', 'Entre e et e, on entend « s » : il faut doubler le s. Avec un seul s, on lirait « adreze ».'),
-    S('u5-voy-203', 2, T, 'La', 'traver…ée', 'traversée', 'de la Manche en ferry dure une heure.', 'Après une consonne comme le r, un seul s suffit pour faire « s ». Pense au verbe « traverser ».'),
+    S('u5-voy-203', 2, T, 'La', 'traver…ée', 'traversée', 'de la Manche en ferry se fait sous un beau soleil.', 'Après une consonne comme le r, un seul s suffit pour faire « s ». Pense au verbe « traverser ».'),
     S('u5-voy-204', 2, T, 'Le serveur ajoute un', 'gla…on', 'glaçon', 'dans mon jus de pomme.', 'Devant le o, le c ferait « k ». La cédille garde le son « s », comme dans la glace.'),
     S('u5-voy-205', 2, T, 'En Bretagne, nous visitons une vieille', 'égli…e', 'église', 'en pierre.', 'Entre i et e, un seul s chante « z » : une église. Avec deux s, on lirait « églisse ».'),
     S('u5-voy-206', 2, T, 'Le', '…iel', 'ciel', 'est tout bleu au-dessus des Alpes.', 'Devant le i, le c chante déjà « s » : le ciel. C\'est un mot à mémoriser, il commence par un c.'),

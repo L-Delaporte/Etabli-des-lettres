@@ -46,7 +46,8 @@ window.LettresChecker = {
     const lw = w.toLocaleLowerCase('fr');
     if (/^(mûr|sûr|dû|mû|crûs?|crûe|crûes|croî[st]|jeûnes?|eût|eûmes|eûtes)$/.test(lw)) return null;
     // Passé simple et subjonctif imparfait gardent leur accent : nous fîmes, vous fûtes, qu'il vînt, qu'il fût
-    if (lw !== 'gît' && (/(îmes|îtes|ûmes|ûtes|înt|înmes|întes)$/.test(lw) || /[^aeiouo]ût$/.test(lw) || /[^aeiou]ît$/.test(lw))) return null;
+    // (jamais après un o : boîtes, croûtes, voûtes sont des noms ou des présents, qui perdent l'accent)
+    if (lw !== 'gît' && (/(?<!o)(îmes|îtes|ûmes|ûtes|înt|înmes|întes)$/.test(lw) || /[^aeiouo]ût$/.test(lw) || /[^aeiou]ît$/.test(lw))) return null;
     let r = w.replace(/î/g, 'i').replace(/û/g, 'u').replace(/Î/g, 'I').replace(/Û/g, 'U');
     r = r.replace(/^([Oo])ignon/, '$1gnon');
     return r !== w ? r : null;

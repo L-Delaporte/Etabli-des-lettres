@@ -110,7 +110,7 @@
     L('u10-ani-404', 4, T, 'Le jeune poulain se', 'débrou…', 'débrouille', 'déjà tout seul.', 'Piège ! Débrouille n\'est pas un nom ici : c\'est le verbe se débrouiller. Pour les verbes, c\'est toujours la forme longue, -ouille.'),
     L('u10-ani-405', 4, T, 'Le caméléon peut faire tourner chaque', 'œ…', 'œil', 'dans une direction différente.', 'Piège ! On dit « un œil », un nom masculin : la fin est courte, et après œ on écrit seulement -il, sans e ni u. Au pluriel : des yeux.'),
     L('u10-ani-406', 4, T, 'Le soir, un papillon de nuit butine les fleurs parfumées du', 'chèvrefe…', 'chèvrefeuille', '.', 'Piège ! On dit « le chèvrefeuille », un nom masculin, et pourtant la fin est longue : comme portefeuille, il est formé sur le mot « feuille ».'),
-    L('u10-ani-407', 4, T, 'Le castor', 'trava…', 'travaille', 'toute la nuit : son travail, c\'est de bâtir un barrage.', 'Piège ! Ici, c\'est le verbe travailler, donc la forme longue, -aille. Plus loin, le nom « le travail » garde la fin courte.'),
+    L('u10-ani-407', 4, T, 'Le castor', 'trava…', 'travaille', 'toute la nuit : son travail, c\'est de bâtir un barrage.', 'Piège ! Ici, c\'est le verbe travailler, donc la forme longue, -aille. Plus loin, le nom « travail » garde la fin courte.'),
     L('u10-ani-408', 4, T, 'Le coq se pavane dans la basse-cour, plein d\'', 'org…', 'orgueil', '.', 'Piège ! Après g, on écrit -ueil et non -euil, pour garder le son « g » dur : l\'orgueil, comme l\'accueil après c.'),
     L('u10-ani-409', 4, T, 'Dans Le Vent dans les saules, la Taupe', 'somme…', 'sommeille', 'au bord de la rivière.', 'Piège ! Ce n\'est pas le nom « le sommeil » : c\'est le verbe sommeiller, donc la forme longue, -eille.'),
     L('u10-ani-410', 4, T, 'Les deux chatons ont un pelage', 'pare…', 'pareil', '.', 'Piège ! « Pelage » est masculin : la fin est courte, pareil. Au féminin, on écrirait pareille.')
@@ -156,7 +156,7 @@
     // Palier 4 : pièges, lettres muettes et e cachés
     I('u11-ani-401', 4, T, 'Le soigneur parle', 'gent…ment', 'gentiment', 'au petit éléphant.', 'Piège ! Gentiment n\'a pas de e avant -ment, même si l\'on dit « gentille ». C\'est un mot à retenir.'),
     I('u11-ani-402', 4, T, 'Ce perroquet bavarde', 'énorm…ment', 'énormément', 'avec les visiteurs du zoo.', 'Piège ! On dit « énorme », mais ce mot invariable prend un é avant -ment : énormément.'),
-    I('u11-ani-403', 4, T, 'Le chat préfère', 'plut…t', 'plutôt', 'le poisson que la salade.', 'Piège ! Plutôt prend un ô et un t muet, comme le mot « tôt ». Ici, il s\'écrit en un seul mot.'),
+    I('u11-ani-403', 4, T, 'Le chat choisit', 'plut…t', 'plutôt', 'le poisson que la salade.', 'Piège ! Plutôt prend un ô et un t muet, comme le mot « tôt ». Ici, il s\'écrit en un seul mot.'),
     I('u11-ani-404', 4, T, 'Le chien entend son nom et accourt', 'aussit…t', 'aussitôt', '.', 'Piège ! Aussitôt s\'écrit en un seul mot, avec deux s, un ô et un t muet, comme le mot « tôt ».'),
     I('u11-ani-405', 4, T, 'Le troupeau a fini l\'herbe : il part brouter', 'ailleur…', 'ailleurs', '.', 'Piège ! Ailleurs finit toujours par un s, même quand on parle d\'un seul endroit. C\'est un mot invariable.'),
     I('u11-ani-406', 4, T, 'Le chat a', 'moin…', 'moins', 'de dents que le chien.', 'Piège ! Moins finit toujours par un s muet, même au singulier. C\'est un mot invariable.'),
@@ -168,7 +168,7 @@
 
   LettresBank.add('us-12', [
     // Palier 1 : QCM, une carte différente par question
-    XM('u12-ani-101', 1, T, 'Le petit lapin', 'blan…', 'blanc', 'dort au fond de son clapier, roulé en boule.', 'Au féminin, on dit « blanche » : on entend le son du c. Le mot « blanc » garde donc un c muet.', ['blan', 'blanq', 'blans']),
+    XM('u12-ani-101', 1, T, 'Le petit lapin', 'blan…', 'blanc', 'dort au fond de son clapier, roulé en boule.', 'Au féminin, on dit « blanche » : on y voit le c. Le mot « blanc » garde donc un c muet.', ['blan', 'blanq', 'blans']),
     XD('u12-ani-102', 1, T, 'Debout sur un rocher, la', 'marmo…e', 'marmotte', 'siffle pour prévenir toute sa famille.', 'Marmotte prend deux t, comme une chouette ou une carotte. Rien ne l\'indique à l\'oreille : c\'est un mot à mémoriser.', ['marmote', 'marmothe', 'marmoette']),
     XA('u12-ani-103', 1, T, 'Le guépard est un', 'f…lin', 'félin', 'très rapide qui vit dans la savane africaine.', 'Coupe en syllabes : fé-lin. Le e finit la syllabe et se prononce « é » : il prend un accent aigu.', ['felin', 'fèlin', 'fêlin']),
     XB('u12-ani-104', 1, T, 'La vache broute l\'herbe à la', 'ca…pagne', 'campagne', '.', 'Devant p, on écrit m au lieu de n : campagne. Les lèvres se ferment pour dire p.', ['canpagne', 'cenpagne', 'cammpagne']),

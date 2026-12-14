@@ -69,7 +69,7 @@
     A('l1-cui-407', 4, T, 'Qui dit « [Elle est délicieuse] » ?', 'Simon', ['Anna', 'Lucas', 'Jade'], 'Les répliques alternent : Simon, puis Anna, puis de nouveau Simon, qui trouve la tarte délicieuse.', { passage: P112 }),
     A('l1-cui-408', 4, T, 'Qui a [fait la tarte aux pommes] ?', 'Anna et sa mamie', ['Simon et Anna', 'Simon seul', 'Anna seule'], 'À la question de Simon, Anna répond : « Oui, avec ma mamie. » Elle a donc fait la tarte avec sa grand-mère.', { passage: P112 }),
     A('l1-cui-409', 4, T, 'Qui va [donner la recette] ?', 'Anna', ['Simon', 'Lucas', 'Jade'], 'La dernière réplique répond à Simon, qui vient de parler : c\'est donc Anna qui promet de donner sa recette.', { passage: P112 }),
-    A('l1-cui-410', 4, T, 'Combien de personnages [prennent la parole] dans ce dialogue ?', 'deux', ['trois', 'quatre', 'cinq'], 'Il y a cinq répliques, mais seuls Simon et Anna parlent, chacun à son tour. La mamie est citée par Anna : elle ne parle pas.', { passage: P112 })
+    A('l1-cui-410', 4, T, 'Combien de personnages [prennent la parole] dans ce dialogue ?', 'deux', ['trois', 'quatre', 'cinq'], 'Il y a quatre répliques, mais seuls Simon et Anna parlent, chacun à son tour. La mamie est citée par Anna : elle ne parle pas.', { passage: P112 })
   ]);
 
   // ---------------------------------------------------------------------------------------------

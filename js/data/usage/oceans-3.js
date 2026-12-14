@@ -169,7 +169,7 @@
 
   LettresBank.add('us-12', [
     // Palier 1 : QCM, une carte différente par phrase
-    Mu('u12-oce-101', 1, T, 'Le sable de cette plage est très', 'blan…', 'blanc', '.', 'Au féminin, on dit « blanche » : on y entend le son du c. Le mot « blanc » finit donc par un c muet.', ['blanq', 'blant', 'blans']),
+    Mu('u12-oce-101', 1, T, 'Le sable de cette plage est très', 'blan…', 'blanc', '.', 'Au féminin, on dit « blanche » : on y retrouve le c, dans ch. Le mot « blanc » finit donc par un c muet.', ['blanq', 'blant', 'blans']),
     Do('u12-oce-102', 1, T, 'Le goéland plonge pour', 'a…raper', 'attraper', 'un poisson.', 'Au début du mot, at- double souvent la consonne, comme ap- et ac- : attraper, attendre, attacher.', ['atraper', 'attrapper', 'atrapper']),
     Ac('u12-oce-103', 1, T, 'Un', 'p…lican', 'pélican', 'pêche avec son grand bec.', 'Coupe en syllabes : pé-li-can. Le e finit la syllabe et se dit « é » : il prend un accent aigu.', ['pèlican', 'pelican', 'pêlican']),
     Mb('u12-oce-104', 1, T, 'L\'', 'a…poule', 'ampoule', 'du phare éclaire très loin.', 'Regarde la lettre qui suit : c\'est un p. Devant m, b ou p, on écrit m au lieu de n : une ampoule.', ['anpoule', 'enpoule', 'empoule']),

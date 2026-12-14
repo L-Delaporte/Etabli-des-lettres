@@ -136,7 +136,7 @@
     V('a3-his-310', 3, T, 'Des visiteurs du monde entier', 'venir', 'viennent', 'admirer le Mont-Saint-Michel.', '« Des visiteurs » est au pluriel (ils) : « venir » donne « ils viennent », avec deux n.'),
     // Palier 4 (saisie) : inversion, éloignement, pronom complément, qui, deux sujets
     V('a3-his-401', 4, T, 'Le roi et toute sa cour', 'habiter', 'habitent', 'dans le château de Versailles.', 'Qui est-ce qui habite là ? « Le roi et toute sa cour » : deux sujets réunis par « et », c\'est un pluriel, donc -ent.'),
-    V('a3-his-402', 4, T, 'Sur le Grand Canal de Venise', 'glisser', 'glisse', 'une longue gondole noire.', 'Qui est-ce qui glisse ? « Une gondole », placée après le verbe : singulier, donc elle glisse.'),
+    V('a3-his-402', 4, T, 'Sur le Grand Canal de Venise', 'glisser', 'glisse', 'une longue gondole noire.', 'Qui est-ce qui glisse ? « une longue gondole noire », placée après le verbe : singulier, donc elle glisse.'),
     V('a3-his-403', 4, T, 'Les vitraux de la cathédrale', 'permettre', 'permettent', 'de raconter des histoires en images.', 'Le sujet est « les vitraux », pas « la cathédrale » : il est au pluriel, donc ils permettent.'),
     V('a3-his-404', 4, T, 'La collection des tableaux du Louvre', 'enchanter', 'enchante', 'les visiteurs.', 'Le sujet est « la collection », pas « les tableaux » : il est au singulier, donc elle enchante.'),
     V('a3-his-405', 4, T, 'Louis XIV admire Molière et le', 'protéger', 'protège', 'pendant de longues années.', '« le » est devant le verbe, mais ce n\'est pas le sujet : le sujet est « Louis XIV », il protège.'),
@@ -180,7 +180,7 @@
     C('a4-his-307', 3, T, 'Le four du village', 'cuire', 'cuit', 'le pain de tous les habitants.', 'Le sujet est « le four », au singulier : « cuire » donne « il cuit », avec un t.'),
     C('a4-his-308', 3, T, 'Les récits des grands explorateurs', 'parler', 'parlent', 'de terres et de peuples lointains.', 'Le sujet est « les récits », au pluriel : le verbe prend -ent, ils parlent.'),
     C('a4-his-309', 3, T, 'Les tuiles jaunes du palais impérial de Pékin', 'briller', 'brillent', 'au soleil.', 'Le sujet est « les tuiles », pas « le palais » : il est au pluriel, donc elles brillent.'),
-    C('a4-his-310', 3, T, 'La douce mélodie des luths de la cour', 'endormir', 'endort', 'les jeunes princes.', 'Le sujet est « la mélodie », au singulier, pas « les luths » : « endormir » donne « elle endort ».'),
+    C('a4-his-310', 3, T, 'La douce mélodie des luths de la cour', 'endormir', 'endort', 'les jeunes princes.', 'Le sujet est « la douce mélodie », au singulier, pas « des luths » : « endormir » donne « elle endort ».'),
     // Palier 4 (saisie) : pièges mélangés
     C('a4-his-401', 4, T, 'Sous les arcades de la place des Vosges', 'flâner', 'flânent', 'les Parisiens.', 'Qui est-ce qui flâne ? « Les Parisiens », placés après le verbe : pluriel, donc ils flânent.'),
     C('a4-his-402', 4, T, 'Dans un petit atelier de Paris', 'vivre', 'vit', 'une jeune apprentie verrière.', 'Qui est-ce qui vit là ? « Une jeune apprentie », placée après le verbe : singulier, donc elle vit.'),

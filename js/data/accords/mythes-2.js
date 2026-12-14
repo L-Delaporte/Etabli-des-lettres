@@ -53,7 +53,7 @@
     E('a5-myt-407', 4, T, 'Le soir, le char de la déesse Séléné est', 'partir', 'parti', 'à travers le ciel.', 'Le sujet est « le char », pas « la déesse Séléné » : il est masculin singulier, donc le participe reste « parti ».'),
     E('a5-myt-408', 4, T, 'Les filles du géant Atlas, les Pléiades, sont', 'devenir', 'devenues', 'des étoiles du ciel d\'hiver.', 'Le sujet est « les filles », pas « Atlas » : il est féminin pluriel, donc le participe prend -es, devenues.'),
     E('a5-myt-409', 4, T, 'Pénélope et son fils Télémaque sont', 'rester', 'restés', 'à Ithaque en attendant Ulysse.', 'Le sujet réunit Pénélope et Télémaque : avec un féminin et un masculin, le participe va au masculin pluriel.'),
-    E('a5-myt-410', 4, T, 'Castor et Pollux ? Ce sont eux qui, après leur mort, sont', 'devenir', 'devenus', 'la constellation des Gémeaux.', 'Le sujet de « sont » est « qui », mis pour « eux », Castor et Pollux : masculin pluriel, devenus. On n\'accorde pas avec « la constellation ».')
+    E('a5-myt-410', 4, T, 'Castor et Pollux ? Ce sont eux qui, selon la légende, sont', 'devenir', 'devenus', 'la constellation des Gémeaux.', 'Le sujet de « sont » est « qui », mis pour « eux », Castor et Pollux : masculin pluriel, devenus. On n\'accorde pas avec « la constellation ».')
   ]);
 
   LettresBank.add('acc-6', [
@@ -67,7 +67,7 @@
     H('a6-myt-107', 1, T, 'Le Titan Prométhée a', 'donner', 'donné', 'le feu aux humains.', 'Il a donné quoi ? « le feu », placé après le verbe : avec « avoir », le participe ne s\'accorde pas, donné.', ['donnée', 'donnés', 'donner']),
     H('a6-myt-108', 1, T, 'Le poète Homère a', 'raconter', 'raconté', 'les voyages d\'Ulysse dans l\'Odyssée.', 'Il a raconté quoi ? « les voyages », placés après le verbe : avec « avoir », le participe ne prend pas de s.', ['racontés', 'racontée', 'raconter']),
     H('a6-myt-109', 1, T, 'Le héros Thésée a', 'suivre', 'suivi', 'le fil d\'Ariane pour sortir du labyrinthe.', 'Il a suivi quoi ? « le fil d\'Ariane », placé après le verbe : avec « avoir », le participe reste « suivi ».', ['suivie', 'suivis', 'suivre']),
-    H('a6-myt-110', 1, T, 'La déesse Rhéa a', 'cacher', 'caché', 'le petit Zeus dans une grotte de Crète.', 'Avec « avoir », on n\'accorde pas avec le sujet « Rhéa ». Elle a caché quoi ? « le petit Zeus », placé après.', ['cachée', 'cachés', 'cacher']),
+    H('a6-myt-110', 1, T, 'La déesse Rhéa a', 'cacher', 'caché', 'le petit Zeus dans une grotte de Crète.', 'Avec « avoir », on n\'accorde pas avec le sujet « Rhéa ». Elle a caché qui ? « le petit Zeus », placé après.', ['cachée', 'cachés', 'cacher']),
 
     // Palier 2 : saisie, toujours sans accord
     H('a6-myt-201', 2, T, 'Les trois Nornes ont', 'arroser', 'arrosé', 'les racines du grand frêne Yggdrasil.', 'Elles ont arrosé quoi ? « les racines », placées après : avec « avoir », pas d\'accord avec le sujet ni avec elles.'),
@@ -76,7 +76,7 @@
     H('a6-myt-204', 2, T, 'La nymphe Calypso a', 'aider', 'aidé', 'Ulysse à construire un radeau.', 'Elle a aidé qui ? « Ulysse », placé après le verbe : avec « avoir », le participe ne s\'accorde pas avec Calypso.'),
     H('a6-myt-205', 2, T, 'Selon les Égyptiens, le dieu Thot a', 'inventer', 'inventé', 'l\'écriture.', 'Il a inventé quoi ? « l\'écriture », placée après le verbe : avec « avoir », le participe reste « inventé ».'),
     H('a6-myt-206', 2, T, 'Odin a', 'boire', 'bu', 'à la source de Mimir pour devenir très sage.', 'Il n\'y a pas de réponse à « quoi ? » placée avant : avec « avoir », le participe de « boire » reste « bu ».'),
-    H('a6-myt-207', 2, T, 'Guanyin, la déesse de la Miséricorde, a', 'protéger', 'protégé', 'le moine Tripitaka pendant son voyage.', 'Elle a protégé quoi ? « le moine », placé après : avec « avoir », pas d\'accord.'),
+    H('a6-myt-207', 2, T, 'Guanyin, la déesse de la Miséricorde, a', 'protéger', 'protégé', 'le moine Tripitaka pendant son voyage.', 'Elle a protégé qui ? « le moine », placé après : avec « avoir », pas d\'accord.'),
     H('a6-myt-208', 2, T, 'Les Égyptiens disent que le dieu Ptah a', 'créer', 'créé', 'le monde par sa parole.', 'Il a créé quoi ? « le monde », placé après le verbe : avec « avoir », le participe reste « créé », avec deux é.'),
     H('a6-myt-209', 2, T, 'Les compagnes d\'Artémis ont', 'courir', 'couru', 'dans les forêts toute la journée.', 'Il n\'y a pas de réponse à « quoi ? », et avec « avoir » on n\'accorde jamais avec le sujet : on écrit « couru ».'),
     H('a6-myt-210', 2, T, 'Persée et Andromède ont', 'avoir', 'eu', 'plusieurs enfants.', 'Ils ont eu quoi ? « plusieurs enfants », placés après le verbe : avec « avoir », le participe reste « eu ».'),
@@ -153,7 +153,7 @@
     K('a7-myt-407', 4, T, 'Dans l\'eau du Nil, les écailles des crocodiles de Sobek semblent', 'kaki', 'kaki', '.', '« Kaki » vient d\'un nom : cette couleur reste invariable, même après « semblent » et avec « les écailles ».'),
     K('a7-myt-408', 4, T, 'Au lever du jour, les montagnes autour de l\'Olympe deviennent', 'rose', 'roses', '.', 'Après « deviennent », la couleur parle de « les montagnes » : « rose » fait partie des couleurs qui s\'accordent.'),
     K('a7-myt-409', 4, T, 'Les fleurs de lotus qui s\'ouvrent au lever de Râ sont', 'bleu pâle', 'bleu pâle', '.', '« Bleu pâle » est fait de deux mots : cette couleur reste invariable, même avec « les fleurs ».'),
-    K('a7-myt-410', 4, T, 'Sur les peintures, les bras et les jambes du dieu Osiris sont', 'vert', 'verts', '.', 'Le chef réunit « les bras » et « les jambes » : masculin et féminin ensemble donnent le masculin pluriel, verts.')
+    K('a7-myt-410', 4, T, 'Sur les peintures, le visage et les mains du dieu Osiris sont', 'vert', 'verts', '.', 'Le chef réunit « le visage » et « les mains » : masculin et féminin ensemble donnent le masculin pluriel, verts.')
   ]);
 
   LettresBank.add('acc-8', [
@@ -185,7 +185,7 @@
     N('a8-myt-301', 3, T, 'Grâce au dieu Thot, l\'année égyptienne passe à', '365', 'trois cent soixante-cinq', 'jours.', '« Cent » est suivi de « soixante-cinq » : il ne prend pas de s. Un trait d\'union relie « soixante » et « cinq ».'),
     N('a8-myt-302', 3, T, 'Le dieu Hélios possède', '350', 'trois cent cinquante', 'vaches, réparties en sept troupeaux.', '« Cent » est multiplié par trois, mais suivi de « cinquante » : il ne termine pas le nombre, donc pas de s.'),
     N('a8-myt-303', 3, T, 'Le mont Olympe, demeure des dieux grecs, s\'élève à', '2 918', 'deux mille neuf cent dix-huit', 'mètres.', '« Mille » ne prend jamais de s, et « cent » est suivi de « dix-huit » : il ne prend pas de s non plus.'),
-    N('a8-myt-304', 3, T, 'Les Égyptiens honorent le dieu Râ depuis plus de', '4 500', 'quatre mille cinq cents', 'ans.', '« Mille » reste invariable. « Cent », multiplié par cinq et à la fin du nombre, prend un s : cinq cents.'),
+    N('a8-myt-304', 3, T, 'Les Égyptiens ont commencé à honorer le dieu Râ il y a plus de', '4 500', 'quatre mille cinq cents', 'ans.', '« Mille » reste invariable. « Cent », multiplié par cinq et à la fin du nombre, prend un s : cinq cents.'),
     N('a8-myt-305', 3, T, 'L\'allée des sphinx relie les temples de Louxor et de Karnak sur', '2 700', 'deux mille sept cents', 'mètres.', '« Mille » ne prend jamais de s. « Cent », multiplié par sept, termine le nombre : il prend un s.'),
     N('a8-myt-306', 3, T, 'Selon un poème viking, Odin réunit au Valhalla', '432 000', 'quatre cent trente-deux mille', 'guerriers.', '« Cent » est suivi de « trente-deux » : pas de s. « Mille » reste invariable, et un trait d\'union relie « trente » et « deux ».'),
     N('a8-myt-307', 3, T, 'Ce grand livre de légendes égyptiennes fait', '280', 'deux cent quatre-vingts', 'pages.', '« Cent » est suivi d\'un autre nombre : pas de s. « Vingt », multiplié par quatre, termine le nombre : quatre-vingts.'),
@@ -194,7 +194,7 @@
     N('a8-myt-310', 3, T, 'Le jeu de piste du musée propose', '99', 'quatre-vingt-dix-neuf', 'énigmes sur les héros grecs.', '« Vingt » est suivi de « dix-neuf » : il ne termine pas le nombre, donc pas de s. Tout est relié par des traits d\'union.'),
 
     // Palier 4 : saisie, pièges (vingt et cent devant mille, et un, grands nombres)
-    N('a8-myt-401', 4, T, 'D\'autres auteurs disent que le phénix revient tous les', '1 461', 'mille quatre cent soixante et un', 'ans.', '« Mille » reste invariable, « cent » est suivi d\'un nombre, et l\'on écrit « soixante et un » avec « et ».'),
+    N('a8-myt-401', 4, T, 'D\'autres auteurs disent que le phénix revient tous les', '1 461', 'mille quatre cent soixante et un', 'ans.', '« Mille » reste invariable, « cent » est suivi d\'un nombre, et l\'on écrit « soixante et un » avec « et ».', { variants: ['quatorze cent soixante et un', 'quatorze-cent-soixante-et-un'] }),
     N('a8-myt-402', 4, T, 'Le long poème de l\'Iliade compte', '15 693', 'quinze mille six cent quatre-vingt-treize', 'vers.', '« Cent » et « vingt » sont suivis d\'autres nombres : aucun des deux ne prend de s. « Mille » reste invariable.'),
     N('a8-myt-403', 4, T, 'Le nouveau jeu sur les dieux égyptiens compte déjà', '80 000', 'quatre-vingt mille', 'joueurs.', 'Piège : devant « mille », « vingt » ne termine pas le nombre. Il ne prend donc pas de s, quatre-vingt mille.'),
     N('a8-myt-404', 4, T, 'Chaque année, ce musée accueille', '200 000', 'deux cent mille', 'visiteurs dans ses salles des dieux grecs.', 'Piège : devant « mille », « cent » ne termine pas le nombre. Il ne prend donc pas de s, deux cent mille.'),
@@ -203,6 +203,6 @@
     N('a8-myt-407', 4, T, 'L\'allée de Louxor était bordée d\'environ', '1 050', 'mille cinquante', 'sphinx.', 'On n\'écrit pas « un » devant « mille », qui ne prend jamais de s, et « cinquante » ne change pas.'),
     N('a8-myt-408', 4, T, 'Ouvre ton livre de mythes à la page', '200', 'deux cent', ': elle raconte le voyage de Thor chez les géants.', 'Piège : « la page deux cent », c\'est la deux-centième page. Le nombre donne un rang : « cent » ne prend pas de s.'),
     N('a8-myt-409', 4, T, 'Le chapitre', '80', 'quatre-vingt', 'de notre recueil raconte la naissance du cheval Sleipnir.', 'Piège : « le chapitre quatre-vingt », c\'est le quatre-vingtième. Le nombre donne un rang : « vingt » ne prend pas de s.'),
-    N('a8-myt-410', 4, T, 'L\'Islandais Snorri Sturluson met par écrit les aventures de Thor vers l\'an', '1 220', 'mille deux cent vingt', '.', 'Dans une date, « mille » reste invariable. « Cent » est suivi de « vingt », et « vingt » n\'est pas multiplié : aucun s.')
+    N('a8-myt-410', 4, T, 'L\'Islandais Snorri Sturluson met par écrit les aventures de Thor vers l\'an', '1 220', 'mille deux cent vingt', '.', 'Dans une date, « mille » reste invariable. « Cent » est suivi de « vingt », et « vingt » n\'est pas multiplié : aucun s.', { variants: ['mil deux cent vingt', 'mil-deux-cent-vingt', 'douze cent vingt', 'douze-cent-vingt'] })
   ]);
 })();

@@ -170,7 +170,7 @@
   LettresBank.add('us-12', [
     // Palier 1 : QCM, une carte différente par question
     Mu('u12-cui-101', 1, T, 'Chez son grand-père, Heidi boit le', 'lai…', 'lait', 'frais des chèvres.', 'Pense à « laitier » et à « laitage » : on y entend le t. Le mot « lait » finit donc par un t muet.', ['laid', 'lais', 'lai']),
-    Do('u12-cui-102', 1, T, 'Dans ma tablette de chocolat, je croque une', 'noise…e', 'noisette', 'entière.', 'La finale -ette double le t : une noisette, c\'est une petite noix. On écrit deux t, puis un e.', ['noisete', 'noisète', 'noisètte']),
+    Do('u12-cui-102', 1, T, 'Dans ma tablette de chocolat, je croque une', 'noise…e', 'noisette', 'entière.', 'La finale -ette double le t : une noisette, dont le nom vient de « noix ». On écrit deux t, puis un e.', ['noisete', 'noisète', 'noisètte']),
     Ac('u12-cui-103', 1, T, 'Pour la', 'f…te', 'fête', 'de l\'école, chaque famille apporte un gâteau.', 'L\'accent circonflexe remplace un ancien s : on le retrouve dans « festin » et « festival ». On écrit fête.', ['fète', 'féte', 'fette']),
     Mb('u12-cui-104', 1, T, 'Je pose une', 'fra…boise', 'framboise', 'sur chaque petit gâteau.', 'Devant le b, on écrit m au lieu de n : fram-boi-se. Les lèvres se ferment pour dire m, puis b.', ['franboise', 'frenboise', 'fremboise']),
     Ss('u12-cui-105', 1, T, 'En été, je choisis une', 'gla…e', 'glace', 'à la vanille.', 'Le c fait « s » devant e : une glace. Devant le e, pas besoin de cédille ; avec un seul s, on lirait « glaze ».', ['glasse', 'glase', 'glaçe']),
@@ -214,6 +214,6 @@
     Sa('u12-cui-407', 4, T, 'Sur les tomates rôties, mamie parsème quelques brins de', '…ym', 'thym', 'du jardin.', 'Piège : on entend seulement « tin », mais ce nom venu du grec cache deux lettres savantes : un th et un y, le thym.'),
     Ti('u12-cui-408', 4, T, 'Avant de cuisiner, papa part faire quelques', 'commi…ions', 'commissions', 'à l\'épicerie.', 'Piège : les verbes en -mettre donnent -ssion, comme permettre → permission. C\'est pareil pour commission.'),
     Ai('u12-cui-409', 4, T, 'Tandis que le pain cuit, le chat', 'somm…', 'sommeille', 'au coin du four.', 'Piège : ici, c\'est un verbe, le chat sommeille. Fin longue, -eille. Le nom, lui, est court : le sommeil.'),
-    In('u12-cui-410', 4, T, 'Le dimanche, mes sœurs et moi cuisinons', 'ensem…', 'ensemble', '.', 'Piège : ensemble est invariable. Même avec « nous », il ne prend jamais de s : nous cuisinons ensemble.')
+    In('u12-cui-410', 4, T, 'Le dimanche, mes sœurs et moi cuisinons', 'ensem…', 'ensemble', '.', 'Piège : ensemble est invariable. Même avec un sujet au pluriel, il ne prend jamais de s : nous cuisinons ensemble.')
   ]);
 })();

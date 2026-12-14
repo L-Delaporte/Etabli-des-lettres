@@ -88,7 +88,7 @@
     MM('h10-voy-305', 3, T, 'Cet avion à hélices paraît minuscule sur la piste,', 'mais', 'il relie chaque jour des îles très éloignées.', 'On peut dire « pourtant il relie des îles très éloignées » : les deux idées s\'opposent. On écrit donc « mais ».'),
     PR('h10-voy-306', 3, T, 'Le Mont-Saint-Michel, célèbre pour ses grandes marées, se dresse tout', 'près', 'de la côte normande.', 'Le Mont est proche de la côte, il n\'est pas préparé : « près de ». On ne pourrait pas dire « prête de la côte ».'),
     PR('h10-voy-307', 3, T, 'Dans Voyage avec un âne dans les Cévennes, le voyageur est enfin', 'prêt', 'à partir avec son ânesse Modestine.', 'Le voyageur est préparé : « prêt à ». Au féminin, on dirait « la voyageuse est prête ». On écrit « prêt ».'),
-    PR('h10-voy-308', 3, T, 'La valise que ma mère a bouclée hier soir est', 'prête', 'depuis longtemps.', 'Ce qui est préparé, c\'est « la valise », loin du trou, pas « ma mère ». Nom féminin : on écrit « prête ».'),
+    PR('h10-voy-308', 3, T, 'La valise que ma mère a bouclée hier soir est', 'prête', 'pour le départ.', 'Ce qui est préparé, c\'est « la valise », loin du trou, pas « ma mère ». Nom féminin : on écrit « prête ».'),
     PR('h10-voy-309', 3, T, 'Papa et moi, nous sommes', 'prêts', 'pour la longue marche dans les dunes du désert.', 'Papa et moi sommes préparés : c\'est « prêt ». Nous sommes deux et papa est un homme : on écrit « prêts », avec un s.'),
     PR('h10-voy-310', 3, T, 'Le refuge où nous dormirons ce soir est situé assez', 'près', 'du glacier pour l\'entendre craquer la nuit.', '« près du glacier » veut dire « pas loin du glacier ». Le refuge n\'est pas préparé : « près », qui ne change jamais.'),
 
@@ -101,7 +101,7 @@
     PR('h10-voy-406', 4, T, 'Ma sœur et mon cousin, après une bonne nuit à l\'hôtel, sont', 'prêts', 'à visiter Florence.', 'Une fille et un garçon sont préparés : ensemble, on accorde au masculin pluriel. On écrit « prêts », pas « prêtes ».'),
     PR('h10-voy-407', 4, T, 'À la réception de l\'hôtel, le', 'prêt', 'de vélos est gratuit pour tous les clients.', 'Ici, « prêt » est un nom : le fait de prêter, d\'où le t. Ce n\'est pas « près », qui veut dire « pas loin ».'),
     MM('h10-voy-408', 4, T, 'La quenelle est un', 'mets', 'que l\'on goûte souvent à Lyon.', 'Ici, le mot est un nom : « un mets » est un plat. Il garde son s, même au singulier : on écrit « mets ».'),
-    PR('h10-voy-409', 4, T, 'Dépêchons-nous : le dernier bus de la journée est', 'près', 'de partir !', '« près de partir » veut dire « sur le point de partir ». On est « prêt à » partir, mais jamais « prêt de » : on écrit « près ».'),
+    PR('h10-voy-409', 4, T, 'Dépêchons-nous : le dernier bus de la journée est', 'près', 'de partir !', '« près de partir » veut dire « sur le point de partir ». On dit « prêt à » partir, pas « prêt de » : on écrit « près ».'),
     MM('h10-voy-410', 4, T, 'Le voyage est long,', 'mais', 'je mets mes écouteurs et le temps passe vite.', 'Trois sosies ! Le trou peut se remplacer par « pourtant » : « pourtant je mets mes écouteurs ». C\'est « mais ».')
   ]);
 
@@ -124,7 +124,7 @@
     QL('h11-voy-203', 2, T, 'Nous avons envoyé', 'quelques', 'cartes postales depuis Dublin.', '« cartes » est au pluriel : un petit nombre de cartes. Aucun verbe « être » ne suit : on écrit « quelques ».'),
     QL('h11-voy-204', 2, T, 'Mon cousin habite à Montréal depuis', 'quelque', 'temps.', '« quelque temps » veut dire « un certain temps » : « temps » est au singulier ici. On écrit « quelque » sans s.'),
     QL('h11-voy-205', 2, T, 'J\'ai rangé mon billet', 'quelque', 'part dans mon sac.', '« quelque part » veut dire « à un endroit ». Ce n\'est pas devant « soit » : on écrit « quelque » en un mot.'),
-    QL('h11-voy-206', 2, T, 'Dans chaque ville, nous achetons', 'quelque', 'chose de typique.', '« quelque chose » s\'écrit toujours sans s et en un seul mot. Aucun « soit » ne suit : c\'est « quelque ».'),
+    QL('h11-voy-206', 2, T, 'Dans chaque ville, nous achetons', 'quelque', 'chose de typique.', 'Dans « quelque chose » (une chose qu\'on ne précise pas), « quelque » s\'écrit en un seul mot, sans s. Aucun « soit » ne suit : c\'est « quelque ».'),
     QL('h11-voy-207', 2, T, 'Nous irons au sommet à pied,', 'quel que', 'soit le temps demain.', 'Devant « soit », on écrit en deux mots. « le temps » est masculin singulier : on écrit « quel que ».'),
     QL('h11-voy-208', 2, T, 'Le ferry part toujours à l\'heure,', 'quel que', 'soit le nombre de passagers.', 'Devant « soit », on écrit en deux mots, accordé avec « le nombre », masculin singulier : « quel que ».'),
     QL('h11-voy-209', 2, T, 'Nous adorons voyager,', 'quelle que', 'soit la saison.', 'Devant « soit », on écrit en deux mots. « la saison » est féminin singulier : on écrit « quelle que ».'),

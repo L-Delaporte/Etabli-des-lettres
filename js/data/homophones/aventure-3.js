@@ -102,7 +102,7 @@
     ME('h10-ave-407', 4, T, 'Mon père, qui adore les volcans,', 'met', 'toujours sa carte dans sa poche.', 'Le sujet est « mon père », loin du trou : on dirait « il mettait ». Avec « il », on écrit « met ».'),
     PR('h10-ave-408', 4, T, 'Le bateau est', 'prêt', 'à partir : le capitaine attend près du quai.', 'Le bateau est préparé : on dirait « la barque est prête ». C\'est « prêt ». Le « près » de la fin veut dire « pas loin ».'),
     ME('h10-ave-409', 4, T, 'J\'ai rangé', 'mes', 'cartes au trésor, mais tu peux les regarder.', '« Mes cartes » : ce sont les miennes, au singulier « ma carte ». Le « mais » de la suite veut dire « pourtant ».'),
-    PR('h10-ave-410', 4, T, 'Épuisé après dix heures de marche, Sami était', 'près', 'de renoncer quand le refuge apparut enfin.', 'Piège : « près de renoncer » veut dire « sur le point de renoncer ». C\'est « près », qui ne change jamais : on dit « prêt à », jamais « prêt de ».')
+    PR('h10-ave-410', 4, T, 'Épuisé après dix heures de marche, Sami était', 'près', 'de renoncer quand le refuge apparut enfin.', 'Piège : « près de renoncer » veut dire « sur le point de renoncer ». C\'est « près », qui ne change jamais : on dit « prêt à », mais « près de ».')
   ]);
 
   LettresBank.add('homo-11', [
@@ -185,7 +185,7 @@
     TT('h12-ave-201', 2, T, 'Nous avons marché', 'toute', 'la matinée dans la jungle.', '« La matinée » est un nom féminin singulier : on écrit « toute la matinée », avec un e.'),
     QE('h12-ave-202', 2, T, '', 'Quel', 'trésor vont-ils trouver au fond de la grotte ?', '« Trésor » est un nom masculin singulier, et « qu\'il trésor » n\'a pas de sens : on écrit « quel ».'),
     QQ('h12-ave-203', 2, T, '', 'Quand', 'le soleil se couche, nous allumons le feu de camp.', 'On peut dire « lorsque le soleil se couche » : le test marche. On écrit « quand », avec un d.'),
-    PT('h12-ave-204', 2, T, 'Demain, nous partirons', 'plus tôt', 'pour voir le lever du soleil.', 'On peut dire le contraire, « plus tard » : la phrase garde un sens. C\'est « plus tôt », en deux mots.'),
+    PT('h12-ave-204', 2, T, 'Demain, nous partirons une heure', 'plus tôt', 'pour voir le lever du soleil.', 'On peut dire le contraire, « plus tard » : la phrase garde un sens. C\'est « plus tôt », en deux mots.'),
     CT('h12-ave-205', 2, T, '', 'C\'est', 'le plus beau campement de tout le voyage !', 'On peut dire « cela est le plus beau campement » : le test marche. On écrit « c\'est ».'),
     CS('h12-ave-206', 2, T, 'Le capitaine range', 'ses', 'cartes et sa longue-vue.', 'Au singulier, on dirait « sa carte », comme « sa longue-vue » : ce sont les siennes. C\'est « ses ».'),
     NY('h12-ave-207', 2, T, 'Ce sentier est fermé : nous', 'n\'y', 'passerons pas aujourd\'hui.', 'On peut dire « nous ne passerons pas là » : « y » veut dire « sur ce sentier ». C\'est « n\'y ».'),

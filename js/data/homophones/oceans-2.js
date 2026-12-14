@@ -25,7 +25,7 @@
     CE('h5-oce-203', 2, T, 'La baleine bleue est immense :', 'c\'est', 'le plus grand animal de la planète.', 'On peut dire « cela est le plus grand animal » : on présente la baleine bleue, donc « c\'est ».'),
     CE('h5-oce-204', 2, T, 'Après une heure de navigation, le bateau', 's\'est', 'arrêté près du récif pour la plongée.', 'C\'est le verbe « s\'arrêter » : avec « je », on dirait « je me suis arrêté ». On écrit « s\'est ».'),
     CE('h5-oce-205', 2, T, 'La marée', 's\'est', 'retirée et a laissé des flaques pleines de crabes.', 'C\'est le verbe « se retirer » : on dirait « je me suis retiré ». On écrit donc « s\'est ».'),
-    CE('h5-oce-206', 2, T, 'Notre guide', 's\'est', 'équipé d\'une lampe pour explorer la grotte sous-marine.', 'C\'est le verbe « s\'équiper » : avec « je », on dirait « je me suis équipé ». C\'est donc « s\'est ».'),
+    CE('h5-oce-206', 2, T, 'Notre guide', 's\'est', 'servi d\'une lampe pour explorer la grotte sous-marine.', 'C\'est le verbe « se servir » : avec « je », on dirait « je me suis servi ». C\'est donc « s\'est ».'),
     CE('h5-oce-207', 2, T, 'Le vieux marin', 'sait', 'à quelle heure la marée sera haute demain.', 'On peut dire « le vieux marin savait à quelle heure… » : c\'est le verbe savoir, donc « sait ».'),
     CE('h5-oce-208', 2, T, 'Mon oncle, pêcheur depuis trente ans,', 'sait', 'reconnaître chaque coquillage de la plage.', 'Des mots séparent « mon oncle » du verbe, mais on peut dire « mon oncle savait reconnaître » : c\'est le verbe savoir. On écrit « sait ».'),
     CE('h5-oce-209', 2, T, 'Le jeune dauphin rejoint', 'ses', 'compagnons de jeu pour chasser les sardines.', 'Au singulier, on dirait « son compagnon » : ce sont les compagnons du dauphin, les siens. C\'est « ses ».'),

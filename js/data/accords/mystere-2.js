@@ -183,14 +183,14 @@
 
     // Palier 3 : saisie, nombres plus longs et dates
     N('a8-mys-301', 3, T, 'Le livre des énigmes contient', '480', 'quatre cent quatre-vingts', 'devinettes.', '« Cent » est suivi d\'un nombre : pas de s. « Vingt », multiplié par quatre, termine le nombre : quatre-vingts.'),
-    N('a8-mys-302', 3, T, 'La course d\'orientation du collège mesure', '1 300', 'mille trois cents', 'mètres.', 'Pas de « un » devant « mille ». « Cent », multiplié par trois, termine le nombre : trois cents.'),
-    N('a8-mys-303', 3, T, 'Le premier roman de Sherlock Holmes paraît en', '1887', 'mille huit cent quatre-vingt-sept', '.', '« Mille » ne change pas, et « cent » et « vingt » sont suivis d\'autres nombres : aucun s.'),
+    N('a8-mys-302', 3, T, 'La course d\'orientation du collège mesure', '1 300', 'mille trois cents', 'mètres.', 'Pas de « un » devant « mille ». « Cent », multiplié par trois, termine le nombre : trois cents.', { variants: ['treize cents', 'treize-cents'] }),
+    N('a8-mys-303', 3, T, 'Le premier roman de Sherlock Holmes paraît en', '1887', 'mille huit cent quatre-vingt-sept', '.', '« Mille » ne change pas, et « cent » et « vingt » sont suivis d\'autres nombres : aucun s.', { variants: ['dix-huit cent quatre-vingt-sept', 'dix-huit-cent-quatre-vingt-sept'] }),
     N('a8-mys-304', 3, T, 'Le labyrinthe du parc mesure', '220', 'deux cent vingt', 'mètres de long.', '« Cent » est multiplié par deux mais suivi de « vingt » : pas de s. « Vingt » n\'est pas multiplié.'),
     N('a8-mys-305', 3, T, 'Le musée des objets retrouvés expose', '3 200', 'trois mille deux cents', 'trouvailles.', '« Mille » reste invariable. « Cent », multiplié par deux, termine le nombre : il prend un s.'),
     N('a8-mys-306', 3, T, 'L\'enquête du collier dure', '280', 'deux cent quatre-vingts', 'jours.', '« Cent » est suivi d\'un nombre : pas de s. « Vingt », multiplié par quatre, termine le nombre : quatre-vingts.'),
     N('a8-mys-307', 3, T, 'La salle des coffres contient', '405', 'quatre cent cinq', 'clés différentes.', '« Cent » est multiplié par quatre, mais suivi de « cinq » : il ne prend pas de s.'),
     N('a8-mys-308', 3, T, 'Le grand concours d\'énigmes réunit', '9 280', 'neuf mille deux cent quatre-vingts', 'joueurs.', '« Mille » est invariable, « cent » est suivi d\'un nombre : pas de s. « Quatre-vingts » termine le nombre : s.'),
-    N('a8-mys-309', 3, T, 'Le premier roman d\'Agatha Christie paraît en', '1920', 'mille neuf cent vingt', '.', '« Mille » reste invariable. « Cent » est suivi de « vingt », et « vingt » n\'est pas multiplié : aucun s.'),
+    N('a8-mys-309', 3, T, 'Le premier roman d\'Agatha Christie paraît en', '1920', 'mille neuf cent vingt', '.', '« Mille » reste invariable. « Cent » est suivi de « vingt », et « vingt » n\'est pas multiplié : aucun s.', { variants: ['dix-neuf cent vingt', 'dix-neuf-cent-vingt'] }),
     N('a8-mys-310', 3, T, 'Le coffre du jeu de piste contient', '760', 'sept cent soixante', 'pièces en chocolat.', '« Cent » est suivi de « soixante » : il ne termine pas le nombre et ne prend pas de s.'),
 
     // Palier 4 : saisie, pièges (vingt et cent devant mille, et un, et une, cent un)

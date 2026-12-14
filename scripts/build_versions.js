@@ -15,7 +15,12 @@ const ROOT = path.resolve(__dirname, '..');
 const CHECK_ONLY = process.argv.includes('--check');
 const ASSET_RE = /((?:src|href)=")((?:js|css)\/[^"?#]+\.(?:js|css))(?:\?v=[^"]*)?(")/g;
 
-const hash = rel => crypto.createHash('sha1').update(fs.readFileSync(path.join(ROOT, rel))).digest('hex').slice(0, 10);
+// Fins de ligne ramenées à LF : git les normalise (.gitattributes), l'empreinte doit être la même sous Windows et sur GitHub
+const hash = rel => {
+  const buf = fs.readFileSync(path.join(ROOT, rel));
+  const data = /\.(js|css|html|json)$/.test(rel) ? buf.toString('utf8').replace(/\r\n/g, '\n') : buf;
+  return crypto.createHash('sha1').update(data).digest('hex').slice(0, 10);
+};
 const outdated = [];
 
 const indexPath = path.join(ROOT, 'index.html');

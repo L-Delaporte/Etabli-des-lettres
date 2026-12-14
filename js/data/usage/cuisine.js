@@ -36,7 +36,7 @@
     M('u1-cui-302', 3, T, 'Pour le goûter, chaque enfant reçoit un', 'biscui…', 'biscuit', 'et un verre de jus d\'orange.', 'Pense à « biscuiterie », l\'usine où l\'on fabrique les biscuits : le t s\'entend. « Biscuit » garde un t muet.'),
     M('u1-cui-303', 3, T, 'À Montélimar, on fabrique un délicieux', 'nouga…', 'nougat', 'aux amandes et au miel.', 'Pense à « nougatine », une sorte de caramel aux amandes : le t s\'entend. Le mot « nougat » finit par un t muet.'),
     M('u1-cui-304', 3, T, 'Le cuisinier ajoute un peu de', 'lar…', 'lard', 'fumé dans la soupe aux haricots.', 'Pense à « lardon », un petit morceau de lard : on y entend le d. Le mot « lard » finit donc par un d muet.'),
-    M('u1-cui-305', 3, T, 'Sur mes crêpes, je verse un filet de', 'siro…', 'sirop', 'd\'érable.', 'Pense au verbe « siroter », qui vient de « sirop » : on y entend le p. Le mot « sirop » finit donc par un p muet.'),
+    M('u1-cui-305', 3, T, 'Sur mes crêpes, je verse un filet de', 'siro…', 'sirop', 'd\'érable.', 'Pense à « sirupeux », de la même famille : on y entend le p. Le mot « sirop » finit donc par un p muet.'),
     M('u1-cui-306', 3, T, 'Ce velouté de potiron a un', 'goû…', 'goût', 'légèrement sucré qui plaît à toute la famille.', 'Pense au verbe « goûter » ou à l\'adjectif « goûteux » : on y entend le t. Le mot « goût » finit donc par un t muet.'),
     M('u1-cui-307', 3, T, 'Sur le cake, le pâtissier pose un fruit', 'confi…', 'confit', 'rouge et brillant.', 'Au féminin, on dit « confite », comme une orange confite : le t s\'entend. Le mot « confit » garde un t muet.'),
     M('u1-cui-308', 3, T, 'Après le couscous, nous savourons un', 'sorbe…', 'sorbet', 'au citron vert servi dans des coupes givrées.', 'Pense à « sorbetière », l\'appareil qui fabrique les sorbets : on y entend le t. Le mot « sorbet » finit donc par un t muet.'),
@@ -49,10 +49,10 @@
     M('u1-cui-403', 4, T, 'Ce petit chou à la vanille est', 'exqui…', 'exquis', ': on en reprendrait volontiers !', 'Au féminin, on dit « exquise » : le s s\'entend et chante « z ». « Exquis » finit donc par un s muet, pas un z.'),
     M('u1-cui-404', 4, T, 'De tous les gâteaux de la boulangerie, le mille-feuille reste mon dessert', 'favor…', 'favori', '.', 'Piège ! Au féminin, on dit « favorite », avec un t, mais le masculin « favori » s\'écrit sans lettre muette. C\'est l\'exception de la carte.'),
     M('u1-cui-405', 4, T, 'Avant le repas, je mets le', 'couver…', 'couvert', 'pour toute la famille.', 'Pense à « couverture » ou à « couverte » : on y entend le t. Le mot « couvert » finit donc par un t muet.'),
-    M('u1-cui-406', 4, T, 'Pour le repas de fête, le chef prépare chaque', 'me…', 'mets', 'avec un soin infini.', 'Piège ! Un mets, c\'est un plat cuisiné : il finit par un t et un s muets, même au singulier. Ne le confonds pas avec « il met », du verbe mettre.'),
+    M('u1-cui-406', 4, T, 'Pour le repas de fête, le chef prépare chaque', 'me…', 'mets', 'du menu avec un soin infini.', 'Piège ! Un mets, c\'est un plat cuisiné : il finit par un t et un s muets, même au singulier. Ne le confonds pas avec « il met », du verbe mettre.'),
     M('u1-cui-407', 4, T, 'Cette orange est si juteuse qu\'elle remplit à elle seule un grand verre de', 'ju…', 'jus', '.', 'Piège ! « Juteux » fait entendre un t, mais « jus » finit par un s muet. Ici, le mot de la famille trompe : c\'est un mot à mémoriser.'),
     M('u1-cui-408', 4, T, 'Sur la balance de la cuisine, je vérifie le', 'poi…', 'poids', 'exact de la farine.', 'Piège ! On pense à « peser », qui n\'aide pas : « poids » prend deux lettres muettes, un d et un s. Ne le confonds pas avec les petits « pois ».'),
-    M('u1-cui-409', 4, T, 'Mamie fait cuire un', 'coin…', 'coing', 'avec du sucre pour préparer une gelée ambrée et parfumée.', 'Pense à « cognassier », l\'arbre qui donne ce fruit : on y entend le g. Le fruit s\'écrit « coing », à ne pas confondre avec le « coin » de la table.'),
+    M('u1-cui-409', 4, T, 'Mamie fait cuire un', 'coin…', 'coing', 'avec du sucre pour préparer une gelée ambrée et parfumée.', 'Pense à « cognassier », l\'arbre qui donne ce fruit : on y voit le g. Le fruit s\'écrit « coing », à ne pas confondre avec le « coin » de la table.'),
     M('u1-cui-410', 4, T, 'En camping, nous faisons cuire les pâtes sur un', 'récha…', 'réchaud', '.', 'Le réchaud sert à chauffer : il vient de « chaud ». Au féminin, on dit « chaude », donc on écrit le d muet.')
   ]);
 
@@ -175,7 +175,7 @@
     B('u4-cui-203', 2, T, 'Ce gâteau au citron', 'se…ble', 'semble', 'délicieux.', 'Devant le b, on écrit m au lieu de n : il sem-ble. Les lèvres se ferment pour dire m, puis b.'),
     B('u4-cui-204', 2, T, 'Mon frère', 'e…broche', 'embroche', 'les tomates cerises sur des piques.', 'Devant le b, on écrit m au lieu de n : il em-bro-che, il pique sur une broche.'),
     B('u4-cui-205', 2, T, 'Au Japon, les légumes en', 'te…pura', 'tempura', 'sont frits dans une pâte légère.', 'Devant le p, on écrit m au lieu de n : tem-pu-ra, un plat japonais.'),
-    B('u4-cui-206', 2, T, 'En Argentine, on mange des', 'e…panadas', 'empanadas', ', de petits chaussons farcis.', 'Devant le p, on écrit m au lieu de n : em-pa-na-das, des chaussons venus d\'Amérique du Sud.'),
+    B('u4-cui-206', 2, T, 'En Argentine, on mange des', 'e…panadas', 'empanadas', ', de petits chaussons farcis.', 'Devant le p, on écrit m au lieu de n : em-pa-na-das, des chaussons très appréciés en Amérique du Sud.'),
     B('u4-cui-207', 2, T, 'Aux Antilles, le', 'colo…bo', 'colombo', 'est un plat parfumé aux épices.', 'Devant le b, on écrit m au lieu de n : co-lom-bo. Les lèvres se ferment pour m et pour b.'),
     B('u4-cui-208', 2, T, 'Après le repas, la cuisine du chef est', 'i…peccable', 'impeccable', '.', 'Devant le p, on écrit m au lieu de n : im-pec-ca-ble, c\'est-à-dire parfaitement propre.'),
     B('u4-cui-209', 2, T, 'Ma sœur', 'e…prunte', 'emprunte', 'un moule à tarte à la voisine.', 'Devant le p, on écrit m au lieu de n : elle em-prun-te le moule, puis elle le rendra.'),

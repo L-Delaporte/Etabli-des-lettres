@@ -159,7 +159,7 @@
   LettresBank.add('gram-11', [
     // Palier 1 : un mot de chaque sorte, dans des phrases simples
     V('g11-ani-101', 1, T, 'Dans « Le lièvre de La Fontaine court très vite », quelle est la nature du mot [vite] ?', ADV, sauf(ADV, F11), '« Vite » ne change jamais et précise le verbe « court » : il court comment ? vite. C\'est un adverbe.'),
-    V('g11-ani-102', 1, T, 'Dans « Mowgli grandit dans la jungle avec les loups », quelle est la nature du mot [dans] ?', PREP, sauf(PREP, F11), '« Dans » introduit le groupe « la jungle » : il grandit dans la jungle. Un mot qui introduit un groupe est une préposition.'),
+    V('g11-ani-102', 1, T, 'Dans « Mowgli grandit dans la jungle avec les loups », quelle est la nature du mot [dans] ?', PREP, sauf(PREP, F11), '« Dans » introduit le groupe « la jungle » : il grandit dans la jungle. Un mot invariable qui introduit un groupe est une préposition.'),
     V('g11-ani-103', 1, T, 'Dans « Le chat est petit mais il saute très haut », quelle est la nature du mot [mais] ?', CCO, sauf(CCO, F11), '« Mais » relie deux propositions. Il fait partie de la liste mais, ou, et, or, ni, car : c\'est une conjonction de coordination.'),
     V('g11-ani-104', 1, T, 'Dans « Le chien remue la queue quand son maître rentre », quelle est la nature du mot [quand] ?', CSUB, sauf(CSUB, F11), '« Quand » introduit la proposition « quand son maître rentre », qui dépend de la principale : conjonction de subordination.'),
     V('g11-ani-105', 1, T, 'Dans « Les dauphins jouent souvent près des bateaux », quelle est la nature du mot [souvent] ?', ADV, sauf(ADV, F11), '« Souvent » ne change jamais et précise le verbe « jouent » : ils jouent quand ? souvent. C\'est un adverbe.'),

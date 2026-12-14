@@ -21,7 +21,7 @@
 
     // Palier 2 : saisie, surtout avec avoir
     Q('c9-mys-201', 2, T, 'Quand l\'enquêteur est arrivé, nous', B, 'avions', 'déjà rangé les indices dans une boîte.', 'Le rangement a eu lieu avant son arrivée : plus-que-parfait. « Ranger » prend avoir, à l\'imparfait avec « nous » : avions.'),
-    Q('c9-mys-202', 2, T, 'Quand la maîtresse a ouvert la porte, les élèves', B, 'avaient', 'fini de décoder le message.', 'Ils ont fini avant que la porte s\'ouvre : plus-que-parfait. « Finir » prend avoir : avec « les élèves » (ils), avaient.'),
+    Q('c9-mys-202', 2, T, 'Quand la maîtresse a ouvert la porte, les élèves', B, 'avaient', 'déjà fini de décoder le message.', 'Ils ont fini avant que la porte s\'ouvre : plus-que-parfait. « Finir » prend avoir : avec « les élèves » (ils), avaient.'),
     Q('c9-mys-203', 2, T, 'Ce matin-là, tu étais fier : tu', B, 'avais', 'trouvé la clé du coffre la veille.', '« La veille » place la trouvaille avant ce matin-là : plus-que-parfait. « Trouver » prend avoir : avec « tu », avais.'),
     Q('c9-mys-204', 2, T, 'Quand le docteur Watson alluma la lumière, Sherlock Holmes', B, 'avait', 'déjà repéré les empreintes.', 'Holmes a repéré les empreintes avant que la lumière s\'allume : plus-que-parfait. « Repérer » prend avoir : il avait.'),
     Q('c9-mys-205', 2, T, 'Lorsque grand-père rentra, vous', B, 'aviez', 'déjà déchiffré sa vieille carte au trésor.', 'Le déchiffrage précède le retour de grand-père : plus-que-parfait. « Déchiffrer » prend avoir : avec « vous », aviez.'),
@@ -100,7 +100,7 @@
     J('c10-mys-404', 4, T, 'Il faut que vous', 'voir', 'voyiez', 'ces empreintes de près avec la loupe.', 'Après « il faut que », subjonctif. « Voir » fait « voy- » avec « vous », puis -iez : que vous voyiez, avec y et i.'),
     J('c10-mys-405', 4, T, 'Le professeur veut que vous', 'étudier', 'étudiiez', 'le vieux plan du collège.', '« Vouloir que » demande le subjonctif. Radical « étudi- » et terminaison -iez : deux i se suivent, étudiiez.'),
     J('c10-mys-406', 4, T, 'Avant que nous', 'revenir', 'revenions', 'au club, cachez bien le dernier indice.', '« Avant que » demande le subjonctif. Avec « nous », « revenir » garde « reven- » et prend -ions : revenions.'),
-    J('c10-mys-407', 4, T, 'Bien que vous', 'craindre', 'craigniez', 'un peu le noir, vous descendez courageusement à la cave.', '« Bien que » demande le subjonctif. « Craindre » fait « craign- », puis -iez avec « vous » : n\'oubliez pas le i après gn, craigniez.'),
+    J('c10-mys-407', 4, T, 'Bien que vous', 'craindre', 'craigniez', 'un peu le noir, vous descendez courageusement à la cave.', '« Bien que » demande le subjonctif. « Craindre » fait « craign- », puis -iez avec « vous » : n\'oublie pas le i après gn, craigniez.'),
     J('c10-mys-408', 4, T, 'Il faut que nous', 'réunir', 'réunissions', 'les indices du jour sur la grande table.', 'Après « il faut que », subjonctif. « Réunir » est comme « finir » : avec « nous », -issions, réunissions.'),
     J('c10-mys-409', 4, T, 'Avant que vous', 'ouvrir', 'ouvriez', 'le coffre, devinez ce qu\'il contient.', '« Avant que » demande le subjonctif. « Ouvrir » se conjugue comme un verbe en -er : avec « vous », -iez, ouvriez.'),
     J('c10-mys-410', 4, T, 'Bien que nous', 'connaître', 'connaissions', 'ce parc, ce jeu de piste nous surprend.', '« Bien que » demande le subjonctif. « Connaître » devient « connaiss- » : avec « nous », -ions, connaissions.')
@@ -138,7 +138,7 @@
     A('c11-mys-304', 3, T, 'Les dernières énigmes du livre sont', 'dérouter', 'déroutantes', 'pour les plus jeunes.', 'Le mot dit comment sont « les énigmes » : c\'est un adjectif, accordé au féminin pluriel, déroutantes.'),
     A('c11-mys-305', 3, T, 'Les détectives,', 'voir', 'voyant', 'la porte entrouverte, entrent sans bruit.', 'Le mot est suivi d\'un complément (« la porte ») : participe présent, invariable. Radical de « nous voyons » : voyant.'),
     A('c11-mys-306', 3, T, 'Une carte aux couleurs', 'éclater', 'éclatantes', 'était cachée sous le plancher.', 'Le mot décrit « les couleurs » : c\'est un adjectif, accordé au féminin pluriel avec couleurs, éclatantes.'),
-    A('c11-mys-307', 3, T, 'Les filles du club,', 'espérer', 'espérant', 'trouver un nouvel indice, fouillent la bibliothèque.', 'Le mot est suivi d\'un complément (« trouver un indice ») : participe présent, invariable, espérant.'),
+    A('c11-mys-307', 3, T, 'Les filles du club,', 'espérer', 'espérant', 'trouver un nouvel indice, fouillent la bibliothèque.', 'Le mot est suivi d\'un complément (« trouver un nouvel indice ») : participe présent, invariable, espérant.'),
     A('c11-mys-308', 3, T, 'Des lanternes', 'clignoter', 'clignotantes', 'balisent le parcours du jeu de piste.', 'Le mot décrit une qualité des « lanternes » : c\'est un adjectif, accordé au féminin pluriel, clignotantes.'),
     A('c11-mys-309', 3, T, 'Les traces de pas,', 'mener', 'menant', 'toutes vers le vieux puits, ont guidé les enquêtrices jusqu\'au trésor.', 'Le mot est suivi d\'un complément (« vers le vieux puits ») : participe présent, invariable, même après « les traces ».'),
     A('c11-mys-310', 3, T, 'Mes cousines sont des enquêtrices très', 'exiger', 'exigeantes', 'avec les indices.', '« Très » montre une qualité : adjectif, accordé avec « enquêtrices ». On garde le e après le g : exigeantes.'),
@@ -197,7 +197,7 @@
     // Palier 3 : saisie
     Q2('c12-mys-301', 3, T, 'Quand le gardien est revenu, les visiteuses', 'être ou avoir', 'étaient', 'déjà reparties vers la salle des cartes.', '« Déjà » : elles sont reparties avant son retour, c\'est le plus-que-parfait. « Repartir » prend être : étaient, et reparties s\'accorde.'),
     A2('c12-mys-302', 3, T, 'Les lanternes,', 'éclairer', 'éclairant', 'le chemin, guident les enquêteurs.', 'Le mot est suivi d\'un complément (« le chemin ») : participe présent, invariable même après « les lanternes ».'),
-    P('c12-mys-303', 3, T, 'En ce moment, vous', 'faire', 'faites', 'un plan du manoir, et nous vous aidons.', '« En ce moment » et « nous aidons » indiquent le présent. « Faire » est irrégulier : vous faites, et non vous faisez.'),
+    P('c12-mys-303', 3, T, 'En ce moment, vous', 'faire', 'faites', 'un plan du manoir, et nous vous aidons.', '« En ce moment » et « nous vous aidons » indiquent le présent. « Faire » est irrégulier : vous faites, et non vous faisez.'),
     I('c12-mys-304', 3, T, 'À cette époque, nous', 'commencer', 'commencions', 'chaque partie par une énigme.', '« À cette époque » décrit une habitude passée : imparfait. Avec « nous », -ions ; devant le i, pas de cédille.'),
     F('c12-mys-305', 3, T, 'Quand tu seras grande, tu', 'devenir', 'deviendras', 'une enquêtrice célèbre.', '« Quand tu seras grande » annonce le futur. « Devenir » change de radical, « deviendr- » : tu deviendras.'),
     E('c12-mys-306', 3, T, 'Vous', 'cacher', 'cachez', 'le message, puis vous effacez vos traces.', '« Vous effacez » est au présent : « vous » demande la terminaison -ez. Comme « vous prenez » : cachez.'),

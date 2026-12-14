@@ -36,10 +36,10 @@
     Q('c9-cui-203', 2, T, 'Quand je suis arrivée chez ma tante, elle', B, 'était', 'déjà partie chercher des croissants.', '« Déjà » : elle est partie avant mon arrivée, c\'est le plus-que-parfait. « Partir » fait partie de la quinzaine de verbes qui prennent être (aller, venir, arriver…), et « partie » s\'accorde.'),
     Q('c9-cui-204', 2, T, 'Lorsque nous avons goûté le chili, tu', B, 'avais', 'déjà ajouté une pincée de cumin.', 'Le cumin a été ajouté avant la dégustation : plus-que-parfait. « Ajouter » prend avoir, avec « tu » : tu avais.'),
     Q('c9-cui-205', 2, T, 'Quand la cloche du goûter a sonné, les élèves', B, 'étaient', 'déjà sortis dans la cour avec leurs pommes.', 'Les élèves sont sortis avant la cloche : plus-que-parfait. « Sortir » sans complément prend être, comme entrer ou partir : ils étaient.'),
-    Q('c9-cui-206', 2, T, 'Quand vous êtes rentrés, nous', B, 'avions', 'préparé des nems et des rouleaux de printemps.', 'Les nems ont été préparés avant votre retour : plus-que-parfait. « Préparer » prend avoir, avec « nous » : avions.'),
+    Q('c9-cui-206', 2, T, 'Quand vous êtes rentrés, nous', B, 'avions', 'déjà préparé des nems et des rouleaux de printemps.', 'Les nems ont été préparés avant votre retour : plus-que-parfait. « Préparer » prend avoir, avec « nous » : avions.'),
     Q('c9-cui-207', 2, T, 'En arrivant à la boulangerie, j\'ai vu que tu', B, 'étais', 'venu acheter du pain avant moi.', '« Avant moi » : ta venue précède la mienne, c\'est le plus-que-parfait. « Venir » prend être, avec « tu » : tu étais.'),
     Q('c9-cui-208', 2, T, 'Les tartines étaient prêtes : vous', B, 'aviez', 'beurré le pain avant notre réveil.', '« Avant notre réveil » : action passée avant une autre, plus-que-parfait. « Beurrer » prend avoir, avec « vous » : aviez.'),
-    Q('c9-cui-209', 2, T, 'Lorsque les invités ont goûté la paella, le chef', B, 'avait', 'ajouté des crevettes et du safran.', 'Le chef a cuisiné avant la dégustation : plus-que-parfait. Avec le verbe « ajouter », on prend avoir : il avait.'),
+    Q('c9-cui-209', 2, T, 'Lorsque les invités ont goûté la paella, le chef', B, 'avait', 'déjà ajouté des crevettes et du safran.', 'Le chef a cuisiné avant la dégustation : plus-que-parfait. Avec le verbe « ajouter », on prend avoir : il avait.'),
     Q('c9-cui-210', 2, T, 'La pâte à pizza était bien gonflée, car nous', B, 'avions', 'attendu deux heures avant de l\'étaler.', 'L\'attente a précédé le moment où la pâte était gonflée : plus-que-parfait. « Attendre » prend avoir : nous avions.'),
 
     // Palier 3 : saisie, accords et compléments
@@ -140,7 +140,7 @@
     A('c11-cui-207', 2, T, 'Ma sœur a préparé une citronnade', 'pétiller', 'pétillante', 'pour le pique-nique.', '« Pétillante » décrit la citronnade : c\'est un adjectif, accordé au féminin singulier avec -ante.'),
     A('c11-cui-208', 2, T, 'Nous avons dégusté des frites bien', 'croustiller', 'croustillantes', 'avec de la mayonnaise.', '« Croustillantes » décrit les frites : c\'est un adjectif, accordé au féminin pluriel avec -antes.'),
     A('c11-cui-209', 2, T, 'Le boulanger façonne les baguettes en', 'parler', 'parlant', 'avec ses clients.', 'Après « en », c\'est un gérondif : le participe présent ne change jamais et se termine par -ant : en parlant.'),
-    A('c11-cui-210', 2, T, 'Les pommes de terre,', 'cuire', 'cuisant', 'dans l\'eau salée, deviennent tendres.', '« Cuisant dans l\'eau » montre une action en cours : participe présent, invariable, formé sur « nous cuisons ».'),
+    A('c11-cui-210', 2, T, 'Les pommes de terre,', 'cuire', 'cuisant', 'encore dans l\'eau salée, deviennent peu à peu tendres.', '« Cuisant encore » montre une action en cours : participe présent, invariable, formé sur « nous cuisons ».'),
 
     // Palier 3 : saisie
     A('c11-cui-301', 3, T, 'Les épices de ce curry sont', 'surprendre', 'surprenantes', 'pour ceux qui les découvrent.', '« Surprenantes » décrit les épices : c\'est un adjectif, accordé avec « les épices », féminin pluriel.'),
@@ -148,7 +148,7 @@
     A('c11-cui-303', 3, T, 'Ces sablés au beurre, servis encore tièdes, sont', 'craquer', 'craquants', 'sous la dent.', '« Craquants » décrit les sablés, placés loin du mot : c\'est un adjectif, accordé avec « ces sablés », au masculin pluriel.'),
     A('c11-cui-304', 3, T, 'Le cuisinier,', 'craindre', 'craignant', 'de brûler le caramel, baisse aussitôt le feu.', '« Craignant de brûler » a un complément : participe présent, invariable, formé sur « nous craignons » : craignant.'),
     A('c11-cui-305', 3, T, 'Mamie connaît une recette', 'étonner', 'étonnante', 'de tarte aux tomates et au miel.', '« Étonnante » décrit la recette : c\'est un adjectif, accordé avec « une recette », féminin singulier.'),
-    A('c11-cui-306', 3, T, 'Les abricots,', 'mûrir', 'mûrissant', 'au soleil, deviennent très sucrés.', '« Mûrissant au soleil » montre une action en cours : participe présent, invariable, formé sur « nous mûrissons ».', { variants: ['murissant'] }),
+    A('c11-cui-306', 3, T, 'Les abricots,', 'mûrir', 'mûrissant', 'encore au soleil, deviennent chaque jour plus sucrés.', '« Mûrissant encore » montre une action en cours : participe présent, invariable, formé sur « nous mûrissons ».', { variants: ['murissant'] }),
     A('c11-cui-307', 3, T, 'Ces deux cuisinières sont très', 'accueillir', 'accueillantes', 'avec les clients du restaurant.', '« Accueillantes » décrit les cuisinières : c\'est un adjectif, accordé au féminin pluriel avec -antes.'),
     A('c11-cui-308', 3, T, 'Maman,', 'voir', 'voyant', 'nos mains pleines de farine, éclate de rire.', '« Voyant nos mains » a un complément : c\'est un participe présent, invariable, formé sur « nous voyons ».'),
     A('c11-cui-309', 3, T, 'Au marché, les étals de fruits sont', 'charmer', 'charmants', 'sous le soleil du matin.', '« Charmants » décrit les étals : c\'est un adjectif, accordé avec « les étals », au masculin pluriel.'),

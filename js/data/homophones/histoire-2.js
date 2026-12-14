@@ -12,7 +12,7 @@
     CS('h5-his-102', 1, T, "Le bâtisseur de cathédrale prend", "ses", "outils et son tablier de cuir.", "Au singulier, on dirait « son outil », comme « son tablier » : ce sont les outils du bâtisseur. C'est « ses »."),
     CS('h5-his-103', 1, T, "Louis Pasteur observe", "ses", "flacons et son microscope.", "On dirait « son flacon », comme « son microscope » : les flacons sont à Pasteur, ce sont les siens. On écrit « ses »."),
     CS('h5-his-104', 1, T, "", "Ces", "chevaux peints que tu vois là ornent la grotte de Lascaux.", "On montre les chevaux du doigt, ceux que tu vois là. Au singulier, on dirait « ce cheval » : c'est « ces »."),
-    CS('h5-his-105', 1, T, "Au château de Chambord, regarde", "ces", "cheminées-ci : il y en a des dizaines !", "On montre des cheminées précises, celles-ci. Au singulier, on dirait « cette cheminée-ci » : on écrit « ces »."),
+    CS('h5-his-105', 1, T, "Au château de Chambord, regarde", "ces", "cheminées-ci : il y en a des centaines !", "On montre des cheminées précises, celles-ci. Au singulier, on dirait « cette cheminée-ci » : on écrit « ces »."),
     CS('h5-his-106', 1, T, "Dans", "ces", "jardins-là, Le Nôtre a tracé de longues allées.", "On montre des jardins précis, ceux-là. Au singulier, on dirait « ce jardin-là » : c'est donc « ces »."),
     CS('h5-his-107', 1, T, "Regarde cette grande tour de fer :", "c'est", "la tour Eiffel !", "On peut dire « cela est la tour Eiffel » : on présente le monument, c'est donc « c'est »."),
     CS('h5-his-108', 1, T, "", "C'est", "en Chine que le papier a été inventé.", "On peut dire « cela est en Chine que le papier a été inventé » : on présente un pays, donc « c'est »."),
@@ -59,7 +59,7 @@
   LettresBank.add('homo-6', [
     // Palier 1 : QCM plus tôt / plutôt
     PT('h6-his-101', 1, T, "Au Moyen Âge, les moines se réveillent", "plus tôt", "que les villageois.", "On peut dire « ils se réveillent plus tard que les villageois » : la phrase parle du moment, donc « plus tôt »."),
-    PT('h6-his-102', 1, T, "Le jour de la foire, les marchands ouvrent leurs étals", "plus tôt", "le matin.", "On peut dire « ils ouvrent plus tard le matin » : on parle de l'heure, donc « plus tôt »."),
+    PT('h6-his-102', 1, T, "Le jour de la foire, les marchands ouvrent leurs étals une heure", "plus tôt", "que d'habitude.", "On peut dire « une heure plus tard que d'habitude » : on parle de l'heure, donc « plus tôt »."),
     PT('h6-his-103', 1, T, "Grâce au train, les voyageurs arrivent", "plus tôt", "à Paris.", "On peut dire « ils arrivent plus tard à Paris » : c'est le moment qui change, donc « plus tôt »."),
     PT('h6-his-104', 1, T, "Le jeune apprenti aurait aimé finir son vitrail bien", "plus tôt", ".", "On peut dire « bien plus tard » : la phrase parle du temps du travail, donc « plus tôt » en deux mots."),
     PT('h6-his-105', 1, T, "Pour visiter Versailles, partons une heure", "plus tôt", ".", "On peut dire « une heure plus tard » : il s'agit de l'heure du départ, donc « plus tôt » en deux mots."),

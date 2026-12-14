@@ -109,12 +109,12 @@
     L('u10-voy-402', 4, T, 'Ce pont immense fait l\'', 'org…', 'orgueil', 'de toute la ville.', 'Piège : après g, on écrit -ueil et non -euil, pour garder le g dur. L\'orgueil, ici, c\'est la fierté.'),
     L('u10-voy-403', 4, T, 'Je range mon billet de train dans mon', 'portef…', 'portefeuille', '.', 'Piège : c\'est un nom masculin, mais il garde la fin longue, car il contient le mot « feuille ».'),
     L('u10-voy-404', 4, T, 'Le', 'chèvref…', 'chèvrefeuille', 'en fleur parfume la terrasse de l\'auberge.', 'Piège : nom masculin, mais fin longue ! Comme portefeuille, il contient le mot « feuille ».'),
-    L('u10-voy-405', 4, T, 'En Andalousie, on', 'c…', 'cueille', 'des oranges dans les jardins.', 'Piège : c\'est un verbe, donc fin longue. Et après c, on écrit -ueille pour garder le son « k ».'),
-    L('u10-voy-406', 4, T, 'À la ferme, le chant du coq nous', 'rév…', 'réveille', 'de bonne heure.', 'Piège : ici, c\'est le verbe. Le coq nous réveille : fin longue, -eille. Le nom, lui, est court : un réveil.'),
-    L('u10-voy-407', 4, T, 'Le guide nous', 'cons…', 'conseille', 'de partir avant la chaleur.', 'Piège : c\'est le verbe conseiller. Il conseille : fin longue, -eille. Le nom reste court : un conseil.'),
+    L('u10-voy-405', 4, T, 'En Andalousie, on', 'c…', 'cueille', 'des oranges dans les jardins et on les goûte tout de suite.', 'Piège : c\'est un verbe, donc fin longue. Et après c, on écrit -ueille pour garder le son « k ».'),
+    L('u10-voy-406', 4, T, 'À la ferme, le chant du coq nous', 'rév…', 'réveille', 'de bonne heure et nous sautons du lit.', 'Piège : ici, c\'est le verbe. Le coq nous réveille : fin longue, -eille. Le nom, lui, est court : un réveil.'),
+    L('u10-voy-407', 4, T, 'Le guide nous', 'cons…', 'conseille', 'de partir avant la chaleur, et nous l\'écoutons.', 'Piège : c\'est le verbe conseiller. Il conseille : fin longue, -eille. Le nom reste court : un conseil.'),
     L('u10-voy-408', 4, T, 'Nous flânons dans la', 'vi…', 'vieille', 'ville aux maisons colorées.', 'Piège : vieille est un adjectif féminin, accordé avec « ville ». Il prend donc la fin longue, -eille.'),
     L('u10-voy-409', 4, T, 'Quelle chance de découvrir une cascade', 'par…', 'pareille', '!', 'Piège : pareille s\'accorde avec « une cascade », nom féminin : fin longue, -eille. Au masculin : pareil.'),
-    L('u10-voy-410', 4, T, 'Je', 'f…', 'fouille', 'dans mon sac pour retrouver mon passeport.', 'Piège : c\'est un verbe, je fouille. Les verbes prennent toujours la fin longue : -ouille.')
+    L('u10-voy-410', 4, T, 'Je', 'f…', 'fouille', 'dans mon sac et je retrouve enfin mon passeport.', 'Piège : c\'est un verbe, je fouille. Les verbes prennent toujours la fin longue : -ouille.')
   ]);
 
   LettresBank.add('us-11', [
@@ -213,7 +213,7 @@
     Gu('u12-voy-406', 4, T, 'Un', 'villa…ois', 'villageois', 'nous indique gentiment le chemin du lac.', 'Devant o, il faut un e pour garder le g doux de « village » : un villageois, comme nous mangeons.'),
     Sa('u12-voy-407', 4, T, 'Le soir, l\'', 'atmos…ère', 'atmosphère', 'du vieux marché est joyeuse.', 'Piège ! Atmosphère contient le mot « sphère », avec ph. Mais il n\'y a pas de h après le t : at-mos-phè-re.'),
     Ti('u12-voy-408', 4, T, 'Guide de montagne est une belle', 'profe…', 'profession', 'pour qui aime marcher.', 'Piège ! Pense à « professeur » : on y voit deux s. On écrit donc profession, avec -ssion.'),
-    Ai('u12-voy-409', 4, T, 'Ma sœur se', 'débr…', 'débrouille', 'très bien en anglais avec les passants.', 'Piège : c\'est un verbe, elle se débrouille. Les verbes prennent toujours la fin longue, -ouille.'),
+    Ai('u12-voy-409', 4, T, 'Ma sœur se', 'débr…', 'débrouille', 'très bien en anglais : elle parle avec tous les passants.', 'Piège : c\'est un verbe, elle se débrouille. Les verbes prennent toujours la fin longue, -ouille.'),
     In('u12-voy-410', 4, T, 'Le sentier est raide ;', 'toutef…', 'toutefois', 'il reste facile pour les enfants.', 'Toutefois s\'écrit en un seul mot : « toute » collé à « fois ». On garde le e et le s muet.')
   ]);
 })();

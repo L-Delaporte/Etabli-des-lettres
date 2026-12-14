@@ -89,7 +89,7 @@
     PR('h10-oce-206', 2, T, 'Le voilier est', 'prêt', 'pour la grande course autour du monde.', '« prêt » veut dire « préparé » : on dirait « la barque est prête ». Le voilier est masculin : « prêt ».'),
     PR('h10-oce-207', 2, T, 'Emma enfile sa combinaison : elle est', 'prête', 'pour sa première plongée.', '« prête » veut dire « préparée » : Emma est une fille, alors on accorde au féminin.'),
     PR('h10-oce-208', 2, T, 'La baleine est', 'prête', 'à partir vers les mers chaudes pour l\'hiver.', 'La baleine est « préparée » à partir : le mot s\'accorde, et « baleine » est féminin. On écrit « prête ».'),
-    PR('h10-oce-209', 2, T, 'Sur le pont du grand voilier, les matelots sont', 'prêts', 'à hisser les voiles.', '« prêts » veut dire « préparés ». Le sujet est « les matelots », pas « le voilier » : on accorde au masculin pluriel.'),
+    PR('h10-oce-209', 2, T, 'Sur le pont du grand voilier, les matelots sont', 'prêts', 'à hisser les voiles.', '« prêts » veut dire « préparés ». Le sujet est « les matelots », pas « grand voilier » : on accorde au masculin pluriel.'),
     PR('h10-oce-210', 2, T, 'Nos masques et nos tubas sont', 'prêts', ': on peut aller explorer le récif !', 'Les masques et les tubas sont « préparés » : le mot s\'accorde au masculin pluriel. On écrit « prêts ».'),
 
     // Palier 3 : saisie, 5 mes / mais / met / mets puis 5 près / prêt
@@ -213,7 +213,7 @@
     QQ('h12-oce-406', 4, T, '', 'Quant', 'aux baleines, elles chantent pour communiquer.', '« Quant à » veut dire « pour ce qui est de ». « Lorsque aux baleines » n\'a pas de sens : on écrit « quant ».'),
     PT('h12-oce-407', 4, T, 'Ce n\'est pas un requin, c\'est', 'plutôt', 'un gros dauphin.', 'Ici, le mot veut dire « de préférence », « mieux dit ». « plus tard un gros dauphin » n\'a pas de sens : en un mot.'),
     TT('h12-oce-408', 4, T, 'Après la plongée, nous rinçons', 'tout', 'le matériel à l\'eau douce.', '« le matériel » est un nom masculin singulier : on écrit « tout », sans s, même s\'il y a beaucoup d\'objets.'),
-    QE('h12-oce-409', 4, T, 'Je crois', 'qu\'elle', 'a vu une baleine au large.', 'On peut dire « je crois qu\'il a vu une baleine » : c\'est « que » + « elle ». On écrit « qu\'elle ».'),
+    QE('h12-oce-409', 4, T, 'Ma sœur est en haut du phare : je crois', 'qu\'elle', 'a vu une baleine au large.', 'Il s\'agit de ma sœur, et on peut dire « je crois qu\'il a vu une baleine » : c\'est « que » + « elle ». On écrit « qu\'elle ».'),
     PP('h12-oce-410', 4, T, 'Il y a peu de vent : le voilier ne', 'peut', 'pas avancer.', 'On peut dire « ne pouvait pas avancer » : c\'est « peut ». Le « peu » de « peu de vent » veut dire « pas beaucoup ».')
   ]);
 })();

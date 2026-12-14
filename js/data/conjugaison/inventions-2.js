@@ -124,7 +124,7 @@
     O('c7-inv-202', 2, T, '', 'prendre', 'Prends', 'ce petit tournevis pour ouvrir la boîte, Inès.', 'Impératif avec « tu », car on parle à Inès. Hors verbes en -er, on garde le s du présent : prends.'),
     O('c7-inv-203', 2, T, '', 'choisir', 'Choisissez', 'une invention pour votre exposé, les enfants.', 'On parle aux enfants (« votre exposé ») : impératif avec « vous ». Comme « finir » : choisissez.'),
     O('c7-inv-204', 2, T, 'Pour ton exposé,', 'lire', 'lis', 'ce livre sur Louis Braille.', '« Ton exposé » : on parle à une seule personne. Impératif avec « tu » ; « lire » garde son s : lis.'),
-    O('c7-inv-205', 2, T, '', 'écrire', 'Écrivons', 'le mode d\'emploi de notre machine.', '« Notre machine » : l\'ordre inclut celui qui parle. Impératif avec « nous », sur le radical écriv- : écrivons.'),
+    O('c7-inv-205', 2, T, '', 'écrire', 'Écrivons', 'ensemble le mode d\'emploi de notre machine.', '« Ensemble » et « notre machine » : l\'ordre inclut celui qui parle. Impératif avec « nous », sur le radical écriv- : écrivons.'),
     O('c7-inv-206', 2, T, '', 'mettre', 'Mets', 'ta blouse avant d\'entrer dans le laboratoire, Jules.', 'On parle à Jules (« ta blouse ») : impératif avec « tu ». « Mettre » garde le s du présent : mets.'),
     O('c7-inv-207', 2, T, '', 'venir', 'Venez', 'voir notre robot jardinier, monsieur !', '« Monsieur » : on vouvoie la personne, donc impératif avec « vous ». La terminaison est -ez : venez.'),
     O('c7-inv-208', 2, T, 'Avant de commencer,', 'relire', 'relisez', 'les consignes de sécurité, les élèves.', 'On parle aux élèves : impératif avec « vous ». « Relire » se conjugue comme « lire » : relisez.'),
@@ -152,7 +152,7 @@
     O('c7-inv-406', 4, T, '', 'être', 'Soyez', 'curieux et posez des questions aux inventeurs, les enfants !', 'On parle aux enfants, et « posez » est à la 2e personne du pluriel : impératif d\'« être », soyez.'),
     O('c7-inv-407', 4, T, 'Ton robot a fini son parcours :', 'éteindre', 'éteins', '-le pour économiser la batterie, Malo.', '« Éteindre » n\'est pas en -er : à l\'impératif avec « tu », il garde son s, comme au présent : éteins-le.'),
     O('c7-inv-408', 4, T, 'Les piles de ta lampe sont usées :', 'changer', 'change', '-les vite, Zoé !', 'Le s de liaison ne s\'ajoute que devant « en » et « y ». Devant « les », un verbe en -er reste sans s : change-les.'),
-    O('c7-inv-409', 4, T, 'Ce robot sait balayer :', 'laisser', 'laissons', '-le nettoyer l\'atelier à notre place !', '« À notre place » : l\'ordre inclut celui qui parle. Impératif avec « nous », terminaison -ons : laissons-le.'),
+    O('c7-inv-409', 4, T, 'Ce robot sait balayer : reposons-nous et', 'laisser', 'laissons', '-le nettoyer l\'atelier à notre place !', '« Reposons-nous », juste avant, montre que l\'ordre inclut celui qui parle. Impératif avec « nous », terminaison -ons : laissons-le.'),
     O('c7-inv-410', 4, T, 'Pour réussir ton robot,', 'suivre', 'suis', 'bien les étapes de la notice, Nathan.', 'Impératif de « suivre » avec « tu » : on reprend « tu suis » sans le sujet, avec son s.')
   ]);
 

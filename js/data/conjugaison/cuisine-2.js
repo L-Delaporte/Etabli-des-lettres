@@ -53,7 +53,7 @@
     C('c5-cui-407', 4, T, 'Ce matin, Inès et sa mère ont', 'recevoir', 'reçu', 'un panier de légumes du potager de mamie.', 'Avec « avoir », pas d\'accord avec le sujet : reçu, en -u. La cédille garde le son [s] devant le u.'),
     C('c5-cui-408', 4, T, 'Chargée d\'un lourd panier de pêches, Inès est', 'rentrer', 'rentrée', 'du marché juste avant l\'orage.', 'Avec l\'auxiliaire « être », le participe s\'accorde avec le sujet « Inès », féminin : on ajoute un e, rentrée.'),
     C('c5-cui-409', 4, T, 'Pour le café du dimanche, papi a', 'moudre', 'moulu', 'des grains dans son vieux moulin en bois.', '« Moudre » est un verbe rare et irrégulier : son participe passé change de radical, moulu, en -u.'),
-    C('c5-cui-410', 4, T, 'Dans l\'eau tiède, la pâtissière a', 'dissoudre', 'dissous', 'le sucre avant d\'ajouter le jus de citron.', 'Exception : au féminin, on dit « dissoute », mais le masculin s\'écrit dissous, avec un s. Et pas d\'accord avec « la pâtissière ».')
+    C('c5-cui-410', 4, T, 'Dans l\'eau tiède, la pâtissière a', 'dissoudre', 'dissous', 'le sucre avant d\'ajouter le jus de citron.', 'Exception : au féminin, on dit « dissoute », mais le masculin s\'écrit dissous, avec un s (l\'orthographe rectifiée accepte aussi dissout). Et pas d\'accord avec « la pâtissière ».', { variants: ['dissout'] })
   ]);
 
   LettresBank.add('conj-6', [

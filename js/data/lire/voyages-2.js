@@ -38,7 +38,7 @@
 
     // Palier 2 : il faut rassembler plusieurs indices
     D('l5-voy-201', 2, T, 'Quel temps fait-il [au pied de la tour] ?', 'il pleut', ['il neige', 'il fait très chaud', 'le ciel est tout bleu'], 'Rien ne le dit, mais les indices le montrent : un imperméable, des « flaques » et un parapluie. Il pleut ce jour-là.', { passage: P505 }),
-    D('l5-voy-202', 2, T, 'Dans quelle ville [se promènent] Thomas et sa mère ?', 'Londres', ['Paris', 'Rome', 'Madrid'], 'Big Ben, la célèbre cloche de la tour de l\'horloge, et les bus rouges àdeux étages sont des indices : ils sont à Londres.', { passage: P505 }),
+    D('l5-voy-202', 2, T, 'Dans quelle ville [se promènent] Thomas et sa mère ?', 'Londres', ['Paris', 'Rome', 'Madrid'], 'Big Ben, la célèbre cloche de la tour de l\'horloge, et les bus rouges à deux étages sont des indices : ils sont à Londres.', { passage: P505 }),
     D('l5-voy-203', 2, T, 'Comment Thomas et sa mère [vont-ils sans doute] continuer leur visite ?', 'en bus', ['en métro', 'à vélo', 'en taxi'], 'Ils courent « vers un bus rouge à deux étages » : ils vont sans doute monter dedans pour continuer leur balade.', { passage: P505 }),
     D('l5-voy-204', 2, T, 'Pourquoi les chameaux [accélèrent-ils le pas] ?', 'ils ont soif', ['ils ont peur', 'ils sont perdus', 'ils veulent dormir'], 'Ils tendent le cou « vers l\'eau » après une longue marche dans le désert : les chameaux ont envie de boire.', { passage: P506 }),
     D('l5-voy-205', 2, T, 'Qu\'a découvert [Amina] au milieu des dunes ?', 'une oasis', ['une ville', 'une forêt', 'une rivière'], 'Des palmiers et un petit lac au milieu du désert : c\'est une oasis, même si le mot n\'est pas écrit dans le texte.', { passage: P506 }),

@@ -7,7 +7,7 @@
  *
  * NE PAS éditer à la main la liste ci-dessous ni CACHE_NAME : lancer `node scripts/build_versions.js`.
  */
-const CACHE_NAME = 'etabli-lettres-29dac03258';
+const CACHE_NAME = 'etabli-lettres-54c43a9324';
 const RUNTIME_CACHE = 'etabli-lettres-ressources';
 
 // @precache-start
@@ -19,7 +19,7 @@ const PRECACHE_URLS = [
   './css/fonts.css?v=02a9e537e6',
   './css/app.css?v=d446ae3e94',
   './css/livres.css?v=3a02e1fa15',
-  './js/checker.js?v=8fd53e94f5',
+  './js/checker.js?v=ac2da461d8',
   './js/data/taxonomy.js?v=6b8d2c227b',
   './js/data/astuces.js?v=03d3421517',
   './js/data/routes.js?v=f736f01862',
@@ -29,7 +29,7 @@ const PRECACHE_URLS = [
   './js/data/liens_livres.js?v=d457ce6daa',
   './js/data/refs_livres.js?v=9ae8a1c961',
   './js/data/bank_tools.js?v=34cc5bcf49',
-  './js/data/manifest.js?v=22023d4b99',
+  './js/data/manifest.js?v=01b1991181',
   './js/data/img_versions.js?v=8446088b73',
   './js/data/bank_homo1.js?v=1fab9ffd4b',
   './js/data/bank_homo2.js?v=21ef99eeff',
@@ -43,7 +43,7 @@ const PRECACHE_URLS = [
   './js/data/dictees/cuisine.js?v=4defa5664a',
   './js/data/dictees/voyages.js?v=d0a73d8a69',
   './js/data/dictees/inventions.js?v=1bafc26185',
-  './js/data/dictees/histoire.js?v=8340b9a2fb',
+  './js/data/dictees/histoire.js?v=54c81b18e4',
   './js/dictee.js?v=a5511efedf',
   './js/storage.js?v=23d8659002',
   './js/engine.js?v=ad0e813ad1',

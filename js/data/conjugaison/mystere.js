@@ -39,7 +39,7 @@
     P('c1-mys-305', 3, T, 'De nos jours, beaucoup d\'enfants', 'lire', 'lisent', 'des romans d\'enquête.', '« De nos jours » indique le présent. « Lire » prend un s au pluriel : ils lisent, avec la terminaison -ent.'),
     P('c1-mys-306', 3, T, 'Avec cette loupe, regarde : on', 'voir', 'voit', 'très bien les lettres minuscules !', '« Regarde » montre que l\'action se passe maintenant : présent. Avec « on », « voir » fait « voit », avec un t.'),
     P('c1-mys-307', 3, T, 'Depuis ce matin, tu', 'écrire', 'écris', 'des messages à l\'encre invisible, et tu t\'amuses beaucoup.', '« Tu t\'amuses », au présent, montre que l\'action dure encore. Avec « tu », « écrire » fait « écris », avec un s.'),
-    P('c1-mys-308', 3, T, 'Bonne nouvelle : en ce moment, mes cousins', 'venir', 'viennent', 'vers la cabane pour nous aider.', '« En ce moment » indique le présent. « Venir » double le n au pluriel : ils viennent, avec -ent.'),
+    P('c1-mys-308', 3, T, 'Bonne nouvelle : en ce moment, mes cousins', 'venir', 'viennent', 'vers la cabane pour nous aider.', '« En ce moment » indique le présent. « Venir » double le n avec « ils » : ils viennent, avec -ent.'),
     P('c1-mys-309', 3, T, 'Depuis hier soir, Max', 'savoir', 'sait', 'qui a emprunté le vélo bleu.', '« Depuis hier soir » : il le sait encore maintenant, c\'est le présent. « Savoir » fait « sait » avec « il ».'),
     P('c1-mys-310', 3, T, 'Depuis le début de l\'enquête, nous', 'boire', 'buvons', 'du lait chaud à chaque pause, et nous adorons ça.', '« Nous adorons », au présent, montre que l\'habitude continue. « Boire » change de radical avec « nous » : nous buvons.'),
 
@@ -182,7 +182,7 @@
     E('c4-mys-210', 2, T, 'Sam sort sans', 'réveiller', 'réveiller', 'le chat endormi.', 'Après la préposition « sans », le verbe reste à l\'infinitif : on dirait « sans vendre », donc -er.'),
 
     // Palier 3 : saisie, -er, -é ou -ez
-    E('c4-mys-301', 3, T, 'Debout devant le tableau, vous', 'raconter', 'racontez', 'à toute la classe les étapes de votre enquête.', 'Le sujet est « vous » et l\'action se passe maintenant : présent. La terminaison est -ez, comme dans « vous prenez ».'),
+    E('c4-mys-301', 3, T, 'En ce moment, debout devant le tableau, vous', 'raconter', 'racontez', 'à toute la classe les étapes de votre enquête.', 'Le sujet est « vous » et « en ce moment » indique le présent. La terminaison est -ez, comme dans « vous prenez ».'),
     E('c4-mys-302', 3, T, 'Nous avons soigneusement', 'photographier', 'photographié', 'les empreintes laissées près de la fontaine.', '« Avons » est l\'auxiliaire avoir, séparé du verbe par « soigneusement » : c\'est le participe passé, « nous avons vendu », donc -é.'),
     E('c4-mys-303', 3, T, 'Vous pouvez maintenant', 'entrer', 'entrer', 'dans la salle des énigmes.', 'Le verbe conjugué est « pouvez » ; le second verbe reste à l\'infinitif, même avec « vous » : « vous pouvez vendre », donc -er.'),
     E('c4-mys-304', 3, T, 'Voici la clé du coffre : doucement, vous la', 'tourner', 'tournez', 'trois fois vers la droite.', '« La » reprend la clé ; le sujet est « vous », au présent : -ez, comme dans « vous la prenez ».'),

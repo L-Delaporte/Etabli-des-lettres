@@ -100,7 +100,7 @@
     G('u6-inv-404', 4, T, 'Autrefois, la bougie était posée sur un', 'bou…oir', 'bougeoir', 'en cuivre.', 'Pour garder un g doux devant le o, on glisse un e : un bougeoir. Pense au mot « bougie ».'),
     G('u6-inv-405', 4, T, 'Ce minuscule drone ressemble à une', '…êpe', 'guêpe', '.', 'Devant le ê, il faut un u pour garder le g dur : une guêpe. Sans lui, on lirait « jêpe ».'),
     G('u6-inv-406', 4, T, 'Le chantier a besoin d\'une grue', '…igantesque', 'gigantesque', '.', 'Devant le i, le g est doux comme un j : gigantesque. Pense à « géant » : le même son, un simple g.'),
-    G('u6-inv-407', 4, T, 'Ce montage, long et', 'fati…ant', 'fatigant', ', n\'a pas découragé les jeunes inventeurs.', 'L\'adjectif s\'écrit fatigant, sans u : devant le a, le g est déjà dur. Seul le participe « en fatiguant » garde le u du verbe.'),
+    G('u6-inv-407', 4, T, 'Ce montage, long et', 'fati…ant', 'fatigant', ', n\'a pas découragé les jeunes inventeurs.', 'L\'adjectif s\'écrit fatigant, sans u : devant le a, le g est déjà dur. Le verbe, lui, garde son u : « en fatiguant ».'),
     G('u6-inv-408', 4, T, 'L\'inventeur est très', 'exi…ant', 'exigeant', 'avec ses prototypes.', 'Pour garder un g doux devant le a, on glisse un e : exigeant. Pense au verbe « exiger ».'),
     G('u6-inv-409', 4, T, 'Ce robot apprend un nouveau', 'lan…age', 'langage', 'de programmation.', 'Devant le a, le g est dur sans aide : un langage. Attention, pas de u comme dans « langue ».'),
     G('u6-inv-410', 4, T, 'Le premier bateau à vapeur', 'tan…ait', 'tanguait', 'sur les vagues, mais son moteur tenait bon.', 'Le verbe tanguer garde son u à toutes les formes : il tanguait. Devant le a, le g serait pourtant dur sans lui, c\'est le piège.')
@@ -199,7 +199,7 @@
     N('u8-inv-403', 4, T, 'L\'imprimerie a permis la', 'diffu…ion', 'diffusion', 'rapide des livres.', 'On entend « zion » : c\'est -sion avec un seul s. Pense au verbe « diffuser », avec le même s.'),
     N('u8-inv-404', 4, T, 'Ce casque de réalité virtuelle offre une', 'immer…ion', 'immersion', 'totale.', 'Immersion est un mot à retenir : on écrit -sion avec un seul s, comme une version ou une excursion.'),
     N('u8-inv-405', 4, T, 'Les savants suivent la', 'progre…ion', 'progression', 'du robot dans le tunnel.', 'Pense à « progresser », avec deux s : on écrit la progression, avec -ssion.'),
-    N('u8-inv-406', 4, T, 'La', 'ten…ion', 'tension', 'de cette petite pile est faible, donc sans danger.', 'Après le n, les deux fins existent : la tension, mais l\'attention. Tension s\'écrit -sion, comme le « tensiomètre », qui la mesure.'),
+    N('u8-inv-406', 4, T, 'La', 'ten…ion', 'tension', 'de cette petite pile est faible, donc sans danger.', 'Après le n, les deux fins existent : la tension, mais l\'attention. Tension s\'écrit -sion, comme dans « tensiomètre », l\'appareil qui mesure la tension du sang.'),
     N('u8-inv-407', 4, T, 'Dans le four, la', 'fu…ion', 'fusion', 'du métal demande une forte chaleur.', 'On entend « zion » : c\'est -sion avec un seul s. Pense au verbe « fusionner », avec le même s.'),
     N('u8-inv-408', 4, T, 'Sur le chantier, le marteau-piqueur fonctionne par', 'percu…ion', 'percussion', '.', 'Percussion est un mot à retenir : on entend « s » et on écrit deux s, comme dans discussion.'),
     N('u8-inv-409', 4, T, 'L\'aimant crée une force d\'', 'attrac…ion', 'attraction', 'sur le fer.', 'Pense à « attractif », avec un t : on écrit une attraction, avec -tion après le c.'),

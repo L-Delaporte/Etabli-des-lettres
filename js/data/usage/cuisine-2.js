@@ -45,7 +45,7 @@
 
     // Palier 4 : pièges, une lettre de plus et le mot change de sens
     S('u5-cui-401', 4, T, 'Le pâtissier fouette une crème bien', 'épai…e', 'épaisse', '.', 'Au féminin, épais devient épaisse : deux s pour garder le son « s ». Avec un seul, on lirait « épaize ».'),
-    S('u5-cui-402', 4, T, 'Avant de servir la salade, le chef l\'', 'assai…onne', 'assaisonne', 'd\'huile et de citron.', 'Piège : le mot commence par deux s qui font « s », puis un seul s entre deux voyelles qui fait « z ». Assaisonner est de la même famille que « saison ».'),
+    S('u5-cui-402', 4, T, 'Avant de servir la salade, le chef l\'', 'assai…onne', 'assaisonne', 'd\'huile et de citron.', 'Piège : au début du mot, deux s font « s », puis un seul s entre deux voyelles fait « z ». Assaisonner est de la même famille que « saison ».'),
     S('u5-cui-403', 4, T, 'Le chef', 're…oit', 'reçoit', 'ses invités avec un grand sourire.', 'Devant le o, le c prend une cédille : il reçoit. Devant e, elle disparaît : recevoir, nous recevons.'),
     S('u5-cui-404', 4, T, 'Pendant la cuisson, papa doit', 'arro…er', 'arroser', 'le poulet avec son jus.', 'Pense à « arrosoir » : un seul s, qui chante « z » entre deux voyelles. Avec deux s, on entendrait « s » et non « z ».'),
     S('u5-cui-405', 4, T, 'Avant de cuisiner, le chef nous donne un', 'aper…u', 'aperçu', 'de son menu de fête.', 'Devant le u, le c prend une cédille pour faire « s » : un aperçu. Pense à « apercevoir » : devant le e, le c reste sans cédille.'),
@@ -202,7 +202,7 @@
     N('u8-cui-406', 4, T, 'Ce gâteau est préparé à l\'', 'inten…ion', 'intention', 'de mon parrain.', 'Après le n, on écrit ici -tion, comme dans « attention ». Pense à « intentionnel ».'),
     N('u8-cui-407', 4, T, 'À dix heures, nous prenons une petite', 'colla…ion', 'collation', ': une pomme et un verre de lait.', 'Le t de collation se prononce « s ». C\'est un nom en -tion à mémoriser : aucun verbe proche ne l\'explique.'),
     N('u8-cui-408', 4, T, 'Le chef sourit avec', 'satisfac…ion', 'satisfaction', ': ses invités ont tout mangé.', 'Après le c, la fin est -tion : la satisfaction, comme une réaction. Pense à « satisfait », avec son t.'),
-    N('u8-cui-409', 4, T, 'Ce soir, à titre d\'', 'excep…ion', 'exception', ', nous dînons sur la terrasse.', 'Après le p, on écrit -tion : une exception, comme une réception. Pense à « exceptionnel ». Ici, le c se prononce « k ».'),
+    N('u8-cui-409', 4, T, 'Ce soir, à titre d\'', 'excep…ion', 'exception', ', nous dînons sur la terrasse.', 'Après le p, on écrit -tion : une exception, comme une réception. Pense à « exceptionnel ».'),
     N('u8-cui-410', 4, T, 'Au salon du chocolat, une', 'exposi…ion', 'exposition', 'présente des sculptures sucrées.', 'Le verbe « exposer » n\'a pas de t, mais le nom finit par -tion : une exposition. À retenir.')
   ]);
 })();

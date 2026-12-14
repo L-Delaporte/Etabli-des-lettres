@@ -20,7 +20,7 @@
     P('c1-spo-110', 1, T, 'Avant chaque course, vous', 'gonfler', 'gonflez', 'les pneus de vos vélos.', '« Avant chaque course » montre une habitude : présent. Avec « vous », la terminaison est -ez.', ['gonflent', 'gonflons', 'gonfles']),
 
     // Palier 2 : saisie, verbes en -er et verbes comme « finir »
-    P('c1-spo-201', 2, T, 'Grâce au sport, les enfants', 'grandir', 'grandissent', 'en bonne santé.', '« Grandir » se conjugue comme « finir » : au présent avec « ils », la terminaison est -issent.'),
+    P('c1-spo-201', 2, T, 'Grâce au sport, les enfants', 'grandir', 'grandissent', 'en bonne santé, et ils sont pleins d\'énergie.', '« Ils sont » est au présent. « Grandir » se conjugue comme « finir » : avec « ils », la terminaison est -issent.'),
     P('c1-spo-202', 2, T, 'Après l\'entraînement, je', 'finir', 'finis', 'toujours par des étirements, car ils me font du bien.', '« Ils me font du bien » est au présent. Avec « je », « finir » se termine par -is : je finis.'),
     P('c1-spo-203', 2, T, 'Le jeune d\'Artagnan', 'bondir', 'bondit', 'et croise le fer.', '« Bondir » se conjugue comme « finir » : au présent avec « il », la terminaison est -it.'),
     P('c1-spo-204', 2, T, 'Regarde : nous', 'choisir', 'choisissons', 'les maillots bleus pour le tournoi !', '« Regarde » montre que c\'est maintenant : présent. « Choisir » fait comme « finir » : avec « nous », -issons.'),

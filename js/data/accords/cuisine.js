@@ -93,7 +93,7 @@
     A('a2-cui-403', 4, T, 'Pour Halloween, Maman a choisi des serviettes', 'orange', 'orange', 'assorties aux citrouilles.', '« Orange » est d\'abord le nom d\'un fruit : employé comme adjectif de couleur, il reste invariable, « des serviettes orange ».'),
     A('a2-cui-404', 4, T, 'Le chef achète des tomates et des poivrons', 'mûr', 'mûrs', '.', 'L\'adjectif parle des tomates (féminin) et des poivrons (masculin) : il se met au masculin pluriel, « mûrs ».'),
     A('a2-cui-405', 4, T, 'La farine et le sucre sont', 'prêt', 'prêts', 'pour la recette.', '« La farine » (féminin) et « le sucre » (masculin) vont ensemble : l\'adjectif est au masculin pluriel, « prêts ».'),
-    A('a2-cui-406', 4, T, 'Le pâtissier présente une', 'beau', 'belle', 'pièce montée.', 'L\'adjectif est placé avant « une pièce » (féminin singulier) : « beau » devient « belle ».'),
+    A('a2-cui-406', 4, T, 'Le pâtissier présente une', 'beau', 'belle', 'pièce montée.', 'L\'adjectif est placé avant « pièce montée », un nom féminin singulier (« une ») : « beau » devient « belle ».'),
     A('a2-cui-407', 4, T, 'Une', 'bon', 'bonne', 'odeur de pain grillé remplit la cuisine.', 'L\'adjectif est placé avant « odeur », un nom féminin singulier (« une ») : on écrit « bonne ».'),
     A('a2-cui-408', 4, T, 'Encore', 'chaud', 'chaudes', ', les madeleines sortent du four.', 'L\'adjectif parle de « les madeleines », placées plus loin (féminin pluriel) : on écrit « chaudes ».'),
     A('a2-cui-409', 4, T, 'Pour sa ratatouille, le chef coupe des poivrons', 'vert', 'vert', 'foncé.', 'Quand la couleur est précisée par un autre mot (« foncé »), l\'adjectif de couleur reste invariable : des poivrons vert foncé.'),

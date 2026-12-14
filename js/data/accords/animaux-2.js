@@ -129,7 +129,7 @@
     K('a7-ani-207', 2, T, 'Les crevettes de l\'aquarium sont', 'rose', 'roses', 'et transparentes.', '« Rose » fait partie des couleurs qui s\'accordent : avec « les crevettes », au pluriel, elle prend un s.'),
     K('a7-ani-208', 2, T, 'Les abeilles ont des rayures', 'noir', 'noires', 'et jaunes.', 'La couleur simple « noir » s\'accorde avec « des rayures », féminin pluriel : on écrit « noires ».'),
     K('a7-ani-209', 2, T, 'Le paon fait la roue avec ses plumes', 'turquoise', 'turquoise', 'et vertes.', '« Turquoise » est le nom d\'une pierre devenu couleur : il ne s\'accorde pas, même avec « ses plumes ».'),
-    K('a7-ani-210', 2, T, 'Les soigneurs du parc portent des chemises', 'kaki', 'kaki', 'pour ne pas effrayer les animaux.', '« Kaki » vient du nom d\'un fruit : cette couleur reste invariable, même avec « des chemises ».'),
+    K('a7-ani-210', 2, T, 'Les soigneurs du parc portent des chemises', 'kaki', 'kaki', 'pour ne pas effrayer les animaux.', '« Kaki » vient d\'un mot de l\'Inde qui veut dire « couleur de poussière » : cette couleur reste invariable, même avec « des chemises ».'),
 
     // Palier 3 : couleurs venant d'un nom, et rose, mauve, pourpre, fauve, écarlate qui s'accordent
     K('a7-ani-301', 3, T, 'Les lionnes ont des pelages', 'fauve', 'fauves', 'qui se confondent avec les herbes sèches.', '« Fauve » fait partie des couleurs qui s\'accordent : avec « des pelages », masculin pluriel, il prend un s.'),

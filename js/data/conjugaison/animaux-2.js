@@ -72,13 +72,13 @@
     // Palier 2 : saisie, verbes en -ir et en -re
     D('c6-ani-201', 2, T, 'Si j\'étais une hirondelle, je', 'partir', 'partirais', 'en Afrique chaque automne.', '« Si j\'étais » est à l\'imparfait : la suite est au conditionnel. Infinitif « partir » + -ais : je partirais.'),
     D('c6-ani-202', 2, T, 'Si tu semais des fleurs, les papillons', 'choisir', 'choisiraient', 'ton jardin pour butiner.', '« Si tu semais » est à l\'imparfait : conditionnel. Avec « les papillons » (ils), infinitif + -aient : choisiraient.'),
-    D('c6-ani-203', 2, T, 'À ta place, je', 'prendre', 'prendrais', 'des bottes pour aller à la ferme.', '« À ta place » imagine ce qu\'on ferait : conditionnel. On enlève le e de « prendre », puis -rais : je prendrais.'),
+    D('c6-ani-203', 2, T, 'À ta place, je', 'prendre', 'prendrais', 'des bottes pour aller à la ferme.', '« À ta place » imagine ce qu\'on ferait : conditionnel. On enlève le e de « prendre », puis -ais : je prendrais.'),
     D('c6-ani-204', 2, T, 'Si nous avions un grand jardin, nous', 'nourrir', 'nourririons', 'les hérissons chaque soir.', 'Après « si nous avions » (imparfait), c\'est le conditionnel. Infinitif « nourrir » + -ions : nourririons.'),
     D('c6-ani-205', 2, T, 'Si vous partiez en Australie, vous', 'découvrir', 'découvririez', 'des kangourous et des koalas.', '« Si vous partiez » est à l\'imparfait : conditionnel. Infinitif « découvrir » + -iez : vous découvririez.'),
     D('c6-ani-206', 2, T, 'Si le lapin avait plus de place, il', 'bondir', 'bondirait', 'joyeusement dans l\'herbe.', '« Si le lapin avait » est à l\'imparfait : la suite est au conditionnel. Infinitif « bondir » + -ait : il bondirait.'),
-    D('c6-ani-207', 2, T, 'Si les élèves écrivaient au soigneur, il', 'répondre', 'répondrait', 'à toutes les questions de la classe.', '« Si les élèves écrivaient » : imparfait, donc conditionnel ensuite. On enlève le e de « répondre », puis -rait.'),
+    D('c6-ani-207', 2, T, 'Si les élèves écrivaient au soigneur, il', 'répondre', 'répondrait', 'à toutes les questions de la classe.', '« Si les élèves écrivaient » : imparfait, donc conditionnel ensuite. On enlève le e de « répondre », puis -ait.'),
     D('c6-ani-208', 2, T, 'Si tu étais vétérinaire, tu', 'soigner', 'soignerais', 'les chiens, les chats et les lapins.', '« Si tu étais » est à l\'imparfait : la suite est au conditionnel. Avec « tu », la terminaison est -rais.'),
-    D('c6-ani-209', 2, T, 'Si la fermière les appelait, les poules', 'rejoindre', 'rejoindraient', 'vite le poulailler.', '« Si la fermière les appelait » est à l\'imparfait : conditionnel. On enlève le e de l\'infinitif, puis -raient.'),
+    D('c6-ani-209', 2, T, 'Si la fermière les appelait, les poules', 'rejoindre', 'rejoindraient', 'vite le poulailler.', '« Si la fermière les appelait » est à l\'imparfait : conditionnel. On enlève le e de l\'infinitif, puis -aient.'),
     D('c6-ani-210', 2, T, 'Si nous ouvrions le portail, les moutons', 'sortir', 'sortiraient', 'aussitôt dans le pré.', '« Si nous ouvrions » est à l\'imparfait : conditionnel. Avec « les moutons » (ils), infinitif + -aient.'),
 
     // Palier 3 : saisie, conditionnels irréguliers
@@ -91,7 +91,7 @@
     D('c6-ani-307', 3, T, 'Si vous écoutiez bien, vous', 'savoir', 'sauriez', 'reconnaître le chant du merle.', '« Si vous écoutiez » est à l\'imparfait : conditionnel. « Savoir » a le radical saur- : vous sauriez.'),
     D('c6-ani-308', 3, T, 'Si elle trouvait une plume rare, Chloé l\'', 'envoyer', 'enverrait', 'au musée d\'histoire naturelle.', '« Si elle trouvait » est à l\'imparfait : conditionnel. « Envoyer » a le radical enverr- : elle enverrait.'),
     D('c6-ani-309', 3, T, 'Si j\'adoptais un chien, j\'', 'avoir', 'aurais', 'un compagnon pour mes balades.', '« Si j\'adoptais » est à l\'imparfait : conditionnel. « Avoir » a le radical aur- : avec « je », j\'aurais.'),
-    D('c6-ani-310', 3, T, 'Si les abeilles avaient plus de fleurs, elles', 'produire', 'produiraient', 'davantage de miel.', '« Si les abeilles avaient » : imparfait, donc conditionnel. On enlève le e de « produire », puis -raient.'),
+    D('c6-ani-310', 3, T, 'Si les abeilles avaient plus de fleurs, elles', 'produire', 'produiraient', 'davantage de miel.', '« Si les abeilles avaient » : imparfait, donc conditionnel. On enlève le e de « produire », puis -aient.'),
 
     // Palier 4 : saisie, pièges -rai (futur) ou -rais (conditionnel) avec « je »
     D('c6-ani-401', 4, T, 'Quand tu viendras à la ferme, je te', 'présenter', 'présenterai', 'mes trois lapins nains.', '« Quand tu viendras » est au futur : c\'est sûr, donc futur aussi. Avec « je », le futur finit par -rai, sans s.'),
@@ -101,7 +101,7 @@
     D('c6-ani-405', 4, T, 'Lorsque je serai soigneur, je', 'laver', 'laverai', 'les éléphants chaque matin.', '« Lorsque je serai » est au futur : c\'est un projet certain. Futur avec « je » : -rai, sans s, je laverai.'),
     D('c6-ani-406', 4, T, 'Si demain je trouvais un oisillon tombé du nid, je l\'', 'apporter', 'apporterais', 'aussitôt au centre de soins.', '« Demain » fait penser au futur, mais « si je trouvais » est à l\'imparfait : c\'est imaginé, donc conditionnel, -rais.'),
     D('c6-ani-407', 4, T, 'Dès que les cigognes reviendront, j\'', 'aller', 'irai', 'les observer au bord du marais.', '« Dès que les cigognes reviendront » est au futur : c\'est sûr. Futur d\'« aller » avec « je » : irai, sans s.'),
-    D('c6-ani-408', 4, T, 'Si j\'étais un castor, je', 'construire', 'construirais', 'une hutte au milieu de la rivière.', '« Si j\'étais » est à l\'imparfait : conditionnel. Infinitif sans son e, puis -rais : je construirais.'),
+    D('c6-ani-408', 4, T, 'Si j\'étais un castor, je', 'construire', 'construirais', 'une hutte au milieu de la rivière.', '« Si j\'étais » est à l\'imparfait : conditionnel. Infinitif sans son e, puis -ais : je construirais.'),
     D('c6-ani-409', 4, T, 'L\'été prochain, quand nous serons en Camargue, je', 'photographier', 'photographierai', 'les chevaux blancs.', '« L\'été prochain » et « quand nous serons » annoncent un futur certain. Avec « je », le futur finit par -rai.'),
     D('c6-ani-410', 4, T, 'Je', 'vouloir', 'voudrais', 'bien caresser votre chien, madame : est-ce possible ?', 'Pas de « si » ici : c\'est une demande polie, qui se met au conditionnel. « Vouloir » a le radical voudr- : je voudrais.')
   ]);
@@ -124,11 +124,11 @@
     O('c7-ani-202', 2, T, '', 'prendre', 'Prends', 'ta loupe, Alice, pour observer cette coccinelle.', 'On parle à Alice (« ta loupe ») : impératif avec « tu ». « Prendre » garde le s : prends.'),
     O('c7-ani-203', 2, T, '', 'choisir', 'Choisissez', 'un nom pour le poulain, les enfants.', 'On parle à plusieurs enfants : impératif avec « vous ». « Choisir » est comme « finir » : choisissez.'),
     O('c7-ani-204', 2, T, '', 'brosser', 'Brosse', 'le poil de ton chien, Nora, il sera tout doux.', 'On parle à Nora (« ton chien ») : impératif avec « tu ». Verbe en -er : pas de s, brosse.'),
-    O('c7-ani-205', 2, T, '', 'partir', 'Partons', 'ensemble à l\'aube pour voir les oiseaux du marais.', '« Ensemble » : on s\'inclut dans le groupe. Impératif avec « nous », terminaison -ons : partons.'),
+    O('c7-ani-205', 2, T, '', 'partir', 'Partons', 'ensemble à l\'aube, toi et moi, pour voir les oiseaux du marais.', '« Toi et moi », c\'est « nous » : impératif avec « nous », terminaison -ons : partons.'),
     O('c7-ani-206', 2, T, '', 'mettre', 'Mets', 'tes bottes, Sam, nous allons nettoyer l\'écurie.', 'On parle à Sam (« tes bottes ») : impératif avec « tu ». « Mettre » garde son s : mets.'),
     O('c7-ani-207', 2, T, 'Les garçons,', 'remplir', 'remplissez', 'l\'abreuvoir des vaches, s\'il vous plaît.', 'On parle aux garçons (« s\'il vous plaît ») : impératif avec « vous ». Comme « finir » : remplissez.'),
     O('c7-ani-208', 2, T, 'Emma,', 'descendre', 'descends', 'doucement de ton poney.', 'On parle à Emma (« ton poney ») : impératif avec « tu ». « Descendre » n\'est pas en -er : il garde le s.'),
-    O('c7-ani-209', 2, T, '', 'suivre', 'Suivons', 'ensemble le sentier des écureuils jusqu\'au vieux chêne.', '« Ensemble » : on se compte dans le groupe. Impératif avec « nous » : suivons, terminaison -ons.'),
+    O('c7-ani-209', 2, T, '', 'suivre', 'Suivons', 'ensemble le sentier des écureuils jusqu\'au vieux chêne, toi et moi.', '« Toi et moi », c\'est « nous » : impératif avec « nous » : suivons, terminaison -ons.'),
     O('c7-ani-210', 2, T, '', 'lancer', 'Lance', 'la balle à ton chien, Malo : il adore courir !', 'On parle à Malo (« ton chien ») : impératif avec « tu ». Verbe en -er : pas de s, lance.'),
 
     // Palier 3 : saisie, être, avoir, aller, faire, venir, dire
@@ -136,12 +136,12 @@
     O('c7-ani-302', 3, T, '', 'avoir', 'Ayez', 'confiance, les enfants : ce gros chien est très gentil.', 'On parle aux enfants : impératif avec « vous ». « Avoir » est irrégulier : ayez, sans i après le y.'),
     O('c7-ani-303', 3, T, '', 'faire', 'Faites', 'moins de bruit, les amis, la biche nous regarde.', 'On parle à plusieurs amis : impératif avec « vous ». « Faire » est irrégulier : faites, et non « faisez ».'),
     O('c7-ani-304', 3, T, '', 'venir', 'Viens', 'voir les têtards dans la mare, Romane !', 'On parle à Romane : impératif avec « tu ». « Venir » change de radical et garde le s : viens.'),
-    O('c7-ani-305', 3, T, '', 'aller', 'Allons', 'ensemble voir les agneaux nés cette nuit.', '« Ensemble » : on s\'inclut dans le groupe. Impératif d\'« aller » avec « nous » : allons.'),
+    O('c7-ani-305', 3, T, '', 'aller', 'Allons', 'ensemble voir les agneaux nés cette nuit, toi et moi.', '« Toi et moi », c\'est « nous ». Impératif d\'« aller » avec « nous » : allons.'),
     O('c7-ani-306', 3, T, '', 'être', 'Soyez', 'gentils avec les poneys, les enfants.', 'On parle aux enfants : impératif avec « vous ». « Être » fait soyez, sans i après le y.'),
     O('c7-ani-307', 3, T, '', 'dire', 'Dis', 'bonjour au perroquet, Lou, il va te répondre !', 'On parle à Lou : impératif avec « tu ». « Dire » n\'est pas en -er : il garde son s, dis.'),
     O('c7-ani-308', 3, T, '', 'avoir', 'Aie', 'toujours de l\'eau fraîche pour ton lapin, Tom.', 'On parle à Tom (« ton lapin ») : impératif avec « tu ». « Avoir » est irrégulier : aie, sans s.'),
     O('c7-ani-309', 3, T, '', 'savoir', 'Sachez', 'que le hérisson mange des limaces, les enfants : c\'est l\'ami du jardinier !', 'On parle aux enfants : impératif avec « vous ». « Savoir » est irrégulier : sachez, et non « savez ».'),
-    O('c7-ani-310', 3, T, '', 'faire', 'Faisons', 'ensemble un hôtel à insectes pour le jardin.', '« Ensemble » : on s\'inclut dans le groupe. Impératif de « faire » avec « nous » : faisons.'),
+    O('c7-ani-310', 3, T, '', 'faire', 'Faisons', 'ensemble un hôtel à insectes pour le jardin, toi et moi.', '« Toi et moi », c\'est « nous ». Impératif de « faire » avec « nous » : faisons.'),
 
     // Palier 4 : saisie, pièges : vas-y, donnes-en, prends-en, -vrir, -ir comme -er, appeler, jeter
     O('c7-ani-401', 4, T, '', 'aller', 'Vas', '-y, Julie, le poney t\'attend dans le pré !', 'Devant « y », on ajoute un s à « va » pour faire la liaison : vas-y. Sans « y », on écrit « va ».'),
@@ -151,7 +151,7 @@
     O('c7-ani-405', 4, T, '', 'penser', 'Penses', '-y, Léna : les oiseaux ont besoin d\'eau quand il fait chaud.', 'Devant « y », un verbe en -er prend un s pour la liaison : penses-y. Sans « y », on écrit « pense ».'),
     O('c7-ani-406', 4, T, '', 'jeter', 'Jette', 'des graines aux poules, Zoé, elles ont faim !', 'On parle à Zoé : impératif avec « tu ». « Jeter » double son t devant le e muet : jette, sans s.'),
     O('c7-ani-407', 4, T, '', 'cueillir', 'Cueille', 'du trèfle pour les lapins, Arthur.', 'Impératif avec « tu ». « Cueillir » se conjugue comme un verbe en -er (tu cueilles) : pas de s, cueille.'),
-    O('c7-ani-408', 4, T, '', 'acheter', 'Achetons', 'ensemble un nichoir pour les mésanges du jardin.', '« Ensemble » : impératif avec « nous ». Pas d\'accent grave ici : la syllabe -tons n\'a pas de e muet, achetons.'),
+    O('c7-ani-408', 4, T, '', 'acheter', 'Achetons', 'ensemble un nichoir pour les mésanges du jardin, toi et moi.', '« Toi et moi », c\'est « nous » : impératif avec « nous ». Pas d\'accent grave ici : la syllabe -tons n\'a pas de e muet, achetons.'),
     O('c7-ani-409', 4, T, '', 'vouloir', 'Veuillez', 'ne pas donner de pain aux canards du parc, s\'il vous plaît.', 'Demande polie avec « vous ». « Vouloir » a un impératif particulier, tiré de « veuill- » : veuillez, et non « voulez ».'),
     O('c7-ani-410', 4, T, 'Il reste du foin dans la grange :', 'prendre', 'prends', '-en une botte pour les chevaux, Hugo.', 'Impératif avec « tu » : « prendre » a déjà un s, prends. Devant « en », on garde ce s : prends-en.')
   ]);
@@ -187,7 +187,7 @@
     S('c8-ani-303', 3, T, 'Alors la soigneuse', 'prendre', 'prit', 'le bébé koala dans ses bras.', '« Alors » lance une action du récit : passé simple. « Prendre » avec « elle » fait prit, en -it.'),
     S('c8-ani-304', 3, T, 'Tout à coup, le guépard', 'courir', 'courut', 'à toute vitesse dans la savane.', '« Tout à coup » annonce une action brève : passé simple. « Courir » avec « il » fait courut, en -ut.'),
     S('c8-ani-305', 3, T, 'Ce matin-là, je', 'lire', 'lus', 'un livre sur les fourmis, puis j\'en parlai à ma classe.', '« Parlai » est au passé simple, ce verbe aussi. « Lire » avec « je » fait lus, en -us.'),
-    S('c8-ani-306', 3, T, 'Soudain, l\'éléphant', 'boire', 'but', 'longuement à la rivière avec sa trompe.', '« Soudain » annonce une action brève et terminée : passé simple. « Boire » avec « il » fait but, en -ut.'),
+    S('c8-ani-306', 3, T, 'Soudain, l\'éléphant', 'boire', 'but', 'longuement à la rivière avec sa trompe.', '« Soudain » annonce une action qui commence d\'un coup, au premier plan du récit : passé simple. « Boire » avec « il » fait but, en -ut.'),
     S('c8-ani-307', 3, T, 'Alors nous', 'mettre', 'mîmes', 'des graines dans la mangeoire des oiseaux.', '« Alors » lance une action du récit : passé simple. « Mettre » avec « nous » fait mîmes, avec un î.'),
     S('c8-ani-308', 3, T, 'Ce soir-là, le berger', 'dire', 'dit', 'aux enfants le nom de chaque brebis.', '« Ce soir-là » : un moment précis et terminé, passé simple. « Dire » avec « il » fait dit, en -it.'),
     S('c8-ani-309', 3, T, 'Ce jour-là, le chiot', 'pouvoir', 'put', 'enfin sortir dans le jardin.', '« Ce jour-là » annonce une action terminée : passé simple. « Pouvoir » avec « il » fait put, en -ut.'),

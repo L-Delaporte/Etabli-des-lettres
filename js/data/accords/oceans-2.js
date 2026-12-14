@@ -24,7 +24,7 @@
     E('a5-oce-202', 2, T, 'Le capitaine est', 'monter', 'monté', 'sur le pont pour saluer les passagers.', 'Qui est-ce qui est monté ? « Le capitaine », masculin singulier : le participe reste « monté ».'),
     E('a5-oce-203', 2, T, 'Les tortues marines sont', 'retourner', 'retournées', 'vers le large après la ponte.', 'Le sujet « les tortues marines » est féminin pluriel : avec « être », le participe prend -es, retournées.'),
     E('a5-oce-204', 2, T, 'Notre bateau est', 'entrer', 'entré', 'dans le port sous un grand soleil.', 'Le sujet « notre bateau » est masculin singulier : avec « être », le participe reste « entré », sans e ni s.'),
-    E('a5-oce-205', 2, T, 'Ma sœur et ma mère sont', 'aller', 'allées', 'à la pêche aux crevettes.', 'Le sujet « ma sœur et ma mère » désigne deux filles : féminin pluriel, le participe prend -es, allées.'),
+    E('a5-oce-205', 2, T, 'Ma sœur et ma mère sont', 'aller', 'allées', 'à la pêche aux crevettes.', 'Le sujet « ma sœur et ma mère » réunit deux noms féminins : féminin pluriel, le participe prend -es, allées.'),
     E('a5-oce-206', 2, T, 'Les phoques gris sont', 'rester', 'restés', 'allongés sur les rochers tout l\'après-midi.', 'Qui est-ce qui est resté ? « Les phoques », masculin pluriel : avec « être », le participe prend un s, restés.'),
     E('a5-oce-207', 2, T, 'Cette pieuvre, amie de la Petite Fille de la mer, est', 'sortir', 'sortie', 'de sa cachette.', 'Le sujet « cette pieuvre » est féminin singulier : avec « être », le participe prend un e, sortie.'),
     E('a5-oce-208', 2, T, 'Les marins du chalutier sont', 'descendre', 'descendus', 'à terre pour visiter le village.', 'Le chef est « les marins », et non « chalutier » : masculin pluriel, le participe prend un s, descendus.'),
@@ -89,7 +89,7 @@
     H('a6-oce-305', 3, T, 'La carte que le capitaine a', 'dessiner', 'dessinée', 'montre toutes les îles.', 'Il a dessiné quoi ? « que », qui remplace « la carte », placé avant : accord au féminin singulier, dessinée.'),
     H('a6-oce-306', 3, T, 'Les tortues que les biologistes ont', 'compter', 'comptées', 'sont nombreuses cette année.', 'Ils ont compté quoi ? « que », c\'est-à-dire « les tortues », placé avant : accord au féminin pluriel.'),
     H('a6-oce-307', 3, T, 'Les phares que nous avons', 'visiter', 'visités', 'sont très anciens.', 'Nous avons visité quoi ? « que », qui remplace « les phares », placé avant : accord au masculin pluriel.'),
-    H('a6-oce-308', 3, T, 'Cette jolie étoile de mer, Hugo l\'a', 'dessiner', 'dessinée', 'dans son carnet.', 'Hugo a dessiné quoi ? « l\' », qui remplace « cette étoile de mer », placé avant : accord au féminin singulier.'),
+    H('a6-oce-308', 3, T, 'Cette jolie étoile de mer, Hugo l\'a', 'dessiner', 'dessinée', 'dans son carnet.', 'Hugo a dessiné quoi ? « l\' », qui remplace « cette jolie étoile de mer », placé avant : accord au féminin singulier.'),
     H('a6-oce-309', 3, T, 'Les vagues que les surfeurs ont', 'attendre', 'attendues', 'arrivent enfin.', 'Ils ont attendu quoi ? « que », c\'est-à-dire « les vagues », placé avant : accord au féminin pluriel.'),
     H('a6-oce-310', 3, T, 'Les photos que tu as', 'prendre', 'prises', 'sous l\'eau sont magnifiques.', 'Tu as pris quoi ? « que », qui remplace « les photos », placé avant : accord au féminin pluriel, prises.'),
 
@@ -110,9 +110,9 @@
     // Palier 1 : QCM, couleurs simples, couleurs venant d'un nom, une couleur composée
     K('a7-oce-101', 1, T, 'Le poisson-clown porte des bandes', 'blanc', 'blanches', 'sur son corps orange.', '« Blanc » est une couleur simple : il s\'accorde avec « des bandes », féminin pluriel, et devient blanches.', ['blancs', 'blanche', 'blanc']),
     K('a7-oce-102', 1, T, 'Cette tortue marine a une carapace', 'vert', 'verte', 'et brillante.', '« Vert » est une couleur simple : il s\'accorde avec « une carapace », féminin singulier, et prend un e.', ['vert', 'vertes', 'verts']),
-    K('a7-oce-103', 1, T, 'Les phoques ont de grands yeux', 'marron', 'marron', 'et très doux.', '« Marron » est d\'abord un fruit : cette couleur vient d\'un nom et ne s\'accorde pas avec « des yeux ».', ['marrons', 'marronne', 'marronnes']),
+    K('a7-oce-103', 1, T, 'Les phoques ont de grands yeux', 'marron', 'marron', 'et très doux.', '« Marron » est d\'abord un fruit : cette couleur vient d\'un nom et ne s\'accorde pas avec « yeux ».', ['marrons', 'marronne', 'marronnes']),
     K('a7-oce-104', 1, T, 'Les dauphins nagent dans des eaux', 'bleu clair', 'bleu clair', 'et transparentes.', '« Bleu clair » est une couleur faite de deux mots : elle ne s\'accorde pas, même avec « des eaux ».', ['bleues claires', 'bleus clairs', 'bleue claire']),
-    K('a7-oce-105', 1, T, 'Ces petits coquillages', 'jaune', 'jaunes', 'viennent des Caraïbes.', '« Jaune » est une couleur simple : il s\'accorde avec « ces coquillages », masculin pluriel, et prend un s.', ['jaune', 'jaunis', 'jaunies']),
+    K('a7-oce-105', 1, T, 'Ces petits coquillages', 'jaune', 'jaunes', 'viennent des Caraïbes.', '« Jaune » est une couleur simple : il s\'accorde avec « ces petits coquillages », masculin pluriel, et prend un s.', ['jaune', 'jaunent', 'jaunies']),
     K('a7-oce-106', 1, T, 'Les voiles du bateau sont', 'violet', 'violettes', 'comme des fleurs de lavande.', '« Violet » s\'accorde avec « les voiles », féminin pluriel : au féminin, il double le t, violettes.', ['violets', 'violetes', 'violet']),
     K('a7-oce-107', 1, T, 'Le récif abrite des poissons', 'turquoise', 'turquoise', 'et des coraux.', '« Turquoise » est d\'abord une pierre : cette couleur vient d\'un nom et ne s\'accorde pas avec « des poissons ».', ['turquoises', 'turquoisent', 'turquoisés']),
     K('a7-oce-108', 1, T, 'L\'orque a une peau', 'noir', 'noire', 'avec de belles taches blanches.', '« Noir » est une couleur simple : il s\'accorde avec « une peau », féminin singulier, et prend un e.', ['noir', 'noires', 'noirs']),
@@ -120,7 +120,7 @@
     K('a7-oce-110', 1, T, 'Les petits crabes', 'brun', 'bruns', 'se cachent sous les algues.', '« Brun » est une couleur simple : il s\'accorde avec « les petits crabes », masculin pluriel, et prend un s.', ['brun', 'brunes', 'brune']),
 
     // Palier 2 : saisie, couleurs simples et premières couleurs venant d'un nom
-    K('a7-oce-201', 2, T, 'Les longues algues', 'vert', 'vertes', 'dansent au fond de l\'eau.', '« Vert » est une couleur simple : il s\'accorde avec « les algues », féminin pluriel, et prend -es.'),
+    K('a7-oce-201', 2, T, 'Les longues algues', 'vert', 'vertes', 'dansent au fond de l\'eau.', '« Vert » est une couleur simple : il s\'accorde avec « les longues algues », féminin pluriel, et prend -es.'),
     K('a7-oce-202', 2, T, 'Les marins enfilent des cirés', 'jaune', 'jaunes', 'avant la sortie en mer.', '« Jaune » est une couleur simple : il s\'accorde avec « des cirés », masculin pluriel, et prend un s.'),
     K('a7-oce-203', 2, T, 'Dans le bassin, des étoiles de mer', 'orange', 'orange', 'se reposent sur les rochers.', '« Orange » est d\'abord un fruit : cette couleur vient d\'un nom et reste invariable, même au pluriel.'),
     K('a7-oce-204', 2, T, 'Les phares de cette côte sont', 'blanc', 'blancs', 'et très hauts.', '« Blanc » est une couleur simple : il s\'accorde avec « les phares », masculin pluriel, et prend un s.'),
@@ -134,8 +134,8 @@
     // Palier 3 : saisie, couleurs venant d'un nom, rose et pourpre qui s'accordent, couleurs composées
     K('a7-oce-301', 3, T, 'Au coucher du soleil, les rochers du port sont', 'ocre', 'ocre', 'et dorés.', '« Ocre » est d\'abord le nom d\'une terre : cette couleur ne s\'accorde pas avec « les rochers ».'),
     K('a7-oce-302', 3, T, 'Cette mer aux eaux', 'émeraude', 'émeraude', 'attire les plongeurs du monde entier.', '« Émeraude » est le nom d\'une pierre précieuse : cette couleur ne s\'accorde pas avec « les eaux ».'),
-    K('a7-oce-303', 3, T, 'Des milliers de petits poissons', 'argent', 'argent', 'scintillent sous la surface.', '« Argent » est le nom d\'un métal : cette couleur ne s\'accorde pas avec « des poissons », pas de s.'),
-    K('a7-oce-304', 3, T, 'Les explorateurs portent des combinaisons', 'kaki', 'kaki', 'et des masques noirs.', '« Kaki » est d\'abord le nom d\'un fruit : cette couleur ne s\'accorde pas avec « des combinaisons ».'),
+    K('a7-oce-303', 3, T, 'Des milliers de petits poissons', 'argent', 'argent', 'scintillent sous la surface.', '« Argent » est le nom d\'un métal : cette couleur ne s\'accorde pas avec « poissons », pas de s.'),
+    K('a7-oce-304', 3, T, 'Les explorateurs portent des combinaisons', 'kaki', 'kaki', 'et des masques noirs.', '« Kaki » vient d\'un mot étranger qui veut dire « couleur de poussière » : cette couleur ne s\'accorde pas avec « des combinaisons ».'),
     K('a7-oce-305', 3, T, 'Le soir, vus du Nautilus, les nuages deviennent', 'rose', 'roses', 'puis violets.', '« Rose » vient d\'une fleur, mais il fait partie des couleurs qui s\'accordent : avec « les nuages », roses.'),
     K('a7-oce-306', 3, T, 'Les coraux de ce récif sont', 'pourpre', 'pourpres', 'et jaunes.', '« Pourpre » fait partie des couleurs qui s\'accordent : avec « les coraux », masculin pluriel, il prend un s.'),
     K('a7-oce-307', 3, T, 'Le pêcheur porte des bottes', 'vert foncé', 'vert foncé', 'et un ciré jaune.', '« Vert foncé » est une couleur faite de deux mots : elle ne s\'accorde pas, même avec « des bottes ».'),
@@ -144,7 +144,7 @@
     K('a7-oce-310', 3, T, 'Les phares sont décorés de bandes', 'rouge vif', 'rouge vif', 'très visibles de loin.', '« Rouge vif » est une couleur faite de deux mots : elle ne s\'accorde pas avec « des bandes ».'),
 
     // Palier 4 : saisie, pièges (couleur loin du nom, deux couleurs, attribut, mélange)
-    K('a7-oce-401', 4, T, 'Les yeux de ce petit phoque sont', 'marron foncé', 'marron foncé', 'et très brillants.', '« Marron foncé » est une couleur faite de deux mots : elle reste invariable, même après « les yeux sont ».'),
+    K('a7-oce-401', 4, T, 'Les yeux de ce petit phoque sont', 'marron foncé', 'marron foncé', 'et très brillants.', '« Marron foncé » est une couleur faite de deux mots : elle reste invariable, même après le verbe « sont ».'),
     K('a7-oce-402', 4, T, 'Le capitaine hisse des drapeaux', 'bleu', 'bleus', 'et blancs pour saluer le port.', 'Deux couleurs simples séparées par « et » : chacune s\'accorde avec « des drapeaux », bleus et blancs.'),
     K('a7-oce-403', 4, T, 'Dans la lumière du matin, les poissons du récif semblent', 'orange', 'orange', '.', 'Même après « semblent », « orange » reste invariable : cette couleur vient du nom d\'un fruit.'),
     K('a7-oce-404', 4, T, 'Après la course sur la plage, les joues de ma petite sœur sont', 'écarlate', 'écarlates', '.', '« Écarlate » fait partie des couleurs qui s\'accordent : avec « les joues », féminin pluriel, il prend un s.'),

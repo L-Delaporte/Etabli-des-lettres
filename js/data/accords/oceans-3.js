@@ -60,7 +60,7 @@
     O('a9-oce-406', 4, T, 'Sous la brume, la petite île paraît', 'tout', 'tout', 'endormie.', '« Endormie » est féminin mais commence par une voyelle : « tout », qui veut dire « très », ne change pas.'),
     O('a9-oce-407', 4, T, 'Le capitaine, les mousses et', 'même', 'même', 'le chat du bord regardent les baleines.', '« Même » veut dire « aussi » devant « le chat du bord » : dans ce sens, il ne change pas.'),
     O('a9-oce-408', 4, T, 'Les deux phares de l\'île ont la', 'même', 'même', 'forme, mais pas la même couleur.', '« Même » parle de « la forme », au singulier, et non des deux phares : il ne prend pas de s.'),
-    O('a9-oce-409', 4, T, 'Sous le vent du large, les vagues sont', 'tout', 'tout', 'écumantes.', '« Écumantes » est féminin pluriel mais commence par une voyelle : « tout », qui veut dire « très », reste invariable.'),
+    O('a9-oce-409', 4, T, 'Sous le vent du large, la mer est', 'tout', 'tout', 'écumante.', '« Écumante » est féminin mais commence par une voyelle : « tout », qui veut dire « très », reste invariable.'),
     O('a9-oce-410', 4, T, 'Ces phares, construits il y a deux siècles, ont', 'tout', 'tous', 'résisté aux tempêtes.', '« Tous » remplace « ces phares », placés loin au début de la phrase : il s\'accorde avec eux au masculin pluriel.')
   ]);
 
@@ -174,7 +174,7 @@
     C('a12-oce-201', 2, T, 'Les vagues', 'puissant', 'puissantes', 'de l\'océan sculptent les falaises.', 'Le chef est « les vagues », féminin pluriel : l\'adjectif prend -es, les vagues puissantes.'),
     V('a12-oce-202', 2, T, 'Au printemps, les tortues marines', 'revenir', 'reviennent', 'pondre sur cette plage.', 'Le sujet « les tortues marines » est au pluriel : au présent, « revenir » donne « elles reviennent ».'),
     E('a12-oce-203', 2, T, 'Mes cousines sont', 'venir', 'venues', 'voir les bateaux de la fête du port.', 'Avec « être », le participe s\'accorde avec le sujet « mes cousines », féminin pluriel : venues.'),
-    H('a12-oce-204', 2, T, 'Ce matin, les marins ont', 'hisser', 'hissé', 'les grandes voiles du navire.', 'Ils ont hissé quoi ? « Les voiles », placées après « avoir » : le participe ne s\'accorde pas.'),
+    H('a12-oce-204', 2, T, 'Ce matin, les marins ont', 'hisser', 'hissé', 'les grandes voiles du navire.', 'Ils ont hissé quoi ? « Les grandes voiles », placées après « avoir » : le participe ne s\'accorde pas.'),
     N('a12-oce-205', 2, T, 'Ce grand bateau peut accueillir', '280', 'deux cent quatre-vingts', 'passagers.', '« Vingt » est multiplié par quatre et finit le nombre : il prend un s ; « cent », suivi d\'un nombre, n\'en prend pas.'),
     K('a12-oce-206', 2, T, 'Les plongeuses ont des palmes', 'rose', 'roses', 'et des masques noirs.', '« Rose » fait partie des couleurs qui s\'accordent : avec « les palmes », féminin pluriel, il prend un s.'),
     W('a12-oce-207', 2, T, 'Ces deux phares ont les', 'même', 'mêmes', 'rayures rouges et blanches.', '« Même » veut dire « pareilles » et parle de « les rayures », au pluriel : il prend un s.'),
@@ -190,7 +190,7 @@
     S('a12-oce-306', 3, T, 'Les sœurs Lefèvre se sont', 'apercevoir', 'aperçues', 'qu\'un dauphin suivait leur bateau.', 'Le sujet « les sœurs Lefèvre » est féminin pluriel : « aperçu » prend -es, elles se sont aperçues.'),
     D('a12-oce-307', 3, T, 'Nos', 'arrière-grand-père', 'arrière-grands-pères', 'étaient gardiens de phare.', '« Arrière » ne change jamais ; « grand » et « père » prennent un s : nos arrière-grands-pères.'),
     V('a12-oce-308', 3, T, 'Ta sœur et toi', 'plonger', 'plongez', 'souvent dans cette crique.', '« Ta sœur et toi », c\'est « vous » : au présent, le verbe prend -ez, vous plongez.'),
-    C('a12-oce-309', 3, T, 'Le capitaine des deux bateaux', 'surveiller', 'surveille', 'la marée avec attention.', 'Qui surveille ? « Le capitaine », au singulier, et non « les bateaux » : le verbe prend -e, il surveille.'),
+    C('a12-oce-309', 3, T, 'Le capitaine des deux bateaux', 'surveiller', 'surveille', 'la marée avec attention.', 'Qui surveille ? « Le capitaine », au singulier, et non « bateaux » : le verbe prend -e, il surveille.'),
     A('a12-oce-310', 3, T, 'Les', 'vieux', 'vieilles', 'cabanes de pêcheurs bordent le port.', 'L\'adjectif placé devant parle de « cabanes », féminin pluriel : « vieux » devient « vieilles ».'),
     // Palier 4 : saisie, pièges mélangés
     H('a12-oce-401', 4, T, 'Les deux heures que la traversée a', 'durer', 'duré', 'nous ont paru bien courtes.', 'La traversée a duré combien de temps ? « Que » n\'est pas un complément d\'objet : « durer » n\'en a pas, donc « duré » ne s\'accorde pas.'),
@@ -198,7 +198,7 @@
     K('a12-oce-403', 4, T, 'Les marins portent des cirés', 'jaune vif', 'jaune vif', 'pour qu\'on les voie de loin.', '« Jaune vif » est une couleur faite de deux mots : elle ne change pas, même avec « des cirés ».'),
     N('a12-oce-404', 4, T, 'Ce sous-marin de recherche peut plonger à', '480', 'quatre cent quatre-vingts', 'mètres.', '« Cent », suivi d\'un autre nombre, ne prend pas de s ; « vingt », multiplié et à la fin, en prend un.'),
     E('a12-oce-405', 4, T, 'Les baleines et leurs petits sont', 'partir', 'partis', 'vers le nord.', 'Le sujet mêle un nom féminin et un nom masculin : le participe se met au masculin pluriel, partis.'),
-    W('a12-oce-406', 4, T, 'Les deux nageuses sont', 'tout', 'tout', 'heureuses de leur traversée.', '« Heureuses » commence par un h muet, comme une voyelle : « tout », qui veut dire « très », reste invariable.'),
+    W('a12-oce-406', 4, T, 'La nageuse est', 'tout', 'tout', 'heureuse de sa traversée.', '« Heureuse » est féminin mais commence par un h muet, comme une voyelle : « tout », qui veut dire « très », reste invariable.'),
     D('a12-oce-407', 4, T, 'Les', 'avant-bras', 'avant-bras', 'des rameurs travaillent dur pendant la course.', '« Avant » ne change jamais, et « bras » finit déjà par s : le mot reste « avant-bras » au pluriel.'),
     C('a12-oce-408', 4, T, 'Au sommet de la falaise', 'briller', 'brillent', 'les lumières de deux phares.', 'Le sujet est placé après le verbe : qui brille ? « Les lumières », au pluriel, donc le verbe prend -ent.'),
     V('a12-oce-409', 4, T, 'Les dauphins nous', 'suivre', 'suivent', 'jusqu\'à l\'entrée du port.', '« Nous » n\'est pas le sujet : qui suit ? « Les dauphins », au pluriel, donc le verbe prend -ent.'),

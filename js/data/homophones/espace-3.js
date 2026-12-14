@@ -102,7 +102,7 @@
     PR('h10-esp-407', 4, T, 'L\'équipe, composée de dix ingénieurs, est', 'prête', 'pour le lancement.', 'Piège ! Ce qui est préparé, c\'est « l\'équipe », nom féminin singulier, pas les ingénieurs. On écrit « prête », sans s.'),
     PR('h10-esp-408', 4, T, 'Vues de la Terre, ces deux étoiles brillent tout', 'près', 'l\'une de l\'autre.', 'Les étoiles ne sont pas préparées : elles sont proches l\'une de l\'autre. C\'est « près », qui ne change pas.'),
     MM('h10-esp-409', 4, T, 'Non seulement Vénus est brûlante,', 'mais', 'elle est aussi couverte de nuages acides.', 'Ici, « pourtant » marche mal : « non seulement… mais aussi » ajoute une idée. Pas de nom après, pas de verbe mettre : c\'est « mais ».'),
-    PR('h10-esp-410', 4, T, 'Après vingt ans de service, le vieux satellite est', 'près', 'de retomber dans l\'atmosphère.', 'Piège ! « près de » + verbe veut dire « sur le point de ». On dirait « prêt à », jamais « prêt de » : ici, c\'est « près ».')
+    PR('h10-esp-410', 4, T, 'Après vingt ans de service, le vieux satellite est', 'près', 'de retomber dans l\'atmosphère.', 'Piège ! « près de » + verbe veut dire « sur le point de ». « Prêt », lui, se construit avec « à » (prêt à partir) : ici, c\'est « près ».')
   ]);
 
   LettresBank.add('homo-11', [
@@ -209,7 +209,7 @@
     ZL('h12-esp-401', 4, T, 'Cette comète, l\'astronome', 'l\'a', 'repérée la première.', 'On peut dire « l\'astronome l\'avait repérée » : c\'est le verbe avoir, avec « l\' » devant. On écrit « l\'a ».'),
     ZR('h12-esp-402', 4, T, 'Les astronautes adorent les messages des enfants : ils', 'leur', 'répondent toujours.', 'Devant le verbe « répondent », on peut dire « ils lui répondent » : le pronom personnel « leur », devant un verbe, ne prend jamais de s.'),
     ZG('h12-esp-403', 4, T, 'Ma tante, qui travaille à l\'observatoire, est toujours', 'prête', 'à répondre à nos questions.', 'Le mot est loin de « ma tante », mais elle est préparée : « prêt à », au féminin. On écrit « prête ».'),
-    ZQ('h12-esp-404', 4, T, '', 'Quant', 'aux comètes, elles reviennent régulièrement près du Soleil.', '« lorsque aux comètes » ne marche pas. Le mot est suivi de « aux » : c\'est « quant », avec un t.'),
+    ZQ('h12-esp-404', 4, T, '', 'Quant', 'aux comètes, certaines reviennent régulièrement près du Soleil.', '« lorsque aux comètes » ne marche pas. Le mot est suivi de « aux » : c\'est « quant », avec un t.'),
     ZP('h12-esp-405', 4, T, 'Le ciel est', 'plutôt', 'clair ce soir : sortons le télescope !', 'Cela veut dire « assez clair ». On ne peut pas dire « plus tard clair » : on écrit « plutôt » en un mot.'),
     ZW('h12-esp-406', 4, T, 'La sonde a tenu bon,', 'quoique', 'secouée par les vents furieux de Jupiter.', 'Aucun verbe conjugué ne suit, mais on peut dire « bien que secouée par les vents » : ça marche, c\'est « quoique ».'),
     ZH('h12-esp-407', 4, T, 'La station spatiale vole à', 'quelque', '400 kilomètres au-dessus de nos têtes.', 'Piège ! Devant un nombre, « quelque » veut dire « environ » : il ne change pas et ne prend pas de s, même devant 400.'),

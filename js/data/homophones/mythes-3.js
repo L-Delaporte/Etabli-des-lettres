@@ -187,7 +187,7 @@
     XNY('h12-myt-205', 2, T, 'Le jardin des dieux est secret : personne', 'n\'y', 'entre sans permission.', 'On peut dire « personne n\'entre là » : c\'est « ne » + « y », donc « n\'y ».'),
     XSS('h12-myt-206', 2, T, 'La licorne court', 'sans', 'bruit dans la forêt.', 'Le contraire serait « avec du bruit » : le mot veut dire « pas de ». On écrit « sans ».'),
     XDD('h12-myt-207', 2, T, 'Ces histoires d\'Odin sont si belles que j\'ai envie', 'd\'en', 'lire une autre.', 'On peut dire « envie de lire une de ces histoires » : c\'est « de » + « en », devant un verbe. On écrit « d\'en ».'),
-    XMM('h12-myt-208', 2, T, 'Hermès est petit,', 'mais', 'il court plus vite que le vent.', 'On peut dire « pourtant il court plus vite que le vent » : ça marche, on écrit « mais ».'),
+    XMM('h12-myt-208', 2, T, 'Le petit Hermès vient de naître,', 'mais', 'il court déjà plus vite que le vent.', 'On peut dire « pourtant il court déjà plus vite que le vent » : ça marche, on écrit « mais ».'),
     XPR('h12-myt-209', 2, T, 'Les chevaux d\'Hélios sont', 'prêts', 'à tirer le char du soleil.', 'Les chevaux sont préparés : c\'est masculin pluriel, suivi de « à ». On écrit « prêts », avec un s.'),
     XA('h12-myt-210', 2, T, 'Dans les légendes, le dieu Thor', 'a', 'une barbe rousse.', 'On peut dire « Thor avait une barbe rousse » : c\'est le verbe avoir, donc « a », sans accent.'),
 

@@ -68,7 +68,7 @@
     // Palier 2 : saisie, verbes des 2e et 3e groupes au radical régulier
     D('c6-myt-201', 2, T, 'Si j\'étais un dieu égyptien, je', 'choisir', 'choisirais', 'une tête de faucon, comme Horus.', '« Si j\'étais » est à l\'imparfait : conditionnel. Infinitif « choisir » + -ais avec « je » : choisirais.'),
     D('c6-myt-202', 2, T, 'Si tu lisais l\'Odyssée, tu', 'suivre', 'suivrais', 'Ulysse d\'île en île jusqu\'à Ithaque.', '« Si tu lisais » est à l\'imparfait : conditionnel. On enlève le e de « suivre » et on ajoute -rais.'),
-    D('c6-myt-203', 2, T, 'Si Hermès nous apportait un message, nous', 'lire', 'lirions', 'son parchemin avec impatience.', '« Si Hermès apportait » est à l\'imparfait : conditionnel. Avec « nous », on écrit li- + -rions : lirions.'),
+    D('c6-myt-203', 2, T, 'Si Hermès nous apportait un message, nous', 'lire', 'lirions', 'son parchemin avec impatience.', '« Si Hermès nous apportait » est à l\'imparfait : conditionnel. Avec « nous », on écrit li- + -rions : lirions.'),
     D('c6-myt-204', 2, T, 'Les nains', 'construire', 'construiraient', 'un nouveau marteau pour Thor s\'il le demandait.', '« S\'il le demandait » est à l\'imparfait : le premier verbe est au conditionnel, -raient avec « les nains ».'),
     D('c6-myt-205', 2, T, 'À ta place, j\'', 'offrir', 'offrirais', 'une chouette en peluche à ta cousine qui adore Athéna.', '« À ta place » imagine une situation : conditionnel. Infinitif « offrir » + -ais avec « je » : offrirais.'),
     D('c6-myt-206', 2, T, 'Si Apollon jouait de la lyre ici, vous', 'entendre', 'entendriez', 'une musique merveilleuse.', '« Si Apollon jouait » est à l\'imparfait : conditionnel. On enlève le e d\'« entendre », puis -riez avec « vous ».'),

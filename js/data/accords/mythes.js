@@ -185,7 +185,7 @@
     C('a4-myt-401', 4, T, 'Dans les eaux du Nil', 'nager', 'nagent', 'les crocodiles du dieu Sobek.', 'Qui est-ce qui nage ? « Les crocodiles », placés après le verbe : pluriel, donc ils nagent.'),
     C('a4-myt-402', 4, T, 'Au fond du lac', 'vivre', 'vit', 'la fée Viviane, amie de Merlin.', 'Qui est-ce qui vit là ? « La fée Viviane », placée après le verbe : singulier, donc elle vit.'),
     C('a4-myt-403', 4, T, 'Chaque Argonaute', 'ramer', 'rame', 'avec courage sur le navire Argo.', 'Après « chaque », le sujet est au singulier : le verbe finit par -e, il rame.'),
-    C('a4-myt-404', 4, T, 'Thésée et Ariane sont', 'fier', 'fiers', 'de sortir ensemble du labyrinthe.', 'Un masculin (Thésée) et un féminin (Ariane) ensemble : l\'adjectif va au masculin pluriel, fiers.'),
+    C('a4-myt-404', 4, T, 'Thésée et Ariane sont', 'fier', 'fiers', 'de quitter ensemble l\'île de Crète.', 'Un masculin (Thésée) et un féminin (Ariane) ensemble : l\'adjectif va au masculin pluriel, fiers.'),
     C('a4-myt-405', 4, T, 'Le dragon chinois a des moustaches longues et', 'fin', 'fines', 'qui flottent au vent.', 'Les deux adjectifs parlent des « moustaches » (féminin pluriel) : comme longues, on écrit fines.'),
     C('a4-myt-406', 4, T, 'Les conseils que la déesse Athéna donne à Ulysse', 'aider', 'aident', 'le héros à rentrer chez lui.', 'Le sujet est « les conseils », loin devant le verbe : il est au pluriel, donc ils aident.'),
     C('a4-myt-407', 4, T, 'Dans le ciel, chaque', 'constellation', 'constellation', 'raconte une légende grecque.', 'Après « chaque », le nom reste au singulier, et le verbe « raconte » le confirme.'),

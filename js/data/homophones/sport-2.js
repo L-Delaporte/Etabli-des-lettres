@@ -100,7 +100,7 @@
     QQ('h6-spo-404', 4, T, 'Les joueurs ont quitté le terrain sous la pluie ; le public,', 'quant', 'à lui, a chanté jusqu\'au coup de sifflet final.', '« Quant à lui », glissé au milieu de la phrase, veut dire « pour ce qui le concerne ». « Lorsque à lui » ne va pas : on écrit « quant », avec un t.'),
     QQ('h6-spo-405', 4, T, 'Quand il neige, mon frère ne skie', 'qu\'en', 'forêt, à l\'abri du vent.', '« Quand » donne le moment. Dans le trou, c\'est « ne… que » + « en forêt » : seulement en forêt. On écrit « qu\'en ».'),
     PT('h6-spo-406', 4, T, 'Ma grand-mère, qui adore les balades à vélo, se lève toujours', 'plus tôt', 'que nous.', 'Le mot est loin du verbe, mais on peut dire « se lève plus tard que nous » : on parle du temps. « Plus tôt ».'),
-    QQ('h6-spo-407', 4, T, 'Plus tôt dans la saison, nous nous demandions', 'quand', 'notre équipe gagnerait enfin.', 'On se demande à quel moment l\'équipe gagnera : on peut dire « lorsque ». On écrit « quand ».'),
+    QQ('h6-spo-407', 4, T, 'Plus tôt dans la saison, nous nous demandions', 'quand', 'notre équipe gagnerait enfin.', 'On se demandait à quel moment l\'équipe gagnerait : la question porte sur le moment. On écrit « quand ».'),
     PT('h6-spo-408', 4, T, 'Quand il fait chaud, je cours', 'plutôt', 'le matin que le soir.', 'Je choisis le matin de préférence au soir : « plus tard le matin que le soir » n\'a pas de sens. C\'est « plutôt ».'),
     QQ('h6-spo-409', 4, T, 'Plutôt que le judo, Sami a choisi l\'escalade ;', 'quant', 'à sa sœur, elle fait du basket.', '« Plutôt » marque la préférence. Le trou est suivi de « à » : « pour ce qui est de sa sœur ». C\'est « quant ».'),
     PT('h6-spo-410', 4, T, 'Le départ du marathon a été avancé : il aura lieu une heure', 'plus tôt', '.', 'Un départ avancé a lieu avant l\'heure prévue, le contraire de « plus tard ». On écrit « plus tôt ».')
@@ -162,7 +162,7 @@
     PP('h8-spo-102', 1, T, 'Le marathonien boit un', 'peu', 'd\'eau à chaque ravitaillement.', '« Un peu d\'eau » veut dire une petite quantité. « Un pouvait d\'eau » ne va pas : on écrit « peu ».'),
     PP('h8-spo-103', 1, T, 'Ce petit club compte', 'peu', 'de joueurs, mais ils sont très motivés.', '« Peu de joueurs » veut dire « pas beaucoup de joueurs ». « Pouvait de joueurs » ne va pas : c\'est « peu ».'),
     PP('h8-spo-104', 1, T, 'Attends un', 'peu', ', le match va bientôt reprendre !', '« Attends un peu » veut dire « attends un petit moment ». « Un pouvait » ne veut rien dire : c\'est « peu ».'),
-    PP('h8-spo-105', 1, T, 'Au football, seul le gardien', 'peut', 'toucher le ballon avec les mains.', 'On peut dire « seul le gardien pouvait toucher le ballon » : c\'est le verbe pouvoir. On écrit « peut ».'),
+    PP('h8-spo-105', 1, T, 'Au football, dans sa surface, le gardien', 'peut', 'prendre le ballon avec les mains.', 'On peut dire « le gardien pouvait prendre le ballon » : c\'est le verbe pouvoir. On écrit « peut ».'),
     PP('h8-spo-106', 1, T, 'Ma grand-mère', 'peut', 'encore nager un kilomètre sans s\'arrêter.', 'On peut dire « ma grand-mère pouvait nager » : c\'est le verbe pouvoir, avec « elle ». On écrit « peut ».'),
     PP('h8-spo-107', 1, T, 'Cyrano', 'peut', 'manier l\'épée en récitant des vers.', 'On peut dire « Cyrano pouvait manier l\'épée » : c\'est le verbe pouvoir. On écrit « peut », avec un t.'),
     PP('h8-spo-108', 1, T, 'Tu', 'peux', 'prendre mon vélo pour aller au stade.', 'On peut dire « tu pouvais prendre mon vélo » : c\'est le verbe pouvoir, avec « tu ». On écrit « peux ».'),

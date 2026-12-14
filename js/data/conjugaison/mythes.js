@@ -11,7 +11,7 @@
     P('c1-myt-101', 1, T, 'Chaque jour, Hélios', 'guider', 'guide', 'son char de feu à travers le ciel.', '« Chaque jour » montre une action qui se répète : c\'est le présent. Avec « Hélios » (il), un verbe en -er prend -e.', ['guides', 'guident', 'guidé']),
     P('c1-myt-102', 1, T, 'En classe, nous', 'voyager', 'voyageons', 'avec Ulysse grâce au récit de l\'Odyssée.', 'Avec « nous », le présent prend -ons ; on garde le e après le g pour le son doux [ʒ] : nous voyageons.', ['voyagons', 'voyageont', 'voyage']),
     P('c1-myt-103', 1, T, 'Page après page, nous', 'avancer', 'avançons', 'avec Jason vers la Toison d\'or.', 'Avec « nous », le présent prend -ons ; on ajoute une cédille sous le c pour garder le son [s] : nous avançons.', ['avancons', 'avançont', 'avance']),
-    P('c1-myt-104', 1, T, 'Tu', 'raconter', 'racontes', 'à ta sœur le voyage des Argonautes.', 'Le sujet est « tu » : au présent, un verbe en -er prend toujours -es, comme dans tu racontes.', ['raconte', 'racontent', 'racontez']),
+    P('c1-myt-104', 1, T, 'Tu', 'raconter', 'racontes', 'à ta sœur le voyage des Argonautes.', 'Le sujet est « tu » : au présent, un verbe en -er comme « raconter » prend -es : tu racontes.', ['raconte', 'racontent', 'racontez']),
     P('c1-myt-105', 1, T, 'Je', 'dessiner', 'dessine', 'Pégase, le cheval ailé, sur mon cahier.', 'Le sujet est « je » : au présent, un verbe en -er prend -e, sans s. On écrit je dessine.', ['dessines', 'dessinent', 'dessinons']),
     P('c1-myt-106', 1, T, 'Vous', 'écouter', 'écoutez', 'la conteuse qui parle de la déesse Athéna.', 'Le sujet est « vous » : au présent, la terminaison est -ez. On écrit vous écoutez.', ['écoutes', 'écoutent', 'écouté']),
     P('c1-myt-107', 1, T, 'Dans les récits grecs, les Muses', 'inspirer', 'inspirent', 'les poètes et les musiciens.', 'Le sujet « les Muses » est au pluriel (ils) : au présent, un verbe en -er prend -ent, qui ne s\'entend pas.', ['inspire', 'inspires', 'inspiront']),
@@ -191,6 +191,6 @@
     E('c4-myt-407', 4, T, 'Les élèves lisent l\'Odyssée pour, chacun à son tour,', 'présenter', 'présenter', 'un épisode à la classe.', 'Piège : « pour » est loin du verbe, mais après cette préposition, c\'est l\'infinitif : on dirait « vendre ».'),
     E('c4-myt-408', 4, T, 'Quand j\'étais petit, les histoires des dieux nordiques m\'', 'enchanter', 'enchantaient', 'chaque soir.', 'Piège : « m\' » n\'est pas le sujet. Ce sont « les histoires » (elles) qui enchantent : imparfait, -aient.'),
     E('c4-myt-409', 4, T, 'Vous avez', 'aimer', 'aimé', 'la légende de Pégase et de la source Hippocrène.', 'Piège : malgré « vous », le verbe suit l\'auxiliaire « avoir » (avez) : participe passé en -é, « vendu ».'),
-    E('c4-myt-410', 4, T, 'Il y a longtemps, le scribe des temples égyptiens', 'copier', 'copiait', 'les textes sacrés sur du papyrus.', 'Piège : le sujet est « le scribe » (il), pas « des temples » : imparfait, « vendait », donc -ait.')
+    E('c4-myt-410', 4, T, 'Il y a longtemps, chaque jour, le scribe des temples égyptiens', 'copier', 'copiait', 'les textes sacrés sur du papyrus.', 'Piège : le sujet est « le scribe » (il), pas « des temples » : imparfait, « vendait », donc -ait.')
   ]);
 })();

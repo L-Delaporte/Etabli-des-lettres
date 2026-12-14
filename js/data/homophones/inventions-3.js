@@ -8,7 +8,7 @@
   LettresBank.add('homo-9', [
     // Palier 1 : QCM sans / s'en / sent / cent
     SS('h9-inv-101', 1, T, 'Le premier téléphone de Bell fonctionnait', 'sans', 'écran ni clavier.', 'On peut dire le contraire : « avec un écran ». Ce n\'est ni un verbe ni un nombre : on écrit « sans ».'),
-    SS('h9-inv-102', 1, T, 'Ce robot aspirateur nettoie tout le salon', 'sans', 'aucune aide.', '« sans aide » est le contraire de « avec de l\'aide ». Il n\'y a pas de verbe juste après : c\'est « sans ».'),
+    SS('h9-inv-102', 1, T, 'Ce robot aspirateur nettoie tout le salon', 'sans', 'aucune aide.', '« Sans aucune aide » est le contraire de « avec de l\'aide ». Il n\'y a pas de verbe juste après : c\'est « sans ».'),
     SS('h9-inv-103', 1, T, 'Avec la machine à laver, on lave', 'sans', 'frotter.', 'On peut dire le contraire : laver « en frottant ». Le mot veut dire « pas de » : c\'est « sans ».'),
     SS('h9-inv-104', 1, T, 'L\'inventrice n\'a plus de crayon, mais elle', 's\'en', 'passe et dessine au stylo.', 'Avec « je », on dirait « je m\'en passe » : c\'est le verbe « s\'en passer ». On écrit donc « s\'en ».'),
     SS('h9-inv-105', 1, T, 'Quand l\'atelier ferme, le vieil horloger', 's\'en', 'va en sifflotant.', 'Avec « je », on dirait « je m\'en vais » : c\'est le verbe « s\'en aller ». On écrit donc « s\'en ».'),

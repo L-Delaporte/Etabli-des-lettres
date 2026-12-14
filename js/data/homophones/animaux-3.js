@@ -100,7 +100,7 @@
     MM('h10-ani-305', 3, T, 'Ce plat de poisson est un', 'mets', 'de choix pour les loutres.', 'Ici, c\'est un nom : « un mets » veut dire « un plat ». Il s\'écrit toujours avec -ts : « mets ».'),
     PR('h10-ani-306', 3, T, 'Le lapin de garenne broute toujours', 'près', 'de son terrier, prêt à s\'y réfugier.', 'Il broute « pas loin de » son terrier : c\'est « près ». Plus loin, « prêt à s\'y réfugier » veut dire préparé.'),
     PR('h10-ani-307', 3, T, 'Aux aguets, la biche, les oreilles dressées, est', 'prête', 'à bondir au moindre bruit.', 'Le sujet « la biche » est loin du mot. Elle est préparée à sauter : « prêt à », au féminin. On écrit « prête ».'),
-    PR('h10-ani-308', 3, T, 'Couvés tout le printemps, les jeunes cygnes sont maintenant', 'prêts', 'à suivre leurs parents sur le lac.', 'Les cygnes sont préparés : on dirait « les jeunes oies sont prêtes ». Masculin pluriel : « prêts ».'),
+    PR('h10-ani-308', 3, T, 'Sortis de l\'œuf depuis peu, les jeunes cygnes sont maintenant', 'prêts', 'à suivre leurs parents sur le lac.', 'Les cygnes sont préparés : on dirait « les jeunes oies sont prêtes ». Masculin pluriel : « prêts ».'),
     PR('h10-ani-309', 3, T, 'Les saumons remontent la rivière pour pondre', 'près', 'de l\'endroit où ils sont nés.', 'Ils pondent « pas loin de » leur lieu de naissance. On ne peut pas dire « prête » : c\'est « près », qui ne change jamais.'),
     PR('h10-ani-310', 3, T, 'Après des mois d\'entraînement, le pur-sang semble enfin', 'prêt', 'pour la course de demain.', 'Le verbe est « semble », pas « est », mais le sens reste : le pur-sang est préparé : on dirait « la jument est prête ». Au masculin singulier, on écrit « prêt ».'),
 
