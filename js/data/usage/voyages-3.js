@@ -26,7 +26,7 @@
     O('u9-voy-105', 1, T, 'À midi, il fait très', 'ch…d', 'chaud', 'sur les marches de l\'Acropole.', 'Au féminin, on dit « chaude » : le son « o » s\'y écrit au, et le d muet se réveille.', ['chod', 'cheaud', 'chôd']),
     O('u9-voy-106', 1, T, 'Ma valise pèse un', 'kil…', 'kilo', 'de trop : je retire deux livres.', 'Kilo finit par un simple o, comme vélo. C\'est le petit nom du « kilogramme ».', ['kilau', 'kileau', 'kilot']),
     O('u9-voy-107', 1, T, 'À New York, presque tous les taxis sont peints en', 'j…ne', 'jaune', '.', 'Jaune s\'écrit avec au, comme le verbe « jaunir » : toute la famille garde au. C\'est un mot à mémoriser.', ['jone', 'jeaune', 'jône']),
-    O('u9-voy-108', 1, T, 'Dans le train de nuit, je tire le', 'rid…', 'rideau', 'pour dormir tranquille.', 'Rideau est un nom masculin qui finit par « o » : on écrit -eau, comme un bateau ou un manteau.', ['ridau', 'rido', 'rideaut']),
+    O('u9-voy-108', 1, T, 'Dans le train de nuit, je tire le', 'rid…', 'rideau', 'pour dormir tranquille.', 'Rideau est un nom masculin qui finit par le son « o » : on écrit -eau, comme un bateau ou un manteau.', ['ridau', 'rido', 'rideaut']),
     O('u9-voy-109', 1, T, 'À la sortie du métro, tournez à', 'g…che', 'gauche', 'pour voir la cathédrale.', 'Gauche s\'écrit avec au, comme « gaucher », celui qui écrit de la main gauche. Mot à mémoriser.', ['goche', 'geauche', 'gôche']),
     O('u9-voy-110', 1, T, 'Sur le quai, un', 'pann…', 'panneau', 'lumineux annonce le train pour Venise.', 'Panneau est un nom masculin qui finit par « o » : on écrit -eau. Au pluriel : des panneaux.', ['pannau', 'panno', 'panneo']),
 

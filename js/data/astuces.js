@@ -54,7 +54,7 @@ window.LETTRES_ASTUCES = {
     works: 'sont',
     alt: 'mon',
     why: '« sont » est le verbe être (ils sont) : on peut le mettre à l\'imparfait. « son » veut dire « le sien » : on peut le remplacer par « mon ».',
-    others: '« on » et « ont » n\'ont pas le son « s » du début : ils ne vont pas dans cette phrase.',
+    others: '« on » et « ont » n\'ont pas le son « s » du début : à l\'oreille, on ne peut pas les confondre avec « son ».',
     trap: '« son ombre », « son amie » : devant un mot féminin qui commence par une voyelle, on écrit aussi « son ». Le test « mon » marche : « mon ombre ».'
   },
   'on-ont': {
@@ -66,7 +66,7 @@ window.LETTRES_ASTUCES = {
     works: 'ont',
     alt: 'il',
     why: '« ont » est le verbe avoir (ils ont) : on peut le mettre à l\'imparfait. « on » désigne quelqu\'un : on peut le remplacer par « il ».',
-    others: '« son » et « sont » commencent par le son « s » : ils ne vont pas dans cette phrase.',
+    others: '« son » et « sont » commencent par le son « s » : à l\'oreille, on ne peut pas les confondre avec « on ».',
     trap: '« Mes amis et moi, on adore… » : même si « on » parle de plusieurs personnes, il s\'écrit sans t. Et « on a » ne prend jamais de t non plus.'
   },
   // Terre 3 : ou / où et ce / se. Même principe que la terre 2 : QCM mélangé au palier 1, puis saisie libre.
@@ -78,7 +78,7 @@ window.LETTRES_ASTUCES = {
     sub: 'ou bien',
     works: 'ou',
     why: '« ou » sans accent propose un choix : on peut dire « ou bien ». « où » avec un accent indique un lieu ou un moment (où vas-tu ? le jour où…).',
-    others: '« ce » et « se » ne se prononcent pas comme « ou » : ils ne vont pas dans cette phrase.',
+    others: '« ce » et « se » ne se prononcent pas comme « ou » : l\'oreille suffit pour les écarter.',
     trap: '« Le jour où il a neigé » : « où » parle aussi d\'un moment, pas seulement d\'un lieu. « ou bien » ne marche pas, donc accent.'
   },
   'ce-se': {
@@ -89,7 +89,7 @@ window.LETTRES_ASTUCES = {
     sub: 'me',
     works: 'se',
     why: '« se » va avec un verbe : il se lave, ils se parlent, il se souvient (je me souviens). « ce » montre une chose : ce livre, ce matin (au pluriel : ces livres).',
-    others: '« ou » et « où » ne commencent pas par le son « s » : ils ne vont pas dans cette phrase. « ce » s\'écrit aussi devant qui, que, dont et le verbe être : ce que je vois, ce sont mes amis.',
+    others: '« ou » et « où » ne commencent pas par le son « s » : l\'oreille suffit pour les écarter. « ce » s\'écrit aussi devant qui, que, dont et le verbe être : ce que je vois, ce sont mes amis.',
     trap: '« Ce » devant un nom se met au pluriel en « ces » : « ce chat » → « ces chats ». « se », lui, n\'est jamais devant un nom : il accompagne toujours un verbe (il se lève).'
   },
   // Terre 4 : la / l'a / là / las, puis leur / leurs.
@@ -116,7 +116,7 @@ window.LETTRES_ASTUCES = {
     sub: 'lui',
     works: 'leur',
     forms: {
-      leurs: { note: 'Devant un nom au pluriel (ils ont plusieurs chiens : leurs chiens), on écrit « leurs ».' }
+      leurs: { note: 'Devant un nom au pluriel, comme « leurs chiens » (ils en ont plusieurs), on écrit « leurs ».' }
     },
     why: 'Devant un verbe, « leur » veut dire « à eux » : il est invariable (je leur parle = je lui parle). Devant un nom, il s\'accorde : leur maison (une seule), leurs maisons (plusieurs).',
     others: '',
@@ -404,11 +404,11 @@ window.LETTRES_ASTUCES = {
     test: '« Vingt » et « cent » prennent un s quand ils sont multipliés et finissent le nombre : quatre-vingts, trois cents, mais quatre-vingt-deux, trois cent dix.',
     why: 'Mille ne change jamais (deux mille). Million et milliard sont des noms : ils prennent un s (deux millions), et vingt et cent gardent leur s devant eux (deux cents millions). On met des traits d\'union entre les nombres plus petits que cent, sauf autour de « et » : vingt-trois, mais vingt et un.',
     others: 'Depuis 1990, on peut aussi mettre des traits d\'union partout : deux-cent-trois, vingt-et-un. Les deux écritures sont justes.',
-    trap: '« Les années quatre-vingt » : ici, vingt veut dire « le quatre-vingtième » et ne prend pas de s.'
+    trap: '« Les années quatre-vingt » : ici, « quatre-vingt » veut dire « quatre-vingtième » et ne prend pas de s.'
   },
   'tout-meme': {
     kind: 'form',
-    title: 'tout et même',
+    title: 'Tout et même',
     test: 'Devant un nom, « tout » et « même » s\'accordent (toutes les filles, les mêmes jeux). Devant un adjectif, « tout » veut dire « très » et reste « tout »… sauf devant un féminin qui commence par une consonne ou un h aspiré : toute petite, toute honteuse.',
     why: '« Même » s\'accorde quand il veut dire « pareil » : les mêmes livres. Il ne change pas quand il veut dire « aussi » : même les enfants rient.',
     others: '« Tous » se prononce « touss » quand il remplace un nom : ils sont tous venus.',
@@ -417,7 +417,7 @@ window.LETTRES_ASTUCES = {
   'pronominaux': {
     kind: 'form',
     title: 'Les verbes pronominaux',
-    test: 'Verbe en « se » au passé : remplace « être » par « avoir » et pose « quoi ? ». Elle s\'est lavée (elle a lavé qui ? elle-même, placé avant) : accord.',
+    test: 'Verbe en « se » au passé : remplace « être » par « avoir » et pose « qui ? » ou « quoi ? ». Elle s\'est lavée (elle a lavé qui ? elle-même, placé avant) : accord.',
     why: 'La plupart du temps, le participe s\'accorde avec le sujet : ils se sont levés, elles se sont amusées.',
     others: 'Quand une chose suit le verbe, pas d\'accord : elle s\'est lavé les mains (elle a lavé quoi ? les mains, après).',
     trap: '« Ils se sont parlé » : on parle À quelqu\'un, « se » n\'est pas ce qu\'on parle. Pas d\'accord.'
@@ -673,7 +673,7 @@ window.LETTRES_ASTUCES = {
   'voc-polysemie': {
     kind: 'choice',
     title: 'Les mots à plusieurs sens',
-    test: 'Regarde les mots qui l\'entourent :« le chat chasse la souris » ou « je clique avec la souris ». Les voisins du mot donnent le sens.',
+    test: 'Regarde les mots qui l\'entourent : « le chat chasse la souris » ou « je clique avec la souris ». Les voisins du mot donnent le sens.',
     why: 'Beaucoup de mots ont plusieurs sens. Le dictionnaire les numérote : 1, 2, 3…',
     others: 'Pour vérifier, remplace le mot par une explication : « le petit rongeur » ou « l\'appareil qu\'on fait glisser ». Une seule colle à la phrase.',
     trap: 'Ne pars pas du premier sens qui te vient : « la glace » peut être un miroir, de l\'eau gelée ou un dessert.'
@@ -775,7 +775,7 @@ window.LETTRES_ASTUCES = {
     kind: 'choice',
     title: 'Attribut ou COD ?',
     test: 'Regarde le verbe : après être, paraître, sembler, devenir, rester, avoir l\'air, le mot qui suit dit comment est le sujet. Mets le signe = : « Léa est médecin » (Léa = médecin) → attribut.',
-    why: 'L\'attribut et le sujet désignent la même personne. Avec un COD, ce sont deux choses différentes : « Léa soigne un chat » (Léa n\'est pas le chat).',
+    why: 'L\'attribut et le sujet désignent la même personne ou la même chose. Avec un COD, ce sont deux choses différentes : « Léa soigne un chat » (Léa n\'est pas le chat).',
     others: 'L\'attribut s\'accorde avec le sujet : elles sont contentes, il est devenu grand.',
     trap: '« Il reste à la maison » : ici, « à la maison » dit où il reste, pas comment il est. Ce n\'est pas un attribut.'
   },
@@ -798,7 +798,7 @@ window.LETTRES_ASTUCES = {
   'gram-invariables': {
     kind: 'choice',
     title: 'Adverbe, préposition ou conjonction ?',
-    test: 'Les conjonctions de coordination relient : mais, ou, et, or, ni, car (« donc » est un adverbe). Une préposition introduit un groupe (à, de, dans, pour, sans, avec). Un adverbe précise un verbe ou un adjectif (vite, très, souvent).',
+    test: 'Les conjonctions de coordination relient : mais, ou, et, or, ni, car (« donc » est un adverbe). Une préposition introduit un groupe (à, de, dans, pour, sans, avec). Un adverbe précise un verbe, un adjectif ou un autre adverbe (vite, très, souvent).',
     why: 'Ces mots ne changent jamais, mais n\'ont pas le même rôle : la conjonction relie, la préposition introduit un complément, l\'adverbe nuance.',
     others: 'Les conjonctions de subordination introduisent une proposition : quand, que, si, comme, puisque, lorsque, parce que.',
     trap: '« Avant » peut être une préposition (avant le repas) ou un adverbe (il était venu avant). Regarde s\'il est suivi d\'un groupe de mots.'

@@ -14,7 +14,7 @@ LettresBank.auteur('karen-blixen', {
     ['Sept contes gothiques', '1934'],
     ['La Ferme africaine', '1937'],
     ['Contes d\'hiver', '1942'],
-    ['Les Voies du châtiment', '1944'],
+    ['Les Voies de la vengeance', '1944'],
     ['Le Festin de Babette', '1950', 'festin-babette'],
     ['Les Derniers Contes', '1957'],
     ['Anecdotes du destin', '1958'],

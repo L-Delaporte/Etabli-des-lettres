@@ -207,6 +207,25 @@ const nextQ = `document.querySelector('.ex-actions .btn').click(), true`;
     await ev(`document.querySelector('.overlay .btn.primary').click(), true`);
   });
 
+  await step('Consigne au-dessus de la phrase, crochets affichés, fenêtre fermée par le bouton Retour', async () => {
+    const play = (terre, find) => ev(`(async () => { await LettresBank.loadFiles(LettresEngine.missingFor(['${terre}'])); LettresEngine.startTerre('${terre}');
+      LettresEngine.state.item = Object.assign({}, LettresEngine.bankOf('${terre}').find(${find})); location.hash = '#/terre/${terre}'; LettresApp.route(); return true; })()`);
+    await ev(`LettresStorage.update(d => { d.routes.conjugaison = 20000; d.routes.grammaire = 20000; ['conj-8', 'gram-6'].forEach(t => { d.terres[t] = Object.assign(LettresStorage.emptyTerre(), { placed: true, attempts: 1 }); }); return d; }), true`);
+    await play('conj-8', "x => x.kind === 'input'");
+    await waitFor('/passé simple/.test((document.querySelector(".consigne") || {}).textContent || "")');
+    await play('gram-6', "x => /crochets/.test(x.prompt)");
+    await waitFor('/^\\[.+\\]$/.test((document.querySelector(".sentence mark") || {}).textContent || "")');
+    await ev(`location.hash = '#/astuces'`); await sleep(150);
+    await ev(`LettresStorage.update(d => { d.terres['homo-1'] = Object.assign(LettresStorage.emptyTerre(), d.terres['homo-1'], { chestOpened: true, validatedTiers: [1, 2, 3, 4] }); return d; }), true`);
+    await ev(`location.hash = '#/rayon/homophones'`);
+    await waitFor('!!document.querySelector(".tc-chest")');
+    await ev(`document.querySelector('.tc-chest').click(), true`);
+    await waitFor('!!document.querySelector(".overlay")');
+    await ev('history.back(), true');
+    await waitFor('!document.querySelector(".overlay") && location.hash === "#/astuces"');
+    await ev(`LettresStorage.update(d => { delete d.terres['homo-1'].chestOpened; d.terres['homo-1'].validatedTiers = [1]; return d; }), true`);
+  });
+
   await step('Réglages, astuces, route', async () => {
     for (const r of ['#/reglages', '#/astuces', '#/rayon/homophones', '#/']) { await ev(`location.hash = '${r}'`); await sleep(150); }
     await shot('06-route-accueil');
@@ -232,6 +251,7 @@ const nextQ = `document.querySelector('.ex-actions .btn').click(), true`;
     const off = await ev(`(() => { const th = LettresStorage.load().user.interests; return [...document.querySelectorAll('a.dictee-card')].filter(a => !th.includes(LettresEngine.findDictee(a.getAttribute('href').split('/').pop()).theme)).length; })()`);
     if (off) throw new Error(`${off} dictée(s) hors des thèmes choisis`);
     const id = await ev(`document.querySelector('a.dictee-card').getAttribute('href').split('/').pop()`);
+    if (await ev(`!!LettresEngine.findDictee('${id}').text`)) throw new Error('le texte de la dictée ne devrait pas être chargé d\'avance');
     await ev(`location.hash = '#/dictee/${id}'`);
     await waitFor('!!document.querySelector("textarea.dx-copy")');
     const audio = await ev(`fetch('audio/${id}/jessica-1.mp3').then(r => r.ok && r.headers.get('content-type'))`);
@@ -324,6 +344,12 @@ const nextQ = `document.querySelector('.ex-actions .btn').click(), true`;
     const all = await ev('document.querySelectorAll(".book-list .book-tile").length');
     const rows = await ev('document.querySelectorAll(".book-row").length');
     if (rows < 10) throw new Error('rangées : ' + rows);
+    // Recherche : sans accents, par titre ou par auteur ; l'effacer rend les rangées
+    const cherche = q => ev(`(() => { const i = document.querySelector('.lib-search'); i.value = ${JSON.stringify(q)}; i.dispatchEvent(new Event('input')); return [...document.querySelectorAll('.book-list .bt-t')].map(x => x.textContent); })()`);
+    const verne = await cherche('jules verne'), ile = await cherche('ILE AU TRESOR'), rien = await cherche('zzzz');
+    if (verne.length < 5 || ile[0] !== 'L\'Île au trésor' || rien.length) throw new Error('recherche : ' + JSON.stringify([verne.length, ile, rien]));
+    await cherche('');
+    if ((await ev('document.querySelectorAll(".book-row").length')) !== rows) throw new Error('recherche effacée : rangées absentes');
     // Une rangée défile avec sa flèche, et « Tout voir » ouvre la catégorie entière
     await ev(`document.querySelector('.book-row .row-nav.next:not([hidden])').click(), true`);
     await waitFor('[...document.querySelectorAll(".row-track")].some(t => t.scrollLeft > 20)');

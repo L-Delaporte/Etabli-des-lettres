@@ -48,7 +48,7 @@ LettresBank.fiche('don-camillo', {
     ]
   },
   quiz: [
-    { q: 'Quel prénom Peppone veut-il d\'abord donner à son fils ?', choix: ['Lénine', 'Garibaldi', 'Spartacus', 'Robespierre'], ok: 0 },
+    { q: 'Quel prénom surprenant Peppone veut-il donner à son fils ?', choix: ['Lénine', 'Garibaldi', 'Spartacus', 'Robespierre'], ok: 0 },
     { q: 'Que veut construire Peppone avec l\'argent d\'un trésor caché ?', choix: ['une Maison du peuple', 'un stade de football', 'un grand cinéma', 'une piscine'], ok: 0 },
     { q: 'Qui parle à don Camillo dans l\'église ?', choix: ['le Christ du crucifix', 'une statue d\'ange', 'le vieux sacristain', 'l\'évêque'], ok: 0 }
   ],

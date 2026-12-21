@@ -41,7 +41,7 @@ const lazyFiles = LAZY_DIRS.flatMap(d => {
   const ctx = { console, localStorage: { getItem: k => store.get(k) || null, setItem: (k, v) => store.set(k, v), removeItem: k => store.delete(k) } };
   ctx.window = ctx;
   vm.createContext(ctx);
-  const eager = [...src.matchAll(/<script src="([^"?]+)/g)].map(m => m[1]).filter(f => !/app\.js$|theme\.js$|manifest\.js$|img_versions\.js$/.test(f));
+  const eager = [...src.matchAll(/<script src="([^"?]+)/g)].map(m => m[1]).filter(f => !/app\.js$|theme\.js$|manifest\.js$|img_versions\.js$|dictees_index\.js$/.test(f));
   eager.forEach(rel => vm.runInContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel }));
   const entries = lazyFiles.map(rel => {
     const before = Object.fromEntries(Object.entries(ctx.LETTRES_BANK || {}).map(([k, v]) => [k, v.length]));
@@ -50,6 +50,33 @@ const lazyFiles = LAZY_DIRS.flatMap(d => {
     const theme = path.basename(rel, '.js').replace(/-\d+$/, '');
     return { src: `${rel}?v=${hash(rel)}`, theme, terres };
   });
+  // Terre principale de chaque étiquette d'erreur : une quête ne charge que ses phrases, pas toute la route
+  const tagTerre = {};
+  for (const tag of Object.keys(ctx.LETTRES_TAXONOMY)) {
+    const n = Object.entries(ctx.LETTRES_BANK).map(([t, items]) => [items.filter(it => ctx.LettresEngine.itemTags(it).includes(tag)).length, t])
+      .filter(x => x[0]).sort((a, b) => b[0] - a[0] || a[1].localeCompare(b[1]));
+    if (n.length) tagTerre[tag] = n[0][1];
+  }
+  // Dictées : un fichier par thème, chargé à l'ouverture d'une dictée ; le sommaire (sans les textes) suffit au reste
+  const themes = ctx.LETTRES_INTERESTS.map(x => x.id).filter(t => fs.existsSync(path.join(ROOT, 'js', 'data', 'dictees', `${t}.js`)));
+  themes.forEach(t => vm.runInContext(fs.readFileSync(path.join(ROOT, 'js', 'data', 'dictees', `${t}.js`), 'utf8'), ctx, { filename: `dictees/${t}.js` }));
+  const DX = ctx.LettresDictee;
+  const sommaire = ctx.LETTRES_DICTEES.map(x => {
+    const { text, ...rest } = x;
+    const p = DX.parse(text);
+    return { ...rest, mots: DX.tokenize(p.plain).filter(t => !/^[.,;:!?…]$/.test(t)).length };
+  });
+  const cartes = {}; // cartes astuces de chaque salle : le contenu de son coffre
+  ctx.LETTRES_RAYONS.find(r => r.id === 'dictees').terres.forEach(t => { cartes[t.id] = ctx.LettresEngine.dicteesAstuces(t.id); });
+  const dicteesIndex = '/** Généré par scripts/build_versions.js : ne pas éditer. Sommaire des dictées ; les textes sont dans js/data/dictees/. */\n' +
+    'window.LETTRES_DICTEES = [\n' + sommaire.map(x => `  ${JSON.stringify(x)}`).join(',\n') + '\n];\n' +
+    '/** Cartes astuces travaillées dans chaque salle (contenu du coffre). */\n' +
+    `window.LETTRES_DICTEES_ASTUCES = ${JSON.stringify(cartes)};\n`;
+  const dPath = path.join(ROOT, 'js', 'data', 'dictees_index.js');
+  if (!fs.existsSync(dPath) || fs.readFileSync(dPath, 'utf8') !== dicteesIndex) {
+    outdated.push('js/data/dictees_index.js');
+    if (!CHECK_ONLY) fs.writeFileSync(dPath, dicteesIndex);
+  }
   // Fiches complètes des livres : un fichier par livre, chargé à l'ouverture du livre
   const ficheDir = path.join(ROOT, 'js', 'data', 'fiches');
   const fiches = fs.existsSync(ficheDir) ? fs.readdirSync(ficheDir).filter(f => f.endsWith('.js')).sort() : [];
@@ -58,6 +85,10 @@ const lazyFiles = LAZY_DIRS.flatMap(d => {
   const auteurs = fs.existsSync(auteurDir) ? fs.readdirSync(auteurDir).filter(f => f.endsWith('.js')).sort() : [];
   const manifest = '/** Généré par scripts/build_versions.js : ne pas éditer. Fichiers de phrases chargés à la demande. */\n' +
     'window.LETTRES_FILES = [\n' + entries.map(e => `  ${JSON.stringify(e)}`).join(',\n') + '\n];\n' +
+    '/** Terre qui travaille chaque étiquette d\'erreur (quêtes et entraînements). */\n' +
+    `window.LETTRES_TAG_TERRE = ${JSON.stringify(tagTerre)};\n` +
+    '/** Textes des dictées, un fichier par thème, chargés à l\'ouverture d\'une dictée. */\n' +
+    `window.LETTRES_DICTEES_FILES = ${JSON.stringify(Object.fromEntries(themes.map(t => [t, `js/data/dictees/${t}.js?v=${hash(`js/data/dictees/${t}.js`)}`])))};\n` +
     '/** Fiches complètes des livres, chargées à l\'ouverture du livre. */\n' +
     'window.LETTRES_FICHES = {\n' + fiches.map(f => `  ${JSON.stringify(f.slice(0, -3))}: ${JSON.stringify(`js/data/fiches/${f}?v=${hash(`js/data/fiches/${f}`)}`)}`).join(',\n') + '\n};\n' +
     '/** Fiches des auteurs, chargées à l\'ouverture de leur page. */\n' +

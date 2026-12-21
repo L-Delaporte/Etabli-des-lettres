@@ -38,6 +38,8 @@
     });
     return el;
   }
+  /** Numéro du jour, à l'heure de l'appareil (l'astuce du jour change à minuit, pas à une heure du matin). */
+  const dayNumber = t => Math.floor((t - new Date(t).getTimezoneOffset() * 60000) / 86400000);
   const fmt = n => Number(n).toLocaleString('fr-FR');
   const plural = (n, s, p) => `${fmt(n)} ${n > 1 ? (p || s + 's') : s}`;
   /** « de » devant un nom de terre : du Pont, de la Clairière, de l'Île, des Marais. */
@@ -89,10 +91,7 @@
     const st = E.currentStyle();
     tro.className = 'chip-stat' + (st.cadre ? ` framed-chip cadre-${st.cadre}` : '');
     // Série affichée seulement si elle est encore en cours (dernier jour : aujourd'hui ou hier)
-    const y = new Date(E.now() - 86400000);
-    const p2 = n => String(n).padStart(2, '0');
-    const hier = `${y.getFullYear()}-${p2(y.getMonth() + 1)}-${p2(y.getDate())}`;
-    const streak = d.user.lastDay === E.today() || d.user.lastDay === hier ? d.user.streak : 0;
+    const streak = d.user.lastDay === E.today() || d.user.lastDay === E.yesterday(E.now()) ? d.user.streak : 0;
     const stEl = document.getElementById('hdrStreak');
     stEl.textContent = `🔥 ${streak} j`;
     stEl.setAttribute('aria-label', `${plural(streak, 'jour')} d'affilée`);
@@ -114,9 +113,11 @@
     setTimeout(() => { t.remove(); nextToast(); }, toastQueue.length ? 2200 : 3200);
   }
   let modalSeq = 0;
+  const openModals = new Set(); // fermées au changement d'écran : un lien ou le bouton Retour ne laisse pas de fenêtre derrière lui
   function modal(content, opts = {}) {
     const back = document.activeElement;
     const close = () => {
+      if (!openModals.delete(close)) return;
       ov.remove(); document.removeEventListener('keydown', onKey);
       if (opts.onClose) opts.onClose();
       else if (back && back.isConnected && typeof back.focus === 'function') back.focus();
@@ -139,6 +140,7 @@
     if (title) { title.id = title.id || `modal-title-${++modalSeq}`; box.setAttribute('aria-labelledby', title.id); }
     const ov = h('div', { class: 'overlay', onclick: e => { if (e.target === ov && !opts.noClose) close(); } }, box);
     document.body.appendChild(ov);
+    openModals.add(close);
     document.addEventListener('keydown', onKey);
     const f = box.querySelector('.primary:not([disabled]), input, textarea') || box.querySelector('button:not(.close), a[href]') || box.querySelector('button');
     if (f) f.focus();
@@ -151,6 +153,12 @@
     const sep1 = before && !/'$/.test(before) ? ' ' : '';
     const sep2 = after && !/^[,.\-]/.test(after) ? ' ' : '';
     return { before: before + sep1, after: sep2 + after };
+  }
+
+  /** Question avec un groupe mis en évidence ; les crochets s'affichent quand la question en parle (« le groupe entre crochets »). */
+  function promptParts(item) {
+    const keep = /crochets/.test(item.prompt);
+    return item.prompt.split(/\[([^\]]+)\]/).map((part, i) => (i % 2 ? h('mark', { text: keep ? `[${part}]` : part }) : part));
   }
 
   // ---------------------------------------------------------------------------------------------
@@ -230,7 +238,7 @@
   }
   function astuceOfTheDay() {
     const ids = Object.keys(window.LETTRES_ASTUCES);
-    const day = Math.floor(E.now() / 86400000);
+    const day = dayNumber(E.now());
     return ids[day % ids.length];
   }
   function gapCards(limit) {
@@ -259,6 +267,7 @@
     const d = S.load();
     const last = d.user.lastTerre && E.findTerre(d.user.lastTerre) ? d.user.lastTerre : 'homo-1';
     const tip = astuceOfTheDay();
+    const lastRayon = E.findTerre(last).rayon;
     const hero = h('div', { class: 'hero' },
       h('div', {},
         h('div', { class: 'eyebrow', text: 'Ta librairie d\'écriture' }),
@@ -267,7 +276,7 @@
           ', des astuces à collectionner, et une librairie de livres choisis pour donner envie de lire.'),
         h('div', { class: 'hero-actions' },
           h('a', { class: 'btn primary', href: `#/terre/${last}`, text: d.stats.answers ? 'Reprendre ma route' : 'Commencer' }),
-          h('a', { class: 'btn', href: '#/rayon/homophones', text: 'Voir la route des Sosies' }))),
+          h('a', { class: 'btn', href: `#/rayon/${lastRayon.id}`, text: `Voir ${lastRayon.route.replace(/^L/, 'l')}` }))),
       h('div', { class: 'panel-dark' },
         h('div', {}, h('div', { class: 'eyebrow', text: 'Astuce du jour' }),
           h('p', { class: 'big', text: window.LETTRES_ASTUCES[tip].test }),
@@ -324,9 +333,8 @@
     const g = f.terre.gardien;
     const cards = h('div', { class: 'chest-cards' }, h('span', { class: 'small muted', text: 'Cartes astuces de la terre…' }));
     const fill = () => {
-      const fromDictees = () => E.dicteesOfTerre(terreId, true).flatMap(x => [...DX.parse(x.text).tags.values()])
-        .map(tag => window.LETTRES_TAXONOMY[tag] && window.LETTRES_TAXONOMY[tag].astuce);
-      const ids = [...new Set(f.terre.dictees ? fromDictees() : E.bankOf(terreId).map(it => it.astuce))].filter(id => id && window.LETTRES_ASTUCES[id]);
+      const ids = f.terre.dictees ? E.dicteesAstuces(terreId)
+        : [...new Set(E.bankOf(terreId).map(it => it.astuce))].filter(id => id && window.LETTRES_ASTUCES[id]);
       const fresh2 = fresh && fresh.astuces ? fresh.astuces : [];
       cards.replaceChildren(...(ids.length ? ids.map(id => h('a', { class: 'chest-card', href: '#/astuces' },
         h('img', { src: 'img/objets/carte-astuce-dos-mini.webp', alt: '', width: '30', height: '37' }),
@@ -474,7 +482,7 @@
   // ---------------------------------------------------------------------------------------------
   const SERIES = {
     quest: { eyebrow: 'Quête du carnet', rule: () => `${E.QUEST.PASS} bonnes réponses effacent la lacune` },
-    practice: { eyebrow: 'Entraînement', rule: () => `${E.QUEST.PASS} bonnes réponses effacent ce point du carnet` },
+    practice: { eyebrow: 'Entraînement', rule: s => (s.inCarnet ? `${E.QUEST.PASS} bonnes réponses effacent ce point du carnet` : 'chaque bonne réponse rapporte des trophées') },
     gardien: { eyebrow: 'Le gardien de la terre', rule: () => `${E.GARDIEN.PASS} bonnes réponses sur ${E.GARDIEN.SIZE} pour ouvrir le coffre` },
     placement: { eyebrow: 'Test express', rule: () => `une série de ${E.PLACEMENT.PER_TIER} sans faute = une étoile` }
   };
@@ -490,7 +498,7 @@
         pic ? h('img', { src: `${pic}-mini.webp`, alt: '', width: '64', height: '64' }) : null,
         h('div', {}, h('div', { class: 'eyebrow', text: s.mode === 'gardien' && tf.gardien ? `${SERIES[kind].eyebrow} · ${tf.gardien.name}` : SERIES[kind].eyebrow }),
           h('h1', { text: title }),
-          h('span', { class: 'muted small', text: `Question ${Math.min(s.results.length + 1, s.queue.length)} sur ${s.queue.length} · ${SERIES[kind].rule()}` })));
+          h('span', { class: 'muted small', text: `Question ${Math.min(s.results.length + 1, s.queue.length)} sur ${s.queue.length} · ${SERIES[kind].rule(s)}` })));
     }
     const f = E.findTerre(s.terreId);
     const st = E.terreStatus(s.terreId);
@@ -545,12 +553,13 @@
       return;
     }
     const th = interestOf(item.theme);
+    const consigne = E.consigne(item);
     const p = sentenceParts(item);
     // Accords : le mot de départ s'affiche dans le trou, « (cheval) », et l'élève l'écrit accordé
     const blank = h('span', { class: 'blank' + (item.base ? ' base' : ''), text: item.base ? `(${item.base})` : ' ? ' });
     // QCM libre (grammaire, vocabulaire, lecture) : une question, avec un mot entre crochets mis en évidence
     const sentence = item.prompt
-      ? h('p', { class: 'sentence prompt' }, item.prompt.split(/\[([^\]]+)\]/).map((part, i) => (i % 2 ? h('mark', { text: part }) : part)))
+      ? h('p', { class: 'sentence prompt' }, promptParts(item))
       : h('p', { class: 'sentence' }, p.before, blank, p.after);
     const passage = item.passage ? h('div', { class: 'passage' }, item.passage.split(/\n+/).map(par => h('p', { text: par }))) : null;
     const zone = h('div', { class: 'ex-result', 'aria-live': 'polite' });
@@ -622,7 +631,7 @@
         }
       })));
     } else {
-      const input = h('input', { type: 'text', autocomplete: 'off', autocapitalize: 'off', autocorrect: 'off', spellcheck: 'false', enterkeyhint: 'done', 'aria-label': 'Ta réponse', placeholder: 'Écris le mot manquant' });
+      const input = h('input', { type: 'text', autocomplete: 'off', autocapitalize: 'off', autocorrect: 'off', spellcheck: 'false', enterkeyhint: 'done', 'aria-label': 'Ta réponse', placeholder: 'Le mot manquant' });
       const valid = h('button', { class: 'btn primary', type: 'submit', text: 'Valider' });
       const form = h('form', { class: 'answer-input', onsubmit: ev => {
         ev.preventDefault();
@@ -641,6 +650,7 @@
       h('div', { class: 'ex' }, banner(),
         h('div', { class: 'card' },
           h('p', { class: 'muted center small' }, item.isReview ? '🔁 Petit rappel · ' : '', th ? `Thème · ${th.label} ${th.emoji}` : ''),
+          consigne ? h('p', { class: 'consigne', text: consigne }) : null,
           passage, sentence, controls, zone),
         s.mode === 'terre' ? h('p', { class: 'center mt' }, h('a', { class: 'btn sm', href: routeHref(s.terreId), text: '← Retour à la route' })) : null));
   }
@@ -665,9 +675,9 @@
       icon = q.passed ? '🏅' : '💪';
       if (q.passed) pic = bigPicture('img/objets/trophee-mini.webp');
       title = q.passed ? (q.practice ? 'Point travaillé !' : 'Lacune effacée !') : 'Encore un petit effort';
-      text = q.passed ? `${q.good} bonnes réponses sur ${q.total} : ce point disparaît de ton carnet.${q.trophies ? ` +${q.trophies} 🏆` : ''}`
-        : `${q.good} bonnes réponses sur ${q.total}. Relis la carte astuce et réessaie quand tu veux.`;
-      back = '#/carnet'; backLabel = 'Retour au carnet';
+      text = q.passed ? `${q.good} bonnes réponses sur ${q.total}${q.inCarnet ? ' : ce point disparaît de ton carnet.' : ' : cette règle est bien en place.'}${q.trophies ? ` +${q.trophies} 🏆` : ''}`
+        : `${plural(q.good, 'bonne réponse', 'bonnes réponses')} sur ${q.total}. Relis la carte astuce et réessaie quand tu veux.`;
+      back = q.inCarnet ? '#/carnet' : '#/astuces'; backLabel = q.inCarnet ? 'Retour au carnet' : 'Retour à ma collection';
     } else if (q.kind === 'gardien') {
       icon = q.passed ? '🎁' : '🛡️';
       const g = E.findTerre(s.terreId).terre.gardien;
@@ -689,10 +699,10 @@
       if (q.kind === 'placement') { E.startTerre(s.terreId); renderExercise(); location.hash = back; } else location.hash = back;
     };
     const loot = q.kind === 'gardien' && q.passed ? chestContents(s.terreId, q) : null;
-    // Défi manqué : les phrases ratées, avec la bonne réponse, pour savoir quoi revoir
-    const missed = q.kind === 'gardien' && !q.passed ? s.results.filter(r => !r.ok).map(r => s.queue.find(it => it.id === r.id)).filter(Boolean) : [];
+    // Défi ou quête manqués : les phrases ratées, avec la bonne réponse, pour savoir quoi revoir
+    const missed = q.kind !== 'placement' && !q.passed ? s.results.filter(r => !r.ok).map(r => s.queue.find(it => it.id === r.id)).filter(Boolean) : [];
     const review = missed.length ? h('div', { class: 'missed' }, h('h3', { text: 'À revoir' }),
-      h('ul', {}, missed.map(it => h('li', {}, it.prompt ? it.prompt.replace(/\[([^\]]+)\]/g, '$1') : [sentenceParts(it).before, h('b', { text: E.correctText(it) }), sentenceParts(it).after],
+      h('ul', {}, missed.map(it => h('li', {}, it.prompt ? promptParts(it) : [sentenceParts(it).before, h('b', { text: E.correctText(it) }), sentenceParts(it).after],
         it.prompt ? [' → ', h('b', { text: E.correctText(it) })] : null)))) : null;
     const close = modal(h('div', { class: 'center' + (loot ? ' chest-open' : '') },
       pic || h('div', { class: 'chest', 'aria-hidden': 'true', text: icon }),
@@ -712,7 +722,7 @@
   const setPref = (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* aucun */ } };
   const voicePref = () => { const v = pref('lettres_dictee_voix', 'jessica'); return VOICES.some(x => x.id === v) ? v : 'jessica'; };
   const speedPref = () => { const v = Number(pref('lettres_dictee_vitesse', '1')); return v >= 0.7 && v <= 1.3 ? v : 1; };
-  const wordCount = d => DX.tokenize(DX.parse(d.text).plain).filter(t => !/^[.,;:!?…]$/.test(t)).length;
+  const wordCount = d => d.mots || DX.tokenize(DX.parse(d.text).plain).filter(t => !/^[.,;:!?…]$/.test(t)).length;
   /** Famille d'une cause de faute (couleur) : taxonomie des exercices, sinon causes propres aux dictées. */
   const causeInfo = tag => DX.helpFor(tag);
   /** Carte d'aide propre aux dictées (majuscule, ponctuation, mot oublié…), au format des cartes astuces. */
@@ -1013,7 +1023,9 @@
               h('div', {}, h('div', { class: 'k', text: `Carte astuce · ${a.title}` }), h('div', { class: 'h', text: 'À débloquer' }))),
             h('p', { class: 'small muted', text: 'Continue ta route : elle arrive.' })));
         }
-        return h('div', { class: 'astuce-card' }, astuceCard(id));
+        const tag = window.LettresBank.tagOf(id);
+        return h('div', { class: 'astuce-card' }, astuceCard(id),
+          tag ? h('a', { class: 'btn sm', href: `#/entrainement/${tag}`, text: `S'entraîner · ${E.QUEST.SIZE} phrases`, 'aria-label': `S'entraîner : ${a.title}` }) : null);
       })));
   }
   /** Carte d'élève : ce que l'élève a gagné, dans le cadre qu'il a choisi. */
@@ -1213,7 +1225,21 @@
   // Centres d'intérêt de l'élève → genres de la librairie (pour « Choisis pour toi »)
   const INTEREST_GENRES = { espace: 'sciences', inventions: 'sciences', animaux: 'nature', oceans: 'aventure', aventure: 'aventure',
     voyages: 'voyages', mystere: 'mystere', mythes: 'imaginaire', sport: 'amitie', cuisine: 'humour', histoire: 'aventure' };
-  const livresFilter = { rayon: '', age: '', genre: '', niveau: '' };
+  const livresFilter = { rayon: '', age: '', genre: '', niveau: '', q: '' };
+  /** Texte comparable pour la recherche : sans accents, ligatures, majuscules ni ponctuation. */
+  const cle = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+    .replace(/œ/g, 'oe').replace(/æ/g, 'ae').replace(/ø/g, 'o').replace(/ł/g, 'l').replace(/[^a-z0-9]+/g, ' ').trim();
+  /** Livres dont le titre, l'auteur ou le pays contient tous les mots cherchés ; les titres d'abord. */
+  function chercheLivres(list, q) {
+    const mots = cle(q).split(' ').filter(Boolean);
+    const rang = b => {
+      const t = cle(b.titre), a = cle(b.auteur), tout = `${t} ${a} ${cle(b.pays)}`;
+      if (!mots.every(m => tout.includes(m))) return 0;
+      if (t.startsWith(mots.join(' '))) return 4;
+      return mots.every(m => ` ${t}`.includes(` ${m}`)) ? 3 : mots.every(m => ` ${a}`.includes(` ${m}`)) ? 2 : 1;
+    };
+    return list.map(b => [rang(b), b]).filter(x => x[0]).sort((x, z) => z[0] - x[0] || x[1].titre.localeCompare(z[1].titre, 'fr')).map(x => x[1]);
+  }
   // Tranches d'âge du filtre, d'après l'âge conseillé (« dès … ans ») : [valeur, de, jusqu'à (exclu), libellé]
   const AGE_TRANCHES = [['8', 0, 10, '8 à 10 ans'], ['10', 10, 12, '10 à 12 ans'], ['12', 12, 15, '12 à 15 ans'], ['15', 15, 18, '15 à 18 ans'], ['18', 18, 99, '18 ans et plus']];
 
@@ -1258,7 +1284,7 @@
   }
 
   // Le même ordre toute la journée, un autre le lendemain : les livres moins connus passent aussi en tête de rangée
-  const JOUR = Math.floor(Date.now() / 864e5);
+  const JOUR = dayNumber(Date.now());
   const melange = id => { let x = JOUR; for (const c of id) x = Math.imul(x ^ c.charCodeAt(0), 2654435761) >>> 0; return (x ^ (x >>> 15)) >>> 0; };
   const RANGEE_MAX = 18;
 
@@ -1319,6 +1345,13 @@
       const f = livresFilter;
       const list = all.filter(b => (!f.rayon || b.rayon === f.rayon)
         && (!f.genre || b.genres.includes(f.genre)) && (!f.niveau || b.niveau === f.niveau) && dansAge(b));
+      if (cle(f.q)) {
+        const found = chercheLivres(list, f.q);
+        count.textContent = `${plural(found.length, 'livre')} sur ${all.length}`;
+        grid.replaceChildren(found.length ? h('div', { class: 'book-grid' }, found.map(b => bookTile(b)))
+          : h('div', { class: 'card empty', text: list.length < all.length ? 'Aucun livre trouvé avec ces filtres. Essaie d\'en retirer un.' : 'Aucun livre trouvé. Vérifie l\'orthographe, ou cherche un seul mot du titre ou le nom de l\'auteur.' }));
+        return;
+      }
       count.textContent = `${plural(list.length, 'livre')} sur ${all.length}`;
       if (!list.length) grid.replaceChildren(h('div', { class: 'card empty', text: 'Aucun livre pour ces critères. Essaie d\'en retirer un.' }));
       else if (f.rayon || f.genre || f.niveau) {
@@ -1352,6 +1385,9 @@
     }
     draw();
 
+    const search = h('input', { class: 'field lib-search', type: 'search', placeholder: 'Chercher un titre, un auteur, un pays…', 'aria-label': 'Chercher un livre',
+      autocomplete: 'off', spellcheck: 'false', enterkeyhint: 'search', oninput: () => { livresFilter.q = search.value; draw(); } });
+    search.value = livresFilter.q;
     const plus = h('details', { class: 'filters-plus' }, h('summary', { text: 'Plus de filtres' }),
       chipRow('Rayon', 'rayon', (window.LETTRES_RAYONS_LIVRES || []).map(r => [r.id, `${r.emoji} ${r.label}`])),
       chipRow('Envie', 'genre', (window.LETTRES_GENRES || []).map(g => [g.id, `${g.emoji} ${g.label}`])),
@@ -1361,7 +1397,7 @@
       h('div', { class: 'lib-top' },
         h('div', {}, h('div', { class: 'eyebrow' }, 'La librairie · ', count), h('h1', { text: 'Des livres qui donnent envie de lire' })),
         h('a', { class: 'btn', href: '#/etagere', text: `📚 Mon étagère${mine.length ? ` (${mine.length})` : ''}` })),
-      h('div', { class: 'lib-filters' },
+      h('div', { class: 'lib-filters' }, search,
         chipRow('Âge', 'age', AGE_TRANCHES.map(([v, , , label]) => [v, label])), plus),
       grid);
   }
@@ -1501,14 +1537,28 @@
         quizBox(b))]
     ];
     const tabs = h('div', { class: 'steps', role: 'tablist' });
-    const box = h('div', { class: 'card pane-box', role: 'tabpanel' });
+    const box = h('div', { class: 'card pane-box', role: 'tabpanel', id: 'fiche-pane' });
     function selectPane(key) {
       const p = panes.find(x => x[0] === key) || panes[0];
-      tabs.querySelectorAll('button').forEach(t => t.setAttribute('aria-selected', String(t.dataset.k === p[0])));
+      tabs.querySelectorAll('button').forEach(t => {
+        const on = t.dataset.k === p[0];
+        t.setAttribute('aria-selected', String(on));
+        t.tabIndex = on ? 0 : -1;
+        if (on) box.setAttribute('aria-labelledby', t.id);
+      });
       box.replaceChildren(p[2]());
     }
     panes.forEach(([k, label]) => {
-      const t = h('button', { type: 'button', role: 'tab', text: label, onclick: () => selectPane(k) });
+      const t = h('button', { type: 'button', role: 'tab', id: `fiche-tab-${k}`, 'aria-controls': 'fiche-pane', text: label, onclick: () => selectPane(k),
+        // Clavier : flèches, Début et Fin passent d'un onglet à l'autre
+        onkeydown: e => {
+          const i = panes.findIndex(x => x[0] === k), n = panes.length;
+          const to = { ArrowRight: (i + 1) % n, ArrowLeft: (i + n - 1) % n, Home: 0, End: n - 1 }[e.key];
+          if (to === undefined) return;
+          e.preventDefault();
+          selectPane(panes[to][0]);
+          tabs.children[to].focus();
+        } });
       t.dataset.k = k;
       tabs.appendChild(t);
     });
@@ -1766,15 +1816,23 @@
     if (navRoute) navRoute.setAttribute('href', `#/rayon/${name === 'rayon' && arg ? arg : lastT ? lastT.rayon.id : 'homophones'}`);
     const st = E.state;
     if (name !== 'livre' && name !== 'auteur') livreRetour = null;
+    // Premier lancement : les thèmes avant les exercices. Un lien vers la librairie s'ouvre sans rien demander.
+    if (!S.load().user.onboarded && !['livres', 'livre', 'auteur', 'etagere', 'reglages'].includes(name)) {
+      renderHome();
+      refreshHeader();
+      if (!openModals.size) onboarding();
+      return;
+    }
     if (name !== 'dictee') releaseAudio();
     // Les phrases d'une terre (ou d'une route, pour une quête) se chargent à la demande
     const need = ['terre', 'test', 'gardien'].includes(name) ? E.missingFor([arg])
-      : name === 'quete' || name === 'entrainement' ? (knownTag(decodeArg(arg)) ? E.missingForTag(decodeArg(arg)) : []) : [];
+      : name === 'quete' || name === 'entrainement' ? (knownTag(decodeArg(arg)) ? E.missingForTag(decodeArg(arg)) : [])
+        : name === 'dictee' ? window.LettresBank.dicteeFiles(E.findDictee(arg)) : [];
     if (need.length) {
-      setScreen(name === 'quete' || name === 'entrainement' ? 'carnet' : 'route', h('div', { class: 'card empty', role: 'status', text: 'Chargement des phrases…' }));
+      setScreen(name === 'quete' || name === 'entrainement' ? 'carnet' : 'route', h('div', { class: 'card empty', role: 'status', text: name === 'dictee' ? 'Chargement de la dictée…' : 'Chargement des phrases…' }));
       const hash = location.hash;
       window.LettresBank.loadFiles(need).then(() => { if (location.hash === hash) route(); },
-        () => { if (location.hash === hash) setScreen('route', h('div', { class: 'card empty', role: 'alert' }, 'Impossible de charger ces phrases. Vérifie ta connexion, puis ', h('a', { href: hash, text: 'réessaie', onclick: ev => { ev.preventDefault(); route(); } }), '.')); });
+        () => { if (location.hash === hash) setScreen('route', h('div', { class: 'card empty', role: 'alert' }, `Impossible de charger ${name === 'dictee' ? 'cette dictée' : 'ces phrases'}. Vérifie ta connexion, puis `, h('a', { href: hash, text: 'réessaie', onclick: ev => { ev.preventDefault(); route(); } }), '.')); });
       return;
     }
     // Reprise d'une série en cours (on peut quitter l'écran et revenir) : la question suivante est jouable
@@ -1814,7 +1872,7 @@
     } else if (name === 'entrainement') {
       const tag = decodeArg(arg);
       if (!resume('quest', 'tag', tag, true)) {
-        if (!knownTag(tag) || !E.questItems(tag).length || !S.load().gaps[tag]) { location.hash = '#/carnet'; return; }
+        if (!knownTag(tag) || !E.questItems(tag).length) { location.hash = '#/carnet'; return; }
         E.startQuest(tag, true);
         renderExercise();
       }
@@ -1843,15 +1901,15 @@
     const dark = cur ? cur === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
     applyTheme(dark ? 'light' : 'dark');
   });
-  window.addEventListener('hashchange', route);
+  window.addEventListener('hashchange', () => { [...openModals].forEach(close => close()); route(); });
   // Lien d'évitement : met le focus sur le contenu sans toucher à l'adresse (#/…)
   const skip = document.getElementById('skipLink');
   if (skip) skip.addEventListener('click', e => { e.preventDefault(); app.focus(); });
   applyPalette();
   S.update(d => E.syncDictees(d)); // étoiles des anciennes dictées réussies, rangées dans les salles 2, 6 et 10
   route();
-  S.askPersist();
-  if (!S.load().user.onboarded) onboarding();
+  // Certains navigateurs posent une question à l'élève : seulement quand il a une progression à protéger
+  if (S.load().stats.answers >= 20) S.askPersist();
 
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === '127.0.0.1' || location.hostname === 'localhost')) {
     const hadController = !!navigator.serviceWorker.controller;
@@ -1859,7 +1917,7 @@
     // Nouvelle version du site installée : un bandeau propose de recharger (jamais au milieu d'une dictée sans le demander)
     navigator.serviceWorker.addEventListener('controllerchange', () => {
       if (!hadController || document.querySelector('.update-bar')) return;
-      document.body.appendChild(h('div', { class: 'update-bar', role: 'status' }, 'Une nouvelle version du site est prête. ',
+      document.body.appendChild(h('div', { class: 'update-bar', role: 'status' }, 'Nouvelle version prête. ',
         h('button', { class: 'btn sm primary', type: 'button', text: 'Recharger', onclick: () => location.reload() })));
     });
   }

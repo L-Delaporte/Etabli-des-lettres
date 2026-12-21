@@ -90,9 +90,18 @@ window.LettresBank = {
   /**
    * Dictées : { id: 'd-esp-01', theme, level (1 courte, 2 moyenne, 3 longue), title, text, source? }
    * text peut annoter un mot difficile : « Les enfants {chantent|acc.sujet-verbe} ». Voir js/dictee.js.
+   * Le site charge au départ le sommaire (js/data/dictees_index.js, généré : tout sauf les textes) ; le fichier
+   * d'un thème, chargé à l'ouverture d'une dictée, complète les entrées du sommaire.
    */
   dictees(list) {
-    (window.LETTRES_DICTEES = window.LETTRES_DICTEES || []).push(...list);
+    const all = (window.LETTRES_DICTEES = window.LETTRES_DICTEES || []);
+    const byId = new Map(all.map(x => [x.id, x]));
+    list.forEach(x => { const known = byId.get(x.id); if (known && !known.text) Object.assign(known, x); else all.push(x); });
+  },
+  /** Fichier à charger pour lire une dictée du sommaire : [] quand son texte est déjà là. */
+  dicteeFiles(x) {
+    const src = x && !x.text && (window.LETTRES_DICTEES_FILES || {})[x.theme];
+    return src ? [{ src }] : [];
   },
   /**
    * Chargement à la demande. js/data/manifest.js (généré par scripts/build_versions.js) liste les fichiers
@@ -152,6 +161,7 @@ window.LettresBank = {
     return this.loadFiles([{ src: this.auteurSrc(id) }]);
   },
   add(terreId, items) {
+    items.forEach(it => { it.terre = terreId; }); // pour la consigne (LettresEngine.consigne), même dans une quête
     (window.LETTRES_BANK[terreId] = window.LETTRES_BANK[terreId] || []).push(...items);
   }
 };

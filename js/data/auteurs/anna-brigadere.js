@@ -4,7 +4,7 @@ LettresBank.auteur('anna-brigadere', {
   dates: '1861-1933',
   pays: 'Lettonie',
   bio: [
-    'Anna Brigadere naît à Tērvete, dans la campagne lettone. Ses parents sont pauvres et travaillent comme domestiques. Elle quitte l\'école vers quatorze ans, fait de la couture, vend dans un magasin, garde des enfants à Moscou, puis devient enseignante.',
+    'Anna Brigadere naît dans une ferme près de Tērvete, dans la campagne lettone. Ses parents sont pauvres et travaillent comme domestiques. Elle quitte l\'école vers quatorze ans, fait de la couture, vend dans un magasin, garde des enfants à Moscou, puis devient enseignante.',
     'Elle publie son premier livre à trente-cinq ans passés. En 1903, un directeur de théâtre lui demande de traduire une pièce pour enfants. Comme aucune ne lui plaît, elle en écrit une elle-même, en trois jours : c\'est Sprīdītis !',
     'Plus tard, l\'État lui offre une maison dans son village natal. Elle lui donne un nom tout trouvé : « Sprīdīši ». C\'est aujourd\'hui un musée.'
   ],

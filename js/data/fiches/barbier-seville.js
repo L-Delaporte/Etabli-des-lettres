@@ -3,7 +3,7 @@ LettresBank.fiche('barbier-seville', {
   auteur: [
     'Pierre-Augustin Caron naît à Paris en 1732, fils d\'un horloger. Horloger lui-même, il invente très jeune un nouveau mécanisme pour les montres. Il prend ensuite le nom de Beaumarchais et devient professeur de harpe des filles du roi Louis XV.',
     'Sa vie ressemble à un roman : affaires, procès retentissants, missions secrètes pour le roi. Entre deux aventures, il écrit pour le théâtre. Une première version du Barbier, avec de la musique, est refusée par les Comédiens italiens.',
-    'La pièce est enfin jouée à la Comédie-Française le 23 février 1775. Trop longue, elle ennuie le public. En quelques jours, Beaumarchais la coupe et la resserre en quatre actes : deux ou trois jours plus tard, c\'est un triomphe.',
+    'La pièce est enfin jouée à la Comédie-Française le 23 février 1775. Trop longue, elle ennuie le public. En quelques jours, Beaumarchais la coupe et la resserre en quatre actes : trois jours plus tard, le 26 février, c\'est un triomphe.',
     'Figaro devient aussitôt célèbre. Beaumarchais le fait revenir dans Le Mariage de Figaro, et en 1816 le compositeur italien Rossini tire de la pièce un opéra joué dans le monde entier.'
   ],
   avant: {

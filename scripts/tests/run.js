@@ -30,7 +30,7 @@ const syntaxErrors = [];
 (function walk(dir) {
   for (const e of fs.readdirSync(path.join(ROOT, dir), { withFileTypes: true })) {
     const rel = `${dir}/${e.name}`;
-    if (e.isDirectory()) { if (!['node_modules', '.git', 'maquette', 'audio', 'img', 'livres', 'auteurs'].includes(e.name)) walk(rel); continue; }
+    if (e.isDirectory()) { if (!['node_modules', '.git', 'maquette', 'audio', 'img', 'livres', 'auteurs', 'regles', 'exercices'].includes(e.name)) walk(rel); continue; }
     if (!rel.endsWith('.js')) continue;
     try { new vm.Script(fs.readFileSync(path.join(ROOT, rel), 'utf8'), { filename: rel }); } catch (err) { syntaxErrors.push(`${rel} : ${err.message}`); }
   }

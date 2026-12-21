@@ -117,7 +117,7 @@
     V('u7-spo-107', 1, T, 'Au golf, la balle se cache dans les', '…erbes', 'herbes', 'hautes.', 'Le h du début ne se prononce pas : une herbe, l\'herbe. Pense à « herbier », toujours avec un h.', ['erbes', 'yerbes', 'hyerbes']),
     V('u7-spo-108', 1, T, 'Pour muscler ses bras, Max soulève un petit', '…altère', 'haltère', 'léger.', 'Ce mot commence par un h qu\'on n\'entend pas : un haltère. On dit aussi « haltérophilie », avec un h.', ['altère', 'altèrre', 'haltèrre']),
     V('u7-spo-109', 1, T, 'Avant le match, les joueurs', '…issent', 'hissent', 'le drapeau du club.', 'Ce verbe commence par un h aspiré, qui ne s\'entend pas mais empêche la liaison : ils hissent.', ['issent', 'yssent', 'hyssent']),
-    V('u7-spo-110', 1, T, 'Le', 'tria…lon', 'triathlon', 'mêle natation, vélo et course à pied.', 'Le son « t » s\'écrit th, comme dans athlète : triathlon. Pense à « athlète », le même mot grec.', ['triatlon', 'triattlon', 'triahlon']),
+    V('u7-spo-110', 1, T, 'Le', 'tria…lon', 'triathlon', 'mêle natation, vélo et course à pied.', 'Le son « t » s\'écrit th : triathlon. Pense à « athlète », qui vient du même mot grec.', ['triatlon', 'triattlon', 'triahlon']),
 
     // Palier 2 : saisie, cas simples
     V('u7-spo-201', 2, T, 'Le mercredi, ma sœur fait de la', 'g…mnastique', 'gymnastique', 'au club.', 'Le son « i » s\'écrit ici y : la gymnastique. Pense à « gymnase » ou « gymnaste », même famille.'),

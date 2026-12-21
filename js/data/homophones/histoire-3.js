@@ -125,7 +125,7 @@
     QO('h11-his-105', 1, T, '', 'Quoique', 'Louis Braille soit très jeune, il invente un alphabet de points.', 'On peut dire « bien que Louis Braille soit très jeune » : le test marche, on écrit « quoique » en un mot.'),
     QO('h11-his-106', 1, T, '', 'Quoi que', 'copie le jeune moine, il soigne chaque lettre.', 'On ne peut pas dire « bien que copie le moine » : on veut dire « peu importe ce qu\'il copie ». En deux mots.'),
     QO('h11-his-107', 1, T, 'Les troubadours chantent avec joie,', 'quoi que', 'leur demande le seigneur.', '« Bien que leur demande le seigneur » ne veut rien dire : on veut dire « peu importe ce qu\'il demande ». En deux mots.'),
-    QO('h11-his-108', 1, T, 'Pasteur n\'affirme jamais', 'quoi que', 'ce soit sans faire une expérience.', '« Quoi que ce soit » veut dire « n\'importe quoi » : on ne peut pas dire « bien que ce soit ». En deux mots.'),
+    QO('h11-his-108', 1, T, 'Pasteur n\'affirme jamais', 'quoi que', 'ce soit sans faire une expérience.', '« Quoi que ce soit » veut dire « une chose, quelle qu\'elle soit » : on ne peut pas dire « bien que ce soit ». En deux mots.'),
     QO('h11-his-109', 1, T, '', 'Quoi que', 'dise le maître, les écoliers de 1900 l\'écoutent attentivement.', 'On ne peut pas dire « bien que dise le maître » : on veut dire « peu importe ce qu\'il dit ». On écrit « quoi que ».'),
     QO('h11-his-110', 1, T, 'Gustave Eiffel trouve toujours une solution,', 'quoi que', 'ses ingénieurs lui demandent.', '« Bien que ses ingénieurs lui demandent » n\'a pas de sens ici : on veut dire « peu importe ce qu\'ils demandent ». En deux mots.'),
 

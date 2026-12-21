@@ -2,11 +2,13 @@
 /**
  * Pages statiques pour les moteurs de recherche et les liens partagés :
  *   livres/index.html, livres/<id>/index.html, auteurs/<id>/index.html,
+ *   regles/index.html, regles/<astuce>/index.html, exercices/index.html, dictees/index.html,
  *   mentions-legales.html, 404.html, sitemap.xml, robots.txt.
  * L'application reste index.html (#/…) : chaque page statique y renvoie.
  *
- * Source : js/data/livres.js, js/data/fiches/*.js, js/data/auteurs/*.js (jamais modifier les pages à la main).
- * À relancer après une modification des livres, des fiches ou des auteurs, et après build_versions.js
+ * Source : js/data/livres.js, js/data/fiches/*.js, js/data/auteurs/*.js, js/data/astuces.js, js/data/routes.js et les
+ * phrases d'exercices, d'où viennent les exemples des règles (jamais modifier les pages à la main).
+ * À relancer après une modification de ces fichiers, et après build_versions.js
  * (les pages reprennent les empreintes ?v= des feuilles de style d'index.html).
  *     node scripts/build_pages.js           écrit les pages
  *     node scripts/build_pages.js --check   échoue si une page n'est pas à jour (run.js)
@@ -68,9 +70,10 @@ ${jsonld ? `  <script type="application/ld+json">${JSON.stringify(jsonld).replac
     <div class="wrap">
       <a class="logo" href="${up || './'}"><span class="mark">L</span><span class="txt">${esc(NOM)}</span></a>
       <nav class="static-nav" aria-label="Navigation principale">
+        <a href="${up}exercices/">Exercices</a>
+        <a href="${up}regles/">Règles</a>
+        <a href="${up}dictees/">Dictées</a>
         <a href="${up}livres/">Livres</a>
-        <a href="${up}#/rayon/homophones">Exercices</a>
-        <a href="${up}#/rayon/dictees">Dictées</a>
       </nav>
     </div>
   </header>
@@ -168,6 +171,124 @@ function livresIndex() {
     h1: 'La librairie', body: body.join('\n') });
 }
 
+// ---- Règles d'orthographe, de grammaire et de lecture (cartes astuces), exercices et dictées
+const A = W.LETTRES_ASTUCES;
+const E = W.LettresEngine;
+const ORDRE = W.LETTRES_RAYONS.flatMap(r => r.terres.map(t => t.id));
+const terreDe = id => W.LETTRES_TAG_TERRE[B.tagOf(id)];
+const REGLES = Object.keys(A).filter(id => B.tagOf(id)).sort((x, z) => ORDRE.indexOf(terreDe(x)) - ORDRE.indexOf(terreDe(z)));
+const familleOf = id => W.LETTRES_FAMILIES[W.LETTRES_TAXONOMY[B.tagOf(id)].family];
+/** « a / à » → « « a » ou « à » ? » (sans guillemets pour le titre d'onglet) ; les autres règles gardent leur titre. */
+const regleTitre = (id, nu) => {
+  if (A[id].kind) return A[id].title;
+  const m = A[id].title.split(' / ').map(x => (nu ? x : `« ${x} »`));
+  return `${m.slice(0, -1).join(', ')} ou ${m[m.length - 1]} ?`;
+};
+const majuscule = s => s.charAt(0).toLocaleUpperCase('fr') + s.slice(1);
+/** Une phrase qui se comprend seule : pas de renvoi à la carte ni à un choix que la page ne montre pas. */
+const seule = it => !/\bcarte\b|autres (mots|choix|réponses|titres)/.test(it.note || '')
+  && (!!A[it.astuce].options || !(it.options || []).some(o => !o.ok && (it.note || '').toLocaleLowerCase('fr').includes(`« ${o.t.toLocaleLowerCase('fr')} »`)))
+  && !(/^(Au|À|Dans|Devant|Après|Avant|Sur|Pendant|En|Chez|Sous|Près)\s[^«?]{1,40}, (quel|que|qu')/.test(it.prompt || '') && /^v/.test(it.id));
+/** Phrases imposées : un cas de la règle que le tirage ne montrerait pas. */
+const IMPOSEES = { 'leur-leurs': ['h4-ave-302'], 'passe-compose': ['c5-ani-308'], pronominaux: ['a10-ave-405', 'a10-ani-101'] };
+/** Exemples d'une règle, du plus simple au plus difficile, toujours les mêmes d'une génération à l'autre : réponses, notes et thèmes variés. */
+function exemples(id, n) {
+  const rang = it => { let x = 5381; for (const c of it.id) x = (Math.imul(x, 33) ^ c.charCodeAt(0)) >>> 0; return x; };
+  const all = E.bankOf(terreDe(id)).filter(it => it.astuce === id && (!it.passage || it.passage.length < 420) && seule(it)).sort((x, z) => rang(x) - rang(z));
+  const rep = it => E.correctText(it).toLocaleLowerCase('fr');
+  const out = [], vus = { theme: new Set(), rep: new Set(), note: new Set(), base: new Set() };
+  const neuf = (it, keys) => keys.every(k => { const v = k === 'theme' ? it.theme : k === 'rep' ? rep(it) : it[k]; return !v || !vus[k].has(v); });
+  const prendre = it => { out.push(it); vus.theme.add(it.theme); vus.rep.add(rep(it)); vus.note.add(it.note); vus.base.add(it.base); };
+  (IMPOSEES[id] || []).forEach(x => prendre(all.find(it => it.id === x)));
+  // Un exemple par palier, à tour de rôle ; on n'accepte une réponse déjà vue que s'il n'en reste pas d'autre
+  for (const tier of Array.from({ length: n }, (_, i) => (i % 4) + 1)) {
+    if (out.length >= n) break;
+    const it = [['theme', 'rep', 'note', 'base'], ['theme', 'note', 'base'], ['theme', 'note'], ['note'], ...(A[id].options ? [['theme']] : [])].reduce((found, keys) => found
+      || all.find(x => x.tier === tier && !out.includes(x) && neuf(x, keys)), null);
+    if (it) prendre(it);
+  }
+  return out.sort((x, z) => x.tier - z.tier);
+}
+function exempleHtml(it) {
+  const ans = E.correctText(it), a = A[it.astuce];
+  let phrase, note = it.note;
+  if (it.prompt) phrase = `${it.passage ? `<span class="ex-texte">${typo(it.passage)}</span>` : ''}${typo(it.prompt).replace(/\[([^\]]+)\]/g, /crochets/.test(it.prompt) ? '<b>[$1]</b>' : '<b>$1</b>')} <b class="ex-rep">→ ${typo(ans)}</b>`;
+  else {
+    const s1 = it.before && !/'$/.test(it.before) ? ' ' : '', s2 = it.after && !/^[,.\-]/.test(it.after) ? ' ' : '';
+    phrase = typo(`${it.before || ''}${s1}\u0001${ans}\u0002${s2}${it.after || ''}`).replace('\u0001', '<b class="ex-rep">').replace('\u0002', '</b>');
+  }
+  if (!note && a.options) {
+    const low = ans.toLocaleLowerCase('fr'), form = a.forms && a.forms[low];
+    note = form ? form.note : low === a.works ? `On peut dire « ${a.sub} » : on écrit « ${low} ».`
+      : a.alt ? `On peut dire « ${a.alt} » : on écrit « ${low} ».` : `« ${a.sub} » ne marche pas ici : on écrit « ${low} ».`;
+  }
+  return `<li>${phrase}${note ? `<br><span class="small muted">${typo(note)}</span>` : ''}</li>`;
+}
+function reglePage(id) {
+  const a = A[id], fam = familleOf(id), titre = regleTitre(id), onglet = regleTitre(id, true), tag = B.tagOf(id);
+  const terre = E.findTerre(W.LETTRES_TAG_TERRE[tag]);
+  const soeurs = REGLES.filter(x => x !== id && familleOf(x) === fam);
+  const i = REGLES.filter(x => familleOf(x) === fam).indexOf(id);
+  const voisines = soeurs.slice(i).concat(soeurs.slice(0, i)).slice(0, 8);
+  const body = [
+    `    <p class="work-author">${typo(fam.label)}</p>`,
+    `    <section class="card mt"><h2>${a.options ? 'Le test à faire' : 'La méthode'}</h2><p class="lead">${typo(a.test)}</p><p><b>Pourquoi ?</b> ${typo(a.why)}</p>${a.others ? `<p><b>${a.kind ? 'Et les autres cas ?' : 'Et les autres sosies ?'}</b> ${typo(a.others)}</p>` : ''}<div class="trap">⚠️ <b>Piège :</b> ${typo(a.trap)}</div></section>`,
+    `    <section class="card mt"><h2>Des exemples expliqués</h2><ul class="regle-ex">${exemples(id, a.kind === 'choice' && tag.startsWith('lire.') ? 3 : 6).map(exempleHtml).join('')}</ul></section>`,
+    `    <section class="card mt"><h2>À toi de jouer</h2><p>${typo(`Entraîne-toi sur six phrases, dans les thèmes que tu aimes : chaque réponse est corrigée et expliquée. Dans l'application, cette règle se travaille dans la terre « ${terre.terre.name} », sur ${terre.rayon.route.replace(/^L/, 'l')}.`)}</p><p><a class="btn primary" href="../../#/entrainement/${tag}">S'entraîner maintenant</a></p></section>`,
+    voisines.length ? `    <section class="card mt"><h2>Dans la même famille</h2><ul class="static-list cols">${voisines.map(x => `<li><a href="../${x}/">${typo(regleTitre(x))}</a></li>`).join('')}</ul></section>` : '',
+    `    <p class="center mt"><a class="btn sm" href="../">← Toutes les règles</a></p>`
+  ];
+  return page({ up: '../../', url: `regles/${id}/`,
+    title: `${onglet}${a.kind ? ` (${fam.label.toLocaleLowerCase('fr')}) : la` : ' La'} règle et des exercices · ${NOM}`,
+    description: `${onglet}${a.kind ? '.' : ''} ${a.test} Le pourquoi, le piège à éviter, des exemples expliqués et des exercices gratuits.`,
+    h1: titre, body: body.filter(Boolean).join('\n'),
+    jsonld: { '@context': 'https://schema.org', '@type': 'LearningResource', name: onglet, description: a.test, inLanguage: 'fr',
+      learningResourceType: 'Règle et exercices', isAccessibleForFree: true, url: `${SITE}/regles/${id}/` } });
+}
+function reglesIndex() {
+  const body = [p(`${REGLES.length} règles expliquées simplement : un test à faire soi-même, le pourquoi, le piège à éviter et des exemples. Chacune a ses exercices gratuits.`)];
+  Object.values(W.LETTRES_FAMILIES).forEach(fam => {
+    const list = REGLES.filter(id => familleOf(id) === fam);
+    if (list.length) body.push(`    <section class="card mt"><h2>${typo(fam.label)}</h2><ul class="static-list cols">${list.map(id => `<li><a href="${id}/">${typo(regleTitre(id))}</a></li>`).join('')}</ul></section>`);
+  });
+  return page({ up: '../', url: 'regles/', title: `Règles d'orthographe et de grammaire, avec exercices · ${NOM}`,
+    description: `${REGLES.length} règles d'orthographe, de conjugaison, de grammaire et de lecture : homophones (a ou à, ces ou ses), accords, participe passé… Un test simple, des exemples et des exercices gratuits.`,
+    h1: 'Les règles, une par une', body: body.join('\n') });
+}
+function exercicesIndex() {
+  const routes = W.LETTRES_RAYONS.filter(r => r.terres.some(t => t.bank));
+  const total = Object.values(W.LETTRES_BANK).reduce((n, b) => n + b.length, 0);
+  const regleOf = t => REGLES.filter(id => W.LETTRES_TAG_TERRE[B.tagOf(id)] === t.id);
+  const body = [p(`${total.toLocaleString('fr-FR')} questions originales, rangées en ${routes.length} routes de 12 terres. Tu choisis les thèmes que tu aimes (espace, animaux, sport, cuisine…) et les phrases en parlent. Chaque réponse est corrigée et expliquée. Gratuit, sans compte.`)];
+  routes.forEach(r => body.push(`    <section class="card mt"><h2>${typo(`${r.name} : ${r.route.replace(/^L/, 'l')}`)}</h2>${r.intro ? `<p>${typo(r.intro)}</p>` : ''}<ul class="static-list">${r.terres.filter(t => t.bank).map(t => `<li><b>${typo(t.name)}</b> : ${typo(t.sub)}${regleOf(t).map(id => ` · <a href="../regles/${id}/">${typo(regleTitre(id))}</a>`).join('')}</li>`).join('')}</ul><p><a class="btn primary" href="../#/rayon/${r.id}">Commencer cette route</a></p></section>`));
+  return page({ up: '../', url: 'exercices/', title: `Exercices d'orthographe, de conjugaison et de grammaire gratuits · ${NOM}`,
+    description: `${total.toLocaleString('fr-FR')} exercices de français gratuits et corrigés, sans compte : homophones, accords, conjugaison, orthographe, vocabulaire, grammaire et lecture.`,
+    h1: 'Les exercices de français', body: body.join('\n') });
+}
+/** Règles annoncées par le sous-titre d'une salle (« a / à », « é / er », « imparfait »…). */
+const SOUS_TITRES = { 'présent': 'conj-present', 'imparfait': 'conj-imparfait', 'futur': 'conj-futur', 'passé composé': 'passe-compose', 'passé simple': 'passe-simple', 'é / er': 'e-er',
+  'pluriel des noms': 'pluriel-nom', "accord de l'adjectif": 'accord-adj', 'participe passé avec être': 'pp-etre', 'participe passé avec avoir': 'pp-avoir',
+  'sujet éloigné': 'sujet-verbe', 'qui, que, où': 'gram-relatives', 'tous les accords': 'chaine' };
+const regleDuSousTitre = sub => sub.split(' · ').map(s => SOUS_TITRES[s] || REGLES.find(id => A[id].options && (A[id].title === s || A[id].title.startsWith(`${s} / `)))).filter(Boolean);
+function dicteesIndex() {
+  const r = W.LETTRES_RAYONS.find(x => x.id === 'dictees');
+  const all = W.LETTRES_DICTEES;
+  const mots = x => x.mots || W.LettresDictee.tokenize(W.LettresDictee.parse(x.text).plain).filter(t => !/^[.,;:!?…]$/.test(t)).length;
+  const body = [
+    p(`${all.length} dictées originales, lues par une voix enregistrée, groupe de mots par groupe de mots, à la vitesse que tu choisis. Tu écris ta copie, le site la corrige mot à mot et explique chaque faute.`),
+    `    <section class="card mt"><h2>${typo('Comment ça marche ?')}</h2><ol class="tips-list">${li('Écoute le texte en entier, sans écrire.')}${li('Lance les groupes de mots un par un ; tu peux réécouter autant que tu veux.')}${li('Relis ta copie, puis demande la correction : chaque faute est classée par cause, avec une astuce pour ne plus la refaire.')}</ol><p><a class="btn primary" href="../#/rayon/dictees">Ouvrir la salle d'écoute</a></p></section>`
+  ];
+  r.terres.forEach((t, i) => {
+    const list = E.dicteesOfTerre(t.id, true);
+    if (!list.length) return;
+    const n = list.map(mots), cards = regleDuSousTitre(t.sub);
+    body.push(`    <section class="card mt"><h2>${typo(`Salle ${i + 1} : ${t.name}`)}</h2><p>${typo(`${majuscule(t.sub)}. ${list.length} dictées de ${Math.min(...n)} à ${Math.max(...n)} mots.`)}</p>${cards.length ? `<p class="small">Règles à revoir : ${cards.map(id => `<a href="../regles/${id}/">${typo(regleTitre(id))}</a>`).join(' · ')}</p>` : ''}</section>`);
+  });
+  return page({ up: '../', url: 'dictees/', title: `Dictées audio gratuites, corrigées mot à mot · ${NOM}`,
+    description: `${all.length} dictées audio gratuites, de la plus courte à la grande dictée : écoute, écris, et le site corrige ta copie mot à mot en expliquant chaque faute. Sans compte.`,
+    h1: 'Les dictées', body: body.join('\n') });
+}
+
 function mentions() {
   const s = (h, ...ps) => `    <section class="card mt"><h2>${typo(h)}</h2>\n${ps.join('\n')}\n    </section>`;
   const body = [
@@ -217,15 +338,19 @@ const files = new Map();
 files.set('livres/index.html', livresIndex());
 LIVRES.forEach(b => files.set(`livres/${b.id}/index.html`, livrePage(b)));
 Object.keys(B.auteurs).forEach(id => files.set(`auteurs/${id}/index.html`, auteurPage(id)));
+files.set('regles/index.html', reglesIndex());
+REGLES.forEach(id => files.set(`regles/${id}/index.html`, reglePage(id)));
+files.set('exercices/index.html', exercicesIndex());
+files.set('dictees/index.html', dicteesIndex());
 files.set('mentions-legales.html', mentions());
 files.set('404.html', page404());
-const urls = ['', 'livres/', ...LIVRES.map(b => `livres/${b.id}/`), ...Object.keys(B.auteurs).map(id => `auteurs/${id}/`), 'mentions-legales.html'];
+const urls = ['', 'exercices/', 'dictees/', 'regles/', ...REGLES.map(id => `regles/${id}/`), 'livres/', ...LIVRES.map(b => `livres/${b.id}/`), ...Object.keys(B.auteurs).map(id => `auteurs/${id}/`), 'mentions-legales.html'];
 files.set('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `  <url><loc>${SITE}/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 files.set('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 
-// Pages générées en trop (livre ou auteur retiré)
+// Pages générées en trop (livre, auteur ou règle retirés)
 const stale = [];
-for (const dir of ['livres', 'auteurs']) {
+for (const dir of ['livres', 'auteurs', 'regles']) {
   const abs = path.join(ROOT, dir);
   if (!fs.existsSync(abs)) continue;
   for (const e of fs.readdirSync(abs, { withFileTypes: true })) {

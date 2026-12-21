@@ -34,6 +34,12 @@ function loadSite() {
     vm.runInContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel });
     ctx.LettresBank._loaded[f.src] = Promise.resolve();
   }
+  // Textes des dictées, chargés à l'ouverture d'une dictée sur le site (tous les fichiers du dossier, même absents du sommaire)
+  const dicteeDir = path.join(ROOT, 'js', 'data', 'dictees');
+  for (const f of fs.existsSync(dicteeDir) ? fs.readdirSync(dicteeDir).filter(x => x.endsWith('.js')).sort() : []) {
+    const rel = `js/data/dictees/${f}`;
+    vm.runInContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel });
+  }
   // Fiches complètes des livres, chargées à l'ouverture du livre sur le site : les tests les chargent toutes
   // (tous les fichiers du dossier, même ceux pas encore listés dans manifest.js : build_versions --check le signale)
   const ficheDir = path.join(ROOT, 'js', 'data', 'fiches');

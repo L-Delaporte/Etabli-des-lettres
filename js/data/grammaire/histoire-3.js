@@ -120,7 +120,7 @@
 
   LettresBank.add('gram-10', [
     // Palier 1 : repérer le pronom relatif et son antécédent tout proche
-    R('g10-his-101', 1, T, 'Quel est le pronom relatif dans la phrase [Le château qui domine la Loire s\'appelle Amboise] ?', 'qui', sauf(PR, 'qui'), '« qui » suit le nom « château » et le reprend : c\'est le pronom relatif. Les autres mots ne sont pas dans la phrase.'),
+    R('g10-his-101', 1, T, 'Quel est le pronom relatif dans la phrase [Le château qui domine la Loire s\'appelle Amboise] ?', 'qui', sauf(PR, 'qui'), '« qui » suit le nom « château » et le reprend : c\'est le pronom relatif.'),
     R('g10-his-102', 1, T, 'Quel est le pronom relatif dans la phrase [La troupe que suit Sigognac joue dans toute la France] ?', 'que', sauf(PR, 'que'), '« que » vient juste après le nom « troupe » et le reprend : c\'est le pronom relatif de la phrase.'),
     R('g10-his-103', 1, T, 'Quel est le pronom relatif dans la phrase [Versailles est le palais où vit la cour de Louis XIV] ?', 'où', sauf(PR, 'où'), '« où » reprend le nom « palais » et indique le lieu : c\'est le pronom relatif. Il porte un accent, pour ne pas le confondre avec « ou » (ou bien).'),
     R('g10-his-104', 1, T, 'Quel est le pronom relatif dans la phrase [L\'invention dont Niépce est fier s\'appelle la photographie] ?', 'dont', sauf(PR, 'dont'), '« dont » reprend le nom « invention » : Niépce est fier de cette invention. C\'est le pronom relatif de la phrase.'),

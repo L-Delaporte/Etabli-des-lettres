@@ -125,7 +125,7 @@
     QO('h11-myt-105', 1, T, '', 'Quoique', 'Thot soit le dieu des scribes, il veille aussi sur la Lune.', 'On peut dire « bien que Thot soit le dieu des scribes » : le test marche, on écrit « quoique » en un mot.'),
     QO('h11-myt-106', 1, T, '', 'Quoi que', 'fasse le petit Hermès, il trouve toujours une idée amusante.', 'On ne peut pas dire « bien que fasse Hermès » : on veut dire « peu importe ce qu\'il fait ». En deux mots.'),
     QO('h11-myt-107', 1, T, 'Les Muses chantent avec joie,', 'quoi que', 'leur propose Apollon.', '« Bien que leur propose Apollon » ne veut rien dire : on veut dire « peu importe ce qu\'il propose ». En deux mots.'),
-    QO('h11-myt-108', 1, T, 'Si tu as besoin de', 'quoi que', 'ce soit, demande au centaure Chiron.', '« Quoi que ce soit » veut dire « n\'importe quoi » : on ne peut pas dire « bien que ce soit ». En deux mots.'),
+    QO('h11-myt-108', 1, T, 'Si tu as besoin de', 'quoi que', 'ce soit, demande au centaure Chiron.', '« Quoi que ce soit » veut dire « une chose, quelle qu\'elle soit » : on ne peut pas dire « bien que ce soit ». En deux mots.'),
     QO('h11-myt-109', 1, T, '', 'Quoi que', 'dise le dieu Thot, les scribes l\'écrivent avec soin.', 'On ne peut pas dire « bien que dise Thot » : on veut dire « peu importe ce qu\'il dit ». On écrit « quoi que ».'),
     QO('h11-myt-110', 1, T, 'Hermès trouve toujours une solution,', 'quoi que', 'Zeus lui demande.', '« Bien que Zeus lui demande » n\'a pas de sens ici : on veut dire « peu importe ce qu\'il demande ». En deux mots.'),
 

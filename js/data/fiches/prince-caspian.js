@@ -3,7 +3,7 @@ LettresBank.fiche('prince-caspian', {
   auteur: [
     'Enfant, C. S. Lewis adore les histoires d\'animaux qui parlent. Avec son grand frère Warren, il invente un pays entier, Boxen, où ce sont les animaux qui commandent. On retrouve ce goût dans les livres de Narnia.',
     'Il termine cette suite en 1949, alors que le premier livre de Narnia n\'est même pas encore en librairie. Le Prince Caspian paraît à Londres en 1951, avec des dessins de Pauline Baynes.',
-    'Le livre est dédié à Mary Clare Havard, la fille d\'un ami de Lewis, qui était aussi son médecin. En France, les lecteurs le découvrent en 1953.'
+    'Le livre est dédié à Mary Clare Havard, la fille d\'un ami de Lewis, qui était aussi son médecin. Une traduction française paraît dès 1953.'
   ],
   avant: {
     resume: 'Un an après leur première aventure, Peter, Susan, Edmund et Lucy attendent le train qui les ramène à l\'école. Soudain, une force mystérieuse les emporte et la gare disparaît. Les voilà sur une île déserte, près des ruines d\'un château. Et si cet endroit ne leur était pas inconnu ?',

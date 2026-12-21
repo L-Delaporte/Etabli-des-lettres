@@ -58,6 +58,7 @@
 .row-nav.next { right: -14px; }
 @media (hover: none) { .row-nav { display: none; } }
 .lib-filters { margin: 14px 0 26px; }
+.lib-search { max-width: 460px; min-height: 44px; margin-bottom: 14px; }
 .filters-plus { margin-top: 10px; }
 .filters-plus summary { cursor: pointer; font-size: .9rem; color: var(--muted); padding: 6px 0; }
 .filters-plus .filter-row { margin-top: 10px; }
@@ -252,6 +253,9 @@
 .static-work { align-items: start; }
 .static-cover { width: 220px; height: auto; border-radius: 10px; box-shadow: var(--cover-shadow); }
 .static-facts { list-style: none; padding: 0; margin: 0 0 12px; display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: .92rem; color: var(--muted); }
+.regle-ex { margin: 0; padding-left: 1.2em; display: grid; gap: 12px; }
+.regle-ex .ex-rep { color: var(--green); }
+.regle-ex .ex-texte { display: block; font-family: var(--serif); white-space: pre-line; margin-bottom: 4px; }
 .static-list { margin: 0; padding-left: 1.2em; display: grid; gap: 4px; }
 .static-list.cols { columns: 3 220px; display: block; }
 @media (max-width: 600px) { .static-cover { width: 150px; } .static-nav a { padding: 6px 8px; font-size: .85rem; } }

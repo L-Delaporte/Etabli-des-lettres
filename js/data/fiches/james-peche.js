@@ -52,5 +52,5 @@ LettresBank.fiche('james-peche', {
     { q: 'Que mangent les voyageurs pendant leur long voyage ?', choix: ['la chair de la pêche', 'des poissons pêchés en mer', 'des biscuits secs', 'des baies sauvages'], ok: 0 },
     { q: 'Où James rencontre-t-il ses nouveaux amis ?', choix: ['au cœur de la pêche', 'dans la cave', 'à l\'école', 'sur la plage'], ok: 0 }
   ],
-  carte: { nom: 'Roald Dahl', dates: '1916-1990', fait: 'Pour James, il a choisi des petites bêtes, car il trouvait que d\'autres auteurs avaient déjà raconté presque tous les animaux.' }
+  carte: { nom: 'Roald Dahl', dates: '1916-1990', fait: 'Pour James, il a choisi des petites bêtes, car il trouvait que d\'autres auteurs avaient déjà raconté la plupart des animaux intéressants.' }
 });

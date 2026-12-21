@@ -101,7 +101,7 @@
     B('l2-inv-106', 1, T, 'À quel moment Lison [termine-t-elle sa mangeoire] ?', 'le soir', ['le matin', 'à midi', 'l\'après-midi'], 'Il est écrit : « Ce soir, sous la lumière d\'une petite lampe, elle termine une mangeoire ».', { passage: P202 }),
     B('l2-inv-107', 1, T, 'Quel jour a lieu [la fête des sciences] ?', 'le jeudi 4 juin', ['le samedi 4 juin', 'le jeudi 4 mai', 'le mercredi 4 juin'], 'La date est écrite au début : « Le jeudi 4 juin, la fête des sciences a lieu ». Il faut lire le jour et le mois.', { passage: P203 }),
     B('l2-inv-108', 1, T, 'Où a lieu [la fête des sciences] ?', 'dans le gymnase de l\'école', ['dans la cour de l\'école', 'à la mairie', 'à la bibliothèque'], 'Il est écrit : « la fête des sciences a lieu dans le gymnase de l\'école ». Le lieu suit les mots « a lieu ».', { passage: P203 }),
-    B('l2-inv-109', 1, T, 'Où les élèves de CM1 [exposent-ils leurs machines] ?', 'sur une longue table', ['sur une estrade', 'sur le sol', 'sur des étagères'], 'Il est écrit : « Sur une longue table, les élèves de CM1 exposent leurs machines en carton ».', { passage: P203 }),
+    B('l2-inv-109', 1, T, 'Sur quoi les élèves de CM1 [posent-ils leurs machines] ?', 'sur une longue table', ['sur une estrade', 'sur le sol', 'sur des étagères'], 'Il est écrit : « Sur une longue table, les élèves de CM1 exposent leurs machines en carton ».', { passage: P203 }),
     B('l2-inv-110', 1, T, 'À quel moment le directeur [remet-il un prix] à la classe ?', 'à midi', ['à minuit', 'le soir', 'le matin'], 'Il est écrit : « À midi, le directeur remet un prix à la classe pour sa grue ».', { passage: P203 }),
 
     // Palier 2 : plusieurs lieux et plusieurs moments dans le même texte

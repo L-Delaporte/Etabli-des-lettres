@@ -17,11 +17,13 @@ Publier (`git push` sur `main`) met le site en ligne pour les élèves : c'est t
 | `js/checker.js` | correcteur des saisies : accents et pluriels comptent ; casse, apostrophes, tirets, œ/oe et rectifications de 1990 non |
 | `js/dictee.js` | correction des dictées (alignement mot à mot, causes des fautes, cartes d'aide) |
 | `js/data/taxonomy.js`, `astuces.js` | étiquettes d'erreurs et cartes astuces |
+| `js/data/consignes.js` | consigne affichée au-dessus de la phrase, par terre ou par astuce ; les sosies l'obtiennent de leurs `options` (`LettresEngine.consigne`) |
 | `js/data/routes.js` | rayons, terres (`gate` : trophées pour l'ouvrir ; le coffre de la terre précédente l'ouvre aussi), gardiens, centres d'intérêt |
-| `js/data/<route>/<thème>[-2\|-3].js` | questions, chargées à la demande ; `js/data/manifest.js` les liste (généré) |
-| `js/data/dictees/<thème>.js` | dictées, annotées `{mot\|étiquette}` ou `{mot\|étiquette\|autre/forme}` quand l'oreille ne tranche pas |
+| `js/data/<route>/<thème>[-2\|-3].js` | questions, chargées à la demande ; `js/data/manifest.js` les liste (généré), avec la terre à charger pour chaque étiquette (quêtes) |
+| `js/data/dictees_index.js` | sommaire des dictées sans leurs textes, chargé au départ (**généré** par `build_versions.js`) |
+| `js/data/dictees/<thème>.js` | dictées, chargées à l'ouverture de l'une d'elles ; annotées `{mot\|étiquette}` ou `{mot\|étiquette\|autre/forme}` quand l'oreille ne tranche pas |
 | `js/data/livres.js`, `fiches/`, `auteurs/` | la librairie : catalogue, fiches complètes, pages d'auteurs |
-| `livres/`, `auteurs/`, `mentions-legales.html`, `404.html`, `sitemap.xml`, `robots.txt` | pages statiques **générées** par `scripts/build_pages.js` : ne pas les modifier à la main |
+| `regles/`, `exercices/`, `dictees/`, `livres/`, `auteurs/`, `mentions-legales.html`, `404.html`, `sitemap.xml`, `robots.txt` | pages statiques **générées** par `scripts/build_pages.js` : ne pas les modifier à la main |
 | `sw.js` | service worker ; sa liste de pré-cache est générée par `build_versions.js` |
 | `audio/` | voix des dictées (Piper), générées par `build_dictees_audio.js` |
 | `maquette/` | maquettes graphiques (hors site) |
@@ -34,7 +36,7 @@ Les fichiers `IMAGES-*.md` (consignes de génération des images) restent sur le
 python -m http.server 8765 --bind 127.0.0.1   # aperçu local (pas de file://)
 node scripts/build_versions.js                # empreintes ?v=, manifest des questions, pré-cache du service worker
 node scripts/build_refs_livres.js             # liens « En savoir plus » des exercices vers les livres
-node scripts/build_pages.js                   # pages statiques (livres, auteurs, mentions, sitemap)
+node scripts/build_pages.js                   # pages statiques (règles, exercices, dictées, livres, auteurs, mentions, sitemap)
 node scripts/build_dictees_audio.js           # audio des dictées nouvelles ou modifiées
 node scripts/tests/run.js                     # tous les tests, en parallèle (--quick : sans test_themes.js, le plus long)
 CHROME_BIN="…/brave.exe" node scripts/tests/e2e.js   # parcours dans un navigateur : 0 erreur JS, 0 violation CSP
@@ -45,9 +47,13 @@ Avant une mise en ligne : `build_versions.js`, `build_refs_livres.js`, `build_pa
 
 ## Ajouter des questions ou une terre
 
-1. Écrire les questions dans `js/data/<route>/<thème>[-2|-3].js` : identifiant unique, palier 1 à 4, astuce ; chaque mauvaise réponse d'un QCM porte une étiquette de `taxonomy.js`. Quatre choix, une seule bonne réponse.
+1. Écrire les questions dans `js/data/<route>/<thème>[-2|-3].js` : identifiant unique, palier 1 à 4, astuce ; chaque mauvaise réponse d'un QCM porte une étiquette de `taxonomy.js`. Quatre choix, une seule bonne réponse. Une phrase à compléter sans `prompt` doit avoir une consigne (`consignes.js`, vérifié par `test_engine.js`) ; le groupe `[…]` d'une question garde ses crochets à l'écran quand elle parle de « crochets ».
 2. Pour une nouvelle terre : la déclarer dans `routes.js` (`bank` = nom de sa banque, `gate`, `gardien`).
 3. `node scripts/build_versions.js` (met à jour `manifest.js`), puis les tests (`test_bank.js` contrôle le format, les doublons, les majuscules des choix).
+
+## Pages publiques des règles
+
+`regles/<astuce>/` présente chaque carte astuce avec des exemples tirés des exercices : un par palier, réponses et thèmes variés, sans les phrases dont la note renvoie à la carte ou à un choix que la page ne montre pas (`seule`). `IMPOSEES` (`build_pages.js`) ajoute un cas que le tirage ne montrerait pas. Le bouton ouvre `#/entrainement/<étiquette>`, accessible à tout moment ; les quêtes (`#/quete/…`) restent réservées aux lacunes du carnet.
 
 ## Ajouter ou modifier une dictée
 

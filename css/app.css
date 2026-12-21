@@ -224,6 +224,7 @@ a.card.gap:hover, a.card.gap:focus-visible { transform: translateY(-2px); border
 .dot.o { background: var(--gold); border-color: var(--gold); }
 .dot.r { background: var(--e-homo); border-color: var(--e-homo); }
 .sentence { font: 500 1.6rem/1.45 var(--serif); text-align: center; margin: 14px 0 22px; }
+.consigne { text-align: center; font-weight: 600; margin: 4px 0 0; }
 .blank { display: inline-block; min-width: 48px; border-bottom: 3px solid var(--accent); color: var(--accent); padding: 0 4px; }
 .blank.ok { color: var(--green); border-color: var(--green); }
 .choice-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; max-width: 360px; margin: 0 auto 18px; }
@@ -235,6 +236,7 @@ a.card.gap:hover, a.card.gap:focus-visible { transform: translateY(-2px); border
 .choice[disabled] { cursor: default; }
 .answer-input { display: flex; gap: 10px; max-width: 420px; margin: 0 auto 18px; }
 .answer-input input { flex: 1; min-width: 0; font: 500 1.3rem var(--serif); padding: 10px 14px; border-radius: 12px; border: 2px solid var(--line-strong); background: var(--surface); color: var(--ink); }
+.answer-input input::placeholder { font-size: 1rem; }
 .answer-input input:focus { border-color: var(--accent); outline: none; }
 .feedback { text-align: center; font-weight: 600; margin: 0 0 14px; }
 .feedback.ok { color: var(--green); }
@@ -264,8 +266,10 @@ a.card.gap:hover, a.card.gap:focus-visible { transform: translateY(-2px); border
 
 /* Astuces (collection) */
 .astuce-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
-.astuce-card { text-align: left; cursor: pointer; border: 0; padding: 0; background: none; color: inherit; font: inherit; }
-.astuce-card .tip { height: 100%; }
+.astuce-card { text-align: left; border: 0; padding: 0; background: none; color: inherit; font: inherit; }
+.astuce-card { display: flex; flex-direction: column; gap: 8px; }
+.astuce-card .tip { flex: 1; }
+.astuce-card > .btn { align-self: flex-start; }
 .astuce-card.locked .tip { background: var(--bg-2); border-color: var(--line); filter: grayscale(1); }
 
 /* Réglages */
@@ -286,7 +290,7 @@ a.card.gap:hover, a.card.gap:focus-visible { transform: translateY(-2px); border
 .overlay { position: fixed; inset: 0; z-index: 50; background: rgba(20, 16, 12, .55); display: grid; place-items: center; padding: 16px; }
 .modal { background: var(--surface); color: var(--ink); border-radius: 20px; max-width: 560px; width: 100%; max-height: calc(100vh - 32px); max-height: calc(100dvh - 32px); overflow: auto; padding: 26px; box-shadow: var(--shadow); position: relative; }
 .modal .close { position: absolute; top: 12px; right: 12px; }
-.toast { position: fixed; left: 50%; bottom: 96px; transform: translateX(-50%); z-index: 60; background: var(--ink); color: var(--bg); padding: 12px 18px; border-radius: 999px; font-weight: 600; box-shadow: var(--shadow); max-width: calc(100vw - 32px); text-align: center; }
+.toast { position: fixed; left: 50%; bottom: 96px; transform: translateX(-50%); z-index: 60; background: var(--ink); color: var(--bg); padding: 12px 18px; border-radius: 999px; font-weight: 600; box-shadow: var(--shadow); width: max-content; max-width: calc(100vw - 32px); text-align: center; }
 .chest { font-size: 3.4rem; text-align: center; margin: 4px 0 8px; }
 
 footer.foot { color: var(--muted); font-size: .85rem; text-align: center; border-top: 1px solid var(--line); padding: 18px 0 24px; }
@@ -506,7 +510,7 @@ main:focus { outline: none; }
 .accent-key.shift { font-family: var(--sans); }
 .accent-key.shift[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); }
 .answer-input input[readonly] { background: var(--bg-2); }
-.update-bar { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 70; display: flex; gap: 10px; align-items: center; background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 999px; padding: 8px 10px 8px 18px; box-shadow: var(--shadow); max-width: calc(100vw - 24px); font-size: .92rem; }
+.update-bar { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 70; display: flex; gap: 10px; align-items: center; background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 999px; padding: 8px 10px 8px 18px; box-shadow: var(--shadow); width: max-content; max-width: calc(100vw - 24px); font-size: .92rem; }
 .legal { max-width: 760px; margin: 0 auto; }
 .legal h2 { margin-top: 1.4em; font-size: 1.35rem; }
 @media print {

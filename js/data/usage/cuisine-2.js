@@ -65,7 +65,7 @@
     G('u6-cui-105', 1, T, 'Pendant le repas, papi raconte une', 'bla…e', 'blague', 'qui fait rire toute la table.', 'Pour garder un g dur devant e, on ajoute un u : une blague. Sans lui, on lirait « blaje ».', ['blage', 'blaje', 'blaggue']),
     G('u6-cui-106', 1, T, 'Au marché, je goûte une', 'man…e', 'mangue', 'bien juteuse et sucrée.', 'Pour entendre un g dur à la fin, on écrit gue : une mangue. « Mange » vient du verbe manger.', ['mange', 'manje', 'mangeue']),
     G('u6-cui-107', 1, T, 'Je souffle les dix', 'bou…ies', 'bougies', 'de mon gâteau d\'anniversaire.', 'Devant le i, le g est doux comme un j : une bougie. Avec gu, on entendrait « bou-gui ».', ['boujies', 'bouguies', 'bougeies']),
-    G('u6-cui-108', 1, T, 'À la cantine, nous luttons contre le', '…aspillage', 'gaspillage', 'de nourriture.', 'Devant le a, le g est dur : le gaspillage. Pense au verbe « gaspiller », de la même famille.', ['guaspillage', 'jaspillage', 'geaspillage']),
+    G('u6-cui-108', 1, T, 'À la cantine, nous luttons contre le', '…aspillage', 'gaspillage', 'de nourriture.', 'Devant le a, le premier g est dur : le gaspillage. Pense au verbe « gaspiller », de la même famille.', ['guaspillage', 'jaspillage', 'geaspillage']),
     G('u6-cui-109', 1, T, 'Papa coupe une', 'cour…ette', 'courgette', 'en rondelles pour le gratin.', 'Devant le e, le g est doux comme un j : une courgette. Avec gu, on dirait « cour-guette ».', ['courjette', 'courguette', 'courgeette']),
     G('u6-cui-110', 1, T, 'Mamie fait de la confiture de', 'fi…es', 'figues', 'bien violettes.', 'Pour garder le g dur devant e, on ajoute un u : des figues. Sans lui, on lirait « fije ».', ['figes', 'fijes', 'figgues']),
 

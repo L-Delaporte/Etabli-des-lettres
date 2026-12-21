@@ -51,7 +51,7 @@ LettresBank.fiche('marbacka', {
   quiz: [
     { q: 'Quel grand lac la famille traverse-t-elle en bateau à vapeur, en route vers Strömstad ?', choix: ['le lac Vänern', 'le lac Vättern', 'le lac Mälar', 'le lac Siljan'], ok: 0 },
     { q: 'Que fait la grand-mère chaque matin avec les enfants ?', choix: ['elle raconte des histoires', 'elle ramasse des œufs', 'elle joue du piano', 'elle fait du pain'], ok: 0 },
-    { q: 'Quel oiseau se trouve dans la cabine du capitaine ?', choix: ['un oiseau de paradis', 'un perroquet', 'un albatros', 'un canari'], ok: 0 }
+    { q: 'Quel oiseau empaillé se trouve dans la cabine du capitaine ?', choix: ['un oiseau de paradis', 'un perroquet', 'un albatros', 'un canari'], ok: 0 }
   ],
   carte: { nom: 'Selma Lagerlöf', dates: '1858-1940', fait: 'Sa maison d\'enfance, Mårbacka, est aujourd\'hui un musée ouvert aux visiteurs.' }
 });

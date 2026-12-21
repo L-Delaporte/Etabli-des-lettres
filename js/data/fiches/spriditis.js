@@ -1,7 +1,7 @@
 /** Fiche complète : Sprīdītis (Anna Brigadere). */
 LettresBank.fiche('spriditis', {
   auteur: [
-    'Anna Brigadere naît en 1861 en Lettonie, dans une famille de paysans de la région de Tērvete, une campagne de collines, de forêts et de champs. Elle y passe une enfance simple, au rythme des travaux des champs.',
+    'Anna Brigadere naît en 1861 en Lettonie, dans une famille modeste de la région de Tērvete, une campagne de collines, de forêts et de champs. Elle y passe une enfance simple, au rythme des travaux des champs.',
     'Elle travaille d\'abord comme institutrice, puis se consacre à l\'écriture. Elle écrit des poèmes, des récits et des pièces de théâtre, dont plusieurs sont tirées des contes, pour les enfants comme pour les adultes.',
     'Sprīdītis paraît en 1903. C\'est une « pièce-conte » : un conte populaire transformé en théâtre, avec des scènes et des dialogues. Brigadere s\'inspire des contes populaires lettons, mais donne à son héros une personnalité bien à lui.',
     'La pièce devient vite la préférée des Lettons. Elle est jouée sur scène depuis plus d\'un siècle, et chaque génération d\'enfants connaît le petit garçon pas plus grand qu\'un empan.'

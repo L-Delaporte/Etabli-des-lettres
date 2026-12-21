@@ -31,13 +31,18 @@ window.LettresEngine = {
   now() { return Date.now(); },
   random() { return Math.random(); },
 
+  /** Veille au format AAAA-MM-JJ, par le calendrier : retirer 24 h se trompe de jour au changement d'heure. */
+  yesterday(now) {
+    const y = new Date(now);
+    y.setDate(y.getDate() - 1);
+    const pad = n => String(n).padStart(2, '0');
+    return `${y.getFullYear()}-${pad(y.getMonth() + 1)}-${pad(y.getDate())}`;
+  },
+
   /** Série de jours : +1 si l'élève était là hier, sinon on repart à 1. */
   touchDay(d, day, now) {
     if (d.user.lastDay === day) return;
-    const y = new Date(now - 86400000);
-    const pad = n => String(n).padStart(2, '0');
-    const yesterday = `${y.getFullYear()}-${pad(y.getMonth() + 1)}-${pad(y.getDate())}`;
-    d.user.streak = d.user.lastDay === yesterday ? d.user.streak + 1 : 1;
+    d.user.streak = d.user.lastDay === this.yesterday(now) ? d.user.streak + 1 : 1;
     d.user.bestStreak = Math.max(d.user.bestStreak, d.user.streak);
     d.user.lastDay = day;
   },
@@ -144,7 +149,10 @@ window.LettresEngine = {
   missingForTag(tag) {
     const T = (window.LETTRES_TAXONOMY || {})[tag];
     const r = T && (window.LETTRES_RAYONS || []).find(x => x.id === T.rayon);
-    return r ? this.missingFor(r.terres.map(t => t.id)) : [];
+    if (!r) return [];
+    // La terre qui travaille cette règle suffit (LETTRES_TAG_TERRE, dans manifest.js) : inutile de charger toute la route
+    const main = (window.LETTRES_TAG_TERRE || {})[tag];
+    return this.missingFor(main ? [main] : r.terres.map(t => t.id));
   },
   bankOf(terreId) {
     const f = this.findTerre(terreId);
@@ -170,6 +178,19 @@ window.LettresEngine = {
     const have = this.routeTrophies(rayonId);
     return (r && r.terres.find((t, i) => (t.gate || 0) > have
       && !(i > 0 && window.LettresStorage.getTerre(r.terres[i - 1].id).chestOpened))) || null;
+  },
+  /**
+   * Consigne de la phrase (js/data/consignes.js), ou null quand la question se suffit (grammaire, vocabulaire, lecture).
+   * Homophones en saisie libre : la liste des sosies, car un autre mot conviendrait souvent (« de » pour « quelques »).
+   */
+  consigne(item) {
+    if (!item || item.prompt) return null;
+    const c = window.LETTRES_CONSIGNES || { terres: {}, astuces: {} };
+    const own = c.terres[item.terre] || c.astuces[item.astuce];
+    if (own) return own;
+    const a = (window.LETTRES_ASTUCES || {})[item.astuce];
+    if (item.kind !== 'input' || !a || !a.options) return null;
+    return `Écris le bon sosie : ${a.options.slice(0, -1).join(', ')} ou ${a.options[a.options.length - 1]}.`;
   },
   correctText(item) {
     if (item.kind === 'input') return item.answer;
@@ -544,14 +565,14 @@ window.LettresEngine = {
     return all;
   },
   /**
-   * Quête (lacune installée, bonus de trophées) ou entraînement (ouvert dès la première faute,
-   * depuis le carnet) : la même série de phrases ; réussie, elle efface la ligne du carnet.
+   * Quête (lacune installée, bonus de trophées) ou entraînement (depuis le carnet dès la première faute,
+   * ou depuis une carte astuce à tout moment) : la même série de phrases ; réussie, elle efface la ligne du carnet.
    */
   startQuest(tag, practice) {
     const all = this.questItems(tag);
     const liked = this.shuffle(this.themed(all));
     const queue = liked.concat(this.shuffle(all.filter(it => !liked.includes(it)))).slice(0, this.QUEST.SIZE);
-    this.newState('quest', { tag, queue, practice: !!practice });
+    this.newState('quest', { tag, queue, practice: !!practice, inCarnet: !!window.LettresStorage.load().gaps[tag] });
     return this.next();
   },
   finishQuest() {
@@ -569,7 +590,7 @@ window.LettresEngine = {
         return d;
       });
     }
-    return { kind: 'quest', practice: !!s.practice, passed, good, total: s.queue.length, trophies: bonus };
+    return { kind: 'quest', practice: !!s.practice, inCarnet: s.inCarnet, passed, good, total: s.queue.length, trophies: bonus };
   },
 
   // ---------------------------------------------------------------------------------------------
@@ -588,6 +609,14 @@ window.LettresEngine = {
     if (!n) return [];
     const list = (window.LETTRES_DICTEES || []).filter(x => this.dicteeTerre(x) === n);
     return allThemes ? list : this.themed(list);
+  },
+  /** Cartes astuces des dictées d'une salle, tous thèmes confondus (sommaire généré, ou textes annotés). */
+  dicteesAstuces(terreId) {
+    const known = (window.LETTRES_DICTEES_ASTUCES || {})[terreId];
+    if (known) return known.slice();
+    const T = window.LETTRES_TAXONOMY;
+    const of = x => [...window.LettresDictee.parse(x.text).tags.values()].map(tag => T[tag] && T[tag].astuce);
+    return [...new Set(this.dicteesOfTerre(terreId, true).flatMap(of))].filter(a => a && window.LETTRES_ASTUCES[a]);
   },
   /** Nombre d'étoiles d'une terre : 4 paliers pour les routes d'exercices, 3 dictées réussies pour la salle d'écoute. */
   terreMax(terreId) {
@@ -666,12 +695,9 @@ window.LettresEngine = {
           d.terres[terreId] = p;
           d.user.trophies += this.TROPHIES.GARDIEN;
           d.routes.dictees += this.TROPHIES.GARDIEN;
-          const cards = [];
-          this.dicteesOfTerre(terreId, true).forEach(y => window.LettresDictee.parse(y.text).tags.forEach(tag => {
-            const a = T[tag] && T[tag].astuce;
-            if (a && window.LETTRES_ASTUCES[a] && !d.astuces[a]) { d.astuces[a] = { at: day, days: [] }; cards.push(a); }
-          }));
-          out.chest = { kind: 'gardien', passed: true, trophies: this.TROPHIES.GARDIEN, astuces: [...new Set(cards)] };
+          const cards = this.dicteesAstuces(terreId).filter(a => !d.astuces[a]);
+          cards.forEach(a => { d.astuces[a] = { at: day, days: [] }; });
+          out.chest = { kind: 'gardien', passed: true, trophies: this.TROPHIES.GARDIEN, astuces: cards };
         }
       }
       Object.entries(res.counts).forEach(([tag, n]) => {

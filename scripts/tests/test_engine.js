@@ -312,4 +312,58 @@ const wrong = E => {
   check(!S.newer && S.load().user.trophies === 0, 'tout effacer reste possible');
 }
 
+// 12. Consignes : toute phrase sans question posée dit ce qu'on attend, et la réponse s'y conforme
+{
+  const { W, E } = fresh();
+  const sans = [], hors = [];
+  Object.entries(W.LETTRES_BANK).forEach(([terre, items]) => items.forEach(it => {
+    if (it.terre !== terre) hors.push(it.id);
+    if (it.kind !== 'input' || it.prompt) return;
+    const c = E.consigne(it);
+    if (!c) { sans.push(it.id); return; }
+    const o = W.LETTRES_ASTUCES[it.astuce].options;
+    if (o && !o.includes(E.correctText(it).toLowerCase())) hors.push(it.id);
+  }));
+  check(!sans.length, `consigne absente : ${sans.slice(0, 5).join(', ')} (${sans.length})`);
+  check(!hors.length, `terre inconnue ou réponse hors des sosies annoncés : ${hors.slice(0, 5).join(', ')} (${hors.length})`);
+  check(E.consigne({ prompt: 'Quel est le sujet ?' }) === null, 'une question posée n\'a pas besoin de consigne');
+  const c = W.LETTRES_CONSIGNES;
+  check(Object.keys(c.terres).every(t => W.LETTRES_BANK[t]) && Object.keys(c.astuces).every(a => W.LETTRES_ASTUCES[a]), 'une consigne vise une terre et une règle qui existent');
+}
+
+// 13. Veille au calendrier : juste même les jours de changement d'heure
+{
+  const { E } = fresh();
+  check(E.yesterday(new Date(2027, 2, 1, 12).getTime()) === '2027-02-28', 'veille du 1er mars');
+  check(E.yesterday(new Date(2026, 9, 25, 23, 30).getTime()) === '2026-10-24', 'veille du 25 octobre (journée de 25 heures) à 23 h 30');
+  check(E.yesterday(new Date(2027, 2, 29, 0, 30).getTime()) === '2027-03-28', 'veille du 29 mars à 0 h 30, après une journée de 23 heures');
+}
+
+// 14. Quêtes : une seule terre à charger, avec assez de phrases dans chaque thème
+{
+  const { W, E, S } = fresh();
+  const tags = Object.keys(W.LETTRES_TAG_TERRE);
+  W.LETTRES_INTERESTS.forEach(({ id }) => {
+    S.update(d => { d.user.interests = [id]; return d; });
+    const court = tags.filter(t => W.LETTRES_BANK[W.LETTRES_TAG_TERRE[t]].filter(it => it.theme === id && E.itemTags(it).includes(t)).length < E.QUEST.SIZE);
+    check(!court.length, `${id} : pas assez de phrases pour ${court.join(', ')}`);
+  });
+}
+
+// 15. Dictées : le sommaire généré connaît chaque dictée, son nombre de mots et les cartes de chaque salle
+{
+  const { W, E } = fresh();
+  const T = W.LETTRES_TAXONOMY;
+  W.LETTRES_RAYONS.find(r => r.id === 'dictees').terres.forEach(t => {
+    const list = E.dicteesOfTerre(t.id, true);
+    const cards = new Set(list.flatMap(x => [...W.LettresDictee.parse(x.text).tags.values()].map(tag => T[tag] && T[tag].astuce)).filter(a => a && W.LETTRES_ASTUCES[a]));
+    const got = E.dicteesAstuces(t.id);
+    check(list.length && list.every(x => x.text && x.mots > 10), `${t.id} : textes et nombre de mots`);
+    check(got.length === cards.size && got.every(a => cards.has(a)), `${t.id} : cartes du coffre`);
+  });
+  check(new Set(W.LETTRES_DICTEES.map(x => x.id)).size === W.LETTRES_DICTEES.length, 'aucune dictée en double après le chargement des textes');
+  check(!W.LettresBank.dicteeFiles(W.LETTRES_DICTEES[0]).length, 'texte déjà là : rien à charger');
+  check(W.LettresBank.dicteeFiles({ id: 'x', theme: 'espace' }).length === 1, 'texte absent : le fichier du thème');
+}
+
 console.log(`✔ Moteur de progression : ${n} vérifications.`);
