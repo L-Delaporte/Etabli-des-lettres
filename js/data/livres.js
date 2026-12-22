@@ -810,14 +810,22 @@ window.LETTRES_LIVRES.push(
   {"id":"annee-jardinier","titre":"L'Année du jardinier","auteur":"Karel Čapek","annee":"1929","date":1929,"pays":"Tchéquie","rayon":"monde","age":15,"niveau":"intermediaire","heures":4,"genres":["humour","nature"],"droits":"protege","couleur":3,"emoji":"🌱","pitch":"Mois après mois, un jardinier amateur se bat contre la sécheresse, les tuyaux d'arrosage et sa propre impatience. Un petit livre tchèque très drôle, même quand on n'a pas de jardin."}
 );
 
-// Couvertures Midjourney (décision du 03/12/2026) : toutes les couvertures passent à ce style, uniforme, avec l'auteur
-// et le titre posés par le site. Elles remplacent la vraie couverture ancienne ou l'illustration précédente.
-// Liste tenue par consignes-redaction/integrer_couvertures_mj.py.
+// Couvertures illustrées du 22/12/2026 (Nano Banana 3, dans le style des images d'exercices) : elles remplacent toutes
+// les illustrations précédentes, et les livres de cette liste, qui n'avaient pas d'image, en reçoivent une.
+// Les vraies couvertures anciennes (couv) restent. Images d'origine et scènes : images-sources/couvertures-nb (non publié).
 (function () {
-  const MJ = [];
+  const NB = [
+    'chateau-mere', 'sans-famille', 'vendredi', 'michel-strogoff', 'chantefables', 'souvenirs-entomologiques',
+    'monte-cristo', 'tom-sawyer', 'matilda', 'bon-gros-geant', 'charlotte', 'black-beauty', 'petite-princesse',
+    'marcovaldo', 'platero', 'train-voie-lactee', 'seigneur-anneaux', 'petit-cheval-bossu', 'gosta-berling',
+    'marbacka', 'trolls-hommes', 'snark', 'histoire-embrouillee', 'capitaine-grant', 'autour-lune', 'temps-secrets',
+    'vingt-ans-apres', 'tulipe-noire', 'lettres-pere-noel', 'roverandom', 'fermier-gilles', 'maison-winnie',
+    'vacances-nicolas', 'moumine-hiver', 'village-boucan', 'james-peche', 'jim-bouton', 'trompette-magique',
+    'gauche-violoncelliste', 'prince-caspian', 'hp-chambre-secrets', 'anne-avonlea', 'classe-volante', 'petit-lord',
+    'grillon-foyer', 'avare', 'baskerville', 'aiguille-creuse', 'david-copperfield', 'nuit-rois',
+    'raison-sentiments', 'annee-jardinier'
+  ];
   window.LETTRES_LIVRES.forEach(function (b) {
-    if (MJ.indexOf(b.id) < 0) return;
-    b.img = 'img/livres/' + b.id;
-    delete b.couv;
+    if (!b.img && NB.indexOf(b.id) >= 0) b.img = 'img/livres/' + b.id;
   });
 })();
