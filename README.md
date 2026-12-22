@@ -42,6 +42,8 @@ node scripts/tests/run.js                     # tous les tests, en parallèle (-
 CHROME_BIN="…/brave.exe" node scripts/tests/e2e.js   # parcours dans un navigateur : 0 erreur JS, 0 violation CSP
 ```
 
+Après une mise en ligne, une fois GitHub Pages à jour : `node scripts/indexnow.js --changed` signale à Bing et aux moteurs partenaires les pages modifiées par le dernier commit (`--since=<commit>` pour plusieurs, sans option pour tout le sitemap, `--dry-run` pour voir la liste). La clé est le fichier `<clé>.txt` à la racine : ne pas le supprimer. Google n'utilise pas IndexNow : le sitemap se déclare dans la Search Console.
+
 Avant une mise en ligne : `build_versions.js`, `build_refs_livres.js`, `build_pages.js`, puis `run.js` (entièrement vert) et `e2e.js`.
 `.github/workflows/tests.yml` relance `run.js` à chaque push : c'est un contrôle informatif, GitHub Pages publie sans l'attendre.
 
