@@ -9,7 +9,7 @@
  * Source : js/data/livres.js, js/data/fiches/*.js, js/data/auteurs/*.js, js/data/astuces.js, js/data/routes.js et les
  * phrases d'exercices, d'où viennent les exemples des règles (jamais modifier les pages à la main).
  * À relancer après une modification de ces fichiers, et après build_versions.js
- * (les pages reprennent les empreintes ?v= des feuilles de style d'index.html).
+ * (les pages reprennent les empreintes ?v= d'index.html : styles, theme.js, visites.js).
  *     node scripts/build_pages.js           écrit les pages
  *     node scripts/build_pages.js --check   échoue si une page n'est pas à jour (run.js)
  */
@@ -27,6 +27,7 @@ const index = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
 const asset = name => { const m = index.match(new RegExp(`(?:href|src)="(${name.replace('.', '\\.')}\\?v=[^"]+)"`)); return m ? m[1] : name; };
 const CSS = ['css/fonts.css', 'css/app.css', 'css/livres.css'].map(asset);
 const THEME = asset('js/theme.js');
+const VISITES = asset('js/visites.js');
 
 const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 // Espaces fines insécables, comme dans l'application
@@ -44,7 +45,7 @@ function page({ up, url, title, description, h1, body, image, jsonld, noindex })
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://etabli-des-lettres.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>${esc(title)}</title>
   <meta name="description" content="${desc}">
@@ -82,6 +83,7 @@ ${jsonld ? `  <script type="application/ld+json">${JSON.stringify(jsonld).replac
 ${body}
   </main>
   <footer class="foot"><div class="wrap">${esc(NOM)}, site sœur de <a href="https://etabli-des-maths.fr/">L'Établi des Maths</a>. Gratuit, sans publicité, sans compte. <a href="${up}mentions-legales.html">Mentions légales</a></div></footer>
+  <script src="${up}${VISITES}"></script>
 </body>
 </html>
 `;
@@ -301,14 +303,19 @@ function mentions() {
       `    <ul><li><strong>Hébergeur du site :</strong> GitHub, Inc. (service GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis (<a href="https://github.com" rel="noopener">github.com</a>).</li>`,
       `    <li><strong>Nom de domaine :</strong> OVH SAS, 2 rue Kellermann, 59100 Roubaix, France (<a href="https://www.ovhcloud.com" rel="noopener">ovhcloud.com</a>).</li></ul>`),
     s('3. Données personnelles',
-      `    <p><strong>L'éditeur ne demande et ne conserve aucune donnée personnelle.</strong> Ce site n'utilise ni compte, ni cookie, ni mesure d'audience, ni publicité : aucune donnée n'est envoyée à un tiers.</p>`,
+      `    <p><strong>L'éditeur ne demande et ne conserve aucune donnée personnelle.</strong> Ce site n'utilise ni compte, ni cookie, ni publicité. L'hébergeur et l'outil de statistiques reçoivent toutefois techniquement l'adresse IP, comme pour tout site web.</p>`,
       `    <ul>${li('Aucun compte : ni nom, ni adresse e-mail, ni mot de passe ne sont demandés.')}`,
       `    <li><strong>La progression reste sur ton appareil.</strong> Trophées, étoiles, cartes astuces, carnet, dictées, étagère de livres et réglages sont enregistrés dans le stockage local du navigateur (<em>localStorage</em>, clé <code>lettres_progress_v1</code>). Ils ne sont jamais envoyés à un serveur et l'éditeur n'y a pas accès. Tu peux les sauvegarder dans un fichier, les restaurer ou les effacer à tout moment dans les Réglages, ou en effaçant les données du site dans ton navigateur.</li>`,
+      `    <li><strong>Mesure d'audience</strong> avec <a href="https://www.goatcounter.com" rel="noopener">GoatCounter</a>, pour savoir quelles pages sont utiles (intérêt légitime, article 6.1.f du RGPD) : sans cookie, sans identifiant de suivi et sans profilage. Pour ne pas compter deux fois la même visite, GoatCounter garde en mémoire l'adresse IP et le type de navigateur pendant 8 heures au plus ; ils ne sont pas écrits dans sa base de données. Seules des statistiques globales sont conservées (pages consultées, provenance, navigateur et système, pays déduit de l'adresse IP, largeur d'écran), sur des serveurs situés en Finlande et en Allemagne, et elles ne sont partagées avec aucun tiers. Tes réponses, tes fautes et ta progression n'en font pas partie. Tu peux refuser cette mesure (voir ci-dessous).</li>`,
       `    <li><strong>Journaux techniques de l'hébergeur :</strong> comme tout serveur web, GitHub peut enregistrer temporairement l'adresse IP des visiteurs pour la sécurité et le bon fonctionnement du service, selon sa <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">politique de confidentialité</a> (traitement possible aux États-Unis).</li>`,
       `    ${li('Si tu écris à l\'adresse de contact, ton message et ton adresse ne servent qu\'à te répondre et ne sont transmis à personne.')}</ul>`,
       `    <p>Tu disposes des droits d'accès, de rectification, d'effacement, d'opposition et de limitation prévus par le RGPD : écris à <a href="mailto:delaporte@etabli-des-maths.fr">delaporte@etabli-des-maths.fr</a>. En cas de difficulté, tu peux saisir la <a href="https://www.cnil.fr" rel="noopener">CNIL</a>.</p>`,
+      `    <h3>Refuser la mesure d'audience</h3>`,
+      p('Ce bouton enregistre ton choix dans ce navigateur, sur cet appareil : tes prochaines visites ne seront plus comptées. Le même bouton permet de revenir sur ce choix. Si tu effaces les données du site dans ton navigateur, le choix est effacé aussi.'),
+      `    <p><button type="button" class="btn" id="refus-mesure" aria-describedby="refus-mesure-etat">Ne plus être compté sur cet appareil</button></p>`,
+      `    <p class="small muted" id="refus-mesure-etat" role="status"></p>`,
       `    <h3>Si tu es élève</h3>`,
-      p('Tu n\'as pas de compte à créer et on ne te demande jamais ton nom. Tes trophées et tes cartes restent sur ton appareil : ils ne sont envoyés à personne. Si tu as une question, parles-en à un adulte de confiance.')),
+      p('Tu n\'as pas de compte à créer et on ne te demande jamais ton nom. Tes trophées et tes cartes restent sur ton appareil : ils ne sont envoyés à personne. Le site compte seulement les visites et les pages lues, sans savoir qui tu es. Si tu as une question, parles-en à un adulte de confiance.')),
     s('4. Cookies et hors ligne',
       p('Ce site ne dépose aucun cookie : c\'est pourquoi aucun bandeau de consentement n\'est présenté. Il peut être installé sur l\'appareil pour fonctionner sans connexion ; les fichiers alors mis en cache servent uniquement à afficher le site. L\'audio des dictées est téléchargé au moment de la dictée, sans être conservé.')),
     s('5. Contenus et crédits',
@@ -318,10 +325,10 @@ function mentions() {
     s('6. Accessibilité',
       p('L\'accessibilité est une démarche volontaire qui vise les règles des WCAG 2.1 (niveau AA) : navigation au clavier, focus visible, annonce du résultat aux lecteurs d\'écran, thème sombre, police adaptée à la dyslexie. Cette page n\'est pas une déclaration de conformité : le site n\'a pas fait l\'objet d\'un audit officiel.'),
       `    <p>Une difficulté d'accès ? Écris à <a href="mailto:delaporte@etabli-des-maths.fr?subject=Accessibilit%C3%A9">delaporte@etabli-des-maths.fr</a> : une solution te sera proposée.</p>`),
-    `    <p class="small muted mt">Dernière mise à jour : 14 décembre 2026.</p>`
+    `    <p class="small muted mt">Dernière mise à jour : 30 décembre 2026.</p>`
   ];
   return page({ up: '', url: 'mentions-legales.html', title: `Mentions légales et données personnelles · ${NOM}`,
-    description: `Mentions légales de ${NOM} : éditeur, hébergeur, données (aucune ne quitte l'appareil), crédits et accessibilité.`,
+    description: `Mentions légales de ${NOM} : éditeur, hébergeur, données (ni compte, ni cookie), crédits et accessibilité.`,
     h1: 'Mentions légales et données personnelles', body: body.join('\n') });
 }
 

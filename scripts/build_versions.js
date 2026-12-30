@@ -41,7 +41,7 @@ const lazyFiles = LAZY_DIRS.flatMap(d => {
   const ctx = { console, localStorage: { getItem: k => store.get(k) || null, setItem: (k, v) => store.set(k, v), removeItem: k => store.delete(k) } };
   ctx.window = ctx;
   vm.createContext(ctx);
-  const eager = [...src.matchAll(/<script src="([^"?]+)/g)].map(m => m[1]).filter(f => !/app\.js$|theme\.js$|manifest\.js$|img_versions\.js$|dictees_index\.js$/.test(f));
+  const eager = [...src.matchAll(/<script src="([^"?]+)/g)].map(m => m[1]).filter(f => !/app\.js$|theme\.js$|visites\.js$|manifest\.js$|img_versions\.js$|dictees_index\.js$/.test(f));
   eager.forEach(rel => vm.runInContext(fs.readFileSync(path.join(ROOT, rel), 'utf8'), ctx, { filename: rel }));
   const entries = lazyFiles.map(rel => {
     const before = Object.fromEntries(Object.entries(ctx.LETTRES_BANK || {}).map(([k, v]) => [k, v.length]));

@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://etabli-des-lettres.goatcounter.com; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Mentions légales et données personnelles · L'Établi des Lettres</title>
-  <meta name="description" content="Mentions légales de L'Établi des Lettres : éditeur, hébergeur, données (aucune ne quitte l'appareil), crédits et accessibilité.">
+  <meta name="description" content="Mentions légales de L'Établi des Lettres : éditeur, hébergeur, données (ni compte, ni cookie), crédits et accessibilité.">
   <link rel="canonical" href="https://etabli-des-lettres.fr/mentions-legales.html">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#c4532d">
@@ -17,7 +17,7 @@
   <meta property="og:locale" content="fr_FR">
   <meta property="og:site_name" content="L'Établi des Lettres">
   <meta property="og:title" content="Mentions légales et données personnelles · L'Établi des Lettres">
-  <meta property="og:description" content="Mentions légales de L'Établi des Lettres : éditeur, hébergeur, données (aucune ne quitte l'appareil), crédits et accessibilité.">
+  <meta property="og:description" content="Mentions légales de L'Établi des Lettres : éditeur, hébergeur, données (ni compte, ni cookie), crédits et accessibilité.">
   <meta property="og:url" content="https://etabli-des-lettres.fr/mentions-legales.html">
   <meta property="og:image" content="https://etabli-des-lettres.fr/img/partage.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -52,14 +52,19 @@
     <li><strong>Nom de domaine :</strong> OVH SAS, 2 rue Kellermann, 59100 Roubaix, France (<a href="https://www.ovhcloud.com" rel="noopener">ovhcloud.com</a>).</li></ul>
     </section>
     <section class="card mt"><h2>3. Données personnelles</h2>
-    <p><strong>L'éditeur ne demande et ne conserve aucune donnée personnelle.</strong> Ce site n'utilise ni compte, ni cookie, ni mesure d'audience, ni publicité : aucune donnée n'est envoyée à un tiers.</p>
+    <p><strong>L'éditeur ne demande et ne conserve aucune donnée personnelle.</strong> Ce site n'utilise ni compte, ni cookie, ni publicité. L'hébergeur et l'outil de statistiques reçoivent toutefois techniquement l'adresse IP, comme pour tout site web.</p>
     <ul><li>Aucun compte : ni nom, ni adresse e-mail, ni mot de passe ne sont demandés.</li>
     <li><strong>La progression reste sur ton appareil.</strong> Trophées, étoiles, cartes astuces, carnet, dictées, étagère de livres et réglages sont enregistrés dans le stockage local du navigateur (<em>localStorage</em>, clé <code>lettres_progress_v1</code>). Ils ne sont jamais envoyés à un serveur et l'éditeur n'y a pas accès. Tu peux les sauvegarder dans un fichier, les restaurer ou les effacer à tout moment dans les Réglages, ou en effaçant les données du site dans ton navigateur.</li>
+    <li><strong>Mesure d'audience</strong> avec <a href="https://www.goatcounter.com" rel="noopener">GoatCounter</a>, pour savoir quelles pages sont utiles (intérêt légitime, article 6.1.f du RGPD) : sans cookie, sans identifiant de suivi et sans profilage. Pour ne pas compter deux fois la même visite, GoatCounter garde en mémoire l'adresse IP et le type de navigateur pendant 8 heures au plus ; ils ne sont pas écrits dans sa base de données. Seules des statistiques globales sont conservées (pages consultées, provenance, navigateur et système, pays déduit de l'adresse IP, largeur d'écran), sur des serveurs situés en Finlande et en Allemagne, et elles ne sont partagées avec aucun tiers. Tes réponses, tes fautes et ta progression n'en font pas partie. Tu peux refuser cette mesure (voir ci-dessous).</li>
     <li><strong>Journaux techniques de l'hébergeur :</strong> comme tout serveur web, GitHub peut enregistrer temporairement l'adresse IP des visiteurs pour la sécurité et le bon fonctionnement du service, selon sa <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">politique de confidentialité</a> (traitement possible aux États-Unis).</li>
     <li>Si tu écris à l'adresse de contact, ton message et ton adresse ne servent qu'à te répondre et ne sont transmis à personne.</li></ul>
     <p>Tu disposes des droits d'accès, de rectification, d'effacement, d'opposition et de limitation prévus par le RGPD : écris à <a href="mailto:delaporte@etabli-des-maths.fr">delaporte@etabli-des-maths.fr</a>. En cas de difficulté, tu peux saisir la <a href="https://www.cnil.fr" rel="noopener">CNIL</a>.</p>
+    <h3>Refuser la mesure d'audience</h3>
+    <p>Ce bouton enregistre ton choix dans ce navigateur, sur cet appareil : tes prochaines visites ne seront plus comptées. Le même bouton permet de revenir sur ce choix. Si tu effaces les données du site dans ton navigateur, le choix est effacé aussi.</p>
+    <p><button type="button" class="btn" id="refus-mesure" aria-describedby="refus-mesure-etat">Ne plus être compté sur cet appareil</button></p>
+    <p class="small muted" id="refus-mesure-etat" role="status"></p>
     <h3>Si tu es élève</h3>
-    <p>Tu n'as pas de compte à créer et on ne te demande jamais ton nom. Tes trophées et tes cartes restent sur ton appareil : ils ne sont envoyés à personne. Si tu as une question, parles-en à un adulte de confiance.</p>
+    <p>Tu n'as pas de compte à créer et on ne te demande jamais ton nom. Tes trophées et tes cartes restent sur ton appareil : ils ne sont envoyés à personne. Le site compte seulement les visites et les pages lues, sans savoir qui tu es. Si tu as une question, parles-en à un adulte de confiance.</p>
     </section>
     <section class="card mt"><h2>4. Cookies et hors ligne</h2>
     <p>Ce site ne dépose aucun cookie : c'est pourquoi aucun bandeau de consentement n'est présenté. Il peut être installé sur l'appareil pour fonctionner sans connexion ; les fichiers alors mis en cache servent uniquement à afficher le site. L'audio des dictées est téléchargé au moment de la dictée, sans être conservé.</p>
@@ -73,8 +78,9 @@
     <p>L'accessibilité est une démarche volontaire qui vise les règles des WCAG 2.1 (niveau AA) : navigation au clavier, focus visible, annonce du résultat aux lecteurs d'écran, thème sombre, police adaptée à la dyslexie. Cette page n'est pas une déclaration de conformité : le site n'a pas fait l'objet d'un audit officiel.</p>
     <p>Une difficulté d'accès ? Écris à <a href="mailto:delaporte@etabli-des-maths.fr?subject=Accessibilit%C3%A9">delaporte@etabli-des-maths.fr</a> : une solution te sera proposée.</p>
     </section>
-    <p class="small muted mt">Dernière mise à jour : 14 décembre 2026.</p>
+    <p class="small muted mt">Dernière mise à jour : 30 décembre 2026.</p>
   </main>
   <footer class="foot"><div class="wrap">L'Établi des Lettres, site sœur de <a href="https://etabli-des-maths.fr/">L'Établi des Maths</a>. Gratuit, sans publicité, sans compte. <a href="mentions-legales.html">Mentions légales</a></div></footer>
+  <script src="js/visites.js?v=009ca5c886"></script>
 </body>
 </html>

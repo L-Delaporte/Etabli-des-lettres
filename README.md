@@ -16,6 +16,7 @@ Publier (`git push` sur `main`) met le site en ligne pour les élèves : c'est t
 | `js/storage.js` | progression locale, normalisée à chaque lecture (seuls les champs connus sont gardés) |
 | `js/checker.js` | correcteur des saisies : accents et pluriels comptent ; casse, apostrophes, tirets, œ/oe et rectifications de 1990 non |
 | `js/dictee.js` | correction des dictées (alignement mot à mot, causes des fautes, cartes d'aide) |
+| `js/visites.js` | mesure d'audience anonyme (GoatCounter, compte `etabli-des-lettres`), sur l'application et les pages statiques ; refus possible dans les mentions légales. Un nouvel écran `#/…` doit y être ajouté (`AVEC_ID` ou `SANS_ID`), sinon il compte pour l'accueil |
 | `js/data/taxonomy.js`, `astuces.js` | étiquettes d'erreurs et cartes astuces |
 | `js/data/consignes.js` | consigne affichée au-dessus de la phrase, par terre ou par astuce ; les sosies l'obtiennent de leurs `options` (`LettresEngine.consigne`) |
 | `js/data/routes.js` | rayons, terres (`gate` : trophées pour l'ouvrir ; le coffre de la terre précédente l'ouvre aussi), gardiens, centres d'intérêt |

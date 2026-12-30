@@ -1,7 +1,7 @@
 /**
  * Charge le cœur du site (données, correcteur, stockage, moteur) dans un contexte Node isolé,
  * avec un localStorage simulé. Renvoie l'objet `window` du contexte.
- * L'ordre suit celui des <script> de index.html (app.js, qui touche au DOM, est exclu).
+ * L'ordre suit celui des <script> de index.html (app.js et visites.js, qui touchent au DOM, sont exclus).
  */
 const fs = require('fs');
 const path = require('path');
@@ -11,7 +11,7 @@ const ROOT = path.resolve(__dirname, '..', '..');
 
 function scriptsOfIndex() {
   const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
-  return [...html.matchAll(/<script src="([^"?]+)/g)].map(m => m[1]).filter(f => !/app\.js$|theme\.js$/.test(f));
+  return [...html.matchAll(/<script src="([^"?]+)/g)].map(m => m[1]).filter(f => !/app\.js$|theme\.js$|visites\.js$/.test(f));
 }
 
 function loadSite() {

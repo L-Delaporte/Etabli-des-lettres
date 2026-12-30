@@ -14,6 +14,8 @@ const csp = (html.match(/http-equiv="Content-Security-Policy" content="([^"]+)"/
 if (!/script-src 'self'(;|$)/.test(csp)) errors.push('index.html : script-src doit être limité à \'self\'');
 if (!/style-src 'self'(;|$)/.test(csp)) errors.push('index.html : style-src doit être limité à \'self\'');
 if (!/media-src 'self' blob:(;|$)/.test(csp)) errors.push('index.html : media-src doit permettre blob: (audio des dictées)');
+// Seul envoi permis hors du site : la mesure d'audience (js/visites.js)
+if (!/connect-src 'self' https:\/\/etabli-des-lettres\.goatcounter\.com;/.test(csp)) errors.push('index.html : connect-src doit être limité à \'self\' et au compteur de visites');
 if (/<script(?![^>]*\bsrc=)[^>]*>/.test(html)) errors.push('index.html : script en ligne');
 if (/<style/.test(html)) errors.push('index.html : balise <style>');
 if (/\sstyle="/.test(html)) errors.push('index.html : attribut style');

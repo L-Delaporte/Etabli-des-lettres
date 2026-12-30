@@ -16,7 +16,7 @@ Le README est la référence (organisation, commandes, format des données, règ
 - **Corrections de contenu** : ponctuelles, avec l'outil Edit ; ne jamais réécrire un fichier de données entier par script. Ne jamais changer un identifiant de question, de dictée, de terre ou de livre (progression des élèves).
 - **Sous-agents** : au plus 8 à la fois ; chacun ne modifie que les fichiers qu'on lui confie. Consignes communes : `consignes-redaction/` (dossier ignoré par git).
 - Aucun téléchargement (modèles d'images, paquets) sans accord du propriétaire. Audio : Piper en local, jamais la voix de synthèse du navigateur.
-- Politique de sécurité stricte (`test_csp.js`) : ni script en ligne, ni attribut `on*=`, ni style en ligne, ni ressource externe.
+- Politique de sécurité stricte (`test_csp.js`) : ni script en ligne, ni attribut `on*=`, ni style en ligne, ni ressource externe. Seul envoi hors du site : la mesure d'audience (`js/visites.js`, `connect-src`).
 
 ## Tests
 
